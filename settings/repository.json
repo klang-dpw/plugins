@@ -8,10 +8,13 @@
     "runs_wait_for_approval_from": "everybody outside the organization"
   },
   "environments": {
+    "mirror": { "branches": ["main"], "secrets": ["MIRROR_KEY_ID", "MIRROR_KEY"], "variables": ["MIRROR_BUCKET", "MIRROR_ENDPOINT"], "reviewers": [] },
+    "github-pages": { "branches": ["main"], "secrets": [], "reviewers": [] },
     "feed": { "branches": ["main"], "secrets": ["KLANG_FEED_ONLINE_KEY"], "reviewers": [] },
     "gate": { "branches": ["main"], "secrets": ["GATE_APP_KEY"], "variables": ["GATE_APP_ID"], "reviewers": [] }
   },
   "gate_app": { "checks": "write", "contents": "write", "pull_requests": "write", "actions": "write" },
+  "variables": ["FEED_ADDRESS", "MIRROR_ADDRESS"],
   "labels": ["waits for the sender", "waits for a reviewer", "waits for the owner", "reminded"],
   "security": { "secret_scanning": true, "push_protection": true, "private_vulnerability_reporting": true, "immutable_releases": true },
   "features": { "issues": true, "wiki": false, "projects": false, "discussions": false },

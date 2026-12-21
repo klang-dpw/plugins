@@ -1,0 +1,26 @@
+# Whether what is offered still is what was approved: links, files, licences, newer releases. Publishing goes by the reports, and
+# can only ever offer less for them. It opens a stranger's files once a month, and holds no secret.
+name: Validate
+on:
+  schedule: [{ cron: "23 3 * * *" }, { cron: "23 2 1 * *" }]
+  workflow_dispatch:
+permissions: { contents: read, actions: read }
+concurrency: { group: validate, cancel-in-progress: false }
+
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ${{ github.event.schedule == '23 2 1 * *' && 'macos-15' || 'ubuntu-latest' }}
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: ./.github/actions/tool
+      - run: bash .github/scripts/last-reports.sh "$RUNNER_TEMP/reports"
+        env: { GH_TOKEN: "${{ github.token }}" }
+      # The token may only read what everybody can: with it GitHub answers more questions an hour.
+      - run: klang-feed validate --news --reports "$RUNNER_TEMP/reports" ${{ runner.os == 'macOS' && '--open' || '' }}
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: reports, path: "${{ runner.temp }}/reports", if-no-files-found: error, retention-days: 30 }

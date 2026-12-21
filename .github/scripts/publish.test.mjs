@@ -1,0 +1,111 @@
+// Publishing, with the tool itself and keys that are thrown away: a feed of one plugin, approved, and a repository here as
+// the remote. Only `gh` is a program that writes down what it was asked.
+import assert from 'node:assert/strict';
+import { execFileSync, spawnSync } from 'node:child_process';
+import { chmodSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { delimiter, dirname, join, resolve } from 'node:path';
+import { after, before, test } from 'node:test';
+
+const top = resolve(import.meta.dirname, '../..');
+const work = mkdtempSync(join(tmpdir(), 'publish-'));
+after(() => rmSync(work, { recursive: true, force: true }));
+const git = (cwd, ...args) => execFileSync('git', ['-C', cwd, ...args], { encoding: 'utf8', stdio: 'pipe' }).trim();
+const [HERE, REMOTE, HOME] = ['here', 'remote.git', 'home'].map((name) => join(work, name));
+const TOOL = process.env.KLANG_FEED ?? 'klang-feed';
+// One that is only described: nothing of anybody's is fetched for it.
+const ID = 'klang/amsynth';
+const REPOSITORY = 'acme/plugins';
+const env = {
+  ...process.env,
+  ...{ HOME, GH_TOKEN: 'x', GITHUB_REPOSITORY: REPOSITORY, APP: 'klang-gate', RUNNER_TEMP: work },
+  ...{ PATH: [join(work, 'bin'), ...(process.env.KLANG_FEED ? [dirname(TOOL)] : []), process.env.PATH].join(delimiter) },
+  ...{ GIT_CONFIG_COUNT: '1', GIT_CONFIG_KEY_0: `url.${REMOTE}.insteadOf` },
+  GIT_CONFIG_VALUE_0: `https://x-access-token:x@github.com/${REPOSITORY}`,
+};
+const feed = (...args) => execFileSync(TOOL, args, { cwd: HERE, env, encoding: 'utf8', stdio: 'pipe' });
+let count = 0;
+/** One run of the job, in a clone of its own, as each has. */
+const run = (script, more = {}, args = []) => {
+  count += 1;
+  const at = join(work, `run-${count}`);
+  execFileSync('git', ['clone', '-q', HERE, at]);
+  const { status, stdout, stderr } = spawnSync('bash', [join(top, `.github/scripts/${script}`), ...args], {
+    ...{ cwd: at, encoding: 'utf8' },
+    env: { ...env, GITHUB_OUTPUT: join(work, `out-${count}`), ...more },
+  });
+  return { status, said: `${stdout}${stderr}` };
+};
+const publish = (more = {}) => run('publish.sh', { KLANG_FEED_ONLINE_KEY: online, ...more }, [join(work, 'reports'), join(work, `served-${count}`)]);
+const published = () => {
+  const at = join(work, `look-${(count += 1)}`);
+  execFileSync('git', ['clone', '-q', '--branch', 'published', REMOTE, at]);
+  return spawnSync(TOOL, ['status', '--at', at], { cwd: HERE, env, encoding: 'utf8' }).stdout;
+};
+const commit = (words) => {
+  git(HERE, 'add', '-A');
+  git(HERE, 'commit', '-qm', words);
+};
+let online = '';
+before(() => {
+  execFileSync('git', ['clone', '-q', top, HERE]);
+  execFileSync('git', ['init', '-q', '--bare', REMOTE]);
+  for (const name of ['bin', 'home', 'reports']) mkdirSync(join(work, name));
+  writeFileSync(join(work, 'bin/gh'), `#!/bin/bash\nprintf '%s\\n' "$*" >> "${work}/asked"\n`);
+  chmodSync(join(work, 'bin/gh'), 0o755);
+  git(HERE, 'config', 'user.name', 'Owner');
+  git(HERE, 'config', 'user.email', 'owner@example.org');
+  for (const each of readdirSync(join(HERE, 'publishers/klang'), { withFileTypes: true }))
+    if (each.isDirectory() && `klang/${each.name}` !== ID) rmSync(join(HERE, 'publishers/klang', each.name), { recursive: true });
+  const settings = join(HERE, 'feed/feed.json');
+  writeFileSync(settings, `${JSON.stringify({ ...JSON.parse(readFileSync(settings, 'utf8')), repository: `https://github.com/${REPOSITORY}` }, null, 2)}\n`);
+  feed('pages');
+  commit('One plugin');
+});
+
+test('nothing is published before somebody approved it', () => {
+  const { status, said } = publish();
+  assert.strictEqual(status, 0, said);
+  assert.match(said, /Nobody has approved this feed yet/);
+  assert.strictEqual(git(REMOTE, 'branch', '--list'), '');
+});
+
+test('what is approved goes out, again every day, and a pause at once', () => {
+  feed('init', '--name', 'Rehearsal', '--no-passphrase');
+  commit('A feed');
+  feed('approve', '--unchecked', '--yes');
+  commit('Approval 1');
+  const [identity] = readdirSync(join(HOME, '.klang-feed')).filter((name) => /^[0-9a-f]+$/.test(name));
+  online = readFileSync(join(HOME, '.klang-feed', identity, 'online.pem'), 'utf8');
+  // From here on nothing but the online key is there, as on the machine that publishes.
+  rmSync(join(HOME, '.klang-feed'), { recursive: true });
+
+  const first = publish();
+  assert.strictEqual(first.status, 0, first.said);
+  assert.match(published(), new RegExp(`approval 1: 1 package[\\s\\S]*${ID} 1`));
+  assert.strictEqual(publish().status, 0);
+  // Added to, and never written over.
+  assert.strictEqual(git(REMOTE, 'rev-list', '--count', 'published'), '2');
+
+  const paused = publish({ ID, REVISION: '1', WHY: 'We are looking into it.' });
+  assert.strictEqual(paused.status, 0, paused.said);
+  assert.match(published(), /paused: .*We are looking into it/);
+  // It goes on with it before anybody wrote it down.
+  assert.match(publish().said, /stays paused, as somebody published/);
+  assert.match(published(), /paused: /);
+
+  const wrong = publish({ ID: 'klang/none', REVISION: '1', WHY: 'x' });
+  assert.notStrictEqual(wrong.status, 0);
+  assert.match(wrong.said, /has no klang\/none/);
+  assert.notStrictEqual(publish({ KLANG_FEED_ONLINE_KEY: '' }).status, 0);
+  assert.strictEqual(git(REMOTE, 'rev-list', '--count', 'published'), '4');
+});
+
+test('a pause that is out becomes a pull request that changes nothing else', () => {
+  const { status, said } = run('record.sh', { ID, REVISION: '1', WHY: 'We are looking into it. `$(id)`' });
+  assert.strictEqual(status, 0, said);
+  const [branch] = git(REMOTE, 'branch', '--list', 'pause/*', '--format=%(refname:short)').split('\n');
+  assert.strictEqual(git(REMOTE, 'show', '--name-only', '--format=', branch), 'feed/decisions.json');
+  assert.match(git(REMOTE, 'show', `${branch}:feed/decisions.json`), /\$\(id\)/);
+  assert.match(readFileSync(join(work, 'asked'), 'utf8'), /pr create .*--title Pause klang\/amsynth 1/);
+});

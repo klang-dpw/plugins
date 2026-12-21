@@ -24,17 +24,18 @@ export function differs(said, is, at = '') {
   return said === is ? [] : [`${at}: is ${JSON.stringify(is) ?? 'not there'}, and settings/ says ${JSON.stringify(said)}`];
 }
 
+const RULES = ['main.json', 'tags.json', 'published.json'];
 export async function compare(get) {
   const found = [];
   const rulesets = await get('/rulesets?per_page=100');
-  for (const file of ['main.json', 'tags.json']) {
+  for (const file of RULES) {
     const { bypass_actors: _, ...said } = kept(file);
     const listed = rulesets.find(({ name, target }) => name === said.name && target === said.target);
     if (!listed) found.push(`${file}: there is no such ruleset`);
     else found.push(...differs(said, await get(`/rulesets/${listed.id}`)).map((one) => `${file}: ${one}`));
   }
   for (const { name } of rulesets)
-    if (!['main.json', 'tags.json'].some((file) => kept(file).name === name)) found.push(`there is a ruleset “${name}” besides`);
+    if (!RULES.some((file) => kept(file).name === name)) found.push(`there is a ruleset “${name}” besides`);
   const { environments: said } = kept('repository.json');
   const { environments } = await get('/environments');
   for (const name of Object.keys(said)) {

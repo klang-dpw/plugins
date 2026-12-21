@@ -1,0 +1,138 @@
+# What is approved, signed with today's word, for every Mac to read. It adds nothing: with the key it holds it can only take
+# away. So it opens nobody's files, and believes of the reports no more than their schema.
+name: Publish
+on:
+  push: { branches: [main], paths: ["feed/**"] }
+  schedule: [{ cron: "47 5 * * *" }]
+  workflow_dispatch:
+    inputs:
+      id: { description: "To pause a plugin now: which one, as klang/gate", type: string }
+      revision: { description: "Its revision", type: string }
+      why: { description: "One sentence, for the people who have it", type: string }
+permissions: {}
+# One after the other, and none is ever left out: each may be the one that pauses something.
+concurrency: { group: publish, cancel-in-progress: false, queue: max }
+
+jobs:
+  sign:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: feed
+    permissions: { contents: write, actions: read }
+    outputs: { is: "${{ steps.publish.outputs.is }}" }
+    steps:
+      # All of its history: an approval says which commit it was made from.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main, persist-credentials: false, fetch-depth: 0 }
+      - uses: ./.github/actions/tool
+      - run: bash .github/scripts/last-reports.sh "$RUNNER_TEMP/reports"
+        env: { GH_TOKEN: "${{ github.token }}" }
+      - id: publish
+        run: bash .github/scripts/publish.sh "$RUNNER_TEMP/reports" "$RUNNER_TEMP/served"
+        env:
+          KLANG_FEED_ONLINE_KEY: ${{ secrets.KLANG_FEED_ONLINE_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ inputs.id }}
+          REVISION: ${{ inputs.revision }}
+          WHY: ${{ inputs.why }}
+
+  pages:
+    needs: sign
+    if: needs.sign.outputs.is == 'out'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: { name: github-pages }
+    permissions: { contents: read, pages: write, id-token: write }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: published, persist-credentials: false }
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with: { path: . }
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # The same files at another host, which every Mac asks when the first doesn't answer.
+  mirror:
+    needs: sign
+    if: needs.sign.outputs.is == 'out'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: mirror
+    permissions: { contents: read }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: published, persist-credentials: false, path: served }
+      - if: vars.MIRROR_BUCKET
+        # What names others goes last, so that nobody finds a name with nothing behind it. Nothing is deleted.
+        run: |
+          set -euo pipefail
+          copy() { aws s3 sync served "s3://$BUCKET" --endpoint-url "$ENDPOINT" --no-progress --exclude '.git/*' "$@"; }
+          copy --exclude 'metadata/*'
+          copy --exclude 'metadata/timestamp.json'
+          copy
+        env:
+          BUCKET: ${{ vars.MIRROR_BUCKET }}
+          ENDPOINT: ${{ vars.MIRROR_ENDPOINT }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.MIRROR_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.MIRROR_KEY }}
+          AWS_DEFAULT_REGION: auto
+
+  # As a Mac reads it that never saw it, from the addresses that Macs have.
+  read-back:
+    needs: [pages, mirror]
+    if: "!cancelled() && needs.pages.result != 'skipped'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: read }
+    strategy: { fail-fast: false, matrix: { at: [FEED_ADDRESS, MIRROR_ADDRESS] } }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main, persist-credentials: false, fetch-depth: 0 }
+      - uses: ./.github/actions/tool
+      - if: vars[matrix.at]
+        # What GitHub serves may be ten minutes old.
+        run: |
+          for _ in 1 2 3 4; do klang-feed status --at "$AT" --within 1 && exit 0; sleep 240; done
+          exit 1
+        env: { AT: "${{ vars[matrix.at] }}" }
+
+  # The pause that was published is written down where the next one who publishes finds it.
+  record:
+    needs: sign
+    if: inputs.id && needs.sign.outputs.is == 'out'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: gate
+    permissions: { contents: read }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main, persist-credentials: false }
+      - uses: ./.github/actions/tool
+      - id: app
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          app-id: ${{ vars.GATE_APP_ID }}
+          private-key: ${{ secrets.GATE_APP_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+      - run: bash .github/scripts/record.sh
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          APP: ${{ steps.app.outputs.app-slug }}
+          ID: ${{ inputs.id }}
+          REVISION: ${{ inputs.revision }}
+          WHY: ${{ inputs.why }}
+
+  tell:
+    needs: [sign, pages, mirror, read-back, record]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { contents: read, issues: write }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main, persist-credentials: false }
+      - run: |
+          echo "[This run]($RUN) did not publish all of it. Macs go on with what was published last, for up to eight days: [what to do](../blob/main/INCIDENTS.md#publishing-fails)." > "$RUNNER_TEMP/said.md"
+          bash .github/scripts/tell.sh "Publishing fails" "$RUNNER_TEMP/said.md"
+        env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
