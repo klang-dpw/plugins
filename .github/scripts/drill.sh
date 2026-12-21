@@ -21,31 +21,20 @@ git config user.email "oncall@example.org"
 git config maintenance.auto false
 # A feed of its own: what the real one signed, and what it is called by, stays out of it.
 rm -rf feed/root feed/approvals
-node -e '
+says() { node -e '
   const { readFileSync, writeFileSync } = require("node:fs");
   const at = "feed/feed.json";
-  const is = JSON.parse(readFileSync(at, "utf8"));
-  writeFileSync(at, `${JSON.stringify({ ...is, identity: null, approved: null }, null, 2)}\n`);
-'
+  writeFileSync(at, `${JSON.stringify({ ...JSON.parse(readFileSync(at, "utf8")), ...JSON.parse(process.argv[1]) }, null, 2)}\n`);
+' "$1"; }
+# The first approval of a feed that others send to takes what was found when each plugin was tried on a Mac, and the web. Here
+# nothing is tried and nobody asked, so for that one alone it is a feed that nobody else sends to.
+says '{ "identity": null, "approved": null, "open": false }'
 klang-feed init --name "A drill" --no-passphrase > /dev/null
-klang-feed pages > /dev/null
 git add --all
 git commit --quiet --signoff --message "A feed for the drill"
-# Warnings are for the real approval to weigh: here they are taken as they are.
-if ! klang-feed approve --unchecked --yes > "$here/work/approved" 2>&1; then
-  node -e '
-    const { readFileSync, writeFileSync } = require("node:fs");
-    const at = "feed/decisions.json";
-    const is = JSON.parse(readFileSync(at, "utf8"));
-    const found = readFileSync(process.argv[1], "utf8").matchAll(/([a-z0-9-]+\/[a-z0-9-]+)(?: \d+)?: ([a-z]+\.[a-z-]+) warns/g);
-    const warns = [...new Set([...found].map(([, id, check]) => `${id} ${check}`))].map((one) => one.split(" "));
-    const accepted = warns.map(([id, check]) => ({ id, check, why: "A drill.", by: "drill", until: "2099-01-01" }));
-    writeFileSync(at, `${JSON.stringify({ ...is, accepted: [...is.accepted, ...accepted] }, null, 2)}\n`);
-  ' "$here/work/approved"
-  git add --all
-  git commit --quiet --signoff --message "Warnings, taken as they are for the drill"
-  klang-feed approve --unchecked --yes > "$here/work/approved" 2>&1 || { cat "$here/work/approved"; exit 1; }
-fi
+klang-feed approve --unchecked --yes > "$here/work/approved" 2>&1 || { sed -n '/^Not approved/,$p' "$here/work/approved"; exit 1; }
+says '{ "open": true, "repository": "https://github.com/drill/plugins" }'
+klang-feed pages > /dev/null
 git add --all
 git commit --quiet --signoff --message "Approve"
 git init --quiet --bare --initial-branch main "$here/work/remote.git"
