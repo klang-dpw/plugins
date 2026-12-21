@@ -53,6 +53,8 @@ before(() => {
   for (const name of ['bin', 'home', 'reports']) mkdirSync(join(work, name));
   writeFileSync(join(work, 'bin/gh'), `#!/bin/bash\nprintf '%s\\n' "$*" >> "${work}/asked"\n`);
   chmodSync(join(work, 'bin/gh'), 0o755);
+  // Git tidies up behind a commit, and takes away what a clone made meanwhile is reading.
+  for (const each of [HERE, REMOTE]) git(each, 'config', 'maintenance.auto', 'false');
   git(HERE, 'config', 'user.name', 'Owner');
   git(HERE, 'config', 'user.email', 'owner@example.org');
   for (const each of readdirSync(join(HERE, 'publishers/klang'), { withFileTypes: true }))
