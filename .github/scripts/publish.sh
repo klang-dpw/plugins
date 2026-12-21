@@ -22,7 +22,8 @@ if [ -n "$there" ]; then
   # Begun anew it would forget every pause that nobody merged yet.
   if [ ! -f "$served/metadata/timestamp.json" ]; then echo "::error::The branch published holds no feed any more: INCIDENTS.md, “Publishing fails”."; exit 1; fi
 fi
-klang-feed publish --to "$served" --reports "$reports"
+klang-feed publish --to "$served" --reports "$reports" | tee "$RUNNER_TEMP/published"
+if grep -q '^! Another word than the last' "$RUNNER_TEMP/published"; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
 git -C "$served" add --all
 git -C "$served" -c user.name="publish" -c user.email="publish@users.noreply.github.com" commit --quiet --message "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 # Never by force: whoever published meanwhile has the later word.

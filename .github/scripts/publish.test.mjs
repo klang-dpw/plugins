@@ -134,9 +134,21 @@ test('whoever watches it hears what is wrong, and nothing where nothing is', () 
   assert.match(said, /nowhere:/);
 });
 
-test('a branch that lost its feed is begun by nobody', () => {
+test('a branch that lost its feed is begun by nobody, and one that was put back is told', () => {
   const at = join(work, 'emptied');
   execFileSync('git', ['clone', '-q', '--branch', 'published', REMOTE, at]);
+  const who = ['-c', 'user.name=x', '-c', 'user.email=x@example.org'];
+  // From before it was paused, by whoever may write there: that takes no key.
+  const first = git(at, 'rev-list', '--max-parents=0', 'HEAD');
+  git(at, 'checkout', '-q', first, '--', 'metadata/timestamp.json');
+  git(at, ...who, 'commit', '-qm', 'Back');
+  git(at, 'push', '-q', 'origin', 'published');
+  const back = publish();
+  assert.strictEqual(back.status, 0, back.said);
+  assert.match(back.said, /goes on from the last/);
+  assert.match(readFileSync(join(work, `out-${count}`), 'utf8'), /changed=true/);
+  assert.match(published(), /paused: /);
+  git(at, 'pull', '-q');
   const was = git(REMOTE, 'rev-parse', 'published');
   git(at, 'rm', '-rq', 'metadata');
   git(at, '-c', 'user.name=x', '-c', 'user.email=x@example.org', 'commit', '-qm', 'Gone');

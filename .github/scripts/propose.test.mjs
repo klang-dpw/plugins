@@ -28,6 +28,8 @@ const go = (which, change = () => {}) => {
   count += 1;
   const here = join(work, `here-${count}`);
   execFileSync('git', ['clone', '-q', top, here]);
+  // Git tidies up behind a commit, and takes away what a clone made meanwhile is reading.
+  execFileSync('git', ['-C', here, 'config', 'maintenance.auto', 'false']);
   const revisions = git(here, 'ls-files', `publishers/${ID}`).split('\n');
   const revision = Math.max(...revisions.map((path) => Number(/\/(\d+)\/manifest/.exec(path)?.[1] ?? 0)));
   const manifest = JSON.parse(readFileSync(join(here, `publishers/${ID}/${revision}/manifest.json`), 'utf8'));
