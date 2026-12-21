@@ -49,7 +49,7 @@ There are no meters and no graphs to steer by, which is the point. Pick one, rea
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg` from [github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg](<https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg>), 52 MB<br>SHA-256 `8e9d799210db3f913644990da3042261135c7675d995a3a90c777b012134a13c`
+   - Apple silicon and Intel: `airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg` from [github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-20-5​f121f3.dmg](<https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg>), 52 MB<br>SHA-256 `8e9d799210db3f913644990da3042261135c7675d995a3a90c777b012134a13c`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Airwindows Consolidated.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Airwindows Consolidated.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

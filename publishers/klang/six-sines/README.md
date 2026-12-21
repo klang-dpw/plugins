@@ -49,7 +49,7 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `six-sines-macOS-2026-07-20-18ecb36.dmg` from [github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg](<https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg>), 63 MB<br>SHA-256 `2da3de486551da88e06162a90ef917019c46a25c01d1ec0cdf5e0416b7394d6c`
+   - Apple silicon and Intel: `six-sines-macOS-2026-07-20-18ecb36.dmg` from [github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-1​8ecb36.dmg](<https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg>), 63 MB<br>SHA-256 `2da3de486551da88e06162a90ef917019c46a25c01d1ec0cdf5e0416b7394d6c`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Six Sines.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Six Sines.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
