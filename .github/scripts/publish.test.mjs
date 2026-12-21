@@ -73,6 +73,9 @@ test('nothing is published before somebody approved it', () => {
 test('what is approved goes out, again every day, and a pause at once', () => {
   feed('init', '--name', 'Rehearsal', '--no-passphrase');
   commit('A feed');
+  // What isn't merged becomes another commit when it is, and nobody could publish such an approval.
+  assert.throws(() => feed('approve', '--unchecked', '--yes'), /isn’t merged yet/);
+  git(HERE, 'update-ref', 'refs/remotes/origin/main', 'HEAD');
   feed('approve', '--unchecked', '--yes');
   commit('Approval 1');
   const [identity] = readdirSync(join(HOME, '.klang-feed')).filter((name) => /^[0-9a-f]+$/.test(name));
@@ -97,6 +100,11 @@ test('what is approved goes out, again every day, and a pause at once', () => {
   const wrong = publish({ ID: 'klang/none', REVISION: '1', WHY: 'x' });
   assert.notStrictEqual(wrong.status, 0);
   assert.match(wrong.said, /has no klang\/none/);
+  for (const half of [{ REVISION: '1', WHY: 'x' }, { ID }, { ID, REVISION: '1' }]) {
+    const { status, said } = publish(half);
+    assert.strictEqual(status, 1);
+    assert.match(said, /Nothing is paused: it takes/);
+  }
   assert.notStrictEqual(publish({ KLANG_FEED_ONLINE_KEY: '' }).status, 0);
   assert.strictEqual(git(REMOTE, 'rev-list', '--count', 'published'), '4');
 });
@@ -122,4 +130,35 @@ test('whoever watches it hears what is wrong, and nothing where nothing is', () 
   const { status, said } = run('watch.sh', {}, [clone, served, join(work, 'nowhere')]);
   assert.strictEqual(status, 1);
   assert.match(said, /nowhere:/);
+});
+
+test('a branch that lost its feed is begun by nobody', () => {
+  const at = join(work, 'emptied');
+  execFileSync('git', ['clone', '-q', '--branch', 'published', REMOTE, at]);
+  const was = git(REMOTE, 'rev-parse', 'published');
+  git(at, 'rm', '-rq', 'metadata');
+  git(at, '-c', 'user.name=x', '-c', 'user.email=x@example.org', 'commit', '-qm', 'Gone');
+  git(at, 'push', '-q', 'origin', 'published');
+  const { status, said } = publish();
+  assert.strictEqual(status, 1);
+  assert.match(said, /holds no feed any more/);
+  git(REMOTE, 'update-ref', 'refs/heads/published', was);
+  assert.strictEqual(publish().status, 0);
+});
+
+test('what was published is read back, and what ends soon is told once and is no failure', () => {
+  const at = join(work, 'read-back');
+  execFileSync('git', ['clone', '-q', '--branch', 'published', REMOTE, at]);
+  assert.strictEqual(run('read-back.sh', { WAIT: '0' }, [at]).status, 0);
+  assert.strictEqual(run('read-back.sh', { WAIT: '0' }, [join(work, 'nowhere')]).status, 1);
+
+  // A tool that says what one says in the last weeks of an approval.
+  const bin = join(work, 'late');
+  mkdirSync(bin);
+  writeFileSync(join(bin, 'klang-feed'), '#!/bin/bash\necho "soon: Its targets ends on 2027-06-19T00:00:00Z."\n');
+  chmodSync(join(bin, 'klang-feed'), 0o755);
+  const { status } = run('read-back.sh', { PATH: [bin, env.PATH].join(delimiter) }, [at]);
+  assert.strictEqual(status, 0);
+  assert.match(readFileSync(join(work, 'asked'), 'utf8'), /issue create .*Something ends soon/);
+  assert.match(readFileSync(join(work, 'soon.md'), 'utf8'), /Its targets ends on/);
 });

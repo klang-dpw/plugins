@@ -24,3 +24,18 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: { name: reports, path: "${{ runner.temp }}/reports", if-no-files-found: error, retention-days: 30 }
+
+  # Without it nothing that broke is paused, and nothing that was mended is offered again.
+  tell:
+    needs: validate
+    if: always() && (needs.validate.result == 'failure' || needs.validate.result == 'cancelled')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { contents: read, issues: write }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main, persist-credentials: false }
+      - run: |
+          echo "[This run]($RUN) ended red: it found what stops a plugin that is offered, or it couldn't finish. Each day's run says how it is now. Close this once one is green." > "$RUNNER_TEMP/said.md"
+          bash .github/scripts/tell.sh "Validating ends red" "$RUNNER_TEMP/said.md" once
+        env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }

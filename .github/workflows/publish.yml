@@ -20,13 +20,16 @@ jobs:
     timeout-minutes: 30
     environment: feed
     permissions: { contents: write, actions: read }
-    outputs: { is: "${{ steps.publish.outputs.is }}" }
+    outputs: { is: "${{ steps.publish.outputs.is }}", commit: "${{ steps.from.outputs.commit }}" }
     steps:
       # All of its history: an approval says which commit it was made from.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { ref: main, persist-credentials: false, fetch-depth: 0 }
       - uses: ./.github/actions/tool
-      - run: bash .github/scripts/last-reports.sh "$RUNNER_TEMP/reports"
+      - id: from
+        run: echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      # Without them what validation paused stays paused, and a pause by hand waits for nothing.
+      - run: bash .github/scripts/last-reports.sh "$RUNNER_TEMP/reports" || echo "::warning::The last reports can't be had, so nothing that validation paused is offered again."
         env: { GH_TOKEN: "${{ github.token }}" }
       - id: publish
         run: bash .github/scripts/publish.sh "$RUNNER_TEMP/reports" "$RUNNER_TEMP/served"
@@ -62,6 +65,9 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { ref: published, persist-credentials: false, path: served }
+      # Nobody would hear that a mirror stands still which nobody reads back.
+      - if: vars.MIRROR_BUCKET && !vars.MIRROR_ADDRESS
+        run: echo "::error::The variable MIRROR_ADDRESS doesn't say where Macs read the mirror."; exit 1
       - if: vars.MIRROR_BUCKET
         # What names others goes last, so that nobody finds a name with nothing behind it. Nothing is deleted.
         run: |
@@ -79,22 +85,22 @@ jobs:
 
   # As a Mac reads it that never saw it, from the addresses that Macs have.
   read-back:
-    needs: [pages, mirror]
+    needs: [sign, pages, mirror]
     if: "!cancelled() && needs.pages.result != 'skipped'"
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    permissions: { contents: read }
+    permissions: { contents: read, issues: write }
     strategy: { fail-fast: false, matrix: { at: [FEED_ADDRESS, MIRROR_ADDRESS] } }
     steps:
+      # What it was published from: what was merged since has a run of its own.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: { ref: main, persist-credentials: false, fetch-depth: 0 }
+        with: { ref: "${{ needs.sign.outputs.commit }}", persist-credentials: false, fetch-depth: 0 }
       - uses: ./.github/actions/tool
+      - if: matrix.at == 'FEED_ADDRESS' && !vars.FEED_ADDRESS
+        run: echo "::error::The variable FEED_ADDRESS doesn't say where Macs read the feed."; exit 1
       - if: vars[matrix.at]
-        # What GitHub serves may be ten minutes old.
-        run: |
-          for _ in 1 2 3 4; do klang-feed status --at "$AT" --within 1 && exit 0; sleep 240; done
-          exit 1
-        env: { AT: "${{ vars[matrix.at] }}" }
+        run: bash .github/scripts/read-back.sh "$AT"
+        env: { AT: "${{ vars[matrix.at] }}", GH_TOKEN: "${{ github.token }}" }
 
   # The pause that was published is written down where the next one who publishes finds it.
   record:
@@ -125,7 +131,8 @@ jobs:
 
   tell:
     needs: [sign, pages, mirror, read-back, record]
-    if: failure()
+    # One that ran out of time counts as cancelled, and not as failed.
+    if: always() && (contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions: { contents: read, issues: write }

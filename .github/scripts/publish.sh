@@ -8,7 +8,10 @@ remote="https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY"
 
 if [ -z "$(git ls-files feed/approvals)" ]; then echo "Nobody has approved this feed yet, so there is nothing to publish."; exit 0; fi
 # Said by whoever is on call, before it is in the repository: publishing goes on with it, and says so, until it is.
-if [ -n "${ID:-}" ]; then klang-feed pause "$ID" "$REVISION" --why "$WHY"; fi
+if [ -n "${ID:-}${REVISION:-}${WHY:-}" ]; then
+  if [ -z "${ID:-}" ] || [ -z "${REVISION:-}" ] || [ -z "${WHY:-}" ]; then echo "::error::Nothing is paused: it takes the plugin, its revision and why."; exit 1; fi
+  klang-feed pause "$ID" "$REVISION" --why "$WHY"
+fi
 
 git init --quiet --initial-branch published "$served"
 # Where that can't be asked it ends here: only a branch that isn't there yet is begun.
@@ -16,6 +19,8 @@ there=$(git ls-remote "$remote" refs/heads/published)
 if [ -n "$there" ]; then
   git -C "$served" fetch --quiet --depth 1 "$remote" published
   git -C "$served" reset --quiet --hard FETCH_HEAD
+  # Begun anew it would forget every pause that nobody merged yet.
+  if [ ! -f "$served/metadata/timestamp.json" ]; then echo "::error::The branch published holds no feed any more: INCIDENTS.md, “Publishing fails”."; exit 1; fi
 fi
 klang-feed publish --to "$served" --reports "$reports"
 git -C "$served" add --all

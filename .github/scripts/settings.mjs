@@ -1,4 +1,5 @@
-// Holds what GitHub says of this repository against settings/, and prints what differs. Ends with 1 where something does.
+// Holds what GitHub says of this repository against settings/, and prints what differs. Ends with 1 where something does, and
+// with 2 where GitHub couldn't be asked.
 // What only an owner of the organization is shown (its bypasses, two-factor, who may push) it can't see, and says so.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -49,13 +50,17 @@ export async function compare(get) {
 
 if (import.meta.main) {
   const { GITHUB_API_URL: api = 'https://api.github.com', GITHUB_REPOSITORY: repository, GH_TOKEN: token } = process.env;
-  const found = await compare(async (path) => {
+  const asked = compare(async (path) => {
     const answer = await fetch(`${api}/repos/${repository}${path}`, {
       headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json' },
       signal: AbortSignal.timeout(30_000),
     });
     if (!answer.ok) throw new Error(`${path}: ${answer.status}`);
     return answer.json();
+  });
+  const found = await asked.catch((error) => {
+    console.log(`GitHub couldn’t be asked, so nobody knows whether they still are: ${error.message}`);
+    process.exit(2);
   });
   for (const one of found) console.log(`- ${one}`);
   if (found.length) console.log('\nThe rest of settings/repository.json is shown to an owner alone, so it wasn’t compared: who may go around the rules and who may push, two-factor sign-in, whose runs wait for a yes, what a run’s token may do, which actions may run, and how things are merged. Look at those too.');

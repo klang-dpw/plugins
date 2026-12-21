@@ -1,0 +1,20 @@
+#!/bin/bash
+# What was just published, as a Mac reads it that never saw it, at one of the addresses that Macs have. What a person has to
+# do within some weeks is told once, in an issue of its own: today's publishing did nothing wrong.
+set -euo pipefail
+at=$1
+said="$RUNNER_TEMP/said"
+# What GitHub serves may be ten minutes old.
+for try in 1 2 3 4; do
+  if klang-feed status --at "$at" --within 1 > "$said"; then
+    cat "$said"
+    if grep '^soon: ' "$said" > "$RUNNER_TEMP/soon"; then
+      { cat "$RUNNER_TEMP/soon"; printf '\nWhat to do: [the keys](../blob/main/KEYS.md#what-ends). Close this once it is done.\n'; } > "$RUNNER_TEMP/soon.md"
+      bash "$(dirname "$0")/tell.sh" "Something ends soon" "$RUNNER_TEMP/soon.md" once
+    fi
+    exit 0
+  fi
+  cat "$said"
+  [ "$try" = 4 ] || sleep "${WAIT:-240}"
+done
+exit 1

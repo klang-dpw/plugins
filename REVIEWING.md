@@ -89,10 +89,11 @@ gh run download <run> --pattern 'report-*' --dir tried      # of each plugin's l
 klang-feed tried $(find tried -name '*.json')
 klang-feed fit acme/gate                                    # opens its files, and says whether it may install by itself
 klang-feed approve
+git switch -c approval && git add feed publishers && git commit -s -m "Approve"
 ```
 
 It runs every check again and opens every new file itself. The one thing it takes from a workflow is whether the plugin works,
 as nothing of it runs on this Mac: `tried` brings that. What came with no pull request, as the first plugins did, is tried with the
 workflow *Try what is here*, whose reports are `tried-*`. It shows every value that would be signed for the first time,
-with `!` before what changes which code runs, or whose. Read all of it. The approval is committed as a pull request of its
-own, and published once that is merged.
+with `!` before what changes which code runs, or whose. Read all of it. The approval is a pull request of its own, signed off
+like any other, and published once that is merged. It names the commit it was made from, so everything in it is merged before it is made.

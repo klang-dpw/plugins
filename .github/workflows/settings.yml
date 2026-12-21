@@ -3,7 +3,7 @@ name: Settings
 on:
   schedule: [{ cron: "41 6 * * 1" }]
   workflow_dispatch:
-permissions: { contents: read, issues: write }
+permissions: { contents: read, actions: read, issues: write }
 
 jobs:
   compare:
@@ -15,7 +15,13 @@ jobs:
         with: { persist-credentials: false }
       - run: |
           set -euo pipefail
-          node .github/scripts/settings.mjs > "$RUNNER_TEMP/differs.md" && exit 0
-          bash .github/scripts/tell.sh "The settings are not what settings/ says" "$RUNNER_TEMP/differs.md"
+          code=0
+          node .github/scripts/settings.mjs > "$RUNNER_TEMP/differs.md" || code=$?
+          case "$code" in
+            0) exit 0 ;;
+            1) title="The settings are not what settings/ says" ;;
+            *) title="The settings can't be compared with settings/" ;;
+          esac
+          bash .github/scripts/tell.sh "$title" "$RUNNER_TEMP/differs.md"
           exit 1
         env: { GH_TOKEN: "${{ github.token }}" }
