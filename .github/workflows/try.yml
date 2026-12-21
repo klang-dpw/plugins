@@ -1,0 +1,31 @@
+# Runs what is in the repository already on both kinds of Mac, for the owner's approval: the first plugins came with no pull
+# request that it could have been done for, and a new macOS asks for it again. As it runs strangers' plug-ins, it has no
+# secret, and its reports are only read by who asks for them: “klang-feed tried”.
+name: Try what is here
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "Which plugins, as klang/gate, with a space between; none: all of them", type: string }
+permissions: { contents: read, actions: read }
+
+jobs:
+  try:
+    if: github.ref == 'refs/heads/main'
+    name: ${{ matrix.as }}
+    strategy:
+      fail-fast: false
+      matrix: { include: [{ os: macos-15, as: ARM64 }, { os: macos-15-intel, as: X64 }] }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: ./.github/actions/tool
+      # It asks GitHub nothing that needs a token, and so none is beside what runs.
+      - run: |
+          set -euo pipefail
+          read -ra ids <<< "$IDS"
+          klang-feed validate --try --reports "$RUNNER_TEMP/reports" -- ${ids[@]+"${ids[@]}"} || [ -d "$RUNNER_TEMP/reports" ]
+        env: { IDS: "${{ inputs.ids }}" }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: "tried-${{ matrix.as }}", path: "${{ runner.temp }}/reports", if-no-files-found: error, retention-days: 90 }
