@@ -87,9 +87,10 @@ const zip = (what) => {
 /** A later run than all before it, with what it left. */
 const ran = (run, artifacts) => {
   const id = state.runs.length + 1;
-  const created_at = `2027-01-01T00:${String(id).padStart(4, '0')}Z`;
+  const created_at = new Date(Date.now() - 1e6 + id * 1000).toISOString();
   const its = Object.entries(artifacts).map(([name, what]) => ({ name, zip: zip(what) }));
-  state.runs.push({ ...run, id, created_at, artifacts: its });
+  const no = Object.values(artifacts).some((what) => what.stops?.length);
+  state.runs.push({ status: 'completed', conclusion: no ? 'failure' : 'success', ...run, id, created_at, artifacts: its });
   return id;
 };
 const go = async (run = state.runs.length, closed) => {
@@ -147,7 +148,7 @@ test('a check is one proposal’s, however many propose the same commit', async 
   ran(GATE, { 'verdict-8': verdict({ stops: ['mallory is none of them'] }) });
   assert.strictEqual(await go(), '#7 is stopped; #8 is #7 again');
   assert.strictEqual(written.filter(([, path]) => path === '/check-runs').length, 1);
-  assert.match(comment(), /proposed in #7 too/);
+  assert.match(comment(), /mallory is none of them[\s\S]*proposed in #7 too/);
 });
 
 test('nobody stops what is another’s by proposing it, nor keeps what another’s left', async () => {
@@ -163,6 +164,37 @@ test('nobody stops what is another’s by proposing it, nor keeps what another�
   assert.strictEqual(written[0][2].conclusion, 'failure');
   state.pulls = [];
   assert.match(await go(0, HEAD), /nothing that is proposed now/);
+});
+
+test('each hears what is theirs to mend, where one commit is proposed twice', async () => {
+  state.pulls = [{ number: 7, head: { sha: HEAD } }, { number: 8, head: { sha: HEAD } }];
+  ran(GATE, { 'verdict-7': verdict({ stops: ['mallory is none of them'] }) });
+  ran(GATE, { 'verdict-8': verdict({ stops: ['it isn’t signed off'] }) });
+  assert.strictEqual(await go(), '#7 is stopped; #8 is #7 again');
+  const [, , its] = written.find(([, path]) => path === '/issues/8/comments');
+  assert.match(its.body, /isn’t signed off/);
+  assert.doesNotMatch(its.body, /mallory/);
+});
+
+test('a Mac’s no is of what was proposed, by whatever number and commit it is proposed then', async () => {
+  const AGAIN = 'd'.repeat(40);
+  ran(GATE, { 'verdict-7': verdict() });
+  // Closed while the Mac was at it, and the same commit sent again.
+  state.pulls = [{ number: 8, head: { sha: HEAD } }];
+  ran(GATE, { 'verdict-8': verdict() });
+  assert.strictEqual(await go(), '#8 passes');
+  const crashed = verdict({ stops: ['works.loads stops: it crashed'] });
+  const no = ran(MAC, { 'verdict-7-X64': crashed });
+  assert.strictEqual(await go(), '#8 is stopped');
+  // Or another commit that says the same.
+  state.pulls = [{ number: 8, head: { sha: AGAIN } }];
+  const gate = ran({ ...GATE, display_title: `Gate: ${AGAIN}` }, { 'verdict-8': verdict({ head: AGAIN }) });
+  assert.strictEqual(await go(no), '#8 is stopped');
+  assert.strictEqual(await go(gate), '#8 is stopped');
+  assert.match(comment(), /it crashed/);
+  // What only looks alike is another.
+  ran({ ...GATE, display_title: `Gate: ${AGAIN}` }, { 'verdict-8': verdict({ head: AGAIN, proposes: '3'.repeat(64) }) });
+  assert.strictEqual(await go(), '#8 passes');
 });
 
 test('a Mac’s no lasts: over a try of something else, and over the days its words are kept', async () => {
@@ -213,7 +245,7 @@ test('what a stranger’s run calls a verdict is none, however many there are', 
     ran(run, { 'verdict-7': verdict() });
     assert.strictEqual(await go(), 'it is no run of ours');
   }
-  for (let each = 0; each < 150; each += 1) state.runs.push({ ...GATE, head_repository: { id: 2 }, id: 1000 + each, created_at: '2028', artifacts: [] });
+  for (let each = 0; each < 150; each += 1) state.runs.push({ ...GATE, head_repository: { id: 2 }, id: 1000 + each, created_at: '2099', artifacts: [] });
   assert.strictEqual(await go(1), '#7 is stopped');
   // One that is about another proposal, whatever it calls what it left.
   state.runs = [];

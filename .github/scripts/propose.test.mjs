@@ -34,7 +34,10 @@ const go = (which, change = () => {}) => {
   const [file] = manifest.install[0].files;
   Object.assign(manifest.release, { version: '9.9.9', tag: 'v9.9.9' });
   Object.assign(file, { url: file.url.replace(/v[\d.]+\//, 'v9.9.9/'), sha256: 'e'.repeat(64) });
-  Object.assign(manifest, { revision: revision + 1 });
+  // One waits at a time: what nobody approved yet is replaced.
+  const approvals = git(here, 'ls-files', 'feed/approvals').split('\n').filter((path) => path.endsWith('/policy.json'));
+  const approved = Math.max(0, ...approvals.map((path) => JSON.parse(readFileSync(join(here, path), 'utf8')).packages[ID]?.offered ?? 0));
+  Object.assign(manifest, { revision: approved + 1 });
   change(manifest);
   const said = { format: 'klang-newer/1', id: ID, after: revision, manifest, notes: [] };
   rmSync(join(work, 'asked'), { force: true });
