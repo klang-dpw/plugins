@@ -192,9 +192,27 @@ test('a Mac’s no is of what was proposed, by whatever number and commit it is 
   assert.strictEqual(await go(no), '#8 is stopped');
   assert.strictEqual(await go(gate), '#8 is stopped');
   assert.match(comment(), /it crashed/);
+  // While the first is open still, and has become something else.
+  const ELSE = 'e'.repeat(40);
+  state.pulls = [{ number: 7, head: { sha: ELSE } }, { number: 8, head: { sha: AGAIN } }];
+  ran({ ...GATE, display_title: `Gate: ${ELSE}` }, { 'verdict-7': verdict({ head: ELSE, proposes: '4'.repeat(64) }) });
+  assert.strictEqual(await go(no), '#7 passes; #8 is stopped');
+  state.pulls = [{ number: 8, head: { sha: AGAIN } }];
   // What only looks alike is another.
   ran({ ...GATE, display_title: `Gate: ${AGAIN}` }, { 'verdict-8': verdict({ head: AGAIN, proposes: '3'.repeat(64) }) });
   assert.strictEqual(await go(), '#8 passes');
+});
+
+test('a Mac that couldn’t look undoes no word before it', async () => {
+  ran(GATE, { 'verdict-7': verdict() });
+  ran(MAC, { 'verdict-7-contents': verdict({ levels: [1, 4] }), 'verdict-7-X64': verdict({ stops: ['works.loads stops: it crashed'] }) });
+  // Its file is gone for an hour.
+  const none = verdict({ levels: [1, 2], unasked: ['level 4 could not be run: its file can’t be had'] });
+  ran(MAC, { 'verdict-7-contents': none, 'verdict-7-ARM64': none, 'verdict-7-X64': none });
+  assert.strictEqual(await go(), '#7 is stopped');
+  assert.match(comment(), /it crashed[\s\S]*its file can’t be had/);
+  ran(MAC, { 'verdict-7-X64': verdict({ levels: [1, 4, 5], tried: ['x86_64'] }) });
+  assert.strictEqual(await go(), '#7 passes');
 });
 
 test('a Mac’s no lasts: over a try of something else, and over the days its words are kept', async () => {

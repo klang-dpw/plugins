@@ -67,14 +67,12 @@ export async function post({ read, write, app, run: id, closed, tool = 'klang-fe
   const headsOf = async () => {
     if (closed || isOurs(run, FROM.gate)) return [closed ?? gatedAt(run)].filter(isOpen);
     const { number, commit } = tryOf(run);
-    const its = [commit, pulls.find((one) => one.number === number)?.head.sha].filter(isOpen);
-    if (its.length) return [...new Set(its)];
-    // Closed while it was tried, and proposed anew by another number and commit: the Mac's word is of that, too.
-    const same = [];
-    const { proposes } = (await past.proposalAt(commit)) ?? {};
+    const its = new Set([commit, pulls.find((one) => one.number === number)?.head.sha].filter(isOpen));
+    // Sent again while it was tried, by another number and commit: a no is of that, too.
+    const { proposes } = (run.conclusion !== 'success' && (await past.proposalAt(commit))) || {};
     for (const sha of proposes ? new Set(pulls.map((one) => one.head.sha)) : [])
-      if ((await past.proposalAt(sha))?.proposes === proposes) same.push(sha);
-    return same;
+      if ((await past.proposalAt(sha))?.proposes === proposes) its.add(sha);
+    return [...its];
   };
   const said = [];
   for (const head of await headsOf()) {
@@ -176,13 +174,18 @@ async function say({ read, write, app, tool, past, its, head }) {
 
 /** The jobs of a run on Macs: each has a verdict of its own. */
 const KINDS = ['contents', 'ARM64', 'X64'];
+const ARCHITECTURE = { ARM64: 'arm64', X64: 'x86_64' };
+/** Whether it looked, and doesn't only say that it couldn't: a file that is gone for an hour undoes no word before it. */
+const isWord = (kind, { stops = [], levels = [], tried = [], runsOn = [] }) =>
+  stops.length > 0 ||
+  (kind === 'contents' ? levels.includes(4) : tried.includes(ARCHITECTURE[kind]) || !runsOn.includes(ARCHITECTURE[kind]));
 /**
  * The newest word of each kind of Mac on what is proposed: on this commit, whoever proposed it, or on one that proposed the
  * very same. A job that ended badly and left no word speaks too: a plug-in may have seen to that, or the time that passed.
  */
 async function onMacs({ read, past, its, head, gate }) {
   const others = [];
-  const settled = new Set();
+  const [settled, heard] = [new Set(), new Set()];
   let unread = false;
   const isOfIt = (said) => said?.proposes === gate.proposes && said.id === gate.id;
   for (const run of await past.runsOf('mac')) {
@@ -199,9 +202,13 @@ async function onMacs({ read, past, its, head, gate }) {
     const failed = words.length === KINDS.length ? new Set() : await failedIn(read, run);
     for (const [kind, said] of left) {
       if (settled.has(kind) || (said === undefined && !failed.has(kind))) continue;
-      settled.add(kind);
-      if (said !== undefined && isOfIt(said)) others.push(said);
-      else unread = true;
+      const isRead = said !== undefined && isOfIt(said);
+      if (!isRead) unread = true;
+      const isLast = !isRead || isWord(kind, said);
+      if (isLast) settled.add(kind);
+      // One that couldn't look says why, once.
+      if (isRead && (isLast || !heard.has(kind))) others.push(said);
+      heard.add(kind);
     }
   }
   return { others, unread };

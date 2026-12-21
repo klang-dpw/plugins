@@ -6,6 +6,10 @@ on:
   # A check is a commit's: once one that proposed it is closed, it is judged as the next that does. Nothing of either is read.
   pull_request_target: { types: [closed] }
 permissions: {}
+# However often one is closed and opened again, the last time is looked at. A run of ours is never cancelled.
+concurrency:
+  group: ${{ github.event_name == 'pull_request_target' && format('closed-{0}', github.event.pull_request.head.sha) || format('run-{0}', github.run_id) }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request_target' }}
 
 jobs:
   # Anybody may close and open again as often as they like: that takes no place in the queue below, but where it matters.
