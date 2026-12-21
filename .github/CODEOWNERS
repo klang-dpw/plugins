@@ -1,10 +1,10 @@
 # The last line that fits counts. Packages: any reviewer. What decides who may do what, or what is offered: the owner.
-*                               @ORG/reviewers
-/.github/                       @ORG/owner
-/settings/                      @ORG/owner
-/tools.json                     @ORG/owner
-/feed/                          @ORG/owner
-/publishers/*/publisher.json    @ORG/owner
-/*.md                           @ORG/owner
-/.*                             @ORG/owner
-/publishers/README.md           @ORG/owner
+*                               @klang-dpw/reviewers
+/.github/                       @klang-dpw/owner
+/settings/                      @klang-dpw/owner
+/tools.json                     @klang-dpw/owner
+/feed/                          @klang-dpw/owner
+/publishers/*/publisher.json    @klang-dpw/owner
+/*.md                           @klang-dpw/owner
+/.*                             @klang-dpw/owner
+/publishers/README.md           @klang-dpw/owner

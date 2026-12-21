@@ -69,3 +69,5 @@ Every plugin shows how the decay spreads over frequency and opens with a list of
 | `DragonflyRoomReverb.vst3` | Dragonfly Room Reverb | `2046504473616c633272666400000000` | no version | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `DragonflyPlateReverb.vst3` | Dragonfly Plate Reverb | `2046504473616c633370666400000000` | no version | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `DragonflyEarlyReflections.vst3` | Dragonfly Early Reflections | `2046504473616c637265666400000000` | no version | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

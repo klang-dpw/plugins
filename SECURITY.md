@@ -19,7 +19,7 @@ Say which plugin and version, what you saw, and how to see it again if you know.
 - Trying to break our checks with a pull request is welcome if what you send does no harm to who runs it, and you tell us.
 
 **A flaw in `klang-feed` or `klang-verify`**: the same, in
-[that repository](https://github.com/ORG/klang-feed/security).
+[that repository](https://github.com/klang-dpw/klang-feed/security).
 
 **A plugin that crashes or sounds wrong** isn't a secret: open an issue.
 

@@ -53,3 +53,5 @@ This feed describes the plugin and has no way to install it. Its maker does: [am
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `amsynth.component` | amsynth | `61756d75:416d7379:4e696364` | 2.0.1 | Not said |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

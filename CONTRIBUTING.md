@@ -55,7 +55,7 @@ projects know it by). It then runs as you, and may write files as any plug-in do
 
 The draft is `drafts/klang/gate/manifest.json`. Everything that says `TO WRITE` waits for you, and what is `null` or empty
 is yours to look at. What it measured is right as it is: don't change it.
-[The format](https://github.com/ORG/klang-feed/blob/main/spec/package/klang-package-1.md#3--fields) has every field.
+[The format](https://github.com/klang-dpw/klang-feed/blob/main/spec/package/klang-package-1.md#3--fields) has every field.
 
 | Field | What to write |
 | --- | --- |
@@ -82,7 +82,7 @@ is yours to look at. What it measured is right as it is: don't change it.
 "inspired by" a famous one is described by what it does. No machine looks for either; a person does.
 
 A plugin with presets or other files beside it also needs `contents.data`, and `data` in its way to install: see
-[the format](https://github.com/ORG/klang-feed/blob/main/spec/package/klang-package-1.md), and
+[the format](https://github.com/klang-dpw/klang-feed/blob/main/spec/package/klang-package-1.md), and
 [a package that has them](publishers/klang/surge-xt/1/manifest.json).
 
 ## 4 · Add it and check it

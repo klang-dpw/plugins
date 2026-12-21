@@ -67,3 +67,5 @@ It comes with a huge library of patches and wavetables and supports microtuning 
 | `Surge XT.vst3` | Surge XT | `abcdef019182faeb566d624153675854` | 1.3.4 | Signed and notarized, team `547U7G7MZC` |
 | `Surge XT Effects.component` | Surge XT Effects | `61756678:53465854:566d6241` | 1.3.4 | Signed and notarized, team `547U7G7MZC` |
 | `Surge XT Effects.vst3` | Surge XT Effects | `abcdef019182faeb566d624153465854` | 1.3.4 | Signed and notarized, team `547U7G7MZC` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

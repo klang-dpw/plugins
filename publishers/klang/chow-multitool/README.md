@@ -54,3 +54,5 @@ It opens on its title page with no tool selected, so it does nothing until you a
 | --- | --- | --- | --- | --- |
 | `ChowMultiTool.component` | ChowMultiTool | `61756d66:4d6c7434:43686f77` | 1.1.0 | Signed and notarized, team `46MK76T24B` |
 | `ChowMultiTool.vst3` | ChowMultiTool | `abcdef019182faeb43686f774d6c7434` | 1.1.0 | Signed and notarized, team `46MK76T24B` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

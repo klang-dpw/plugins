@@ -57,3 +57,5 @@ Modifications go beyond the original with extra oscillator models, alternative f
 | --- | --- | --- | --- | --- |
 | `JC303.component` | JC303 | `61756d75:4a333033:4d6c6162` | 0.14.1 | By no developer (ad-hoc) |
 | `JC303.vst3` | JC303 | `abcdef019182faeb4d6c61624a333033` | 0.14.1 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

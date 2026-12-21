@@ -54,3 +54,5 @@ It is an easy recommendation for someone learning reverb, and quick enough for s
 | --- | --- | --- | --- | --- |
 | `RoomReverb.component` | Room Reverb | `61756678:45727270:45647370` | 1.4.1 | Signed and notarized, team `B658GJ5Q2F` |
 | `RoomReverb.vst3` | Room Reverb | `abcdef019182faeb4564737045727270` | 1.4.1 | Signed and notarized, team `B658GJ5Q2F` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

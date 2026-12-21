@@ -61,3 +61,5 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 | --- | --- | --- | --- | --- |
 | `Odin2.component` | Odin2 | `61756d75:4f44494e:57415741` | 2.4.2 | By no developer (ad-hoc), its code alone |
 | `Odin2.vst3` | Odin2 | `abcdef019182faeb574157414f44494e` | 2.4.2 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

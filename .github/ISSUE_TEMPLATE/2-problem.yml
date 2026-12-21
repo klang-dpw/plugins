@@ -5,7 +5,7 @@ labels: [problem]
 body:
   - type: markdown
     attributes:
-      value: "**Does it do harm?** Then don't write it here, but [in private](https://github.com/ORG/plugins/security/advisories/new)."
+      value: "**Does it do harm?** Then don't write it here, but [in private](https://github.com/klang-dpw/plugins/security/advisories/new)."
   - type: input
     id: plugin
     attributes:

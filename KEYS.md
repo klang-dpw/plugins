@@ -1,7 +1,7 @@
 # The keys
 
 Whoever reads this feed trusts three keys, and nothing else: not GitHub, not the web server, not Klang's word. How they work is
-in [klang-feed's documents](https://github.com/ORG/klang-feed/blob/main/docs/keys.md); this is who holds ours.
+in [klang-feed's documents](https://github.com/klang-dpw/klang-feed/blob/main/docs/keys.md); this is who holds ours.
 
 **None is made yet.** The feed begins with the ceremony below.
 
@@ -29,7 +29,7 @@ written down as it happens, in `feed/ceremonies/<date>.md`: when, who, the tools
 3. Make the two root keys and the approval key on their hardware (P-256), so that no copy of them ever exists. Give the
    approval key a touch policy that remembers for some seconds: the first approval makes some hundred signatures. Write
    the small file for each that names its public half and the program that signs with it
-   ([how](https://github.com/ORG/klang-feed/blob/main/docs/keys.md#a-key-on-hardware)).
+   ([how](https://github.com/klang-dpw/klang-feed/blob/main/docs/keys.md#a-key-on-hardware)).
 4. Make the first root, for what lies here. Both root keys sign it, and the online key is made:
    `klang-feed init --name Klang --root one.json --root two.json --approval approval.json`. It remembers the approval's
    small file; the root's are named each time.

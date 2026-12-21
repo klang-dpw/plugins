@@ -54,3 +54,5 @@ Add a cabinet after it, or load one inside the plugin, and it sits comfortably a
 | --- | --- | --- | --- | --- |
 | `Chameleon.component` | Chameleon | `61756678:43686d33:47744d4c` | 1.2.0 | Signed and notarized, team `LCGWC48238` |
 | `Chameleon.vst3` | Chameleon | `abcdef019182faeb47744d4c43686d33` | 1.2.0 | Signed and notarized, team `LCGWC48238` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

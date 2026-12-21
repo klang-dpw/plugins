@@ -56,3 +56,5 @@ The insanity control modulates everything by the amount the name suggests, and r
 | --- | --- | --- | --- | --- |
 | `ChowMatrix.component` | ChowMatrix | `61756678:73706733:43686f77` | 1.3.0 | Signed and notarized, team `46MK76T24B` |
 | `ChowMatrix.vst3` | ChowMatrix | `abcdef019182faeb43686f7773706733` | 1.3.0 | Signed and notarized, team `46MK76T24B` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

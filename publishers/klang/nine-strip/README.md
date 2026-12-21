@@ -56,3 +56,5 @@ Each section can be bypassed on its own, so it works as a full channel or as jus
 | --- | --- | --- | --- | --- |
 | `NineStrip.component` | NineStrip | `61756678:4e6e5374:4e6f3238` | 0.1.6 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `NineStrip.vst3` | NineStrip | `abcdef019182faeb4e6f32384e6e5374` | 0.1.6 | By no developer (ad-hoc), its code alone |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

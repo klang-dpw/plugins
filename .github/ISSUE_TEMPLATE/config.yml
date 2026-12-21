@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: A plugin does harm
-    url: https://github.com/ORG/plugins/security/advisories/new
+    url: https://github.com/klang-dpw/plugins/security/advisories/new
     about: Tell us in private, so it can be stopped first.
   - name: Something is wrong with klang-feed or klang-verify
-    url: https://github.com/ORG/klang-feed/issues
+    url: https://github.com/klang-dpw/klang-feed/issues
     about: The tools have a repository of their own.

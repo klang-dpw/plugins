@@ -61,3 +61,5 @@ There are no meters and no graphs to steer by, which is the point. Pick one, rea
 | --- | --- | --- | --- | --- |
 | `Airwindows Consolidated.component` | Airwindows Consolidated | `61756678:616c4658:44746872` | 1.2026.355 | Signed and notarized, team `547U7G7MZC` |
 | `Airwindows Consolidated.vst3` | Airwindows Consolidated | `abcdef019182faeb44746872616c4658` | 1.2026.355 | Signed and notarized, team `547U7G7MZC` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

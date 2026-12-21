@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: >-
-        It has to be free, for macOS, and in a GitHub release. [What may come in](https://github.com/ORG/plugins/blob/main/ACCEPTANCE.md).
+        It has to be free, for macOS, and in a GitHub release. [What may come in](https://github.com/klang-dpw/plugins/blob/main/ACCEPTANCE.md).
   - type: input
     id: address
     attributes:

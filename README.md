@@ -21,7 +21,7 @@ reviewed it, what was approved, paused or withdrawn, and why.
 | Say that a plugin doesn't work | [Open an issue](../../issues/new/choose): *Something is wrong with a plugin* |
 | Have your plugin's page changed, or taken away | [Open an issue](../../issues/new/choose): *I made this plugin* |
 | See how plugins are reviewed | [REVIEWING.md](REVIEWING.md), and the [records](reviews/README.md) |
-| Offer plugins from a place of your own | [Run your own feed](https://github.com/ORG/klang-feed/blob/main/docs/run-your-own-feed.md), with the same tools |
+| Offer plugins from a place of your own | [Run your own feed](https://github.com/klang-dpw/klang-feed/blob/main/docs/run-your-own-feed.md), with the same tools |
 
 ## How a plugin gets to a Mac
 
@@ -51,9 +51,9 @@ So whoever breaks into GitHub, the web server or an account here can keep plugin
 You needn't believe Klang, or us.
 
 **What is on your Mac.** `klang-verify` compares each plugin that Klang installed with this feed, and with its maker's own files, which
-it downloads itself: [Check a Mac](https://github.com/ORG/klang-feed/blob/main/docs/check-a-mac.md). It is made from the code that
-installs them, which is public: [klang-feed](https://github.com/ORG/klang-feed). It reads the
-receipts an installer keeps of what it placed ([the format](https://github.com/ORG/klang-feed/blob/main/spec/receipt/klang-receipt-4.md)); Klang writes them
+it downloads itself: [Check a Mac](https://github.com/klang-dpw/klang-feed/blob/main/docs/check-a-mac.md). It is made from the code that
+installs them, which is public: [klang-feed](https://github.com/klang-dpw/klang-feed). It reads the
+receipts an installer keeps of what it placed ([the format](https://github.com/klang-dpw/klang-feed/blob/main/spec/receipt/klang-receipt-4.md)); Klang writes them
 so from the version on that reads this feed.
 
 **That it is this feed.** Its identity stands in [KEYS.md](KEYS.md), on Klang's website, and in Klang. All three are the same, and the
@@ -73,7 +73,7 @@ one again: `klang-feed publish` refuses one that its commit doesn't give, to the
 | | |
 | --- | --- |
 | `publishers/<publisher>/publisher.json` | Who that is |
-| `publishers/<publisher>/<plugin>/<revision>/` | A package: `manifest.json` ([the format](https://github.com/ORG/klang-feed/blob/main/spec/package/klang-package-1.md)) and its pictures. Never changed once it is approved: a fix is then the next revision |
+| `publishers/<publisher>/<plugin>/<revision>/` | A package: `manifest.json` ([the format](https://github.com/klang-dpw/klang-feed/blob/main/spec/package/klang-package-1.md)) and its pictures. Never changed once it is approved: a fix is then the next revision |
 | `publishers/<publisher>/<plugin>/README.md` | Its page, made from the newest manifest |
 | `reviews/` | Who looked at what, and what they decided |
 | `feed/feed.json`, `feed/decisions.json` | What the feed is; what was paused, withdrawn or accepted, by whom and why |

@@ -55,3 +55,5 @@ Add a second resonator in series or parallel for body and complexity. It can als
 | --- | --- | --- | --- | --- |
 | `RipplerX.component` | RipplerX | `61756d75:52697078:54696c72` | 1.5.20 | By no developer (ad-hoc) |
 | `RipplerX.vst3` | RipplerX | `abcdef019182faeb54696c7252697078` | 1.5.20 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

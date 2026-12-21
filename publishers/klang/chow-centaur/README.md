@@ -55,3 +55,5 @@ The model began as a university project and can run as a traditional circuit sim
 | --- | --- | --- | --- | --- |
 | `ChowCentaur.component` | ChowCentaur | `61756678:43747231:43686f77` | 1.4.0 | Signed and notarized, team `46MK76T24B` |
 | `ChowCentaur.vst3` | ChowCentaur | `abcdef019182faeb43686f7743747231` | 1.4.0 | Signed and notarized, team `46MK76T24B` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

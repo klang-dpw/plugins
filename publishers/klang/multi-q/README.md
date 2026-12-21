@@ -55,3 +55,5 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 | --- | --- | --- | --- | --- |
 | `Multi-Q.component` | Multi-Q | `61756678:4d756c51:4475736b` | 0.10.11 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `Multi-Q.vst3` | Multi-Q | `5653544d756c516d756c74692d710000` | 0.10.11 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

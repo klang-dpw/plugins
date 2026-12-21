@@ -57,3 +57,5 @@ It is a pedalboard for people who like to take pedals apart. Presets show useful
 | --- | --- | --- | --- | --- |
 | `BYOD.component` | BYOD | `61756678:44717530:43686f77` | 1.3.0 | Signed and notarized, team `46MK76T24B` |
 | `BYOD.vst3` | BYOD | `abcdef019182faeb43686f7744717530` | 1.3.0 | Signed and notarized, team `46MK76T24B` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

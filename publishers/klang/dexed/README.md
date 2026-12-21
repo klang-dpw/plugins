@@ -56,3 +56,5 @@ It loads the classic cartridge files, and there are tens of thousands of them. O
 | --- | --- | --- | --- | --- |
 | `Dexed.component` | Dexed | `61756d75:44657864:44475342` | 1.1.1 | Signed and notarized, team `PZ6T894W8E` |
 | `Dexed.vst3` | Dexed | `abcdef019182faeb4447534244657864` | 1.1.1 | Signed and notarized, team `PZ6T894W8E` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

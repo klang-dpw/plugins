@@ -57,3 +57,5 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 | --- | --- | --- | --- | --- |
 | `Aelapse.component` | Aelapse | `61756678:41657468:53617564` | 1.0.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `Aelapse.vst3` | Aelapse | `abcdef019182faeb5361756441657468` | 1.0.0 | By no developer (ad-hoc), its code alone |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

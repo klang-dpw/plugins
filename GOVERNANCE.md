@@ -38,6 +38,6 @@ One person holds every key today. That is this project's weakest point, and here
 - Nothing new is approved. As long as the daily publishing runs, what is offered goes on being offered, and pauses go on
   working, until the approval ends: six months at most. A responder can still pause a plugin.
 - After that no Mac installs from this feed, and says so. What is installed goes on working.
-- Everything here is public: anyone can take the packages into [a feed of their own](https://github.com/ORG/klang-feed/blob/main/docs/run-your-own-feed.md).
+- Everything here is public: anyone can take the packages into [a feed of their own](https://github.com/klang-dpw/klang-feed/blob/main/docs/run-your-own-feed.md).
 
 A sealed second root key, and who may open it, is settled when there is a second trusted person. It is then written here.

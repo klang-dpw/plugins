@@ -62,3 +62,5 @@ The mono plugin turns a mono source into a wide stereo result. The stereo plugin
 | `ChowPhaserMono.vst3` | ChowPhaserMono | `abcdef019182faeb43686f7743706831` | 1.1.1 | Signed and notarized, team `46MK76T24B` |
 | `ChowPhaserStereo.component` | ChowPhaserStereo | `61756678:43706832:43686f77` | 1.1.1 | Signed and notarized, team `46MK76T24B` |
 | `ChowPhaserStereo.vst3` | ChowPhaserStereo | `abcdef019182faeb43686f7743706832` | 1.1.1 | Signed and notarized, team `46MK76T24B` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

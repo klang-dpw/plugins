@@ -61,3 +61,5 @@ Its match function captures the spectrum of one signal and suggests a curve towa
 | --- | --- | --- | --- | --- |
 | `FreeEQ8.component` | FreeEQ8 | `61756678:46455138:547a5764` | 2.3.1 | By no developer (ad-hoc) |
 | `FreeEQ8.vst3` | FreeEQ8 | `abcdef019182faeb547a576446455138` | 2.3.1 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

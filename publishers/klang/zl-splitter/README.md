@@ -59,3 +59,5 @@ Frequency splits can use matched analog-style or linear-phase filters, and a spe
 | --- | --- | --- | --- | --- |
 | `ZL Splitter.component` | ZL Splitter | `61756678:53706c69:5a6c6975` | 0.4.0 | Intel: Not signed<br>Apple silicon: By no developer (ad-hoc), its code alone |
 | `ZL Splitter.vst3` | ZL Splitter | `abcdef019182faeb5a6c697553706c69` | 0.4.0 | By no developer (ad-hoc), its code alone |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

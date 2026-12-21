@@ -61,3 +61,5 @@ The big transfer curve shows threshold, knee, ratio and the current level togeth
 | --- | --- | --- | --- | --- |
 | `Harmonic Compressor.component` | Harmonic Compressor | `61756678:48636d70:4f704772` | 1.6.0 | Signed and notarized, team `ZQYU67JUBH` |
 | `Harmonic Compressor.vst3` | Harmonic Compressor | `56535448636d706861726d6f6e696320` | 1.6.0 | Signed and notarized, team `ZQYU67JUBH` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

@@ -57,3 +57,5 @@ The hand-drawn panel has few labels you will recognise and no wrong settings. Tr
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `fogpad.vst3` | FogPad | `f2458509cbf4392604c11db7ffffffff` | 1.0.3 | Signed and notarized, team `4Q8VT5GKVT` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

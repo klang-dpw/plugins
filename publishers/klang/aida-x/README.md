@@ -54,3 +54,5 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 | --- | --- | --- | --- | --- |
 | `AIDA-X.component` | AIDA-X | `61756678:41696458:41696461` | 1.1.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `AIDA-X.vst3` | AIDA-X | `2046504473616c636164696100000000` | 1.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

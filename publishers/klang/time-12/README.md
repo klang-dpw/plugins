@@ -54,3 +54,5 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 | --- | --- | --- | --- | --- |
 | `TIME-12.component` | TIME-12 | `61756d66:746d3132:54696c72` | 1.2.3 | By no developer (ad-hoc) |
 | `TIME-12.vst3` | TIME-12 | `abcdef019182faeb54696c72746d3132` | 1.2.3 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

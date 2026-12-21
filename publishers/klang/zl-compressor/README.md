@@ -61,3 +61,5 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 | --- | --- | --- | --- | --- |
 | `ZL Compressor.component` | ZL Compressor | `61756678:436f6d70:5a6c6975` | 0.6.1 | By no developer (ad-hoc) |
 | `ZL Compressor.vst3` | ZL Compressor | `abcdef019182faeb5a6c6975436f6d70` | 0.6.1 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

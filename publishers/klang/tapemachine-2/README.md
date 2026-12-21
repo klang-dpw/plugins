@@ -56,3 +56,5 @@ Link input and output to hear more drive at the same level. The advanced page op
 | --- | --- | --- | --- | --- |
 | `tapemachine-2.component` | TapeMachine 2 | `61756678:4473544d:4475736b` | 1.0.14 | By no developer (ad-hoc) |
 | `tapemachine-2.vst3` | TapeMachine 2 | `2046504473616c634d5473446b737544` | 1.0 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

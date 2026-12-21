@@ -60,3 +60,5 @@ The project is young and still changing, so treat it as a promising preview and 
 | --- | --- | --- | --- | --- |
 | `ZL Limiter.component` | ZL Limiter | `61756678:4c696d31:5a6c6975` | 0.1.0 | By no developer (ad-hoc) |
 | `ZL Limiter.vst3` | ZL Limiter | `abcdef019182faeb5a6c69754c696d31` | 0.1.0 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

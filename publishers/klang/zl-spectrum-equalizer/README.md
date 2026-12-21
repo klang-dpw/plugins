@@ -59,3 +59,5 @@ Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing an
 | --- | --- | --- | --- | --- |
 | `ZL Spectrum Equalizer.component` | ZL Spectrum Equalizer | `61756678:53657175:5a6c6975` | 0.1.2 | By no developer (ad-hoc) |
 | `ZL Spectrum Equalizer.vst3` | ZL Spectrum Equalizer | `abcdef019182faeb5a6c697553657175` | 0.1.2 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

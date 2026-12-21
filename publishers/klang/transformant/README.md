@@ -57,3 +57,5 @@ Crush or drive the result before or after the filter. It turns one held note int
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `transformant.vst3` | Transformant | `9b87bc9b0d974bf4812b59eaae2f10a2` | 1.1.0 | Signed and notarized, team `4Q8VT5GKVT` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

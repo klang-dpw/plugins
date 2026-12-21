@@ -53,3 +53,5 @@ It shines on material with some room in it: drums with ambience, or a synth thro
 | --- | --- | --- | --- | --- |
 | `Valentine.component` | Valentine | `61756678:56303031:56616c6e` | 1.0.1 | Signed and notarized, team `TPYSSVQ8TW` |
 | `Valentine.vst3` | Valentine | `abcdef019182faeb56616c6e56303031` | 1.0.1 | Signed and notarized, team `TPYSSVQ8TW` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

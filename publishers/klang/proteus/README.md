@@ -54,3 +54,5 @@ A free training workflow turns a recording of your own equipment into a model, a
 | --- | --- | --- | --- | --- |
 | `Proteus.component` | Proteus | `61756678:50727433:47744d4c` | 1.2.0 | Signed and notarized, team `LCGWC48238` |
 | `Proteus.vst3` | Proteus | `abcdef019182faeb47744d4c50727433` | 1.2.0 | Signed and notarized, team `LCGWC48238` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

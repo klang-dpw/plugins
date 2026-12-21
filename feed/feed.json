@@ -1,12 +1,17 @@
 {
   "format": "klang-feed-folder/1",
   "bits": 8,
-  "repository": null,
+  "repository": "https://github.com/klang-dpw/plugins",
   "licences": [
     "LicenseRef-MistaMin-Freeware"
   ],
   "open": true,
-  "accounts": [],
+  "accounts": [
+    {
+      "name": "olofd",
+      "id": 933408
+    }
+  ],
   "reserved": [
     "apple",
     "official",

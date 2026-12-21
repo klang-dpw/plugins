@@ -59,3 +59,5 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 | --- | --- | --- | --- | --- |
 | `master_me.component` | master\_me | `61756678:536e6447:4b6c5363` | 1.0.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `master_me.vst3` | master\_me | `2046504473616c6347646e5300000000` | 1.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

@@ -56,3 +56,5 @@ Bipolar mode shapes the positive and negative halves separately, warp controls d
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `wolf-shaper.vst3` | Wolf Shaper | `2046504473616c637073577300000000` | no version | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

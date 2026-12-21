@@ -46,7 +46,7 @@ Take the proposal's branch, on a Mac you use for this.
   settings, on Apple silicon and on Intel, and what is otherwise than in the version before. The bot starts it for its own.
 - Open the installer without running it: does it only place the plugin? A disk image first:
   `hdiutil attach -nobrowse -readonly <file>`, then `pkgutil --expand-full <package> <new folder>`.
-- Load it in [the test host](https://github.com/ORG/klang-feed/blob/main/host/README.md), which lies in the tools' release as
+- Load it in [the test host](https://github.com/klang-dpw/klang-feed/blob/main/host/README.md), which lies in the tools' release as
   `host/build/klang-test-host`, and then in a DAW. Play something through it, move the controls, save and open the project
   again. Does it ask for the microphone, the network or your files?
 - Read what the machines noted, too. `works.recall` names controls that don't come back: is it a meter, or one that matters?

@@ -55,3 +55,5 @@ The decay value follows the audible tail length, which makes matching a reverb t
 | --- | --- | --- | --- | --- |
 | `duskverb-2.component` | DuskVerb 2 | `61756678:44734476:4475736b` | 1.1.0 | By no developer (ad-hoc) |
 | `duskverb-2.vst3` | DuskVerb 2 | `2046504473616c63764473446b737544` | 1.0 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

@@ -63,3 +63,5 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 | `Six Sines.component` | Six Sines | `61756d75:7378536e:4263504c` | 1.2.0 | Signed and notarized, team `547U7G7MZC` |
 | `Six Sines.vst3` | Six Sines, Seven Outs | `37a66d34e2835683b952cd15e50baa6c` | 1.2.0 | Signed and notarized, team `547U7G7MZC` |
 | `Six Sines.vst3` | Six Sines | `48c6d230aacc57ba976d20deff9b93c1` | 1.2.0 | Signed and notarized, team `547U7G7MZC` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

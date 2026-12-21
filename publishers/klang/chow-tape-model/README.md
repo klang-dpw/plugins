@@ -56,3 +56,5 @@ Add wow, flutter, dropouts or the chewed sound of a damaged reel when clean is n
 | --- | --- | --- | --- | --- |
 | `CHOWTapeModel.component` | CHOWTapeModel | `61756678:4a646f78:43686f77` | 2.11.4 | Signed and notarized, team `46MK76T24B` |
 | `CHOWTapeModel.vst3` | CHOWTapeModel | `abcdef019182faeb43686f774a646f78` | 2.11.4 | Signed and notarized, team `46MK76T24B` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

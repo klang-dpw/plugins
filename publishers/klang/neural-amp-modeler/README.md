@@ -59,3 +59,5 @@ The plugin itself stays simple: input, gate, tone controls and output, and one s
 | --- | --- | --- | --- | --- |
 | `NeuralAmpModeler.component` | NeuralAmpModeler | `61756678:3159456f:53444161` | 0.8.2 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `NeuralAmpModeler.vst3` | NeuralAmpModeler | `f2aee70d00de4f4e534441613159456f` | 0.8.2 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

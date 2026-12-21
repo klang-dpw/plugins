@@ -54,3 +54,5 @@ Switch the 16-bit stage or the transformer on and off to choose how much period 
 | --- | --- | --- | --- | --- |
 | `REV-246.component` | REV-246 | `61756678:52763234:4c707263` | 1.0.3 | Signed and notarized, team `5M9Z5FD62S` |
 | `REV-246.vst3` | REV-246 | `abcdef019182faeb4c70726352763234` | 1.0.3 | Signed and notarized, team `5M9Z5FD62S` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

@@ -61,3 +61,5 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 | --- | --- | --- | --- | --- |
 | `ChowKick.component` | ChowKick | `61756d75:4b696b35:43686f77` | 1.2.0 | Signed and notarized, team `46MK76T24B` |
 | `ChowKick.vst3` | ChowKick | `abcdef019182faeb43686f774b696b35` | 1.2.0 | Signed and notarized, team `46MK76T24B` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

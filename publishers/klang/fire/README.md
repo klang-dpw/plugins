@@ -56,3 +56,5 @@ A large preset library shows what it can do, and four macros keep a complex patc
 | --- | --- | --- | --- | --- |
 | `Fire.component` | Fire | `61756678:46697265:57696e67` | 2.1.1 | By no developer (ad-hoc) |
 | `Fire.vst3` | Fire | `abcdef019182faeb57696e6746697265` | 2.1.1 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

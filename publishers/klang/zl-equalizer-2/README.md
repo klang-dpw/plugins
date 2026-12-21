@@ -61,3 +61,5 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 | --- | --- | --- | --- | --- |
 | `ZL Equalizer 2.component` | ZL Equalizer 2 | `61756678:45717532:5a6c6975` | 1.4.2 | By no developer (ad-hoc) |
 | `ZL Equalizer 2.vst3` | ZL Equalizer 2 | `abcdef019182faeb5a6c697545717532` | 1.4.2 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

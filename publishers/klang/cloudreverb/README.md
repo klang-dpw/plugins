@@ -54,3 +54,5 @@ It rewards curiosity: small moves can turn a room into a drone. Start from a pre
 | --- | --- | --- | --- | --- |
 | `CloudReverb.component` | CloudReverb | `61756678:506d3465:4f445554` | 0.5 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `CloudReverb.vst3` | CloudReverb | `abcdef019182faeb4f445554506d3465` | 0.5 | By no developer (ad-hoc), its code alone |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

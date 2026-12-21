@@ -55,3 +55,5 @@ Trigger it from the host, from MIDI or from the transients of the audio itself. 
 | --- | --- | --- | --- | --- |
 | `GATE-12.component` | GATE-12 | `61756d66:67743132:54696c72` | 1.3.3 | By no developer (ad-hoc) |
 | `GATE-12.vst3` | GATE-12 | `abcdef019182faeb54696c7267743132` | 1.3.3 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

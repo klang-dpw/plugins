@@ -55,3 +55,5 @@ Resonance has its own pattern, so peaks can land where you want them. A sequence
 | --- | --- | --- | --- | --- |
 | `FILT-R.component` | FILT-R | `61756d66:666c7472:54696c72` | 1.3.0 | By no developer (ad-hoc) |
 | `FILT-R.vst3` | FILT-R | `abcdef019182faeb54696c72666c7472` | 1.3.0 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

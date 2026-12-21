@@ -54,3 +54,5 @@ Because all styles share one plugin, comparing them on the same material takes s
 | --- | --- | --- | --- | --- |
 | `Multi-Comp.component` | Multi-Comp | `61756678:4d75436f:4475736b` | 1.3.11 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
 | `Multi-Comp.vst3` | Multi-Comp | `5653544d75436f6d756c74692d636f6d` | 1.3.11 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

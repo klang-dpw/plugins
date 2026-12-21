@@ -57,3 +57,5 @@ Tape speed brings its low-end lift and soft top, and a slap delay and hiss are t
 | --- | --- | --- | --- | --- |
 | `TapeSaturator.component` | TapeSaturator | `61756678:54736174:4e747062` | 1.2.1 | By no developer (ad-hoc) |
 | `TapeSaturator.vst3` | TapeSaturator | `abcdef019182faeb4e74706254736174` | 1.2.1 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

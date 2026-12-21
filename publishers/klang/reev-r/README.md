@@ -59,3 +59,5 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 | --- | --- | --- | --- | --- |
 | `REEV-R.component` | REEV-R | `61756d66:72656576:54696c72` | 1.4.0 | By no developer (ad-hoc) |
 | `REEV-R.vst3` | REEV-R | `abcdef019182faeb54696c7272656576` | 1.4.0 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

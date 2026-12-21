@@ -57,3 +57,5 @@ Everything is on the panel, so programming it is quick and instructive. It can i
 | --- | --- | --- | --- | --- |
 | `OB-Xf.component` | OB-Xf | `61756d75:4f425846:53535478` | 1.0.3 | Signed and notarized, team `547U7G7MZC` |
 | `OB-Xf.vst3` | OB-Xf | `abcdef019182faeb535354784f425846` | 1.0.3 | Signed and notarized, team `547U7G7MZC` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
