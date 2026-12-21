@@ -1,0 +1,33 @@
+name: I made this plugin
+description: Change what its page says, take a picture down, take it over under your own name, or have it removed.
+title: "Maker: "
+labels: [maker]
+body:
+  - type: markdown
+    attributes:
+      value: You are answered within a week. If you ask us not to list your plugin, we don't.
+  - type: input
+    id: plugin
+    attributes: { label: Which plugin, placeholder: klang/gate }
+    validations: { required: true }
+  - type: dropdown
+    id: wish
+    attributes:
+      label: What would you like?
+      options:
+        - Change what its page says
+        - Take down or replace a picture
+        - Have it under my own name
+        - No longer have it offered
+        - Something else
+    validations: { required: true }
+  - type: textarea
+    id: more
+    attributes: { label: Tell us more }
+    validations: { required: true }
+  - type: input
+    id: proof
+    attributes:
+      label: How can we see that you are its maker?
+      description: Open this issue from the project's own account, or link to a word from it.
+    validations: { required: true }

@@ -1,0 +1,159 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/room-reverb",
+  "revision": 1,
+  "product": {
+    "name": "Room Reverb",
+    "maker": "ElephantDSP",
+    "tagline": "Natural algorithmic reverb with everything visible at once.",
+    "summary": "A clear algorithmic reverb for mono and stereo sources, with separate early and late sections and a generous set of presets.",
+    "description": "Room Reverb lays its whole signal flow on one page: output levels, early reflections and the late reverb, each with labelled sliders and a lock for settings you want to keep while you browse presets.\n\nIt is an easy recommendation for someone learning reverb, and quick enough for someone who is not. A and B slots make comparisons simple.",
+    "features": [
+      "Separate early reflections and late reverb",
+      "Mono and stereo input",
+      "Many presets for rooms, halls and ambience",
+      "Lock any control while changing preset",
+      "A/B comparison"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://www.elephantdsp.com/",
+    "manual": null,
+    "source": "https://github.com/cvde/RoomReverb"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cvde/RoomReverb/blob/v1.4.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "10898d7760f8eddecbc59ef840d81f6f79ec46be0ccd0403a04a1ad669addcfa",
+      "width": 2000,
+      "height": 1500,
+      "alt": "The Room Reverb window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 72364,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.4.1",
+    "tag": "v1.4.1",
+    "publishedAt": "2025-09-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Room Reverb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "RoomReverb.component",
+        "format": "AU",
+        "minimumMacos": "14.0",
+        "bytes": 9132032,
+        "reportedVersion": "1.4.1",
+        "components": [
+          {
+            "nativeId": "61756678:45727270:45647370",
+            "name": "Room Reverb",
+            "plugin": "Room Reverb"
+          }
+        ]
+      },
+      {
+        "name": "RoomReverb.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.0",
+        "bytes": 9240576,
+        "reportedVersion": "1.4.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4564737045727270",
+            "name": "Room Reverb",
+            "plugin": "Room Reverb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14553253,
+          "sha256": "ebf52d96d39b4e52a69ce3c87dbb443a54c434623dcaa0f51788322776da754e",
+          "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Mac-Plugin-Files.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "RoomReverb.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "B658GJ5Q2F"
+        },
+        {
+          "bundle": "RoomReverb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "B658GJ5Q2F"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cvde/RoomReverb",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cvde/RoomReverb"
+      }
+    ]
+  }
+}

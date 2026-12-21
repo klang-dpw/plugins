@@ -1,0 +1,167 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/aelapse",
+  "revision": 1,
+  "product": {
+    "name": "Aelapse",
+    "maker": "smiarx",
+    "tagline": "Tape echo and spring reverb, side by side in one calm window.",
+    "summary": "A tape delay paired with a spring reverb, each with its own character controls, for anything from guitar ambience to dub-style throws.",
+    "description": "Aelapse joins two old friends. The delay half has the wow, drive and gentle filtering of tape, with sync when you want it. The reverb half models a spring tank, with length, scatter and chaos for how wild the spring gets.\n\nUse either half alone or run the echoes into the springs. Small amounts give a guitar a place to sit, and large ones turn a snare into an event.",
+    "features": [
+      "Tape delay with drift, drive and filters",
+      "Spring reverb with length, damp, scatter and chaos",
+      "Each half can be switched off",
+      "Tempo sync",
+      "Resizable interface with a live spring display"
+    ],
+    "categories": [
+      "Delay",
+      "Reverb"
+    ],
+    "notes": [
+      "The bundles of release 1.0.1 report version 1.0.0."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/smiarx/aelapse",
+    "manual": null,
+    "source": "https://github.com/smiarx/aelapse"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/smiarx/aelapse/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c4b3416a56815fa244227d9f157d6d5bebc3e8baa10b4d05ef5be3f761836107",
+      "width": 1440,
+      "height": 800,
+      "alt": "The Aelapse window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 58172,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2026-02-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Aelapse",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Aelapse.component",
+        "format": "AU",
+        "minimumMacos": "10.10",
+        "bytes": 7938048,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:41657468:53617564",
+            "name": "Aelapse",
+            "plugin": "Aelapse"
+          }
+        ]
+      },
+      {
+        "name": "Aelapse.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.10",
+        "bytes": 8156160,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5361756441657468",
+            "name": "Aelapse",
+            "plugin": "Aelapse"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 5898165,
+          "sha256": "4e3b6f0b53c60f78e727cdcffc38bd8e8a446b049a0800f1420966def26352f0",
+          "url": "https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Aelapse.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Aelapse.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Aelapse.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/smiarx/aelapse",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/smiarx/aelapse"
+      }
+    ]
+  }
+}

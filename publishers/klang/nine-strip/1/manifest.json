@@ -1,0 +1,179 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/nine-strip",
+  "revision": 1,
+  "product": {
+    "name": "NineStrip",
+    "maker": "blablack",
+    "tagline": "A whole console channel with meters, built on Airwindows sound.",
+    "summary": "A channel strip that chains console drive, filters, a three-band equalizer and a compressor, with VU metering and large faders.",
+    "description": "NineStrip puts a proven set of Airwindows algorithms behind a panel you can work quickly. Choose the console colour, set the filters, shape the tone and lean into the compressor, top to bottom, in one window.\n\nEach section can be bypassed on its own, so it works as a full channel or as just the part you need.",
+    "features": [
+      "Console modelling with selectable colour and drive",
+      "High-pass and low-pass filters",
+      "Three-band equalizer",
+      "Compressor with speed and character controls",
+      "VU meters for level and gain reduction",
+      "Section bypasses and presets"
+    ],
+    "categories": [
+      "Channel strip",
+      "Compressor",
+      "EQ"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/blablack/nine-strip",
+    "manual": null,
+    "source": "https://github.com/blablack/nine-strip"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/blablack/nine-strip/blob/v0.1.6/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Airwindows algorithms",
+        "licence": "MIT"
+      },
+      {
+        "name": "3D knob drawing code",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "7f22665e9f4a57883a74d5d60b2bfdec492fc82395f6d5a843be4bf21c09fc82",
+      "width": 1200,
+      "height": 1200,
+      "alt": "The NineStrip window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 67900,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.6",
+    "tag": "v0.1.6",
+    "publishedAt": "2026-09-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "NineStrip",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "NineStrip.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 26179584,
+        "reportedVersion": "0.1.6",
+        "components": [
+          {
+            "nativeId": "61756678:4e6e5374:4e6f3238",
+            "name": "NineStrip",
+            "plugin": "NineStrip"
+          }
+        ]
+      },
+      {
+        "name": "NineStrip.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 26830848,
+        "reportedVersion": "0.1.6",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4e6f32384e6e5374",
+            "name": "NineStrip",
+            "plugin": "NineStrip"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 57240154,
+          "sha256": "a70cca148b7a0d491742fc9eecc7764874d831577e85fbd2b9eadfad1fb41fd3",
+          "url": "https://github.com/blablack/nine-strip/releases/download/v0.1.6/NineStrip-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "NineStrip.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "NineStrip.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "NineStrip.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/blablack/nine-strip",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/blablack/nine-strip"
+      }
+    ]
+  }
+}

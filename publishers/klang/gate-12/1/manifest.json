@@ -1,0 +1,160 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/gate-12",
+  "revision": 1,
+  "product": {
+    "name": "GATE-12",
+    "maker": "tiagolr",
+    "tagline": "Draw the volume: gates, pumping and tremolo on a grid.",
+    "summary": "A volume-shaping effect with an envelope you draw, for side-chain style pumping, rhythmic gates and custom tremolo.",
+    "description": "GATE-12 is the quickest way to put a shape on volume. Draw a dip for kick-style pumping, a staircase for a stutter or a smooth curve for tremolo, then lock it to the beat.\n\nTrigger it from the host, from MIDI or from the transients of the audio itself. Twelve patterns sit on the keyboard, ready for a change in the next section.",
+    "features": [
+      "Multi-segment envelope editor",
+      "Twelve patterns switched by MIDI",
+      "Host sync, free rate, MIDI and audio triggers",
+      "Paint mode and step sequencer",
+      "Stereo offset and smoothing",
+      "Waveform display before and after"
+    ],
+    "categories": [
+      "Gate",
+      "Modulation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/gate12",
+    "manual": null,
+    "source": "https://github.com/tiagolr/gate12"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/gate12/blob/v1.3.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "30334ce2b743dcd88f8243aa9fa33abcd0afaccc4e4c9948c3432e24eaf9da43",
+      "width": 1280,
+      "height": 1300,
+      "alt": "The GATE-12 window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 44982,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.3.3",
+    "tag": "v1.3.3",
+    "publishedAt": "2026-01-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "GATE-12",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "GATE-12.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 10866688,
+        "reportedVersion": "1.3.3",
+        "components": [
+          {
+            "nativeId": "61756d66:67743132:54696c72",
+            "name": "GATE-12",
+            "plugin": "GATE-12"
+          }
+        ]
+      },
+      {
+        "name": "GATE-12.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 10968064,
+        "reportedVersion": "1.3.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7267743132",
+            "name": "GATE-12",
+            "plugin": "GATE-12"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 12505885,
+          "sha256": "2c11517bd9b59a83fa813fe9f933c4233deff5c7571b4e299c8b6fd91b2e7189",
+          "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-macos-v1.3.3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "GATE-12.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "GATE-12.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/gate12",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/gate12"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# master\_me
+
+**Automatic mastering for streams, podcasts and broadcasts.**
+
+![The master\_me window at its default settings](<1/media/editor.webp>)
+
+master\_me was made by a mastering engineer who wanted live streams to sound better. Choose a preset such as speech or music, set the loudness target, and it looks after the rest continuously: levelling, equalization, compression and limiting.
+
+Expert mode opens each stage. Use it on a stream output, a podcast, or a rough mix that needs to stand next to finished records.
+
+## What it offers
+
+- Automatic levelling to a loudness target
+- Easy and expert modes
+- Gate, equalizer, levelling and compression stages
+- Multiband mid/side compressor
+- Limiter and brick wall
+- Presets for speech and music platforms
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Klaus Scheuermann |
+| Type | Effect: Mastering, Loudness |
+| Licence | [GPL-3.0](<https://github.com/trummerschlunk/master_me/blob/1.3.1/LICENSE>) |
+| Version | 1.3.1, of 2025-07-02 |
+| Website | [master-me.com/](<https://master-me.com/>) |
+| Source | [github.com/trummerschlunk/master\_me](<https://github.com/trummerschlunk/master_me>) |
+| Formats | AU, VST3 |
+| Its maker also has | CLAP, LV2, VST2, Standalone |
+| Oldest macOS | 10.12 |
+| Size on disk | 8 MB |
+| Package | `klang/master-me`, revision 1 |
+
+## Good to know
+
+- The bundles of release 1.3.1 report version 1.0.0.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [master\_me-1.3.1-macos-universal.dmg](<https://github.com/trummerschlunk/master_me/releases/download/1.3.1/master_me-1.3.1-macos-universal.dmg>), 13 MB<br>SHA-256 `8c092dce8afcb462e573c88fcda184797967fa82ecd839372509d2916da014b5`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `master_me.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `master_me.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `master_me.component` | master\_me | `61756678:536e6447:4b6c5363` | 1.0.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+| `master_me.vst3` | master\_me | `2046504473616c6347646e5300000000` | no version | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |

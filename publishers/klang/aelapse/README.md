@@ -1,0 +1,54 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Aelapse
+
+**Tape echo and spring reverb, side by side in one calm window.**
+
+![The Aelapse window at its default settings](<1/media/editor.webp>)
+
+Aelapse joins two old friends. The delay half has the wow, drive and gentle filtering of tape, with sync when you want it. The reverb half models a spring tank, with length, scatter and chaos for how wild the spring gets.
+
+Use either half alone or run the echoes into the springs. Small amounts give a guitar a place to sit, and large ones turn a snare into an event.
+
+## What it offers
+
+- Tape delay with drift, drive and filters
+- Spring reverb with length, damp, scatter and chaos
+- Each half can be switched off
+- Tempo sync
+- Resizable interface with a live spring display
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | smiarx |
+| Type | Effect: Delay, Reverb |
+| Licence | [GPL-3.0](<https://github.com/smiarx/aelapse/blob/v1.0.1/LICENSE>) |
+| Version | 1.0.1, of 2026-02-22 |
+| Website | [github.com/smiarx/aelapse](<https://github.com/smiarx/aelapse>) |
+| Source | [github.com/smiarx/aelapse](<https://github.com/smiarx/aelapse>) |
+| Formats | AU, VST3 |
+| Oldest macOS | 10.10 |
+| Size on disk | 16 MB |
+| Package | `klang/aelapse`, revision 1 |
+
+## Good to know
+
+- The bundles of release 1.0.1 report version 1.0.0.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [Aelapse-macOS.dmg](<https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-macOS.dmg>), 6 MB<br>SHA-256 `4e3b6f0b53c60f78e727cdcffc38bd8e8a446b049a0800f1420966def26352f0`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `Aelapse.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `Aelapse.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `Aelapse.component` | Aelapse | `61756678:41657468:53617564` | 1.0.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+| `Aelapse.vst3` | Aelapse | `abcdef019182faeb5361756441657468` | 1.0.0 | By no developer (ad-hoc), its code alone |

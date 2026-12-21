@@ -1,0 +1,57 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# ZL Limiter
+
+**A true-peak limiter with a clear view of every peak.**
+
+![The ZL Limiter window at its default settings](<1/media/editor.webp>)
+
+ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.
+
+The project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.
+
+## What it offers
+
+- True-peak limiting
+- Oversampling up to 32x
+- Adjustable lookahead and adaptive recovery
+- Channel link control to preserve width
+- Scrolling waveform and loudness metering
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | ZL Audio |
+| Type | Effect: Limiter, Mastering |
+| Licence | [AGPL-3.0](<https://github.com/ZL-Audio/ZLLimiter/blob/0.1.0/LICENSE.md>) |
+| Version | 0.1.0, of 2026-11-21 |
+| Website | [zl-audio.github.io/plugins/zllimiter/](<https://zl-audio.github.io/plugins/zllimiter/>) |
+| Manual | [zl-audio.github.io/plugins/zllimiter/manual/](<https://zl-audio.github.io/plugins/zllimiter/manual/>) |
+| Source | [github.com/ZL-Audio/ZLLimiter](<https://github.com/ZL-Audio/ZLLimiter>) |
+| Formats | AU, VST3 |
+| Oldest macOS | 12.0 |
+| Size on disk | 14 MB |
+| Package | `klang/zl-limiter`, revision 1 |
+
+## Good to know
+
+- Apple silicon and Intel have separate downloads.
+- The project calls this plugin a work in progress.
+
+## Without an installer
+
+1. Download the files for your Mac, and compare the digest:
+   - Intel: [ZL.Limiter-0.1.0-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-x86-64.dmg>), 6 MB<br>SHA-256 `f861b93a71076fa2ed58c3a076d5efff27cc570eaea954d2be5a1c74b97d1c9a`
+   - Apple silicon: [ZL.Limiter-0.1.0-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-arm64.dmg>), 5 MB<br>SHA-256 `0cb4530042b91ca90ebe8d8a0c07e8890e7cba0fc75f3ee5e5ef328782a8753f`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `ZL Limiter.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `ZL Limiter.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `ZL Limiter.component` | ZL Limiter | `61756678:4c696d31:5a6c6975` | 0.1.0 | By no developer (ad-hoc) |
+| `ZL Limiter.vst3` | ZL Limiter | `abcdef019182faeb5a6c69754c696d31` | 0.1.0 | By no developer (ad-hoc) |

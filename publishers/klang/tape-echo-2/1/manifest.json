@@ -1,0 +1,162 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tape-echo-2",
+  "revision": 1,
+  "product": {
+    "name": "Tape Echo 2",
+    "maker": "Dusk Audio",
+    "tagline": "A three-head tape echo with springs, sync and a big mode dial.",
+    "summary": "A tape delay modelled on the great multi-head echo units, with twelve head combinations, spring reverb and tempo sync.",
+    "description": "Turn the large dial to choose which of the three heads play and whether the springs join in. Repeat rate, intensity and the tone controls do what they did on the hardware, including the runaway feedback at the top of the range.\n\nSync follows the host while staying within what a motor could do, so echoes glide when the tempo changes. Wow, flutter and saturation set the age of the tape.",
+    "features": [
+      "Three playback heads and twelve modes",
+      "Modelled spring reverb",
+      "Tape saturation, wow and flutter",
+      "Tempo sync with many note values",
+      "Separate panning for echo and reverb",
+      "Recording-level VU meter"
+    ],
+    "categories": [
+      "Delay",
+      "Tape",
+      "Reverb"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/tape-echo-2-v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d4731877f2dcdcda4502e88270c8e8c2491ee67f5bc889660235d66186005d87",
+      "width": 1800,
+      "height": 680,
+      "alt": "The Tape Echo 2 window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 79432,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "tape-echo-2-v1.1.0",
+    "publishedAt": "2026-11-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Tape Echo 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "tape-echo-2.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 6148096,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:44735445:4475736b",
+            "name": "Tape Echo 2",
+            "plugin": "Tape Echo 2"
+          }
+        ]
+      },
+      {
+        "name": "tape-echo-2.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 6249472,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c63455473446b737544",
+            "name": "Tape Echo 2",
+            "plugin": "Tape Echo 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10914001,
+          "sha256": "0cf46807cb0f0877fd57bdc8a8cb90bf0ec569cccf93943e22bcc633cbd3f091",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/tape-echo-2-v1.1.0/tape-echo-2-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "tape-echo-2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "tape-echo-2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "tape-echo-2-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}

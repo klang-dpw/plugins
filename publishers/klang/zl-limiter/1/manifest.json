@@ -1,0 +1,184 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-limiter",
+  "revision": 1,
+  "product": {
+    "name": "ZL Limiter",
+    "maker": "ZL Audio",
+    "tagline": "A true-peak limiter with a clear view of every peak.",
+    "summary": "An early but capable limiter with true-peak control, lookahead, adaptive recovery and a scrolling display of gain reduction and loudness.",
+    "description": "ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.\n\nThe project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.",
+    "features": [
+      "True-peak limiting",
+      "Oversampling up to 32x",
+      "Adjustable lookahead and adaptive recovery",
+      "Channel link control to preserve width",
+      "Scrolling waveform and loudness metering"
+    ],
+    "categories": [
+      "Limiter",
+      "Mastering"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads.",
+      "The project calls this plugin a work in progress."
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zllimiter/",
+    "manual": "https://zl-audio.github.io/plugins/zllimiter/manual/",
+    "source": "https://github.com/ZL-Audio/ZLLimiter"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLLimiter/blob/0.1.0/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "66fb8a50f556f802cf4195e7c125b396cdde198896f5f84688619ef8b97c05b9",
+      "width": 1200,
+      "height": 742,
+      "alt": "The ZL Limiter window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 18110,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "0.1.0",
+    "publishedAt": "2026-11-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Limiter",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Limiter.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 6899712,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:4c696d31:5a6c6975",
+            "name": "ZL Limiter",
+            "plugin": "ZL Limiter"
+          }
+        ]
+      },
+      {
+        "name": "ZL Limiter.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 6910976,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c69754c696d31",
+            "name": "ZL Limiter",
+            "plugin": "ZL Limiter"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 5890023,
+          "sha256": "f861b93a71076fa2ed58c3a076d5efff27cc570eaea954d2be5a1c74b97d1c9a",
+          "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-x86-64.dmg"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "dmg",
+          "bytes": 5205833,
+          "sha256": "0cb4530042b91ca90ebe8d8a0c07e8890e7cba0fc75f3ee5e5ef328782a8753f",
+          "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-arm64.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Limiter.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Limiter.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Limiter.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Limiter.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLLimiter",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLLimiter"
+      }
+    ]
+  }
+}

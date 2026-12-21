@@ -1,0 +1,164 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chow-kick",
+  "revision": 1,
+  "product": {
+    "name": "ChowKick",
+    "maker": "chowdsp",
+    "tagline": "A kick drum synthesizer built from an old drum machine circuit.",
+    "summary": "A dedicated kick drum instrument that shapes a pulse and sends it through a tuned resonant filter, the way early drum machines did.",
+    "description": "ChowKick models how the circuit makes the sound. A pulse with adjustable width, decay and noise hits a resonant filter, and the filter rings as the drum. The two displays show pulse and filter as you tune them.\n\nFollow the keyboard to play bass lines, or fix the pitch for a steady kick. Bounce, tone and tightness take it from soft to hard.",
+    "features": [
+      "Pulse shaper with noise",
+      "Resonant filter with several modes",
+      "Follows incoming notes or a fixed pitch",
+      "Portamento and polyphony",
+      "Tuning support",
+      "Factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums"
+    ],
+    "notes": [
+      "The publisher's installer also places a tuning library in the system Library. The plugin runs without them, and the catalog does not install them."
+    ]
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://chowdsp.com/manuals/ChowKickManual.pdf",
+    "source": "https://github.com/Chowdhury-DSP/ChowKick"
+  },
+  "licence": {
+    "plugin": "BSD-3-Clause",
+    "source": "BSD-3-Clause",
+    "texts": [
+      "https://github.com/Chowdhury-DSP/ChowKick/blob/v1.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2020, jatinchowdhury18",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "989881e41560160f3addf77372a11ee5f1ebf83983a116a69224a973bb45838f",
+      "width": 1700,
+      "height": 1200,
+      "alt": "The ChowKick window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 95612,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "publishedAt": "2023-01-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ChowKick",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ChowKick.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 9749504,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4b696b35:43686f77",
+            "name": "ChowKick",
+            "plugin": "ChowKick"
+          }
+        ]
+      },
+      {
+        "name": "ChowKick.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 10240000,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f774b696b35",
+            "name": "ChowKick",
+            "plugin": "ChowKick"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 18907522,
+          "sha256": "de1833ac2bfd7f9d74ba61cb64f3fb7c600de348cba6b46d9c05c8df14d158f7",
+          "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Mac-1.2.0.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ChowKick.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "ChowKick.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Chowdhury-DSP/ChowKick",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Chowdhury-DSP/ChowKick"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Wolf Shaper
+
+**Draw your own distortion curve and hear it immediately.**
+
+![The Wolf Shaper window at its default settings](<1/media/editor.webp>)
+
+Wolf Shaper shows distortion for what it is: a line from input to output. Leave it straight and nothing happens. Bend it and harmonics appear, with the shape visible while you work.
+
+Bipolar mode shapes the positive and negative halves separately, warp controls deform the whole curve, and both can be automated for movement.
+
+## What it offers
+
+- Editable curve with several segment types
+- Unipolar and bipolar modes
+- Horizontal and vertical warp
+- Oversampling and DC removal
+- Pre-gain, wet and post-gain controls
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Wolf Plugins |
+| Type | Effect: Distortion, Waveshaper |
+| Licence | [GPL-3.0](<https://github.com/wolf-plugins/wolf-shaper/blob/v1.0.2/LICENSE>) |
+| Version | 1.0.2, of 2023-05-14 |
+| Website | [wolf-plugins.github.io/wolf-shaper/](<https://wolf-plugins.github.io/wolf-shaper/>) |
+| Source | [github.com/wolf-plugins/wolf-shaper](<https://github.com/wolf-plugins/wolf-shaper>) |
+| Formats | VST3 |
+| Its maker also has | CLAP, LV2, VST2, Standalone |
+| Oldest macOS | 10.12 |
+| Size on disk | 2 MB |
+| Package | `klang/wolf-shaper`, revision 1 |
+
+## Good to know
+
+- No Audio Unit is published, so Logic Pro cannot use it.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [wolf-shaper-v1.0.2-macos-universal.zip](<https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-macos-universal.zip>), 6 MB<br>SHA-256 `19bba017c8eed9b697712d0f1e769ab30eb785534c152e6783017735fe73de03`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `wolf-shaper.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `wolf-shaper.vst3` | Wolf Shaper | `2046504473616c637073577300000000` | no version | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |

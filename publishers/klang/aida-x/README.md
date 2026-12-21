@@ -1,0 +1,51 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# AIDA-X
+
+**A colourful amp-model player with a cabinet and tone section.**
+
+![The AIDA-X window at its default settings](<1/media/editor.webp>)
+
+AIDA-X plays neural models of amplifiers, pedals or complete chains and follows them with a cabinet impulse response. The tone section can sit before or after the model, as an amp or as a mixer would have it.
+
+It ships with a model and a cabinet, which makes it a friendly first step into captured amps.
+
+## What it offers
+
+- Loads trained amp, pedal and chain models
+- Cabinet simulation with impulse responses
+- Bass, middle, treble, depth and presence
+- Tone section before or after the model
+- Model and cabinet included
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Aida DSP |
+| Type | Effect: Guitar, Amp |
+| Licence | [GPL-3.0](<https://github.com/AidaDSP/AIDA-X/blob/1.1.0/LICENSE>) |
+| Version | 1.1.0, of 2024-02-01 |
+| Website | [aida-x.cc/](<https://aida-x.cc/>) |
+| Source | [github.com/AidaDSP/AIDA-X](<https://github.com/AidaDSP/AIDA-X>) |
+| Formats | AU, VST3 |
+| Its maker also has | CLAP, LV2, VST2, Standalone |
+| Oldest macOS | 10.15 |
+| Size on disk | 14 MB |
+| Package | `klang/aida-x`, revision 1 |
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [AIDA-X-1.1.0-macos-universal-10.15.dmg](<https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-macos-universal-10.15.dmg>), 15 MB<br>SHA-256 `cea68478ed1923e79e7285d75a90fe8074dafc1a8884ee0ba7c9d1c92814a226`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `AIDA-X.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `AIDA-X.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `AIDA-X.component` | AIDA-X | `61756678:41696458:41696461` | 1.1.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+| `AIDA-X.vst3` | AIDA-X | `2046504473616c636164696100000000` | no version | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |

@@ -1,0 +1,160 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/duskverb-2",
+  "revision": 1,
+  "product": {
+    "name": "DuskVerb 2",
+    "maker": "Dusk Audio",
+    "tagline": "A studio reverb unit with many engines and a decay that means what it says.",
+    "summary": "An algorithmic reverb in the form of a rack unit, with engines from plates and halls to gated, reverse and shimmer, and detailed control over each.",
+    "description": "DuskVerb 2 gathers a rack of reverbs behind one display. Pick an engine and a preset, then shape size, pre-delay, damping, modulation and early reflections from a panel that keeps the main decay control large.\n\nThe decay value follows the audible tail length, which makes matching a reverb to a tempo quick. Ducking keeps long tails out of the way of a vocal.",
+    "features": [
+      "Plates, halls, chambers, rooms, spring, gated, reverse and shimmer engines",
+      "Decay that follows the real tail length",
+      "Configurable early reflections",
+      "Built-in ducking",
+      "Filters and corrective EQ",
+      "Factory presets for every engine"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/duskverb-2-v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "3840c024e7e85fdde7e97ba08b85aa1e4bd5dd54614e8e8d41d05392b9b1b31b",
+      "width": 2000,
+      "height": 1334,
+      "alt": "The DuskVerb 2 window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 81136,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "duskverb-2-v1.1.0",
+    "publishedAt": "2026-11-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "DuskVerb 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "duskverb-2.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 8518656,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:44734476:4475736b",
+            "name": "DuskVerb 2",
+            "plugin": "DuskVerb 2"
+          }
+        ]
+      },
+      {
+        "name": "duskverb-2.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 8621056,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c63764473446b737544",
+            "name": "DuskVerb 2",
+            "plugin": "DuskVerb 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14943067,
+          "sha256": "e3d60cf275e1de651571830a57567ebc47e7c5ef6a4ccad1e665c3622f7897c6",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/duskverb-2-v1.1.0/duskverb-2-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "duskverb-2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "duskverb-2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "duskverb-2-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}

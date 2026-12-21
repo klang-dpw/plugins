@@ -1,0 +1,51 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# TIME-12
+
+**Bend time with a drawn curve: scratches, stutters and half-speed.**
+
+![The TIME-12 window at its default settings](<1/media/editor.webp>)
+
+TIME-12 moves the playback position along a curve. A rising line repeats, a falling one speeds up, and steps stutter. It is an easy way to add fills to a loop without editing audio.
+
+Patterns follow the beat, MIDI or transients, and twelve of them can be switched from the keyboard.
+
+## What it offers
+
+- Drawable time envelope
+- Twelve patterns switched by MIDI
+- Host sync, free rate, MIDI and audio triggers
+- Paint mode, sequencer and randomizer
+- Factory presets
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | tiagolr |
+| Type | Effect: Delay, Modulation |
+| Licence | [GPL-3.0](<https://github.com/tiagolr/time12/blob/v1.2.3/LICENSE>) |
+| Version | 1.2.3, of 2026-01-11 |
+| Website | [github.com/tiagolr/time12](<https://github.com/tiagolr/time12>) |
+| Source | [github.com/tiagolr/time12](<https://github.com/tiagolr/time12>) |
+| Formats | AU, VST3 |
+| Its maker also has | LV2 |
+| Oldest macOS | 10.13 |
+| Size on disk | 21 MB |
+| Package | `klang/time-12`, revision 1 |
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [time12-macos-v1.2.3.zip](<https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-macos-v1.2.3.zip>), 12 MB<br>SHA-256 `9066d0f46fe0cbce102296180d157a176708654b9d6488f6d616e9e3d5cf45e4`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `TIME-12.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `TIME-12.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `TIME-12.component` | TIME-12 | `61756d66:746d3132:54696c72` | 1.2.3 | By no developer (ad-hoc) |
+| `TIME-12.vst3` | TIME-12 | `abcdef019182faeb54696c72746d3132` | 1.2.3 | By no developer (ad-hoc) |

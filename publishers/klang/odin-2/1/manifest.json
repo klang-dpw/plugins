@@ -1,0 +1,168 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/odin-2",
+  "revision": 1,
+  "product": {
+    "name": "Odin 2",
+    "maker": "The Wave Warden",
+    "tagline": "A semi-modular powerhouse with a wooden frame and endless routing.",
+    "summary": "A 24-voice synthesizer with three flexible oscillators, modelled filters, effects and a large modulation matrix.",
+    "description": "Odin 2 invites exploration. Each of its three oscillators can be analog, wavetable, vector, FM, chip-style or drawn by hand, and two filters per voice can be routed in series or parallel before a global one.\n\nThe modulation matrix reaches nearly everything, and an arpeggiator and step sequencer add movement. It looks and sounds like far more than a free instrument.",
+    "features": [
+      "Three oscillators with many synthesis types",
+      "Two filters per voice and one global filter",
+      "Modulation matrix with scaling",
+      "Arpeggiator and step sequencer",
+      "Delay, phaser, chorus, flanger and reverb",
+      "Draw your own waveforms",
+      "24-voice polyphony"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "The publisher's installer creates a folder for user patches in the system Library. Saving patches there needs that folder."
+    ]
+  },
+  "links": {
+    "website": "https://thewavewarden.com/pages/odin-2",
+    "manual": null,
+    "source": "https://github.com/TheWaveWarden/odin2"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/TheWaveWarden/odin2/blob/v2.4.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Bundled font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "32b1255a6bd62cbd02211e454f0ffc7ea7ad6432f66670842e9aed47791b1b2e",
+      "width": 2000,
+      "height": 1540,
+      "alt": "The Odin 2 window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 196718,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.4.2",
+    "tag": "v2.4.2",
+    "publishedAt": "2026-12-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Odin 2",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Odin2.component",
+        "format": "AU",
+        "minimumMacos": "10.11",
+        "bytes": 77714432,
+        "reportedVersion": "2.4.2",
+        "components": [
+          {
+            "nativeId": "61756d75:4f44494e:57415741",
+            "name": "Odin2",
+            "plugin": "Odin 2"
+          }
+        ]
+      },
+      {
+        "name": "Odin2.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.11",
+        "bytes": 77769728,
+        "reportedVersion": "2.4.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb574157414f44494e",
+            "name": "Odin2",
+            "plugin": "Odin 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 132678614,
+          "sha256": "b535ec02ca12cbbffc094c1dade69149d3ac711b3da77a5a874b77699370b6f5",
+          "url": "https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2MacInstaller.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Odin2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Odin2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/TheWaveWarden/odin2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/TheWaveWarden/odin2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chow-centaur",
+  "revision": 1,
+  "product": {
+    "name": "ChowCentaur",
+    "maker": "chowdsp",
+    "tagline": "A famously transparent overdrive pedal, modelled three ways.",
+    "summary": "An overdrive modelled on a sought-after guitar pedal, with three knobs and a switch between circuit modelling and a neural network.",
+    "description": "ChowCentaur has the three knobs of the pedal it studies: gain, tone and level. At low gain it fattens without hiding the guitar, and higher up it turns into a smooth, mid-forward drive.\n\nThe model began as a university project and can run as a traditional circuit simulation or as a recurrent neural network. Compare the two with one menu.",
+    "features": [
+      "Three-knob pedal layout",
+      "Traditional circuit model or neural network",
+      "Mono and stereo operation",
+      "Bypass inside the plugin",
+      "Very low processor use"
+    ],
+    "categories": [
+      "Overdrive",
+      "Guitar"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": null,
+    "source": "https://github.com/jatinchowdhury18/KlonCentaur"
+  },
+  "licence": {
+    "plugin": "BSD-3-Clause",
+    "source": "BSD-3-Clause",
+    "texts": [
+      "https://github.com/jatinchowdhury18/KlonCentaur/blob/v1.4.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2020, jatinchowdhury18",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c5884efe024bf6e6f31bd17480f48ade96124b04cab3212c034c2de3398fcd91",
+      "width": 1000,
+      "height": 540,
+      "alt": "The ChowCentaur window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 34602,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.4.0",
+    "tag": "v1.4.0",
+    "publishedAt": "2021-05-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ChowCentaur",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ChowCentaur.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 7158784,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "61756678:43747231:43686f77",
+            "name": "ChowCentaur",
+            "plugin": "ChowCentaur"
+          }
+        ]
+      },
+      {
+        "name": "ChowCentaur.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 7528448,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f7743747231",
+            "name": "ChowCentaur",
+            "plugin": "ChowCentaur"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 12346745,
+          "sha256": "8b8c876cc9429d1c9d51d25a08fa3513398370b6b527067cb5d3982ca988bf3e",
+          "url": "https://github.com/jatinchowdhury18/KlonCentaur/releases/download/v1.4.0/ChowCentaur-Mac-1.4.0.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ChowCentaur.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "ChowCentaur.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/jatinchowdhury18/KlonCentaur",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/jatinchowdhury18/KlonCentaur"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/multi-q",
+  "revision": 1,
+  "product": {
+    "name": "Multi-Q",
+    "maker": "Dusk Audio",
+    "tagline": "One equalizer, three characters: clean digital, British console and tube.",
+    "summary": "An eight-band equalizer that switches between a precise digital mode, a console mode and a warm tube mode, with a real-time analyzer and draggable bands.",
+    "description": "In its digital mode Multi-Q is a modern parametric equalizer: eight coloured bands on a large graph, each with its own routing to left, right, mid or side, and dynamics per band when a static cut is too much.\n\nSwitch the mode and the same window becomes a console equalizer with two voicings or a tube equalizer with harmonic colour. It suits anyone who would rather learn one plugin well than open three.",
+    "features": [
+      "Digital, British and Tube modes",
+      "Eight bands with per-band mid/side routing",
+      "Dynamic behaviour per band",
+      "Real-time spectrum analyzer, before or after the EQ",
+      "Per-band saturation",
+      "Oversampling for high-frequency accuracy"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://duskaudio.com/plugins/multi-q/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/multi-q-v0.10.11/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "016cc4a4e730d8d512e61e1274cd295faf7fab8996a722553119376ab499da25",
+      "width": 2000,
+      "height": 1334,
+      "alt": "The Multi-Q window with a few bands set",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 81314,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.10.11",
+    "tag": "multi-q-v0.10.11",
+    "publishedAt": "2026-12-13",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Multi-Q",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Multi-Q.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 21826560,
+        "reportedVersion": "0.10.11",
+        "components": [
+          {
+            "nativeId": "61756678:4d756c51:4475736b",
+            "name": "Multi-Q",
+            "plugin": "Multi-Q"
+          }
+        ]
+      },
+      {
+        "name": "Multi-Q.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 22588416,
+        "reportedVersion": "0.10.11",
+        "components": [
+          {
+            "nativeId": "5653544d756c516d756c74692d710000",
+            "name": "Multi-Q",
+            "plugin": "Multi-Q"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 23644035,
+          "sha256": "ef1969c7e4984c84907c9211e970b2c2d1aed2e3364949da8b831ec51f0ccfaf",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/multi-q-v0.10.11/multi-q-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Multi-Q.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Multi-Q.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Multi-Q.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "multi-q-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}

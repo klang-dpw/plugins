@@ -1,0 +1,53 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# ChowMatrix
+
+**A delay that grows like a tree, one branch at a time.**
+
+![The ChowMatrix window at its default settings](<1/media/editor.webp>)
+
+ChowMatrix starts with two nodes. Give one a child and its echoes feed the next, and soon a simple tap turns into a pattern nobody would have programmed on purpose. Drag nodes to set time and position.
+
+The insanity control modulates everything by the amount the name suggests, and randomize is there for when you run out of ideas. Solo and mute make sense of it afterwards.
+
+## What it offers
+
+- Unlimited tree of delay nodes
+- Time, feedback, pan, filter, distortion and pitch per node
+- Drag nodes on a graph
+- Global insanity modulation
+- Randomize, solo and mute
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | chowdsp |
+| Type | Effect: Delay, Sound design |
+| Licence | [BSD-3-Clause](<https://github.com/Chowdhury-DSP/chowmatrix/blob/v1.3.0/LICENSE>) |
+| Copyright | Copyright (c) 2020, jatinchowdhury18 |
+| Version | 1.3.0, of 2021-12-21 |
+| Website | [chowdsp.com/products.html](<https://chowdsp.com/products.html>) |
+| Manual | [chowdsp.com/manuals/ChowMatrixManual.pdf](<https://chowdsp.com/manuals/ChowMatrixManual.pdf>) |
+| Source | [github.com/Chowdhury-DSP/chowmatrix](<https://github.com/Chowdhury-DSP/chowmatrix>) |
+| Formats | AU, VST3 |
+| Its maker also has | AAX, VST2, Standalone |
+| Oldest macOS | 10.12 |
+| Size on disk | 22 MB |
+| Package | `klang/chow-matrix`, revision 1 |
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [ChowMatrix-Mac-1.3.0.dmg](<https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Mac-1.3.0.dmg>), 17 MB<br>SHA-256 `11705e4cfb023525e8b6830fb29feb046eac05688428a12a8fdad48dc9a9fdcf`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `ChowMatrix.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `ChowMatrix.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `ChowMatrix.component` | ChowMatrix | `61756678:73706733:43686f77` | 1.3.0 | Signed and notarized, team `46MK76T24B` |
+| `ChowMatrix.vst3` | ChowMatrix | `abcdef019182faeb43686f7773706733` | 1.3.0 | Signed and notarized, team `46MK76T24B` |

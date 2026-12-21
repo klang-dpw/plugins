@@ -1,0 +1,100 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/amsynth",
+  "revision": 1,
+  "product": {
+    "name": "amsynth",
+    "maker": "Nick Dowell and contributors",
+    "tagline": "A direct, classic virtual analog synth with hundreds of sounds.",
+    "summary": "A straightforward subtractive synthesizer with two oscillators, one filter and everything on a single panel.",
+    "description": "amsynth has been around for more than two decades, and its charm is how little stands between you and the sound. Two oscillators, a resonant filter, two envelopes and one modulation oscillator cover basses, leads and pads.\n\nBuilt-in distortion and reverb finish the job, and hundreds of presets in several banks show its range.",
+    "features": [
+      "Two oscillators with hard sync",
+      "Low-pass, high-pass, band-pass and notch filter",
+      "Two envelopes and one modulation oscillator",
+      "Mono, poly and legato modes",
+      "Built-in distortion and reverb",
+      "Hundreds of presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [
+      "The window and the factory presets need files in the system Library, which takes an administrator's password. Without them the window shows an error.",
+      "Only the Audio Unit is published for macOS.",
+      "There is no picture yet: the system files were not installed on the Mac that took the pictures."
+    ]
+  },
+  "links": {
+    "website": "https://amsynth.github.io/",
+    "manual": null,
+    "source": "https://github.com/amsynth/amsynth"
+  },
+  "licence": {
+    "plugin": "GPL-2.0",
+    "source": "GPL-2.0",
+    "texts": [
+      "https://github.com/amsynth/amsynth/blob/release-2.0.1/COPYING"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [],
+  "release": {
+    "version": "2.0.1",
+    "tag": "release-2.0.1",
+    "publishedAt": "2026-11-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "amsynth",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "amsynth.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 5508096,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "61756d75:416d7379:4e696364",
+            "name": "amsynth",
+            "plugin": "amsynth"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [],
+  "updates": {
+    "repository": "https://github.com/amsynth/amsynth",
+    "tagPrefix": "release-",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/amsynth/amsynth"
+      }
+    ]
+  }
+}

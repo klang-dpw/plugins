@@ -1,0 +1,160 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ripplerx",
+  "revision": 1,
+  "product": {
+    "name": "RipplerX",
+    "maker": "tiagolr",
+    "tagline": "Mallets, strings and bells from two physical resonators.",
+    "summary": "A physically modelled instrument that strikes or blows on virtual strings, bars, plates and tubes, with two resonators that can feed each other.",
+    "description": "RipplerX builds sounds the way objects do. A mallet or a burst of noise excites a resonator, and its material, tone and damping decide whether you hear a marimba, a glass bowl or something that never existed.\n\nAdd a second resonator in series or parallel for body and complexity. It can also process audio, turning a drum loop into tuned metal.",
+    "features": [
+      "Two resonators in series or parallel",
+      "Nine models, including strings, bars, plates, drumheads and tubes",
+      "Mallet and noise exciters",
+      "Material, inharmonicity, ratio and tone controls",
+      "Up to 64 partials per resonator",
+      "Audio input as exciter"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/ripplerx",
+    "manual": null,
+    "source": "https://github.com/tiagolr/ripplerx"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/ripplerx/blob/v1.5.20/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "067f945230b732cce7fed449b7f43dec03c0ab246f8faac9f705f91d9bdf2006",
+      "width": 1300,
+      "height": 970,
+      "alt": "The RipplerX window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 60522,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.5.20",
+    "tag": "v1.5.20",
+    "publishedAt": "2026-12-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "RipplerX",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "RipplerX.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14078976,
+        "reportedVersion": "1.5.20",
+        "components": [
+          {
+            "nativeId": "61756d75:52697078:54696c72",
+            "name": "RipplerX",
+            "plugin": "RipplerX"
+          }
+        ]
+      },
+      {
+        "name": "RipplerX.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 14112768,
+        "reportedVersion": "1.5.20",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7252697078",
+            "name": "RipplerX",
+            "plugin": "RipplerX"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15866589,
+          "sha256": "e4c10effa1fa4ea0eec26c1a0931c2ceca9100c6fffbdc93713e8502d2b7c15a",
+          "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-macos-v1.5.20.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "RipplerX.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "RipplerX.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/ripplerx",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/ripplerx"
+      }
+    ]
+  }
+}

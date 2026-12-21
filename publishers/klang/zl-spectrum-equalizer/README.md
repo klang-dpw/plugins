@@ -1,0 +1,56 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# ZL Spectrum Equalizer
+
+**A dynamic equalizer that reacts frequency by frequency.**
+
+![The ZL Spectrum Equalizer window with a few bands set](<1/media/editor.webp>)
+
+ZL Spectrum Equalizer looks like its sibling, but its dynamics run in the frequency domain. A dynamic band follows each part of the spectrum on its own, so a harsh note can be controlled while its neighbours stay untouched.
+
+Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing and tilt decide how surgical it is and how much latency it adds.
+
+## What it offers
+
+- Up to 24 linear-phase bands
+- Per-frequency dynamics with threshold, attack and release
+- Ten filter types and five stereo modes
+- Selectable spectral resolution
+- Side-chain smoothing and tilt
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | ZL Audio |
+| Type | Effect: EQ, Dynamic EQ, Spectral |
+| Licence | [AGPL-3.0](<https://github.com/ZL-Audio/ZLSpectrumEqualizer/blob/0.1.2/LICENSE.md>) |
+| Version | 0.1.2, of 2026-11-09 |
+| Website | [zl-audio.github.io/plugins/zlspeceq/](<https://zl-audio.github.io/plugins/zlspeceq/>) |
+| Manual | [zl-audio.github.io/plugins/zlspeceq/manual/](<https://zl-audio.github.io/plugins/zlspeceq/manual/>) |
+| Source | [github.com/ZL-Audio/ZLSpectrumEqualizer](<https://github.com/ZL-Audio/ZLSpectrumEqualizer>) |
+| Formats | AU, VST3 |
+| Oldest macOS | 12.0 |
+| Size on disk | 16 MB |
+| Package | `klang/zl-spectrum-equalizer`, revision 1 |
+
+## Good to know
+
+- Apple silicon and Intel have separate downloads.
+
+## Without an installer
+
+1. Download the files for your Mac, and compare the digest:
+   - Intel: [ZL.Spectrum.Equalizer-0.1.2-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-x86-64.dmg>), 7 MB<br>SHA-256 `7a86445b239421cb4c77745494579f675cd7b4dacdf3e0a855ce864cbd1acda3`
+   - Apple silicon: [ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg>), 6 MB<br>SHA-256 `bbb1be4f72fda6242a0eb6225291eab2c2204d4286aa2891f1ecc3c1a3c6dca7`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `ZL Spectrum Equalizer.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `ZL Spectrum Equalizer.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `ZL Spectrum Equalizer.component` | ZL Spectrum Equalizer | `61756678:53657175:5a6c6975` | 0.1.2 | By no developer (ad-hoc) |
+| `ZL Spectrum Equalizer.vst3` | ZL Spectrum Equalizer | `abcdef019182faeb5a6c697553657175` | 0.1.2 | By no developer (ad-hoc) |

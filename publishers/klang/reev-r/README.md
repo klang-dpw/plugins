@@ -1,0 +1,56 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# REEV-R
+
+**Convolution reverb with a drawable envelope on the send and the tail.**
+
+![The REEV-R window at its default settings](<1/media/editor.webp>)
+
+REEV-R loads impulse responses and lets you stretch, trim, reverse and equalize them. What sets it apart is the pattern editor. One envelope controls what reaches the reverb and another controls what comes out.
+
+Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. Twelve patterns can be switched by MIDI notes.
+
+## What it offers
+
+- Convolution with your own impulse responses
+- Stretch, trim, reverse, attack and decay
+- Equalizer for tone and for decay
+- Drawable envelopes before and after the reverb
+- Twelve patterns switched by MIDI
+- Audio and MIDI triggers
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | tiagolr |
+| Type | Effect: Reverb, Modulation |
+| Licence | [GPL-3.0](<https://github.com/tiagolr/reevr/blob/v1.4.0/LICENSE>) |
+| Version | 1.4.0, of 2026-01-22 |
+| Website | [github.com/tiagolr/reevr](<https://github.com/tiagolr/reevr>) |
+| Source | [github.com/tiagolr/reevr](<https://github.com/tiagolr/reevr>) |
+| Formats | AU, VST3 |
+| Its maker also has | LV2 |
+| Oldest macOS | 10.13 |
+| Size on disk | 32 MB |
+| Package | `klang/reev-r`, revision 1 |
+
+## Good to know
+
+- The Audio Unit fails Apple's validation tool on Intel (a parameter does not keep its value), so Logic Pro may refuse it. The VST3 works.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [reevr-macos-v1.4.0.zip](<https://github.com/tiagolr/reevr/releases/download/v1.4.0/reevr-macos-v1.4.0.zip>), 19 MB<br>SHA-256 `92e069e942ac0f286169b32d0fd175483a10e07da6470a3582c93cc8a741c9e3`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `REEV-R.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `REEV-R.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `REEV-R.component` | REEV-R | `61756d66:72656576:54696c72` | 1.4.0 | By no developer (ad-hoc) |
+| `REEV-R.vst3` | REEV-R | `abcdef019182faeb54696c7272656576` | 1.4.0 | By no developer (ad-hoc) |

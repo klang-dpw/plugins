@@ -1,0 +1,180 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jc303",
+  "revision": 1,
+  "product": {
+    "name": "JC303",
+    "maker": "midilab",
+    "tagline": "The squelching silver bass box, with a sequencer and pedals inside.",
+    "summary": "An acid bass synthesizer with the classic knobs, a sixteen-step sequencer, several filter models and a neural overdrive.",
+    "description": "JC303 has the controls that made acid: cutoff, resonance, envelope, decay and accent, on a silver panel with a smile. Program the built-in sequencer with slides and accents, or play it from your host.\n\nModifications go beyond the original with extra oscillator models, alternative filters, a modulation section and modelled drive pedals.",
+    "features": [
+      "Classic acid bass controls",
+      "Sixteen-step sequencer with accent, slide and tie",
+      "Eight filter models",
+      "Extra oscillator models",
+      "Neural overdrive with several pedals",
+      "Four-slot modulation matrix"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Bass"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://midilab.co/jc303/",
+    "manual": null,
+    "source": "https://github.com/midilab/jc303"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/midilab/jc303/blob/v0.14.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (C) 2023 Romulo Silva",
+    "thirdParty": [
+      {
+        "name": "Open303 sound engine, Copyright (c) 2009 Robin Schmidt",
+        "licence": "MIT"
+      },
+      {
+        "name": "Aciduino sequencer",
+        "licence": "MIT"
+      },
+      {
+        "name": "Some filter files",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "name": "Neural overdrive, ported from BYOD",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "bded9fe72ea5eea8659c96b258e819e3b462b212859885ced4e59f66aa94c5dc",
+      "width": 1860,
+      "height": 1080,
+      "alt": "The JC303 window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 151728,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.14.1",
+    "tag": "v0.14.1",
+    "publishedAt": "2026-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JC303",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JC303.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 27961344,
+        "reportedVersion": "0.14.1",
+        "components": [
+          {
+            "nativeId": "61756d75:4a333033:4d6c6162",
+            "name": "JC303",
+            "plugin": "JC303"
+          }
+        ]
+      },
+      {
+        "name": "JC303.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 27976704,
+        "reportedVersion": "0.14.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d6c61624a333033",
+            "name": "JC303",
+            "plugin": "JC303"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 69329928,
+          "sha256": "04c9430614515ed608c3c4da017acf9186844396248764918ebedcaf9f107e6d",
+          "url": "https://github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-macos_universal-plugins.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JC303.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "JC303.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/midilab/jc303",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/midilab/jc303"
+      }
+    ]
+  }
+}

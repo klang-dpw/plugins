@@ -1,0 +1,157 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/rev-246",
+  "revision": 1,
+  "product": {
+    "name": "REV-246",
+    "maker": "tehguitarist",
+    "tagline": "Dense, grainy digital reverb from the age of levers and red LEDs.",
+    "summary": "A reverb inspired by a rare studio unit of the 1980s, with five programmes, six levers, switchable 16-bit character and modern width and ducking.",
+    "description": "REV-246 is a reverb you play with your hands. Six levers set filtering, reflections and how decay behaves at low and high frequencies, while glowing readouts show the values. The tails are smooth and thick, with a little grit.\n\nSwitch the 16-bit stage or the transformer on and off to choose how much period character you want. A non-linear programme covers gated and reversed drums, and width, ducking and presets bring it up to date.",
+    "features": [
+      "Five programmes from tight rooms to long cathedrals",
+      "Six levers with stepped values",
+      "Switchable 16-bit and transformer stages",
+      "Non-linear programme for gated sounds",
+      "Input-keyed ducker and width control",
+      "65 factory presets"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tehguitarist/REV-246",
+    "manual": null,
+    "source": "https://github.com/tehguitarist/REV-246"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/tehguitarist/REV-246/blob/plugin-v1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "21c5514e23cb62598e4aded7401ed637d29caf2c559c650122eaf3c71a3b0194",
+      "width": 2000,
+      "height": 876,
+      "alt": "The REV-246 window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 189844,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "plugin-v1.0.3",
+    "publishedAt": "2026-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "REV-246",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "REV-246.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 16431104,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756678:52763234:4c707263",
+            "name": "REV-246",
+            "plugin": "REV-246"
+          }
+        ]
+      },
+      {
+        "name": "REV-246.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 16449536,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4c70726352763234",
+            "name": "REV-246",
+            "plugin": "REV-246"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20307216,
+          "sha256": "11c5f641ad907835644c56da9c86fb5434b76e6c07b236a7940e3f1e8a96dbe8",
+          "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-Universal-v1.0.3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "REV-246.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        },
+        {
+          "bundle": "REV-246.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tehguitarist/REV-246",
+    "tagPrefix": "plugin-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tehguitarist/REV-246"
+      }
+    ]
+  }
+}

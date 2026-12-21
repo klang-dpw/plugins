@@ -1,0 +1,186 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-equalizer-2",
+  "revision": 1,
+  "product": {
+    "name": "ZL Equalizer 2",
+    "maker": "ZL Audio",
+    "tagline": "A fast, precise dynamic equalizer with up to 24 bands.",
+    "summary": "A modern dynamic equalizer with up to 24 bands, six filter structures and a fluid interface built around the curve.",
+    "description": "ZL Equalizer 2 puts the curve first. Double-click to add a band, drag it into place, and make any band dynamic with its own threshold, attack, release and side-chain filter. Collision detection points out where two signals fight for the same range.\n\nUnder the surface it works in 64-bit floating point with de-cramped filters, so high-frequency curves keep their shape near the top of the spectrum. Choose minimum phase for everyday work, or another structure when phase matters.",
+    "features": [
+      "Up to 24 bands, each static or dynamic",
+      "11 filter types and seven slopes",
+      "Five stereo modes, including mid and side",
+      "Six filter structures, from minimum phase to linear phase",
+      "Side-chain filter per dynamic band",
+      "Collision detection against another track"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlequalizer2/",
+    "manual": "https://zl-audio.github.io/plugins/zlequalizer2/manual/",
+    "source": "https://github.com/ZL-Audio/ZLEqualizer"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLEqualizer/blob/1.4.2/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "28d6ddd484480fde93306ec9bcf6f6c576ffdb153d260e3afffad82d338ad9a5",
+      "width": 1200,
+      "height": 742,
+      "alt": "The ZL Equalizer 2 window with a few bands set",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 32578,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.4.2",
+    "tag": "1.4.2",
+    "publishedAt": "2026-11-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Equalizer 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Equalizer 2.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 10131456,
+        "reportedVersion": "1.4.2",
+        "components": [
+          {
+            "nativeId": "61756678:45717532:5a6c6975",
+            "name": "ZL Equalizer 2",
+            "plugin": "ZL Equalizer 2"
+          }
+        ]
+      },
+      {
+        "name": "ZL Equalizer 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 10146816,
+        "reportedVersion": "1.4.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c697545717532",
+            "name": "ZL Equalizer 2",
+            "plugin": "ZL Equalizer 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 12899502,
+          "sha256": "734eecee702bdb3d59651618393805fa9d3bbc97fe0df046b4a77090aacad25f",
+          "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-x86-64.dmg"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "dmg",
+          "bytes": 11413507,
+          "sha256": "12122f35b25d3707aac19e83ee9d57a47e7257962c92e40650392bb2e1b95fff",
+          "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-arm64.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Equalizer 2.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Equalizer 2.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Equalizer 2.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Equalizer 2.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLEqualizer",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLEqualizer"
+      }
+    ]
+  }
+}

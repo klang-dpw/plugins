@@ -1,0 +1,161 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chow-multitool",
+  "revision": 1,
+  "product": {
+    "name": "ChowMultiTool",
+    "maker": "chowdsp",
+    "tagline": "A pocket knife of audio tools behind one menu.",
+    "summary": "A set of practical tools in one plugin: equalizers, a signal generator, a waveshaper, a band splitter and several precise filters.",
+    "description": "ChowMultiTool collects the small things that rarely justify their own plugin. Select a tool from the menu and the window becomes an equalizer, a drawable waveshaper, a test-tone generator or a band splitter.\n\nIt opens on its title page with no tool selected, so it does nothing until you ask. Presets are stored per tool.",
+    "features": [
+      "Digital and analog-style equalizers",
+      "Drawable waveshaper",
+      "Signal generator",
+      "Band splitter",
+      "Brick-wall and state-variable filters"
+    ],
+    "categories": [
+      "Utility",
+      "EQ",
+      "Filter"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": null,
+    "source": "https://github.com/Chowdhury-DSP/ChowMultiTool"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Chowdhury-DSP/ChowMultiTool/blob/v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d8c926c8f7a75bc7e2ccecd8dd63081dd8ecf0e8278054e7059246a419ec9eb5",
+      "width": 1500,
+      "height": 1000,
+      "alt": "The ChowMultiTool window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 39366,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2024-02-13",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ChowMultiTool",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ChowMultiTool.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 36008960,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d66:4d6c7434:43686f77",
+            "name": "ChowMultiTool",
+            "plugin": "ChowMultiTool"
+          }
+        ]
+      },
+      {
+        "name": "ChowMultiTool.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 36489216,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f774d6c7434",
+            "name": "ChowMultiTool",
+            "plugin": "ChowMultiTool"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 30594689,
+          "sha256": "d56bd047d8d833306890ebc05102f1d4da31045d1986982caf571c98cdf3f747",
+          "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Mac-1.1.0.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ChowMultiTool.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "ChowMultiTool.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Chowdhury-DSP/ChowMultiTool",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Chowdhury-DSP/ChowMultiTool"
+      }
+    ]
+  }
+}

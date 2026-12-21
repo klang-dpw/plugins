@@ -1,0 +1,181 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/master-me",
+  "revision": 1,
+  "product": {
+    "name": "master_me",
+    "maker": "Klaus Scheuermann",
+    "tagline": "Automatic mastering for streams, podcasts and broadcasts.",
+    "summary": "A complete mastering chain that levels, balances and limits a live signal by itself, with an easy mode for everyone and an expert mode for engineers.",
+    "description": "master_me was made by a mastering engineer who wanted live streams to sound better. Choose a preset such as speech or music, set the loudness target, and it looks after the rest continuously: levelling, equalization, compression and limiting.\n\nExpert mode opens each stage. Use it on a stream output, a podcast, or a rough mix that needs to stand next to finished records.",
+    "features": [
+      "Automatic levelling to a loudness target",
+      "Easy and expert modes",
+      "Gate, equalizer, levelling and compression stages",
+      "Multiband mid/side compressor",
+      "Limiter and brick wall",
+      "Presets for speech and music platforms"
+    ],
+    "categories": [
+      "Mastering",
+      "Loudness"
+    ],
+    "notes": [
+      "The bundles of release 1.3.1 report version 1.0.0."
+    ]
+  },
+  "links": {
+    "website": "https://master-me.com/",
+    "manual": null,
+    "source": "https://github.com/trummerschlunk/master_me"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/trummerschlunk/master_me/blob/1.3.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "495c50294b1f335cd29c6d96b04c0e45033c5754b1aa224c97378902251cfa8f",
+      "width": 2000,
+      "height": 1160,
+      "alt": "The master_me window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 82392,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.3.1",
+    "tag": "1.3.1",
+    "publishedAt": "2025-07-02",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "master_me",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "master_me.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 4126720,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:536e6447:4b6c5363",
+            "name": "master_me",
+            "plugin": "master_me"
+          }
+        ]
+      },
+      {
+        "name": "master_me.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 4189184,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c6347646e5300000000",
+            "name": "master_me",
+            "plugin": "master_me"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 12811088,
+          "sha256": "8c092dce8afcb462e573c88fcda184797967fa82ecd839372509d2916da014b5",
+          "url": "https://github.com/trummerschlunk/master_me/releases/download/1.3.1/master_me-1.3.1-macos-universal.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "master_me.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "master_me.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "master_me.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "master_me.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/trummerschlunk/master_me",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/trummerschlunk/master_me"
+      }
+    ]
+  }
+}

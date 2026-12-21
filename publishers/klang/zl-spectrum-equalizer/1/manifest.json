@@ -1,0 +1,184 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-spectrum-equalizer",
+  "revision": 1,
+  "product": {
+    "name": "ZL Spectrum Equalizer",
+    "maker": "ZL Audio",
+    "tagline": "A dynamic equalizer that reacts frequency by frequency.",
+    "summary": "A linear-phase equalizer whose dynamic bands work inside the spectrum, taming resonances where they appear instead of turning down the whole band.",
+    "description": "ZL Spectrum Equalizer looks like its sibling, but its dynamics run in the frequency domain. A dynamic band follows each part of the spectrum on its own, so a harsh note can be controlled while its neighbours stay untouched.\n\nUse it on bright vocals, ringing drums and dense mixes. Resolution, smoothing and tilt decide how surgical it is and how much latency it adds.",
+    "features": [
+      "Up to 24 linear-phase bands",
+      "Per-frequency dynamics with threshold, attack and release",
+      "Ten filter types and five stereo modes",
+      "Selectable spectral resolution",
+      "Side-chain smoothing and tilt"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Spectral"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlspeceq/",
+    "manual": "https://zl-audio.github.io/plugins/zlspeceq/manual/",
+    "source": "https://github.com/ZL-Audio/ZLSpectrumEqualizer"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLSpectrumEqualizer/blob/0.1.2/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "0f5bbfd7f9492a73ac968192029ea0735ee3cda8d7530c6f9d62fd3f533e2f48",
+      "width": 1200,
+      "height": 742,
+      "alt": "The ZL Spectrum Equalizer window with a few bands set",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 32448,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.2",
+    "tag": "0.1.2",
+    "publishedAt": "2026-11-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Spectrum Equalizer",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Spectrum Equalizer.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 8145920,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "61756678:53657175:5a6c6975",
+            "name": "ZL Spectrum Equalizer",
+            "plugin": "ZL Spectrum Equalizer"
+          }
+        ]
+      },
+      {
+        "name": "ZL Spectrum Equalizer.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 8158208,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c697553657175",
+            "name": "ZL Spectrum Equalizer",
+            "plugin": "ZL Spectrum Equalizer"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 6672487,
+          "sha256": "7a86445b239421cb4c77745494579f675cd7b4dacdf3e0a855ce864cbd1acda3",
+          "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-x86-64.dmg"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "dmg",
+          "bytes": 5808458,
+          "sha256": "bbb1be4f72fda6242a0eb6225291eab2c2204d4286aa2891f1ecc3c1a3c6dca7",
+          "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Spectrum Equalizer.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Spectrum Equalizer.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Spectrum Equalizer.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Spectrum Equalizer.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLSpectrumEqualizer",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/six-sines",
+  "revision": 1,
+  "product": {
+    "name": "Six Sines",
+    "maker": "BaconPaul",
+    "tagline": "Six sine waves, modulating each other in every direction.",
+    "summary": "A compact synthesizer that explores phase, frequency and amplitude modulation between six operators, laid out as a matrix you can see.",
+    "description": "Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.\n\nIt is small, fast and expressive, with solid support for modern controllers. A second version sends the operators to separate outputs.",
+    "features": [
+      "Six operators with a full modulation matrix",
+      "Envelope and oscillator per operator and per connection",
+      "Phase, ring and amplitude modulation",
+      "Expressive MIDI support",
+      "Macros and assignable modulation",
+      "Multi-output version included"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [
+      "The bundles of release 1.2.1 report version 1.2.0."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/baconpaul/six-sines",
+    "manual": "https://github.com/baconpaul/six-sines/blob/main/doc/manual.md",
+    "source": "https://github.com/baconpaul/six-sines"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/baconpaul/six-sines/blob/v1.2.1/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2019-2020, Paul Walker",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "5225d3dbecc0eca37e2d6413d7feab8e9b125c8f9a9b59c9e948bb8199f23534",
+      "width": 2000,
+      "height": 1317,
+      "alt": "The Six Sines window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 91950,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "publishedAt": "2026-07-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Six Sines",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Six Sines.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 63560704,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756d75:7378376e:4263504c",
+            "name": "Six Sines, Seven Outs",
+            "plugin": "Six Sines"
+          },
+          {
+            "nativeId": "61756d75:7378536e:4263504c",
+            "name": "Six Sines",
+            "plugin": "Six Sines"
+          }
+        ]
+      },
+      {
+        "name": "Six Sines.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 63970304,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "37a66d34e2835683b952cd15e50baa6c",
+            "name": "Six Sines, Seven Outs",
+            "plugin": "Six Sines"
+          },
+          {
+            "nativeId": "48c6d230aacc57ba976d20deff9b93c1",
+            "name": "Six Sines",
+            "plugin": "Six Sines"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 63165016,
+          "sha256": "2da3de486551da88e06162a90ef917019c46a25c01d1ec0cdf5e0416b7394d6c",
+          "url": "https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Six Sines.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        },
+        {
+          "bundle": "Six Sines.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/baconpaul/six-sines",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/baconpaul/six-sines"
+      }
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-compressor",
+  "revision": 1,
+  "product": {
+    "name": "ZL Compressor",
+    "maker": "ZL Audio",
+    "tagline": "A transparent, visual compressor that also expands and shapes.",
+    "summary": "A precise dynamics processor with four compression styles, four processing directions and a live display of what it does to the signal.",
+    "description": "ZL Compressor shows the signal, its level and the gain change on one scrolling display, so you set it by eye as well as by ear. Compress downwards, inflate upwards, expand or shape: the same controls cover all four directions.\n\nA side-chain equalizer with eight bands decides what the detector hears, and lookahead and oversampling keep fast settings clean. It is a good first choice when you want control without colour.",
+    "features": [
+      "Compress, inflate, expand and shape",
+      "Four processor styles",
+      "Eight-band side-chain equalizer",
+      "Lookahead and up to 8x oversampling",
+      "Optional clipper after the compressor",
+      "Peak and RMS display in real time"
+    ],
+    "categories": [
+      "Compressor",
+      "Expander"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlcompressor/",
+    "manual": "https://zl-audio.github.io/plugins/zlcompressor/manual/",
+    "source": "https://github.com/ZL-Audio/ZLCompressor"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLCompressor/blob/0.6.1/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "774d09e8c4faf061aeb861eb6431b31b16992977cd48b25b3545b25cb68df76d",
+      "width": 1200,
+      "height": 742,
+      "alt": "The ZL Compressor window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 26500,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.6.1",
+    "tag": "0.6.1",
+    "publishedAt": "2026-09-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Compressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Compressor.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 8386560,
+        "reportedVersion": "0.6.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f6d70:5a6c6975",
+            "name": "ZL Compressor",
+            "plugin": "ZL Compressor"
+          }
+        ]
+      },
+      {
+        "name": "ZL Compressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 8397824,
+        "reportedVersion": "0.6.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c6975436f6d70",
+            "name": "ZL Compressor",
+            "plugin": "ZL Compressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 14112081,
+          "sha256": "f3398bf867c30713c20a3e295a1b204b7dee725c4bd33f9705b0a52ddc6b4e8e",
+          "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-x86-64.dmg"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "dmg",
+          "bytes": 12527352,
+          "sha256": "7a38ed5a54aea2300ee430decbd261d5c6539573ff6e7d56071bc49ce3d6df0d",
+          "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-arm64.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Compressor.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Compressor.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Compressor.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Compressor.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLCompressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLCompressor"
+      }
+    ]
+  }
+}

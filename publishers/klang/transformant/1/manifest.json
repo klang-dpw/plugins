@@ -1,0 +1,140 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/transformant",
+  "revision": 1,
+  "product": {
+    "name": "Transformant",
+    "maker": "igorski.nl",
+    "tagline": "Make any sound speak in vowels, then wreck its voice.",
+    "summary": "A stereo formant filter that moves between vowels on each side, with oscillators for movement and a distortion stage for damage.",
+    "description": "Transformant gives a synth or guitar a mouth. Pick a vowel for the left and one for the right, let the oscillators sweep between them, and the sound starts to talk.\n\nCrush or drive the result before or after the filter. It turns one held note into a part.",
+    "features": [
+      "Independent vowel control for left and right",
+      "One oscillator per side, with sync",
+      "Bit crushing or wave shaping",
+      "Distortion before or after the filter",
+      "Wet and dry mix"
+    ],
+    "categories": [
+      "Filter",
+      "Formant",
+      "Distortion"
+    ],
+    "notes": [
+      "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/plugins/transformant",
+    "manual": null,
+    "source": "https://github.com/igorski/transformant"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/igorski/transformant/blob/1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2018 Igor Zinken",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "b627b64f5ddd27693285eb17a6612638f0a16490c6c8b52a424ce32a8e22289e",
+      "width": 800,
+      "height": 1598,
+      "alt": "The Transformant window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 38272,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "1.1.0",
+    "publishedAt": "2026-09-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AUv3",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Transformant",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "transformant.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 8254464,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "9b87bc9b0d974bf4812b59eaae2f10a2",
+            "name": "Transformant",
+            "plugin": "Transformant"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 7119678,
+          "sha256": "0bf173764b09636fa01b15cc009bea14cf4dde5d3fb681a4255559e764a2b56c",
+          "url": "https://github.com/igorski/transformant/releases/download/1.1.0/transformant.1.1.0_macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "transformant.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/igorski/transformant",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/igorski/transformant"
+      }
+    ]
+  }
+}

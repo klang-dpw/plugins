@@ -1,0 +1,167 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/dexed",
+  "revision": 1,
+  "product": {
+    "name": "Dexed",
+    "maker": "Digital Suburban",
+    "tagline": "The digital sound of the 1980s, six operators at a time.",
+    "summary": "A faithful six-operator FM synthesizer that loads the original cartridge format, and can act as an editor for the hardware.",
+    "description": "Dexed recreates the FM synthesizer behind countless electric pianos, basses and bells. All six operators are visible on one panel, with their envelopes, levels and ratios, so you can finally see what a patch is doing.\n\nIt loads the classic cartridge files, and there are tens of thousands of them. Owners of the hardware can use it to edit and store sounds.",
+    "features": [
+      "Six-operator FM with all 32 algorithms",
+      "Loads and saves cartridge files",
+      "All operators on one screen",
+      "Choice of engine resolution",
+      "Microtuning support",
+      "Works as a hardware editor over MIDI"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://asb2m10.github.io/dexed/",
+    "manual": null,
+    "source": "https://github.com/asb2m10/dexed"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/asb2m10/dexed/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "FM engine (music-synthesizer-for-android)",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "90e66449c30fd13edce00728b8bd9be29c53eec40bada504a33e947d3fd3bb61",
+      "width": 1732,
+      "height": 1348,
+      "alt": "The Dexed window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 209696,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-11-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Dexed",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Dexed.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14048256,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756d75:44657864:44475342",
+            "name": "Dexed",
+            "plugin": "Dexed"
+          }
+        ]
+      },
+      {
+        "name": "Dexed.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 14081024,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4447534244657864",
+            "name": "Dexed",
+            "plugin": "Dexed"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 23199365,
+          "sha256": "be28c12705cf01ca19a5785356237d6fcf140dd64cb691dc194bd5f83ff42f89",
+          "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.1/Dexed-1.1.1-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Dexed.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "PZ6T894W8E"
+        },
+        {
+          "bundle": "Dexed.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "PZ6T894W8E"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/asb2m10/dexed",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/asb2m10/dexed"
+      }
+    ]
+  }
+}

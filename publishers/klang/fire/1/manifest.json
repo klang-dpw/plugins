@@ -1,0 +1,160 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fire",
+  "revision": 1,
+  "product": {
+    "name": "Fire",
+    "maker": "jerryuhoo (Bluewings)",
+    "tagline": "Multiband distortion with deep modulation and a library of sounds.",
+    "summary": "A multiband distortion that splits the spectrum, gives each band its own chain of effects, and lets envelopes, oscillators and macros move all of it.",
+    "description": "Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the parameters.\n\nA large preset library shows what it can do, and four macros keep a complex patch playable. Choose between several skins, from a warm wooden cabinet to plain line art.",
+    "features": [
+      "Up to four bands with independent effect chains",
+      "Many distortion shapes with oversampling",
+      "Envelope followers, oscillators and macros",
+      "External side-chain",
+      "Loudness-matched A/B comparison",
+      "Several interface skins"
+    ],
+    "categories": [
+      "Distortion",
+      "Multiband"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://www.bluewingsmusic.com/fire.html",
+    "manual": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.1/Fire-2.1-User-Manual.pdf",
+    "source": "https://github.com/jerryuhoo/Fire"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/jerryuhoo/Fire/blob/v2.1.1/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "73dc3d96ab5afde767cb1c8925f2c51d537622d15c327a0fdeb167c1c716e999",
+      "width": 2000,
+      "height": 1000,
+      "alt": "The Fire window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 53516,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.1.1",
+    "tag": "v2.1.1",
+    "publishedAt": "2026-12-11",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Fire",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Fire.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 42445824,
+        "reportedVersion": "2.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:46697265:57696e67",
+            "name": "Fire",
+            "plugin": "Fire"
+          }
+        ]
+      },
+      {
+        "name": "Fire.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 42533888,
+        "reportedVersion": "2.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb57696e6746697265",
+            "name": "Fire",
+            "plugin": "Fire"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 75282191,
+          "sha256": "8a46e350c02722b84b56b381d9d087884511421ac29a07f7843f7fadb9fafb5d",
+          "url": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.1/Fire-2.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Fire.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fire.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/jerryuhoo/Fire",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/jerryuhoo/Fire"
+      }
+    ]
+  }
+}

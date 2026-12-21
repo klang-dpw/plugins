@@ -1,0 +1,159 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/time-12",
+  "revision": 1,
+  "product": {
+    "name": "TIME-12",
+    "maker": "tiagolr",
+    "tagline": "Bend time with a drawn curve: scratches, stutters and half-speed.",
+    "summary": "A delay whose time follows a pattern you draw, for tape stops, scratches, repeats and half-time effects.",
+    "description": "TIME-12 moves the playback position along a curve. A rising line repeats, a falling one speeds up, and steps stutter. It is an easy way to add fills to a loop without editing audio.\n\nPatterns follow the beat, MIDI or transients, and twelve of them can be switched from the keyboard.",
+    "features": [
+      "Drawable time envelope",
+      "Twelve patterns switched by MIDI",
+      "Host sync, free rate, MIDI and audio triggers",
+      "Paint mode, sequencer and randomizer",
+      "Factory presets"
+    ],
+    "categories": [
+      "Delay",
+      "Modulation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/time12",
+    "manual": null,
+    "source": "https://github.com/tiagolr/time12"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/time12/blob/v1.2.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "626456a35f3e9e460bf16f0b6bcd43721f25ebbf695e40498f00faeca0e2b102",
+      "width": 1280,
+      "height": 1280,
+      "alt": "The TIME-12 window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 34518,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.3",
+    "tag": "v1.2.3",
+    "publishedAt": "2026-01-11",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TIME-12",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TIME-12.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 10699776,
+        "reportedVersion": "1.2.3",
+        "components": [
+          {
+            "nativeId": "61756d66:746d3132:54696c72",
+            "name": "TIME-12",
+            "plugin": "TIME-12"
+          }
+        ]
+      },
+      {
+        "name": "TIME-12.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 10768384,
+        "reportedVersion": "1.2.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c72746d3132",
+            "name": "TIME-12",
+            "plugin": "TIME-12"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 12313409,
+          "sha256": "9066d0f46fe0cbce102296180d157a176708654b9d6488f6d616e9e3d5cf45e4",
+          "url": "https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-macos-v1.2.3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TIME-12.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TIME-12.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/time12",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/time12"
+      }
+    ]
+  }
+}

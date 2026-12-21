@@ -1,0 +1,54 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# JC303
+
+**The squelching silver bass box, with a sequencer and pedals inside.**
+
+![The JC303 window at its default settings](<1/media/editor.webp>)
+
+JC303 has the controls that made acid: cutoff, resonance, envelope, decay and accent, on a silver panel with a smile. Program the built-in sequencer with slides and accents, or play it from your host.
+
+Modifications go beyond the original with extra oscillator models, alternative filters, a modulation section and modelled drive pedals.
+
+## What it offers
+
+- Classic acid bass controls
+- Sixteen-step sequencer with accent, slide and tie
+- Eight filter models
+- Extra oscillator models
+- Neural overdrive with several pedals
+- Four-slot modulation matrix
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | midilab |
+| Type | Instrument: Synthesizer, Bass |
+| Licence | [GPL-3.0](<https://github.com/midilab/jc303/blob/v0.14.1/LICENSE>) |
+| Copyright | Copyright (C) 2023 Romulo Silva |
+| Parts under other terms | Open303 sound engine, Copyright (c) 2009 Robin Schmidt: MIT; Aciduino sequencer: MIT; Some filter files: AGPL-3.0-or-later; Neural overdrive, ported from BYOD: GPL-3.0 |
+| Version | 0.14.1, of 2026-11-24 |
+| Website | [midilab.co/jc303/](<https://midilab.co/jc303/>) |
+| Source | [github.com/midilab/jc303](<https://github.com/midilab/jc303>) |
+| Formats | AU, VST3 |
+| Its maker also has | CLAP, LV2, Standalone |
+| Oldest macOS | 10.13 |
+| Size on disk | 56 MB |
+| Package | `klang/jc303`, revision 1 |
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [jc303-0.14.1-macos\_universal-plugins.zip](<https://github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-macos_universal-plugins.zip>), 69 MB<br>SHA-256 `04c9430614515ed608c3c4da017acf9186844396248764918ebedcaf9f107e6d`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `JC303.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `JC303.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `JC303.component` | JC303 | `61756d75:4a333033:4d6c6162` | 0.14.1 | By no developer (ad-hoc) |
+| `JC303.vst3` | JC303 | `abcdef019182faeb4d6c61624a333033` | 0.14.1 | By no developer (ad-hoc) |

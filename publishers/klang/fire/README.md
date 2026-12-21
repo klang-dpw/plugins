@@ -1,0 +1,53 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Fire
+
+**Multiband distortion with deep modulation and a library of sounds.**
+
+![The Fire window at its default settings](<1/media/editor.webp>)
+
+Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the parameters.
+
+A large preset library shows what it can do, and four macros keep a complex patch playable. Choose between several skins, from a warm wooden cabinet to plain line art.
+
+## What it offers
+
+- Up to four bands with independent effect chains
+- Many distortion shapes with oversampling
+- Envelope followers, oscillators and macros
+- External side-chain
+- Loudness-matched A/B comparison
+- Several interface skins
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | jerryuhoo (Bluewings) |
+| Type | Effect: Distortion, Multiband |
+| Licence | [AGPL-3.0](<https://github.com/jerryuhoo/Fire/blob/v2.1.1/LICENSE.md>) |
+| Version | 2.1.1, of 2026-12-11 |
+| Website | [www.bluewingsmusic.com/fire.html](<https://www.bluewingsmusic.com/fire.html>) |
+| Manual | [github.com/jerryuhoo/Fire/releases/download/v2.1.1/Fire-2.1-User-Manual.pdf](<https://github.com/jerryuhoo/Fire/releases/download/v2.1.1/Fire-2.1-User-Manual.pdf>) |
+| Source | [github.com/jerryuhoo/Fire](<https://github.com/jerryuhoo/Fire>) |
+| Formats | AU, VST3 |
+| Its maker also has | CLAP |
+| Oldest macOS | 10.13 |
+| Size on disk | 85 MB |
+| Package | `klang/fire`, revision 1 |
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [Fire-2.1.1-macOS.zip](<https://github.com/jerryuhoo/Fire/releases/download/v2.1.1/Fire-2.1.1-macOS.zip>), 75 MB<br>SHA-256 `8a46e350c02722b84b56b381d9d087884511421ac29a07f7843f7fadb9fafb5d`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `Fire.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `Fire.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `Fire.component` | Fire | `61756678:46697265:57696e67` | 2.1.1 | By no developer (ad-hoc) |
+| `Fire.vst3` | Fire | `abcdef019182faeb57696e6746697265` | 2.1.1 | By no developer (ad-hoc) |

@@ -1,0 +1,175 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tapesaturator",
+  "revision": 1,
+  "product": {
+    "name": "TapeSaturator",
+    "maker": "notpumbaa",
+    "tagline": "A wooden-sided tape machine with turning reels, made for the mix bus.",
+    "summary": "A tape emulation for buses and masters with magnetic hysteresis, head bump, wow and flutter, slap delay and an air control, in a detailed animated deck.",
+    "description": "TapeSaturator looks like a tape machine and behaves like one. Push the input and peaks round off while the body thickens, with the VU meters telling you how hard the tape is working. The reels turn, and tape moves from one to the other.\n\nTape speed brings its low-end lift and soft top, and a slap delay and hiss are there when you want the full picture. Auto gain keeps the comparison honest.",
+    "features": [
+      "Magnetic hysteresis with oversampling",
+      "Speed-dependent head bump and roll-off",
+      "Wow, flutter, hiss and slap delay",
+      "Air control for added sheen",
+      "Auto gain and latency-compensated mix",
+      "Animated reels and VU meters"
+    ],
+    "categories": [
+      "Saturation",
+      "Tape"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://notpumbaa.de/plugins/tapesaturator/",
+    "manual": null,
+    "source": "https://github.com/notpumbaa/TapeSaturator"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/notpumbaa/TapeSaturator/blob/v1.2.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Fonts Barlow Condensed and Playfair Display SC",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "5b5616d7d8ddcfcbb61027dc969fe468c7673ab17c44f272e12e757fed0b501d",
+      "width": 2000,
+      "height": 826,
+      "alt": "The TapeSaturator window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 103316,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "publishedAt": "2026-11-14",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TapeSaturator",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TapeSaturator.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 9083904,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:54736174:4e747062",
+            "name": "TapeSaturator",
+            "plugin": "TapeSaturator"
+          }
+        ]
+      },
+      {
+        "name": "TapeSaturator.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9126912,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4e74706254736174",
+            "name": "TapeSaturator",
+            "plugin": "TapeSaturator"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3747115,
+          "sha256": "d38edb08c84644138e833b229a8b36391e6b6f2648b192177f9f490733f8dc85",
+          "url": "https://github.com/notpumbaa/TapeSaturator/releases/download/v1.2.1/TapeSaturator-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3731942,
+          "sha256": "8f0340d9b9874dba632e2389101931660667fa57cca0168b1d7cb52d5ee3d37a",
+          "url": "https://github.com/notpumbaa/TapeSaturator/releases/download/v1.2.1/TapeSaturator-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TapeSaturator.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TapeSaturator.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/notpumbaa/TapeSaturator",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/notpumbaa/TapeSaturator"
+      }
+    ]
+  }
+}

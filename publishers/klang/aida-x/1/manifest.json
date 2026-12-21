@@ -1,0 +1,178 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/aida-x",
+  "revision": 1,
+  "product": {
+    "name": "AIDA-X",
+    "maker": "Aida DSP",
+    "tagline": "A colourful amp-model player with a cabinet and tone section.",
+    "summary": "An amp-model player with built-in cabinet simulation, a full tone section and an included model, so it makes a sound as soon as it opens.",
+    "description": "AIDA-X plays neural models of amplifiers, pedals or complete chains and follows them with a cabinet impulse response. The tone section can sit before or after the model, as an amp or as a mixer would have it.\n\nIt ships with a model and a cabinet, which makes it a friendly first step into captured amps.",
+    "features": [
+      "Loads trained amp, pedal and chain models",
+      "Cabinet simulation with impulse responses",
+      "Bass, middle, treble, depth and presence",
+      "Tone section before or after the model",
+      "Model and cabinet included"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://aida-x.cc/",
+    "manual": null,
+    "source": "https://github.com/AidaDSP/AIDA-X"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/AidaDSP/AIDA-X/blob/1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d28cd30b8cb0942959394ed603b519e356523198d97e7c7d7d3cf2e4ac0e8c26",
+      "width": 1880,
+      "height": 756,
+      "alt": "The AIDA-X window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 66990,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "1.1.0",
+    "publishedAt": "2024-02-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "AIDA-X",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "AIDA-X.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 8410112,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:41696458:41696461",
+            "name": "AIDA-X",
+            "plugin": "AIDA-X"
+          }
+        ]
+      },
+      {
+        "name": "AIDA-X.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 5276672,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c636164696100000000",
+            "name": "AIDA-X",
+            "plugin": "AIDA-X"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 15297716,
+          "sha256": "cea68478ed1923e79e7285d75a90fe8074dafc1a8884ee0ba7c9d1c92814a226",
+          "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-macos-universal-10.15.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "AIDA-X.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "AIDA-X.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "AIDA-X.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "AIDA-X.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/AidaDSP/AIDA-X",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/AidaDSP/AIDA-X"
+      }
+    ]
+  }
+}

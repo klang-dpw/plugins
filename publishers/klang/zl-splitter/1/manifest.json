@@ -1,0 +1,183 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-splitter",
+  "revision": 1,
+  "product": {
+    "name": "ZL Splitter",
+    "maker": "ZL Audio",
+    "tagline": "Split one track into two parts you can process separately.",
+    "summary": "A utility that separates audio into left and right, mid and side, low and high, or transient and steady parts, and sends each to its own output.",
+    "description": "ZL Splitter is the plumbing behind many mixing tricks. Split a drum loop into attacks and body, or a synth into lows and highs, then process the two outputs on separate tracks and add them back together.\n\nFrequency splits can use matched analog-style or linear-phase filters, and a spectrum view shows both halves.",
+    "features": [
+      "Left/right, mid/side, low/high splitting",
+      "Transient and steady separation",
+      "Peak and steady separation",
+      "Matched or linear-phase crossover filters",
+      "Spectrum and waveform displays"
+    ],
+    "categories": [
+      "Utility",
+      "Routing"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlsplitter/",
+    "manual": "https://zl-audio.github.io/plugins/zlsplitter/manual/",
+    "source": "https://github.com/ZL-Audio/ZLSplitter"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLSplitter/blob/0.4.0/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "1c54bbf3b004065b64bb758ff919976977dfe8aeb6d962f9b1a734b0385dd0d7",
+      "width": 1200,
+      "height": 742,
+      "alt": "The ZL Splitter window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 9528,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.4.0",
+    "tag": "0.4.0",
+    "publishedAt": "2026-11-07",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Splitter",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Splitter.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 6909952,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "61756678:53706c69:5a6c6975",
+            "name": "ZL Splitter",
+            "plugin": "ZL Splitter"
+          }
+        ]
+      },
+      {
+        "name": "ZL Splitter.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 6978560,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c697553706c69",
+            "name": "ZL Splitter",
+            "plugin": "ZL Splitter"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 5868844,
+          "sha256": "68c116aff419e445d01423cd0ae4b14f713bdeecfc929d23aa2b0336f3c497c5",
+          "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-x86-64.dmg"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "dmg",
+          "bytes": 5260634,
+          "sha256": "4aad01333a37087fd910ecbbce0cc31b57d83005dfa552bead7afc8e730c9e72",
+          "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-arm64.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Splitter.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "ZL Splitter.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "ZL Splitter.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "ZL Splitter.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLSplitter",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLSplitter"
+      }
+    ]
+  }
+}

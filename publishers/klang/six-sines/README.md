@@ -1,0 +1,60 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Six Sines
+
+**Six sine waves, modulating each other in every direction.**
+
+![The Six Sines window at its default settings](<1/media/editor.webp>)
+
+Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.
+
+It is small, fast and expressive, with solid support for modern controllers. A second version sends the operators to separate outputs.
+
+## What it offers
+
+- Six operators with a full modulation matrix
+- Envelope and oscillator per operator and per connection
+- Phase, ring and amplitude modulation
+- Expressive MIDI support
+- Macros and assignable modulation
+- Multi-output version included
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | BaconPaul |
+| Type | Instrument: Synthesizer, FM |
+| Licence | [MIT](<https://github.com/baconpaul/six-sines/blob/v1.2.1/LICENSE.md>) |
+| Copyright | Copyright 2019-2020, Paul Walker |
+| Version | 1.2.1, of 2026-07-20 |
+| Website | [github.com/baconpaul/six-sines](<https://github.com/baconpaul/six-sines>) |
+| Manual | [github.com/baconpaul/six-sines/blob/main/doc/manual.md](<https://github.com/baconpaul/six-sines/blob/main/doc/manual.md>) |
+| Source | [github.com/baconpaul/six-sines](<https://github.com/baconpaul/six-sines>) |
+| Formats | AU, VST3 |
+| Its maker also has | CLAP, Standalone |
+| Oldest macOS | 10.15 |
+| Size on disk | 128 MB |
+| Package | `klang/six-sines`, revision 1 |
+
+## Good to know
+
+- The bundles of release 1.2.1 report version 1.2.0.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: [six-sines-macOS-2026-07-20-18ecb36.dmg](<https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg>), 63 MB<br>SHA-256 `2da3de486551da88e06162a90ef917019c46a25c01d1ec0cdf5e0416b7394d6c`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `Six Sines.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `Six Sines.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `Six Sines.component` | Six Sines, Seven Outs | `61756d75:7378376e:4263504c` | 1.2.0 | Signed and notarized, team `547U7G7MZC` |
+| `Six Sines.component` | Six Sines | `61756d75:7378536e:4263504c` | 1.2.0 | Signed and notarized, team `547U7G7MZC` |
+| `Six Sines.vst3` | Six Sines, Seven Outs | `37a66d34e2835683b952cd15e50baa6c` | 1.2.0 | Signed and notarized, team `547U7G7MZC` |
+| `Six Sines.vst3` | Six Sines | `48c6d230aacc57ba976d20deff9b93c1` | 1.2.0 | Signed and notarized, team `547U7G7MZC` |

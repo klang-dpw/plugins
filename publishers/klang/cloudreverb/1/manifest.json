@@ -1,0 +1,168 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/cloudreverb",
+  "revision": 1,
+  "product": {
+    "name": "CloudReverb",
+    "maker": "xunil-cloud",
+    "tagline": "Endless, evolving spaces from a network of delays and diffusers.",
+    "summary": "An algorithmic reverb for huge and unusual spaces, with every stage of its delay network open to adjustment.",
+    "description": "CloudReverb continues an admired open algorithm for lush, modulated reverb. A multitap delay and early diffusion feed up to a dozen late delay lines, each modulated and filtered, and the route between stages is yours to change.\n\nIt rewards curiosity: small moves can turn a room into a drone. Start from a preset and change one section at a time.",
+    "features": [
+      "Multitap delay and early diffusion",
+      "Adjustable late delay lines with modulation",
+      "Shelf equalization inside the feedback path",
+      "Switchable routing between stages",
+      "Mixer for dry, early and late levels"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/xunil-cloud/CloudReverb",
+    "manual": null,
+    "source": "https://github.com/xunil-cloud/CloudReverb"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/xunil-cloud/CloudReverb/blob/v0.5/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "51a2d0cb3d8c5ba5c7c88ae6d2bde3f43e360dc9a8551c62771bfc43cee04ec3",
+      "width": 1870,
+      "height": 1032,
+      "alt": "The CloudReverb window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 65280,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.5",
+    "tag": "v0.5",
+    "publishedAt": "2026-04-14",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "CloudReverb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "CloudReverb.component",
+        "format": "AU",
+        "minimumMacos": "10.11",
+        "bytes": 9576448,
+        "reportedVersion": "0.5",
+        "components": [
+          {
+            "nativeId": "61756678:506d3465:4f445554",
+            "name": "CloudReverb",
+            "plugin": "CloudReverb"
+          }
+        ]
+      },
+      {
+        "name": "CloudReverb.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.11",
+        "bytes": 9811968,
+        "reportedVersion": "0.5",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4f445554506d3465",
+            "name": "CloudReverb",
+            "plugin": "CloudReverb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15082485,
+          "sha256": "88b60035570f680e29ccc2465711dd1ea9886d80c6c1bcca5f8bf09b2cd49b9c",
+          "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "CloudReverb.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "CloudReverb.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "CloudReverb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/xunil-cloud/CloudReverb",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/xunil-cloud/CloudReverb"
+      }
+    ]
+  }
+}

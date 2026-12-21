@@ -1,0 +1,162 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/freeeq8",
+  "revision": 1,
+  "product": {
+    "name": "FreeEQ8",
+    "maker": "GareBear99",
+    "tagline": "Eight clear bands with dynamics, drive and linear phase.",
+    "summary": "An eight-band parametric equalizer with numbered bands, optional dynamics and drive on each, linear phase and spectrum matching.",
+    "description": "FreeEQ8 keeps every control of the selected band in view: type, frequency, gain, Q, slope, drive and dynamics. The numbered, coloured bands make a busy curve easy to read.\n\nIts match function captures the spectrum of one signal and suggests a curve towards it, and bands can be linked so they move together. Linear phase and oversampling are one click away.",
+    "features": [
+      "Eight bands with bell, shelf and filter types",
+      "Dynamics and drive per band",
+      "Linear-phase mode",
+      "Capture and match a spectrum",
+      "Band linking and adaptive Q",
+      "Stereo, mid and side processing per band"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ"
+    ],
+    "notes": [
+      "The disk image also holds a demo of a paid sibling plugin. The catalog installs FreeEQ8 only."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/GareBear99/FreeEQ8",
+    "manual": null,
+    "source": "https://github.com/GareBear99/FreeEQ8"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/GareBear99/FreeEQ8/blob/v2.3.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (C) 2026 Gary Doman (GareBear99)",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "a9a70d79d5dfeda9df932c6d0c84418fa5fa40f88a559a577215e13f43bb8e7d",
+      "width": 1800,
+      "height": 1240,
+      "alt": "The FreeEQ8 window with a few bands set",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 65892,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.3.1",
+    "tag": "v2.3.1",
+    "publishedAt": "2026-07-31",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FreeEQ8",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FreeEQ8.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 17547264,
+        "reportedVersion": "2.3.1",
+        "components": [
+          {
+            "nativeId": "61756678:46455138:547a5764",
+            "name": "FreeEQ8",
+            "plugin": "FreeEQ8"
+          }
+        ]
+      },
+      {
+        "name": "FreeEQ8.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 18097152,
+        "reportedVersion": "2.3.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb547a576446455138",
+            "name": "FreeEQ8",
+            "plugin": "FreeEQ8"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 35512356,
+          "sha256": "906716bafbcdf81a1a88ff846f8f9639b47ac4fb0cc838881acc350fdcacb246",
+          "url": "https://github.com/GareBear99/FreeEQ8/releases/download/v2.3.1/FreeEQ8-v2.3.1-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FreeEQ8.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FreeEQ8.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/GareBear99/FreeEQ8",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/GareBear99/FreeEQ8"
+      }
+    ]
+  }
+}

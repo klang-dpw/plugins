@@ -1,0 +1,285 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/dragonfly-reverb",
+  "revision": 1,
+  "product": {
+    "name": "Dragonfly Reverb",
+    "maker": "Michael Willis",
+    "tagline": "Four focused reverbs: hall, room, plate and early reflections.",
+    "summary": "A suite of four reverb plugins, each tuned for one kind of space, with presets, a decay display and straightforward controls.",
+    "description": "Dragonfly Reverb splits reverb into four plugins instead of hiding modes in a menu. Hall is wide and long, Room places a source in a believable space, Plate is bright and dense, and Early Reflections adds placement without a tail.\n\nEvery plugin shows how the decay spreads over frequency and opens with a list of well-named presets. They are light enough to use several in one session.",
+    "features": [
+      "Hall, Room, Plate and Early Reflections as separate plugins",
+      "Frequency-dependent decay display",
+      "Presets grouped by size and character",
+      "Separate dry, early and late levels",
+      "High and low damping with crossover"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": [
+      "No Audio Unit is published, so Logic Pro cannot use it."
+    ]
+  },
+  "links": {
+    "website": "https://michaelwillis.github.io/dragonfly-reverb/",
+    "manual": null,
+    "source": "https://github.com/michaelwillis/dragonfly-reverb"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/michaelwillis/dragonfly-reverb/blob/3.2.10/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "73e1cbaf5e63a152596e66f94a8126b678a7a692bb20ed6900a7ae5ee0c5bdad",
+      "width": 1840,
+      "height": 690,
+      "alt": "The Dragonfly Hall Reverb window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 88762,
+      "credit": "Klang"
+    },
+    {
+      "sha256": "7d0ada7f0b1ea163bca47bbfe1064c1f8a16ac59f0b13a939b3a63c28c2a344e",
+      "width": 1840,
+      "height": 690,
+      "alt": "The Dragonfly Room Reverb window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 81140,
+      "credit": "Klang"
+    },
+    {
+      "sha256": "bf370e4f491c808e7f092677690446f33349e91913d82c8f80a062350c1c63e5",
+      "width": 1350,
+      "height": 690,
+      "alt": "The Dragonfly Plate Reverb window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 55328,
+      "credit": "Klang"
+    },
+    {
+      "sha256": "8cd037f8d5777041c39a095f9825f6c72e8afe73d9cdca8a7848e5f10d18d446",
+      "width": 900,
+      "height": 690,
+      "alt": "The Dragonfly Early Reflections window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 46518,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "3.2.10",
+    "tag": "3.2.10",
+    "publishedAt": "2023-04-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Dragonfly Hall Reverb",
+        "kind": "effect"
+      },
+      {
+        "name": "Dragonfly Room Reverb",
+        "kind": "effect"
+      },
+      {
+        "name": "Dragonfly Plate Reverb",
+        "kind": "effect"
+      },
+      {
+        "name": "Dragonfly Early Reflections",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "DragonflyHallReverb.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 4968448,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c633172666400000000",
+            "name": "Dragonfly Hall Reverb",
+            "plugin": "Dragonfly Hall Reverb"
+          }
+        ]
+      },
+      {
+        "name": "DragonflyRoomReverb.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 4968448,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c633272666400000000",
+            "name": "Dragonfly Room Reverb",
+            "plugin": "Dragonfly Room Reverb"
+          }
+        ]
+      },
+      {
+        "name": "DragonflyPlateReverb.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 4260864,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c633370666400000000",
+            "name": "Dragonfly Plate Reverb",
+            "plugin": "Dragonfly Plate Reverb"
+          }
+        ]
+      },
+      {
+        "name": "DragonflyEarlyReflections.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 3520512,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c637265666400000000",
+            "name": "Dragonfly Early Reflections",
+            "plugin": "Dragonfly Early Reflections"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 24954281,
+          "sha256": "e0b854b92a4e51ce5851320fb1a9f91ab1a4309f997de070e175b3e5cab4adaf",
+          "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-macos-universal.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "DragonflyHallReverb.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "DragonflyHallReverb.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "DragonflyRoomReverb.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "DragonflyRoomReverb.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "DragonflyPlateReverb.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "DragonflyPlateReverb.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "DragonflyEarlyReflections.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "DragonflyEarlyReflections.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/michaelwillis/dragonfly-reverb",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/michaelwillis/dragonfly-reverb"
+      }
+    ]
+  }
+}

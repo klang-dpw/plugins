@@ -1,0 +1,159 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chameleon",
+  "revision": 1,
+  "product": {
+    "name": "Chameleon",
+    "maker": "GuitarML",
+    "tagline": "One vintage-style amp head with three distinct voices.",
+    "summary": "A neural model of a vintage-style guitar head with three channels: clean green, crunchy gold and high-gain red.",
+    "description": "Chameleon is the opposite of a model library. It offers one amp with three voices and a conventional front panel: gain, bass, middle, treble, presence and master. Choose a colour and play.\n\nAdd a cabinet after it, or load one inside the plugin, and it sits comfortably at the start of a guitar chain.",
+    "features": [
+      "Red, gold and green channels",
+      "Gain, three-band tone, presence and master",
+      "Neural network core",
+      "Cabinet impulse response support",
+      "Light on the processor"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://guitarml.com/",
+    "manual": null,
+    "source": "https://github.com/GuitarML/Chameleon"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/GuitarML/Chameleon/blob/v1.2.0/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "fad6987185e32743534e84572eeae0a67c4290dfb69f567a4b0f338203c07467",
+      "width": 1548,
+      "height": 586,
+      "alt": "The Chameleon window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 171422,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "publishedAt": "2022-08-30",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Chameleon",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Chameleon.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 9915392,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:43686d33:47744d4c",
+            "name": "Chameleon",
+            "plugin": "Chameleon"
+          }
+        ]
+      },
+      {
+        "name": "Chameleon.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 9996288,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb47744d4c43686d33",
+            "name": "Chameleon",
+            "plugin": "Chameleon"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 14747494,
+          "sha256": "9387fb1f0d5f4efe26dcb7d179dbd0a29ec96f976643be0b551dc0a56125739e",
+          "url": "https://github.com/GuitarML/Chameleon/releases/download/v1.2.0/Install-Chameleon-v1.2-Mac.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Chameleon.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LCGWC48238"
+        },
+        {
+          "bundle": "Chameleon.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LCGWC48238"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/GuitarML/Chameleon",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/GuitarML/Chameleon"
+      }
+    ]
+  }
+}

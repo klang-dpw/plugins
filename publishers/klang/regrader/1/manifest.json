@@ -1,0 +1,139 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/regrader",
+  "revision": 1,
+  "product": {
+    "name": "Regrader",
+    "maker": "igorski.nl",
+    "tagline": "A delay whose repeats fall apart in a different way each time.",
+    "summary": "A degenerating delay: every repeat can lose resolution, drift in rate, pass a moving filter and wobble, until little of the original is left.",
+    "description": "Regrader gives echoes a fate. Reduce bit depth and sample rate as repeats continue, sweep a filter across them or let a flanger pull them out of tune. The green terminal interface says what to expect.\n\nSync it to the beat and automate the damage. It is most useful on the sounds you already thought were finished.",
+    "features": [
+      "Host-synced or free delay",
+      "Bit-depth and sample-rate reduction per repeat",
+      "Filter with its own oscillator",
+      "Flanger-style wobble",
+      "Effects placed before or after the feedback mix"
+    ],
+    "categories": [
+      "Delay",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/download/regrader",
+    "manual": null,
+    "source": "https://github.com/igorski/regrader"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/igorski/regrader/blob/1.0.5/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2018 Igor Zinken",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "250f1876cc4901c652df8c4231a69665394aca8dd7801808f5b3e95bf71d19aa",
+      "width": 1866,
+      "height": 1002,
+      "alt": "The Regrader window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 226276,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.5",
+    "tag": "1.0.5",
+    "publishedAt": "2025-05-08",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AUv3",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Regrader",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "regrader.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.10",
+        "bytes": 15819776,
+        "reportedVersion": "1.0.5",
+        "components": [
+          {
+            "nativeId": "9a615ad3fff74b54a6afdde5d9995465",
+            "name": "Regrader",
+            "plugin": "Regrader"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9870628,
+          "sha256": "d3b77b466f270888fb866e67c86fafcdfafc9ff781420ca9ab77da7c7987f356",
+          "url": "https://github.com/igorski/regrader/releases/download/1.0.5/regrader.1.0.5_macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "regrader.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/igorski/regrader",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/igorski/regrader"
+      }
+    ]
+  }
+}

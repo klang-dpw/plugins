@@ -1,0 +1,81 @@
+# Reviewing
+
+Machines look at every revision. **People look at what is new, what is sensitive, and what the machines doubt.** A reviewer
+decides whether it is merged; the owner's approval, afterwards, offers it.
+
+## How much
+
+| A full review | A light one |
+| --- | --- |
+| A new publisher, or a new plugin | A new version from a [verified](PUBLISHERS.md#prove-your-domain) publisher, signed by the same Apple team as the last, where only the version, the notes, the pictures and files on the same address changed |
+| Another maker, website, licence or Apple team; other plugins or native IDs inside; another way to install | The same from the bot that looks for new releases |
+| **Every version of a plugin that isn't signed by an Apple team.** With no team, "the same signer" says nothing | |
+| Anything the checks warned of | |
+
+**A light review** is reading what the checks found, and the difference in the manifest.
+
+## A full review
+
+Take the proposal's branch, on a Mac you use for this.
+
+**1 · Is it who it says it is?**
+
+- Is this the project's own repository, and not a fork with a likely name? How old is it, who else commits to it, where does
+  the maker's website point?
+- For a plugin under a maker's own name: is the pull request from one of the publisher's `accounts`?
+
+**2 · Is the file what the source says?** For an open-source plugin:
+
+- Read what changed in the source since the version before: `https://github.com/<maker>/<repository>/compare/<old tag>...<new tag>`.
+  For a new plugin, read what it does outside of sound: network, files it writes, programs it starts, scripts in its
+  installer.
+- Was the release built on GitHub? `gh attestation verify <file> --repo <maker>/<repository>` says so where the maker
+  has it.
+- Who made the release, and when, compared with the tag? A file added to an old release long after is a question.
+
+**3 · Does it do what a plugin does?**
+
+- `klang-feed validate <id>` ends without anything that stops.
+- Open the installer without running it (`pkgutil --expand <file> <new folder>`): does it only place the plugin?
+- Load it in the test host, and then in a DAW. Play something through it, move the controls, save and open the project
+  again. Does it ask for the microphone, the network or your files?
+- Did a machine see it do something odd (the comment on the pull request says)?
+
+**4 · Is the page right?**
+
+- Read `publishers/<id>/README.md` as somebody who never saw it. Does it promise anything the plugin doesn't do? Are the words
+  the sender's own? Does it name another company's product?
+- Is the picture this version, whole, at its default settings, and credited?
+- Does the licence it names match the text it links to, for the binary too and not only the source?
+
+**5 · Is it allowed?** Each line of [ACCEPTANCE.md](ACCEPTANCE.md).
+
+None of this proves that a program is harmless. [SECURITY.md](SECURITY.md) says what we can't see, and a reviewer who has a
+bad feeling and no reason says so to another before merging.
+
+## Record it
+
+A full review ends in `reviews/<publisher>/<plugin>/<revision>.md`, in the pull request, from [the form](reviews/README.md).
+It says what you looked at, not only what you decided, so that whoever looks next knows where nobody did.
+
+## In the pull request
+
+- **Labels say whose turn it is**: `waits for the sender`, `waits for a reviewer`, `waits for the owner`.
+- **Aim to answer in a week.** If you can't, say so, and give it to somebody else.
+- Say what has to change and which line asks for it. Do small things yourself, if the sender allows it.
+- Refuse by naming the line, and say what would change the answer.
+- **Never merge your own.** Until there are two reviewers the owner may, and says so in the record.
+- **Never run a stranger's plugin on a Mac that holds a key.** The one you approve on is not the one you try plugins on.
+
+## The owner's approval
+
+On a Mac that runs no plugin under review:
+
+```sh
+git switch main && git pull
+klang-feed approve
+```
+
+It runs every check again, trusts nothing a workflow said, and shows every value that would be signed for the first time,
+with `!` before what changes which code runs, or whose. Read all of it. The approval is committed as a pull request of its
+own, and published once that is merged.

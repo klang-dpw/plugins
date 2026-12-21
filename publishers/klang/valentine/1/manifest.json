@@ -1,0 +1,157 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/valentine",
+  "revision": 1,
+  "product": {
+    "name": "Valentine",
+    "maker": "Tote Bag Labs",
+    "tagline": "Crushed, pumping, saturated compression that likes to be pushed.",
+    "summary": "A compressor and distortion processor for loud, dense and breathing textures, with bit crushing, saturation and a very short path from subtle to extreme.",
+    "description": "Valentine is built for over-use. Turn up Compress and the signal gets louder, denser and dirtier at the same time. Add Crush for digital grit, and Saturate for a rounder kind of distortion.\n\nIt shines on material with some room in it: drums with ambience, or a synth through a reverb, where the release makes the space pump. The wet and dry mix brings it back to parallel compression when you need restraint.",
+    "features": [
+      "Compression, saturation and bit crushing in one path",
+      "Ratio from gentle to effectively infinite",
+      "Output clipping",
+      "Gain-compensated saturation",
+      "Wet and dry mix for parallel use"
+    ],
+    "categories": [
+      "Compressor",
+      "Distortion"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tote-bag-labs/valentine",
+    "manual": null,
+    "source": "https://github.com/tote-bag-labs/valentine"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tote-bag-labs/valentine/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "522b334315896edda399f9ad7dc8f8e2501337b447c9be7462c17cc59a1e445b",
+      "width": 2000,
+      "height": 1124,
+      "alt": "The Valentine window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 61508,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2024-04-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Valentine",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Valentine.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 7502848,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:56303031:56616c6e",
+            "name": "Valentine",
+            "plugin": "Valentine"
+          }
+        ]
+      },
+      {
+        "name": "Valentine.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 7656448,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb56616c6e56303031",
+            "name": "Valentine",
+            "plugin": "Valentine"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 5934049,
+          "sha256": "b946940305be64efbc7080e233eb3e51a77d69c0d2905703a3fc9ce336a0e687",
+          "url": "https://github.com/tote-bag-labs/valentine/releases/download/v1.0.1/valentine-1.0.1-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Valentine.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "TPYSSVQ8TW"
+        },
+        {
+          "bundle": "Valentine.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "TPYSSVQ8TW"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tote-bag-labs/valentine",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tote-bag-labs/valentine"
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fogpad",
+  "revision": 1,
+  "product": {
+    "name": "Fogpad",
+    "maker": "igorski.nl",
+    "tagline": "A reverb you can freeze, pitch, filter and wear down to dust.",
+    "summary": "An ambient reverb whose reflections can be frozen, filtered, pitch-shifted and slowly disintegrated.",
+    "description": "Fogpad is a reverb for texture rather than rooms. Hold a chord in the freeze, detune it, then let the bit crusher and filter eat away at what remains.\n\nThe hand-drawn panel has few labels you will recognise and no wrong settings. Try it as a send on something plain.",
+    "features": [
+      "Freeze for endless reflections",
+      "Pitch shifting of the reverb",
+      "Filter with modulation",
+      "Bit crushing before or after the reverb",
+      "Separate dry and wet levels"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/download/fogpad",
+    "manual": null,
+    "source": "https://github.com/igorski/fogpad"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/igorski/fogpad/blob/1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2018 Igor Zinken",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "274daa46d39cef2ae6c35227035b5583715abf862bd928a0236c5e8dc1c92912",
+      "width": 1860,
+      "height": 1060,
+      "alt": "The Fogpad window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 66016,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "1.0.3",
+    "publishedAt": "2025-05-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AUv3",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Fogpad",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "fogpad.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.10",
+        "bytes": 15780864,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "f2458509cbf4392604c11db7ffffffff",
+            "name": "FogPad",
+            "plugin": "Fogpad"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9472202,
+          "sha256": "206bfe64ea8b26067f3d550d24ba6e93f5550c1f588e92c2b3d3128c8ba1dc0a",
+          "url": "https://github.com/igorski/fogpad/releases/download/1.0.3/fogpad.1.0.3_macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "fogpad.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/igorski/fogpad",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/igorski/fogpad"
+      }
+    ]
+  }
+}

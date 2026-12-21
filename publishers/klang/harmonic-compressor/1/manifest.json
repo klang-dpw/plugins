@@ -1,0 +1,170 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/harmonic-compressor",
+  "revision": 1,
+  "product": {
+    "name": "Harmonic Compressor",
+    "maker": "MistaMin",
+    "tagline": "Seven analog-style circuits, harmonic colour and a large live curve.",
+    "summary": "A mastering-minded compressor with seven circuit models, separate even and odd harmonics, a transient designer and a large animated transfer curve.",
+    "description": "Harmonic Compressor starts with the circuit. Choose between VCA, FET, opto, diode-bridge and hybrid designs, then add even harmonics for warmth or odd harmonics for density, independently of the compression.\n\nThe big transfer curve shows threshold, knee, ratio and the current level together, and a transient section restores attack that compression takes away. Whole-number steps make settings easy to recall and to repeat on the other channel.",
+    "features": [
+      "Seven modelled compression circuits",
+      "Independent even and odd harmonics",
+      "Integrated transient designer",
+      "Peak, RMS and VU metering",
+      "External side-chain",
+      "Interactive transfer curve"
+    ],
+    "categories": [
+      "Compressor",
+      "Saturation",
+      "Mastering"
+    ],
+    "notes": [
+      "The source is MIT, but the official binaries carry their own freeware licence (LICENSE-BINARIES.txt). Link to the publisher's download; do not host a copy without permission."
+    ]
+  },
+  "links": {
+    "website": "https://opengrid.studio/",
+    "manual": "https://github.com/MistaMin/HarmonicCompressor/releases/download/v1.6.0/HarmonicCompressor-1.6.0-User-Manual.pdf",
+    "source": "https://github.com/MistaMin/HarmonicCompressor"
+  },
+  "licence": {
+    "plugin": "LicenseRef-Freeware",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/MistaMin/HarmonicCompressor/blob/v1.6.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2025 Marcos Quirino Deida",
+    "thirdParty": [
+      {
+        "name": "Published binaries: the freeware terms in LICENSE-BINARIES.txt",
+        "licence": null
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d6f7deba3e93de464b1fac5128a5c51510afbf405f08f36748cc2a0b5aeb7d75",
+      "width": 2000,
+      "height": 1358,
+      "alt": "The Harmonic Compressor window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 112272,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.6.0",
+    "tag": "v1.6.0",
+    "publishedAt": "2026-11-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "AAX",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Harmonic Compressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Harmonic Compressor.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 4103168,
+        "reportedVersion": "1.6.0",
+        "components": [
+          {
+            "nativeId": "61756678:48636d70:4f704772",
+            "name": "Harmonic Compressor",
+            "plugin": "Harmonic Compressor"
+          }
+        ]
+      },
+      {
+        "name": "Harmonic Compressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 4174848,
+        "reportedVersion": "1.6.0",
+        "components": [
+          {
+            "nativeId": "56535448636d706861726d6f6e696320",
+            "name": "Harmonic Compressor",
+            "plugin": "Harmonic Compressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 14417429,
+          "sha256": "0e93d8422c42b8d2a03c17dd7c61738aa78faa7992685ef443907fc6aac966d6",
+          "url": "https://github.com/MistaMin/HarmonicCompressor/releases/download/v1.6.0/Harmonic-Compressor-1.6.0-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Harmonic Compressor.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "ZQYU67JUBH"
+        },
+        {
+          "bundle": "Harmonic Compressor.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "ZQYU67JUBH"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/MistaMin/HarmonicCompressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/MistaMin/HarmonicCompressor"
+      }
+    ]
+  }
+}

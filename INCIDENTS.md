@@ -1,0 +1,62 @@
+# When something goes wrong
+
+For whoever is on call. Today that is the owner; a second person is wanted ([GOVERNANCE.md](GOVERNANCE.md)). First stop
+it, then find out, then write it down.
+
+## A plugin may do harm
+
+**1 · Pause it. Within 24 hours, before you know.** Start the workflow *Publish* by hand, with the package, the
+revision and one sentence for people to read. It signs today's word at once: no Mac installs that revision from now on, and
+those who have it are told. It takes no approval key. The workflow opens a pull request that records the pause in
+`feed/decisions.json`; merge it.
+
+By hand, with the online key, on any clone that is up to date:
+
+```sh
+klang-feed pause acme/gate 2 --from maker --why "We are looking into a report that it sends files away."
+klang-feed publish --to <the folder that is served>
+```
+
+`--from` is the place it can no longer be had from: `maker`, for a file at its maker's address; `feed`, for one the feed
+serves; `source`, for one built from its source; `package`, for the package alone.
+
+**2 · Look.** Is it true? Since which version? Is it the file, its maker's account, or our review? Whoever reported it
+hears from you today.
+
+**3 · Decide.**
+
+| | |
+| --- | --- |
+| It was nothing | `klang-feed resume acme/gate 2`, and publish |
+| It does harm | `klang-feed withdraw acme/gate 2 --why "It sends files away. Remove it, and change your passwords."` Publish, which counts at once. Then `klang-feed approve`, which makes it last for ever and offers the version before |
+| The maker is not who they said, or their account was stolen | The same for each of their plugins |
+
+What `--why` says is what people read on their Macs: what it does, and what they should do now. A withdrawal goes by the
+file's digest, so it takes every package that has it. **Nothing is taken from anyone's Mac**: people remove it themselves.
+
+**4 · Write it up**, in `incidents/<date>-<plugin>.md`, within two weeks: what happened, when we knew, what it reached, what
+we changed. Without blame, and with what we got wrong.
+
+## Publishing fails
+
+A Mac goes on installing from what was published for up to eight days. So there is time, and it ends.
+
+| | |
+| --- | --- |
+| A check refused | Read which. A digest that differs is never waved through |
+| GitHub is down | Wait a day. From the third, publish by hand from an up-to-date clone to the mirror, with the online key from its copy |
+| The published place was changed by somebody | `publish` says so, and refuses. Find out how first. Then `klang-feed publish --to … --repair` |
+| This repository was lost or damaged | A clone, brought up to date with `klang-feed recover --from <the feed's address>` |
+
+## A key is lost or stolen
+
+[KEYS.md](KEYS.md#a-key-is-lost-or-stolen). Theft of the approval key is the worst that can happen here: everything else can wait.
+
+## An account here was taken over
+
+Remove it from the organization, look at what it merged since it was last surely its owner's, and pause what is new of that.
+Nothing it merged is offered before an approval: compare the last approval with what you remember signing.
+
+## A drill
+
+Twice a year: pause a plugin that nobody has, withdraw it, write it up, and time it. The last one was: *never yet*.

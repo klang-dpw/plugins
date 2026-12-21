@@ -1,0 +1,8 @@
+{
+  "format": "klang-tools/1",
+  "klang-feed": {
+    "version": "0.0.0",
+    "url": "https://github.com/ORG/klang-feed/releases/download/v0.0.0/klang-feed-0.0.0-macos.tar.gz",
+    "sha256": "0e3e58484f08e35689dc33c3d416eed495989fd5e44cd10e56d51d10bcccbc8a"
+  }
+}

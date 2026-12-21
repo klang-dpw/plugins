@@ -1,0 +1,148 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wolf-shaper",
+  "revision": 1,
+  "product": {
+    "name": "Wolf Shaper",
+    "maker": "Wolf Plugins",
+    "tagline": "Draw your own distortion curve and hear it immediately.",
+    "summary": "A waveshaper with a graph editor: add points, bend the lines between them and turn any curve into a distortion.",
+    "description": "Wolf Shaper shows distortion for what it is: a line from input to output. Leave it straight and nothing happens. Bend it and harmonics appear, with the shape visible while you work.\n\nBipolar mode shapes the positive and negative halves separately, warp controls deform the whole curve, and both can be automated for movement.",
+    "features": [
+      "Editable curve with several segment types",
+      "Unipolar and bipolar modes",
+      "Horizontal and vertical warp",
+      "Oversampling and DC removal",
+      "Pre-gain, wet and post-gain controls"
+    ],
+    "categories": [
+      "Distortion",
+      "Waveshaper"
+    ],
+    "notes": [
+      "No Audio Unit is published, so Logic Pro cannot use it."
+    ]
+  },
+  "links": {
+    "website": "https://wolf-plugins.github.io/wolf-shaper/",
+    "manual": null,
+    "source": "https://github.com/wolf-plugins/wolf-shaper"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/wolf-plugins/wolf-shaper/blob/v1.0.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "4ba70e0d91433def66ea035e3503083228a88d06514ca4072f718f0fc0368d98",
+      "width": 1222,
+      "height": 1324,
+      "alt": "The Wolf Shaper window at its default settings",
+      "type": "image/webp",
+      "role": "interface",
+      "bytes": 42018,
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "v1.0.2",
+    "publishedAt": "2023-05-14",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Wolf Shaper",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "wolf-shaper.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 2485248,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c637073577300000000",
+            "name": "Wolf Shaper",
+            "plugin": "Wolf Shaper"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5980398,
+          "sha256": "19bba017c8eed9b697712d0f1e769ab30eb785534c152e6783017735fe73de03",
+          "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "wolf-shaper.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "wolf-shaper.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/wolf-plugins/wolf-shaper",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wolf-plugins/wolf-shaper"
+      }
+    ]
+  }
+}
