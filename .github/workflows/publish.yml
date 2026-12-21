@@ -141,7 +141,7 @@ jobs:
         with: { ref: main, persist-credentials: false }
       - if: needs.sign.outputs.changed == 'true'
         run: |
-          echo "The branch \`published\` led to an older word than the last. [This run]($RUN) went on from the last, so nothing was lost. Who wrote there, and how? [What to do](../blob/main/INCIDENTS.md#publishing-fails)." > "$RUNNER_TEMP/changed.md"
+          echo "Something was changed or taken away on the branch \`published\`. [This run]($RUN) went on from the last word that was ever there, so no pause was lost. Who wrote there, and how? [What to do](../blob/main/INCIDENTS.md#publishing-fails)." > "$RUNNER_TEMP/changed.md"
           bash .github/scripts/tell.sh "Somebody changed what is published" "$RUNNER_TEMP/changed.md"
         env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
       - if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')

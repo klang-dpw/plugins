@@ -149,6 +149,32 @@ test('a branch that lost its feed is begun by nobody, and one that was put back 
   assert.match(readFileSync(join(work, `out-${count}`), 'utf8'), /changed=true/);
   assert.match(published(), /paused: /);
   git(at, 'pull', '-q');
+
+  // All of it as it was before the pause, and that isn't in the repository: only the history knows of it still.
+  const decisions = readFileSync(join(HERE, 'feed/decisions.json'));
+  writeFileSync(join(HERE, 'feed/decisions.json'), git(HERE, 'show', 'HEAD~1:feed/decisions.json'));
+  commit('A copy that never knew');
+  git(at, 'rm', '-rq', '.');
+  git(at, 'checkout', '-q', first, '--', '.');
+  git(at, ...who, 'commit', '-qm', 'As it was');
+  git(at, 'push', '-q', 'origin', 'published');
+  const whole = publish();
+  assert.strictEqual(whole.status, 0, whole.said);
+  assert.match(whole.said, /stays paused, as somebody published/);
+  assert.match(readFileSync(join(work, `out-${count}`), 'utf8'), /changed=true/);
+  assert.match(published(), /paused: /);
+  // It is told once, and the last word overwritten is taken for none.
+  assert.strictEqual(publish().status, 0);
+  assert.doesNotMatch(readFileSync(join(work, `out-${count}`), 'utf8'), /changed/);
+  git(at, 'pull', '-q');
+  const last = readdirSync(join(at, 'metadata')).filter((name) => name.endsWith('.status.json')).sort().at(-1);
+  writeFileSync(join(at, 'metadata', last), '{}');
+  git(at, ...who, 'commit', '-qam', 'Nothing');
+  git(at, 'push', '-q', 'origin', 'published');
+  assert.match(publish().said, /was changed or taken away[\s\S]*stays paused/);
+  writeFileSync(join(HERE, 'feed/decisions.json'), decisions);
+  commit('It knows again');
+  git(at, 'pull', '-q');
   const was = git(REMOTE, 'rev-parse', 'published');
   git(at, 'rm', '-rq', 'metadata');
   git(at, '-c', 'user.name=x', '-c', 'user.email=x@example.org', 'commit', '-qm', 'Gone');
