@@ -26,7 +26,7 @@ test('as it is written nothing differs, and each thing that is loosened is told'
     [(all) => { rule(all, 'required_status_checks').parameters.required_status_checks[0].integration_id = 15368; }, /integration_id: is 15368/],
     [(all) => { all.main.rules = all.main.rules.filter(({ type }) => type !== 'deletion'); }, /lacks deletion/],
     [(all) => { delete all.tags; }, /tags\.json: there is no such ruleset/],
-    [(all) => { all.published.rules.pop(); }, /published\.json: rules: lacks non_fast_forward/],
+    [(all) => { all.published.rules.pop(); }, /published\.json: rules: lacks required_linear_history/],
     [(_, environments) => { environments[0].deployment_branch_policy = null; }, /is open to every branch/],
     [(_, environments) => void environments.push({ name: 'more' }), /environment “more” besides/],
   ]) {

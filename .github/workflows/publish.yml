@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 30
     environment: feed
     permissions: { contents: write, actions: read }
-    outputs: { is: "${{ steps.publish.outputs.is }}", changed: "${{ steps.publish.outputs.changed }}", commit: "${{ steps.from.outputs.commit }}" }
+    outputs: { is: "${{ steps.publish.outputs.is }}", changed: "${{ steps.publish.outputs.changed }}", since: "${{ steps.publish.outputs.since }}", commit: "${{ steps.from.outputs.commit }}" }
     steps:
       # All of its history: an approval says which commit it was made from.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -128,6 +128,7 @@ jobs:
           ID: ${{ inputs.id }}
           REVISION: ${{ inputs.revision }}
           WHY: ${{ inputs.why }}
+          SINCE: ${{ needs.sign.outputs.since }}
 
   tell:
     needs: [sign, pages, mirror, read-back, record]

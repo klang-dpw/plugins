@@ -47,6 +47,7 @@ const commit = (words) => {
   git(HERE, 'commit', '-qm', words);
 };
 let online = '';
+let since = '';
 before(() => {
   execFileSync('git', ['clone', '-q', top, HERE]);
   execFileSync('git', ['init', '-q', '--bare', REMOTE]);
@@ -95,6 +96,8 @@ test('what is approved goes out, again every day, and a pause at once', () => {
   const paused = publish({ ID, REVISION: '1', WHY: 'We are looking into it.' });
   assert.strictEqual(paused.status, 0, paused.said);
   assert.match(published(), /paused: .*We are looking into it/);
+  [, since = ''] = /^since=(.+)$/m.exec(readFileSync(join(work, `out-${count - 1}`), 'utf8')) ?? [];
+  assert.match(since, /Z$/);
   // It goes on with it before anybody wrote it down.
   assert.match(publish().said, /stays paused, as somebody published/);
   assert.match(published(), /paused: /);
@@ -112,7 +115,7 @@ test('what is approved goes out, again every day, and a pause at once', () => {
 });
 
 test('a pause that is out becomes a pull request that changes nothing else', () => {
-  const { status, said } = run('record.sh', { ID, REVISION: '1', WHY: 'We are looking into it. `$(id)`' });
+  const { status, said } = run('record.sh', { ID, REVISION: '1', WHY: 'We are looking into it. `$(id)`', SINCE: since });
   assert.strictEqual(status, 0, said);
   const [branch] = git(REMOTE, 'branch', '--list', 'pause/*', '--format=%(refname:short)').split('\n');
   assert.strictEqual(git(REMOTE, 'show', '--name-only', '--format=', branch), 'feed/decisions.json');
@@ -195,9 +198,32 @@ test('a branch that lost its feed is begun by nobody, and one that was put back 
   git(at, 'push', '-q', 'origin', 'published');
   const led = publish();
   assert.strictEqual(led.status, 0, led.said);
-  assert.match(led.said, /no plain file/);
+  assert.match(led.said, /no file of a feed/);
   assert.deepStrictEqual(readdirSync(tool), []);
   assert.match(published(), /paused: /);
+  // A merge that takes the tree from before it: git tells of a path only where a merge changed it.
+  git(at, 'pull', '-q');
+  const tip = git(at, 'rev-parse', 'HEAD');
+  const merged = git(at, ...who, 'commit-tree', `${first}^{tree}`, '-p', first, '-p', tip, '-m', 'Merge');
+  git(at, 'push', '-q', 'origin', `${merged}:refs/heads/published`);
+  const after = publish();
+  assert.strictEqual(after.status, 0, after.said);
+  assert.match(after.said, /earlier words? of ours[\s\S]*stays paused/);
+  assert.match(published(), /paused: /);
+  // Rules of git's own that would leave our files out, and one that is larger than any word of ours.
+  git(at, 'pull', '-q');
+  writeFileSync(join(at, '.gitignore'), '*.status.json\n*.snapshot.json\n');
+  writeFileSync(join(at, 'targets/.gitattributes'), '* text eol=crlf\n');
+  mkdirSync(join(at, 'targets/much'));
+  writeFileSync(join(at, 'targets/much/zeros'), Buffer.alloc(8_000_000));
+  git(at, 'add', '-A', '--force');
+  git(at, ...who, 'commit', '-qm', 'Rules');
+  git(at, 'push', '-q', 'origin', 'published');
+  const ruled = publish();
+  assert.strictEqual(ruled.status, 0, ruled.said);
+  assert.match(published(), /paused: /);
+  const names = git(REMOTE, 'ls-tree', '-r', '--name-only', 'published').split('\n');
+  assert.ok(names.every((name) => /^(metadata|targets)\/[^.]/.test(name)), names.join());
   writeFileSync(join(HERE, 'feed/decisions.json'), decisions);
   commit('It knows again');
   git(at, 'pull', '-q');

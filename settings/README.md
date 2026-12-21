@@ -6,7 +6,7 @@ Written here so that a change is seen: a weekly workflow compares what GitHub sa
 | --- | --- |
 | [main.json](main.json) | The ruleset for `main`: pull requests only, squashed, the gate's check from its own App, a review, and the owner's for what decides |
 | [tags.json](tags.json) | Nobody makes, moves or deletes a tag: this repository has none |
-| [published.json](published.json) | The branch `published`, which is what is served: added to by *Publish*, and never written over or deleted |
+| [published.json](published.json) | The branch `published`, which is what is served: added to by *Publish*, one commit after the other, and never written over or deleted |
 | [repository.json](repository.json) | What may be done here, and by whom |
 
 `main.json`, `tags.json` and `published.json` are imported under *Settings › Rules › Rulesets › Import a ruleset*.

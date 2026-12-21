@@ -81,6 +81,8 @@ publish() {
   rm -rf "$here/site"
   git clone --quiet --branch published "$remote" "$here/site"
   if [ -n "$ID" ]; then
+    SINCE=$(sed -n 's/^since=//p' "$GITHUB_OUTPUT")
+    export SINCE
     bash .github/scripts/record.sh
     echo "Open, for the owner to merge: $(git branch --show-current)"
   fi

@@ -41,7 +41,7 @@ request, and **merging it publishes it**, within minutes.
 
 | | |
 | --- | --- |
-| It was nothing | `klang-feed resume acme/gate 2`. It ends every pause from before it, so close the pause's own pull request |
+| It was nothing | `klang-feed resume acme/gate 2 --since <time>`, as the pull request of the pause says it, and `klang-feed status`: a pause goes by when it began, and only the one that is named ends. Close the pause's own pull request |
 | It does harm | `klang-feed withdraw acme/gate 2 --why "It sends files away. Remove it, and change your passwords."` It counts at once when that is merged |
 | The maker is not who they said, or their account was stolen | The same for each of their plugins |
 

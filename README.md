@@ -68,8 +68,8 @@ same as what `klang-verify` says first.
 history is every word the feed ever said, each signed. `klang-feed status --at <its address> --identity <the identity>` reads it as a Mac
 does.
 
-**That the owner approved it.** `feed/approvals/` has every approval, signed, with the commit it was made from. Each publishing makes it
-again from that commit, and stops where one letter differs.
+**That the owner approved it.** `feed/approvals/` has every approval, signed, with the commit it was made from. Before
+it first goes out, publishing makes it again from that commit, and stops where one letter differs.
 
 **What was looked at.** `reviews/` says who reviewed each new version and what they looked at; the checks are the pull request's own.
 
