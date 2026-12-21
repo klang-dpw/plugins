@@ -48,9 +48,25 @@ So whoever breaks into GitHub, the web server or an account here can keep plugin
 
 ## Check it yourself
 
-You needn't believe Klang. `klang-verify` compares the plugins on a Mac with this feed, and with their makers' own
-files: [Check a Mac](https://github.com/ORG/klang-feed/blob/main/docs/check-a-mac.md). It is made from the code that
-installs them, which is public: [klang-feed](https://github.com/ORG/klang-feed).
+You needn't believe Klang, or us.
+
+**What is on your Mac.** `klang-verify` compares each plugin that Klang installed with this feed, and with its maker's own files, which
+it downloads itself: [Check a Mac](https://github.com/ORG/klang-feed/blob/main/docs/check-a-mac.md). It is made from the code that
+installs them, which is public: [klang-feed](https://github.com/ORG/klang-feed). It reads the
+receipts an installer keeps of what it placed ([the format](https://github.com/ORG/klang-feed/blob/main/spec/receipt/klang-receipt-4.md)); Klang writes them
+so from the version on that reads this feed.
+
+**That it is this feed.** Its identity stands in [KEYS.md](KEYS.md), on Klang's website, and in Klang. All three are the same, and the
+same as what `klang-verify` says first.
+
+**What was offered, and when.** The branch [`published`](../../tree/published) is what every Mac reads, and is only ever added to: its
+history is every word the feed ever said, each signed. `klang-feed status --at <its address> --identity <the identity>` reads it as a Mac
+does.
+
+**That the owner approved it.** `feed/approvals/` has every approval, with the commit it was made from. In a clone, anybody can make
+one again: `klang-feed publish` refuses one that its commit doesn't give, to the letter.
+
+**What was looked at.** `reviews/` says who reviewed each new version and what they looked at; the checks are the pull request's own.
 
 ## What lies where
 
