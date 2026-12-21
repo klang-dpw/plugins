@@ -40,42 +40,42 @@
   "media": [
     {
       "sha256": "73e1cbaf5e63a152596e66f94a8126b678a7a692bb20ed6900a7ae5ee0c5bdad",
+      "bytes": 88762,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1840,
       "height": 690,
       "alt": "The Dragonfly Hall Reverb window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 88762,
       "credit": "Klang"
     },
     {
       "sha256": "7d0ada7f0b1ea163bca47bbfe1064c1f8a16ac59f0b13a939b3a63c28c2a344e",
+      "bytes": 81140,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1840,
       "height": 690,
       "alt": "The Dragonfly Room Reverb window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 81140,
       "credit": "Klang"
     },
     {
       "sha256": "bf370e4f491c808e7f092677690446f33349e91913d82c8f80a062350c1c63e5",
+      "bytes": 55328,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1350,
       "height": 690,
       "alt": "The Dragonfly Plate Reverb window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 55328,
       "credit": "Klang"
     },
     {
       "sha256": "8cd037f8d5777041c39a095f9825f6c72e8afe73d9cdca8a7848e5f10d18d446",
+      "bytes": 46518,
+      "type": "image/webp",
+      "role": "interface",
       "width": 900,
       "height": 690,
       "alt": "The Dragonfly Early Reflections window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 46518,
       "credit": "Klang"
     }
   ],
@@ -116,7 +116,7 @@
         "name": "DragonflyHallReverb.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 4968448,
+        "bytes": 4966283,
         "reportedVersion": null,
         "components": [
           {
@@ -130,7 +130,7 @@
         "name": "DragonflyRoomReverb.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 4968448,
+        "bytes": 4966491,
         "reportedVersion": null,
         "components": [
           {
@@ -144,7 +144,7 @@
         "name": "DragonflyPlateReverb.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 4260864,
+        "bytes": 4258971,
         "reportedVersion": null,
         "components": [
           {
@@ -158,7 +158,7 @@
         "name": "DragonflyEarlyReflections.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 3520512,
+        "bytes": 3518059,
         "reportedVersion": null,
         "components": [
           {

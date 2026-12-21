@@ -65,7 +65,7 @@
         "name": "amsynth.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 5508096,
+        "bytes": 5445986,
         "reportedVersion": "2.0.1",
         "components": [
           {

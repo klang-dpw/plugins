@@ -42,12 +42,12 @@
   "media": [
     {
       "sha256": "495c50294b1f335cd29c6d96b04c0e45033c5754b1aa224c97378902251cfa8f",
+      "bytes": 82392,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1160,
       "alt": "The master_me window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 82392,
       "credit": "Klang"
     }
   ],
@@ -76,7 +76,7 @@
         "name": "master_me.component",
         "format": "AU",
         "minimumMacos": "10.12",
-        "bytes": 4126720,
+        "bytes": 4123357,
         "reportedVersion": "1.0.0",
         "components": [
           {
@@ -90,8 +90,8 @@
         "name": "master_me.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 4189184,
-        "reportedVersion": null,
+        "bytes": 4185612,
+        "reportedVersion": "1.0",
         "components": [
           {
             "nativeId": "2046504473616c6347646e5300000000",

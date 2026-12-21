@@ -38,12 +38,12 @@
   "media": [
     {
       "sha256": "10898d7760f8eddecbc59ef840d81f6f79ec46be0ccd0403a04a1ad669addcfa",
+      "bytes": 72364,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1500,
       "alt": "The Room Reverb window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 72364,
       "credit": "Klang"
     }
   ],
@@ -70,7 +70,7 @@
         "name": "RoomReverb.component",
         "format": "AU",
         "minimumMacos": "14.0",
-        "bytes": 9132032,
+        "bytes": 9128466,
         "reportedVersion": "1.4.1",
         "components": [
           {
@@ -84,7 +84,7 @@
         "name": "RoomReverb.vst3",
         "format": "VST3",
         "minimumMacos": "14.0",
-        "bytes": 9240576,
+        "bytes": 9235335,
         "reportedVersion": "1.4.1",
         "components": [
           {

@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "fad6987185e32743534e84572eeae0a67c4290dfb69f567a4b0f338203c07467",
+      "bytes": 171422,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1548,
       "height": 586,
       "alt": "The Chameleon window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 171422,
       "credit": "Klang"
     }
   ],
@@ -70,7 +70,7 @@
         "name": "Chameleon.component",
         "format": "AU",
         "minimumMacos": "10.12",
-        "bytes": 9915392,
+        "bytes": 9911074,
         "reportedVersion": "1.2.0",
         "components": [
           {
@@ -84,7 +84,7 @@
         "name": "Chameleon.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 9996288,
+        "bytes": 9991515,
         "reportedVersion": "1.2.0",
         "components": [
           {

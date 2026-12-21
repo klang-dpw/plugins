@@ -58,4 +58,4 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `master_me.component` | master\_me | `61756678:536e6447:4b6c5363` | 1.0.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
-| `master_me.vst3` | master\_me | `2046504473616c6347646e5300000000` | no version | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+| `master_me.vst3` | master\_me | `2046504473616c6347646e5300000000` | 1.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |

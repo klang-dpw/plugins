@@ -41,12 +41,12 @@
   "media": [
     {
       "sha256": "250f1876cc4901c652df8c4231a69665394aca8dd7801808f5b3e95bf71d19aa",
+      "bytes": 226276,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1866,
       "height": 1002,
       "alt": "The Regrader window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 226276,
       "credit": "Klang"
     }
   ],
@@ -74,7 +74,7 @@
         "name": "regrader.vst3",
         "format": "VST3",
         "minimumMacos": "10.10",
-        "bytes": 15819776,
+        "bytes": 15813621,
         "reportedVersion": "1.0.5",
         "components": [
           {

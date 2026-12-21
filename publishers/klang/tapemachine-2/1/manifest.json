@@ -41,12 +41,12 @@
   "media": [
     {
       "sha256": "50b49db91287a22835faf1df66419666fbc68bf4f3be4a6e5a7f0b3fbc808260",
+      "bytes": 79464,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1600,
       "height": 940,
       "alt": "The TapeMachine 2 window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 79464,
       "credit": "Klang"
     }
   ],
@@ -73,7 +73,7 @@
         "name": "tapemachine-2.component",
         "format": "AU",
         "minimumMacos": "10.15",
-        "bytes": 5790720,
+        "bytes": 5786815,
         "reportedVersion": "1.0.14",
         "components": [
           {
@@ -87,8 +87,8 @@
         "name": "tapemachine-2.vst3",
         "format": "VST3",
         "minimumMacos": "10.15",
-        "bytes": 5857280,
-        "reportedVersion": null,
+        "bytes": 5853867,
+        "reportedVersion": "1.0",
         "components": [
           {
             "nativeId": "2046504473616c634d5473446b737544",

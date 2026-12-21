@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "21c5514e23cb62598e4aded7401ed637d29caf2c559c650122eaf3c71a3b0194",
+      "bytes": 189844,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 876,
       "alt": "The REV-246 window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 189844,
       "credit": "Klang"
     }
   ],
@@ -68,7 +68,7 @@
         "name": "REV-246.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 16431104,
+        "bytes": 16427319,
         "reportedVersion": "1.0.3",
         "components": [
           {
@@ -82,7 +82,7 @@
         "name": "REV-246.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 16449536,
+        "bytes": 16444307,
         "reportedVersion": "1.0.3",
         "components": [
           {

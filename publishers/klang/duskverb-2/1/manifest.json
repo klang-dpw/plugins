@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "3840c024e7e85fdde7e97ba08b85aa1e4bd5dd54614e8e8d41d05392b9b1b31b",
+      "bytes": 81136,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1334,
       "alt": "The DuskVerb 2 window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 81136,
       "credit": "Klang"
     }
   ],
@@ -71,7 +71,7 @@
         "name": "duskverb-2.component",
         "format": "AU",
         "minimumMacos": "10.15",
-        "bytes": 8518656,
+        "bytes": 8514976,
         "reportedVersion": "1.1.0",
         "components": [
           {
@@ -85,8 +85,8 @@
         "name": "duskverb-2.vst3",
         "format": "VST3",
         "minimumMacos": "10.15",
-        "bytes": 8621056,
-        "reportedVersion": null,
+        "bytes": 8617733,
+        "reportedVersion": "1.0",
         "components": [
           {
             "nativeId": "2046504473616c63764473446b737544",

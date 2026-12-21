@@ -53,4 +53,4 @@ Drive the saturation for harmonics, or leave it low and use it as a musical tone
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `4k-eq-2.component` | 4K EQ 2 | `61756678:44734671:4475736b` | 1.0.6 | By no developer (ad-hoc) |
-| `4k-eq-2.vst3` | 4K EQ 2 | `2046504473616c63714673446b737544` | no version | By no developer (ad-hoc) |
+| `4k-eq-2.vst3` | 4K EQ 2 | `2046504473616c63714673446b737544` | 1.0 | By no developer (ad-hoc) |

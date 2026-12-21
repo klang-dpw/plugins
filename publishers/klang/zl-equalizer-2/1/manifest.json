@@ -42,12 +42,12 @@
   "media": [
     {
       "sha256": "28d6ddd484480fde93306ec9bcf6f6c576ffdb153d260e3afffad82d338ad9a5",
+      "bytes": 32578,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1200,
       "height": 742,
       "alt": "The ZL Equalizer 2 window with a few bands set",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 32578,
       "credit": "Klang"
     }
   ],
@@ -73,7 +73,7 @@
         "name": "ZL Equalizer 2.component",
         "format": "AU",
         "minimumMacos": "12.0",
-        "bytes": 10131456,
+        "bytes": 10127062,
         "reportedVersion": "1.4.2",
         "components": [
           {
@@ -87,7 +87,7 @@
         "name": "ZL Equalizer 2.vst3",
         "format": "VST3",
         "minimumMacos": "12.0",
-        "bytes": 10146816,
+        "bytes": 10142438,
         "reportedVersion": "1.4.2",
         "components": [
           {

@@ -41,12 +41,12 @@
   "media": [
     {
       "sha256": "d4731877f2dcdcda4502e88270c8e8c2491ee67f5bc889660235d66186005d87",
+      "bytes": 79432,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1800,
       "height": 680,
       "alt": "The Tape Echo 2 window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 79432,
       "credit": "Klang"
     }
   ],
@@ -73,7 +73,7 @@
         "name": "tape-echo-2.component",
         "format": "AU",
         "minimumMacos": "10.15",
-        "bytes": 6148096,
+        "bytes": 6143969,
         "reportedVersion": "1.1.0",
         "components": [
           {
@@ -87,8 +87,8 @@
         "name": "tape-echo-2.vst3",
         "format": "VST3",
         "minimumMacos": "10.15",
-        "bytes": 6249472,
-        "reportedVersion": null,
+        "bytes": 6245687,
+        "reportedVersion": "1.0",
         "components": [
           {
             "nativeId": "2046504473616c63455473446b737544",

@@ -58,12 +58,12 @@
   "media": [
     {
       "sha256": "bded9fe72ea5eea8659c96b258e819e3b462b212859885ced4e59f66aa94c5dc",
+      "bytes": 151728,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1860,
       "height": 1080,
       "alt": "The JC303 window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 151728,
       "credit": "Klang"
     }
   ],
@@ -91,7 +91,7 @@
         "name": "JC303.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 27961344,
+        "bytes": 27957862,
         "reportedVersion": "0.14.1",
         "components": [
           {
@@ -105,7 +105,7 @@
         "name": "JC303.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 27976704,
+        "bytes": 27972122,
         "reportedVersion": "0.14.1",
         "components": [
           {

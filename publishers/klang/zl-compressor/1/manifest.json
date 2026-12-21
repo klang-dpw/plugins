@@ -42,12 +42,12 @@
   "media": [
     {
       "sha256": "774d09e8c4faf061aeb861eb6431b31b16992977cd48b25b3545b25cb68df76d",
+      "bytes": 26500,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1200,
       "height": 742,
       "alt": "The ZL Compressor window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 26500,
       "credit": "Klang"
     }
   ],
@@ -74,7 +74,7 @@
         "name": "ZL Compressor.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 8386560,
+        "bytes": 8382373,
         "reportedVersion": "0.6.1",
         "components": [
           {
@@ -88,7 +88,7 @@
         "name": "ZL Compressor.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 8397824,
+        "bytes": 8393410,
         "reportedVersion": "0.6.1",
         "components": [
           {

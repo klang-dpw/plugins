@@ -43,12 +43,12 @@
   "media": [
     {
       "sha256": "5225d3dbecc0eca37e2d6413d7feab8e9b125c8f9a9b59c9e948bb8199f23534",
+      "bytes": 91950,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1317,
       "alt": "The Six Sines window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 91950,
       "credit": "Klang"
     }
   ],
@@ -75,7 +75,7 @@
         "name": "Six Sines.component",
         "format": "AU",
         "minimumMacos": "10.15",
-        "bytes": 63560704,
+        "bytes": 63556423,
         "reportedVersion": "1.2.0",
         "components": [
           {
@@ -94,7 +94,7 @@
         "name": "Six Sines.vst3",
         "format": "VST3",
         "minimumMacos": "10.15",
-        "bytes": 63970304,
+        "bytes": 63967327,
         "reportedVersion": "1.2.0",
         "components": [
           {

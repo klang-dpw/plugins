@@ -41,12 +41,12 @@
   "media": [
     {
       "sha256": "bc61871812b1edcbc85cb4ecda96824d9934b279a79c63202f256ff508242f7b",
+      "bytes": 43750,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1200,
       "height": 800,
       "alt": "The Neural Amp Modeler window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 43750,
       "credit": "Klang"
     }
   ],
@@ -72,7 +72,7 @@
         "name": "NeuralAmpModeler.component",
         "format": "AU",
         "minimumMacos": "10.15",
-        "bytes": 16611328,
+        "bytes": 16598545,
         "reportedVersion": "0.8.2",
         "components": [
           {
@@ -86,7 +86,7 @@
         "name": "NeuralAmpModeler.vst3",
         "format": "VST3",
         "minimumMacos": "10.15",
-        "bytes": 16806912,
+        "bytes": 16795479,
         "reportedVersion": "0.8.2",
         "components": [
           {

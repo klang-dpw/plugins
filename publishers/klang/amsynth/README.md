@@ -35,7 +35,7 @@ Built-in distortion and reverb finish the job, and hundreds of presets in severa
 | Oldest macOS | 10.13 |
 | Newer versions are looked for at | [github.com/amsynth/amsynth](<https://github.com/amsynth/amsynth>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 6 MB |
+| Size on disk | 5 MB |
 | Package | `klang/amsynth`, revision 1 |
 
 ## Good to know

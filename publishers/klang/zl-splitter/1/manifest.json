@@ -41,12 +41,12 @@
   "media": [
     {
       "sha256": "1c54bbf3b004065b64bb758ff919976977dfe8aeb6d962f9b1a734b0385dd0d7",
+      "bytes": 9528,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1200,
       "height": 742,
       "alt": "The ZL Splitter window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 9528,
       "credit": "Klang"
     }
   ],
@@ -70,7 +70,7 @@
         "name": "ZL Splitter.component",
         "format": "AU",
         "minimumMacos": "12.0",
-        "bytes": 6909952,
+        "bytes": 6907404,
         "reportedVersion": "0.4.0",
         "components": [
           {
@@ -84,7 +84,7 @@
         "name": "ZL Splitter.vst3",
         "format": "VST3",
         "minimumMacos": "12.0",
-        "bytes": 6978560,
+        "bytes": 6974557,
         "reportedVersion": "0.4.0",
         "components": [
           {

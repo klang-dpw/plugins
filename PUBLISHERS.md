@@ -42,12 +42,24 @@ from the project's own account. The names that nobody may have are in [`feed/fee
 
 ## Your plugin is here already
 
-Somebody added it under `klang`, with you as its maker. You can leave it so, ask for changes with the issue *I made this
-plugin*, or have it under your own name:
+Somebody added it under `klang`, with you as its maker. You can leave it so; ask for changes, or to have it
+taken away, with the issue *I made this plugin*; or have it under your own name:
 
-1. In one pull request, delete `publishers/klang/gate/` and add `publishers/acme/gate/` and your `publisher.json`. `check`
-   refuses the two side by side, as they have the same plug-ins.
-2. We ask you to show that you are its maker: a pull request from the project's own account does.
+1. Write your `publisher.json`, and make the plugin yours in one pull request. `check` refuses the two side by side, as they
+   have the same plug-ins.
+
+   ```sh
+   klang-feed new acme/gate --file … --url … --picture …
+   git rm -r publishers/klang/gate
+   klang-feed add drafts/acme/gate
+   git add publishers/acme
+   ```
+
+   You may copy the words of `publishers/klang/gate/1/manifest.json` into your draft before you add it. Keep its
+   `provenance.origin` then, as it says who wrote them.
+2. We ask you to show that you are its maker. A pull request from the project's own account does. An organization can't
+   open one, so there any of these does: your membership of it is public; your account made its releases; or a line in the
+   project's repository names your pull request.
 3. From the approval on, the Store offers yours. A Mac that has it as `klang/gate` keeps it, and gets no newer version
    under that name: whoever has it installs yours in its place, once. Their projects find it as before.
 

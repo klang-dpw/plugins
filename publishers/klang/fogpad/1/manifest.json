@@ -42,12 +42,12 @@
   "media": [
     {
       "sha256": "274daa46d39cef2ae6c35227035b5583715abf862bd928a0236c5e8dc1c92912",
+      "bytes": 66016,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1860,
       "height": 1060,
       "alt": "The Fogpad window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 66016,
       "credit": "Klang"
     }
   ],
@@ -75,7 +75,7 @@
         "name": "fogpad.vst3",
         "format": "VST3",
         "minimumMacos": "10.10",
-        "bytes": 15780864,
+        "bytes": 15775688,
         "reportedVersion": "1.0.3",
         "components": [
           {

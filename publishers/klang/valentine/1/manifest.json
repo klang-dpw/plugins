@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "522b334315896edda399f9ad7dc8f8e2501337b447c9be7462c17cc59a1e445b",
+      "bytes": 61508,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1124,
       "alt": "The Valentine window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 61508,
       "credit": "Klang"
     }
   ],
@@ -68,7 +68,7 @@
         "name": "Valentine.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 7502848,
+        "bytes": 7499309,
         "reportedVersion": "1.0.1",
         "components": [
           {
@@ -82,7 +82,7 @@
         "name": "Valentine.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 7656448,
+        "bytes": 7652482,
         "reportedVersion": "1.0.1",
         "components": [
           {

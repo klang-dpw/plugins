@@ -6,7 +6,8 @@ body:
   - type: markdown
     attributes:
       value: >-
-        You are answered within a week. If you ask us not to list your plugin, we don't. It stays on the Macs that have it:
+        You are answered within a week. If you ask us not to list your plugin, we don't: it is
+        paused as soon as we know who you are, and gone with the next approval. It stays on the Macs that have it:
         nothing here can take a plugin from anyone.
   - type: input
     id: plugin

@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "d28cd30b8cb0942959394ed603b519e356523198d97e7c7d7d3cf2e4ac0e8c26",
+      "bytes": 66990,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1880,
       "height": 756,
       "alt": "The AIDA-X window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 66990,
       "credit": "Klang"
     }
   ],
@@ -73,7 +73,7 @@
         "name": "AIDA-X.component",
         "format": "AU",
         "minimumMacos": "10.15",
-        "bytes": 8410112,
+        "bytes": 8405836,
         "reportedVersion": "1.1.0",
         "components": [
           {
@@ -87,8 +87,8 @@
         "name": "AIDA-X.vst3",
         "format": "VST3",
         "minimumMacos": "10.15",
-        "bytes": 5276672,
-        "reportedVersion": null,
+        "bytes": 5273526,
+        "reportedVersion": "1.0",
         "components": [
           {
             "nativeId": "2046504473616c636164696100000000",

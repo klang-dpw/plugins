@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "89d4d458e4cd86570a3b8a3cb072c51c1d4e30b792a5fbc52b91be237d45560e",
+      "bytes": 57212,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1600,
       "height": 1200,
       "alt": "The ChowMatrix window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 57212,
       "credit": "Klang"
     }
   ],
@@ -72,7 +72,7 @@
         "name": "ChowMatrix.component",
         "format": "AU",
         "minimumMacos": "10.12",
-        "bytes": 10839040,
+        "bytes": 10833820,
         "reportedVersion": "1.3.0",
         "components": [
           {
@@ -86,7 +86,7 @@
         "name": "ChowMatrix.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 10906624,
+        "bytes": 10901956,
         "reportedVersion": "1.3.0",
         "components": [
           {

@@ -54,4 +54,4 @@ The decay value follows the audible tail length, which makes matching a reverb t
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `duskverb-2.component` | DuskVerb 2 | `61756678:44734476:4475736b` | 1.1.0 | By no developer (ad-hoc) |
-| `duskverb-2.vst3` | DuskVerb 2 | `2046504473616c63764473446b737544` | no version | By no developer (ad-hoc) |
+| `duskverb-2.vst3` | DuskVerb 2 | `2046504473616c63764473446b737544` | 1.0 | By no developer (ad-hoc) |

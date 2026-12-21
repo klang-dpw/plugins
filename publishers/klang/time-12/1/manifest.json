@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "626456a35f3e9e460bf16f0b6bcd43721f25ebbf695e40498f00faeca0e2b102",
+      "bytes": 34518,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1280,
       "height": 1280,
       "alt": "The TIME-12 window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 34518,
       "credit": "Klang"
     }
   ],
@@ -70,7 +70,7 @@
         "name": "TIME-12.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 10699776,
+        "bytes": 10696126,
         "reportedVersion": "1.2.3",
         "components": [
           {
@@ -84,7 +84,7 @@
         "name": "TIME-12.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 10768384,
+        "bytes": 10764361,
         "reportedVersion": "1.2.3",
         "components": [
           {

@@ -40,12 +40,12 @@
   "media": [
     {
       "sha256": "d8085997b2b4eae8605d69d25a05ece8a7896deb3de28569363a7f90837ae61d",
+      "bytes": 77652,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1440,
       "height": 1240,
       "alt": "The CHOW Tape Model window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 77652,
       "credit": "Klang"
     }
   ],
@@ -74,7 +74,7 @@
         "name": "CHOWTapeModel.component",
         "format": "AU",
         "minimumMacos": "10.9",
-        "bytes": 13518848,
+        "bytes": 13514476,
         "reportedVersion": "2.11.4",
         "components": [
           {
@@ -88,7 +88,7 @@
         "name": "CHOWTapeModel.vst3",
         "format": "VST3",
         "minimumMacos": "10.9",
-        "bytes": 13621248,
+        "bytes": 13616932,
         "reportedVersion": "2.11.4",
         "components": [
           {

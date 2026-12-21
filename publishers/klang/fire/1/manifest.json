@@ -40,12 +40,12 @@
   "media": [
     {
       "sha256": "73dc3d96ab5afde767cb1c8925f2c51d537622d15c327a0fdeb167c1c716e999",
+      "bytes": 53516,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1000,
       "alt": "The Fire window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 53516,
       "credit": "Klang"
     }
   ],
@@ -71,7 +71,7 @@
         "name": "Fire.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 42445824,
+        "bytes": 42441716,
         "reportedVersion": "2.1.1",
         "components": [
           {
@@ -85,7 +85,7 @@
         "name": "Fire.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 42533888,
+        "bytes": 42529411,
         "reportedVersion": "2.1.1",
         "components": [
           {

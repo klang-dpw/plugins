@@ -14,13 +14,13 @@ reviewed it, what was approved, paused or withdrawn, and why.
 
 | | |
 | --- | --- |
-| Suggest a plugin, without doing the work | Open an issue: *Suggest a plugin* |
+| Suggest a plugin, without doing the work | [Open an issue](../../issues/new/choose): *Suggest a plugin* |
 | Add a plugin, or a new version of one | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Offer plugins you made, under your own name | [PUBLISHERS.md](PUBLISHERS.md) |
 | Know what may be here and what never may | [ACCEPTANCE.md](ACCEPTANCE.md) |
 | Report a harmful plugin | [SECURITY.md](SECURITY.md). Not in a public issue |
-| Say that a plugin doesn't work | Open an issue: *Something is wrong with a plugin* |
-| Have your plugin's page changed, or taken away | Open an issue: *I made this plugin* |
+| Say that a plugin doesn't work | [Open an issue](../../issues/new/choose): *Something is wrong with a plugin* |
+| Have your plugin's page changed, or taken away | [Open an issue](../../issues/new/choose): *I made this plugin* |
 | See how plugins are reviewed | [REVIEWING.md](REVIEWING.md), and the [records](reviews/README.md) |
 | Offer plugins from a place of your own | [Run your own feed](https://github.com/ORG/klang-feed/blob/main/docs/run-your-own-feed.md), with the same tools |
 

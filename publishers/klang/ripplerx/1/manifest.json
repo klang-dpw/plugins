@@ -40,12 +40,12 @@
   "media": [
     {
       "sha256": "067f945230b732cce7fed449b7f43dec03c0ab246f8faac9f705f91d9bdf2006",
+      "bytes": 60522,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1300,
       "height": 970,
       "alt": "The RipplerX window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 60522,
       "credit": "Klang"
     }
   ],
@@ -71,7 +71,7 @@
         "name": "RipplerX.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 14078976,
+        "bytes": 14074792,
         "reportedVersion": "1.5.20",
         "components": [
           {
@@ -85,7 +85,7 @@
         "name": "RipplerX.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 14112768,
+        "bytes": 14108053,
         "reportedVersion": "1.5.20",
         "components": [
           {

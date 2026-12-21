@@ -44,6 +44,7 @@ Its match function captures the spectrum of one signal and suggests a curve towa
 ## Good to know
 
 - The disk image also holds a demo of a paid sibling plugin. The catalog installs FreeEQ8 only.
+- The download also holds ProEQ8, which this package does not place.
 
 ## Without an installer
 

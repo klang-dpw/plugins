@@ -46,12 +46,12 @@
   "media": [
     {
       "sha256": "90e66449c30fd13edce00728b8bd9be29c53eec40bada504a33e947d3fd3bb61",
+      "bytes": 209696,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1732,
       "height": 1348,
       "alt": "The Dexed window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 209696,
       "credit": "Klang"
     }
   ],
@@ -78,7 +78,7 @@
         "name": "Dexed.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 14048256,
+        "bytes": 14043813,
         "reportedVersion": "1.1.1",
         "components": [
           {
@@ -92,7 +92,7 @@
         "name": "Dexed.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 14081024,
+        "bytes": 14075886,
         "reportedVersion": "1.1.1",
         "components": [
           {

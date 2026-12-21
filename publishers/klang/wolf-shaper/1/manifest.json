@@ -41,12 +41,12 @@
   "media": [
     {
       "sha256": "4ba70e0d91433def66ea035e3503083228a88d06514ca4072f718f0fc0368d98",
+      "bytes": 42018,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1222,
       "height": 1324,
       "alt": "The Wolf Shaper window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 42018,
       "credit": "Klang"
     }
   ],
@@ -75,7 +75,7 @@
         "name": "wolf-shaper.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 2485248,
+        "bytes": 2483677,
         "reportedVersion": null,
         "components": [
           {

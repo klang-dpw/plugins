@@ -45,12 +45,12 @@
   "media": [
     {
       "sha256": "5b5616d7d8ddcfcbb61027dc969fe468c7673ab17c44f272e12e757fed0b501d",
+      "bytes": 103316,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 826,
       "alt": "The TapeSaturator window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 103316,
       "credit": "Klang"
     }
   ],
@@ -76,7 +76,7 @@
         "name": "TapeSaturator.component",
         "format": "AU",
         "minimumMacos": "11.0",
-        "bytes": 9083904,
+        "bytes": 9079779,
         "reportedVersion": "1.2.1",
         "components": [
           {
@@ -90,7 +90,7 @@
         "name": "TapeSaturator.vst3",
         "format": "VST3",
         "minimumMacos": "11.0",
-        "bytes": 9126912,
+        "bytes": 9122355,
         "reportedVersion": "1.2.1",
         "components": [
           {

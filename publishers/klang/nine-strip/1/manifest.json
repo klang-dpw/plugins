@@ -50,12 +50,12 @@
   "media": [
     {
       "sha256": "7f22665e9f4a57883a74d5d60b2bfdec492fc82395f6d5a843be4bf21c09fc82",
+      "bytes": 67900,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1200,
       "height": 1200,
       "alt": "The NineStrip window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 67900,
       "credit": "Klang"
     }
   ],
@@ -82,7 +82,7 @@
         "name": "NineStrip.component",
         "format": "AU",
         "minimumMacos": "11.0",
-        "bytes": 26179584,
+        "bytes": 26177060,
         "reportedVersion": "0.1.6",
         "components": [
           {
@@ -96,7 +96,7 @@
         "name": "NineStrip.vst3",
         "format": "VST3",
         "minimumMacos": "11.0",
-        "bytes": 26830848,
+        "bytes": 26826748,
         "reportedVersion": "0.1.6",
         "components": [
           {

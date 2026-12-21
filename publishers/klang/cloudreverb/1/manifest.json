@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "51a2d0cb3d8c5ba5c7c88ae6d2bde3f43e360dc9a8551c62771bfc43cee04ec3",
+      "bytes": 65280,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1870,
       "height": 1032,
       "alt": "The CloudReverb window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 65280,
       "credit": "Klang"
     }
   ],
@@ -71,7 +71,7 @@
         "name": "CloudReverb.component",
         "format": "AU",
         "minimumMacos": "10.11",
-        "bytes": 9576448,
+        "bytes": 9573780,
         "reportedVersion": "0.5",
         "components": [
           {
@@ -85,7 +85,7 @@
         "name": "CloudReverb.vst3",
         "format": "VST3",
         "minimumMacos": "10.11",
-        "bytes": 9811968,
+        "bytes": 9807525,
         "reportedVersion": "0.5",
         "components": [
           {

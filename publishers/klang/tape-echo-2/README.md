@@ -54,4 +54,4 @@ Sync follows the host while staying within what a motor could do, so echoes glid
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `tape-echo-2.component` | Tape Echo 2 | `61756678:44735445:4475736b` | 1.1.0 | By no developer (ad-hoc) |
-| `tape-echo-2.vst3` | Tape Echo 2 | `2046504473616c63455473446b737544` | no version | By no developer (ad-hoc) |
+| `tape-echo-2.vst3` | Tape Echo 2 | `2046504473616c63455473446b737544` | 1.0 | By no developer (ad-hoc) |

@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "4bb4473f5b0ed570ffbf420bd8260c680c0b5eca7f72d50e4450692eb62199f4",
+      "bytes": 77972,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1500,
       "height": 1000,
       "alt": "The Multi-Comp window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 77972,
       "credit": "Klang"
     }
   ],
@@ -70,7 +70,7 @@
         "name": "Multi-Comp.component",
         "format": "AU",
         "minimumMacos": "10.15",
-        "bytes": 20726784,
+        "bytes": 20723376,
         "reportedVersion": "1.3.11",
         "components": [
           {
@@ -84,7 +84,7 @@
         "name": "Multi-Comp.vst3",
         "format": "VST3",
         "minimumMacos": "10.15",
-        "bytes": 21487616,
+        "bytes": 21484243,
         "reportedVersion": "1.3.11",
         "components": [
           {

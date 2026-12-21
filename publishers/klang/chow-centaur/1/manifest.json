@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "c5884efe024bf6e6f31bd17480f48ade96124b04cab3212c034c2de3398fcd91",
+      "bytes": 34602,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1000,
       "height": 540,
       "alt": "The ChowCentaur window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 34602,
       "credit": "Klang"
     }
   ],
@@ -71,7 +71,7 @@
         "name": "ChowCentaur.component",
         "format": "AU",
         "minimumMacos": "10.12",
-        "bytes": 7158784,
+        "bytes": 7154152,
         "reportedVersion": "1.4.0",
         "components": [
           {
@@ -85,7 +85,7 @@
         "name": "ChowCentaur.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 7528448,
+        "bytes": 7524659,
         "reportedVersion": "1.4.0",
         "components": [
           {

@@ -48,12 +48,12 @@
   "media": [
     {
       "sha256": "32b1255a6bd62cbd02211e454f0ffc7ea7ad6432f66670842e9aed47791b1b2e",
+      "bytes": 196718,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1540,
       "alt": "The Odin 2 window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 196718,
       "credit": "Klang"
     }
   ],
@@ -79,7 +79,7 @@
         "name": "Odin2.component",
         "format": "AU",
         "minimumMacos": "10.11",
-        "bytes": 77714432,
+        "bytes": 77709658,
         "reportedVersion": "2.4.2",
         "components": [
           {
@@ -93,7 +93,7 @@
         "name": "Odin2.vst3",
         "format": "VST3",
         "minimumMacos": "10.11",
-        "bytes": 77769728,
+        "bytes": 77766594,
         "reportedVersion": "2.4.2",
         "components": [
           {

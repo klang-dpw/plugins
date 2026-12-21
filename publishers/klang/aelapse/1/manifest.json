@@ -41,12 +41,12 @@
   "media": [
     {
       "sha256": "c4b3416a56815fa244227d9f157d6d5bebc3e8baa10b4d05ef5be3f761836107",
+      "bytes": 58172,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1440,
       "height": 800,
       "alt": "The Aelapse window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 58172,
       "credit": "Klang"
     }
   ],
@@ -70,7 +70,7 @@
         "name": "Aelapse.component",
         "format": "AU",
         "minimumMacos": "10.10",
-        "bytes": 7938048,
+        "bytes": 7935117,
         "reportedVersion": "1.0.0",
         "components": [
           {
@@ -84,7 +84,7 @@
         "name": "Aelapse.vst3",
         "format": "VST3",
         "minimumMacos": "10.10",
-        "bytes": 8156160,
+        "bytes": 8152010,
         "reportedVersion": "1.0.0",
         "components": [
           {

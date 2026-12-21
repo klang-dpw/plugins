@@ -40,12 +40,12 @@
   "media": [
     {
       "sha256": "016cc4a4e730d8d512e61e1274cd295faf7fab8996a722553119376ab499da25",
+      "bytes": 81314,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1334,
       "alt": "The Multi-Q window with a few bands set",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 81314,
       "credit": "Klang"
     }
   ],
@@ -71,7 +71,7 @@
         "name": "Multi-Q.component",
         "format": "AU",
         "minimumMacos": "10.15",
-        "bytes": 21826560,
+        "bytes": 21823448,
         "reportedVersion": "0.10.11",
         "components": [
           {
@@ -85,7 +85,7 @@
         "name": "Multi-Q.vst3",
         "format": "VST3",
         "minimumMacos": "10.15",
-        "bytes": 22588416,
+        "bytes": 22584409,
         "reportedVersion": "0.10.11",
         "components": [
           {

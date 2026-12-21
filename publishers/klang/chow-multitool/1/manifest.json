@@ -40,12 +40,12 @@
   "media": [
     {
       "sha256": "d8c926c8f7a75bc7e2ccecd8dd63081dd8ecf0e8278054e7059246a419ec9eb5",
+      "bytes": 39366,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1500,
       "height": 1000,
       "alt": "The ChowMultiTool window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 39366,
       "credit": "Klang"
     }
   ],
@@ -72,7 +72,7 @@
         "name": "ChowMultiTool.component",
         "format": "AU",
         "minimumMacos": "10.12",
-        "bytes": 36008960,
+        "bytes": 36004849,
         "reportedVersion": "1.1.0",
         "components": [
           {
@@ -86,7 +86,7 @@
         "name": "ChowMultiTool.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 36489216,
+        "bytes": 36485308,
         "reportedVersion": "1.1.0",
         "components": [
           {

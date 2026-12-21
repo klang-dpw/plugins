@@ -49,12 +49,12 @@
   "media": [
     {
       "sha256": "9345f8e5b594bbfba0ad5070b9dea9c27b7e95e64af749dc9f99e35b0a2e51aa",
+      "bytes": 167188,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1200,
       "height": 1200,
       "alt": "The Airwindows Consolidated window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 167188,
       "credit": "Klang"
     }
   ],
@@ -81,7 +81,7 @@
         "name": "Airwindows Consolidated.component",
         "format": "AU",
         "minimumMacos": "10.11",
-        "bytes": 38260736,
+        "bytes": 38252244,
         "reportedVersion": "1.2026.355",
         "components": [
           {
@@ -95,7 +95,7 @@
         "name": "Airwindows Consolidated.vst3",
         "format": "VST3",
         "minimumMacos": "10.11",
-        "bytes": 38858752,
+        "bytes": 38846773,
         "reportedVersion": "1.2026.355",
         "components": [
           {

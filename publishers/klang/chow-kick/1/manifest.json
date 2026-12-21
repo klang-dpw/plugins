@@ -42,12 +42,12 @@
   "media": [
     {
       "sha256": "989881e41560160f3addf77372a11ee5f1ebf83983a116a69224a973bb45838f",
+      "bytes": 95612,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1700,
       "height": 1200,
       "alt": "The ChowKick window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 95612,
       "credit": "Klang"
     }
   ],
@@ -75,7 +75,7 @@
         "name": "ChowKick.component",
         "format": "AU",
         "minimumMacos": "10.12",
-        "bytes": 9749504,
+        "bytes": 9745769,
         "reportedVersion": "1.2.0",
         "components": [
           {
@@ -89,7 +89,7 @@
         "name": "ChowKick.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 10240000,
+        "bytes": 10236291,
         "reportedVersion": "1.2.0",
         "components": [
           {

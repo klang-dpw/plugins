@@ -39,22 +39,22 @@
   "media": [
     {
       "sha256": "0f2c7bfa5f38010d2b79a6a4604ec63676b7cab95b0ac053c4c2e18c006170a7",
+      "bytes": 62188,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1600,
       "height": 1000,
       "alt": "The ChowPhaser Stereo window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 62188,
       "credit": "Klang"
     },
     {
       "sha256": "af69eedcf142dd7b7171f38cb264f7575a6cd1f1fd670b97a7f6e8a70087eac8",
+      "bytes": 42136,
+      "type": "image/webp",
+      "role": "interface",
       "width": 900,
       "height": 1200,
       "alt": "The ChowPhaser Mono window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 42136,
       "credit": "Klang"
     }
   ],
@@ -85,7 +85,7 @@
         "name": "ChowPhaserMono.component",
         "format": "AU",
         "minimumMacos": "10.12",
-        "bytes": 16405504,
+        "bytes": 16401634,
         "reportedVersion": "1.1.1",
         "components": [
           {
@@ -99,7 +99,7 @@
         "name": "ChowPhaserMono.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 16760832,
+        "bytes": 16756790,
         "reportedVersion": "1.1.1",
         "components": [
           {
@@ -113,7 +113,7 @@
         "name": "ChowPhaserStereo.component",
         "format": "AU",
         "minimumMacos": "10.12",
-        "bytes": 16408576,
+        "bytes": 16404484,
         "reportedVersion": "1.1.1",
         "components": [
           {
@@ -127,7 +127,7 @@
         "name": "ChowPhaserStereo.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 16762880,
+        "bytes": 16759566,
         "reportedVersion": "1.1.1",
         "components": [
           {

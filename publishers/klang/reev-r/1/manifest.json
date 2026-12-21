@@ -42,12 +42,12 @@
   "media": [
     {
       "sha256": "faf1ec516ac4d52708f11decaa35e258ebe75b6dc8aa0419a8a54d07b89dfa33",
+      "bytes": 47180,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1380,
       "height": 1300,
       "alt": "The REEV-R window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 47180,
       "credit": "Klang"
     }
   ],
@@ -73,7 +73,7 @@
         "name": "REEV-R.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 15746048,
+        "bytes": 15741911,
         "reportedVersion": "1.4.0",
         "components": [
           {
@@ -87,7 +87,7 @@
         "name": "REEV-R.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 15863808,
+        "bytes": 15859809,
         "reportedVersion": "1.4.0",
         "components": [
           {

@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "c6fc725125f756cbfdcea9e6f219a20d4d98abfe1d5767a5a9b36ebd0c83e53b",
+      "bytes": 75618,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1920,
       "height": 1280,
       "alt": "The 4K EQ 2 window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 75618,
       "credit": "Klang"
     }
   ],
@@ -71,7 +71,7 @@
         "name": "4k-eq-2.component",
         "format": "AU",
         "minimumMacos": "10.15",
-        "bytes": 5758976,
+        "bytes": 5755700,
         "reportedVersion": "1.0.6",
         "components": [
           {
@@ -85,8 +85,8 @@
         "name": "4k-eq-2.vst3",
         "format": "VST3",
         "minimumMacos": "10.15",
-        "bytes": 5842944,
-        "reportedVersion": null,
+        "bytes": 5839023,
+        "reportedVersion": "1.0",
         "components": [
           {
             "nativeId": "2046504473616c63714673446b737544",

@@ -55,4 +55,4 @@ Link input and output to hear more drive at the same level. The advanced page op
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `tapemachine-2.component` | TapeMachine 2 | `61756678:4473544d:4475736b` | 1.0.14 | By no developer (ad-hoc) |
-| `tapemachine-2.vst3` | TapeMachine 2 | `2046504473616c634d5473446b737544` | no version | By no developer (ad-hoc) |
+| `tapemachine-2.vst3` | TapeMachine 2 | `2046504473616c634d5473446b737544` | 1.0 | By no developer (ad-hoc) |

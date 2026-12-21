@@ -40,12 +40,12 @@
   "media": [
     {
       "sha256": "30334ce2b743dcd88f8243aa9fa33abcd0afaccc4e4c9948c3432e24eaf9da43",
+      "bytes": 44982,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1280,
       "height": 1300,
       "alt": "The GATE-12 window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 44982,
       "credit": "Klang"
     }
   ],
@@ -71,7 +71,7 @@
         "name": "GATE-12.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 10866688,
+        "bytes": 10862718,
         "reportedVersion": "1.3.3",
         "components": [
           {
@@ -85,7 +85,7 @@
         "name": "GATE-12.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 10968064,
+        "bytes": 10963817,
         "reportedVersion": "1.3.3",
         "components": [
           {

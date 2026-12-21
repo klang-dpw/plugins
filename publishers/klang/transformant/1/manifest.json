@@ -42,12 +42,12 @@
   "media": [
     {
       "sha256": "b627b64f5ddd27693285eb17a6612638f0a16490c6c8b52a424ce32a8e22289e",
+      "bytes": 38272,
+      "type": "image/webp",
+      "role": "interface",
       "width": 800,
       "height": 1598,
       "alt": "The Transformant window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 38272,
       "credit": "Klang"
     }
   ],
@@ -75,7 +75,7 @@
         "name": "transformant.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 8254464,
+        "bytes": 8250159,
         "reportedVersion": "1.1.0",
         "components": [
           {

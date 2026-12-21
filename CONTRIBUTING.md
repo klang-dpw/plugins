@@ -15,7 +15,7 @@ You need Node 24 or later (`node --version`) and, for pictures, `cwebp` (`brew i
 
 Fork this repository on GitHub, and clone your fork. Then get the version of `klang-feed` that [tools.json](tools.json)
 names, as the checks here run exactly that one: download the file at its `url`, compare the digest, and unpack it
-*outside* this folder.
+*outside* this folder. Its own documents are in it, below `docs/` and `spec/`.
 
 ```sh
 shasum -a 256 klang-feed-*-macos.tar.gz        # the digest in tools.json
@@ -29,7 +29,11 @@ Everything below is run in this repository's folder.
 
 ## 2 · Make a draft
 
-Download the plugin's file from its GitHub release, install it, and take a picture of its window: click the window
+**Under your own name?** Write `publishers/<your name>/publisher.json` first ([PUBLISHERS.md](PUBLISHERS.md)): everything
+below is held against it.
+
+Download the plugin's file from its GitHub release and install it. Play something through it in your DAW, save the
+project, and open it again: the pull request asks how that went. Then take a picture of its window: click the window
 after pressing <kbd>Shift</kbd><kbd>Command</kbd><kbd>4</kbd> and <kbd>Space</kbd>, holding <kbd>Option</kbd> so that it
 has no shadow. The plugin at its default settings, the whole window, nothing else.
 
@@ -63,18 +67,18 @@ is yours to look at. What it measured is right as it is: don't change it.
 | `product.categories` | The most fitting first, since the list is sorted by it. Use words that [the list](publishers/README.md) has already: *EQ, Compressor, Limiter, Reverb, Delay, Saturation, Distortion, Guitar, Filter, Gate, Phaser, Utility, Instrument* |
 | `product.notes` | What doesn't work, or surprises. Each a whole sentence. Empty if nothing |
 | `links.website`, `links.manual` | Their addresses, or `null`. `links.source` is filled in |
-| `licence.plugin`, `licence.source` | The licence of what is downloaded, and of its source, as [SPDX](https://spdx.org/licenses/) names it: `GPL-3.0`, `MIT`. `licence.source` is `null` for a plugin with no public source |
+| `licence.plugin`, `licence.source` | The licence of what is downloaded, and of its source, as [SPDX](https://spdx.org/licenses/) names it: `MIT`, `GPL-3.0-or-later`, `GPL-3.0-only`; `GPL-3.0` where the project doesn't say which of the two. `licence.source` is `null` for a plugin with no public source |
 | `licence.texts` | The address of the licence's text, at the release's tag: `https://github.com/acme/gate/blob/v1.0/LICENSE` |
 | `licence.copyright` | The project's own copyright line, or `null`. Not the Free Software Foundation's, at the top of a GPL's text |
 | `licence.thirdParty` | Parts of it under other terms, where the project says so |
-| `media[].alt`, `media[].credit` | What the picture shows, for somebody who can't see it. Who took it: your name or your GitHub name |
+| `media[].alt`, `media[].credit` | What the picture shows, for somebody who can't see it. Who took it: your name or your GitHub name. A new `--picture` asks for both again |
 | `release.publishedAt` | The day the release came out, as its page says. The draft has today's |
 | `release.alsoOffers` | Other formats its maker has: *AAX, VST2, Standalone* |
 | `updates` | Filled in: where newer releases appear. `tagPrefix` only where one repository releases several plugins, and the tag says which: `gate-v` |
 | `provenance.sources` | Where you read about it: `{ "title": "The project", "url": "https://github.com/acme/gate" }`. May be empty |
 | `provenance.origin` | `human`; `ai-assisted` if an AI wrote any of the words ([AI.md](AI.md)) |
 
-**Your own words, not the maker's.** Their page is under their copyright. And name no other company's product: a plugin
+**Your own words, not the maker's**, unless you are the maker. Their page is under their copyright. And name no other company's product: a plugin
 "inspired by" a famous one is described by what it does. No machine looks for either; a person does.
 
 A plugin with presets or other files beside it also needs `contents.data`, and `data` in its way to install: see
@@ -92,18 +96,21 @@ klang-feed validate klang/gate         # asks the web: links, the file, the tag,
 `add` puts the package in `publishers/klang/gate/1/` and writes its page, `publishers/klang/gate/README.md`. Read the
 page: it is what people will see.
 
-`check` must end with **0 findings**. What `validate` finds is told in a line each:
+`check` must end with **0 findings**, but for a licence that nobody here has read yet: a reviewer reads it. What `validate` finds is told in a line each:
 
 | It says | What to do |
 | --- | --- |
 | `file.gone`, `tag.moved` | Nothing lies at that address. Open the release in a browser, and copy the file's link again |
 | `file.changed` | Your file isn't the one at that address: is it another file, or was it replaced? Get it from there, and make the draft again |
-| `link.gone`, `link.hollow` | Open the address yourself. Mend it, or put `null`. If it works in a browser and only refuses programs, leave it and say so in the pull request |
+| `link.gone`, `link.hollow` | Open the address yourself. Mend it, or put `null`. A licence's text has to have an address. If it works in a browser and only refuses programs, leave it and say so in the pull request |
 | `repository.archived` | The project is archived, renamed or gone. An archived one may come in: say so in its notes |
 | `rights.licence` | The project states another licence than you wrote. Read its `LICENSE` file, and write that. If GitHub can't tell which it is, or it is one nobody here has read, leave it and say so in the pull request |
 | `release.newer` with *notes* | There is a newer release: use that, unless something is wrong with it |
 | `form.duplicate` | Another package has that plug-in, or those words. Is the plugin here already? A maker who finds their own: [PUBLISHERS.md](PUBLISHERS.md#your-plugin-is-here-already) |
-| *could not be checked* | GitHub answers only so many questions an hour. Signed in with `gh`? `GITHUB_TOKEN=$(gh auth token) klang-feed validate klang/gate` asks as you, and gets thousands. Or go on: it is asked again in the pull request |
+| *could not be checked* | GitHub answers only so many questions an hour, and says until when. **Go on**: it is asked again in the pull request. Or, if you use GitHub's `gh`: `GITHUB_TOKEN=$(gh auth token) klang-feed validate klang/gate` asks as you, and gets thousands |
+
+**A page is made from its manifest**, and never by hand: `klang-feed pages klang/gate` makes it again, after a change to your
+`publisher.json` say.
 
 **What was measured isn't compared again yet**, only the file's digest. A reviewer does that, until the checks on a Mac exist.
 
@@ -123,10 +130,11 @@ git push -u origin gate
 [Developer Certificate of Origin](https://developercertificate.org) has it. Then open the pull request. Its form asks four
 things. One pull request is for one plugin.
 
-**Under your own name**, add `publishers/<your name>/publisher.json` too. Look at `git status` before you commit: it should
-name nothing but your plugin.
+**Under your own name**, `git add publishers/<your name>`, which has your `publisher.json` too. Look at `git status` before you
+commit: it should name nothing but your plugin.
 
-`publishers/README.md`, the list of all plugins, is not yours to change: it is made anew at each approval.
+`publishers/README.md`, the list of all plugins, is not yours to change, and may lag behind your proposal: it is made anew
+at each approval.
 
 ## What happens then
 

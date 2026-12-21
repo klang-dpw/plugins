@@ -21,7 +21,8 @@
       "Dynamic EQ"
     ],
     "notes": [
-      "The disk image also holds a demo of a paid sibling plugin. The catalog installs FreeEQ8 only."
+      "The disk image also holds a demo of a paid sibling plugin. The catalog installs FreeEQ8 only.",
+      "The download also holds ProEQ8, which this package does not place."
     ]
   },
   "links": {
@@ -42,12 +43,12 @@
   "media": [
     {
       "sha256": "a9a70d79d5dfeda9df932c6d0c84418fa5fa40f88a559a577215e13f43bb8e7d",
+      "bytes": 65892,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1800,
       "height": 1240,
       "alt": "The FreeEQ8 window with a few bands set",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 65892,
       "credit": "Klang"
     }
   ],
@@ -73,7 +74,7 @@
         "name": "FreeEQ8.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 17547264,
+        "bytes": 17543214,
         "reportedVersion": "2.3.1",
         "components": [
           {
@@ -87,7 +88,7 @@
         "name": "FreeEQ8.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 18097152,
+        "bytes": 18093139,
         "reportedVersion": "2.3.1",
         "components": [
           {

@@ -46,12 +46,12 @@
   "media": [
     {
       "sha256": "11de49b1fcbc1e4c0cad573a7c46b11c809efbe062213d9b2c02e0bb80a3797d",
+      "bytes": 34684,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1200,
       "alt": "The BYOD window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 34684,
       "credit": "Klang"
     }
   ],
@@ -80,7 +80,7 @@
         "name": "BYOD.component",
         "format": "AU",
         "minimumMacos": "10.13",
-        "bytes": 37095424,
+        "bytes": 37090309,
         "reportedVersion": "1.3.0",
         "components": [
           {
@@ -94,7 +94,7 @@
         "name": "BYOD.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
-        "bytes": 37229568,
+        "bytes": 37225227,
         "reportedVersion": "1.3.0",
         "components": [
           {

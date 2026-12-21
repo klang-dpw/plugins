@@ -41,12 +41,12 @@
   "media": [
     {
       "sha256": "8da11d54dbec44603ee47de05d8cd392df4eb47882c4176012b91645330bf4ef",
+      "bytes": 176694,
+      "type": "image/webp",
+      "role": "interface",
       "width": 2000,
       "height": 1002,
       "alt": "The OB-Xf window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 176694,
       "credit": "Klang"
     }
   ],
@@ -73,7 +73,7 @@
         "name": "OB-Xf.component",
         "format": "AU",
         "minimumMacos": "10.14",
-        "bytes": 26167296,
+        "bytes": 26162883,
         "reportedVersion": "1.0.3",
         "components": [
           {
@@ -87,7 +87,7 @@
         "name": "OB-Xf.vst3",
         "format": "VST3",
         "minimumMacos": "10.14",
-        "bytes": 26722304,
+        "bytes": 26717951,
         "reportedVersion": "1.0.3",
         "components": [
           {

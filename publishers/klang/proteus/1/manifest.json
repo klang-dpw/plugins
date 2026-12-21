@@ -39,12 +39,12 @@
   "media": [
     {
       "sha256": "bb928430dc97246aacc80e0705911e5035c9e47a6dde42177e97751dd924458c",
+      "bytes": 77456,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1000,
       "height": 1300,
       "alt": "The Proteus window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 77456,
       "credit": "Klang"
     }
   ],
@@ -70,7 +70,7 @@
         "name": "Proteus.component",
         "format": "AU",
         "minimumMacos": "10.12",
-        "bytes": 19241984,
+        "bytes": 19237321,
         "reportedVersion": "1.2.0",
         "components": [
           {
@@ -84,7 +84,7 @@
         "name": "Proteus.vst3",
         "format": "VST3",
         "minimumMacos": "10.12",
-        "bytes": 19388416,
+        "bytes": 19384500,
         "reportedVersion": "1.2.0",
         "components": [
           {

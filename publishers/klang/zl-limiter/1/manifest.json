@@ -42,12 +42,12 @@
   "media": [
     {
       "sha256": "66fb8a50f556f802cf4195e7c125b396cdde198896f5f84688619ef8b97c05b9",
+      "bytes": 18110,
+      "type": "image/webp",
+      "role": "interface",
       "width": 1200,
       "height": 742,
       "alt": "The ZL Limiter window at its default settings",
-      "type": "image/webp",
-      "role": "interface",
-      "bytes": 18110,
       "credit": "Klang"
     }
   ],
@@ -71,7 +71,7 @@
         "name": "ZL Limiter.component",
         "format": "AU",
         "minimumMacos": "12.0",
-        "bytes": 6899712,
+        "bytes": 6895708,
         "reportedVersion": "0.1.0",
         "components": [
           {
@@ -85,7 +85,7 @@
         "name": "ZL Limiter.vst3",
         "format": "VST3",
         "minimumMacos": "12.0",
-        "bytes": 6910976,
+        "bytes": 6906810,
         "reportedVersion": "0.1.0",
         "components": [
           {
