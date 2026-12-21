@@ -38,14 +38,15 @@ Take the proposal's branch, on a Mac you use for this.
 **3 · Does it do what a plugin does?**
 
 - `klang-feed validate <id>` ends without anything that stops.
-- Is what the manifest measured right? Make a draft of the same file in another feed's folder, and compare the two:
-  `klang-feed new`. No check does it yet.
+- Start *On a Mac* (Actions, *Run workflow*, the pull request's number) once 1 and 2 are answered, as it runs the plugin. The
+  comment then says whether everything the manifest measured is right, and whether each plug-in loads, plays, and keeps its
+  settings, on Apple silicon and on Intel, and what is otherwise than in the version before. The bot starts it for its own.
 - Open the installer without running it: does it only place the plugin? A disk image first:
   `hdiutil attach -nobrowse -readonly <file>`, then `pkgutil --expand-full <package> <new folder>`.
 - Load it in [the test host](https://github.com/ORG/klang-feed/blob/main/host/README.md), which lies in the tools' release as
   `host/build/klang-test-host`, and then in a DAW. Play something through it, move the controls, save and open the project
   again. Does it ask for the microphone, the network or your files?
-- Did a machine see it do something odd (the comment on the pull request says)?
+- Read what the machines noted, too. `works.recall` names controls that don't come back: is it a meter, or one that matters?
 
 **4 · Is the page right?**
 

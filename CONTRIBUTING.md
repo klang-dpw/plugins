@@ -112,7 +112,9 @@ page: it is what people will see.
 **A page is made from its manifest**, and never by hand: `klang-feed pages klang/gate` makes it again, after a change to your
 `publisher.json` say.
 
-**What was measured isn't compared again yet**, only the file's digest. A reviewer does that, until the checks on a Mac exist.
+**What was measured is compared, too**: `klang-feed validate --open klang/gate` brings the file and holds everything the
+manifest says of it against what is in it. `bundle.…` in what it finds means that somebody changed a measured value: make the
+draft again. The pull request does it as well.
 
 **To mend something**, change the draft and `klang-feed add drafts/klang/gate` again: it takes the place of the one before.
 If the draft is gone, `klang-feed new klang/gate` makes it again from what you added. Until it is approved a revision may be
@@ -138,7 +140,9 @@ at each approval.
 
 ## What happens then
 
-1. **The checks** run on your proposal, and a comment says what they found. Push to the same branch to mend it.
+1. **The checks** run on your proposal, and a comment says what they found, within some minutes. If it is your first here,
+   a reviewer lets them begin. Push to the same branch to mend it. Later a reviewer has the plugin opened, loaded and played
+   on Macs that are thrown away afterwards, and the comment says what came of that.
 2. **A reviewer** reads it: [REVIEWING.md](REVIEWING.md) is what they go by. A label says whose turn it is. We aim to
    answer within a week.
 3. **It is merged.** That offers it to nobody yet.

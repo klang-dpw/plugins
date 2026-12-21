@@ -1,0 +1,35 @@
+# Looks at a proposal on this Mac, with main's tool and against main, and keeps what was found. `how` is --open, which opens
+# its files, or --try, which runs what is in them too.
+name: Look at a proposal
+description: The gate's questions that take a Mac
+inputs:
+  number: { required: true, description: The pull request }
+  head: { required: true, description: Its commit }
+  author: { required: true, description: Who sent it }
+  how: { required: true, description: --open or --try }
+  as: { required: true, description: What its verdict is called }
+runs:
+  using: composite
+  steps:
+    - uses: ./.github/actions/tool
+    - shell: bash
+      env: { GH_TOKEN: "${{ github.token }}", NUMBER: "${{ inputs.number }}" }
+      run: git fetch --quiet --no-tags "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "refs/pull/$NUMBER/head"
+    - id: look
+      shell: bash
+      env: { AUTHOR: "${{ inputs.author }}", HEAD: "${{ inputs.head }}", HOW: "${{ inputs.how }}" }
+      run: |
+        set -euo pipefail
+        passes=true
+        klang-feed gate --base "$(git rev-parse HEAD)" --head "$HEAD" --author "$AUTHOR" "$HOW" --to "$RUNNER_TEMP/verdict.json" || passes=false
+        [ -s "$RUNNER_TEMP/verdict.json" ]
+        echo "passes=$passes" >> "$GITHUB_OUTPUT"
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: verdict-${{ inputs.number }}-${{ inputs.as }}
+        path: ${{ runner.temp }}/verdict.json
+        if-no-files-found: error
+        retention-days: 30
+    - if: steps.look.outputs.passes != 'true'
+      shell: bash
+      run: exit 1

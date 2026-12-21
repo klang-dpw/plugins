@@ -10,6 +10,11 @@ Written here so that a change is seen: a weekly workflow compares what GitHub sa
 
 `main.json` and `tags.json` are imported under *Settings › Rules › Rulesets › Import a ruleset*.
 
+**The gate's App** posts the check that a merge takes, and opens the bot's pull requests. Its rights are `gate_app` in
+[repository.json](repository.json); its number is the variable `GATE_APP_ID` and its key the secret `GATE_APP_KEY` of the
+environment `gate`, which only `main` may use.
+
 **Before the organization exists**, some of this can't be filled in: `repository` in `feed/feed.json` is `null`, and
-`klang-feed approve` refuses as long as it is. `ORG` stands for the organization, and `GATE_APP_ID` and `OWNER_ID` in `main.json`, for the numbers GitHub gives the gate's App and the owner's team.
+`klang-feed approve` refuses as long as it is. `accounts` there is empty: it takes the owner's name on GitHub and the App's
+(`…[bot]`), and until then the gate lets nobody change what isn't a package or a document. `ORG` stands for the organization, and `GATE_APP_ID` and `OWNER_ID` in `main.json`, for the numbers GitHub gives the gate's App and the owner's team.
 GitHub refuses the ruleset as long as they are there. `grep -rnE 'ORG/|GATE_APP_ID|OWNER_ID' .` finds them all.

@@ -1,0 +1,33 @@
+# Says what was found: the check that a merge takes, and the one comment. The only job that may write on a proposal, so it
+# opens nothing of anybody's: it reads the verdicts of main's own runs, by their schema (scripts/post.mjs).
+name: Post
+on:
+  workflow_run: { workflows: [Gate, On a Mac], types: [completed] }
+permissions: {}
+# One after the other: two would each write a comment.
+concurrency: { group: post, cancel-in-progress: false, queue: max }
+
+jobs:
+  post:
+    if: github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.id == github.event.repository.id
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: read, actions: read, pull-requests: read }
+    environment: gate
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main, persist-credentials: false }
+      - uses: ./.github/actions/tool
+      - id: app
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          app-id: ${{ vars.GATE_APP_ID }}
+          private-key: ${{ secrets.GATE_APP_KEY }}
+          permission-checks: write
+          permission-pull-requests: write
+      - run: node .github/scripts/post.mjs
+        env:
+          RUN: ${{ github.event.workflow_run.id }}
+          READ_TOKEN: ${{ github.token }}
+          APP_TOKEN: ${{ steps.app.outputs.token }}
+          APP: ${{ steps.app.outputs.app-slug }}

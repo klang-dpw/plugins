@@ -6,6 +6,7 @@
     "LicenseRef-MistaMin-Freeware"
   ],
   "open": true,
+  "accounts": [],
   "reserved": [
     "apple",
     "official",

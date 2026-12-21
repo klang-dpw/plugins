@@ -1,0 +1,24 @@
+# Whether this repository is still set up as settings/ says. What differs is told in an issue; nothing is changed by itself.
+name: Settings
+on:
+  schedule: [{ cron: "41 6 * * 1" }]
+  workflow_dispatch:
+permissions: { contents: read, issues: write }
+
+jobs:
+  compare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - run: |
+          set -euo pipefail
+          node .github/scripts/settings.mjs > "$RUNNER_TEMP/differs.md" && exit 0
+          title="The settings are not what settings/ says"
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --author app/github-actions --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/differs.md"
+          else gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file "$RUNNER_TEMP/differs.md"; fi
+          exit 1
+        env: { GH_TOKEN: "${{ github.token }}" }

@@ -1,0 +1,20 @@
+# Puts the exact version of klang-feed that tools.json names on the path. Its digest is in the repository, so whoever
+# changes what is downloaded changes nothing here.
+name: klang-feed
+description: The version of klang-feed that tools.json names
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with: { node-version: 24, package-manager-cache: false }
+    - shell: bash
+      run: |
+        set -euo pipefail
+        url=$(jq -er '."klang-feed".url' tools.json)
+        sha256=$(jq -er '."klang-feed".sha256' tools.json)
+        at="$RUNNER_TEMP/klang-feed"
+        mkdir -p "$at"
+        curl --fail --silent --show-error --location --proto '=https' --output "$at/tool.tar.gz" "$url"
+        echo "$sha256  $at/tool.tar.gz" | shasum -a 256 -c -
+        tar -xzf "$at/tool.tar.gz" -C "$at" --strip-components 1
+        echo "$at/bin" >> "$GITHUB_PATH"

@@ -1,0 +1,19 @@
+# The quick answer for whoever sends a proposal, out of the proposal itself. It decides nothing: this file is the
+# proposal's own, so the gate, which is always main's, asks everything again.
+name: Checks
+on:
+  pull_request:
+  push: { branches: [main] }
+permissions: { contents: read }
+concurrency: { group: "checks-${{ github.ref }}", cancel-in-progress: true }
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false, fetch-depth: 0 }
+      - uses: ./.github/actions/tool
+      - run: klang-feed check
+      - run: node --test .github/scripts/*.test.mjs

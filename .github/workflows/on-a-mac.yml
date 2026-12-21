@@ -1,0 +1,59 @@
+# Opens a proposal's plugin, and then runs it, on Macs that are thrown away. A reviewer starts it once they have looked at
+# what it is; the bot starts it for its own. It has no secret, and its word can only speak against a proposal.
+name: On a Mac
+# The job that posts knows by this name which proposal a run is about: a plug-in that runs here can’t change it.
+run-name: "On a Mac: #${{ inputs.number }}"
+on:
+  workflow_dispatch:
+    inputs:
+      number: { description: "The pull request's number", required: true, type: number }
+permissions: {}
+
+jobs:
+  find:
+    # By hand it runs any branch's file: only main's counts.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { pull-requests: read }
+    outputs: { head: "${{ steps.find.outputs.head }}", author: "${{ steps.find.outputs.author }}" }
+    steps:
+      - id: find
+        env: { GH_TOKEN: "${{ github.token }}", NUMBER: "${{ inputs.number }}" }
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$NUMBER" \
+            | jq -r 'select(.state == "open" and .base.ref == "main") | "head=\(.head.sha)\nauthor=\(.user.login)"' >> "$GITHUB_OUTPUT"
+  contents:
+    needs: find
+    if: needs.find.outputs.head
+    runs-on: macos-15
+    timeout-minutes: 45
+    permissions: { contents: read }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main, persist-credentials: false, fetch-depth: 0 }
+      - uses: ./.github/actions/look
+        with:
+          number: ${{ inputs.number }}
+          head: ${{ needs.find.outputs.head }}
+          author: ${{ needs.find.outputs.author }}
+          how: --open
+          as: contents
+  # Only what is as it says is ever run.
+  try:
+    needs: [find, contents]
+    strategy: { fail-fast: false, matrix: { os: [macos-15, macos-15-intel] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    permissions: { contents: read }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main, persist-credentials: false, fetch-depth: 0 }
+      - uses: ./.github/actions/look
+        with:
+          number: ${{ inputs.number }}
+          head: ${{ needs.find.outputs.head }}
+          author: ${{ needs.find.outputs.author }}
+          how: --try
+          as: ${{ runner.arch }}

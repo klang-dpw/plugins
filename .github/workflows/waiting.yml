@@ -1,0 +1,23 @@
+# A proposal that waits for whoever sent it: a word after 7 days, and closed after 21. A reviewer sets the label.
+name: Waiting
+on:
+  schedule: [{ cron: "23 7 * * *" }]
+permissions: { pull-requests: write, issues: read }
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env: { GH_TOKEN: "${{ github.token }}", REPO: "${{ github.repository }}", LABEL: waits for the sender }
+    steps:
+      - run: |
+          set -euo pipefail
+          since() { date -u -d "$1 days ago" +%Y-%m-%d; }
+          list() { gh pr list --repo "$REPO" --label "$LABEL" --search "$1" --limit 200 --json number --jq '.[].number'; }
+          for number in $(list "updated:<$(since 14) label:reminded"); do
+            gh pr close "$number" --repo "$REPO" --comment "Closed, as nobody answered for three weeks. Open it again whenever you like: nothing is lost."
+          done
+          for number in $(list "updated:<$(since 7) -label:reminded"); do
+            gh pr comment "$number" --repo "$REPO" --body "This waits for you: see the last comments. Without an answer it is closed in two weeks, and can be opened again."
+            gh pr edit "$number" --repo "$REPO" --add-label reminded
+          done

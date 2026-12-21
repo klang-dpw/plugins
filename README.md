@@ -6,9 +6,8 @@ reviewed it, what was approved, paused or withdrawn, and why.
 
 **[Browse the plugins](publishers/README.md)**
 
-> **Status: being prepared.** The packages and the rules are here. The checks that run on a pull request, the feed's keys
-> and its publishing are not yet, so nothing is offered to anyone from here today. Where a page speaks of them, it says
-> how they will work.
+> **Status: being prepared.** The packages, the rules and the checks are here. The feed's keys and its publishing are not
+> yet, so nothing is offered to anyone from here today. Where a page speaks of them, it says how they will work.
 
 ## What do you want to do?
 
@@ -35,7 +34,8 @@ reviewed it, what was approved, paused or withdrawn, and why.
 1. **A pull request** adds one folder: what the plugin is, where its maker's own files lie, the exact digest of each,
    and its pictures. No program is in this repository, only the digest of one.
 2. **Machines** ask whether every link and file is there and is the one that was named, whether the licence is what the
-   project says, and whether anything claims to be another's.
+   project says, and whether anything claims to be another's. On Macs that are thrown away afterwards they open the files, hold
+   them against what the package says, and play each plug-in beside the version before it.
 3. **A person** reviews what is new or sensitive.
 4. **The owner approves**, on their own Mac, where every check is run again. The approval is a signature that covers
    every file by its digest. It lies in `feed/approvals/` with the commit it was made from, so anyone can make it again
