@@ -17,8 +17,7 @@ fi
 key=${KLANG_FEED_ONLINE_KEY:-}
 unset KLANG_FEED_ONLINE_KEY
 changed=
-history="$RUNNER_TEMP/history"
-mkdir "$history"
+history=$(mktemp -d "$RUNNER_TEMP/history-XXXXXX")
 # Where that can't be asked it ends here: only a branch that isn't there yet is begun.
 there=$(git ls-remote "$remote" refs/heads/published)
 if [ -z "$there" ]; then git init --quiet --initial-branch published "$served"
