@@ -213,7 +213,9 @@ test('a branch that lost its feed is begun by nobody, and one that was put back 
   // Rules of git's own that would leave our files out, and one that is larger than any word of ours.
   git(at, 'pull', '-q');
   writeFileSync(join(at, '.gitignore'), '*.status.json\n*.snapshot.json\n');
-  writeFileSync(join(at, 'targets/.gitattributes'), '* text eol=crlf\n');
+  writeFileSync(join(at, '.gitattributes'), '*.json working-tree-encoding=UTF-16\n');
+  rmSync(join(at, 'targets/status'), { recursive: true });
+  writeFileSync(join(at, 'targets/status'), 'x');
   mkdirSync(join(at, 'targets/much'));
   writeFileSync(join(at, 'targets/much/zeros'), Buffer.alloc(8_000_000));
   git(at, 'add', '-A', '--force');

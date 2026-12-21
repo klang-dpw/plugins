@@ -26,11 +26,16 @@ there=$(git ls-remote "$remote" refs/heads/published)
 if [ -z "$there" ]; then git init --quiet --initial-branch published "$served"
 else
   # No link of it is made: whoever may write to the branch could lead what is written here to anywhere on this machine.
-  git -c core.symlinks=false clone --quiet --single-branch --branch published "$remote" "$served"
+  # And each file as it was written: git would write it otherwise where a file on the branch says so.
+  git -c core.symlinks=false clone --quiet --no-checkout --single-branch --branch published "$remote" "$served"
+  git -C "$served" config core.symlinks false
+  echo '* -text -eol -ident -filter -working-tree-encoding' > "$served/.git/info/attributes"
+  git -C "$served" checkout --quiet published
   # Nothing lies there but a feed's own files: git would go by one of its own names, and leave files of ours out.
+  ours='^(metadata/[A-Za-z0-9_-][A-Za-z0-9._-]*|targets/([A-Za-z0-9_-][A-Za-z0-9._-]*/)*[0-9a-f]{64}\.[A-Za-z0-9._-]+)$'
   while IFS= read -r -d '' entry; do
     path=${entry#*$'\t'}
-    if [[ $entry == '100644 '* && $path =~ ^(metadata|targets)(/[A-Za-z0-9_-][A-Za-z0-9._-]*)+$ ]]; then continue; fi
+    if [[ $entry == '100644 '* && $path =~ $ours && ! $path =~ /[0-9a-f]{64}\.[^/]*/ ]]; then continue; fi
     rm -rf -- "${served:?}/$path"
     changed=true
     echo "::warning::Something on the branch published was no file of a feed, and is taken away."
