@@ -42,7 +42,7 @@ A Mac goes on installing from what was published for up to eight days. So there 
 | --- | --- |
 | A check refused | Read which. A digest that differs is never waved through |
 | GitHub is down | Wait a day. From the third, publish by hand from an up-to-date clone to the mirror (the same files at another host, which every Mac asks when the first doesn't answer), with the online key from its copy |
-| The published place was changed by somebody | `publish` says so, and refuses. Find out how first. Then `klang-feed publish --to … --repair` |
+| The published place was changed by somebody | `publish` says so, and refuses. Find out how first, and stop it. Then, from an up-to-date clone, `klang-feed publish --to … --repair`. It goes on with every pause that is still signed there. Where it asks whether this folder says all that was paused and withdrawn, look at the pull requests and at the workflow's log before you say yes. If it says to approve again, that takes the owner |
 | This repository was lost or damaged | A clone, brought up to date with `klang-feed recover --from <the feed's address>`. The history may be gone with it: then approve again before publishing. The `publisher.json` files are in no feed, so take them from any clone |
 
 ## A key is lost or stolen
