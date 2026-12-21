@@ -38,6 +38,7 @@ klang-feed pages > /dev/null
 git add --all
 git commit --quiet --signoff --message "Approve"
 git init --quiet --bare --initial-branch main "$here/work/remote.git"
+git -C "$here/work/remote.git" config uploadpack.allowFilter true
 git remote add origin "$here/work/remote.git"
 git push --quiet --set-upstream origin main
 # As on the real one, the online key is where the workflow has it, and not in your hand.
@@ -61,7 +62,7 @@ here=$(cd "$(dirname "$0")" && pwd -P)
 remote="$here/work/remote.git"
 publish() {
   export PATH="$here/bin:$PATH" GH_TOKEN=x GITHUB_REPOSITORY=drill/plugins APP=klang-gate
-  export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="url.$remote.insteadOf" GIT_CONFIG_VALUE_0="https://x-access-token:x@github.com/drill/plugins"
+  export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="url.file://$remote.insteadOf" GIT_CONFIG_VALUE_0="https://x-access-token:x@github.com/drill/plugins"
   export ID="${1:-}" REVISION="${2:-}" WHY="${3:-}"
   RUNNER_TEMP=$(mktemp -d "$here/work/run-XXXXXX")
   export RUNNER_TEMP GITHUB_OUTPUT="$RUNNER_TEMP/output"
@@ -87,7 +88,7 @@ case "${1:-}" in
     cd "$at/repo"
     git config user.name GitHub
     git config user.email noreply@github.com
-    git merge --quiet --squash "origin/$2" > /dev/null
+    git merge --quiet --squash "origin/$2" > /dev/null || { echo "It can't be merged: main says something else there by now. Bring the branch up to date, or close it."; exit 1; }
     git commit --quiet --signoff --message "Merge $2"
     git push --quiet origin HEAD:main
     git push --quiet origin --delete "$2"
