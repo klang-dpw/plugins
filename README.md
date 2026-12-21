@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/head-dark.png">
+  <img src=".github/images/head-light.png" alt="Klang Plugins: free Mac audio plugins, reviewed in the open">
+</picture>
+
 # Plugins
 
 Klang is a Mac app for audio plug-ins, and its Store installs them. This is where that Store is made, in the open: the
