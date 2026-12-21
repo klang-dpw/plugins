@@ -31,8 +31,8 @@ written down as it happens, in `feed/ceremonies/<date>.md`: when, who, the tools
    `klang-feed init --name Klang --root one.json --root two.json --approval approval.json`. It remembers the approval's
    small file; the root's are named each time.
 5. `klang-feed root show` says the feed's identity and who signs what. Compare the keys with what was written down.
-6. Put the online key, `~/.klang-feed/<identity>/online.pem`, into the environment `feed`, and a copy away with the second
-   root key.
+6. Put the online key, `~/.klang-feed/<identity>/online.pem`, into the environment `feed` as `KLANG_FEED_ONLINE_KEY`, and a
+   copy away with the second root key.
 7. Commit `feed/`. On another Mac that has the tools, `klang-feed root show` in a clone says the same. From now on the feed's identity never
    changes.
 

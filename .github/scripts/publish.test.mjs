@@ -109,3 +109,17 @@ test('a pause that is out becomes a pull request that changes nothing else', () 
   assert.match(git(REMOTE, 'show', `${branch}:feed/decisions.json`), /\$\(id\)/);
   assert.match(readFileSync(join(work, 'asked'), 'utf8'), /pr create .*--title Pause klang\/amsynth 1/);
 });
+
+test('whoever watches it hears what is wrong, and nothing where nothing is', () => {
+  const [clone, served] = ['watched', 'read'].map((name) => join(work, name));
+  execFileSync('git', ['clone', '-q', HERE, clone]);
+  execFileSync('git', ['clone', '-q', '--branch', 'published', REMOTE, served]);
+  assert.deepStrictEqual(run('watch.sh', {}, [clone, served]), { status: 0, said: '' });
+  // What was decided and isn’t out yet is no fault of it.
+  writeFileSync(join(HERE, 'feed/decisions.json'), git(REMOTE, 'show', `${git(REMOTE, 'branch', '--list', 'pause/*', '--format=%(refname:short)')}:feed/decisions.json`));
+  commit('Pause it');
+  assert.strictEqual(run('watch.sh', {}, [clone, served]).status, 0);
+  const { status, said } = run('watch.sh', {}, [clone, served, join(work, 'nowhere')]);
+  assert.strictEqual(status, 1);
+  assert.match(said, /nowhere:/);
+});
