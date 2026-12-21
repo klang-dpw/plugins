@@ -11,6 +11,8 @@ mkdir -p "$1"
 here=$(cd "$1" && pwd -P)
 mkdir "$here/home" "$here/bin" "$here/work"
 export HOME="$here/home"
+# Else the drill's keys would lie among yours.
+unset KLANG_FEED_KEYS KLANG_FEED_ONLINE_KEY
 
 git clone --quiet --no-hardlinks "$from" "$here/repo"
 cd "$here/repo"
@@ -29,6 +31,12 @@ says() { node -e '
 # The first approval of a feed that others send to takes what was found when each plugin was tried on a Mac, and the web. Here
 # nothing is tried and nobody asked, so for that one alone it is a feed that nobody else sends to.
 says '{ "identity": null, "approved": null, "open": false }'
+# Which may install by themselves rests on the reports of when they were tried, which aren't in the repository.
+node -e '
+  const { readFileSync, writeFileSync } = require("node:fs");
+  const at = "feed/decisions.json";
+  writeFileSync(at, `${JSON.stringify({ ...JSON.parse(readFileSync(at, "utf8")), byItself: [] }, null, 2)}\n`);
+'
 klang-feed init --name "A drill" --no-passphrase > /dev/null
 git add --all
 git commit --quiet --signoff --message "A feed for the drill"
@@ -105,7 +113,7 @@ cat <<END
 
 The drill is in $here. Begin in repo/, with INCIDENTS.md. In each terminal, first:
 
-  export HOME='$here/home'
+  export HOME='$here/home'; unset KLANG_FEED_KEYS
 
 $(sed -n '3,8p' "$here/github" | cut -c3-)
 

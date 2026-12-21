@@ -20,6 +20,9 @@ klang-feed publish --to <the folder that is served>
 The workflow opens a pull request that records the pause in `feed/decisions.json`. Until the owner has merged that, each day's
 publishing goes on with the pause and says so.
 
+**Several at once**, each with a pull request, can't all be merged: each changes the same lines. Nothing is lost by that. In an up-to-date clone,
+`klang-feed recover --from <the feed's address>` writes down every pause that is out. Send that as one pull request, and close the others.
+
 **Look whether it is out**, now and after each step below:
 
 ```sh
@@ -64,7 +67,7 @@ approval, or a pause, only a machine elsewhere sees: [watch.sh](.github/scripts/
 | A check refused | Read which. A digest that differs is never waved through |
 | GitHub turned off the scheduled workflows, as it does after 60 days with no activity | *Actions*, the workflow, *Enable*. Then start *Publish* by hand |
 | GitHub is down | Wait a day. From the third, publish by hand to the mirror (the same files at another host, which every Mac asks when the first doesn't answer), with the online key and the mirror's from their copies: `klang-feed publish --to` a copy of all that the mirror holds, or of the branch `published`, then copy it back, `metadata/timestamp.json` last. **Never into an empty folder**: that forgets each pause nobody merged yet. **What you paused there, GitHub doesn't know**: once it is back, start *Publish* by hand with the same plugin, revision and reason before anything else, or the next day's run ends it |
-| *Somebody changed what is published* | Something was changed or taken away on the branch `published`, which is only ever added to. Publishing put it back and went on from the last word, so no pause was lost. Look at the history of the branch `published` for a commit that isn't *Publish*'s, and at who may write |
+| *Somebody changed what is published* | Something was changed or taken away on the branch `published`, which is only ever added to. Publishing put back every word that our key signed and went on from the last, so no pause was lost. Look at the history of the branch `published` for a commit that isn't *Publish*'s, and at who may write |
 | The published place was changed by somebody | `publish` says so, and refuses. Find out how first, and stop it. Then, from an up-to-date clone, `klang-feed publish --to … --repair`. It goes on with every pause that is still signed there. Where it asks whether this folder says all that was paused and withdrawn, look at the pull requests and at the workflow's log before you say yes. If it says to approve again, that takes the owner |
 | This repository was lost or damaged | A clone, brought up to date with `klang-feed recover --from <the feed's address>`. The history may be gone with it: then approve again before publishing. The `publisher.json` files are in no feed, so take them from any clone |
 

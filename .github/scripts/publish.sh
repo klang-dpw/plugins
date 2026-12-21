@@ -13,30 +13,34 @@ if [ -n "${ID:-}${REVISION:-}${WHY:-}" ]; then
   klang-feed pause "$ID" "$REVISION" --why "$WHY"
 fi
 
+# Only the tool is given the key, and nothing that runs before it.
+key=${KLANG_FEED_ONLINE_KEY:-}
+unset KLANG_FEED_ONLINE_KEY
 changed=
+history="$RUNNER_TEMP/history"
+mkdir "$history"
 # Where that can't be asked it ends here: only a branch that isn't there yet is begun.
 there=$(git ls-remote "$remote" refs/heads/published)
 if [ -z "$there" ]; then git init --quiet --initial-branch published "$served"
 else
-  # With its history, though without what was in it: the branch is only ever added to, so a word that was there and isn't any
-  # more was taken away, with the pause that it may have said. It is put back, and the tool goes on from the last.
-  git clone --quiet --single-branch --branch published --filter=blob:none "$remote" "$served"
+  # No link of it is made: whoever may write to the branch could lead what is written here to anywhere on this machine.
+  git -c core.symlinks=false clone --quiet --single-branch --branch published "$remote" "$served"
+  while IFS= read -r -d '' entry; do
+    path=${entry#*$'\t'}
+    rm -rf -- "${served:?}/$path"
+    changed=true
+    echo "::warning::Something on the branch published was no plain file, and is taken away."
+  done < <(git -C "$served" ls-tree -r -z HEAD | grep -zv '^100644 ' || true)
   # Begun anew it would forget every pause that nobody merged yet.
   if [ ! -f "$served/metadata/timestamp.json" ]; then echo "::error::The branch published holds no feed any more: INCIDENTS.md, “Publishing fails”."; exit 1; fi
-  # What is there now, and then all that was ever added: whatever isn't there as it was first added.
-  {
-    git -C "$served" ls-tree -r HEAD -- metadata targets/status | awk '{ print "is", $3, $4 }'
-    git -C "$served" log --reverse --raw --no-abbrev --no-renames --diff-filter=A --format= -- 'metadata/*.status.json' targets/status | awk '{ print "was", $4, $6 }'
-  } | awk '$1 == "is" { is[$3] = $2; next } !seen[$3]++ && is[$3] != $2 { print $2, $3 }' > "$RUNNER_TEMP/lost"
-  while read -r blob path; do
-    mkdir -p "$served/$(dirname "$path")"
-    git -C "$served" cat-file blob "$blob" > "$served/$path"
-    changed=true
-    echo "::warning::$path was changed or taken away on the branch published, and is put back."
-  done < "$RUNNER_TEMP/lost"
+  # The branch is only ever added to, so a word that was there and isn't any more was taken away, with the pause that it may
+  # have said. The tool is given every one there ever was, without its name: it knows ours by the signature.
+  git -C "$served" log --raw --no-abbrev --no-renames --diff-filter=AM --format= -- metadata targets/status \
+    | awk -F '[ \t]' '$2 == "100644" && $6 ~ /(^metadata\/[0-9]+\.status\.json|^targets\/status\/[^\/]*)$/ { print $4 }' | sort -u \
+    | while read -r blob; do git -C "$served" cat-file blob "$blob" > "$history/$blob"; done
 fi
-klang-feed publish --to "$served" --reports "$reports" | tee "$RUNNER_TEMP/published"
-if grep -q '^! Another word than the last' "$RUNNER_TEMP/published"; then changed=true; fi
+KLANG_FEED_ONLINE_KEY=$key klang-feed publish --to "$served" --reports "$reports" --history "$history" | tee "$RUNNER_TEMP/published"
+if grep -qE '^! (Another word than the last|[0-9]+ earlier words? of ours)' "$RUNNER_TEMP/published"; then changed=true; fi
 git -C "$served" add --all
 git -C "$served" -c user.name="publish" -c user.email="publish@users.noreply.github.com" commit --quiet --message "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 # Never by force: whoever published meanwhile has the later word.

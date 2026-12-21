@@ -2,7 +2,7 @@
 // the remote. Only `gh` is a program that writes down what it was asked.
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { chmodSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { chmodSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { delimiter, dirname, join, resolve } from 'node:path';
 import { after, before, test } from 'node:test';
@@ -171,7 +171,33 @@ test('a branch that lost its feed is begun by nobody, and one that was put back 
   writeFileSync(join(at, 'metadata', last), '{}');
   git(at, ...who, 'commit', '-qam', 'Nothing');
   git(at, 'push', '-q', 'origin', 'published');
-  assert.match(publish().said, /was changed or taken away[\s\S]*stays paused/);
+  assert.match(publish().said, /earlier word of ours was changed or taken away[\s\S]*stays paused/);
+  // Names taken before we come to them, with nothing of ours in them: only a signature says whose a word is.
+  git(at, 'pull', '-q');
+  const next = Math.floor(Date.now() / 1000);
+  for (let version = next; version < next + 120; version += 1) writeFileSync(join(at, 'metadata', `${version}.status.json`), '{}');
+  git(at, 'add', '-A');
+  git(at, ...who, 'commit', '-qm', 'Junk');
+  git(at, 'push', '-q', 'origin', 'published');
+  for (let time = 0; time < 2; time += 1) assert.strictEqual(publish().status, 0);
+  assert.match(published(), /paused: /);
+  // A link where a folder was, which leads to the tool: nothing is written through it, and what isn't ours is not put back.
+  git(at, 'pull', '-q');
+  const tool = join(work, 'tool');
+  mkdirSync(tool);
+  writeFileSync(join(at, 'targets/status/klang-feed'), '#!/bin/bash\n');
+  git(at, 'add', '-A');
+  git(at, ...who, 'commit', '-qm', 'A file');
+  rmSync(join(at, 'targets/status'), { recursive: true });
+  symlinkSync(tool, join(at, 'targets/status'));
+  git(at, 'add', '-A');
+  git(at, ...who, 'commit', '-qm', 'A link');
+  git(at, 'push', '-q', 'origin', 'published');
+  const led = publish();
+  assert.strictEqual(led.status, 0, led.said);
+  assert.match(led.said, /no plain file/);
+  assert.deepStrictEqual(readdirSync(tool), []);
+  assert.match(published(), /paused: /);
   writeFileSync(join(HERE, 'feed/decisions.json'), decisions);
   commit('It knows again');
   git(at, 'pull', '-q');
