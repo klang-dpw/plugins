@@ -6,6 +6,8 @@
 
 ![The ChowCentaur window at its default settings](<1/media/editor.webp>)
 
+An overdrive modelled on a sought-after guitar pedal, with three knobs and a switch between circuit modelling and a neural network.
+
 ChowCentaur has the three knobs of the pedal it studies: gain, tone and level. At low gain it fattens without hiding the guitar, and higher up it turns into a smooth, mid-forward drive.
 
 The model began as a university project and can run as a traditional circuit simulation or as a recurrent neural network. Compare the two with one menu.
@@ -23,6 +25,7 @@ The model began as a university project and can run as a traditional circuit sim
 |  |  |
 | --- | --- |
 | Maker | chowdsp |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Overdrive, Guitar |
 | Licence | [BSD-3-Clause](<https://github.com/jatinchowdhury18/KlonCentaur/blob/v1.4.0/LICENSE>) |
 | Copyright | Copyright (c) 2020, jatinchowdhury18 |
@@ -32,13 +35,15 @@ The model began as a university project and can run as a traditional circuit sim
 | Formats | AU, VST3 |
 | Its maker also has | VST2, Standalone |
 | Oldest macOS | 10.12 |
+| Newer versions are looked for at | [github.com/jatinchowdhury18/KlonCentaur](<https://github.com/jatinchowdhury18/KlonCentaur>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
 | Package | `klang/chow-centaur`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [ChowCentaur-Mac-1.4.0.dmg](<https://github.com/jatinchowdhury18/KlonCentaur/releases/download/v1.4.0/ChowCentaur-Mac-1.4.0.dmg>), 12 MB<br>SHA-256 `8b8c876cc9429d1c9d51d25a08fa3513398370b6b527067cb5d3982ca988bf3e`
+   - Apple silicon and Intel: `ChowCentaur-Mac-1.4.0.dmg` from [github.com/jatinchowdhury18/KlonCentaur/releases/download/v1.4.0/ChowCentaur-Mac-1.4.0.dmg](<https://github.com/jatinchowdhury18/KlonCentaur/releases/download/v1.4.0/ChowCentaur-Mac-1.4.0.dmg>), 12 MB<br>SHA-256 `8b8c876cc9429d1c9d51d25a08fa3513398370b6b527067cb5d3982ca988bf3e`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ChowCentaur.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ChowCentaur.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

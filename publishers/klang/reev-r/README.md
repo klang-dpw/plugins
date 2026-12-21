@@ -6,6 +6,8 @@
 
 ![The REEV-R window at its default settings](<1/media/editor.webp>)
 
+A convolution reverb with patterns you draw: gate the input, duck the tail or swell it in time with the song.
+
 REEV-R loads impulse responses and lets you stretch, trim, reverse and equalize them. What sets it apart is the pattern editor. One envelope controls what reaches the reverb and another controls what comes out.
 
 Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. Twelve patterns can be switched by MIDI notes.
@@ -24,6 +26,7 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 |  |  |
 | --- | --- |
 | Maker | tiagolr |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Reverb, Modulation |
 | Licence | [GPL-3.0](<https://github.com/tiagolr/reevr/blob/v1.4.0/LICENSE>) |
 | Version | 1.4.0, of 2026-01-22 |
@@ -32,6 +35,8 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 | Formats | AU, VST3 |
 | Its maker also has | LV2 |
 | Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/tiagolr/reevr](<https://github.com/tiagolr/reevr>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
 | Package | `klang/reev-r`, revision 1 |
 
@@ -42,7 +47,7 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [reevr-macos-v1.4.0.zip](<https://github.com/tiagolr/reevr/releases/download/v1.4.0/reevr-macos-v1.4.0.zip>), 19 MB<br>SHA-256 `92e069e942ac0f286169b32d0fd175483a10e07da6470a3582c93cc8a741c9e3`
+   - Apple silicon and Intel: `reevr-macos-v1.4.0.zip` from [github.com/tiagolr/reevr/releases/download/v1.4.0/reevr-macos-v1.4.0.zip](<https://github.com/tiagolr/reevr/releases/download/v1.4.0/reevr-macos-v1.4.0.zip>), 19 MB<br>SHA-256 `92e069e942ac0f286169b32d0fd175483a10e07da6470a3582c93cc8a741c9e3`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `REEV-R.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `REEV-R.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

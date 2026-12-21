@@ -22,7 +22,7 @@
       "Mastering"
     ],
     "notes": [
-      "The source is MIT, but the official binaries carry their own freeware licence (LICENSE-BINARIES.txt). Link to the publisher's download; do not host a copy without permission."
+      "Its source is under the MIT licence. The plugin its maker offers for download has terms of its own: it is free to use, and may not be passed on."
     ]
   },
   "links": {
@@ -31,19 +31,15 @@
     "source": "https://github.com/MistaMin/HarmonicCompressor"
   },
   "licence": {
-    "plugin": "LicenseRef-Freeware",
+    "plugin": "LicenseRef-MistaMin-Freeware",
     "source": "MIT",
     "texts": [
+      "https://github.com/MistaMin/HarmonicCompressor/blob/v1.6.0/LICENSE-BINARIES.txt",
       "https://github.com/MistaMin/HarmonicCompressor/blob/v1.6.0/LICENSE"
     ],
     "mustAccept": false,
     "copyright": "Copyright (c) 2025 Marcos Quirino Deida",
-    "thirdParty": [
-      {
-        "name": "Published binaries: the freeware terms in LICENSE-BINARIES.txt",
-        "licence": null
-      }
-    ]
+    "thirdParty": []
   },
   "media": [
     {

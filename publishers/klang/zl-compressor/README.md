@@ -6,6 +6,8 @@
 
 ![The ZL Compressor window at its default settings](<1/media/editor.webp>)
 
+A precise dynamics processor with four compression styles, four processing directions and a live display of what it does to the signal.
+
 ZL Compressor shows the signal, its level and the gain change on one scrolling display, so you set it by eye as well as by ear. Compress downwards, inflate upwards, expand or shape: the same controls cover all four directions.
 
 A side-chain equalizer with eight bands decides what the detector hears, and lookahead and oversampling keep fast settings clean. It is a good first choice when you want control without colour.
@@ -24,6 +26,7 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 |  |  |
 | --- | --- |
 | Maker | ZL Audio |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Compressor, Expander |
 | Licence | [AGPL-3.0](<https://github.com/ZL-Audio/ZLCompressor/blob/0.6.1/LICENSE.md>) |
 | Version | 0.6.1, of 2026-09-28 |
@@ -33,6 +36,8 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 | Formats | AU, VST3 |
 | Its maker also has | AAX, Standalone |
 | Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/ZL-Audio/ZLCompressor](<https://github.com/ZL-Audio/ZLCompressor>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
 | Package | `klang/zl-compressor`, revision 1 |
 
@@ -43,8 +48,8 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 ## Without an installer
 
 1. Download the files for your Mac, and compare the digest:
-   - Intel: [ZL.Compressor-0.6.1-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-x86-64.dmg>), 14 MB<br>SHA-256 `f3398bf867c30713c20a3e295a1b204b7dee725c4bd33f9705b0a52ddc6b4e8e`
-   - Apple silicon: [ZL.Compressor-0.6.1-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-arm64.dmg>), 13 MB<br>SHA-256 `7a38ed5a54aea2300ee430decbd261d5c6539573ff6e7d56071bc49ce3d6df0d`
+   - Intel: `ZL.Compressor-0.6.1-macOS-x86-64.dmg` from [github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-x86-64.dmg>), 14 MB<br>SHA-256 `f3398bf867c30713c20a3e295a1b204b7dee725c4bd33f9705b0a52ddc6b4e8e`
+   - Apple silicon: `ZL.Compressor-0.6.1-macOS-arm64.dmg` from [github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-arm64.dmg>), 13 MB<br>SHA-256 `7a38ed5a54aea2300ee430decbd261d5c6539573ff6e7d56071bc49ce3d6df0d`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ZL Compressor.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ZL Compressor.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

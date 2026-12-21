@@ -6,7 +6,7 @@ is.
 ```markdown
 # acme/gate 2
 
-- **Decided:** merged | refused, on 2027-01-31, by @reviewer
+- **Decided:** merged | refused | waits for the sender, on 2027-01-31, by @reviewer
 - **Why a full review:** a new plugin | not signed | another licence | …
 - **The project:** github.com/acme/gate, since 2023, three people commit to it
 - **The source:** read v1.0...v1.1, 14 files. Network: none. Files: its presets folder
@@ -19,7 +19,8 @@ is.
 
 ## The plugins this began with
 
-The 51 packages under `klang` were there before these rules. For each of them the maker's file was downloaded and opened, its bundles were
-measured, its signature read, and every plug-in loaded and played in the test host on an Intel Mac; its links, digests and
-licence were checked. **None has had the full review above**: nobody read their source for this. Each gets its record before the
+The packages under `klang` that came with the first commit were there before these rules. For each of them the maker's file was
+downloaded and opened, its bundles were measured, its signature read, and every plug-in loaded and played in the test host
+on an Intel Mac; its links, digests and licence were checked. (`amsynth` alone has no way to install it here: only its page
+was made.) **None has had the full review above**: nobody read their source for this. Each gets its record before the
 first approval offers it to people.

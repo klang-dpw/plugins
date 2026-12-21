@@ -6,6 +6,8 @@
 
 ![The master\_me window at its default settings](<1/media/editor.webp>)
 
+A complete mastering chain that levels, balances and limits a live signal by itself, with an easy mode for everyone and an expert mode for engineers.
+
 master\_me was made by a mastering engineer who wanted live streams to sound better. Choose a preset such as speech or music, set the loudness target, and it looks after the rest continuously: levelling, equalization, compression and limiting.
 
 Expert mode opens each stage. Use it on a stream output, a podcast, or a rough mix that needs to stand next to finished records.
@@ -24,6 +26,7 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 |  |  |
 | --- | --- |
 | Maker | Klaus Scheuermann |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Mastering, Loudness |
 | Licence | [GPL-3.0](<https://github.com/trummerschlunk/master_me/blob/1.3.1/LICENSE>) |
 | Version | 1.3.1, of 2025-07-02 |
@@ -32,6 +35,8 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, LV2, VST2, Standalone |
 | Oldest macOS | 10.12 |
+| Newer versions are looked for at | [github.com/trummerschlunk/master\_me](<https://github.com/trummerschlunk/master_me>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
 | Package | `klang/master-me`, revision 1 |
 
@@ -42,7 +47,7 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [master\_me-1.3.1-macos-universal.dmg](<https://github.com/trummerschlunk/master_me/releases/download/1.3.1/master_me-1.3.1-macos-universal.dmg>), 13 MB<br>SHA-256 `8c092dce8afcb462e573c88fcda184797967fa82ecd839372509d2916da014b5`
+   - Apple silicon and Intel: `master_me-1.3.1-macos-universal.dmg` from [github.com/trummerschlunk/master\_me/releases/download/1.3.1/master\_me-1.3.1-macos-universal.dmg](<https://github.com/trummerschlunk/master_me/releases/download/1.3.1/master_me-1.3.1-macos-universal.dmg>), 13 MB<br>SHA-256 `8c092dce8afcb462e573c88fcda184797967fa82ecd839372509d2916da014b5`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `master_me.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `master_me.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

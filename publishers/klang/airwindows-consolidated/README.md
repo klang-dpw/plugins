@@ -6,6 +6,8 @@
 
 ![The Airwindows Consolidated window at its default settings](<1/media/editor.webp>)
 
+A browser for the whole Airwindows collection: consoles, tapes, reverbs, compressors, dithers and oddities, each with its own notes from the author.
+
 Airwindows is known for small effects that each do one thing with conviction. This plugin gathers all of them behind one interface with search, favourites, collections and the author's own explanation beside the controls.
 
 There are no meters and no graphs to steer by, which is the point. Pick one, read what it is for, and listen.
@@ -23,17 +25,20 @@ There are no meters and no graphs to steer by, which is the point. Pick one, rea
 |  |  |
 | --- | --- |
 | Maker | Airwindows and baconpaul |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Collection, Saturation, EQ, Compressor, Reverb |
 | Licence | [MIT](<https://github.com/baconpaul/airwin2rack/blob/DAWPlugin/LICENSE.md>) |
 | Copyright | Copyright 2019-2026, Paul Walker |
 | Parts under other terms | Airwindows algorithms, by Chris Johnson: MIT |
 | Version | 2026.12.20, of 2024-04-23 |
-| Website | [www.airwindows.com/](<https://www.airwindows.com/>) |
+| Website | [www\.airwindows.com/](<https://www.airwindows.com/>) |
 | Manual | [github.com/baconpaul/airwin2rack/blob/main/doc/manualdaw.md](<https://github.com/baconpaul/airwin2rack/blob/main/doc/manualdaw.md>) |
 | Source | [github.com/baconpaul/airwin2rack](<https://github.com/baconpaul/airwin2rack>) |
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, Standalone |
 | Oldest macOS | 10.11 |
+| Newer versions are looked for at | [github.com/baconpaul/airwin2rack](<https://github.com/baconpaul/airwin2rack>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 77 MB |
 | Package | `klang/airwindows-consolidated`, revision 1 |
 
@@ -44,7 +49,7 @@ There are no meters and no graphs to steer by, which is the point. Pick one, rea
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg](<https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg>), 52 MB<br>SHA-256 `8e9d799210db3f913644990da3042261135c7675d995a3a90c777b012134a13c`
+   - Apple silicon and Intel: `airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg` from [github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg](<https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-20-5f121f3.dmg>), 52 MB<br>SHA-256 `8e9d799210db3f913644990da3042261135c7675d995a3a90c777b012134a13c`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Airwindows Consolidated.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Airwindows Consolidated.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

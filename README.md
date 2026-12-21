@@ -1,6 +1,7 @@
 # Plugins
 
-The plugins that Klang's Store offers, and everything that decides what gets there: each package, who sent it, who
+Klang is a Mac app for audio plug-ins, and its Store installs them. This is where that Store is made, in the open: the
+plugins it offers, and everything that decides what gets there: each package, who sent it, who
 reviewed it, what was approved, paused or withdrawn, and why.
 
 **[Browse the plugins](publishers/README.md)**
@@ -56,7 +57,7 @@ installs them, which is public: [klang-feed](https://github.com/ORG/klang-feed).
 | | |
 | --- | --- |
 | `publishers/<publisher>/publisher.json` | Who that is |
-| `publishers/<publisher>/<plugin>/<revision>/` | A package: `manifest.json` ([the format](https://github.com/ORG/klang-feed/blob/main/spec/package/klang-package-1.md)) and its pictures. Never changed once it is merged: a fix is the next revision |
+| `publishers/<publisher>/<plugin>/<revision>/` | A package: `manifest.json` ([the format](https://github.com/ORG/klang-feed/blob/main/spec/package/klang-package-1.md)) and its pictures. Never changed once it is approved: a fix is then the next revision |
 | `publishers/<publisher>/<plugin>/README.md` | Its page, made from the newest manifest |
 | `reviews/` | Who looked at what, and what they decided |
 | `feed/feed.json`, `feed/decisions.json` | What the feed is; what was paused, withdrawn or accepted, by whom and why |
@@ -64,8 +65,12 @@ installs them, which is public: [klang-feed](https://github.com/ORG/klang-feed).
 | `tools.json` | The version of `klang-feed` that every check here runs |
 | `settings/` | How this repository is set up on GitHub |
 
-[Who decides](GOVERNANCE.md) · [The keys](KEYS.md) · [When something goes wrong](INCIDENTS.md) ·
-[Made with AI](AI.md) · [What is logged](PRIVACY.md) · [How we treat each other](CODE_OF_CONDUCT.md)
+[Made with AI](AI.md) · [What is logged](PRIVACY.md) · [How we treat each other](CODE_OF_CONDUCT.md) ·
+[Who decides](GOVERNANCE.md)
+
+For those who run this, and open to everyone: [Reviewing](REVIEWING.md) · [The keys](KEYS.md) ·
+[When something goes wrong](INCIDENTS.md) · [Settings](settings/README.md)
 
 **Licences.** Each plugin is under its maker's licence, which its page names, and each picture is credited in its
-manifest. The licence for what is written here is not chosen yet.
+manifest. The licence for what is written here is not chosen yet; no pull request is taken before
+it is.

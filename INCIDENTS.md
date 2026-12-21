@@ -8,17 +8,14 @@ it, then find out, then write it down.
 **1 · Pause it. Within 24 hours, before you know.** Start the workflow *Publish* by hand, with the package, the
 revision and one sentence for people to read. It signs today's word at once: no Mac installs that revision from now on, and
 those who have it are told. It takes no approval key. The workflow opens a pull request that records the pause in
-`feed/decisions.json`; merge it.
+`feed/decisions.json`. Until the owner has merged that, each day's publishing goes on with the pause and says so.
 
 By hand, with the online key, on any clone that is up to date:
 
 ```sh
-klang-feed pause acme/gate 2 --from maker --why "We are looking into a report that it sends files away."
+klang-feed pause acme/gate 2 --why "We are looking into a report that it sends files away."
 klang-feed publish --to <the folder that is served>
 ```
-
-`--from` is the place it can no longer be had from: `maker`, for a file at its maker's address; `feed`, for one the feed
-serves; `source`, for one built from its source; `package`, for the package alone.
 
 **2 · Look.** Is it true? Since which version? Is it the file, its maker's account, or our review? Whoever reported it
 hears from you today.
@@ -44,9 +41,9 @@ A Mac goes on installing from what was published for up to eight days. So there 
 | | |
 | --- | --- |
 | A check refused | Read which. A digest that differs is never waved through |
-| GitHub is down | Wait a day. From the third, publish by hand from an up-to-date clone to the mirror, with the online key from its copy |
+| GitHub is down | Wait a day. From the third, publish by hand from an up-to-date clone to the mirror (the same files at another host, which every Mac asks when the first doesn't answer), with the online key from its copy |
 | The published place was changed by somebody | `publish` says so, and refuses. Find out how first. Then `klang-feed publish --to … --repair` |
-| This repository was lost or damaged | A clone, brought up to date with `klang-feed recover --from <the feed's address>` |
+| This repository was lost or damaged | A clone, brought up to date with `klang-feed recover --from <the feed's address>`. The history may be gone with it: then approve again before publishing. The `publisher.json` files are in no feed, so take them from any clone |
 
 ## A key is lost or stolen
 

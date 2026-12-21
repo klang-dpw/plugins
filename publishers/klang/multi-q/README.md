@@ -6,6 +6,8 @@
 
 ![The Multi-Q window with a few bands set](<1/media/editor.webp>)
 
+An eight-band equalizer that switches between a precise digital mode, a console mode and a warm tube mode, with a real-time analyzer and draggable bands.
+
 In its digital mode Multi-Q is a modern parametric equalizer: eight coloured bands on a large graph, each with its own routing to left, right, mid or side, and dynamics per band when a static cut is too much.
 
 Switch the mode and the same window becomes a console equalizer with two voicings or a tube equalizer with harmonic colour. It suits anyone who would rather learn one plugin well than open three.
@@ -24,6 +26,7 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 |  |  |
 | --- | --- |
 | Maker | Dusk Audio |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: EQ, Dynamic EQ |
 | Licence | [GPL-3.0](<https://github.com/dusk-audio/dusk-audio-plugins/blob/multi-q-v0.10.11/LICENSE>) |
 | Version | 0.10.11, of 2026-12-13 |
@@ -32,13 +35,15 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 | Formats | AU, VST3 |
 | Its maker also has | CLAP |
 | Oldest macOS | 10.15 |
+| Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
 | Package | `klang/multi-q`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [multi-q-macos.zip](<https://github.com/dusk-audio/dusk-audio-plugins/releases/download/multi-q-v0.10.11/multi-q-macos.zip>), 24 MB<br>SHA-256 `ef1969c7e4984c84907c9211e970b2c2d1aed2e3364949da8b831ec51f0ccfaf`
+   - Apple silicon and Intel: `multi-q-macos.zip` from [github.com/dusk-audio/dusk-audio-plugins/releases/download/multi-q-v0.10.11/multi-q-macos.zip](<https://github.com/dusk-audio/dusk-audio-plugins/releases/download/multi-q-v0.10.11/multi-q-macos.zip>), 24 MB<br>SHA-256 `ef1969c7e4984c84907c9211e970b2c2d1aed2e3364949da8b831ec51f0ccfaf`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Multi-Q.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Multi-Q.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

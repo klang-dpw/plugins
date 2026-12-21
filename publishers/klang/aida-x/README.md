@@ -6,6 +6,8 @@
 
 ![The AIDA-X window at its default settings](<1/media/editor.webp>)
 
+An amp-model player with built-in cabinet simulation, a full tone section and an included model, so it makes a sound as soon as it opens.
+
 AIDA-X plays neural models of amplifiers, pedals or complete chains and follows them with a cabinet impulse response. The tone section can sit before or after the model, as an amp or as a mixer would have it.
 
 It ships with a model and a cabinet, which makes it a friendly first step into captured amps.
@@ -23,6 +25,7 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 |  |  |
 | --- | --- |
 | Maker | Aida DSP |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Guitar, Amp |
 | Licence | [GPL-3.0](<https://github.com/AidaDSP/AIDA-X/blob/1.1.0/LICENSE>) |
 | Version | 1.1.0, of 2024-02-01 |
@@ -31,13 +34,15 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, LV2, VST2, Standalone |
 | Oldest macOS | 10.15 |
+| Newer versions are looked for at | [github.com/AidaDSP/AIDA-X](<https://github.com/AidaDSP/AIDA-X>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
 | Package | `klang/aida-x`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [AIDA-X-1.1.0-macos-universal-10.15.dmg](<https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-macos-universal-10.15.dmg>), 15 MB<br>SHA-256 `cea68478ed1923e79e7285d75a90fe8074dafc1a8884ee0ba7c9d1c92814a226`
+   - Apple silicon and Intel: `AIDA-X-1.1.0-macos-universal-10.15.dmg` from [github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-macos-universal-10.15.dmg](<https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-macos-universal-10.15.dmg>), 15 MB<br>SHA-256 `cea68478ed1923e79e7285d75a90fe8074dafc1a8884ee0ba7c9d1c92814a226`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `AIDA-X.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `AIDA-X.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

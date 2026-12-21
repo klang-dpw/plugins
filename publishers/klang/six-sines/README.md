@@ -6,6 +6,8 @@
 
 ![The Six Sines window at its default settings](<1/media/editor.webp>)
 
+A compact synthesizer that explores phase, frequency and amplitude modulation between six operators, laid out as a matrix you can see.
+
 Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.
 
 It is small, fast and expressive, with solid support for modern controllers. A second version sends the operators to separate outputs.
@@ -24,6 +26,7 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 |  |  |
 | --- | --- |
 | Maker | BaconPaul |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer, FM |
 | Licence | [MIT](<https://github.com/baconpaul/six-sines/blob/v1.2.1/LICENSE.md>) |
 | Copyright | Copyright 2019-2020, Paul Walker |
@@ -34,6 +37,8 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, Standalone |
 | Oldest macOS | 10.15 |
+| Newer versions are looked for at | [github.com/baconpaul/six-sines](<https://github.com/baconpaul/six-sines>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 128 MB |
 | Package | `klang/six-sines`, revision 1 |
 
@@ -44,7 +49,7 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [six-sines-macOS-2026-07-20-18ecb36.dmg](<https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg>), 63 MB<br>SHA-256 `2da3de486551da88e06162a90ef917019c46a25c01d1ec0cdf5e0416b7394d6c`
+   - Apple silicon and Intel: `six-sines-macOS-2026-07-20-18ecb36.dmg` from [github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg](<https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg>), 63 MB<br>SHA-256 `2da3de486551da88e06162a90ef917019c46a25c01d1ec0cdf5e0416b7394d6c`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Six Sines.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Six Sines.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

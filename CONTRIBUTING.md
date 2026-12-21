@@ -1,6 +1,6 @@
 # Add a plugin, or a new version of one
 
-From nothing to a pull request takes about half an hour, most of it writing the plugin's page. You need a Mac, and a
+Once you have the tools, a plugin takes about half an hour, most of it writing its page. You need a Mac, and a
 plugin its maker offers for macOS in a **GitHub release**, as a `.zip`, `.dmg` or `.pkg`. [ACCEPTANCE.md](ACCEPTANCE.md)
 says which plugins may come in: read it first, it is short.
 
@@ -21,8 +21,9 @@ names, as the checks here run exactly that one: download the file at its `url`, 
 shasum -a 256 klang-feed-*-macos.tar.gz        # the digest in tools.json
 tar xzf klang-feed-*-macos.tar.gz
 export PATH="$PWD/$(ls -d klang-feed-*/)bin:$PATH"
-klang-feed --version
 ```
+
+The last line counts for this Terminal window only: say it again in another.
 
 Everything below is run in this repository's folder.
 
@@ -43,19 +44,20 @@ klang-feed new klang/gate \
 `--url` is the file's own address in the release (copy the link of the asset). Where a maker has one file for Apple
 silicon and one for Intel, give `--file` and `--url` for each, in the same order.
 
-This opens the file, measures everything in it, and **loads each plug-in once** to ask for its native IDs. So do it only
-with a plugin you would run.
+This opens the file, measures everything in it, and **loads each plug-in once** to ask for its native IDs (what your
+projects know it by). It then runs as you, and may write files as any plug-in does. So do it only with a plugin you would run.
 
 ## 3 · Write what only a person can
 
-The draft is `drafts/klang/gate/manifest.json`. Everything that says `TO WRITE` waits for you, and so does what is empty.
+The draft is `drafts/klang/gate/manifest.json`. Everything that says `TO WRITE` waits for you, and what is `null` or empty
+is yours to look at. What it measured is right as it is: don't change it.
 [The format](https://github.com/ORG/klang-feed/blob/main/spec/package/klang-package-1.md#3--fields) has every field.
 
 | Field | What to write |
 | --- | --- |
 | `product.maker` | Who made it, as they write it |
 | `product.tagline` | What it is, in one line that ends with a full stop. *A gate that opens without a click.* |
-| `product.summary` | What somebody would use it for, in two sentences. Not the tagline again |
+| `product.summary` | What somebody would use it for, in two sentences. Not the tagline again: the page shows both |
 | `product.description` | Two short paragraphs: what is special about it, how it feels to use. A blank line (`\n\n`) between them |
 | `product.features` | Three to six, a few words each |
 | `product.categories` | The most fitting first, since the list is sorted by it. Use words that [the list](publishers/README.md) has already: *EQ, Compressor, Limiter, Reverb, Delay, Saturation, Distortion, Guitar, Filter, Gate, Phaser, Utility, Instrument* |
@@ -63,16 +65,17 @@ The draft is `drafts/klang/gate/manifest.json`. Everything that says `TO WRITE` 
 | `links.website`, `links.manual` | Their addresses, or `null`. `links.source` is filled in |
 | `licence.plugin`, `licence.source` | The licence of what is downloaded, and of its source, as [SPDX](https://spdx.org/licenses/) names it: `GPL-3.0`, `MIT`. `licence.source` is `null` for a plugin with no public source |
 | `licence.texts` | The address of the licence's text, at the release's tag: `https://github.com/acme/gate/blob/v1.0/LICENSE` |
-| `licence.copyright` | The copyright line of that text, or `null` |
+| `licence.copyright` | The project's own copyright line, or `null`. Not the Free Software Foundation's, at the top of a GPL's text |
 | `licence.thirdParty` | Parts of it under other terms, where the project says so |
 | `media[].alt`, `media[].credit` | What the picture shows, for somebody who can't see it. Who took it: your name or your GitHub name |
 | `release.publishedAt` | The day the release came out, as its page says. The draft has today's |
 | `release.alsoOffers` | Other formats its maker has: *AAX, VST2, Standalone* |
 | `updates` | Filled in: where newer releases appear. `tagPrefix` only where one repository releases several plugins, and the tag says which: `gate-v` |
+| `provenance.sources` | Where you read about it: `{ "title": "The project", "url": "https://github.com/acme/gate" }`. May be empty |
 | `provenance.origin` | `human`; `ai-assisted` if an AI wrote any of the words ([AI.md](AI.md)) |
 
 **Your own words, not the maker's.** Their page is under their copyright. And name no other company's product: a plugin
-"inspired by" a famous one is described by what it does.
+"inspired by" a famous one is described by what it does. No machine looks for either; a person does.
 
 A plugin with presets or other files beside it also needs `contents.data`, and `data` in its way to install: see
 [the format](https://github.com/ORG/klang-feed/blob/main/spec/package/klang-package-1.md), and
@@ -82,7 +85,7 @@ A plugin with presets or other files beside it also needs `contents.data`, and `
 
 ```sh
 klang-feed add drafts/klang/gate
-klang-feed check                       # is everything well made? Asks nobody
+klang-feed check                       # is everything well made? Works offline
 klang-feed validate klang/gate         # asks the web: links, the file, the tag, the licence
 ```
 
@@ -93,15 +96,20 @@ page: it is what people will see.
 
 | It says | What to do |
 | --- | --- |
+| `file.gone`, `tag.moved` | Nothing lies at that address. Open the release in a browser, and copy the file's link again |
+| `file.changed` | Your file isn't the one at that address: is it another file, or was it replaced? Get it from there, and make the draft again |
 | `link.gone`, `link.hollow` | Open the address yourself. Mend it, or put `null`. If it works in a browser and only refuses programs, leave it and say so in the pull request |
-| `file.changed` | Your download isn't what lies at the address now: get it again, and make the draft again |
+| `repository.archived` | The project is archived, renamed or gone. An archived one may come in: say so in its notes |
 | `rights.licence` | The project states another licence than you wrote. Read its `LICENSE` file, and write that. If GitHub can't tell which it is, or it is one nobody here has read, leave it and say so in the pull request |
-| `release.newer` | There is a newer release: use that, unless something is wrong with it |
-| `form.words`, `form.picture`, `form.duplicate` | The line says what |
-| *could be asked nothing* or *not run* | GitHub answers only so many questions an hour. Try later, or go on: it is asked again in the pull request |
+| `release.newer` with *notes* | There is a newer release: use that, unless something is wrong with it |
+| `form.duplicate` | Another package has that plug-in, or those words. Is the plugin here already? A maker who finds their own: [PUBLISHERS.md](PUBLISHERS.md#your-plugin-is-here-already) |
+| *could not be checked* | GitHub answers only so many questions an hour. Signed in with `gh`? `GITHUB_TOKEN=$(gh auth token) klang-feed validate klang/gate` asks as you, and gets thousands. Or go on: it is asked again in the pull request |
 
-**To mend something**: change the draft, and `klang-feed add drafts/klang/gate` again. Until it is approved, the same
-revision may be replaced.
+**What was measured isn't compared again yet**, only the file's digest. A reviewer does that, until the checks on a Mac exist.
+
+**To mend something**, change the draft and `klang-feed add drafts/klang/gate` again: it takes the place of the one before.
+If the draft is gone, `klang-feed new klang/gate` makes it again from what you added. Until it is approved a revision may be
+replaced, also after it was merged, by another pull request; afterwards it never changes, and the tool makes the next one.
 
 ## 5 · Send it
 
@@ -114,6 +122,9 @@ git push -u origin gate
 `-s` signs the commit off: it says that you may send this, as the
 [Developer Certificate of Origin](https://developercertificate.org) has it. Then open the pull request. Its form asks four
 things. One pull request is for one plugin.
+
+**Under your own name**, add `publishers/<your name>/publisher.json` too. Look at `git status` before you commit: it should
+name nothing but your plugin.
 
 `publishers/README.md`, the list of all plugins, is not yours to change: it is made anew at each approval.
 
@@ -139,11 +150,11 @@ klang-feed new klang/gate --file ~/Downloads/Gate-1.1.dmg \
   --url https://github.com/acme/gate/releases/download/v1.1/Gate-1.1.dmg
 ```
 
-Then go through the manifest: is the licence text's address at the new tag? Is a note no longer true? Has the window changed
+Then go through the manifest: is `publishedAt` the day of this release? Is the licence text's address at the new tag? Is a note no longer true? Has the window changed
 (`--picture` takes a new one)? `release.notes` may say what is new, in your own words. It says if a plug-in's native ID
 is gone: projects that use it would lose the plugin, so ask its maker before you send it.
 
 `add` makes `publishers/klang/gate/2/`. The folder `1/` stays as it is.
 
-**A mistake in a package that is merged** (a wrong link, a better picture) is mended the same way: a new revision, for the same
-version of the plugin.
+**A mistake in the page** (a wrong link, a better sentence) needs no file: `klang-feed new klang/gate` makes a draft of what is
+there, and `--picture` gives it another picture. Change it, add it, send it.

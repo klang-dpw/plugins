@@ -5,9 +5,13 @@ labels: [appeal]
 body:
   - type: input
     id: decision
-    attributes: { label: Which decision, description: The address of the pull request, the review or the line in feed/decisions.json. }
+    attributes:
+      label: Which decision
+      description: "The address of the pull request, the review or the line in feed/decisions.json"
     validations: { required: true }
   - type: textarea
     id: why
-    attributes: { label: Why it is wrong, description: Which line of ACCEPTANCE.md it is about, and what we missed. }
+    attributes:
+      label: Why it is wrong
+      description: "Which line of ACCEPTANCE.md it is about, and what we missed"
     validations: { required: true }

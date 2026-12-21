@@ -8,6 +8,8 @@
 
 ![The ChowPhaser Mono window at its default settings](<1/media/mono.webp>)
 
+A phaser loosely inspired by a classic 1970s studio unit, delivered as a mono-input and a full stereo plugin.
+
 ChowPhaser takes the swirl of an early studio phaser and opens up the parts you could not reach: number of stages, skew, feedback and several kinds of drive. Moderate settings move gently, and extreme ones squelch.
 
 The mono plugin turns a mono source into a wide stereo result. The stereo plugin has independent controls for left and right.
@@ -25,6 +27,7 @@ The mono plugin turns a mono source into a wide stereo result. The stereo plugin
 |  |  |
 | --- | --- |
 | Maker | chowdsp |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Phaser, Modulation |
 | Plugins in it | ChowPhaser Mono, ChowPhaser Stereo |
 | Licence | [BSD-3-Clause](<https://github.com/jatinchowdhury18/ChowPhaser/blob/v1.1.1/LICENSE>) |
@@ -35,13 +38,15 @@ The mono plugin turns a mono source into a wide stereo result. The stereo plugin
 | Formats | AU, VST3 |
 | Its maker also has | VST2, Standalone |
 | Oldest macOS | 10.12 |
+| Newer versions are looked for at | [github.com/jatinchowdhury18/ChowPhaser](<https://github.com/jatinchowdhury18/ChowPhaser>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 66 MB |
 | Package | `klang/chow-phaser`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [ChowPhaser-Mac-1.1.1.dmg](<https://github.com/jatinchowdhury18/ChowPhaser/releases/download/v1.1.1/ChowPhaser-Mac-1.1.1.dmg>), 48 MB<br>SHA-256 `ca3ffcacd9265da601e9005df83c3e70ba7bcfae2a94a2e78d68afbb3f728126`
+   - Apple silicon and Intel: `ChowPhaser-Mac-1.1.1.dmg` from [github.com/jatinchowdhury18/ChowPhaser/releases/download/v1.1.1/ChowPhaser-Mac-1.1.1.dmg](<https://github.com/jatinchowdhury18/ChowPhaser/releases/download/v1.1.1/ChowPhaser-Mac-1.1.1.dmg>), 48 MB<br>SHA-256 `ca3ffcacd9265da601e9005df83c3e70ba7bcfae2a94a2e78d68afbb3f728126`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ChowPhaserMono.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ChowPhaserMono.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

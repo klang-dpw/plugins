@@ -9,7 +9,7 @@
   whose plugin lies elsewhere makes a release on GitHub, which needn't hold their source.
 - **Made for macOS**, as an Audio Unit, VST3 or CLAP, for Apple silicon, Intel or both.
 - **It works**: it loads, plays, shows its window and keeps its settings. What doesn't work is said in its notes.
-- **Its page is honest**, in our own words, with a real picture of its window.
+- **Its page is honest**, in our own words, with a real picture of its window, and nothing else in the picture's file.
 
 A plugin that isn't notarized by Apple, or not signed at all, may come in. Its page says so, a person reviews every
 version of it, and it never updates by itself.

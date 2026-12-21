@@ -6,6 +6,8 @@
 
 ![The Chameleon window at its default settings](<1/media/editor.webp>)
 
+A neural model of a vintage-style guitar head with three channels: clean green, crunchy gold and high-gain red.
+
 Chameleon is the opposite of a model library. It offers one amp with three voices and a conventional front panel: gain, bass, middle, treble, presence and master. Choose a colour and play.
 
 Add a cabinet after it, or load one inside the plugin, and it sits comfortably at the start of a guitar chain.
@@ -23,6 +25,7 @@ Add a cabinet after it, or load one inside the plugin, and it sits comfortably a
 |  |  |
 | --- | --- |
 | Maker | GuitarML |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Guitar, Amp |
 | Licence | [GPL-3.0](<https://github.com/GuitarML/Chameleon/blob/v1.2.0/LICENSE.txt>) |
 | Version | 1.2.0, of 2022-08-30 |
@@ -31,13 +34,15 @@ Add a cabinet after it, or load one inside the plugin, and it sits comfortably a
 | Formats | AU, VST3 |
 | Its maker also has | AAX |
 | Oldest macOS | 10.12 |
+| Newer versions are looked for at | [github.com/GuitarML/Chameleon](<https://github.com/GuitarML/Chameleon>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
 | Package | `klang/chameleon`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [Install-Chameleon-v1.2-Mac.dmg](<https://github.com/GuitarML/Chameleon/releases/download/v1.2.0/Install-Chameleon-v1.2-Mac.dmg>), 15 MB<br>SHA-256 `9387fb1f0d5f4efe26dcb7d179dbd0a29ec96f976643be0b551dc0a56125739e`
+   - Apple silicon and Intel: `Install-Chameleon-v1.2-Mac.dmg` from [github.com/GuitarML/Chameleon/releases/download/v1.2.0/Install-Chameleon-v1.2-Mac.dmg](<https://github.com/GuitarML/Chameleon/releases/download/v1.2.0/Install-Chameleon-v1.2-Mac.dmg>), 15 MB<br>SHA-256 `9387fb1f0d5f4efe26dcb7d179dbd0a29ec96f976643be0b551dc0a56125739e`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Chameleon.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Chameleon.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

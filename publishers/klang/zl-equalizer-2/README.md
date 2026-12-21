@@ -6,6 +6,8 @@
 
 ![The ZL Equalizer 2 window with a few bands set](<1/media/editor.webp>)
 
+A modern dynamic equalizer with up to 24 bands, six filter structures and a fluid interface built around the curve.
+
 ZL Equalizer 2 puts the curve first. Double-click to add a band, drag it into place, and make any band dynamic with its own threshold, attack, release and side-chain filter. Collision detection points out where two signals fight for the same range.
 
 Under the surface it works in 64-bit floating point with de-cramped filters, so high-frequency curves keep their shape near the top of the spectrum. Choose minimum phase for everyday work, or another structure when phase matters.
@@ -24,6 +26,7 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 |  |  |
 | --- | --- |
 | Maker | ZL Audio |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: EQ, Dynamic EQ |
 | Licence | [AGPL-3.0](<https://github.com/ZL-Audio/ZLEqualizer/blob/1.4.2/LICENSE.md>) |
 | Version | 1.4.2, of 2026-11-09 |
@@ -33,6 +36,8 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 | Formats | AU, VST3 |
 | Its maker also has | Standalone |
 | Oldest macOS | 12.0 |
+| Newer versions are looked for at | [github.com/ZL-Audio/ZLEqualizer](<https://github.com/ZL-Audio/ZLEqualizer>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
 | Package | `klang/zl-equalizer-2`, revision 1 |
 
@@ -43,8 +48,8 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 ## Without an installer
 
 1. Download the files for your Mac, and compare the digest:
-   - Intel: [ZL.Equalizer.2-1.4.2-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-x86-64.dmg>), 13 MB<br>SHA-256 `734eecee702bdb3d59651618393805fa9d3bbc97fe0df046b4a77090aacad25f`
-   - Apple silicon: [ZL.Equalizer.2-1.4.2-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-arm64.dmg>), 11 MB<br>SHA-256 `12122f35b25d3707aac19e83ee9d57a47e7257962c92e40650392bb2e1b95fff`
+   - Intel: `ZL.Equalizer.2-1.4.2-macOS-x86-64.dmg` from [github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-x86-64.dmg>), 13 MB<br>SHA-256 `734eecee702bdb3d59651618393805fa9d3bbc97fe0df046b4a77090aacad25f`
+   - Apple silicon: `ZL.Equalizer.2-1.4.2-macOS-arm64.dmg` from [github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-arm64.dmg>), 11 MB<br>SHA-256 `12122f35b25d3707aac19e83ee9d57a47e7257962c92e40650392bb2e1b95fff`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ZL Equalizer 2.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ZL Equalizer 2.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

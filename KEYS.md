@@ -16,18 +16,28 @@ stated here once it exists, in Klang, and on Klang's website, so the three can b
 
 ## The ceremony
 
-By the owner, on a Mac that has just been installed and has no network, with somebody watching where there is one. It is written down
-as it happens, in `feed/root/ceremony.md`: when, who, the tools' digests, the public keys.
+By the owner, on a Mac that has just been installed and has no network, with somebody watching where there is one. It is
+written down as it happens, in `feed/ceremonies/<date>.md`: when, who, the tools' digests, the public keys.
 
-1. Bring this repository and the release of `klang-feed` that `tools.json` names on a disk, and compare its digest.
-2. Make the root's and the approval's keys on their hardware, so that no copy of them ever exists. Give the approval key a
-   touch policy that remembers for some seconds: the first approval makes some hundred signatures.
-3. Make the first root for `feed/feed.json` as it is here, signed by both of the root's keys.
-4. Put the online key into the environment `feed` from this Mac's disk, and its copy away with the second root key.
-5. Verify the root with `klang-feed check`, on another Mac.
-6. Commit `feed/root/1.root.json`. From then on the feed's identity never changes.
+1. `feed/feed.json` names this repository's address, as `repository`, before anything else: an approval says which commit
+   of it it was made from.
+2. Bring this repository and the release of `klang-feed` that `tools.json` names on a disk, and compare its digest.
+3. Make the two root keys and the approval key on their hardware (P-256), so that no copy of them ever exists. Give the
+   approval key a touch policy that remembers for some seconds: the first approval makes some hundred signatures. Write
+   the small file for each that names its public half and the program that signs with it
+   ([how](https://github.com/ORG/klang-feed/blob/main/docs/keys.md#a-key-on-hardware)).
+4. Make the first root, for what lies here. Both root keys sign it, and the online key is made:
+   `klang-feed init --name Klang --root one.json --root two.json --approval approval.json`
+5. `klang-feed root show` says the feed's identity and who signs what. Compare the keys with what was written down.
+6. Put the online key, `~/.klang-feed/<identity>/online.pem`, into the environment `feed`, and a copy away with the second
+   root key.
+7. Commit `feed/`. On another Mac, `klang-feed root show` in a clone says the same. From now on the feed's identity never
+   changes.
 
-**Once a year** the root is signed again: `klang-feed root next`. `klang-feed status` warns 60 days before it ends.
+**Before the first real one, all of it is rehearsed** with keys that are thrown away afterwards.
+
+**Once a year** the root is signed again: `klang-feed root next --key one.json`. `klang-feed status` warns 30 days before it
+ends.
 
 ## A key is lost or stolen
 
@@ -36,6 +46,6 @@ as it happens, in `feed/root/ceremony.md`: when, who, the tools' digests, the pu
 | **online**, stolen | It can hold plugins back, and hide news from new Macs. The same day: `klang-feed root next --new online`, approve, publish, and give the workflow the new key |
 | **approval**, lost | Nothing new can be offered, and what is out goes on for up to six months. `klang-feed root next --approval <the new key>`, approve, publish |
 | **approval**, stolen | Somebody can offer anything, if they can also publish. **At once**: pause the workflow, make the new root as above, approve from a clone you trust, reading *every* line, publish. Then [write it up](INCIDENTS.md) |
-| **root**, one lost | The other makes the next root, which names a new one |
-| **root**, one stolen | The same, at once: whoever has it can replace every key |
+| **root**, one lost | The other makes the next root, which names itself and a new one: `klang-feed root next --key two.json --root two.json --root new.json`, then `klang-feed root sign --key new.json` if it asks for that. Publish |
+| **root**, one stolen | The same, **at once**: whoever has it can replace every key |
 | **root**, both gone | The feed ends with its root, within a year. A new feed begins, and Klang ships its identity in an update |

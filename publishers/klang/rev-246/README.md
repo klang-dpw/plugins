@@ -6,6 +6,8 @@
 
 ![The REV-246 window at its default settings](<1/media/editor.webp>)
 
+A reverb inspired by a rare studio unit of the 1980s, with five programmes, six levers, switchable 16-bit character and modern width and ducking.
+
 REV-246 is a reverb you play with your hands. Six levers set filtering, reflections and how decay behaves at low and high frequencies, while glowing readouts show the values. The tails are smooth and thick, with a little grit.
 
 Switch the 16-bit stage or the transformer on and off to choose how much period character you want. A non-linear programme covers gated and reversed drums, and width, ducking and presets bring it up to date.
@@ -24,6 +26,7 @@ Switch the 16-bit stage or the transformer on and off to choose how much period 
 |  |  |
 | --- | --- |
 | Maker | tehguitarist |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Reverb |
 | Licence | [AGPL-3.0](<https://github.com/tehguitarist/REV-246/blob/plugin-v1.0.3/LICENSE>) |
 | Version | 1.0.3, of 2026-11-24 |
@@ -31,13 +34,15 @@ Switch the 16-bit stage or the transformer on and off to choose how much period 
 | Source | [github.com/tehguitarist/REV-246](<https://github.com/tehguitarist/REV-246>) |
 | Formats | AU, VST3 |
 | Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/tehguitarist/REV-246](<https://github.com/tehguitarist/REV-246>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
 | Package | `klang/rev-246`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [REV246-macOS-Universal-v1.0.3.zip](<https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-Universal-v1.0.3.zip>), 20 MB<br>SHA-256 `11c5f641ad907835644c56da9c86fb5434b76e6c07b236a7940e3f1e8a96dbe8`
+   - Apple silicon and Intel: `REV246-macOS-Universal-v1.0.3.zip` from [github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-Universal-v1.0.3.zip](<https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-Universal-v1.0.3.zip>), 20 MB<br>SHA-256 `11c5f641ad907835644c56da9c86fb5434b76e6c07b236a7940e3f1e8a96dbe8`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `REV-246.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `REV-246.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

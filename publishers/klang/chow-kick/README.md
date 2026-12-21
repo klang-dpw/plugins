@@ -6,6 +6,8 @@
 
 ![The ChowKick window at its default settings](<1/media/editor.webp>)
 
+A dedicated kick drum instrument that shapes a pulse and sends it through a tuned resonant filter, the way early drum machines did.
+
 ChowKick models how the circuit makes the sound. A pulse with adjustable width, decay and noise hits a resonant filter, and the filter rings as the drum. The two displays show pulse and filter as you tune them.
 
 Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Bounce, tone and tightness take it from soft to hard.
@@ -24,6 +26,7 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 |  |  |
 | --- | --- |
 | Maker | chowdsp |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Drums |
 | Licence | [BSD-3-Clause](<https://github.com/Chowdhury-DSP/ChowKick/blob/v1.2.0/LICENSE>) |
 | Copyright | Copyright (c) 2020, jatinchowdhury18 |
@@ -34,6 +37,8 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, VST2, Standalone |
 | Oldest macOS | 10.12 |
+| Newer versions are looked for at | [github.com/Chowdhury-DSP/ChowKick](<https://github.com/Chowdhury-DSP/ChowKick>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
 | Package | `klang/chow-kick`, revision 1 |
 
@@ -44,7 +49,7 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [ChowKick-Mac-1.2.0.dmg](<https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Mac-1.2.0.dmg>), 19 MB<br>SHA-256 `de1833ac2bfd7f9d74ba61cb64f3fb7c600de348cba6b46d9c05c8df14d158f7`
+   - Apple silicon and Intel: `ChowKick-Mac-1.2.0.dmg` from [github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Mac-1.2.0.dmg](<https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Mac-1.2.0.dmg>), 19 MB<br>SHA-256 `de1833ac2bfd7f9d74ba61cb64f3fb7c600de348cba6b46d9c05c8df14d158f7`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ChowKick.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ChowKick.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

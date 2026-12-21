@@ -4,6 +4,8 @@
 
 **A direct, classic virtual analog synth with hundreds of sounds.**
 
+A straightforward subtractive synthesizer with two oscillators, one filter and everything on a single panel.
+
 amsynth has been around for more than two decades, and its charm is how little stands between you and the sound. Two oscillators, a resonant filter, two envelopes and one modulation oscillator cover basses, leads and pads.
 
 Built-in distortion and reverb finish the job, and hundreds of presets in several banks show its range.
@@ -22,6 +24,7 @@ Built-in distortion and reverb finish the job, and hundreds of presets in severa
 |  |  |
 | --- | --- |
 | Maker | Nick Dowell and contributors |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer, Analog |
 | Licence | [GPL-2.0](<https://github.com/amsynth/amsynth/blob/release-2.0.1/COPYING>) |
 | Version | 2.0.1, of 2026-11-21 |
@@ -30,6 +33,8 @@ Built-in distortion and reverb finish the job, and hundreds of presets in severa
 | Formats | AU |
 | Its maker also has | VST2 |
 | Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/amsynth/amsynth](<https://github.com/amsynth/amsynth>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
 | Package | `klang/amsynth`, revision 1 |
 

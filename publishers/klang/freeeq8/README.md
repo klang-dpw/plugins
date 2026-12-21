@@ -6,6 +6,8 @@
 
 ![The FreeEQ8 window with a few bands set](<1/media/editor.webp>)
 
+An eight-band parametric equalizer with numbered bands, optional dynamics and drive on each, linear phase and spectrum matching.
+
 FreeEQ8 keeps every control of the selected band in view: type, frequency, gain, Q, slope, drive and dynamics. The numbered, coloured bands make a busy curve easy to read.
 
 Its match function captures the spectrum of one signal and suggests a curve towards it, and bands can be linked so they move together. Linear phase and oversampling are one click away.
@@ -24,6 +26,7 @@ Its match function captures the spectrum of one signal and suggests a curve towa
 |  |  |
 | --- | --- |
 | Maker | GareBear99 |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: EQ, Dynamic EQ |
 | Licence | [GPL-3.0](<https://github.com/GareBear99/FreeEQ8/blob/v2.3.1/LICENSE>) |
 | Copyright | Copyright (C) 2026 Gary Doman (GareBear99) |
@@ -33,6 +36,8 @@ Its match function captures the spectrum of one signal and suggests a curve towa
 | Formats | AU, VST3 |
 | Its maker also has | Standalone |
 | Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/GareBear99/FreeEQ8](<https://github.com/GareBear99/FreeEQ8>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 36 MB |
 | Package | `klang/freeeq8`, revision 1 |
 
@@ -43,7 +48,7 @@ Its match function captures the spectrum of one signal and suggests a curve towa
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [FreeEQ8-v2.3.1-macOS.dmg](<https://github.com/GareBear99/FreeEQ8/releases/download/v2.3.1/FreeEQ8-v2.3.1-macOS.dmg>), 36 MB<br>SHA-256 `906716bafbcdf81a1a88ff846f8f9639b47ac4fb0cc838881acc350fdcacb246`
+   - Apple silicon and Intel: `FreeEQ8-v2.3.1-macOS.dmg` from [github.com/GareBear99/FreeEQ8/releases/download/v2.3.1/FreeEQ8-v2.3.1-macOS.dmg](<https://github.com/GareBear99/FreeEQ8/releases/download/v2.3.1/FreeEQ8-v2.3.1-macOS.dmg>), 36 MB<br>SHA-256 `906716bafbcdf81a1a88ff846f8f9639b47ac4fb0cc838881acc350fdcacb246`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `FreeEQ8.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `FreeEQ8.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

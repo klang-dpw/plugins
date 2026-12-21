@@ -2,6 +2,20 @@
   "format": "klang-feed-folder/1",
   "bits": 8,
   "repository": null,
-  "licences": [],
-  "open": true
+  "licences": [
+    "LicenseRef-MistaMin-Freeware"
+  ],
+  "open": true,
+  "reserved": [
+    "apple",
+    "official",
+    "admin",
+    "security",
+    "store",
+    "feed",
+    "plugins",
+    "klang-feed",
+    "github",
+    "support"
+  ]
 }

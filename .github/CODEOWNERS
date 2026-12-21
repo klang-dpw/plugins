@@ -6,3 +6,5 @@
 /feed/                          @ORG/owner
 /publishers/*/publisher.json    @ORG/owner
 /*.md                           @ORG/owner
+/.*                             @ORG/owner
+/publishers/README.md           @ORG/owner

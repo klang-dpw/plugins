@@ -6,6 +6,8 @@
 
 ![The TapeMachine 2 window at its default settings](<1/media/editor.webp>)
 
+A studio tape machine with Swiss and American deck models, several tape formulations and speeds, and a front panel dominated by two large VU meters.
+
 TapeMachine 2 asks the questions an engineer would: which deck, which tape, what speed, which equalization standard. The Swiss deck leans precise, the American one fuller, and speeds from slow to 30 inches per second move the low-frequency bump and the top end.
 
 Link input and output to hear more drive at the same level. The advanced page opens calibration, crosstalk, head width and a four-band reproduce equalizer.
@@ -25,6 +27,7 @@ Link input and output to hear more drive at the same level. The advanced page op
 |  |  |
 | --- | --- |
 | Maker | Dusk Audio |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Saturation, Tape |
 | Licence | [GPL-3.0](<https://github.com/dusk-audio/dusk-audio-plugins/blob/tapemachine-2-v1.0.14/LICENSE>) |
 | Version | 1.0.14, of 2026-12-05 |
@@ -33,13 +36,15 @@ Link input and output to hear more drive at the same level. The advanced page op
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, LV2 |
 | Oldest macOS | 10.15 |
+| Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
 | Package | `klang/tapemachine-2`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [tapemachine-2-macos.zip](<https://github.com/dusk-audio/dusk-audio-plugins/releases/download/tapemachine-2-v1.0.14/tapemachine-2-macos.zip>), 10 MB<br>SHA-256 `185bfacb25980286340412b55182e13a1bd74748b26c9aaad3e053ae769a8e4f`
+   - Apple silicon and Intel: `tapemachine-2-macos.zip` from [github.com/dusk-audio/dusk-audio-plugins/releases/download/tapemachine-2-v1.0.14/tapemachine-2-macos.zip](<https://github.com/dusk-audio/dusk-audio-plugins/releases/download/tapemachine-2-v1.0.14/tapemachine-2-macos.zip>), 10 MB<br>SHA-256 `185bfacb25980286340412b55182e13a1bd74748b26c9aaad3e053ae769a8e4f`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `tapemachine-2.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `tapemachine-2.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

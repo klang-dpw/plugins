@@ -6,6 +6,8 @@
 
 ![The ZL Splitter window at its default settings](<1/media/editor.webp>)
 
+A utility that separates audio into left and right, mid and side, low and high, or transient and steady parts, and sends each to its own output.
+
 ZL Splitter is the plumbing behind many mixing tricks. Split a drum loop into attacks and body, or a synth into lows and highs, then process the two outputs on separate tracks and add them back together.
 
 Frequency splits can use matched analog-style or linear-phase filters, and a spectrum view shows both halves.
@@ -23,6 +25,7 @@ Frequency splits can use matched analog-style or linear-phase filters, and a spe
 |  |  |
 | --- | --- |
 | Maker | ZL Audio |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Utility, Routing |
 | Licence | [AGPL-3.0](<https://github.com/ZL-Audio/ZLSplitter/blob/0.4.0/LICENSE.md>) |
 | Version | 0.4.0, of 2026-11-07 |
@@ -31,6 +34,8 @@ Frequency splits can use matched analog-style or linear-phase filters, and a spe
 | Source | [github.com/ZL-Audio/ZLSplitter](<https://github.com/ZL-Audio/ZLSplitter>) |
 | Formats | AU, VST3 |
 | Oldest macOS | 12.0 |
+| Newer versions are looked for at | [github.com/ZL-Audio/ZLSplitter](<https://github.com/ZL-Audio/ZLSplitter>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
 | Package | `klang/zl-splitter`, revision 1 |
 
@@ -41,8 +46,8 @@ Frequency splits can use matched analog-style or linear-phase filters, and a spe
 ## Without an installer
 
 1. Download the files for your Mac, and compare the digest:
-   - Intel: [ZL.Splitter-0.4.0-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-x86-64.dmg>), 6 MB<br>SHA-256 `68c116aff419e445d01423cd0ae4b14f713bdeecfc929d23aa2b0336f3c497c5`
-   - Apple silicon: [ZL.Splitter-0.4.0-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-arm64.dmg>), 5 MB<br>SHA-256 `4aad01333a37087fd910ecbbce0cc31b57d83005dfa552bead7afc8e730c9e72`
+   - Intel: `ZL.Splitter-0.4.0-macOS-x86-64.dmg` from [github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-x86-64.dmg>), 6 MB<br>SHA-256 `68c116aff419e445d01423cd0ae4b14f713bdeecfc929d23aa2b0336f3c497c5`
+   - Apple silicon: `ZL.Splitter-0.4.0-macOS-arm64.dmg` from [github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-arm64.dmg>), 5 MB<br>SHA-256 `4aad01333a37087fd910ecbbce0cc31b57d83005dfa552bead7afc8e730c9e72`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ZL Splitter.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ZL Splitter.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

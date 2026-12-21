@@ -6,6 +6,8 @@
 
 ![The Aelapse window at its default settings](<1/media/editor.webp>)
 
+A tape delay paired with a spring reverb, each with its own character controls, for anything from guitar ambience to dub-style throws.
+
 Aelapse joins two old friends. The delay half has the wow, drive and gentle filtering of tape, with sync when you want it. The reverb half models a spring tank, with length, scatter and chaos for how wild the spring gets.
 
 Use either half alone or run the echoes into the springs. Small amounts give a guitar a place to sit, and large ones turn a snare into an event.
@@ -23,6 +25,7 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 |  |  |
 | --- | --- |
 | Maker | smiarx |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Delay, Reverb |
 | Licence | [GPL-3.0](<https://github.com/smiarx/aelapse/blob/v1.0.1/LICENSE>) |
 | Version | 1.0.1, of 2026-02-22 |
@@ -30,6 +33,8 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 | Source | [github.com/smiarx/aelapse](<https://github.com/smiarx/aelapse>) |
 | Formats | AU, VST3 |
 | Oldest macOS | 10.10 |
+| Newer versions are looked for at | [github.com/smiarx/aelapse](<https://github.com/smiarx/aelapse>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
 | Package | `klang/aelapse`, revision 1 |
 
@@ -40,7 +45,7 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [Aelapse-macOS.dmg](<https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-macOS.dmg>), 6 MB<br>SHA-256 `4e3b6f0b53c60f78e727cdcffc38bd8e8a446b049a0800f1420966def26352f0`
+   - Apple silicon and Intel: `Aelapse-macOS.dmg` from [github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-macOS.dmg](<https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-macOS.dmg>), 6 MB<br>SHA-256 `4e3b6f0b53c60f78e727cdcffc38bd8e8a446b049a0800f1420966def26352f0`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Aelapse.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Aelapse.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

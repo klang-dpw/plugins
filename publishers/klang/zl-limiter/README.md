@@ -6,6 +6,8 @@
 
 ![The ZL Limiter window at its default settings](<1/media/editor.webp>)
 
+An early but capable limiter with true-peak control, lookahead, adaptive recovery and a scrolling display of gain reduction and loudness.
+
 ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.
 
 The project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.
@@ -23,6 +25,7 @@ The project is young and still changing, so treat it as a promising preview and 
 |  |  |
 | --- | --- |
 | Maker | ZL Audio |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Limiter, Mastering |
 | Licence | [AGPL-3.0](<https://github.com/ZL-Audio/ZLLimiter/blob/0.1.0/LICENSE.md>) |
 | Version | 0.1.0, of 2026-11-21 |
@@ -31,6 +34,8 @@ The project is young and still changing, so treat it as a promising preview and 
 | Source | [github.com/ZL-Audio/ZLLimiter](<https://github.com/ZL-Audio/ZLLimiter>) |
 | Formats | AU, VST3 |
 | Oldest macOS | 12.0 |
+| Newer versions are looked for at | [github.com/ZL-Audio/ZLLimiter](<https://github.com/ZL-Audio/ZLLimiter>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
 | Package | `klang/zl-limiter`, revision 1 |
 
@@ -42,8 +47,8 @@ The project is young and still changing, so treat it as a promising preview and 
 ## Without an installer
 
 1. Download the files for your Mac, and compare the digest:
-   - Intel: [ZL.Limiter-0.1.0-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-x86-64.dmg>), 6 MB<br>SHA-256 `f861b93a71076fa2ed58c3a076d5efff27cc570eaea954d2be5a1c74b97d1c9a`
-   - Apple silicon: [ZL.Limiter-0.1.0-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-arm64.dmg>), 5 MB<br>SHA-256 `0cb4530042b91ca90ebe8d8a0c07e8890e7cba0fc75f3ee5e5ef328782a8753f`
+   - Intel: `ZL.Limiter-0.1.0-macOS-x86-64.dmg` from [github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-x86-64.dmg](<https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-x86-64.dmg>), 6 MB<br>SHA-256 `f861b93a71076fa2ed58c3a076d5efff27cc570eaea954d2be5a1c74b97d1c9a`
+   - Apple silicon: `ZL.Limiter-0.1.0-macOS-arm64.dmg` from [github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-arm64.dmg](<https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-arm64.dmg>), 5 MB<br>SHA-256 `0cb4530042b91ca90ebe8d8a0c07e8890e7cba0fc75f3ee5e5ef328782a8753f`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ZL Limiter.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ZL Limiter.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

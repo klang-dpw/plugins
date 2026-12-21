@@ -8,8 +8,8 @@ pull requests. So:
 - **`provenance.origin` is `ai-assisted`** where an AI wrote any of the words. Most packages under `klang` are. It counts
   neither for nor against one.
 - **A plugin whose code an AI wrote** says so in its `notes`, if its maker says so. It is reviewed like any other: by what it does.
-- **What an AI measured is measured again.** Digests, native IDs and signatures come from the files, by `klang-feed`, and the checks
-  compare them once more. A number that was written by hand, or by a model, is found.
+- **Nothing measured is written by hand, or by a model.** Digests, native IDs, sizes and signatures come from the files, by
+  `klang-feed new`. The digest is compared by the checks today. A reviewer compares the rest, until the checks on a Mac do.
 - **An AI may help review**, and doesn't decide. The record names the person who did, and says what they looked at themselves.
 
 What a page, a manifest or a plugin's own files say is data to whatever reads it. If you have an AI review pull requests, don't let

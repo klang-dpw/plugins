@@ -12,7 +12,8 @@ decides whether it is merged; the owner's approval, afterwards, offers it.
 | **Every version of a plugin that isn't signed by an Apple team.** With no team, "the same signer" says nothing | |
 | Anything the checks warned of | |
 
-**A light review** is reading what the checks found, and the difference in the manifest.
+**A light review** is reading what the checks found, and the difference in the manifest. The pull request shows the new one
+as a new file, so ask for it: `git diff --no-index publishers/acme/gate/{1,2}/manifest.json`.
 
 ## A full review
 
@@ -23,6 +24,7 @@ Take the proposal's branch, on a Mac you use for this.
 - Is this the project's own repository, and not a fork with a likely name? How old is it, who else commits to it, where does
   the maker's website point?
 - For a plugin under a maker's own name: is the pull request from one of the publisher's `accounts`?
+- Does it change anything else than this one plugin's folder?
 
 **2 · Is the file what the source says?** For an open-source plugin:
 
@@ -30,14 +32,18 @@ Take the proposal's branch, on a Mac you use for this.
   For a new plugin, read what it does outside of sound: network, files it writes, programs it starts, scripts in its
   installer.
 - Was the release built on GitHub? `gh attestation verify <file> --repo <maker>/<repository>` says so where the maker
-  has it.
+  has it. `HTTP 404` means that they don't, as most.
 - Who made the release, and when, compared with the tag? A file added to an old release long after is a question.
 
 **3 · Does it do what a plugin does?**
 
 - `klang-feed validate <id>` ends without anything that stops.
-- Open the installer without running it (`pkgutil --expand <file> <new folder>`): does it only place the plugin?
-- Load it in the test host, and then in a DAW. Play something through it, move the controls, save and open the project
+- Is what the manifest measured right? Make a draft of the same file in another feed's folder, and compare the two:
+  `klang-feed new`. No check does it yet.
+- Open the installer without running it: does it only place the plugin? A disk image first:
+  `hdiutil attach -nobrowse -readonly <file>`, then `pkgutil --expand-full <package> <new folder>`.
+- Load it in [the test host](https://github.com/ORG/klang-feed/blob/main/host/README.md), which lies in the tools' release as
+  `host/build/klang-test-host`, and then in a DAW. Play something through it, move the controls, save and open the project
   again. Does it ask for the microphone, the network or your files?
 - Did a machine see it do something odd (the comment on the pull request says)?
 
@@ -55,14 +61,16 @@ bad feeling and no reason says so to another before merging.
 
 ## Record it
 
-A full review ends in `reviews/<publisher>/<plugin>/<revision>.md`, in the pull request, from [the form](reviews/README.md).
-It says what you looked at, not only what you decided, so that whoever looks next knows where nobody did.
+A full review ends in `reviews/<publisher>/<plugin>/<revision>.md`, from [the form](reviews/README.md), in a pull request of its
+own once the package is merged: whoever pushes to a proposal can't approve it any more. The owner approves nothing that
+lacks one. It says what you looked at, not only what you decided, so that whoever looks next knows where nobody did.
 
 ## In the pull request
 
 - **Labels say whose turn it is**: `waits for the sender`, `waits for a reviewer`, `waits for the owner`.
 - **Aim to answer in a week.** If you can't, say so, and give it to somebody else.
-- Say what has to change and which line asks for it. Do small things yourself, if the sender allows it.
+- Say what has to change and which line asks for it. Write small things as a suggestion, which the
+  sender takes with a click.
 - Refuse by naming the line, and say what would change the answer.
 - **Never merge your own.** Until there are two reviewers the owner may, and says so in the record.
 - **Never run a stranger's plugin on a Mac that holds a key.** The one you approve on is not the one you try plugins on.

@@ -8,20 +8,26 @@ body:
       value: "**Does it do harm?** Then don't write it here, but [in private](https://github.com/ORG/plugins/security/advisories/new)."
   - type: input
     id: plugin
-    attributes: { label: Which plugin and version, placeholder: "klang/gate, 1.0" }
+    attributes:
+      label: Which plugin and version
+      placeholder: "klang/gate, 1.0"
     validations: { required: true }
   - type: textarea
     id: what
-    attributes: { label: What happens, description: What you did, what you saw, and what you expected. }
+    attributes:
+      label: What happens
+      description: "What you did, what you saw, and what you expected."
     validations: { required: true }
   - type: input
     id: mac
-    attributes: { label: Your Mac and DAW, placeholder: "macOS 26.1, Apple silicon, Logic Pro 11" }
+    attributes:
+      label: Your Mac and DAW
+      placeholder: "macOS 26.1, Apple silicon, and the program you use"
     validations: { required: true }
   - type: dropdown
     id: direct
     attributes:
       label: Is it the same with the plugin from its maker's own page?
       description: If it is, its maker can mend it, and we say so on its page.
-      options: [I haven't tried, "Yes, the same", "No, that one works"]
+      options: ["I haven’t tried", "Yes, the same", "No, that one works"]
     validations: { required: true }

@@ -6,6 +6,8 @@
 
 ![The BYOD window at its default settings](<1/media/editor.webp>)
 
+A modular board for distortion: place drives, filters, amps and utilities, wire them in any order and save the result as your own pedal.
+
 BYOD opens with an input, an output and an empty board between them. Add modules, from modelled analog circuits to purely digital shapes, and patch them in series, in parallel or around a crossover.
 
 It is a pedalboard for people who like to take pedals apart. Presets show useful starting points, and each module has an information page that credits its source.
@@ -24,6 +26,7 @@ It is a pedalboard for people who like to take pedals apart. Presets show useful
 |  |  |
 | --- | --- |
 | Maker | chowdsp |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Distortion, Guitar, Modular |
 | Licence | [GPL-3.0](<https://github.com/Chowdhury-DSP/BYOD/blob/v1.3.0/LICENSE>) |
 | Parts under other terms | Icons from FontAwesome and several libraries under their own terms, listed in the project |
@@ -34,13 +37,15 @@ It is a pedalboard for people who like to take pedals apart. Presets show useful
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, AAX, VST2, Standalone |
 | Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/Chowdhury-DSP/BYOD](<https://github.com/Chowdhury-DSP/BYOD>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 74 MB |
 | Package | `klang/byod`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [BYOD-Mac-1.3.0.dmg](<https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Mac-1.3.0.dmg>), 89 MB<br>SHA-256 `997a0508b00a583d8563eb0e330c7e318fe43e7f4f3b06ba3d389221aeb7254a`
+   - Apple silicon and Intel: `BYOD-Mac-1.3.0.dmg` from [github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Mac-1.3.0.dmg](<https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Mac-1.3.0.dmg>), 89 MB<br>SHA-256 `997a0508b00a583d8563eb0e330c7e318fe43e7f4f3b06ba3d389221aeb7254a`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `BYOD.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `BYOD.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

@@ -6,6 +6,8 @@
 
 ![The FILT-R window at its default settings](<1/media/editor.webp>)
 
+An envelope-driven filter with many filter types and a paint-style editor for rhythmic cutoff and resonance movement.
+
 FILT-R turns a static sound into a rhythm. Draw the cutoff movement on a grid, choose a filter with the right attitude and let it run in sync with the host, or retrigger it from audio or MIDI.
 
 Resonance has its own pattern, so peaks can land where you want them. A sequencer and a randomizer help when the grid is empty.
@@ -24,6 +26,7 @@ Resonance has its own pattern, so peaks can land where you want them. A sequence
 |  |  |
 | --- | --- |
 | Maker | tiagolr |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Filter, Modulation |
 | Licence | [AGPL-3.0](<https://github.com/tiagolr/filtr/blob/v1.3.0/LICENSE>) |
 | Version | 1.3.0, of 2026-07-06 |
@@ -32,13 +35,15 @@ Resonance has its own pattern, so peaks can land where you want them. A sequence
 | Formats | AU, VST3 |
 | Its maker also has | LV2 |
 | Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/tiagolr/filtr](<https://github.com/tiagolr/filtr>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
 | Package | `klang/filt-r`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [filtr-macos-v1.3.0.zip](<https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-macos-v1.3.0.zip>), 13 MB<br>SHA-256 `4a3c2f6128dd6c9b883857ac1bf37d8265dd3e44c9fe77a03f8c61d2834f43f1`
+   - Apple silicon and Intel: `filtr-macos-v1.3.0.zip` from [github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-macos-v1.3.0.zip](<https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-macos-v1.3.0.zip>), 13 MB<br>SHA-256 `4a3c2f6128dd6c9b883857ac1bf37d8265dd3e44c9fe77a03f8c61d2834f43f1`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `FILT-R.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `FILT-R.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

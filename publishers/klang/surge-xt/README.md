@@ -8,6 +8,8 @@
 
 ![The Surge XT Effects window at its default settings](<1/media/effects.webp>)
 
+A full-scale hybrid synthesizer with many oscillator types, filters, effects and modulators, plus a second plugin that offers its effects for any track.
+
 Surge XT is one of the most complete open instruments available. Two scenes, three oscillators each, a dozen synthesis methods, a wide choice of filters and an effects section that could be a product on its own. Modulation is assigned by dragging.
 
 It comes with a huge library of patches and wavetables and supports microtuning and expressive controllers. Surge XT Effects puts the effects into a separate plugin.
@@ -27,6 +29,7 @@ It comes with a huge library of patches and wavetables and supports microtuning 
 |  |  |
 | --- | --- |
 | Maker | Surge Synth Team |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Instrument, Effect: Synthesizer, Effects |
 | Plugins in it | Surge XT, Surge XT Effects |
 | Licence | [GPL-3.0](<https://github.com/surge-synthesizer/surge/blob/release_xt_1.3.4/LICENSE>) |
@@ -38,18 +41,22 @@ It comes with a huge library of patches and wavetables and supports microtuning 
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, Standalone |
 | Oldest macOS | 10.9 |
+| It also places | `~/Library/Application Support/Surge XT`: Patches, wavetables and skins |
+| Newer versions are looked for at | [github.com/surge-synthesizer/releases-xt](<https://github.com/surge-synthesizer/releases-xt>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 185 MB |
 | Package | `klang/surge-xt`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [surge-xt-macOS-1.3.4.dmg](<https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-macOS-1.3.4.dmg>), 417 MB<br>SHA-256 `b56e8d51a8dc2382ae668c9ff4e96bae38dbd452af4e584d5a5ef50ab2d09b07`
+   - Apple silicon and Intel: `surge-xt-macOS-1.3.4.dmg` from [github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-macOS-1.3.4.dmg](<https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-macOS-1.3.4.dmg>), 417 MB<br>SHA-256 `b56e8d51a8dc2382ae668c9ff4e96bae38dbd452af4e584d5a5ef50ab2d09b07`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Surge XT.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Surge XT.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
    - `Surge XT Effects.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Surge XT Effects.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+   - the folder `Surge_XT_Resources.pkg/Payload` to `~/Library/Application Support/Surge XT`
 3. Start your DAW again.
 
 ## What is placed

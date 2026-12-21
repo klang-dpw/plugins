@@ -6,6 +6,8 @@
 
 ![The Odin 2 window at its default settings](<1/media/editor.webp>)
 
+A 24-voice synthesizer with three flexible oscillators, modelled filters, effects and a large modulation matrix.
+
 Odin 2 invites exploration. Each of its three oscillators can be analog, wavetable, vector, FM, chip-style or drawn by hand, and two filters per voice can be routed in series or parallel before a global one.
 
 The modulation matrix reaches nearly everything, and an arpeggiator and step sequencer add movement. It looks and sounds like far more than a free instrument.
@@ -25,6 +27,7 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 |  |  |
 | --- | --- |
 | Maker | The Wave Warden |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer |
 | Licence | [GPL-3.0](<https://github.com/TheWaveWarden/odin2/blob/v2.4.2/LICENSE>) |
 | Parts under other terms | Bundled font: OFL-1.1 |
@@ -34,6 +37,8 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 | Formats | AU, VST3 |
 | Its maker also has | CLAP |
 | Oldest macOS | 10.11 |
+| Newer versions are looked for at | [github.com/TheWaveWarden/odin2](<https://github.com/TheWaveWarden/odin2>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 155 MB |
 | Package | `klang/odin-2`, revision 1 |
 
@@ -44,7 +49,7 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [Odin2.4.2MacInstaller.pkg](<https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2MacInstaller.pkg>), 133 MB<br>SHA-256 `b535ec02ca12cbbffc094c1dade69149d3ac711b3da77a5a874b77699370b6f5`
+   - Apple silicon and Intel: `Odin2.4.2MacInstaller.pkg` from [github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2MacInstaller.pkg](<https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2MacInstaller.pkg>), 133 MB<br>SHA-256 `b535ec02ca12cbbffc094c1dade69149d3ac711b3da77a5a874b77699370b6f5`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Odin2.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Odin2.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

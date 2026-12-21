@@ -8,7 +8,7 @@
 | **Responder** | Pause a plugin, and start publishing | The owner alone. A second one is wanted |
 | **Owner** | Approve; change these rules, the workflows, the settings and the keys; name reviewers and responders | Klang's maker, in [CODEOWNERS](.github/CODEOWNERS) |
 
-**What no one may do**: change a revision that is merged, offer anything without an approval in `feed/approvals/`, or ask for
+**What no one may do**: change a revision that is approved, offer anything without an approval in `feed/approvals/`, or ask for
 money for a place here. Klang's own plugins, if there are any, go the same way as everyone's.
 
 ## How decisions are made
@@ -28,15 +28,15 @@ A responder is somebody whom the owner knows and whom people can reach. They hol
 
 ## If you disagree
 
-Open the issue *I disagree with a decision*. It is answered within a week, by somebody other than who decided, where there is
+Open the issue *I disagree with a decision*. We aim to answer within a week, by somebody other than who decided, where there is
 one. Today that is the same person, who looks again, and tells you what they looked at.
 
 ## If the owner can't act
 
 One person holds every key today. That is this project's weakest point, and here is what happens without them:
 
-- Nothing new is approved. What is offered goes on being offered, and pauses go on working, for as long as the approval lasts:
-  six months at most.
+- Nothing new is approved. As long as the daily publishing runs, what is offered goes on being offered, and pauses go on
+  working, until the approval ends: six months at most. A responder can still pause a plugin.
 - After that no Mac installs from this feed, and says so. What is installed goes on working.
 - Everything here is public: anyone can take the packages into [a feed of their own](https://github.com/ORG/klang-feed/blob/main/docs/run-your-own-feed.md).
 

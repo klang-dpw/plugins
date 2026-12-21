@@ -6,6 +6,8 @@
 
 ![The JC303 window at its default settings](<1/media/editor.webp>)
 
+An acid bass synthesizer with the classic knobs, a sixteen-step sequencer, several filter models and a neural overdrive.
+
 JC303 has the controls that made acid: cutoff, resonance, envelope, decay and accent, on a silver panel with a smile. Program the built-in sequencer with slides and accents, or play it from your host.
 
 Modifications go beyond the original with extra oscillator models, alternative filters, a modulation section and modelled drive pedals.
@@ -24,6 +26,7 @@ Modifications go beyond the original with extra oscillator models, alternative f
 |  |  |
 | --- | --- |
 | Maker | midilab |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer, Bass |
 | Licence | [GPL-3.0](<https://github.com/midilab/jc303/blob/v0.14.1/LICENSE>) |
 | Copyright | Copyright (C) 2023 Romulo Silva |
@@ -34,13 +37,15 @@ Modifications go beyond the original with extra oscillator models, alternative f
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, LV2, Standalone |
 | Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/midilab/jc303](<https://github.com/midilab/jc303>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 56 MB |
 | Package | `klang/jc303`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [jc303-0.14.1-macos\_universal-plugins.zip](<https://github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-macos_universal-plugins.zip>), 69 MB<br>SHA-256 `04c9430614515ed608c3c4da017acf9186844396248764918ebedcaf9f107e6d`
+   - Apple silicon and Intel: `jc303-0.14.1-macos_universal-plugins.zip` from [github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-macos\_universal-plugins.zip](<https://github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-macos_universal-plugins.zip>), 69 MB<br>SHA-256 `04c9430614515ed608c3c4da017acf9186844396248764918ebedcaf9f107e6d`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `JC303.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `JC303.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

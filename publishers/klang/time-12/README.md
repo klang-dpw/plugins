@@ -6,6 +6,8 @@
 
 ![The TIME-12 window at its default settings](<1/media/editor.webp>)
 
+A delay whose time follows a pattern you draw, for tape stops, scratches, repeats and half-time effects.
+
 TIME-12 moves the playback position along a curve. A rising line repeats, a falling one speeds up, and steps stutter. It is an easy way to add fills to a loop without editing audio.
 
 Patterns follow the beat, MIDI or transients, and twelve of them can be switched from the keyboard.
@@ -23,6 +25,7 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 |  |  |
 | --- | --- |
 | Maker | tiagolr |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Delay, Modulation |
 | Licence | [GPL-3.0](<https://github.com/tiagolr/time12/blob/v1.2.3/LICENSE>) |
 | Version | 1.2.3, of 2026-01-11 |
@@ -31,13 +34,15 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 | Formats | AU, VST3 |
 | Its maker also has | LV2 |
 | Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/tiagolr/time12](<https://github.com/tiagolr/time12>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
 | Package | `klang/time-12`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [time12-macos-v1.2.3.zip](<https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-macos-v1.2.3.zip>), 12 MB<br>SHA-256 `9066d0f46fe0cbce102296180d157a176708654b9d6488f6d616e9e3d5cf45e4`
+   - Apple silicon and Intel: `time12-macos-v1.2.3.zip` from [github.com/tiagolr/time12/releases/download/v1.2.3/time12-macos-v1.2.3.zip](<https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-macos-v1.2.3.zip>), 12 MB<br>SHA-256 `9066d0f46fe0cbce102296180d157a176708654b9d6488f6d616e9e3d5cf45e4`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `TIME-12.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `TIME-12.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

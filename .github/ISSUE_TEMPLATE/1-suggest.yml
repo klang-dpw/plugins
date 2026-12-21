@@ -5,20 +5,26 @@ labels: [suggestion]
 body:
   - type: markdown
     attributes:
-      value: It has to be free, for macOS, and in a GitHub release. [What may come in](https://github.com/ORG/plugins/blob/main/ACCEPTANCE.md).
+      value: >-
+        It has to be free, for macOS, and in a GitHub release. [What may come in](https://github.com/ORG/plugins/blob/main/ACCEPTANCE.md).
   - type: input
     id: address
-    attributes: { label: Where it is, description: The address of the project on GitHub, placeholder: "https://github.com/acme/gate" }
+    attributes:
+      label: Where it is
+      description: "The address of the project on GitHub"
+      placeholder: "https://github.com/acme/gate"
     validations: { required: true }
   - type: textarea
     id: why
-    attributes: { label: Why you like it, description: What it does, and what you use it for. }
+    attributes:
+      label: Why you like it
+      description: "What it does, and what you use it for."
     validations: { required: true }
   - type: dropdown
     id: tried
     attributes:
       label: Have you used it on a Mac?
-      options: [Yes, "No, I only read about it"]
+      options: ["I have", "No, I only read about it"]
     validations: { required: true }
   - type: checkboxes
     id: maker

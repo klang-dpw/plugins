@@ -6,6 +6,8 @@
 
 ![The Proteus window at its default settings](<1/media/editor.webp>)
 
+A player for captured amps and pedals, including captures where the gain knob still works, with a companion workflow for making your own.
+
 Proteus goes a step beyond a snapshot. A model can be trained across the range of a drive knob, so turning the gain in the plugin behaves like turning it on the pedal.
 
 A free training workflow turns a recording of your own equipment into a model, and a community library offers plenty to start from.
@@ -23,6 +25,7 @@ A free training workflow turns a recording of your own equipment into a model, a
 |  |  |
 | --- | --- |
 | Maker | GuitarML |
+| Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Guitar, Amp |
 | Licence | [GPL-3.0](<https://github.com/GuitarML/Proteus/blob/v1.2/LICENSE.txt>) |
 | Version | 1.2, of 2023-01-05 |
@@ -31,13 +34,15 @@ A free training workflow turns a recording of your own equipment into a model, a
 | Formats | AU, VST3 |
 | Its maker also has | AAX |
 | Oldest macOS | 10.12 |
+| Newer versions are looked for at | [github.com/GuitarML/Proteus](<https://github.com/GuitarML/Proteus>) |
+| Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 39 MB |
 | Package | `klang/proteus`, revision 1 |
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: [Install-Proteus-v1.2-Mac.dmg](<https://github.com/GuitarML/Proteus/releases/download/v1.2/Install-Proteus-v1.2-Mac.dmg>), 34 MB<br>SHA-256 `7194c26d4b04f40811295ad4ebe1ef3d1bb033a9976f6789ebf3ec021430e7d0`
+   - Apple silicon and Intel: `Install-Proteus-v1.2-Mac.dmg` from [github.com/GuitarML/Proteus/releases/download/v1.2/Install-Proteus-v1.2-Mac.dmg](<https://github.com/GuitarML/Proteus/releases/download/v1.2/Install-Proteus-v1.2-Mac.dmg>), 34 MB<br>SHA-256 `7194c26d4b04f40811295ad4ebe1ef3d1bb033a9976f6789ebf3ec021430e7d0`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Proteus.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Proteus.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
