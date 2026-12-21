@@ -12,6 +12,7 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ${{ github.event.schedule == '23 2 1 * *' && 'macos-15' || 'ubuntu-latest' }}
     timeout-minutes: 120
+    outputs: { stops: "${{ steps.validate.outputs.stops }}" }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
@@ -19,16 +20,15 @@ jobs:
       - run: bash .github/scripts/last-reports.sh "$RUNNER_TEMP/reports"
         env: { GH_TOKEN: "${{ github.token }}" }
       # The token may only read what everybody can: with it GitHub answers more questions an hour.
-      - run: klang-feed validate --news --reports "$RUNNER_TEMP/reports" ${{ runner.os == 'macOS' && '--open' || '' }}
+      - id: validate
+        run: bash .github/scripts/validate.sh "$RUNNER_TEMP/reports" ${{ runner.os == 'macOS' && '--open' || '' }}
         env: { GITHUB_TOKEN: "${{ github.token }}" }
-      - if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: { name: reports, path: "${{ runner.temp }}/reports", if-no-files-found: error, retention-days: 30 }
 
-  # Without it nothing that broke is paused, and nothing that was mended is offered again.
   tell:
     needs: validate
-    if: always() && (needs.validate.result == 'failure' || needs.validate.result == 'cancelled')
+    if: always() && needs.validate.result != 'skipped' && (needs.validate.result != 'success' || needs.validate.outputs.stops != '')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions: { contents: read, issues: write }
@@ -36,6 +36,16 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { ref: main, persist-credentials: false }
       - run: |
-          echo "[This run]($RUN) ended red: it found what stops a plugin that is offered, or it couldn't finish. Each day's run says how it is now. Close this once one is green." > "$RUNNER_TEMP/said.md"
-          bash .github/scripts/tell.sh "Validating ends red" "$RUNNER_TEMP/said.md" once
-        env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
+          set -euo pipefail
+          if [ "$RESULT" = success ]; then
+            title="Validation stops a plugin"
+            echo "What stops $STOPS is in the reports of [the last run](../actions/workflows/validate.yml). A file that is gone or another one is paused already. Close this once none is stopped any more." > "$RUNNER_TEMP/said.md"
+          else
+            title="Validating fails"
+            echo "[The last run](../actions/workflows/validate.yml) couldn't finish. Until one does, what breaks isn't paused, and what was mended stays paused. Close this once one is green." > "$RUNNER_TEMP/said.md"
+          fi
+          bash .github/scripts/tell.sh "$title" "$RUNNER_TEMP/said.md" once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ needs.validate.result }}
+          STOPS: ${{ needs.validate.outputs.stops }}

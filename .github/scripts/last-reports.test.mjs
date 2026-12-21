@@ -23,7 +23,10 @@ if (what === 'run') {
 } else {
   const run = /runs\\/(\\d+)\\/artifacts/.exec(path);
   if (github.down) process.exit(1);
-  const says = run ? { artifacts: github.artifacts[run[1]] ?? [] } : { workflow_runs: github.runs };
+  // As many as it was asked for, after what it was asked by.
+  const asked = new URL(path, 'https://api.github.com').searchParams;
+  const runs = github.runs.filter(({ event }) => event === (asked.get('event') ?? event)).slice(0, Number(asked.get('per_page')));
+  const says = run ? { artifacts: github.artifacts[run[1]] ?? [] } : { workflow_runs: runs };
   process.stdout.write(execFileSync('jq', ['-r', rest[rest.indexOf('--jq') + 1]], { input: JSON.stringify(says) }));
 }
 `,
@@ -47,7 +50,7 @@ function last(github) {
 
 test('the newest of main’s own runs that wrote any', () => {
   assert.deepStrictEqual(last({}), { status: 0, got: null });
-  const runs = [run(9), run(8), run(7, { event: 'workflow_dispatch' }), run(6)];
+  const runs = [run(9), run(8), run(7, { event: 'workflow_dispatch', created_at: '2027-01-09T12:00:00Z' }), run(6, { created_at: '2027-01-09T03:23:00Z' })];
   const artifacts = { 8: reports(true), 7: reports(), 6: reports() };
   assert.deepStrictEqual(last({ runs, artifacts }), { status: 0, got: 7 });
 });
@@ -57,6 +60,9 @@ test('no stranger’s, whatever they call their branch and whatever started it',
   const runs = [run(9, { ...theirs, event: 'pull_request_review' }), run(8, theirs), run(7, { event: 'pull_request' }), run(6)];
   const artifacts = { 9: reports(), 8: reports(), 7: reports(), 6: reports() };
   assert.deepStrictEqual(last({ runs, artifacts }), { status: 0, got: 6 });
+  // Nor do a hundred of them hide ours.
+  const crowd = Array.from({ length: 100 }, (_, index) => run(100 + index, { ...theirs, event: 'pull_request_review' }));
+  assert.deepStrictEqual(last({ runs: [...crowd, run(6)], artifacts }), { status: 0, got: 6 });
 });
 
 test('one that can’t be had is told, and no older one is taken for it', () => {

@@ -157,8 +157,9 @@ test('what was published is read back, and what ends soon is told once and is no
   mkdirSync(bin);
   writeFileSync(join(bin, 'klang-feed'), '#!/bin/bash\necho "soon: Its targets ends on 2027-06-19T00:00:00Z."\n');
   chmodSync(join(bin, 'klang-feed'), 0o755);
-  const { status } = run('read-back.sh', { PATH: [bin, env.PATH].join(delimiter) }, [at]);
+  const { status } = run('read-back.sh', { TELLS: 'true', PATH: [bin, env.PATH].join(delimiter) }, [at]);
   assert.strictEqual(status, 0);
-  assert.match(readFileSync(join(work, 'asked'), 'utf8'), /issue create .*Something ends soon/);
+  assert.strictEqual(run('read-back.sh', { PATH: [bin, env.PATH].join(delimiter) }, [at]).status, 0);
+  assert.strictEqual(readFileSync(join(work, 'asked'), 'utf8').match(/issue create .*Something ends soon/g)?.length, 1);
   assert.match(readFileSync(join(work, 'soon.md'), 'utf8'), /Its targets ends on/);
 });

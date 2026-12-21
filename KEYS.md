@@ -63,8 +63,8 @@ merged, pull, approve, and send the approval. An approval names the commit it wa
 another commit once it is merged; `approve` and the gate refuse such a one. Between the two nothing is published, no pause
 either: what is out goes on for up to eight days. So make both in one sitting.
 
-**A pause that nobody merged yet** was signed by the online key that is replaced. `publish` names each, and waits until this
-repository says it too (`klang-feed pause`) or that it was a thief's (`klang-feed resume`).
+**A pause that the replaced online key signed** and that this repository doesn't know of goes on, and each publishing names it: it may be
+ours, not merged yet, or a thief's. `klang-feed resume` ends a thief's.
 
 | | |
 | --- | --- |

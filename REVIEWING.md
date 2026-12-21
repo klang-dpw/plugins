@@ -81,13 +81,20 @@ lacks one. It says what you looked at, not only what you decided, so that whoeve
 
 ## The owner's approval
 
-On a Mac that runs no plugin under review:
+On a Mac that runs no plugin under review. First what you decide about what is there, as a pull request, where there is any of it:
 
 ```sh
 git switch main && git pull
 gh run download <run> --pattern 'report-*' --dir tried      # of each plugin's last “On a Mac”
 klang-feed tried $(find tried -name '*.json')
 klang-feed fit acme/gate                                    # opens its files, and says whether it may install by itself
+```
+
+`fit` writes to `feed/decisions.json`, and so do you where you take a warning as it is: under `accepted`, with why, by whom and
+until when. Commit that with `-s`, and merge it. Then the approval, which is made from what is merged:
+
+```sh
+git switch main && git pull
 klang-feed approve
 git switch -c approval && git add feed publishers && git commit -s -m "Approve"
 ```

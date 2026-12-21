@@ -100,7 +100,7 @@ jobs:
         run: echo "::error::The variable FEED_ADDRESS doesn't say where Macs read the feed."; exit 1
       - if: vars[matrix.at]
         run: bash .github/scripts/read-back.sh "$AT"
-        env: { AT: "${{ vars[matrix.at] }}", GH_TOKEN: "${{ github.token }}" }
+        env: { AT: "${{ vars[matrix.at] }}", TELLS: "${{ matrix.at == 'FEED_ADDRESS' }}", GH_TOKEN: "${{ github.token }}" }
 
   # The pause that was published is written down where the next one who publishes finds it.
   record:
