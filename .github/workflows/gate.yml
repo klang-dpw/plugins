@@ -1,6 +1,8 @@
 # Whether a proposal may be merged. Always main's own file and main's own tool: a proposal can change neither. It reads what
 # is proposed out of git as data, checks nothing of it out and runs nothing of it.
 name: Gate
+# The job that posts knows by this name which commit a run is about.
+run-name: "Gate: ${{ github.event.workflow_run.head_sha }}"
 on:
   workflow_run: { workflows: [Checks], types: [completed] }
 permissions: {}
@@ -27,7 +29,7 @@ jobs:
         run: |
           set -euo pipefail
           gh api --method GET "repos/$GITHUB_REPOSITORY/pulls" -f state=open -f base=main -f head="$FROM" \
-            | jq -r --arg head "$HEAD" 'map(select(.head.sha == $head)) | first // empty | "number=\(.number)\nauthor=\(.user.login)"' \
+            | jq -r --arg head "$HEAD" 'map(select(.head.sha == $head)) | first // empty | "number=\(.number)\nauthor=\(.user.login)\nauthor_id=\(.user.id)"' \
             >> "$GITHUB_OUTPUT"
       - if: steps.find.outputs.number
         env:
@@ -38,14 +40,15 @@ jobs:
       - if: steps.find.outputs.number
         env:
           AUTHOR: ${{ steps.find.outputs.author }}
+          AUTHOR_ID: ${{ steps.find.outputs.author_id }}
           HEAD: ${{ github.event.workflow_run.head_sha }}
         run: |
           set -euo pipefail
-          klang-feed gate --base "$(git rev-parse HEAD)" --head "$HEAD" --author "$AUTHOR" --to "$RUNNER_TEMP/verdict.json" || [ -s "$RUNNER_TEMP/verdict.json" ]
+          klang-feed gate --base "$(git rev-parse HEAD)" --head "$HEAD" --author "$AUTHOR" --author-id "$AUTHOR_ID" --to "$RUNNER_TEMP/verdict.json" || [ -s "$RUNNER_TEMP/verdict.json" ]
       - if: steps.find.outputs.number
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: verdict-${{ steps.find.outputs.number }}-gate
+          name: verdict-${{ steps.find.outputs.number }}
           path: ${{ runner.temp }}/verdict.json
           if-no-files-found: error
           retention-days: 30

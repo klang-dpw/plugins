@@ -6,6 +6,7 @@ inputs:
   number: { required: true, description: The pull request }
   head: { required: true, description: Its commit }
   author: { required: true, description: Who sent it }
+  author-id: { required: true, description: Their number }
   how: { required: true, description: --open or --try }
   as: { required: true, description: What its verdict is called }
 runs:
@@ -17,11 +18,11 @@ runs:
       run: git fetch --quiet --no-tags "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "refs/pull/$NUMBER/head"
     - id: look
       shell: bash
-      env: { AUTHOR: "${{ inputs.author }}", HEAD: "${{ inputs.head }}", HOW: "${{ inputs.how }}" }
+      env: { AUTHOR: "${{ inputs.author }}", AUTHOR_ID: "${{ inputs.author-id }}", HEAD: "${{ inputs.head }}", HOW: "${{ inputs.how }}" }
       run: |
         set -euo pipefail
         passes=true
-        klang-feed gate --base "$(git rev-parse HEAD)" --head "$HEAD" --author "$AUTHOR" "$HOW" --to "$RUNNER_TEMP/verdict.json" || passes=false
+        klang-feed gate --base "$(git rev-parse HEAD)" --head "$HEAD" --author "$AUTHOR" --author-id "$AUTHOR_ID" "$HOW" --to "$RUNNER_TEMP/verdict.json" || passes=false
         [ -s "$RUNNER_TEMP/verdict.json" ]
         echo "passes=$passes" >> "$GITHUB_OUTPUT"
     - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

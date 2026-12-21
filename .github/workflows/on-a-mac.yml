@@ -2,11 +2,12 @@
 # what it is; the bot starts it for its own. It has no secret, and its word can only speak against a proposal.
 name: On a Mac
 # The job that posts knows by this name which proposal a run is about: a plug-in that runs here can’t change it.
-run-name: "On a Mac: #${{ inputs.number }}"
+run-name: "On a Mac: #${{ inputs.number }} at ${{ inputs.commit }}"
 on:
   workflow_dispatch:
     inputs:
       number: { description: "The pull request's number", required: true, type: number }
+      commit: { description: "Its newest commit, whole: what you looked at", required: true, type: string }
 permissions: {}
 
 jobs:
@@ -16,17 +17,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions: { pull-requests: read }
-    outputs: { head: "${{ steps.find.outputs.head }}", author: "${{ steps.find.outputs.author }}" }
+    outputs: { author: "${{ steps.find.outputs.author }}", author_id: "${{ steps.find.outputs.author_id }}" }
     steps:
       - id: find
-        env: { GH_TOKEN: "${{ github.token }}", NUMBER: "${{ inputs.number }}" }
+        env: { GH_TOKEN: "${{ github.token }}", NUMBER: "${{ inputs.number }}", COMMIT: "${{ inputs.commit }}" }
+        # What was pushed since somebody looked is not run.
         run: |
           set -euo pipefail
           gh api "repos/$GITHUB_REPOSITORY/pulls/$NUMBER" \
-            | jq -r 'select(.state == "open" and .base.ref == "main") | "head=\(.head.sha)\nauthor=\(.user.login)"' >> "$GITHUB_OUTPUT"
+            | jq -er --arg at "$COMMIT" 'select(.state == "open" and .base.ref == "main" and .head.sha == $at) | "author=\(.user.login)\nauthor_id=\(.user.id)"' >> "$GITHUB_OUTPUT"
   contents:
     needs: find
-    if: needs.find.outputs.head
     runs-on: macos-15
     timeout-minutes: 45
     permissions: { contents: read }
@@ -36,8 +37,9 @@ jobs:
       - uses: ./.github/actions/look
         with:
           number: ${{ inputs.number }}
-          head: ${{ needs.find.outputs.head }}
+          head: ${{ inputs.commit }}
           author: ${{ needs.find.outputs.author }}
+          author-id: ${{ needs.find.outputs.author_id }}
           how: --open
           as: contents
   # Only what is as it says is ever run.
@@ -53,7 +55,8 @@ jobs:
       - uses: ./.github/actions/look
         with:
           number: ${{ inputs.number }}
-          head: ${{ needs.find.outputs.head }}
+          head: ${{ inputs.commit }}
           author: ${{ needs.find.outputs.author }}
+          author-id: ${{ needs.find.outputs.author_id }}
           how: --try
           as: ${{ runner.arch }}

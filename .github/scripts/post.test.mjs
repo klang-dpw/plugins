@@ -1,27 +1,28 @@
 // The job that writes, against a GitHub that answers as its documents say, and the tool itself.
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, before, beforeEach, test } from 'node:test';
-import { github, isOurs, post } from './post.mjs';
+import { github } from './github.mjs';
+import { post } from './post.mjs';
 
 const work = mkdtempSync(join(tmpdir(), 'post-'));
-const [HEAD, BASE] = ['a'.repeat(40), 'b'.repeat(40)];
+const [HEAD, BASE, OLD] = ['a', 'b', 'c'].map((each) => each.repeat(40));
 const verdict = (more = {}) => ({
   ...{ format: 'klang-verdict/1', tool: { name: 'klang-feed', version: '0' }, at: '2027-01-01T00:00:00Z' },
-  ...{ base: BASE, head: HEAD, author: 'acme-dev', id: 'acme/gate', revision: 1, needs: 'reviewer' },
-  ...{ review: { full: true, why: ['a new plugin'] }, levels: [1, 2, 3, 6] },
-  ...{ stops: [], warns: [], unasked: [], notes: [], changes: [], ...more },
+  ...{ base: BASE, head: HEAD, proposes: '1'.repeat(64), author: 'acme-dev', id: 'acme/gate', revision: 1 },
+  ...{ needs: 'reviewer', review: { full: true, why: ['a new plugin'] }, levels: [1, 2, 3, 6] },
+  ...{ runsOn: ['arm64', 'x86_64'], tried: [], stops: [], warns: [], unasked: [], notes: [], changes: [], ...more },
 });
-const GATE = { path: '.github/workflows/gate.yml', event: 'workflow_run' };
-const MAC = {
-  ...{ path: '.github/workflows/on-a-mac.yml@refs/heads/main', event: 'workflow_dispatch' },
-  display_title: 'On a Mac: #7',
-};
 const ours = { head_branch: 'main', head_repository: { id: 1 }, repository: { id: 1 } };
+const GATE = { ...ours, path: '.github/workflows/gate.yml', event: 'workflow_run', display_title: `Gate: ${HEAD}` };
+const MAC = {
+  ...{ ...ours, path: '.github/workflows/on-a-mac.yml@refs/heads/main', event: 'workflow_dispatch' },
+  display_title: `On a Mac: #7 at ${HEAD}`,
+};
 
 let server;
 let api = '';
@@ -32,6 +33,10 @@ before(async () => {
     const url = new URL(request.url, 'http://x');
     const path = url.pathname.replace('/repos/acme/plugins', '');
     const json = (value) => response.end(JSON.stringify(value));
+    const page = (all) => {
+      const from = 100 * (Number(url.searchParams.get('page') ?? 1) - 1);
+      return all.slice(from, from + 100);
+    };
     let body = '';
     request.on('data', (part) => { body += part; });
     request.on('end', () => {
@@ -42,14 +47,19 @@ before(async () => {
       }
       assert.strictEqual(request.headers.authorization, 'Bearer read');
       const [, artifact] = /^\/actions\/artifacts\/(\d+)\/zip$/.exec(path) ?? [];
-      const [, run] = /^\/actions\/runs\/(\d+)$/.exec(path) ?? [];
-      if (path === '/actions/runs/1/artifacts') return json({ artifacts: state.artifacts });
-      if (path === '/actions/artifacts')
-        return json({ artifacts: state.artifacts.filter(({ name }) => name === url.searchParams.get('name')) });
-      if (artifact) return response.end(state.artifacts.find(({ id }) => id === Number(artifact)).zip);
-      if (run) return json({ ...ours, ...state.runs[run] });
-      if (path === '/pulls/7') return json({ state: 'open', head: { sha: HEAD } });
-      if (path === '/issues/7/comments') return json(state.comments);
+      const [, run, its] = /^\/actions\/runs\/(\d+)(\/artifacts)?$/.exec(path) ?? [];
+      const [, file] = /^\/actions\/workflows\/([\w-]+\.yml)\/runs$/.exec(path) ?? [];
+      if (artifact) return response.end(state.runs.flatMap((one) => one.artifacts)[Number(artifact)].zip);
+      if (its) {
+        const all = state.runs.flatMap((one) => one.artifacts.map((each) => ({ each, of: one.id })));
+        return json({ artifacts: all.flatMap(({ each, of }, id) => (of === Number(run) ? [{ id, name: each.name }] : [])) });
+      }
+      if (run) return json(state.runs.find(({ id }) => id === Number(run)));
+      if (file)
+        return json({ workflow_runs: page(state.runs.filter((one) => one.path.split('@')[0].endsWith(`/${file}`)).toReversed()) });
+      if (path === '/pulls') return json(page(state.pulls));
+      if (path === '/issues/7/comments') return json(page(state.comments));
+      if (path === '/issues/8/comments') return json([]);
       response.writeHead(404).end();
     });
   });
@@ -62,98 +72,118 @@ after(() => {
 });
 beforeEach(() => {
   written.length = 0;
-  state = { artifacts: [], runs: { 1: GATE }, comments: [] };
+  state = { runs: [], comments: [], pulls: [{ number: 7, head: { sha: HEAD } }] };
 });
 let count = 0;
 const zip = (what) => {
   count += 1;
   const at = join(work, `${count}`);
-  execFileSync('mkdir', [at]);
+  mkdirSync(at);
   writeFileSync(join(at, 'verdict.json'), typeof what === 'string' ? what : JSON.stringify(what));
   execFileSync('zip', ['-qj', join(at, 'v.zip'), join(at, 'verdict.json')]);
   return readFileSync(join(at, 'v.zip'));
 };
-const add = (kind, run, what, number = 7) =>
-  state.artifacts.push({
-    ...{ id: state.artifacts.length + 1, name: `verdict-${number}-${kind}`, expired: false },
-    ...{ created_at: `2027-01-01T00:00:${String(state.artifacts.length).padStart(2, '0')}Z` },
-    ...{ workflow_run: { id: run }, zip: zip(what) },
-  });
-const go = () => {
-  const of = (token) => github({ api, repository: 'acme/plugins', token });
-  return post({ read: of('read'), write: of('write'), app: 'klang-gate', run: 1, tool: process.env.KLANG_FEED });
+/** A later run than all before it, with what it left. */
+const ran = (run, artifacts) => {
+  const id = state.runs.length + 1;
+  const created_at = `2027-01-01T00:${String(id).padStart(4, '0')}Z`;
+  const its = Object.entries(artifacts).map(([name, what]) => ({ name, zip: zip(what) }));
+  state.runs.push({ ...run, id, created_at, artifacts: its });
+  return id;
 };
-const said = () => ({
-  conclusion: written.find(([, path]) => path === '/check-runs')?.[2].conclusion,
-  text: written.at(-1)?.[2].body ?? '',
-});
+const go = async (run = state.runs.length) => {
+  written.length = 0;
+  const of = (token) => github({ api, repository: 'acme/plugins', token });
+  return post({ read: of('read'), write: of('write'), app: 'klang-gate', run, tool: process.env.KLANG_FEED });
+};
+const comment = () => written.at(-1)?.[2].body ?? '';
 
 test('the gate’s word is a check on the proposed commit, and one comment', async () => {
-  add('gate', 1, verdict());
-  assert.strictEqual(await go(), 'it passes');
+  ran(GATE, { 'verdict-7': verdict() });
+  assert.strictEqual(await go(), '#7 passes');
   assert.deepStrictEqual(written.map(([method, path]) => `${method} ${path}`), ['POST /check-runs', 'POST /issues/7/comments']);
-  assert.strictEqual(written[0][2].head_sha, HEAD);
-  assert.match(said().text, /nothing stops it/);
-  // Mended and looked at again: the same comment.
-  written.length = 0;
-  state.comments = [
-    { id: 4, user: { login: 'mallory' }, body: said().text },
-    { id: 5, user: { login: 'klang-gate[bot]' }, body: '<!-- klang: the gate -->\nold' },
-  ];
+  assert.deepStrictEqual([written[0][2].head_sha, written[0][2].conclusion], [HEAD, 'success']);
+  assert.match(comment(), /nothing stops it[\s\S]*Nobody has tried it on Apple silicon or Intel/);
+  // Looked at again: the same comment.
+  const all = Array.from({ length: 100 }, () => ({ id: 4, user: { login: 'mallory' }, body: comment() }));
+  state.comments = [...all, { id: 5, user: { login: 'klang-gate[bot]' }, body: '<!-- klang: the gate -->\nold' }];
   await go();
   assert.strictEqual(written[1][1], '/issues/comments/5');
 });
 
 test('a Mac speaks against a proposal, and never for it', async () => {
-  state.runs[2] = MAC;
-  add('gate', 1, verdict());
-  add('contents', 2, verdict({ stops: ['bundle.signature stops: another team'], levels: [1, 4] }));
-  assert.strictEqual(await go(), 'it is stopped');
-  assert.deepStrictEqual(said().conclusion, 'failure');
-  assert.match(said().text, /another team/);
-  written.length = 0;
-  state.artifacts = [];
-  add('gate', 1, verdict({ stops: ['form.schema stops'] }));
-  add('X64', 2, verdict({ levels: [1, 4, 5] }));
-  assert.strictEqual(await go(), 'it is stopped');
+  ran(GATE, { 'verdict-7': verdict() });
+  ran(MAC, {
+    'verdict-7-contents': verdict({ levels: [1, 4] }),
+    'verdict-7-ARM64': verdict({ levels: [1, 4, 5], tried: ['arm64'] }),
+    'verdict-7-X64': verdict({ levels: [1, 4, 5], tried: ['x86_64'], stops: ['works.loads stops: it crashed'] }),
+  });
+  assert.strictEqual(await go(), '#7 is stopped');
+  assert.match(comment(), /it crashed/);
+  // Whichever run ends last.
+  assert.strictEqual(await go(1), '#7 is stopped');
+  // The same proposal, brought up to main: what was said of it stands.
+  const NEW = 'd'.repeat(40);
+  state.pulls = [{ number: 7, head: { sha: NEW } }];
+  ran({ ...GATE, display_title: `Gate: ${NEW}` }, { 'verdict-7': verdict({ head: NEW }) });
+  assert.strictEqual(await go(), '#7 is stopped');
+  // Mended: what was said was of something else.
+  ran({ ...GATE, display_title: `Gate: ${NEW}` }, { 'verdict-7': verdict({ head: NEW, proposes: '2'.repeat(64) }) });
+  assert.strictEqual(await go(), '#7 passes');
+
+  state.runs = [];
+  state.pulls = [{ number: 7, head: { sha: HEAD } }];
+  ran(GATE, { 'verdict-7': verdict({ stops: ['form.schema stops'] }) });
+  ran(MAC, { 'verdict-7-ARM64': verdict({ tried: ['arm64'] }) });
+  assert.strictEqual(await go(), '#7 is stopped');
 });
 
-test('what a stranger’s run calls a verdict is none', async () => {
-  add('gate', 1, verdict({ stops: ['form.schema stops'] }));
-  // Newer, and well named: by the proposal's own workflow, by a fork with a branch called main, about another proposal.
-  for (const [index, run] of [
-    { path: '.github/workflows/checks.yml', event: 'pull_request' },
+test('a check is one proposal’s, however many propose the same commit', async () => {
+  state.pulls = [{ number: 7, head: { sha: HEAD } }, { number: 8, head: { sha: HEAD } }];
+  ran(GATE, { 'verdict-7': verdict() });
+  ran(MAC, { 'verdict-7-X64': verdict({ stops: ['works.loads stops'] }) });
+  // Mallory's, or the same person's who would have the first one forgotten.
+  ran(GATE, { 'verdict-8': verdict({ stops: ['mallory is none of them'] }) });
+  assert.strictEqual(await go(), '#7 is stopped; #8 is #7 again');
+  assert.strictEqual(written.filter(([, path]) => path === '/check-runs').length, 1);
+  assert.match(comment(), /proposed in #7 already/);
+});
+
+test('what a stranger’s run calls a verdict is none, however many there are', async () => {
+  ran(GATE, { 'verdict-7': verdict({ stops: ['form.schema stops'] }) });
+  for (const run of [
+    { ...GATE, path: '.github/workflows/checks.yml', event: 'pull_request' },
     { ...GATE, head_repository: { id: 2 } },
     { ...GATE, head_branch: 'gate' },
     { ...GATE, event: 'push' },
-  ].entries()) {
-    state.runs[index + 10] = run;
-    add('gate', index + 10, verdict());
+  ]) {
+    ran(run, { 'verdict-7': verdict() });
+    assert.strictEqual(await go(), 'it is no run of ours');
   }
-  assert.strictEqual(await go(), 'it is stopped');
-  written.length = 0;
-  state.artifacts = [];
-  state.runs[2] = MAC;
-  state.runs[3] = { ...MAC, display_title: 'On a Mac: #8' };
-  add('gate', 1, verdict());
-  add('contents', 2, verdict({ stops: ['bundle.unsafe stops'] }));
-  add('contents', 3, verdict());
-  assert.strictEqual(await go(), 'it is stopped');
-  assert.ok(!isOurs({ ...ours, ...MAC, display_title: undefined }, 'ARM64', 7));
+  for (let each = 0; each < 150; each += 1) state.runs.push({ ...GATE, head_repository: { id: 2 }, id: 1000 + each, created_at: '2028', artifacts: [] });
+  assert.strictEqual(await go(1), '#7 is stopped');
+  // One that is about another proposal, whatever it calls what it left.
+  state.runs = [];
+  ran(GATE, { 'verdict-7': verdict() });
+  ran(MAC, { 'verdict-7-contents': verdict({ stops: ['bundle.unsafe stops'] }) });
+  ran({ ...MAC, display_title: `On a Mac: #8 at ${HEAD}` }, { 'verdict-7-contents': verdict() });
+  assert.strictEqual(await go(1), '#7 is stopped');
 });
 
 test('a verdict on another commit, or none that can be read, passes nothing', async () => {
-  add('gate', 1, verdict({ head: 'c'.repeat(40) }));
-  assert.match(await go(), /has not looked at it as it is now/);
-  assert.deepStrictEqual(written, []);
-  state.artifacts = [];
-  state.runs[2] = MAC;
-  add('gate', 1, verdict());
-  add('X64', 2, { ...verdict(), format: 'other/1' });
-  assert.strictEqual(await go(), 'it is stopped');
-  assert.match(said().text, /can’t be read/);
-  written.length = 0;
-  state.artifacts = [];
-  add('gate', 1, '{ no');
+  ran(GATE, { 'verdict-7': verdict({ head: OLD }) });
+  assert.match(await go(), /has not looked at #7 as it is now/);
+  ran(GATE, { 'verdict-7': '{ no' });
   assert.match(await go(), /has not looked/);
+  assert.deepStrictEqual(written, []);
+  state.pulls = [];
+  assert.match(await go(), /nothing that is proposed now/);
+  state.pulls = [{ number: 7, head: { sha: HEAD } }];
+  for (const wrong of [{ format: 'other/1' }, { id: 'acme/other' }, { proposes: '9'.repeat(64) }]) {
+    state.runs = [];
+    ran(GATE, { 'verdict-7': verdict() });
+    ran(MAC, { 'verdict-7-X64': verdict(wrong) });
+    assert.strictEqual(await go(), '#7 is stopped');
+    assert.match(comment(), /can’t be read, or is about something else/);
+  }
 });
