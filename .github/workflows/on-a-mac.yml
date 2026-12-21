@@ -44,8 +44,12 @@ jobs:
           as: contents
   # Only what is as it says is ever run.
   try:
+    # Whoever posts looks for each by this name, as for its verdict.
+    name: ${{ matrix.as }}
     needs: [find, contents]
-    strategy: { fail-fast: false, matrix: { os: [macos-15, macos-15-intel] } }
+    strategy:
+      fail-fast: false
+      matrix: { include: [{ os: macos-15, as: ARM64 }, { os: macos-15-intel, as: X64 }] }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     permissions: { contents: read }
@@ -59,4 +63,4 @@ jobs:
           author: ${{ needs.find.outputs.author }}
           author-id: ${{ needs.find.outputs.author_id }}
           how: --try
-          as: ${{ runner.arch }}
+          as: ${{ matrix.as }}

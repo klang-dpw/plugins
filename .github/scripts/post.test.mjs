@@ -47,9 +47,10 @@ before(async () => {
       }
       assert.strictEqual(request.headers.authorization, 'Bearer read');
       const [, artifact] = /^\/actions\/artifacts\/(\d+)\/zip$/.exec(path) ?? [];
-      const [, run, its] = /^\/actions\/runs\/(\d+)(\/artifacts)?$/.exec(path) ?? [];
+      const [, run, its] = /^\/actions\/runs\/(\d+)(\/artifacts|\/jobs)?$/.exec(path) ?? [];
       const [, file] = /^\/actions\/workflows\/([\w-]+\.yml)\/runs$/.exec(path) ?? [];
       if (artifact) return response.end(state.runs.flatMap((one) => one.artifacts)[Number(artifact)].zip);
+      if (its === '/jobs') return json({ jobs: state.runs.find(({ id }) => id === Number(run)).jobs ?? [] });
       if (its) {
         const all = state.runs.flatMap((one) => one.artifacts.map((each) => ({ each, of: one.id })));
         return json({ artifacts: all.flatMap(({ each, of }, id) => (of === Number(run) ? [{ id, name: each.name }] : [])) });
@@ -91,10 +92,10 @@ const ran = (run, artifacts) => {
   state.runs.push({ ...run, id, created_at, artifacts: its });
   return id;
 };
-const go = async (run = state.runs.length) => {
+const go = async (run = state.runs.length, closed) => {
   written.length = 0;
   const of = (token) => github({ api, repository: 'acme/plugins', token });
-  return post({ read: of('read'), write: of('write'), app: 'klang-gate', run, tool: process.env.KLANG_FEED });
+  return post({ read: of('read'), write: of('write'), app: 'klang-gate', run, closed, tool: process.env.KLANG_FEED });
 };
 const comment = () => written.at(-1)?.[2].body ?? '';
 
@@ -146,7 +147,59 @@ test('a check is one proposal’s, however many propose the same commit', async 
   ran(GATE, { 'verdict-8': verdict({ stops: ['mallory is none of them'] }) });
   assert.strictEqual(await go(), '#7 is stopped; #8 is #7 again');
   assert.strictEqual(written.filter(([, path]) => path === '/check-runs').length, 1);
-  assert.match(comment(), /proposed in #7 already/);
+  assert.match(comment(), /proposed in #7 too/);
+});
+
+test('nobody stops what is another’s by proposing it, nor keeps what another’s left', async () => {
+  // Mallory has had one open for long, and pushes what Alice proposes.
+  state.pulls = [{ number: 7, head: { sha: HEAD } }, { number: 8, head: { sha: HEAD } }];
+  ran(GATE, { 'verdict-8': verdict() });
+  ran(GATE, { 'verdict-7': verdict({ author: 'mallory', stops: ['mallory is none of them'] }) });
+  assert.strictEqual(await go(), '#8 passes; #7 is #8 again');
+  assert.strictEqual(written[0][2].conclusion, 'success');
+  // Alice closes hers: what is left is Mallory's.
+  state.pulls = [{ number: 7, head: { sha: HEAD } }];
+  assert.strictEqual(await go(0, HEAD), '#7 is stopped');
+  assert.strictEqual(written[0][2].conclusion, 'failure');
+  state.pulls = [];
+  assert.match(await go(0, HEAD), /nothing that is proposed now/);
+});
+
+test('a Mac’s no lasts: over a try of something else, and over the days its words are kept', async () => {
+  const B = 'd'.repeat(40);
+  const at = (sha) => { state.pulls = [{ number: 7, head: { sha } }]; };
+  const other = { head: B, proposes: '2'.repeat(64) };
+  ran(GATE, { 'verdict-7': verdict() });
+  const no = ran(MAC, { 'verdict-7-X64': verdict({ stops: ['works.loads stops: it crashed'] }) });
+  at(B);
+  ran({ ...GATE, display_title: `Gate: ${B}` }, { 'verdict-7': verdict(other) });
+  ran({ ...MAC, display_title: `On a Mac: #7 at ${B}` }, { 'verdict-7-X64': verdict({ ...other, tried: ['x86_64'] }) });
+  assert.strictEqual(await go(), '#7 passes');
+  // The one that failed again.
+  at(HEAD);
+  assert.strictEqual(await go(1), '#7 is stopped');
+  assert.match(comment(), /it crashed/);
+  // Proposed anew, under another number.
+  state.pulls = [{ number: 8, head: { sha: HEAD } }];
+  ran(GATE, { 'verdict-8': verdict() });
+  assert.strictEqual(await go(), '#8 is stopped');
+
+  // Its words are gone after some weeks, and that it ended badly isn't. Nor did one that never began.
+  const job = (name, conclusion) => ({ name, status: 'completed', conclusion });
+  Object.assign(state.runs[no - 1], { artifacts: [], jobs: [job('contents', 'success'), job('X64', 'failure')] });
+  assert.strictEqual(await go(), '#8 is stopped');
+  assert.match(comment(), /can’t be read/);
+  state.runs[no - 1].jobs = [job('find', 'failure'), job('contents', 'skipped')];
+  assert.strictEqual(await go(), '#8 passes');
+  // One that is trying now has said nothing yet.
+  state.runs[no - 1].jobs = [{ name: 'X64', status: 'in_progress', conclusion: null }];
+  assert.strictEqual(await go(), '#8 passes');
+  // And the gate's: nothing stays right that nobody can read.
+  state.runs = [];
+  ran(MAC, { 'verdict-7-X64': verdict({ stops: ['works.loads stops'] }) });
+  at(HEAD);
+  assert.strictEqual(await go(), '#7 is stopped');
+  assert.match(comment(), /Close this pull request and open it again/);
 });
 
 test('what a stranger’s run calls a verdict is none, however many there are', async () => {
@@ -172,10 +225,10 @@ test('what a stranger’s run calls a verdict is none, however many there are', 
 
 test('a verdict on another commit, or none that can be read, passes nothing', async () => {
   ran(GATE, { 'verdict-7': verdict({ head: OLD }) });
-  assert.match(await go(), /has not looked at #7 as it is now/);
+  assert.strictEqual(await go(), '#7 is stopped');
   ran(GATE, { 'verdict-7': '{ no' });
-  assert.match(await go(), /has not looked/);
-  assert.deepStrictEqual(written, []);
+  assert.strictEqual(await go(), '#7 is stopped');
+  assert.match(comment(), /it never answered/);
   state.pulls = [];
   assert.match(await go(), /nothing that is proposed now/);
   state.pulls = [{ number: 7, head: { sha: HEAD } }];

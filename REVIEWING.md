@@ -87,7 +87,7 @@ On a Mac that runs no plugin under review:
 git switch main && git pull
 gh run download <run> --pattern 'report-*' --dir tried      # of each plugin's last “On a Mac”
 klang-feed tried tried/*/report.json
-klang-feed fit acme/gate                                    # may it install by itself? Only where all of it was the same
+klang-feed fit acme/gate                                    # opens its files, and says whether it may install by itself
 klang-feed approve
 ```
 

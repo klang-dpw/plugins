@@ -67,28 +67,25 @@ function told(verdicts, tool) {
   }
 }
 
-export async function post({ read, write, app, run: id, tool = 'klang-feed' }) {
-  const run = await read.get(`/actions/runs/${id}`);
-  const isGate = isOurs(run, FROM.gate);
-  if (!isGate && !isOurs(run, FROM.mac)) return 'it is no run of ours';
+/** After a run of ours, or once a proposal of this commit was closed: then another may have what it left. */
+export async function post({ read, write, app, run: id, closed, tool = 'klang-feed' }) {
   const pulls = await read.all('/pulls?state=open&base=main&sort=created&direction=asc');
-  const its = pulls.filter(({ number, head }) =>
-    isGate ? head.sha === gatedAt(run) : triedAt(run, number),
-  );
-  const said = [];
-  for (const { number, head } of its)
-    said.push(await say({ read, write, app, tool, pulls, number, head }));
-  return said.join('; ') || 'it is about nothing that is proposed now';
+  const run = closed ? null : await read.get(`/actions/runs/${id}`);
+  const isGate = run && isOurs(run, FROM.gate);
+  if (run && !isGate && !isOurs(run, FROM.mac)) return 'it is no run of ours';
+  const head =
+    closed ??
+    (isGate ? gatedAt(run) : pulls.find(({ number }) => triedAt(run, number))?.head.sha);
+  const its = pulls.filter((one) => one.head.sha === head).map(({ number }) => number);
+  if (!its.length) return 'it is about nothing that is proposed now';
+  return say({ read, write, app, tool, its, head });
 }
 
-async function say({ read, write, app, tool, pulls, number, head }) {
-  // A check is a commit's, whoever proposes it: the first who did has it, and no other proposal's fate is theirs.
-  const first = Math.min(...pulls.filter((one) => one.head.sha === head.sha).map((one) => one.number));
-  if (first !== number) {
-    const text = `This very commit is proposed in #${first} already, and is looked at there. If it is yours, and that one isn’t meant, close that one; or push a commit of your own here.\n`;
-    await keep({ read, write, app, number, text });
-    return `#${number} is #${first} again`;
-  }
+/**
+ * A check is a commit's, whoever proposes it, and anybody can propose anybody's. So it is judged as the first of them that
+ * nothing stops: whose it isn't can't stop whose it is, and gets nothing in that they couldn't bring themselves.
+ */
+async function say({ read, write, app, tool, its, head }) {
   const runsOf = async (of) =>
     (
       await read.all(`/actions/workflows/${of.file}/runs?branch=main&event=${of.event}`, {
@@ -97,44 +94,86 @@ async function say({ read, write, app, tool, pulls, number, head }) {
     )
       .filter((run) => isOurs(run, of))
       .sort((a, b) => b.created_at.localeCompare(a.created_at));
-  let gate;
-  for (const run of (await runsOf(FROM.gate)).filter((one) => gatedAt(one) === head.sha)) {
-    gate = await verdictIn(read, run, `verdict-${number}`);
-    if (gate) break;
-  }
-  if (gate?.head !== head.sha) return `the gate has not looked at #${number} as it is now`;
-
-  // The newest word of each kind of Mac, on this commit, or on one that proposed the very same.
-  const others = [];
-  let unread = false;
-  const tried = (await runsOf(FROM.mac)).filter((run) => triedAt(run, number));
-  for (const kind of ['contents', 'ARM64', 'X64'])
-    for (const run of tried) {
-      const verdict = await verdictIn(read, run, `verdict-${number}-${kind}`);
-      if (verdict === undefined) continue;
-      if (verdict?.proposes === gate.proposes && verdict.id === gate.id) others.push(verdict);
-      // Of another commit, it speaks of what isn't proposed any more. Of this one it has to fit.
-      else if (triedAt(run, number) === head.sha) unread = true;
-      break;
+  const gates = (await runsOf(FROM.gate)).filter((one) => gatedAt(one) === head);
+  const gateOf = async (number) => {
+    for (const run of gates) {
+      const said = await verdictIn(read, run, `verdict-${number}`);
+      if (said?.head === head) return said;
     }
-  let answer;
-  try {
-    answer = told([gate, ...others], tool);
-  } catch {
-    answer = told([gate], tool);
-    unread = true;
+  };
+  const judged = [];
+  for (const number of its) {
+    const gate = await gateOf(number);
+    if (gate) judged.push({ number, gate });
   }
-  const passes = answer.passes && !unread;
-  const text = unread
-    ? `**What a Mac said of it can’t be read, or is about something else, so it isn’t taken as right.** A reviewer looks at that run.\n\n${answer.text}`
-    : answer.text;
+  const { number, gate } = judged.find((one) => one.gate.stops?.length === 0) ?? judged[0] ?? { number: its[0] };
+
+  let passes = false;
+  let text =
+    '**What the gate said of it is gone, or it never answered.** Close this pull request and open it again: then it is looked at anew.\n';
+  if (gate) {
+    const { others, unread } = await onMacs({ read, runs: await runsOf(FROM.mac), its, head, gate });
+    let isRead = !unread;
+    let answer;
+    try {
+      answer = told([gate, ...others], tool);
+    } catch {
+      answer = told([gate], tool);
+      isRead = false;
+    }
+    passes = answer.passes && isRead;
+    text = isRead
+      ? answer.text
+      : `**What a Mac said of it can’t be read, or is about something else, so it isn’t taken as right.** A reviewer looks at that run, and starts another.\n\n${answer.text}`;
+  }
   await write.send('POST', '/check-runs', {
-    ...{ name: 'gate', head_sha: head.sha, status: 'completed' },
+    ...{ name: 'gate', head_sha: head, status: 'completed' },
     conclusion: passes ? 'success' : 'failure',
     output: { title: passes ? 'Nothing stops it' : 'It can’t be merged as it is', summary: text },
   });
   await keep({ read, write, app, number, text });
-  return `#${number} ${passes ? 'passes' : 'is stopped'}`;
+  const same = `This very commit is proposed in #${number} too, and is looked at there. If it is yours, and that one isn’t meant, close that one; or push a commit of your own here.\n`;
+  const rest = its.filter((one) => one !== number);
+  for (const other of rest) await keep({ read, write, app, number: other, text: same });
+  return [`#${number} ${passes ? 'passes' : 'is stopped'}`, ...rest.map((one) => `#${one} is #${number} again`)].join('; ');
+}
+
+/** The jobs of a run on Macs: each has a verdict of its own. */
+const KINDS = ['contents', 'ARM64', 'X64'];
+/**
+ * The newest word of each kind of Mac on what is proposed: on this commit, whoever proposed it, or on one that proposed the
+ * very same. A job that ended badly and left no word speaks too: a plug-in may have seen to that, or the time that passed.
+ */
+async function onMacs({ read, runs, its, head, gate }) {
+  const others = [];
+  const settled = new Set();
+  let unread = false;
+  for (const run of runs) {
+    if (settled.size === KINDS.length) break;
+    const [, of, commit] = /^On a Mac: #(\d+) at ([0-9a-f]{40})$/.exec(run.display_title ?? '') ?? [];
+    if (commit !== head && !its.includes(Number(of))) continue;
+    const left = [];
+    for (const kind of KINDS) left.push([kind, await verdictIn(read, run, `verdict-${of}-${kind}`)]);
+    const words = left.filter(([, said]) => said !== undefined);
+    const isOfIt = (said) => said?.proposes === gate.proposes && said.id === gate.id;
+    // Of what was proposed before, and isn't any more: an older one may be of this again.
+    if (commit !== head && words.length && !words.some(([, said]) => isOfIt(said))) continue;
+    const failed = words.length === KINDS.length ? new Set() : await failedIn(read, run);
+    for (const [kind, said] of left) {
+      if (settled.has(kind) || (said === undefined && !failed.has(kind))) continue;
+      settled.add(kind);
+      if (said !== undefined && isOfIt(said)) others.push(said);
+      else unread = true;
+    }
+  }
+  return { others, unread };
+}
+/** Which of its jobs ended, and not well. One that was never started says nothing. */
+async function failedIn(read, run) {
+  const { jobs } = await read.get(`/actions/runs/${run.id}/jobs?per_page=100`);
+  return new Set(
+    jobs.filter(({ status, conclusion }) => status === 'completed' && !['success', 'skipped'].includes(conclusion)).map(({ name }) => name),
+  );
 }
 /** The one comment of ours on a pull request, written over. */
 async function keep({ read, write, app, number, text }) {
@@ -147,8 +186,8 @@ async function keep({ read, write, app, number, text }) {
 }
 
 if (import.meta.main) {
-  const { GITHUB_REPOSITORY: repository, READ_TOKEN, APP_TOKEN, APP, RUN } = process.env;
+  const { GITHUB_REPOSITORY: repository, READ_TOKEN, APP_TOKEN, APP, RUN, CLOSED } = process.env;
   const api = process.env.GITHUB_API_URL ?? 'https://api.github.com';
   const [read, write] = [READ_TOKEN, APP_TOKEN].map((token) => github({ api, repository, token }));
-  console.log(await post({ read, write, app: APP, run: Number(RUN) }));
+  console.log(await post({ read, write, app: APP, run: Number(RUN), closed: CLOSED || undefined }));
 }

@@ -3,13 +3,17 @@
 name: Post
 on:
   workflow_run: { workflows: [Gate, On a Mac], types: [completed] }
+  # A check is a commit's: once one that proposed it is closed, it is judged as the next that does. Nothing of either is read.
+  pull_request_target: { types: [closed] }
 permissions: {}
 # One after the other: two would each write a comment.
 concurrency: { group: post, cancel-in-progress: false, queue: max }
 
 jobs:
   post:
-    if: github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.id == github.event.repository.id
+    if: >-
+      github.event_name == 'pull_request_target'
+      || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.id == github.event.repository.id)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions: { contents: read, actions: read, pull-requests: read }
@@ -28,6 +32,7 @@ jobs:
       - run: node .github/scripts/post.mjs
         env:
           RUN: ${{ github.event.workflow_run.id }}
+          CLOSED: ${{ github.event.pull_request.head.sha }}
           READ_TOKEN: ${{ github.token }}
           APP_TOKEN: ${{ steps.app.outputs.token }}
           APP: ${{ steps.app.outputs.app-slug }}
