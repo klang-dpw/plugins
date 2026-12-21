@@ -34,6 +34,8 @@ Take the proposal's branch, on a Mac you use for this.
 - Was the release built on GitHub? `gh attestation verify <file> --repo <maker>/<repository>` says so where the maker
   has it. `HTTP 404` means that they don't, as most.
 - Who made the release, and when, compared with the tag? A file added to an old release long after is a question.
+- Is it the version it is called? `reportedVersion` is what the plugin says of itself. No machine compares the two, as many
+  makers forget to change it; one that is newer inside than its release, or two apart, is a question.
 
 **3 · Does it do what a plugin does?**
 
