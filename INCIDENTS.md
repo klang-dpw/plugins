@@ -5,10 +5,10 @@ it, then find out, then write it down.
 
 ## A plugin may do harm
 
-**1 · Pause it. Within 24 hours, before you know.** Start the workflow *Publish* by hand, with the package, the
+**1 · Pause it. Within 24 hours, before you know.** People write a name and a version, and the feed goes by package and revision:
+the plugin's page has both, in the last line of its *Facts*. Start the workflow *Publish* by hand, with the package, the
 revision and one sentence for people to read. It signs today's word at once: no Mac installs that revision from now on, and
-those who have it are told. It takes no approval key. The workflow opens a pull request that records the pause in
-`feed/decisions.json`. Until the owner has merged that, each day's publishing goes on with the pause and says so.
+those who have it are told. It takes no approval key.
 
 By hand, with the online key, on any clone that is up to date:
 
@@ -17,22 +17,40 @@ klang-feed pause acme/gate 2 --why "We are looking into a report that it sends f
 klang-feed publish --to <the folder that is served>
 ```
 
-**2 · Look.** Is it true? Since which version? Is it the file, its maker's account, or our review? Whoever reported it
-hears from you today.
+The workflow opens a pull request that records the pause in `feed/decisions.json`. Until the owner has merged that, each day's
+publishing goes on with the pause and says so.
 
-**3 · Decide.**
+**Look whether it is out**, now and after each step below:
+
+```sh
+klang-feed status --at <the feed's address>
+```
+
+It says `paused:`, `withdrawn:` or `withdrawn for ever:`, with the plugin and your sentence.
+
+**2 · Answer, and look.** Whoever reported it hears from you today: that you stopped it, and what to do on their own Mac, in the words
+of [SECURITY.md](SECURITY.md). Then: is it true? Since which version? Is it the file, its maker's account, or our review? Until
+you know that the account is still its maker's, pause their other plugins here too. Tell the maker what was reported, at an
+address you had before this, and not at one from the report.
+
+**3 · Decide.** The owner does, as this changes `feed/`, which only the owner merges. Each is a commit (`git commit -s`) in a pull
+request, and **merging it publishes it**, within minutes.
 
 | | |
 | --- | --- |
-| It was nothing | `klang-feed resume acme/gate 2`, and publish |
-| It does harm | `klang-feed withdraw acme/gate 2 --why "It sends files away. Remove it, and change your passwords."` Publish, which counts at once. Then `klang-feed approve`, which makes it last for ever and offers the version before |
+| It was nothing | `klang-feed resume acme/gate 2`. It ends every pause from before it, so close the pause's own pull request |
+| It does harm | `klang-feed withdraw acme/gate 2 --why "It sends files away. Remove it, and change your passwords."` It counts at once when that is merged |
 | The maker is not who they said, or their account was stolen | The same for each of their plugins |
 
 What `--why` says is what people read on their Macs: what it does, and what they should do now. A withdrawal goes by the
 file's digest, so it takes every package that has it. **Nothing is taken from anyone's Mac**: people remove it themselves.
 
-**4 · Write it up**, in `incidents/<date>-<plugin>.md`, within two weeks: what happened, when we knew, what it reached, what
-we changed. Without blame, and with what we got wrong.
+**After a withdrawal, approve**, the same day if you can, as [the owner's approval](REVIEWING.md#the-owners-approval) says. That makes it
+last for ever, whichever key is stolen later. It offers the version before it, or takes the plugin off the list where there
+is none.
+
+**4 · Write it up**, in `incidents/<date>-<plugin>.md`, within two weeks, from [the form](incidents/README.md): what happened, when we
+knew, what it reached, what we changed. Without blame, and with what we got wrong.
 
 ## Publishing fails
 
@@ -61,4 +79,15 @@ Nothing it merged is offered before an approval: compare the last approval with 
 
 ## A drill
 
-Twice a year: pause a plugin that nobody has, withdraw it, write it up, and time it. The last one was: *never yet*.
+Twice a year, by whoever may be on call. Time it, from reading the report to the pause being out. The last one was: *never yet*.
+
+**All of it, in a copy.** This makes a copy of this repository on your Mac, with keys of its own and a stand-in for GitHub. There you
+pause, withdraw, approve and write it up. Nobody else sees any of it, and you throw it away after:
+
+```sh
+bash .github/scripts/drill.sh ~/drill
+```
+
+**The pause alone, on the real one**, as only that shows that the workflow, the addresses and your access work: pause one plugin with
+*"This is a drill. Nothing is wrong with this plugin."*, see it in `klang-feed status`, and resume it. **Never withdraw one for a
+drill**: that is for ever, and says of a maker what isn't so.
