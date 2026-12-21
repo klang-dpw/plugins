@@ -64,7 +64,8 @@ another commit once it is merged; `approve` and the gate refuse such a one. Betw
 either: what is out goes on for up to eight days. So make both in one sitting.
 
 **A pause that the replaced online key signed** and that this repository doesn't know of goes on, and each publishing names it: it may be
-ours, not merged yet, or a thief's. `klang-feed resume` ends a thief's.
+ours, not merged yet, or a thief's. `klang-feed resume` ends a thief's. A withdrawal of such a key goes on too, and
+`klang-feed approve --not-withdrawn <digest>` ends it.
 
 | | |
 | --- | --- |

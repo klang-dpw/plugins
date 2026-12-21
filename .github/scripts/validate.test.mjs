@@ -37,6 +37,22 @@ test('a run that wrote its reports is right, whatever they say, and names what i
   assert.deepStrictEqual(day('stops', `${write('acme/gate', 'stops')}; ${write('acme/echo', 'stops')}; exit 1`), { status: 0, said: 'stops=acme/echo, acme/gate\n' });
 });
 
+test('a run that nobody answered any more is told, but for one bad day', () => {
+  const reports = join(work, 'asked-for');
+  mkdirSync(reports);
+  const day = (outcome, hours) => {
+    const at = (ago) => new Date(Date.now() + 5000 - ago * 3_600_000).toISOString().replace(/\.\d+/, '');
+    const said = { package: 'acme/gate', at: at(0), checks: [{ check: 'file.gone', outcome, at: at(hours) }] };
+    writeFileSync(join(work, 'next.json'), JSON.stringify(said));
+    program('klang-feed', `#!/bin/bash\ncp ${work}/next.json ${reports}/1.json; exit 2\n`);
+    return run('validate.sh', [reports], { GITHUB_OUTPUT: join(work, 'output') }).status;
+  };
+  assert.strictEqual(day('passes', 0), 0);
+  assert.strictEqual(day('passes', 24), 0);
+  assert.strictEqual(day('passes', 48), 1);
+  assert.strictEqual(day('not-run', 0), 1);
+});
+
 test('an open issue hears a thing once, and another thing too', () => {
   const [said, asked] = ['said.md', 'asked'].map((name) => join(work, name));
   program(
