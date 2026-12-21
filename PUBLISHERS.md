@@ -16,7 +16,7 @@ In the same pull request as your first plugin ([CONTRIBUTING.md](CONTRIBUTING.md
   "name": "Acme",
   "curates": false,
   "website": "https://acme.example",
-  "accounts": ["acme-dev"],
+  "accounts": [{ "name": "acme-dev", "id": 1234 }],
   "teams": ["ABCDE12345"],
   "domain": null,
   "contact": "https://acme.example/security"
@@ -25,10 +25,10 @@ In the same pull request as your first plugin ([CONTRIBUTING.md](CONTRIBUTING.md
 
 | Field | |
 | --- | --- |
-| `name` | As you write it, and as your packages' `product.maker` has it |
+| `name` | As you write it, and as your packages' `product.maker` has it. If you change it, add the old one as `"formerly": ["Acme Audio"]`, for the packages that have it, and make your pages again: `klang-feed pages acme/gate …` |
 | `curates` | `false`. `true` is for a publisher of other people's plugins |
 | `website` | An https address, or `null` |
-| `accounts` | The GitHub accounts of the people who may change your folder; an organization can't open a pull request. The one that opens yours is among them |
+| `accounts` | The GitHub accounts of the people who may change your folder; an organization can't open a pull request. The one that opens yours is among them. `id` is its number, which <https://api.github.com/users/acme-dev> shows: a name that you give up can be somebody else's tomorrow |
 | `teams` | The Apple Developer teams that sign your plugins: ten letters and digits. The draft has yours already, as `team` under `signing`. Where you name one, a package that another team signed, or none, is refused. Empty if you don't sign |
 | `domain` | `null`, until it is proven ([below](#prove-your-domain)) |
 | `contact` | Where a security problem is told: an https address, or `mailto:` and an address you don't mind being public. `null`: the people here |
@@ -68,7 +68,8 @@ taken away, with the issue *I made this plugin*; or have it under your own name:
 A publisher that has shown a website to be its own is **verified**. Its page says so, and a new version signed by the same Apple
 team gets a light review ([REVIEWING.md](REVIEWING.md)), so it is out sooner.
 
-Ask for it in a pull request that sets `domain` to `{ "name": "acme.example", "since": "2027-01-31" }`. The reviewer gives
+Ask for it in a pull request that sets `domain` to `{ "name": "acme.example", "since": "2027-01-31" }` and has your pages made
+again (`klang-feed pages` with each of your plugins), as they show it. The reviewer gives
 you a token, and you put it in one of these places:
 
 - the file `https://acme.example/.well-known/klang-publisher.txt`

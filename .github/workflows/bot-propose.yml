@@ -1,15 +1,16 @@
-# Opens a pull request for each new release that was found. It downloads nothing of a maker's: it takes what the finding says
+# Opens a pull request for a new release that was measured. It downloads nothing of a maker's: it takes what the finding says
 # where a release may change it, and refuses it otherwise. Then the gate looks at it, as at anybody's.
 name: Bot proposes
 on:
-  workflow_run: { workflows: [Bot looks], types: [completed] }
+  workflow_run: { workflows: [Bot measures], types: [completed] }
 permissions: {}
-concurrency: { group: bot-propose, cancel-in-progress: false }
+concurrency: { group: bot-propose, cancel-in-progress: false, queue: max }
 
 jobs:
   propose:
     if: >-
       github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'
+      && github.event.workflow_run.event == 'workflow_dispatch'
       && github.event.workflow_run.head_repository.id == github.event.repository.id
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -33,7 +34,9 @@ jobs:
           permission-contents: write
           permission-pull-requests: write
           permission-actions: write
-      - run: bash .github/scripts/propose.sh "$RUNNER_TEMP/newer/newer.json"
+      - run: |
+          bash .github/scripts/propose.sh "$RUNNER_TEMP/newer/newer.json" "${TITLE#Bot measures: }"
         env:
+          TITLE: ${{ github.event.workflow_run.display_title }}
           GH_TOKEN: ${{ steps.app.outputs.token }}
           APP: ${{ steps.app.outputs.app-slug }}

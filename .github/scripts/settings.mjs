@@ -57,6 +57,6 @@ if (import.meta.main) {
     return answer.json();
   });
   for (const one of found) console.log(`- ${one}`);
-  if (found.length) console.log('\nWho may go around the rules, two-factor sign-in and who may push are shown to an owner alone, so they weren’t compared: look at them too.');
+  if (found.length) console.log('\nThe rest of settings/repository.json is shown to an owner alone, so it wasn’t compared: who may go around the rules and who may push, two-factor sign-in, whose runs wait for a yes, what a run’s token may do, which actions may run, and how things are merged. Look at those too.');
   process.exitCode = found.length ? 1 : 0;
 }

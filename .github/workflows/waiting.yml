@@ -1,11 +1,24 @@
-# A proposal that waits for whoever sent it: a word after 7 days, and closed after 21. A reviewer sets the label.
+# A proposal that waits for whoever sent it: a word after 7 days, and closed 14 after that. A reviewer sets the label, and
+# what the sender does next takes it away. Nothing of a proposal is read here, and nothing of it runs.
 name: Waiting
 on:
   schedule: [{ cron: "23 7 * * *" }]
+  pull_request_target: { types: [synchronize, reopened] }
+  issue_comment: { types: [created] }
 permissions: { pull-requests: write, issues: read }
 
 jobs:
+  answered:
+    if: >-
+      github.event_name == 'pull_request_target'
+      || (github.event_name == 'issue_comment' && github.event.issue.pull_request && github.event.comment.user.id == github.event.issue.user.id)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: gh pr edit "$NUMBER" --repo "$GITHUB_REPOSITORY" --remove-label "waits for the sender" --remove-label reminded
+        env: { GH_TOKEN: "${{ github.token }}", NUMBER: "${{ github.event.pull_request.number || github.event.issue.number }}" }
   remind:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env: { GH_TOKEN: "${{ github.token }}", REPO: "${{ github.repository }}", LABEL: waits for the sender }

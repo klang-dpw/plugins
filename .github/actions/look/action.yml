@@ -22,7 +22,7 @@ runs:
       run: |
         set -euo pipefail
         passes=true
-        klang-feed gate --base "$(git rev-parse HEAD)" --head "$HEAD" --author "$AUTHOR" --author-id "$AUTHOR_ID" "$HOW" --to "$RUNNER_TEMP/verdict.json" || passes=false
+        klang-feed gate --base "$(git rev-parse HEAD)" --head "$HEAD" --author "$AUTHOR" --author-id "$AUTHOR_ID" "$HOW" --to "$RUNNER_TEMP/verdict.json" --report "$RUNNER_TEMP/report.json" || passes=false
         [ -s "$RUNNER_TEMP/verdict.json" ]
         echo "passes=$passes" >> "$GITHUB_OUTPUT"
     - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -31,6 +31,13 @@ runs:
         path: ${{ runner.temp }}/verdict.json
         if-no-files-found: error
         retention-days: 30
+    # For whoever approves it: “klang-feed tried” takes it.
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: report-${{ inputs.number }}-${{ inputs.as }}
+        path: ${{ runner.temp }}/report.json
+        if-no-files-found: ignore
+        retention-days: 90
     - if: steps.look.outputs.passes != 'true'
       shell: bash
       run: exit 1

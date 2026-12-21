@@ -1,22 +1,25 @@
-# Looks for new releases of the plugins here, downloads and measures them, and loads each once to ask for its native IDs. So
-# what runs here may be anything: it can write nothing, and what it answers is held against the last version (bot-propose).
+# Which plugins here have a newer release: GitHub is asked, and nothing is downloaded. For each a job of its own is started
+# that measures it (bot-measure), as one that runs beside a plugin must have nothing to do with another.
 name: Bot looks
 on:
   schedule: [{ cron: "17 5 * * *" }]
   workflow_dispatch:
-permissions: { contents: read }
+permissions: { contents: read, actions: write }
 
 jobs:
   look:
     if: github.ref == 'refs/heads/main'
-    runs-on: macos-15
-    timeout-minutes: 60
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
       - uses: ./.github/actions/tool
-      # The token may only read what everybody can. GitHub answers sixty questions an hour without one.
-      - run: klang-feed newer --to "$RUNNER_TEMP/newer.json"
-        env: { GITHUB_TOKEN: "${{ github.token }}" }
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with: { name: newer, path: "${{ runner.temp }}/newer.json", if-no-files-found: error, retention-days: 7 }
+      - run: |
+          set -euo pipefail
+          klang-feed newer > "$RUNNER_TEMP/newer.txt"
+          while read -r id tag; do
+            echo "$id has $tag"
+            gh workflow run bot-measure.yml --repo "$GITHUB_REPOSITORY" --ref main -f id="$id"
+          done < "$RUNNER_TEMP/newer.txt"
+        env: { GITHUB_TOKEN: "${{ github.token }}", GH_TOKEN: "${{ github.token }}" }

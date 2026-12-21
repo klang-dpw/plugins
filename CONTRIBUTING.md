@@ -129,7 +129,7 @@ git push -u origin gate
 ```
 
 `-s` signs the commit off: it says that you may send this, as the
-[Developer Certificate of Origin](https://developercertificate.org) has it. Then open the pull request. Its form asks four
+[Developer Certificate of Origin](https://developercertificate.org) has it. The gate refuses a commit without it. Then open the pull request. Its form asks four
 things. One pull request is for one plugin.
 
 **Under your own name**, `git add publishers/<your name>`, which has your `publisher.json` too. Look at `git status` before you

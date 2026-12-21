@@ -17,3 +17,4 @@ jobs:
       - uses: ./.github/actions/tool
       - run: klang-feed check
       - run: node --test .github/scripts/*.test.mjs
+      - run: ruby -ryaml -e 'Dir[".github/**/*.yml"].each { |file| YAML.load_file(file) }'

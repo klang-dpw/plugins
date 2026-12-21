@@ -37,9 +37,10 @@ Take the proposal's branch, on a Mac you use for this.
 
 **3 · Does it do what a plugin does?**
 
-- `klang-feed validate <id>` ends without anything that stops.
-- Start *On a Mac* (Actions, *Run workflow*, the pull request's number) once 1 and 2 are answered, as it runs the plugin. The
-  comment then says whether everything the manifest measured is right, and whether each plug-in loads, plays, and keeps its
+- The gate's comment names nothing that stops. A licence that nobody has read yet stops too: the owner reads it and adds it to
+  `licences` in `feed/feed.json`, in a pull request of its own. Then close this one and open it again, and it is looked at again.
+- Start *On a Mac* (Actions, *Run workflow*) once 1 and 2 are answered, as it runs the plugin. It takes the pull request's
+  number and the commit you looked at: what was pushed since is not run. The comment then says whether everything the manifest measured is right, and whether each plug-in loads, plays, and keeps its
   settings, on Apple silicon and on Intel, and what is otherwise than in the version before. The bot starts it for its own.
 - Open the installer without running it: does it only place the plugin? A disk image first:
   `hdiutil attach -nobrowse -readonly <file>`, then `pkgutil --expand-full <package> <new folder>`.
@@ -82,9 +83,13 @@ On a Mac that runs no plugin under review:
 
 ```sh
 git switch main && git pull
+gh run download <run> --pattern 'report-*' --dir tried      # of each plugin's last “On a Mac”
+klang-feed tried tried/*/report.json
+klang-feed fit acme/gate                                    # may it install by itself? Only where all of it was the same
 klang-feed approve
 ```
 
-It runs every check again, trusts nothing a workflow said, and shows every value that would be signed for the first time,
+It runs every check again and opens every new file itself. The one thing it takes from a workflow is whether the plugin works,
+as nothing of it runs on this Mac: `tried` brings that. It shows every value that would be signed for the first time,
 with `!` before what changes which code runs, or whose. Read all of it. The approval is committed as a pull request of its
 own, and published once that is merged.

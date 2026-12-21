@@ -1,5 +1,5 @@
 {
-  "merge": { "squash": true, "merge_commit": false, "rebase": false, "auto_merge": false, "delete_branch_on_merge": true },
+  "merge": { "squash": true, "merge_commit": false, "rebase": false, "auto_merge": false, "delete_branch_on_merge": true, "commits_made_on_the_web_are_signed_off": true },
   "push": { "who": ["the owner", "the gate's App"], "everybody_else": "from a fork" },
   "actions": {
     "allowed": "GitHub's own, pinned by digest",
