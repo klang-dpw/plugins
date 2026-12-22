@@ -85,6 +85,23 @@ A plugin with presets or other files beside it also needs `contents.data`, and `
 [the format](https://github.com/klang-dpw/klang-feed/blob/main/spec/package/klang-package-1.md), and
 [a package that has them](publishers/klang/surge-xt/1/manifest.json).
 
+**Let people hear it**, if it is an effect that does something without a file of its own. A few seconds of music without
+it and with it, equally loud:
+
+```sh
+klang-feed example klang/gate --controls           # what its controls are, and what they say
+klang-feed example klang/gate \
+  --sound ~/Music/drums.flac --seconds 9 --title "Studio drums" \
+  --listen "The hiss between the hits is gone." \
+  --credit "Ann Example (CC0)" --set "Threshold=-24 dB"
+```
+
+This **runs the plugin**, sets its controls in its own words, plays the music through it, and puts both sides into the draft.
+
+- **Only music that anyone may pass on**: CC0, in the public domain, or your own that you put under CC0. `--credit` names whose it is.
+- **Listen to both** in `drafts/klang/gate/media/`, on headphones. `--listen` says what you heard, not what the plugin should do.
+- Settings that somebody would use. One good example is better than four.
+
 ## 4 · Add it and check it
 
 ```sh

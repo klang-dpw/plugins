@@ -56,6 +56,8 @@ Take the proposal's branch, on a Mac you use for this.
 - Read `publishers/<id>/README.md` as somebody who never saw it. Does it promise anything the plugin doesn't do? Are the words
   the sender's own? Does it name another company's product?
 - Is the picture this version, whole, at its default settings, and credited?
+- **Listen to every example**, both sides, on headphones: the files are in the package's `media/`. Do you hear what its words
+  say? Any click, dropout or hiss that isn't the plugin's? May the music be passed on, and by whom does it say it is?
 - Does the licence it names match the text it links to, for the binary too and not only the source?
 
 **5 · Is it allowed?** Each line of [ACCEPTANCE.md](ACCEPTANCE.md).
