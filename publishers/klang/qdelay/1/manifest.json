@@ -1,0 +1,161 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/qdelay",
+  "revision": 1,
+  "product": {
+    "name": "QDelay",
+    "maker": "Tilr",
+    "tagline": "A stereo delay with swing, ducking and a warm side.",
+    "summary": "For echoes that sit in time with a groove, from a plain quarter note to a worn, wobbling tape. Everything that shapes the repeats is on one panel.",
+    "description": "Two delay lines run side by side, linked or each with its own time. They can bounce between the speakers, run backwards, lean into a swing, or stress every other repeat.\n\nWhat happens to the repeats is the fun of it: an equalizer inside the feedback, saturation before or after, diffusion that blurs echoes towards a reverb, and a pitch shifter that moves each one further away. A duck control holds the echoes back while you play.",
+    "features": [
+      "Left and right times, free or in sync",
+      "Ping-pong, tap and reverse",
+      "Swing, feel and accents",
+      "Equalizer on the input and the feedback",
+      "Saturation, diffusion, pitch shift and tape wobble",
+      "Ducking"
+    ],
+    "categories": [
+      "Delay",
+      "Saturation",
+      "Modulation"
+    ],
+    "notes": [
+      "With saturation in the feedback path every repeat gains energy, so turn the feedback down first."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tiagolr/qdelay"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/qdelay/blob/v1.2.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "415d11d21080eac52a6441cbdae5fb9bc027f61c2586434d5ba4fc4326f818e4",
+      "bytes": 47290,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1580,
+      "height": 720,
+      "alt": "The QDelay window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.3",
+    "tag": "v1.2.3",
+    "publishedAt": "2026-09-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "QDelay",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "QDelay.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 11747752,
+        "reportedVersion": "1.2.3",
+        "components": [
+          {
+            "nativeId": "61756678:7164656c:54696c72",
+            "name": "QDelay",
+            "plugin": "QDelay"
+          }
+        ]
+      },
+      {
+        "name": "QDelay.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 11822736,
+        "reportedVersion": "1.2.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c727164656c",
+            "name": "QDelay",
+            "plugin": "QDelay"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8877154,
+          "sha256": "0987616a8b0d5dc41961ca33cce4880b4e30006a44aaf917fe1870a3e8a604aa",
+          "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-macos-v1.2.3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "QDelay.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "QDelay.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/qdelay",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/qdelay"
+      }
+    ]
+  }
+}
