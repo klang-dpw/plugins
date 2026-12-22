@@ -1,0 +1,181 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tetraop",
+  "revision": 1,
+  "product": {
+    "name": "TetraOP",
+    "maker": "Tilr",
+    "tagline": "Four wavetable oscillators that can modulate each other.",
+    "summary": "For basses, bells and metallic leads that move while you hold them. It joins the sweep of wavetables with the bite of FM.",
+    "description": "Each of the four oscillators plays a wavetable, has up to sixteen voices of unison, and can bend or multiply any of the others. Ten ready layouts get you going, and a matrix lets you draw your own.\n\nModulation is dragged where you want it: envelopes, LFOs, macros, velocity and more, onto nearly any knob. Two filters and an effects page finish the sound.",
+    "features": [
+      "Four wavetable oscillators",
+      "FM and ring modulation between any of them",
+      "Up to 16 unison voices each",
+      "Two filters",
+      "Drag-and-drop modulation",
+      "Presets and wavetables included"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [
+      "It can load wavetables but has no editor to draw them."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tiagolr/tetraop"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/tetraop/blob/v1.0.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "375f9e48722274cd533b53f42b702c27bc2b580e5c4665ff8e19b84629bf4513",
+      "bytes": 165046,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1986,
+      "height": 1332,
+      "alt": "The TetraOP window at its default settings, with four oscillators and two filters",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "v1.0.4",
+    "publishedAt": "2026-12-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TetraOP",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TetraOP.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 16295279,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756d75:74346f70:54696c72",
+            "name": "TetraOP",
+            "plugin": "TetraOP"
+          }
+        ]
+      },
+      {
+        "name": "TetraOP.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 16323881,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7274346f70",
+            "name": "TetraOP",
+            "plugin": "TetraOP"
+          }
+        ]
+      }
+    ],
+    "data": [
+      {
+        "to": "Application Support/TetraOP/presets",
+        "purpose": "Presets"
+      },
+      {
+        "to": "Application Support/TetraOP/wavetables",
+        "purpose": "Wavetables"
+      }
+    ]
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [
+        {
+          "from": "tetraop-macos-vst3/presets",
+          "to": "Application Support/TetraOP/presets"
+        },
+        {
+          "from": "tetraop-macos-vst3/wavetables",
+          "to": "Application Support/TetraOP/wavetables"
+        }
+      ],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14039940,
+          "sha256": "89b0cd261b28fc8fa49c63b08a92b665827be8229fa87166712ddb60cd5c3262",
+          "url": "https://github.com/tiagolr/tetraop/releases/download/v1.0.4/tetraop-macos-vst3-v1.0.4.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TetraOP.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TetraOP.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/tetraop",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/tetraop"
+      }
+    ]
+  }
+}
