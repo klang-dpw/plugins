@@ -5,8 +5,10 @@ import { test } from 'node:test';
 import { compare } from './settings.mjs';
 
 const kept = (name) => JSON.parse(readFileSync(join(import.meta.dirname, '../../settings', name), 'utf8'));
+/** As it is once the App and the team are there. */
+const numbered = (name) => JSON.parse(JSON.stringify(kept(name)).replace('"OWNER_ID"', '7').replace('"GATE_APP_ID"', '8'));
 const github = (change = () => {}) => {
-  const all = { main: { id: 1, ...kept('main.json') }, tags: { id: 2, ...kept('tags.json') }, published: { id: 3, ...kept('published.json') } };
+  const all = { main: { id: 1, ...numbered('main.json') }, tags: { id: 2, ...kept('tags.json') }, published: { id: 3, ...kept('published.json') } };
   const names = Object.keys(kept('repository.json').environments);
   const environments = names.map((name) => ({ name, deployment_branch_policy: { custom_branch_policies: true } }));
   change(all, environments);
@@ -18,7 +20,7 @@ const github = (change = () => {}) => {
 };
 
 test('as it is written nothing differs, and each thing that is loosened is told', async () => {
-  assert.deepStrictEqual(await compare(github()), []);
+  assert.deepStrictEqual(await compare(github(), numbered), []);
   const rule = (all, type) => all.main.rules.find((one) => one.type === type);
   for (const [change, says] of [
     [(all) => { all.main.enforcement = 'disabled'; }, /main\.json: enforcement: is "disabled"/],
@@ -30,7 +32,7 @@ test('as it is written nothing differs, and each thing that is loosened is told'
     [(_, environments) => { environments[0].deployment_branch_policy = null; }, /is open to every branch/],
     [(_, environments) => void environments.push({ name: 'more' }), /environment “more” besides/],
   ]) {
-    const found = await compare(github(change));
+    const found = await compare(github(change), numbered);
     assert.strictEqual(found.length, 1, found.join('\n'));
     assert.match(found[0], says);
   }

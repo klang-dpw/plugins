@@ -17,7 +17,8 @@ klang-feed pause acme/gate 2 --why "We are looking into a report that it sends f
 klang-feed publish --to <the folder that is served>
 ```
 
-The workflow opens a pull request that records the pause in `feed/decisions.json`. Until the owner has merged that, each day's
+The workflow opens a pull request that records the pause in `feed/decisions.json`; until the gate's App is there
+([settings](settings/README.md)) it says instead what to write down by hand. Until the owner has merged that, each day's
 publishing goes on with the pause and says so.
 
 **Several at once**, each with a pull request, can't all be merged: each changes the same lines. Nothing is lost by that. In an up-to-date clone,

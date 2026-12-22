@@ -25,12 +25,22 @@ export function differs(said, is, at = '') {
   return said === is ? [] : [`${at}: is ${JSON.stringify(is) ?? 'not there'}, and settings/ says ${JSON.stringify(said)}`];
 }
 
+/**
+ * A ruleset as it can be asked for now. GitHub takes main's only with the numbers of the gate's App and the owner's team: until
+ * they are written in, what stands of it is what names neither, so that main is at least never written over or deleted.
+ */
+export function rulesOf(said) {
+  if (!/"(GATE_APP_ID|OWNER_ID)"/.test(JSON.stringify(said))) return said;
+  return { ...said, bypass_actors: [], rules: said.rules.filter(({ parameters }) => !parameters) };
+}
+export const isGated = (main) => rulesOf(main) === main;
+
 const RULES = ['main.json', 'tags.json', 'published.json'];
-export async function compare(get) {
+export async function compare(get, files = kept) {
   const found = [];
   const rulesets = await get('/rulesets?per_page=100');
   for (const file of RULES) {
-    const { bypass_actors: _, ...said } = kept(file);
+    const { bypass_actors: _, ...said } = rulesOf(files(file));
     const listed = rulesets.find(({ name, target }) => name === said.name && target === said.target);
     if (!listed) found.push(`${file}: there is no such ruleset`);
     else found.push(...differs(said, await get(`/rulesets/${listed.id}`)).map((one) => `${file}: ${one}`));

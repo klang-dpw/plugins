@@ -8,7 +8,8 @@ permissions: { contents: read, actions: write }
 
 jobs:
   look:
-    if: github.ref == 'refs/heads/main'
+    # Without the gate's App nobody would open the pull request, and all would be measured again tomorrow.
+    if: github.ref == 'refs/heads/main' && vars.GATE_APP_ID != ''
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

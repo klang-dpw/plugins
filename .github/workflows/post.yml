@@ -1,5 +1,6 @@
 # Says what was found: the check that a merge takes, and the one comment. The only job that may write on a proposal, so it
-# opens nothing of anybody's: it reads the verdicts of main's own runs, by their schema (scripts/post.mjs).
+# opens nothing of anybody's: it reads the verdicts of main's own runs, by their schema (scripts/post.mjs). It is the gate's
+# App that writes, so until there is one nothing is said, and only collaborators may propose (settings/README.md).
 name: Post
 on:
   workflow_run: { workflows: [Gate, On a Mac], types: [completed] }
@@ -31,7 +32,7 @@ jobs:
     # One after the other: two would each write a comment.
     concurrency: { group: post, cancel-in-progress: false, queue: max }
     if: >-
-      !cancelled() && (needs.another.outputs.proposes == 'it' || github.event_name == 'workflow_run')
+      !cancelled() && vars.GATE_APP_ID != '' && (needs.another.outputs.proposes == 'it' || github.event_name == 'workflow_run')
       && (github.event_name == 'pull_request_target'
       || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.id == github.event.repository.id))
     runs-on: ubuntu-latest

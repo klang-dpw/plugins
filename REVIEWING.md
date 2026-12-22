@@ -79,7 +79,8 @@ lacks one. It says what you looked at, not only what you decided, so that whoeve
   sender takes with a click.
 - Refuse by naming the line, and say what would change the answer.
 - **Never merge your own.** Until there are two reviewers the owner may, and says so in the record.
-- **Never run a stranger's plugin on a Mac that holds a key.** The one you approve on is not the one you try plugins on.
+- **Never run a stranger's plugin on a Mac that holds a key.** The one you approve on is not the one you try plugins on: GitHub's Macs
+  try them ([*Try what is here*](.github/workflows)). A plugin the owner has approved may be installed there like on any other Mac.
 
 ## The owner's approval
 

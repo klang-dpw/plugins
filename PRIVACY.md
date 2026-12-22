@@ -11,5 +11,6 @@ of any download, and shows the maker a count.
 
 **What lies here** (pull requests, issues, your name on a commit) is public, and stays in the history.
 
-Who serves the feed, and how long their logs are kept, is stated here before it is published. We add no tracking, no counting
-of our own, and no copy of the logs.
+**Who serves the feed**: GitHub Pages. GitHub logs and keeps the IP address of every visit for security, and shows the logs to
+nobody, us included ([what GitHub says of it](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)).
+We add no tracking and no counting of our own.

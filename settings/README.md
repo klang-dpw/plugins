@@ -9,11 +9,22 @@ Written here so that a change is seen: a weekly workflow compares what GitHub sa
 | [published.json](published.json) | The branch `published`, which is what is served: added to by *Publish*, one commit after the other, and never written over or deleted |
 | [repository.json](repository.json) | What may be done here, and by whom |
 
-`main.json`, `tags.json` and `published.json` are imported under *Settings › Rules › Rulesets › Import a ruleset*.
+**The owner sets it up with one command**, once the repository is public, and again whenever a file here changes. Without
+`--yes` it only says what it would do:
+
+```sh
+GH_TOKEN=$(gh auth token) node .github/scripts/set-up.mjs --feed https://<where Macs read it>/ --yes
+```
+
+It makes no key, no team and no App. Until the numbers below are in `main.json`, `main` has those of its rules that need neither: it is
+never written over or deleted. GitHub takes pull requests from collaborators alone until then, and what the App would do is left out.
+
+**The tool's repository**, `klang-feed`, is set up the same way with `--tool` in place of `--feed …`, from
+[klang-feed/](klang-feed/repository.json): nobody deletes or moves a tag or writes over `main`, and only a tag `v…` makes a release.
 
 **The gate's App** posts the check that a merge takes, and opens the bot's pull requests. Its rights are `gate_app` in
-[repository.json](repository.json); its number is the variable `GATE_APP_ID` and its key the secret `GATE_APP_KEY` of the
-environment `gate`, which only `main` may use.
+[repository.json](repository.json); its number is the repository's variable `GATE_APP_ID`, by which the workflows know that there is one, and its key
+the secret `GATE_APP_KEY` of the environment `gate`, which only `main` may use.
 
 **Before the gate's App and the teams exist**, some of this can't be filled in. `accounts` in `feed/feed.json` has the owner, and takes the App
 too (`…[bot]`, whose number <https://api.github.com/users/NAME%5Bbot%5D> shows). `GATE_APP_ID` and `OWNER_ID` in `main.json` stand for the numbers GitHub gives the App

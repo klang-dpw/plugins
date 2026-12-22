@@ -39,6 +39,10 @@ jobs:
           ID: ${{ inputs.id }}
           REVISION: ${{ inputs.revision }}
           WHY: ${{ inputs.why }}
+      # The gate's App would send it (record, below). A pause that nobody writes down still goes on with each publishing.
+      - if: inputs.id && steps.publish.outputs.since && vars.GATE_APP_ID == ''
+        run: 'echo "::warning::It is paused. Write it down by hand, in a pull request: klang-feed pause $ID $REVISION --since $SINCE --why, with the same sentence."'
+        env: { ID: "${{ inputs.id }}", REVISION: "${{ inputs.revision }}", SINCE: "${{ steps.publish.outputs.since }}" }
 
   pages:
     needs: sign
@@ -105,7 +109,7 @@ jobs:
   # The pause that was published is written down where the next one who publishes finds it.
   record:
     needs: sign
-    if: inputs.id && needs.sign.outputs.is == 'out'
+    if: inputs.id && needs.sign.outputs.is == 'out' && vars.GATE_APP_ID != ''
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment: gate
