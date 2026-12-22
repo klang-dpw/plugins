@@ -30,6 +30,12 @@ the secret `GATE_APP_KEY` of the environment `gate`, which only `main` may use.
 too (`…[bot]`, whose number <https://api.github.com/users/NAME%5Bbot%5D> shows). `GATE_APP_ID` and `OWNER_ID` in `main.json` stand for the numbers GitHub gives the App
 and the owner's team, and GitHub refuses the ruleset as long as they are there: `grep -rnE 'GATE_APP_ID|OWNER_ID' settings` finds them.
 
+**With the App comes one more setting.** GitHub starts nothing on `pull_request_target` in a public repository unless an Actions
+[policy](https://gh.io/securely-using-pull_request_target#default-policy-for-pull_request_target) allows it. Allow it for two workflows, before anybody but
+collaborators may propose. *Post* uses it when a proposal is closed, to judge its commit again for another one that proposes the same. *Waiting* uses it to see
+that a sender has pushed again; without it their proposal could be closed as unanswered. Neither reads or runs anything of a proposal. Until then such runs
+end as “Startup failure”, which does no harm.
+
 **Where it is served.** *Settings › Pages* takes its source from GitHub Actions, and its domain is the feed's own. The variables
 `FEED_ADDRESS` and `MIRROR_ADDRESS` are what Macs read from, and *Publish* reads both back. `MIRROR_BUCKET` and
 `MIRROR_ENDPOINT` name the mirror, any storage that speaks S3; its key, which may only write there, is `MIRROR_KEY_ID` and
