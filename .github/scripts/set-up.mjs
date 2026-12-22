@@ -7,7 +7,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { isGated, rulesOf } from './settings.mjs';
+import { differs, isGated, rulesOf } from './settings.mjs';
 
 const kept = (name) => JSON.parse(readFileSync(join(import.meta.dirname, '../../settings', name), 'utf8'));
 const LABELS = { color: 'ededed' };
@@ -128,6 +128,11 @@ if (import.meta.main) {
       continue;
     }
     const answer = await ask(method, path, body);
+    // The organization may have settled it for all of its repositories: well, where it says the same.
+    if (answer.status === 409 && differs(body, await get(path)).length === 0) {
+      console.log(`✓ ${what}, as the organization says already`);
+      continue;
+    }
     if (!answer.ok) {
       console.error(`✗ ${what}: ${answer.status} ${(await answer.text()).slice(0, 400)}\nStopped here. Run it again once that is mended.`);
       process.exit(1);
