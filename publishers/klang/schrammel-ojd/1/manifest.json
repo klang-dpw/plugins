@@ -1,0 +1,170 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/schrammel-ojd",
+  "revision": 1,
+  "product": {
+    "name": "Schrammel OJD",
+    "maker": "Schrammel",
+    "tagline": "A guitar overdrive pedal with three knobs and a good temper.",
+    "summary": "Put it in front of an amplifier for anything from a slightly dirty clean sound to thick rhythm guitar. It is quick to set and hard to make sound bad.",
+    "description": "OJD models the circuit of an analog overdrive pedal. Drive, tone and volume are all there is, with one small switch: LP is warmer, HP has more gain and more bite.\n\nIt is only the pedal, as a real one would be. Without an amplifier or a cabinet after it the top end is sharp, and that is how it should be.",
+    "features": [
+      "Modeled on an analog circuit",
+      "Drive, tone and volume",
+      "Two voicings on one switch",
+      "Presets, undo and redo",
+      "Window that scales"
+    ],
+    "categories": [
+      "Guitar",
+      "Overdrive",
+      "Distortion"
+    ],
+    "notes": [
+      "Its window shows a welcome text the first time. Press OK to see the pedal.",
+      "It looks on its maker’s website for news and updates when its window opens."
+    ]
+  },
+  "links": {
+    "website": "https://schrammel.io/",
+    "manual": null,
+    "source": "https://github.com/JanosGit/Schrammel_OJD"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/JanosGit/Schrammel_OJD/blob/0.9.9/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1aa13e64a2859f2767ad1c8bc7b70359b127b80081921aa6502cb9e95127dbb6",
+      "bytes": 22442,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 668,
+      "height": 1176,
+      "alt": "The Schrammel OJD window: a cream-coloured pedal with three knobs",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.9.9",
+    "tag": "0.9.9",
+    "publishedAt": "2026-12-12",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OJD",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OJD.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 83714607,
+        "reportedVersion": "0.9.9",
+        "components": [
+          {
+            "nativeId": "61756678:536f6a64:53726d6c",
+            "name": "OJD",
+            "plugin": "OJD"
+          }
+        ]
+      },
+      {
+        "name": "OJD.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 85595616,
+        "reportedVersion": "0.9.9",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb70726f6a534f4a44",
+            "name": "OJD",
+            "plugin": "OJD"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 44736644,
+          "sha256": "8d5193850340c9554325d585f8852d78e7c03d18413e853f3ffbfd26500d1266",
+          "url": "https://github.com/JanosGit/Schrammel_OJD/releases/download/0.9.9/OJD-installer-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OJD.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SW4D9V5VZ9"
+        },
+        {
+          "bundle": "OJD.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SW4D9V5VZ9"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/JanosGit/Schrammel_OJD",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/JanosGit/Schrammel_OJD"
+      },
+      {
+        "title": "Its website",
+        "url": "https://schrammel.io/"
+      }
+    ]
+  }
+}
