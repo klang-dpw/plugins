@@ -25,7 +25,7 @@ What happens to the repeats is the fun of it: an equalizer inside the feedback, 
 
 |  |  |
 | --- | --- |
-| Maker | Tilr |
+| Maker | tiagolr |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Delay, Saturation, Modulation |
 | Licence | [GPL-3.0](<https://github.com/tiagolr/qdelay/blob/v1.2.3/LICENSE>) |

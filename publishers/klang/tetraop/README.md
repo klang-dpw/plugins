@@ -25,7 +25,7 @@ Modulation is dragged where you want it: envelopes, LFOs, macros, velocity and m
 
 |  |  |
 | --- | --- |
-| Maker | Tilr |
+| Maker | tiagolr |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer, FM |
 | Licence | [GPL-3.0](<https://github.com/tiagolr/tetraop/blob/v1.0.4/LICENSE>) |

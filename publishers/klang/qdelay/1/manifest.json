@@ -4,7 +4,7 @@
   "revision": 1,
   "product": {
     "name": "QDelay",
-    "maker": "Tilr",
+    "maker": "tiagolr",
     "tagline": "A stereo delay with swing, ducking and a warm side.",
     "summary": "For echoes that sit in time with a groove, from a plain quarter note to a worn, wobbling tape. Everything that shapes the repeats is on one panel.",
     "description": "Two delay lines run side by side, linked or each with its own time. They can bounce between the speakers, run backwards, lean into a swing, or stress every other repeat.\n\nWhat happens to the repeats is the fun of it: an equalizer inside the feedback, saturation before or after, diffusion that blurs echoes towards a reverb, and a pitch shifter that moves each one further away. A duck control holds the echoes back while you play.",

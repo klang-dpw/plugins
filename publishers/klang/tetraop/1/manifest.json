@@ -4,7 +4,7 @@
   "revision": 1,
   "product": {
     "name": "TetraOP",
-    "maker": "Tilr",
+    "maker": "tiagolr",
     "tagline": "Four wavetable oscillators that can modulate each other.",
     "summary": "For basses, bells and metallic leads that move while you hold them. It joins the sweep of wavetables with the bite of FM.",
     "description": "Each of the four oscillators plays a wavetable, has up to sixteen voices of unison, and can bend or multiply any of the others. Ten ready layouts get you going, and a matrix lets you draw your own.\n\nModulation is dragged where you want it: envelopes, LFOs, macros, velocity and more, onto nearly any knob. Two filters and an effects page finish the sound.",
