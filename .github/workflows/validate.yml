@@ -10,7 +10,7 @@ concurrency: { group: validate, cancel-in-progress: false }
 jobs:
   validate:
     if: github.ref == 'refs/heads/main'
-    runs-on: ${{ github.event.schedule == '23 2 1 * *' && 'macos-15' || 'ubuntu-latest' }}
+    runs-on: ${{ github.event.schedule == '23 2 1 * *' && 'macos-26' || 'ubuntu-latest' }}
     timeout-minutes: 120
     outputs: { stops: "${{ steps.validate.outputs.stops }}" }
     steps:

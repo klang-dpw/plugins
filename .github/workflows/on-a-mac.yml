@@ -28,7 +28,7 @@ jobs:
             | jq -er --arg at "$COMMIT" 'select(.state == "open" and .base.ref == "main" and .head.sha == $at) | "author=\(.user.login)\nauthor_id=\(.user.id)"' >> "$GITHUB_OUTPUT"
   contents:
     needs: find
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 45
     permissions: { contents: read }
     steps:
@@ -49,7 +49,7 @@ jobs:
     needs: [find, contents]
     strategy:
       fail-fast: false
-      matrix: { include: [{ os: macos-15, as: ARM64 }, { os: macos-15-intel, as: X64 }] }
+      matrix: { include: [{ os: macos-26, as: ARM64 }, { os: macos-15-intel, as: X64 }] }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     permissions: { contents: read }
