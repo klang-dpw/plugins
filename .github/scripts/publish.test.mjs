@@ -50,6 +50,10 @@ let online = '';
 let since = '';
 before(() => {
   execFileSync('git', ['clone', '-q', top, HERE]);
+  // Its line is main, as on GitHub, whichever branch or commit is being tested: a clone takes the one it is made from.
+  git(HERE, 'checkout', '-qB', 'main');
+  git(HERE, 'update-ref', 'refs/remotes/origin/main', 'HEAD');
+  git(HERE, 'symbolic-ref', 'refs/remotes/origin/HEAD', 'refs/remotes/origin/main');
   execFileSync('git', ['init', '-q', '--bare', REMOTE]);
   for (const name of ['bin', 'home', 'reports']) mkdirSync(join(work, name));
   writeFileSync(join(work, 'bin/gh'), `#!/bin/bash\nprintf '%s\\n' "$*" >> "${work}/asked"\n`);
