@@ -64,8 +64,14 @@ before(() => {
   git(HERE, 'config', 'user.email', 'owner@example.org');
   for (const each of readdirSync(join(HERE, 'publishers/klang'), { withFileTypes: true }))
     if (each.isDirectory() && `klang/${each.name}` !== ID) rmSync(join(HERE, 'publishers/klang', each.name), { recursive: true });
-  const settings = join(HERE, 'feed/feed.json');
-  writeFileSync(settings, `${JSON.stringify({ ...JSON.parse(readFileSync(settings, 'utf8')), repository: `https://github.com/${REPOSITORY}` }, null, 2)}\n`);
+  // A feed of its own: what the real one signed and decided stays out of it.
+  for (const each of ['root', 'approvals']) rmSync(join(HERE, 'feed', each), { recursive: true, force: true });
+  const change = (name, more) => {
+    const at = join(HERE, 'feed', name);
+    writeFileSync(at, `${JSON.stringify({ ...JSON.parse(readFileSync(at, 'utf8')), ...more }, null, 2)}\n`);
+  };
+  change('feed.json', { identity: null, approved: null, repository: `https://github.com/${REPOSITORY}` });
+  change('decisions.json', { paused: [], resumed: [], withdrawn: [], unfit: [], floors: {}, byItself: [], accepted: [] });
   feed('pages');
   commit('One plugin');
 });
