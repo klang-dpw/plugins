@@ -43,6 +43,13 @@
       "why": "It is GPL 3. GitHub can't tell, as the text lies in Make/Skeleton/licenses and not where GitHub looks.",
       "by": "olofd",
       "until": "2027-06-21"
+    },
+    {
+      "id": "klang/noise-repellent",
+      "check": "rights.licence",
+      "why": "It is GPL 3 or later, as each source file says. GitHub can't tell, as the project's copy of the text has typing errors and lacks two passages. Nothing restrictive is added.",
+      "by": "olofd",
+      "until": "2027-06-21"
     }
   ]
 }
