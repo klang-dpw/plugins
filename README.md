@@ -11,8 +11,8 @@ reviewed it, what was approved, paused or withdrawn, and why.
 
 **[Browse the plugins](publishers/README.md)**
 
-> **Status: the feed is out, Klang's Store is not yet.** Since 23 December 2026 anyone can read the feed, signed, at
-> `https://feed.klang.dahlbom.io/`. The Klang that installs from it is still being tried, and is not released.
+> **Status: open.** Klang 0.6.1, released on 23 December 2026, installs these plugins from the signed feed at
+> `https://feed.klang.dahlbom.io/`, which anyone can read.
 
 ## What do you want to do?
 
