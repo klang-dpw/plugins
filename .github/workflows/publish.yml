@@ -39,6 +39,7 @@ jobs:
           ID: ${{ inputs.id }}
           REVISION: ${{ inputs.revision }}
           WHY: ${{ inputs.why }}
+          FILES_RELEASE: ${{ vars.FILES_RELEASE }}
       # The gate's App would send it (record, below). A pause that nobody writes down still goes on with each publishing.
       - if: inputs.id && steps.publish.outputs.since && vars.GATE_APP_ID == ''
         run: 'echo "::warning::It is paused. Write it down by hand, in a pull request: klang-feed pause $ID $REVISION --since $SINCE --why, with the same sentence."'
@@ -104,7 +105,7 @@ jobs:
         run: echo "::error::The variable FEED_ADDRESS doesn't say where Macs read the feed."; exit 1
       - if: vars[matrix.at]
         run: bash .github/scripts/read-back.sh "$AT"
-        env: { AT: "${{ vars[matrix.at] }}", TELLS: "${{ matrix.at == 'FEED_ADDRESS' }}", GH_TOKEN: "${{ github.token }}" }
+        env: { AT: "${{ vars[matrix.at] }}", TELLS: "${{ matrix.at == 'FEED_ADDRESS' }}", GH_TOKEN: "${{ github.token }}", FILES_RELEASE: "${{ vars.FILES_RELEASE }}" }
 
   # The pause that was published is written down where the next one who publishes finds it.
   record:

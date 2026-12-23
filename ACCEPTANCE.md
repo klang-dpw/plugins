@@ -7,6 +7,9 @@
   read is read first, and then named in `feed/feed.json`.
 - **From its maker's own GitHub release.** The package holds the address and the digest, never the program. A maker
   whose plugin lies elsewhere makes a release on GitHub, which needn't hold their source.
+- **A copy here, for when that is gone.** The feed's owner may keep the very same file, where the plugin's licence lets anyone
+  pass it on, with all the source it was built from beside it, whatever the licence; or where its maker agreed. Macs take it only
+  while its maker's own can't be had. A maker who would rather not says so, and it goes.
 - **Made for macOS**, as an Audio Unit, VST3 or CLAP, for Apple silicon, Intel or both.
 - **It works**: it loads, plays, shows its window and keeps its settings. What doesn't work is said in its notes.
 - **Its page is honest**, in our own words, with a real picture of its window, and nothing else in the picture's file.

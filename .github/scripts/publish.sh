@@ -46,7 +46,10 @@ else
   # have said. The tool reads all that was ever there, and knows ours by the signature.
   history=(--history)
 fi
-KLANG_FEED_ONLINE_KEY=$key klang-feed publish --to "$served" --reports "$reports" ${history[@]+"${history[@]}"} | tee "$RUNNER_TEMP/published"
+# The plugins this feed serves itself lie in a release elsewhere, where the owner puts them. It is only looked whether all are there.
+files=()
+if [ -n "${FILES_RELEASE:-}" ]; then files=(--files "$FILES_RELEASE"); fi
+GITHUB_TOKEN=$GH_TOKEN KLANG_FEED_ONLINE_KEY=$key klang-feed publish --to "$served" --reports "$reports" ${files[@]+"${files[@]}"} ${history[@]+"${history[@]}"} | tee "$RUNNER_TEMP/published"
 if grep -qE '^! (Another word than the last|[0-9]+ earlier words? of ours|.* was paused at )' "$RUNNER_TEMP/published"; then changed=true; fi
 # What the tool holds the folder with is no file of the feed.
 rm -f "$served/.publishing"

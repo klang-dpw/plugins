@@ -36,6 +36,12 @@ collaborators may propose. *Post* uses it when a proposal is closed, to judge it
 that a sender has pushed again; without it their proposal could be closed as unanswered. Neither reads or runs anything of a proposal. Until then such runs
 end as “Startup failure”, which does no harm.
 
+**The plugins this feed serves itself**, and their source, are too large for git and Pages. They lie in a release of a
+repository of their own, as nothing here can be added to a release once it is made. The variable `FILES_RELEASE` names it,
+`<owner>/<name>@<tag>`. After an approval that names a new one, and before it is merged, the owner puts it there:
+`GITHUB_TOKEN=$(gh auth token) klang-feed upload --files <owner>/<name>@<tag>`. *Publish* has no right to that repository, and
+stops where a file is missing.
+
 **Where it is served.** *Settings › Pages* takes its source from GitHub Actions, and its domain is the feed's own. The variables
 `FEED_ADDRESS` and `MIRROR_ADDRESS` are what Macs read from, and *Publish* reads both back. `MIRROR_BUCKET` and
 `MIRROR_ENDPOINT` name the mirror, any storage that speaks S3; its key, which may only write there, is `MIRROR_KEY_ID` and
