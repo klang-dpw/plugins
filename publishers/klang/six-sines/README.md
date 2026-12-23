@@ -28,7 +28,7 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 | Maker | BaconPaul |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer, FM |
-| Licence | [GPL-3.0-or-later](<https://github.com/baconpaul/six-sines/blob/v1.2.1/LICENSE.md>); its source is under MIT |
+| Licence | [GPL-3.0-or-later](<https://github.com/baconpaul/six-sines/blob/v1.2.1/resources/LICENSE_GPL3>); its source is under MIT |
 | Copyright | Copyright 2019-2020, Paul Walker |
 | Parts under other terms | JUCE 8: AGPL-3.0; sst-filters, sst-basic-blocks: GPL-3.0 |
 | Version | 1.2.1, of 2026-07-20 |

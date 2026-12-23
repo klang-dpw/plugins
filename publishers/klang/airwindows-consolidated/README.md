@@ -27,10 +27,10 @@ There are no meters and no graphs to steer by, which is the point. Pick one, rea
 | Maker | Airwindows and baconpaul |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Collection, Saturation, EQ, Compressor, Reverb |
-| Licence | [GPL-3.0-only](<https://github.com/baconpaul/airwin2rack/blob/DAWPlugin/LICENSE.md>); its source is under MIT |
+| Licence | [GPL-3.0-only](<https://github.com/baconpaul/airwin2rack/blob/DAWPlugin/res/LICENSE.gpl3>); its source is under MIT |
 | Copyright | Copyright 2019-2026, Paul Walker |
 | Parts under other terms | Airwindows algorithms, by Chris Johnson: MIT; JUCE 8: AGPL-3.0 |
-| Version | 2026.12.23, of 2024-04-23 |
+| Version | 2026.12.23, of 2026-12-23 |
 | Website | [www\.airwindows.com/](<https://www.airwindows.com/>) |
 | Manual | [github.com/baconpaul/airwin2rack/blob/main/doc/manualdaw.md](<https://github.com/baconpaul/airwin2rack/blob/main/doc/manualdaw.md>) |
 | Source | [github.com/baconpaul/airwin2rack](<https://github.com/baconpaul/airwin2rack>) |

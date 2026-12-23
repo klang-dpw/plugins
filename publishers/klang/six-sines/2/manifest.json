@@ -34,6 +34,7 @@
     "plugin": "GPL-3.0-or-later",
     "source": "MIT",
     "texts": [
+      "https://github.com/baconpaul/six-sines/blob/v1.2.1/resources/LICENSE_GPL3",
       "https://github.com/baconpaul/six-sines/blob/v1.2.1/LICENSE.md"
     ],
     "mustAccept": false,
@@ -163,8 +164,8 @@
         "basis": "licence",
         "reference": null,
         "source": {
-          "sha256": "a092c3d740ecc0f1736729ffbdb687b8308e4cf0086cd07466cdc3d9fdb1d98d",
-          "bytes": 78221769,
+          "sha256": "09f7351af729046a29273812662863507188c11ad7d87fe67d9a96d7252c1444",
+          "bytes": 69329901,
           "archive": "zip"
         }
       }

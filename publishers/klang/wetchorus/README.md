@@ -8,7 +8,7 @@
 
 For wide, watery guitar and electric piano with next to nothing to set. One knob goes from vibrato to chorus, and everything between is allowed.
 
-It follows the chorus circuit of a guitar combo of the 1970s, where one side stays dry and the other wavers, so the width comes from the room between them.
+It follows the chorus circuit of a guitar combo of the 1970s, where the sound is split in two voices that waver against each other, and the width comes from the distance between them. There is no dry sound in it, and a stereo track is made mono first.
 
 The usual switch between vibrato and chorus is a knob here. Slow speeds give a gentle detune, fast ones a proper wobble.
 
