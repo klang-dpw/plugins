@@ -82,6 +82,102 @@
       "why": "It is the very file of revision 1. With saved settings opened it sounds as before, so what it says of its controls is wrong at first, and not what it plays.",
       "by": "olofd",
       "until": "2027-06-21"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.channels",
+      "about": "Airwindows Consolidated (AU), Apple silicon",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.channels",
+      "about": "Airwindows Consolidated (AU), Intel",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.channels",
+      "about": "Airwindows Consolidated (VST3), Apple silicon",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.channels",
+      "about": "Airwindows Consolidated (VST3), Intel",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.controls",
+      "about": "Airwindows Consolidated (AU), Apple silicon",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.controls",
+      "about": "Airwindows Consolidated (AU), Intel",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.controls",
+      "about": "Airwindows Consolidated (VST3), Apple silicon",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.controls",
+      "about": "Airwindows Consolidated (VST3), Intel",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.state",
+      "about": "Airwindows Consolidated (AU), Apple silicon",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.state",
+      "about": "Airwindows Consolidated (AU), Intel",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.state",
+      "about": "Airwindows Consolidated (VST3), Apple silicon",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
+    },
+    {
+      "id": "klang/airwindows-consolidated",
+      "check": "works.state",
+      "about": "Airwindows Consolidated (VST3), Intel",
+      "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
+      "by": "olofd",
+      "until": "2027-01-31"
     }
   ]
 }
