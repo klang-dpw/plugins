@@ -39,8 +39,9 @@ end as “Startup failure”, which does no harm.
 **The plugins this feed serves itself**, and their source, are too large for git and Pages. They lie in a release of a
 repository of their own, as nothing here can be added to a release once it is made. The variable `FILES_RELEASE` names it,
 `<owner>/<name>@<tag>`. After an approval that names a new one, and before it is merged, the owner puts it there:
-`GITHUB_TOKEN=$(gh auth token) klang-feed upload --files <owner>/<name>@<tag>`. *Publish* has no right to that repository, and
-stops where a file is missing.
+`GITHUB_TOKEN=$(gh auth token) klang-feed upload --files <owner>/<name>@<tag>`. *Publish* has no right to that repository. A
+new approval waits until all of its files are there; what is out already goes on without them, and an issue says what is missing.
+Set the variable only once `tools.json` names `klang-feed` 0.1.3 or later: an older one doesn't know it, and publishes nothing.
 
 **Where it is served.** *Settings › Pages* takes its source from GitHub Actions, and its domain is the feed's own. The variables
 `FEED_ADDRESS` and `MIRROR_ADDRESS` are what Macs read from, and *Publish* reads both back. `MIRROR_BUCKET` and

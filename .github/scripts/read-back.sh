@@ -6,7 +6,7 @@ at=$1
 said="$RUNNER_TEMP/said"
 # Large files lie in a release, `owner/name@tag`, whichever address the rest is read from.
 files=()
-if [ -n "${FILES_RELEASE:-}" ]; then files=(--files "https://github.com/${FILES_RELEASE%@*}/releases/download/${FILES_RELEASE##*@}/"); fi
+if [ -n "${FILES_RELEASE:-}" ]; then files=(--files "$FILES_RELEASE"); fi
 # What GitHub serves may be ten minutes old.
 for try in 1 2 3 4; do
   if klang-feed status --at "$at" ${files[@]+"${files[@]}"} --within 1 > "$said"; then

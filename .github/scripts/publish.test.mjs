@@ -99,7 +99,9 @@ test('what is approved goes out, again every day, and a pause at once', () => {
   const first = publish();
   assert.strictEqual(first.status, 0, first.said);
   assert.match(published(), new RegExp(`approval 1: 1 package[\\s\\S]*${ID} 1`));
-  assert.strictEqual(publish().status, 0);
+  // Where its large files lie is handed on, and nobody is asked for none.
+  assert.strictEqual(publish({ FILES_RELEASE: 'acme/hosted@files' }).status, 0);
+  assert.notStrictEqual(publish({ FILES_RELEASE: 'no release' }).status, 0);
   // Added to, and never written over.
   assert.strictEqual(git(REMOTE, 'rev-list', '--count', 'published'), '2');
 
@@ -137,7 +139,7 @@ test('whoever watches it hears what is wrong, and nothing where nothing is', () 
   const [clone, served] = ['watched', 'read'].map((name) => join(work, name));
   execFileSync('git', ['clone', '-q', HERE, clone]);
   execFileSync('git', ['clone', '-q', '--branch', 'published', REMOTE, served]);
-  assert.deepStrictEqual(run('watch.sh', {}, [clone, served]), { status: 0, said: '' });
+  assert.deepStrictEqual(run('watch.sh', { FILES_RELEASE: 'acme/hosted@files' }, [clone, served]), { status: 0, said: '' });
   // What was decided and isn’t out yet is no fault of it.
   writeFileSync(join(HERE, 'feed/decisions.json'), git(REMOTE, 'show', `${git(REMOTE, 'branch', '--list', 'pause/*', '--format=%(refname:short)')}:feed/decisions.json`));
   commit('Pause it');

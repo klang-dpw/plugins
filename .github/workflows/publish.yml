@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 30
     environment: feed
     permissions: { contents: write, actions: read }
-    outputs: { is: "${{ steps.publish.outputs.is }}", changed: "${{ steps.publish.outputs.changed }}", since: "${{ steps.publish.outputs.since }}", commit: "${{ steps.from.outputs.commit }}" }
+    outputs: { is: "${{ steps.publish.outputs.is }}", changed: "${{ steps.publish.outputs.changed }}", amiss: "${{ steps.publish.outputs.amiss }}", since: "${{ steps.publish.outputs.since }}", commit: "${{ steps.from.outputs.commit }}" }
     steps:
       # All of its history: an approval says which commit it was made from.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -138,7 +138,7 @@ jobs:
   tell:
     needs: [sign, pages, mirror, read-back, record]
     # One that ran out of time counts as cancelled, and not as failed.
-    if: always() && (contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || needs.sign.outputs.changed == 'true')
+    if: always() && (contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || needs.sign.outputs.changed == 'true' || needs.sign.outputs.amiss == 'true')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions: { contents: read, issues: write }
@@ -149,6 +149,11 @@ jobs:
         run: |
           echo "Something was changed or taken away on the branch \`published\`. [This run]($RUN) went on from the last word that was ever there, so no pause was lost. Who wrote there, and how? [What to do](../blob/main/INCIDENTS.md#publishing-fails)." > "$RUNNER_TEMP/changed.md"
           bash .github/scripts/tell.sh "Somebody changed what is published" "$RUNNER_TEMP/changed.md"
+        env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
+      - if: needs.sign.outputs.amiss == 'true'
+        run: |
+          echo "A plugin or a source that this feed serves itself isn't where Macs look for it, or nobody could ask. [This run]($RUN) says which, in the step that publishes. The rest is out: [what to do](../blob/main/INCIDENTS.md#publishing-fails)." > "$RUNNER_TEMP/amiss.md"
+          bash .github/scripts/tell.sh "A file this feed serves itself is missing" "$RUNNER_TEMP/amiss.md"
         env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
       - if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
         run: |

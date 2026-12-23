@@ -30,6 +30,9 @@ publishing goes on with the pause and says so.
 klang-feed status --at <the feed's address>
 ```
 
+The plugins this feed serves itself lie elsewhere ([settings](settings/README.md)): here, and wherever `recover` or `publish` is
+named below, add `--files` with what the variable `FILES_RELEASE` says.
+
 It says `paused:`, `withdrawn:` or `withdrawn for ever:`, with the plugin and your sentence.
 
 **2 · Answer, and look.** Whoever reported it hears from you today: that you stopped it, and what to do on their own Mac, in the words
@@ -49,6 +52,9 @@ request, and **merging it publishes it**, within minutes.
 What `--why` says is what people read on their Macs: what it does, and what they should do now. A withdrawal goes by the
 file's digest, so it takes every package that has it. **Nothing is taken from anyone's Mac**: people remove it themselves.
 
+**A plugin this feed serves itself** also lies in the release that `FILES_RELEASE` names: once its withdrawal is out, delete it there.
+Macs that read the feed refuse it already.
+
 **After a withdrawal, approve**, the same day if you can, as [the owner's approval](REVIEWING.md#the-owners-approval) says. That makes it
 last for ever, whichever key is stolen later. It offers the version before it, or takes the plugin off the list where there
 is none.
@@ -67,7 +73,8 @@ approval, or a pause, only a machine elsewhere sees: [watch.sh](.github/scripts/
 | --- | --- |
 | A check refused | Read which. A digest that differs is never waved through |
 | GitHub turned off the scheduled workflows, as it does after 60 days with no activity | *Actions*, the workflow, *Enable*. Then start *Publish* by hand |
-| GitHub is down | Wait a day. From the third, publish by hand to the mirror (the same files at another host, which every Mac asks when the first doesn't answer), with the online key and the mirror's from their copies: `klang-feed publish --to` a copy of all that the mirror holds, or of the branch `published`, then copy it back, `metadata/timestamp.json` last. **Never into an empty folder**: that forgets each pause nobody merged yet. **What you paused there, GitHub doesn't know**: once it is back, start *Publish* by hand with the same plugin, revision and reason before anything else, or the next day's run ends it |
+| GitHub is down | Wait a day. From the third, publish by hand to the mirror (the same files at another host, which every Mac asks when the first doesn't answer), with the online key and the mirror's from their copies: `klang-feed publish --to` a copy of all that the mirror holds, or of the branch `published`, then copy it back, `metadata/timestamp.json` last. Leave out `--files` there only if the folder `files/` holds all that this feed serves itself: with it, GitHub is asked, and what the mirror has already goes on without an answer. **Never into an empty folder**: that forgets each pause nobody merged yet. **What you paused there, GitHub doesn't know**: once it is back, start *Publish* by hand with the same plugin, revision and reason before anything else, or the next day's run ends it |
+| *A file this feed serves itself is missing* | The run says which. `klang-feed upload` puts it there again ([settings](settings/README.md)), from a clone that has it in `files/` or from its maker. Where nobody could ask GitHub, look at the next run. Until then Macs have that plugin from its maker alone |
 | *Somebody changed what is published* | Something was changed or taken away on the branch `published`, which is only ever added to. Publishing put back every word that our key signed and went on from the last, so no pause was lost. Look at the history of the branch `published` for a commit that isn't *Publish*'s, and at who may write |
 | The published place was changed by somebody | `publish` says so, and refuses. Find out how first, and stop it. Then, from an up-to-date clone, `klang-feed publish --to … --repair`. It goes on with every pause that is still signed there. Where it asks whether this folder says all that was paused and withdrawn, look at the pull requests and at the workflow's log before you say yes. If it says to approve again, that takes the owner |
 | This repository was lost or damaged | A clone, brought up to date with `klang-feed recover --from <the feed's address>`. The history may be gone with it: then approve again before publishing. The `publisher.json` files are in no feed, so take them from any clone |

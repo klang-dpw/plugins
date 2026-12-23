@@ -7,7 +7,7 @@ clone=$1
 shift
 git -C "$clone" pull --quiet --ff-only
 files=()
-if [ -n "${FILES_RELEASE:-}" ]; then files=(--files "https://github.com/${FILES_RELEASE%@*}/releases/download/${FILES_RELEASE##*@}/"); fi
+if [ -n "${FILES_RELEASE:-}" ]; then files=(--files "$FILES_RELEASE"); fi
 code=0
 for at in "$@"; do
   klang-feed status --feed "$clone" --at "$at" ${files[@]+"${files[@]}"} --within 26 > /tmp/klang-watch.$$ || { code=1; echo "$at:"; grep '^!' /tmp/klang-watch.$$ || echo "It can't be read."; }
