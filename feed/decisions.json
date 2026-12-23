@@ -50,6 +50,38 @@
       "why": "It is GPL 3 or later, as each source file says. GitHub can't tell, as the project's copy of the text has typing errors and lacks two passages. Nothing restrictive is added.",
       "by": "olofd",
       "until": "2027-06-21"
+    },
+    {
+      "id": "klang/six-sines",
+      "check": "works.state",
+      "about": "Six Sines (AU), Intel",
+      "why": "It is the very file of revision 1. With saved settings opened it sounds as before, so what it says of its controls is wrong at first, and not what it plays.",
+      "by": "olofd",
+      "until": "2027-06-21"
+    },
+    {
+      "id": "klang/six-sines",
+      "check": "works.state",
+      "about": "Six Sines, Seven Outs (AU), Intel",
+      "why": "It is the very file of revision 1. With saved settings opened it sounds as before, so what it says of its controls is wrong at first, and not what it plays.",
+      "by": "olofd",
+      "until": "2027-06-21"
+    },
+    {
+      "id": "klang/six-sines",
+      "check": "works.state",
+      "about": "Six Sines (AU), Apple silicon",
+      "why": "It is the very file of revision 1. With saved settings opened it sounds as before, so what it says of its controls is wrong at first, and not what it plays.",
+      "by": "olofd",
+      "until": "2027-06-21"
+    },
+    {
+      "id": "klang/six-sines",
+      "check": "works.state",
+      "about": "Six Sines, Seven Outs (AU), Apple silicon",
+      "why": "It is the very file of revision 1. With saved settings opened it sounds as before, so what it says of its controls is wrong at first, and not what it plays.",
+      "by": "olofd",
+      "until": "2027-06-21"
     }
   ]
 }
