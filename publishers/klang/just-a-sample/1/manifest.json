@@ -1,0 +1,170 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/just-a-sample",
+  "revision": 1,
+  "product": {
+    "name": "Just a Sample",
+    "maker": "Binyamin Friedman",
+    "tagline": "Drop in one sound and play it, with nothing in the way.",
+    "summary": "For turning any recording into an instrument in seconds. Zoom in as far as you like, set where it starts, ends and loops, and play.",
+    "description": "Pitch can follow the speed as on a tape, or Bungee can keep the two apart, down to a hundredth of the speed. Make the selection very short and the sample becomes a waveform you can play like a synthesizer.\n\nReverb, distortion, EQ and chorus can be put in any order, and you can record straight into it. The sample is saved inside your project unless you ask it to refer to the file.",
+    "features": [
+      "One sample across the whole keyboard",
+      "Time and pitch apart from each other",
+      "Looping with its own start and release",
+      "Very short selections become a waveform",
+      "Four effects in any order",
+      "Light and dark window"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler"
+    ],
+    "notes": [
+      "It holds one sample at a time.",
+      "Keeping time and pitch apart takes a lot of processing power."
+    ]
+  },
+  "links": {
+    "website": "https://bobona.github.io/just-a-sample/",
+    "manual": "https://github.com/BOBONA/Just-a-Sample/blob/v1.3-latest/FEATURES.md",
+    "source": "https://github.com/BOBONA/Just-a-Sample"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/BOBONA/Just-a-Sample/blob/v1.3-latest/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2024 Binyamin Friedman",
+    "thirdParty": [
+      {
+        "name": "Bungee",
+        "licence": "MPL-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "808e3f69233def8d5d986cfb1af6f38dc32235bf1365abab6205ad06307a6b02",
+      "bytes": 64546,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1840,
+      "height": 920,
+      "alt": "The Just a Sample window with a drum loop loaded",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.3.3",
+    "tag": "v1.3-latest",
+    "publishedAt": "2026-03-14",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Just a Sample",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Just a Sample.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 18526897,
+        "reportedVersion": "1.3.3",
+        "components": [
+          {
+            "nativeId": "61756d75:42706632:4d616e75",
+            "name": "Just a Sample",
+            "plugin": "Just a Sample"
+          }
+        ]
+      },
+      {
+        "name": "Just a Sample.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 18554888,
+        "reportedVersion": "1.3.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d616e7542706632",
+            "name": "Just a Sample",
+            "plugin": "Just a Sample"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 14367237,
+          "sha256": "eb10bc401e1e565e7257fcf7f1c3b1e82a1aa7addcb5bd74b4dec0fe2b708f83",
+          "url": "https://github.com/BOBONA/Just-a-Sample/releases/download/v1.3-latest/Install.Just.a.Sample.macOS.v1.3.3.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Just a Sample.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Just a Sample.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/BOBONA/Just-a-Sample",
+    "tagPrefix": null,
+    "rolling": true
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/BOBONA/Just-a-Sample"
+      },
+      {
+        "title": "Its website",
+        "url": "https://bobona.github.io/just-a-sample/"
+      }
+    ]
+  }
+}
