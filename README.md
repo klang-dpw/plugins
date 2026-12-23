@@ -11,8 +11,8 @@ reviewed it, what was approved, paused or withdrawn, and why.
 
 **[Browse the plugins](publishers/README.md)**
 
-> **Status: being prepared.** The packages, the rules, the checks and the feed's [keys](KEYS.md) are here. Nothing is
-> published yet, so nothing is offered to anyone from here today. Where a page speaks of them, it says how they will work.
+> **Status: the feed is out, Klang's Store is not yet.** Since 23 December 2026 anyone can read the feed, signed, at
+> `https://feed.klang.dahlbom.io/`. The Klang that installs from it is still being tried, and is not released.
 
 ## What do you want to do?
 
@@ -61,12 +61,12 @@ installs them, which is public: [klang-feed](https://github.com/klang-dpw/klang-
 receipts an installer keeps of what it placed ([the format](https://github.com/klang-dpw/klang-feed/blob/main/spec/receipt/klang-receipt-4.md)); Klang writes them
 so from the version on that reads this feed.
 
-**That it is this feed.** Its identity stands in [KEYS.md](KEYS.md), on Klang's website, and in Klang. All three are the same, and the
-same as what `klang-verify` says first.
+**That it is this feed.** Its identity stands in [KEYS.md](KEYS.md), and is what `klang-verify` says first. It will stand in Klang and on
+Klang's website too, the same in all, once a Klang that reads this feed is released.
 
 **What was offered, and when.** The branch [`published`](../../tree/published) is what every Mac reads, and is only ever added to: its
 history is every word the feed ever said, each signed. `klang-feed status --at <its address> --identity <the identity>` reads it as a Mac
-does.
+does, with `https://feed.klang.dahlbom.io/` as its address.
 
 **That the owner approved it.** `feed/approvals/` has every approval, signed, with the commit it was made from. Before
 it first goes out, publishing makes it again from that commit, and stops where one letter differs.
