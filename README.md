@@ -11,8 +11,8 @@ reviewed it, what was approved, paused or withdrawn, and why.
 
 **[Browse the plugins](publishers/README.md)**
 
-> **Status: being prepared.** The packages, the rules and the checks are here. The feed's keys and its publishing are not
-> yet, so nothing is offered to anyone from here today. Where a page speaks of them, it says how they will work.
+> **Status: being prepared.** The packages, the rules, the checks and the feed's [keys](KEYS.md) are here. Nothing is
+> published yet, so nothing is offered to anyone from here today. Where a page speaks of them, it says how they will work.
 
 ## What do you want to do?
 
