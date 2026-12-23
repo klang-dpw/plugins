@@ -1,0 +1,176 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/signalizer",
+  "revision": 1,
+  "product": {
+    "name": "Signalizer",
+    "maker": "Janus Lynggaard Thorborg",
+    "tagline": "See your sound as a waveform, a stereo field or a spectrum.",
+    "summary": "For finding out what you hear. An oscilloscope, a stereo scope and a spectrum analyser share one window and leave the sound alone.",
+    "description": "The oscilloscope can lock on to a note, so that a bass line stands still while you look at it. The spectrum shows a line graph or a spectrogram over time, and lets you choose how it trades detail in pitch for detail in time.\n\nEvery view can be zoomed, coloured and set up closely, and the settings saved as presets. Move the pointer to the top of its window for the views and their settings.",
+    "features": [
+      "Oscilloscope that follows the pitch",
+      "Stereo scope with balance and correlation",
+      "Spectrum and spectrogram",
+      "Several tracks compared in one view",
+      "Built-in signal generator",
+      "Presets for each view"
+    ],
+    "categories": [
+      "Utility",
+      "Analyser"
+    ],
+    "notes": [
+      "Someone has reported that its window can’t be resized on a Mac."
+    ]
+  },
+  "links": {
+    "website": "https://jthorborg.com/index.html?ipage=signalizer",
+    "manual": null,
+    "source": "https://github.com/jthorborg/signalizer"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/jthorborg/signalizer/blob/v0.5.0/Make/Skeleton/licenses/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (C) 2016 Janus Lynggaard Thorborg",
+    "thirdParty": [
+      {
+        "name": "PFFFT",
+        "licence": "LicenseRef-FFTPACK"
+      },
+      {
+        "name": "DustFFT",
+        "licence": "LicenseRef-DustFFT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "0a91450402979fbe25825ad876e317d55dee76e02be70faec2610d4b14ee8d33",
+      "bytes": 148166,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1840,
+      "height": 947,
+      "alt": "The Signalizer window with its stereo scope, with a signal playing",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.5.0",
+    "tag": "v0.5.0",
+    "publishedAt": "2026-08-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Signalizer",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Signalizer.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 12124112,
+        "reportedVersion": "0.5.0",
+        "components": [
+          {
+            "nativeId": "61756678:5369676e:4c624a74",
+            "name": "Signalizer",
+            "plugin": "Signalizer"
+          }
+        ]
+      },
+      {
+        "name": "Signalizer.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 12205849,
+        "reportedVersion": "0.5.0",
+        "components": [
+          {
+            "nativeId": "5653545369676e7369676e616c697a65",
+            "name": "Signalizer",
+            "plugin": "Signalizer"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20892696,
+          "sha256": "98a4cd51266b2517b25a31c03fe29a7bd1d2d43032c3349bf0832b850977bdbc",
+          "url": "https://github.com/jthorborg/signalizer/releases/download/v0.5.0/Signalizer_MacOS_0.5.0.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Signalizer.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Signalizer.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/jthorborg/signalizer",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/jthorborg/signalizer"
+      },
+      {
+        "title": "Its website",
+        "url": "https://jthorborg.com/index.html?ipage=signalizer"
+      }
+    ]
+  }
+}
