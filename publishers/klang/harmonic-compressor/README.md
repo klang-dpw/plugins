@@ -44,7 +44,7 @@ The big transfer curve shows threshold, knee, ratio and the current level togeth
 
 ## Good to know
 
-- Its source is under the MIT licence. The plugin its maker offers for download has terms of its own: it is free to use, and may not be passed on.
+- Its source is under the MIT licence. The plugin its maker offers for download has terms of its own: it is free to use and to pass on as it is, and may not be sold.
 
 ## Without an installer
 

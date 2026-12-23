@@ -10,7 +10,7 @@
     {
       "id": "klang/harmonic-compressor",
       "check": "rights.licence",
-      "why": "It is MIT. GitHub can’t tell, as a note on its parts and its installers follows the licence.",
+      "why": "Its source is MIT. GitHub can’t tell, as a note on its parts and its installers follows the licence. The download is the maker’s freeware, as its page says.",
       "by": "olofd",
       "until": "2027-06-21"
     },
