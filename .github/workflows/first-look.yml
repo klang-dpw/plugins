@@ -25,7 +25,7 @@ jobs:
       - uses: ./.github/actions/tool
       # Its test host takes pictures since this commit, which no release of the tools has yet.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: { repository: klang-dpw/klang-feed, ref: b665fde914ba6cf0ad05095124cd9adc259bd027, path: tools, persist-credentials: false }
+        with: { repository: klang-dpw/klang-feed, ref: 0b409625cba3b6af84ad11fdcc91e64db6d3bac5, path: tools, persist-credentials: false }
       - run: |
           set -euo pipefail
           make -C tools/host build/klang-test-host ARCHS=x86_64
