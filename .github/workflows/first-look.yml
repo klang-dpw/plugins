@@ -1,0 +1,43 @@
+# A plugin that nobody packaged yet: measures its maker's files, plays it and takes a picture of its window, on a Mac that is
+# thrown away. So whoever writes its package runs nothing of it on their own. What runs here may be anything: there is no
+# secret beside it and it can write nothing. What it answers is a draft, which the gate looks at like anybody's.
+name: First look
+run-name: "First look: ${{ inputs.id || 'a try of itself' }}"
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "What it is to be called here, as klang/gate", required: true, type: string }
+      files: { description: "Its files' addresses in its maker's GitHub release, with a space between", required: true, type: string }
+  # A change to it shows here that it still works, with a plugin that is approved.
+  pull_request:
+    paths: [.github/workflows/first-look.yml, .github/scripts/first-look.sh]
+permissions: { contents: read }
+
+jobs:
+  look:
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    # Intel, as those Macs are the ones that are free; what is found out on Apple silicon is for “On a Mac”.
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: ./.github/actions/tool
+      # Its test host takes pictures since this commit, which no release of the tools has yet.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { repository: klang-dpw/klang-feed, ref: b665fde914ba6cf0ad05095124cd9adc259bd027, path: tools, persist-credentials: false }
+      - run: |
+          set -euo pipefail
+          make -C tools/host build/klang-test-host ARCHS=x86_64
+          command -v cwebp > /dev/null || brew install --quiet webp
+      - run: |
+          set -euo pipefail
+          read -ra files <<< "$FILES"
+          bash .github/scripts/first-look.sh "$RUNNER_TEMP/first-look" "$ID" "${files[@]}"
+        env:
+          ID: ${{ inputs.id || 'klang/try-of-itself' }}
+          FILES: ${{ inputs.files || 'https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip' }}
+          KLANG_TEST_HOST: ${{ github.workspace }}/tools/host/build/klang-test-host
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: first-look, path: "${{ runner.temp }}/first-look", if-no-files-found: error, retention-days: 30 }
