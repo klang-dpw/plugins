@@ -1,0 +1,208 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/sonobus",
+  "revision": 1,
+  "product": {
+    "name": "SonoBus",
+    "maker": "Sonosaurus",
+    "tagline": "Play and record with people elsewhere, straight from your session.",
+    "summary": "For rehearsing, recording or listening together when you aren’t in the same room. Agree on a group name, connect, and everybody hears everybody.",
+    "description": "Each person’s sound goes directly to the others, uncompressed or in a smaller stream for a slower line. You set level, pan, quality and delay for every person yourself, and can record them all on separate tracks.\n\nThere is a compressor, a gate and an EQ for what you send, a shared reverb, a metronome and a chat. People can join from the plugin or from SonoBus’s own app on a computer or phone.",
+    "features": [
+      "Groups with an optional password",
+      "From small streams to uncompressed sound",
+      "Level, pan and delay for each person",
+      "Recording with one file per person",
+      "Compressor, gate, EQ and reverb",
+      "A version for instrument tracks"
+    ],
+    "categories": [
+      "Utility"
+    ],
+    "notes": [
+      "What you send is not encrypted, so don’t use it for anything secret.",
+      "It needs a network. A server that its maker runs helps people in a group find each other.",
+      "It doesn’t remove echo: use headphones when a microphone is on.",
+      "SonoBusInstrument is the same plugin, for programs that want an instrument."
+    ]
+  },
+  "links": {
+    "website": "https://sonobus.net/",
+    "manual": "https://sonobus.net/sonobus_userguide.html",
+    "source": "https://github.com/sonosaurus/sonobus"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/sonosaurus/sonobus/blob/1.7.2/LICENSE",
+      "https://github.com/sonosaurus/sonobus/blob/1.7.2/LICENSE_EXCEPTION"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Opus",
+        "licence": "BSD-3-Clause"
+      },
+      {
+        "name": "AOO",
+        "licence": "BSD-3-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "429d7ce9e39871c9fbc7610ea977143777219de2010a12ebff2e12964eb5d44b",
+      "bytes": 35912,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1200,
+      "alt": "The SonoBus window before connecting, with its level, metronome and recording controls",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.7.2",
+    "tag": "1.7.2",
+    "publishedAt": "2023-12-11",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "AAX",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SonoBus",
+        "kind": "effect"
+      },
+      {
+        "name": "SonoBusInstrument",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "SonoBus.component",
+        "format": "AU",
+        "minimumMacos": "10.10",
+        "bytes": 52129572,
+        "reportedVersion": "1.7.2",
+        "components": [
+          {
+            "nativeId": "61756d66:4e427573:536f6e6f",
+            "name": "SonoBus",
+            "plugin": "SonoBus"
+          }
+        ]
+      },
+      {
+        "name": "SonoBus.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.10",
+        "bytes": 52160492,
+        "reportedVersion": "1.7.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb536f6e6f4e427573",
+            "name": "SonoBus",
+            "plugin": "SonoBus"
+          }
+        ]
+      },
+      {
+        "name": "SonoBusInstrument.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.10",
+        "bytes": 52160226,
+        "reportedVersion": "1.7.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb536f6e6f49427573",
+            "name": "SonoBusInstrument",
+            "plugin": "SonoBusInstrument"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 140693153,
+          "sha256": "4ba6eff849973238f45e0a3538b90c9a2d64c0b001d62882d0d337f46e0ddaa9",
+          "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-mac.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "SonoBus.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XCS435894D"
+        },
+        {
+          "bundle": "SonoBus.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XCS435894D"
+        },
+        {
+          "bundle": "SonoBusInstrument.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XCS435894D"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/sonosaurus/sonobus",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/sonosaurus/sonobus"
+      },
+      {
+        "title": "Its website",
+        "url": "https://sonobus.net/"
+      }
+    ]
+  }
+}
