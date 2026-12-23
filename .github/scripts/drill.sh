@@ -37,6 +37,8 @@ node -e '
   const at = "feed/decisions.json";
   writeFileSync(at, `${JSON.stringify({ ...JSON.parse(readFileSync(at, "utf8")), byItself: [] }, null, 2)}\n`);
 '
+# What the real feed serves itself lies in a release on the web, or doesn't yet: this one serves nobody's files.
+rm -f publishers/*/*/*/hosted.json
 klang-feed init --name "A drill" --no-passphrase > /dev/null
 git add --all
 git commit --quiet --signoff --message "A feed for the drill"
