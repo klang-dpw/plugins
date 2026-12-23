@@ -1,0 +1,163 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/noise-repellent",
+  "revision": 1,
+  "product": {
+    "name": "Noise Repellent",
+    "maker": "Luciano Dato",
+    "tagline": "Learns a noise, then takes it out.",
+    "summary": "For recordings with hiss, hum or a fan behind them. Play it a moment with only the noise, let it learn that, and turn the noise down.",
+    "description": "You see what comes in, the noise it has learned and what is left over, all in one graph. If there is no moment with only noise, it can follow the noise as it changes instead.\n\nYou can listen to what it takes away, so you hear at once when it starts eating into the voice. A curve lets you clean one part of the spectrum harder than another, and hum can be treated apart from hiss.",
+    "features": [
+      "Learns the noise from a quiet moment",
+      "Follows a noise that changes",
+      "Hum and hiss set apart",
+      "Listen to what is removed",
+      "A curve for how much, and where",
+      "A mode with little delay for playing live"
+    ],
+    "categories": [
+      "Noise reduction",
+      "Utility"
+    ],
+    "notes": [
+      "It needs macOS 26. Its maker aims at older ones too, but this version was built for 26 alone.",
+      "At the default settings it works about 92 ms behind, which your program makes up for in playback. Its low-latency mode is about 11 ms behind."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/lucianodato/noise-repellent/blob/v0.5.0/README.md",
+    "source": "https://github.com/lucianodato/noise-repellent"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/lucianodato/noise-repellent/blob/v0.5.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2026 Luciano Dato",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "f11b566b13513f57b33ab40307f6a3fd5db31d216ad77fbda54e53e590efbb1a",
+      "bytes": 33766,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 940,
+      "height": 560,
+      "alt": "The Noise Repellent window as it opens, with a chord playing and no noise learned yet",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.5.0",
+    "tag": "v0.5.0",
+    "publishedAt": "2026-12-13",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Noise Repellent",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Noise Repellent.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 15893076,
+        "reportedVersion": "0.5.0",
+        "components": [
+          {
+            "nativeId": "61756678:4e726570:4c644e52",
+            "name": "Noise Repellent",
+            "plugin": "Noise Repellent"
+          }
+        ]
+      },
+      {
+        "name": "Noise Repellent.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 16240429,
+        "reportedVersion": "0.5.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4c644e524e726570",
+            "name": "Noise Repellent",
+            "plugin": "Noise Repellent"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 17677398,
+          "sha256": "5a0c7b6ed92d9244bfd7fb6d7b960f923a4001b154e65601d7891af26a987f95",
+          "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.5.0/noise-repellent-macOS-Universal-0.5.0.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Noise Repellent.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Noise Repellent.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/lucianodato/noise-repellent",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/lucianodato/noise-repellent"
+      }
+    ]
+  }
+}
