@@ -1,0 +1,192 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/swanky-amp-free",
+  "revision": 1,
+  "product": {
+    "name": "Swanky Amp Free",
+    "maker": "Resonant DSP",
+    "tagline": "A tube amplifier that goes from glassy clean to thick drive.",
+    "summary": "For guitar that should answer to how hard you play. Set how many stages the preamp has, push the power amp, and let it sag.",
+    "description": "Instead of copying one amplifier it models tubes, tone stack and power stage, and gives you the controls to build your own from them. Stages, Overhead and Low Cut decide how the drive builds up, Tight and Sag how it feels.\n\nA cabinet is built in, with brightness and distance, and can be switched off if you use one of your own.",
+    "features": [
+      "One to five preamp stages",
+      "Separate preamp and power amp drive",
+      "Sag, from stiff to spongy",
+      "Built-in cabinet you can switch off",
+      "Ten factory presets",
+      "Automatic or fixed oversampling"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Distortion"
+    ],
+    "notes": [
+      "In your plugin list it is called Swanky Amp Free 2.",
+      "Up to once a day it looks on its maker’s website for a newer version when its window opens. That also lets the maker count installations."
+    ]
+  },
+  "links": {
+    "website": "https://resonantdsp.com/products/swanky-amp-free/",
+    "manual": "https://resonantdsp.com/manuals/swanky-amp-free/",
+    "source": "https://github.com/resonantdsp/SwankyAmp"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/resonantdsp/SwankyAmp/blob/v2.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "cab3877d52fe3fcb97f62d10697a369da601c28eb6ee042fa545ac090cbadfe6",
+      "bytes": 59212,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1728,
+      "height": 1024,
+      "alt": "The Swanky Amp Free window at its default settings, with a signal playing",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.0.1",
+    "tag": "v2.0.1",
+    "publishedAt": "2026-10-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Swanky Amp Free 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Swanky Amp Free 2.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 37432871,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "com.resonantdsp.swanky-amp-2",
+            "name": "Swanky Amp Free 2",
+            "plugin": "Swanky Amp Free 2"
+          }
+        ]
+      },
+      {
+        "name": "Swanky Amp Free 2.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 30752824,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:53774132:52736e74",
+            "name": "Swanky Amp Free 2",
+            "plugin": "Swanky Amp Free 2"
+          }
+        ]
+      },
+      {
+        "name": "Swanky Amp Free 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 37486887,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "8a6576c4f236f2efe439eed75c81ba10",
+            "name": "Swanky Amp Free 2",
+            "plugin": "Swanky Amp Free 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 71666125,
+          "sha256": "71bc4700e85d6d1edde77fb0db3beb8f3b24078171d49fa90d95b66062786ed3",
+          "url": "https://github.com/resonantdsp/SwankyAmp/releases/download/v2.0.1/swanky-amp-free-2.0.1-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Swanky Amp Free 2.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "U4JWU4JK99"
+        },
+        {
+          "bundle": "Swanky Amp Free 2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "U4JWU4JK99"
+        },
+        {
+          "bundle": "Swanky Amp Free 2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "U4JWU4JK99"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/resonantdsp/SwankyAmp",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/resonantdsp/SwankyAmp"
+      },
+      {
+        "title": "Its website",
+        "url": "https://resonantdsp.com/products/swanky-amp-free/"
+      }
+    ]
+  }
+}
