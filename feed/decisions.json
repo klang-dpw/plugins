@@ -36,6 +36,13 @@
       "why": "The same as on Intel, where its saved settings came back byte for byte, so it seems to be only the values it shows that are old. It was not looked at as closely here.",
       "by": "olofd",
       "until": "2027-06-21"
+    },
+    {
+      "id": "klang/signalizer",
+      "check": "rights.licence",
+      "why": "It is GPL 3. GitHub can't tell, as the text lies in Make/Skeleton/licenses and not where GitHub looks.",
+      "by": "olofd",
+      "until": "2027-06-21"
     }
   ]
 }
