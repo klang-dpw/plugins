@@ -45,20 +45,24 @@ processor=$(uname -m) # which this Mac has to be able to load
 seen=" "
 while IFS= read -r -d '' bundle; do
   name=$(basename "$bundle")
-  program=$(find "$bundle/Contents/MacOS" -type f -perm +111 2> /dev/null | head -1)
-  [ -n "$program" ] && [[ " $(lipo -archs "$program" 2> /dev/null) " == *" $processor "* ]] || continue
+  # Its own list says which file is its program: some makers leave out the mark that it can be run, and macOS loads it.
+  program="$bundle/Contents/MacOS/$(plutil -extract CFBundleExecutable raw "$bundle/Contents/Info.plist" 2> /dev/null || true)"
+  if [[ " $(lipo -archs "$program" 2> /dev/null || true) " != *" $processor "* ]]; then
+    echo "$bundle: nothing in it for $processor" | sed "s|^$work/open/||" >> "$found/skipped.txt"
+    continue
+  fi
   [[ $seen != *" ${name// /_} "* ]] || continue
   seen+="${name// /_} "
-  "$host" describe "$bundle" > "$found/tried/$name.json" 2> /dev/null || true
+  "$host" describe "$bundle" < /dev/null > "$found/tried/$name.json" 2> /dev/null || true
   while IFS= read -r native; do
     as="$found/tried/$name-$(printf %s "$native" | tr -c 'A-Za-z0-9.\n-' _)"
     code=0
-    "$host" play "$bundle" "$native" > "$as.play.json" 2> "$as.play.txt" || code=$?
+    "$host" play "$bundle" "$native" < /dev/null > "$as.play.json" 2> "$as.play.txt" || code=$?
     # A crash or a hang leaves no answer: how it ended is one.
     [ -s "$as.play.json" ] || echo "{\"problem\":\"It ended with $code and said nothing.\"}" > "$as.play.json"
     [[ $bundle == *.vst3 ]] || continue
     mkdir -p "$work/picture"
-    if "$host" picture "$bundle" "$native" "$work/picture" > "$as.picture.json" 2> "$as.picture.txt"; then
+    if "$host" picture "$bundle" "$native" "$work/picture" < /dev/null > "$as.picture.json" 2> "$as.picture.txt"; then
       picture="$found/pictures/$(basename "$name" .vst3 | tr 'A-Z ' 'a-z-').png"
       mv "$work/picture/picture.png" "$picture"
       # As wide as the others in the catalog, at most.
@@ -70,3 +74,10 @@ done < <(find "$work/open" \( -name '*.app' -prune \) -o \( -name '*.vst3' -o -n
 
 klang-feed new "$id" "${arguments[@]}"
 ditto "drafts/$id" "$found/draft"
+
+# Whoever only sees that it ended well has to be right about that.
+played=$(find "$found/tried" -name '*.play.json' -exec jq -r 'select(.problem == null) | "1"' {} + | wc -l | tr -d ' ')
+pictures=$(find "$found/pictures" -name '*.png' | wc -l | tr -d ' ')
+echo "$played played, $pictures pictured, $(cat "$found/skipped.txt" 2> /dev/null | wc -l | tr -d ' ') skipped"
+[ "$played" -gt 0 ] || { echo "::error::Nothing of it played. See tried/ and skipped.txt."; exit 1; }
+[ "$pictures" -gt 0 ] || echo "::warning::There is no picture of its window: it has no VST3 that shows one here."
