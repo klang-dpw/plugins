@@ -4,7 +4,7 @@
 
 **Six sine waves, modulating each other in every direction.**
 
-![The Six Sines window at its default settings](<1/media/editor.webp>)
+![The Six Sines window at its default settings](<2/media/editor.webp>)
 
 A compact synthesizer that explores phase, frequency and amplitude modulation between six operators, laid out as a matrix you can see.
 
@@ -28,8 +28,9 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 | Maker | BaconPaul |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer, FM |
-| Licence | [MIT](<https://github.com/baconpaul/six-sines/blob/v1.2.1/LICENSE.md>) |
+| Licence | [GPL-3.0-or-later](<https://github.com/baconpaul/six-sines/blob/v1.2.1/LICENSE.md>); its source is under MIT |
 | Copyright | Copyright 2019-2020, Paul Walker |
+| Parts under other terms | JUCE 8: AGPL-3.0; sst-filters, sst-basic-blocks: GPL-3.0 |
 | Version | 1.2.1, of 2026-07-20 |
 | Website | [github.com/baconpaul/six-sines](<https://github.com/baconpaul/six-sines>) |
 | Manual | [github.com/baconpaul/six-sines/blob/main/doc/manual.md](<https://github.com/baconpaul/six-sines/blob/main/doc/manual.md>) |
@@ -37,10 +38,11 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 | Formats | AU, VST3 |
 | Its maker also has | CLAP, Standalone |
 | Oldest macOS | 10.15 |
+| This feed serves its files | Its licence lets anyone pass it on |
 | Newer versions are looked for at | [github.com/baconpaul/six-sines](<https://github.com/baconpaul/six-sines>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 128 MB |
-| Package | `klang/six-sines`, revision 1 |
+| Package | `klang/six-sines`, revision 2 |
 
 ## Good to know
 

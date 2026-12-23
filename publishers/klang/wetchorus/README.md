@@ -4,7 +4,7 @@
 
 **Chorus and vibrato from the amplifiers of the 1970s.**
 
-![The WetChorus window: two knobs, a switch and three level meters](<1/media/wetchorus.webp>)
+![The WetChorus window: two knobs, a switch and three level meters](<2/media/wetchorus.webp>)
 
 For wide, watery guitar and electric piano with next to nothing to set. One knob goes from vibrato to chorus, and everything between is allowed.
 
@@ -29,15 +29,17 @@ The usual switch between vibrato and chorus is a knob here. Slow speeds give a g
 | Type | Effect: Modulation, Guitar |
 | Licence | [MIT](<https://github.com/yonie/WetChorus/blob/v1.1.1/LICENSE>) |
 | Copyright | Copyright (c) 2026 Ronald Klarenbeek (Yonie) |
+| Parts under other terms | VST3 SDK, by Steinberg: MIT; VSTGUI, by Steinberg: BSD-3-Clause; AudioUnitSDK, by Apple: Apache-2.0 |
 | Version | 1.1.1, of 2026-11-20 |
 | Website | [wetvst.com/wetchorus/](<https://wetvst.com/wetchorus/>) |
 | Source | [github.com/yonie/WetChorus](<https://github.com/yonie/WetChorus>) |
 | Formats | AU, VST3 |
 | Oldest macOS | 10.13 |
+| This feed serves its files | Its licence lets anyone pass it on |
 | Newer versions are looked for at | [github.com/yonie/WetChorus](<https://github.com/yonie/WetChorus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/wetchorus`, revision 1 |
+| Package | `klang/wetchorus`, revision 2 |
 
 ## Good to know
 

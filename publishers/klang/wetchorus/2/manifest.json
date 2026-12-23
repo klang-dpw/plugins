@@ -1,0 +1,184 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wetchorus",
+  "revision": 2,
+  "product": {
+    "name": "WetChorus",
+    "maker": "Ronald Klarenbeek",
+    "tagline": "Chorus and vibrato from the amplifiers of the 1970s.",
+    "summary": "For wide, watery guitar and electric piano with next to nothing to set. One knob goes from vibrato to chorus, and everything between is allowed.",
+    "description": "It follows the chorus circuit of a guitar combo of the 1970s, where one side stays dry and the other wavers, so the width comes from the room between them.\n\nThe usual switch between vibrato and chorus is a knob here. Slow speeds give a gentle detune, fast ones a proper wobble.",
+    "features": [
+      "Blends from vibrato to chorus",
+      "Speed from drift to wobble",
+      "Full or subtle depth",
+      "Input and output meters",
+      "Window from 50% to 125%"
+    ],
+    "categories": [
+      "Modulation",
+      "Guitar"
+    ],
+    "notes": [
+      "Its depth switch has two positions and nothing between."
+    ]
+  },
+  "links": {
+    "website": "https://wetvst.com/wetchorus/",
+    "manual": null,
+    "source": "https://github.com/yonie/WetChorus"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/yonie/WetChorus/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Ronald Klarenbeek (Yonie)",
+    "thirdParty": [
+      {
+        "name": "VST3 SDK, by Steinberg",
+        "licence": "MIT"
+      },
+      {
+        "name": "VSTGUI, by Steinberg",
+        "licence": "BSD-3-Clause"
+      },
+      {
+        "name": "AudioUnitSDK, by Apple",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "bca430c1506826b068e2d290f0194eabf873b0bb15019dccad70a76830ffa9f6",
+      "bytes": 57578,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1152,
+      "height": 768,
+      "alt": "The WetChorus window: two knobs, a switch and three level meters",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-11-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WetChorus",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WetChorus.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 7083076,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:57636872:57657456",
+            "name": "WetChorus",
+            "plugin": "WetChorus"
+          }
+        ]
+      },
+      {
+        "name": "WetChorus.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 13635442,
+        "reportedVersion": "1.1.1.0",
+        "components": [
+          {
+            "nativeId": "7e31b4c25a0e4f91c38d760214ba9e58",
+            "name": "WetChorus",
+            "plugin": "WetChorus"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10180758,
+          "sha256": "fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a",
+          "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WetChorus.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        },
+        {
+          "bundle": "WetChorus.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        }
+      ],
+      "permission": {
+        "basis": "licence",
+        "reference": null,
+        "source": {
+          "sha256": "b5353381746ef73b753609b3bf12f147055f7bb973be0b868eb23894b0a20473",
+          "bytes": 83932225,
+          "archive": "zip"
+        }
+      }
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yonie/WetChorus",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yonie/WetChorus"
+      },
+      {
+        "title": "Its website",
+        "url": "https://wetvst.com/wetchorus/"
+      }
+    ]
+  }
+}

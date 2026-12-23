@@ -1,0 +1,13 @@
+{
+  "format": "klang-hosted/1",
+  "files": [
+    {
+      "sha256": "fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a",
+      "from": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip"
+    },
+    {
+      "sha256": "b5353381746ef73b753609b3bf12f147055f7bb973be0b868eb23894b0a20473",
+      "from": "https://github.com/klang-dpw/hosted/releases/download/files/b5353381746ef73b753609b3bf12f147055f7bb973be0b868eb23894b0a20473.b5353381746ef73b753609b3bf12f147055f7bb973be0b868eb23894b0a20473.zip"
+    }
+  ]
+}

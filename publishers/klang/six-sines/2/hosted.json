@@ -1,0 +1,13 @@
+{
+  "format": "klang-hosted/1",
+  "files": [
+    {
+      "sha256": "2da3de486551da88e06162a90ef917019c46a25c01d1ec0cdf5e0416b7394d6c",
+      "from": "https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg"
+    },
+    {
+      "sha256": "a092c3d740ecc0f1736729ffbdb687b8308e4cf0086cd07466cdc3d9fdb1d98d",
+      "from": "https://github.com/klang-dpw/hosted/releases/download/files/a092c3d740ecc0f1736729ffbdb687b8308e4cf0086cd07466cdc3d9fdb1d98d.a092c3d740ecc0f1736729ffbdb687b8308e4cf0086cd07466cdc3d9fdb1d98d.zip"
+    }
+  ]
+}

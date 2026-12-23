@@ -1,0 +1,13 @@
+{
+  "format": "klang-hosted/1",
+  "files": [
+    {
+      "sha256": "3f879f88d050b8fc7dc1353d87932053352253698acc5b3a3a5403be3b9be3e6",
+      "from": "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-23-3117e4a.dmg"
+    },
+    {
+      "sha256": "3780ce2b8a485b59752fdf9510b22a3363457c2b0c95e43a6dbf7a4f8c3ed729",
+      "from": "https://github.com/klang-dpw/hosted/releases/download/files/3780ce2b8a485b59752fdf9510b22a3363457c2b0c95e43a6dbf7a4f8c3ed729.3780ce2b8a485b59752fdf9510b22a3363457c2b0c95e43a6dbf7a4f8c3ed729.zip"
+    }
+  ]
+}

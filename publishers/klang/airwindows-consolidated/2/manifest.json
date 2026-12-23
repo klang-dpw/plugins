@@ -1,0 +1,182 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/airwindows-consolidated",
+  "revision": 2,
+  "product": {
+    "name": "Airwindows Consolidated",
+    "maker": "Airwindows and baconpaul",
+    "tagline": "Hundreds of characterful effects from one developer, in a single plugin.",
+    "summary": "A browser for the whole Airwindows collection: consoles, tapes, reverbs, compressors, dithers and oddities, each with its own notes from the author.",
+    "description": "Airwindows is known for small effects that each do one thing with conviction. This plugin gathers all of them behind one interface with search, favourites, collections and the author's own explanation beside the controls.\n\nThere are no meters and no graphs to steer by, which is the point. Pick one, read what it is for, and listen.",
+    "features": [
+      "The complete Airwindows collection in one plugin",
+      "Browse by category or search by name",
+      "Author's notes shown beside each effect",
+      "Favourites and curated collections",
+      "Resizable interface with light and dark modes"
+    ],
+    "categories": [
+      "Collection",
+      "Saturation",
+      "EQ",
+      "Compressor",
+      "Reverb"
+    ],
+    "notes": [
+      "Its maker replaces the download every few days and keeps no older one. Klang keeps this one, with its source."
+    ]
+  },
+  "links": {
+    "website": "https://www.airwindows.com/",
+    "manual": "https://github.com/baconpaul/airwin2rack/blob/main/doc/manualdaw.md",
+    "source": "https://github.com/baconpaul/airwin2rack"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-only",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/baconpaul/airwin2rack/blob/DAWPlugin/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2019-2026, Paul Walker",
+    "thirdParty": [
+      {
+        "name": "Airwindows algorithms, by Chris Johnson",
+        "licence": "MIT"
+      },
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9345f8e5b594bbfba0ad5070b9dea9c27b7e95e64af749dc9f99e35b0a2e51aa",
+      "bytes": 167188,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 1200,
+      "alt": "The Airwindows Consolidated window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2026.12.23",
+    "tag": "DAWPlugin",
+    "publishedAt": "2024-04-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Airwindows Consolidated",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Airwindows Consolidated.component",
+        "format": "AU",
+        "minimumMacos": "10.11",
+        "bytes": 38252244,
+        "reportedVersion": "1.2026.358",
+        "components": [
+          {
+            "nativeId": "61756678:616c4658:44746872",
+            "name": "Airwindows Consolidated",
+            "plugin": "Airwindows Consolidated"
+          }
+        ]
+      },
+      {
+        "name": "Airwindows Consolidated.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.11",
+        "bytes": 38846773,
+        "reportedVersion": "1.2026.358",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb44746872616c4658",
+            "name": "Airwindows Consolidated",
+            "plugin": "Airwindows Consolidated"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 51933531,
+          "sha256": "3f879f88d050b8fc7dc1353d87932053352253698acc5b3a3a5403be3b9be3e6",
+          "url": "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-23-3117e4a.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Airwindows Consolidated.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        },
+        {
+          "bundle": "Airwindows Consolidated.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        }
+      ],
+      "permission": {
+        "basis": "licence",
+        "reference": null,
+        "source": {
+          "sha256": "3780ce2b8a485b59752fdf9510b22a3363457c2b0c95e43a6dbf7a4f8c3ed729",
+          "bytes": 167212318,
+          "archive": "zip"
+        }
+      }
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/baconpaul/airwin2rack",
+    "tagPrefix": null,
+    "rolling": true
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/baconpaul/airwin2rack"
+      }
+    ]
+  }
+}
