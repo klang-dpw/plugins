@@ -1,0 +1,167 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/oi-grandad",
+  "revision": 1,
+  "product": {
+    "name": "Oi, Grandad!",
+    "maker": "Modular Samples",
+    "tagline": "A granular synthesizer for turning any recording into something else.",
+    "summary": "Drop in a sound, a voice, a chord or a door, and play it as clouds of tiny pieces. It suits textures, drones and happy accidents more than tunes.",
+    "description": "Four voices each hold a recording of their own. For each you choose where in it to play, how large the grains are, how far they scatter and which way they run, and the voices can take turns or fade into each other.\n\nTwelve modulators can be started one by one and sent to nearly everything. When you run out of ideas, the dice will have some.",
+    "features": [
+      "Four granular voices",
+      "Twelve modulators and a matrix",
+      "A resonator for each voice",
+      "Several playheads at once",
+      "Hold a note with one button",
+      "Random settings within limits you choose"
+    ],
+    "categories": [
+      "Instrument",
+      "Sound design",
+      "Ambient"
+    ],
+    "notes": [
+      "It has no sounds of its own. It is silent until you drop a recording into a voice.",
+      "Eight of its controls, Slot 1 to Slot 8, can show other values after a project is opened again."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/publicsamples/Oi-Grandad/wiki",
+    "source": "https://github.com/publicsamples/Oi-Grandad"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/publicsamples/Oi-Grandad/blob/v2.5.3/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "HISE",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "3405a1528636a63fb62ba590d3e5116670beb57dafc9dfc5141f2fabe23380ce",
+      "bytes": 162734,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1440,
+      "alt": "The Oi, Grandad! window with an empty first voice",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.5.3",
+    "tag": "v2.5.3",
+    "publishedAt": "2026-12-06",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "oi grandad",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "oi grandad.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 64983643,
+        "reportedVersion": "2.5.3",
+        "components": [
+          {
+            "nativeId": "61756d75:4d736f67:4d736d73",
+            "name": "oi grandad",
+            "plugin": "oi grandad"
+          }
+        ]
+      },
+      {
+        "name": "oi grandad.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 64981306,
+        "reportedVersion": "2.5.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d736d734d736f67",
+            "name": "oi grandad",
+            "plugin": "oi grandad"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 114796942,
+          "sha256": "ead4dedd5ff647e15c876fd07a956590f2a7a2fb3c700eff2b9cc5436594ae28",
+          "url": "https://github.com/publicsamples/Oi-Grandad/releases/download/v2.5.3/OiGrandad-Mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "oi grandad.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "F38B5MUZNM"
+        },
+        {
+          "bundle": "oi grandad.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "F38B5MUZNM"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/publicsamples/Oi-Grandad",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/publicsamples/Oi-Grandad"
+      }
+    ]
+  }
+}
