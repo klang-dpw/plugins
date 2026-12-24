@@ -1,0 +1,191 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/celine",
+  "revision": 1,
+  "product": {
+    "name": "Céline",
+    "maker": "Céline Audio",
+    "tagline": "Draw a circuit, and play through it.",
+    "summary": "For everyone who has wondered what another capacitor would do. Put parts on a sheet, wire them up, and hear your own preamp or distortion pedal at once.",
+    "description": "Pick resistors, transistors, valves and op-amps from a list, connect them, and press Rebuild. The circuit is then worked out live for every sample that passes, and each knob you drew becomes a real one along the bottom of the window.\n\nProbes show the voltage anywhere in the drawing while you play. It is a fine way to learn how a circuit works, and a finished one can be taken to a program for circuit boards.",
+    "features": [
+      "Transistors, valves, op-amps and transformers",
+      "Your knobs and switches as live controls",
+      "Scope with up to 12 probes",
+      "Oversampling up to 16 times",
+      "Drawings saved in a library",
+      "Export to KiCad"
+    ],
+    "categories": [
+      "Distortion",
+      "Guitar",
+      "Modular"
+    ],
+    "notes": [
+      "Turn your speakers down first. A wrong value in a circuit can make it very loud.",
+      "Oversampling is off when it opens. Turned up in its settings, a distorting circuit sounds cleaner, and takes more of the processor."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Celine-audio/Celine"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0-only",
+    "source": "AGPL-3.0-only",
+    "texts": [
+      "https://github.com/Celine-audio/Celine/blob/v1.5.2/COPYING",
+      "https://github.com/Celine-audio/Celine/blob/v1.5.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (C) 2026 Céline Audio",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "f3d8f4a9ed4e68b405a5f73c58626ca2c8a2c2f231b823b112c63b67da7ae7fa",
+      "bytes": 65388,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1060,
+      "height": 752,
+      "alt": "The Céline window with a small circuit: a resistor, two diodes and a volume knob between input and output",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.5.2",
+    "tag": "v1.5.2",
+    "publishedAt": "2026-12-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX",
+      "LV2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Celine",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Celine.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 20562092,
+        "reportedVersion": "1.5.2",
+        "components": [
+          {
+            "nativeId": "com.celineaudio.Celine",
+            "name": "Celine",
+            "plugin": "Celine"
+          }
+        ]
+      },
+      {
+        "name": "Celine.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 20576697,
+        "reportedVersion": "1.5.2",
+        "components": [
+          {
+            "nativeId": "61756678:43454e31:43656c69",
+            "name": "Celine",
+            "plugin": "Celine"
+          }
+        ]
+      },
+      {
+        "name": "Celine.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 20691981,
+        "reportedVersion": "1.5.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43656c6943454e31",
+            "name": "Celine",
+            "plugin": "Celine"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 52718765,
+          "sha256": "930f2c13d8cae380c02554a00e23aa40d855322768839cbeb0fdeef08877bed2",
+          "url": "https://github.com/Celine-audio/Celine/releases/download/v1.5.2/Celine-1.5.2-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Celine.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Celine.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Celine.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Celine-audio/Celine",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Celine-audio/Celine"
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Céline
+
+**Draw a circuit, and play through it.**
+
+![The Céline window with a small circuit: a resistor, two diodes and a volume knob between input and output](<1/media/celine.webp>)
+
+For everyone who has wondered what another capacitor would do. Put parts on a sheet, wire them up, and hear your own preamp or distortion pedal at once.
+
+Pick resistors, transistors, valves and op-amps from a list, connect them, and press Rebuild. The circuit is then worked out live for every sample that passes, and each knob you drew becomes a real one along the bottom of the window.
+
+Probes show the voltage anywhere in the drawing while you play. It is a fine way to learn how a circuit works, and a finished one can be taken to a program for circuit boards.
+
+## What it offers
+
+- Transistors, valves, op-amps and transformers
+- Your knobs and switches as live controls
+- Scope with up to 12 probes
+- Oversampling up to 16 times
+- Drawings saved in a library
+- Export to KiCad
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Céline Audio |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Effect: Distortion, Guitar, Modular |
+| Licence | [AGPL-3.0-only](<https://github.com/Celine-audio/Celine/blob/v1.5.2/COPYING>) |
+| Copyright | Copyright (C) 2026 Céline Audio |
+| Version | 1.5.2, of 2026-12-22 |
+| Source | [github.com/Celine-audio/Celine](<https://github.com/Celine-audio/Celine>) |
+| Formats | CLAP, AU, VST3 |
+| Its maker also has | AAX, LV2, Standalone |
+| Oldest macOS | 11.0 |
+| Newer versions are looked for at | [github.com/Celine-audio/Celine](<https://github.com/Celine-audio/Celine>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 62 MB |
+| Package | `klang/celine`, revision 1 |
+
+## Good to know
+
+- Turn your speakers down first. A wrong value in a circuit can make it very loud.
+- Oversampling is off when it opens. Turned up in its settings, a distorting circuit sounds cleaner, and takes more of the processor.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `Celine-1.5.2-macOS.zip` from [github.com/Celine-audio/Celine/releases/download/v1.5.2/Celine-1.5.2-macOS.zip](<https://github.com/Celine-audio/Celine/releases/download/v1.5.2/Celine-1.5.2-macOS.zip>), 53 MB<br>SHA-256 `930f2c13d8cae380c02554a00e23aa40d855322768839cbeb0fdeef08877bed2`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `Celine.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
+   - `Celine.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `Celine.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `Celine.clap` | Celine | `com.celineaudio.Celine` | 1.5.2 | By no developer (ad-hoc) |
+| `Celine.component` | Celine | `61756678:43454e31:43656c69` | 1.5.2 | By no developer (ad-hoc) |
+| `Celine.vst3` | Celine | `abcdef019182faeb43656c6943454e31` | 1.5.2 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
