@@ -1,0 +1,160 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/sirial",
+  "revision": 1,
+  "product": {
+    "name": "Sirial",
+    "maker": "tiagolr",
+    "tagline": "A delay whose echoes you place one by one.",
+    "summary": "For echoes that play a rhythm of their own around a voice, a guitar or a drum. Drag up to 16 of them to where they should fall, and set how loud each one is.",
+    "description": "Left and right can have patterns of their own, or throw the echoes from side to side. Since each echo is made from the one before it, they darken and fade the way a real delay does, instead of sounding like copies.\n\nDamping, saturation and a little blur colour the repeats, and ducking keeps them out of the way while the music plays.",
+    "features": [
+      "Up to 16 echoes, each placed by hand",
+      "Separate patterns for left and right",
+      "Echoes that cross from side to side",
+      "Reverse",
+      "Damping, saturation, movement and blur",
+      "Ducking"
+    ],
+    "categories": [
+      "Delay",
+      "Modulation"
+    ],
+    "notes": [
+      "With much feedback and saturation the echoes can grow louder than the music. Turn the feedback down first."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/tiagolr/sirial/blob/v1.1.1/README.md",
+    "source": "https://github.com/tiagolr/sirial"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/sirial/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c5cfbfd8870e912d36b97aa789b3e403b68a93490c07b68bf95a4072016f3c48",
+      "bytes": 19246,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 775,
+      "height": 360,
+      "alt": "The Sirial window: four blue echoes standing on a time line, with knobs for mix, feedback and ducking below",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-03-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Sirial",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Sirial.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 10725208,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:73697269:54696c72",
+            "name": "Sirial",
+            "plugin": "Sirial"
+          }
+        ]
+      },
+      {
+        "name": "Sirial.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 10753616,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7273697269",
+            "name": "Sirial",
+            "plugin": "Sirial"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 7853482,
+          "sha256": "8b824a76797d7d4310f673818c7794cf958215e435b35b4396db6beaa0a871fa",
+          "url": "https://github.com/tiagolr/sirial/releases/download/v1.1.1/sirial-macos-v1.1.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Sirial.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Sirial.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/sirial",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/sirial"
+      }
+    ]
+  }
+}

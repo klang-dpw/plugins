@@ -1,0 +1,62 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Sirial
+
+**A delay whose echoes you place one by one.**
+
+![The Sirial window: four blue echoes standing on a time line, with knobs for mix, feedback and ducking below](<1/media/sirial.webp>)
+
+For echoes that play a rhythm of their own around a voice, a guitar or a drum. Drag up to 16 of them to where they should fall, and set how loud each one is.
+
+Left and right can have patterns of their own, or throw the echoes from side to side. Since each echo is made from the one before it, they darken and fade the way a real delay does, instead of sounding like copies.
+
+Damping, saturation and a little blur colour the repeats, and ducking keeps them out of the way while the music plays.
+
+## What it offers
+
+- Up to 16 echoes, each placed by hand
+- Separate patterns for left and right
+- Echoes that cross from side to side
+- Reverse
+- Damping, saturation, movement and blur
+- Ducking
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | tiagolr |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Effect: Delay, Modulation |
+| Licence | [GPL-3.0](<https://github.com/tiagolr/sirial/blob/v1.1.1/LICENSE>) |
+| Version | 1.1.1, of 2026-03-22 |
+| Manual | [github.com/tiagolr/sirial/blob/v1.1.1/README.md](<https://github.com/tiagolr/sirial/blob/v1.1.1/README.md>) |
+| Source | [github.com/tiagolr/sirial](<https://github.com/tiagolr/sirial>) |
+| Formats | AU, VST3 |
+| Oldest macOS | 10.13 |
+| Newer versions are looked for at | [github.com/tiagolr/sirial](<https://github.com/tiagolr/sirial>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 21 MB |
+| Package | `klang/sirial`, revision 1 |
+
+## Good to know
+
+- With much feedback and saturation the echoes can grow louder than the music. Turn the feedback down first.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `sirial-macos-v1.1.1.zip` from [github.com/tiagolr/sirial/releases/download/v1.1.1/sirial-macos-v1.1.1.zip](<https://github.com/tiagolr/sirial/releases/download/v1.1.1/sirial-macos-v1.1.1.zip>), 8 MB<br>SHA-256 `8b824a76797d7d4310f673818c7794cf958215e435b35b4396db6beaa0a871fa`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `Sirial.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `Sirial.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `Sirial.component` | Sirial | `61756678:73697269:54696c72` | 1.1.1 | By no developer (ad-hoc) |
+| `Sirial.vst3` | Sirial | `abcdef019182faeb54696c7273697269` | 1.1.1 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
