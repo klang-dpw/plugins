@@ -1,0 +1,206 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/cdp-plugin",
+  "revision": 1,
+  "product": {
+    "name": "Composer's Desktop Plug-in",
+    "maker": "Oliver Larkin",
+    "tagline": "Wire hundreds of strange sound transformations together, and play the result.",
+    "summary": "For sounds nobody has a preset for. Load a recording or generate a tone, send it through a chain of small windows, and play what comes out from the keyboard.",
+    "description": "It puts a well-known collection of experimental sound programs, decades in the making, into one friendly window. Each program is a box with its own settings; draw a cable from one to the next, press Run, and see and hear the outcome.\n\nIt works on sound files rather than live, so there is no hurry: a transformation may take a moment, and the result is then ready under your fingers. Ready-made recipes show where to begin, and every program has its help beside it.",
+    "features": [
+      "Hundreds of transformations as boxes you connect",
+      "Your own processors, written in Faust",
+      "Curves drawn over time for most settings",
+      "Results played from the keyboard",
+      "Ready-made recipes and built-in help",
+      "Finished sounds dragged out as files"
+    ],
+    "categories": [
+      "Instrument",
+      "Sound design",
+      "Sampler"
+    ],
+    "notes": [
+      "It needs macOS 15 or later.",
+      "It makes no sound when it opens. Load or generate a sound, then press Run.",
+      "It works on recordings, not on the sound passing through a track.",
+      "Your DAW lists it as cdp-plugin.",
+      "Save your patch as a file as well: an earlier version lost it when its window was closed.",
+      "It goes online only if you give it the web address of a sound."
+    ]
+  },
+  "links": {
+    "website": "https://cdp-wasm-suite.github.io/",
+    "manual": null,
+    "source": "https://github.com/cdp-wasm-suite/cdp-plugin"
+  },
+  "licence": {
+    "plugin": "Apache-2.0",
+    "source": "Apache-2.0",
+    "texts": [
+      "https://github.com/cdp-wasm-suite/cdp-plugin/blob/v0.3.0/LICENSE",
+      "https://github.com/cdp-wasm-suite/cdp-plugin/blob/v0.3.0/NOTICE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2026 Oliver Larkin",
+    "thirdParty": [
+      {
+        "name": "CDP8",
+        "licence": "LGPL-2.1-or-later"
+      },
+      {
+        "name": "Faust",
+        "licence": "LGPL-2.1-or-later"
+      },
+      {
+        "name": "Monaco Editor",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "c476b48b9b9ba1eb543566980733f804e6c3f5d0e6305acb1a65211305202eb7",
+      "bytes": 15796,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1024,
+      "height": 768,
+      "alt": "The Composer's Desktop Plug-in window: a menu bar over a green desktop with a Source box and an Output box",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "v0.3.0",
+    "publishedAt": "2026-11-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "cdp-plugin",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "cdp-plugin.clap",
+        "format": "CLAP",
+        "minimumMacos": "15.0",
+        "bytes": 25883313,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "com.olilarkin.cdp",
+            "name": "cdp-plugin",
+            "plugin": "cdp-plugin"
+          }
+        ]
+      },
+      {
+        "name": "cdp-plugin.component",
+        "format": "AU",
+        "minimumMacos": "15.0",
+        "bytes": 25718303,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4344506c:6f6c694c",
+            "name": "cdp-plugin",
+            "plugin": "cdp-plugin"
+          }
+        ]
+      },
+      {
+        "name": "cdp-plugin.vst3",
+        "format": "VST3",
+        "minimumMacos": "15.0",
+        "bytes": 26215841,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "b0e63c1be33fbe6357aa82cac001dc6f",
+            "name": "cdp-plugin",
+            "plugin": "cdp-plugin"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 37298978,
+          "sha256": "c04ba551c33476425f237c86ee33e0a13b9d91078a2e3f99d752d66ab77e626c",
+          "url": "https://github.com/cdp-wasm-suite/cdp-plugin/releases/download/v0.3.0/cdp-plugin-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "cdp-plugin.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "28929UGP5Q"
+        },
+        {
+          "bundle": "cdp-plugin.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "28929UGP5Q"
+        },
+        {
+          "bundle": "cdp-plugin.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "28929UGP5Q"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cdp-wasm-suite/cdp-plugin",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cdp-wasm-suite/cdp-plugin"
+      }
+    ]
+  }
+}
