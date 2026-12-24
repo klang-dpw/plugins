@@ -1,0 +1,67 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Sunset Circuits
+
+**Six vintage kinds of synthesizer behind one panel.**
+
+![The Sunset Circuits window: a charcoal panel with oscillators, a large filter knob, a green display and a keyboard](<1/media/sunset-circuits.webp>)
+
+For warm pads in one song and a squelching bass line in the next. Six buttons along the top each turn it into another instrument, from an early polysynth to glassy digital FM.
+
+Each of the six has its own sound engine, its own colours and the controls that made its kind special, such as a wide chorus, a patchable filter or a bass pattern with slides. The rest of the panel stays where it is, so what you learn on one helps on the others.
+
+Below them all lie an arpeggiator, a table for routing movement from anything to anything, and drive, chorus, delay and reverb.
+
+## What it offers
+
+- Six engines, from subtractive to four-operator FM
+- Factory presets for every engine
+- Arpeggiator, and a pattern sequencer for bass lines
+- Eight free modulation routes
+- Drive, chorus, delay and reverb
+- Up to four times oversampling
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Dusk Audio |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Instrument: Synthesizer, Analog, FM |
+| Licence | [GPL-3.0](<https://github.com/dusk-audio/dusk-audio-plugins/blob/sunset-circuits-v1.1.0/LICENSE>) |
+| Version | 1.1.0, of 2026-11-16 |
+| Website | [duskaudio.com/](<https://duskaudio.com/>) |
+| Manual | [github.com/dusk-audio/dusk-audio-plugins/blob/sunset-circuits-v1.1.0/manuals/sunset-circuits.md](<https://github.com/dusk-audio/dusk-audio-plugins/blob/sunset-circuits-v1.1.0/manuals/sunset-circuits.md>) |
+| Source | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
+| Formats | CLAP, AU, VST3 |
+| Its maker also has | LV2 |
+| Oldest macOS | 10.15 |
+| Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 18 MB |
+| Package | `klang/sunset-circuits`, revision 1 |
+
+## Good to know
+
+- The Chord setting of its arpeggiator still plays one note at a time.
+- Its VST3 and CLAP call themselves version 1.0.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `sunset-circuits-macos.zip` from [github.com/dusk-audio/dusk-audio-plugins/releases/download/sunset-circuits-v1.1.0/sunset-circuits-macos.zip](<https://github.com/dusk-audio/dusk-audio-plugins/releases/download/sunset-circuits-v1.1.0/sunset-circuits-macos.zip>), 12 MB<br>SHA-256 `f90f0b1db6e858c5a94430ca09bd05d85a50df82413d806f23e87cb45446d9b3`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `sunset-circuits.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
+   - `sunset-circuits.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `sunset-circuits.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `sunset-circuits.clap` | Sunset Circuits | `com.duskaudio.sunset-circuits` | 1.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+| `sunset-circuits.component` | Sunset Circuits | `61756d75:44735343:4475736b` | 1.1.0 | By no developer (ad-hoc) |
+| `sunset-circuits.vst3` | Sunset Circuits | `2046504473616c63435373446b737544` | 1.0 | Apple silicon: By no developer (ad-hoc), its code alone<br>Intel: Not signed |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
