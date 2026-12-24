@@ -178,6 +178,14 @@
       "why": "The maker deleted the file of revision 1, so nobody can hold this one against it. One commit lies between the two builds, and it signs the Windows builds: no code of the plugin changed.",
       "by": "olofd",
       "until": "2027-01-31"
+    },
+    {
+      "id": "klang/bombo",
+      "check": "form.picture",
+      "about": "media d3a455c757ff",
+      "why": "Its window is tall and narrow, 556 points wide at its first size, and the picture shows the whole of it.",
+      "by": "olofd",
+      "until": "2027-06-22"
     }
   ]
 }
