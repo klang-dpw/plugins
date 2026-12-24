@@ -186,6 +186,22 @@
       "why": "Its window is tall and narrow, 556 points wide at its first size, and the picture shows the whole of it.",
       "by": "olofd",
       "until": "2027-06-22"
+    },
+    {
+      "id": "klang/resonarium",
+      "check": "works.silent",
+      "about": "Resonarium (VST3), Apple silicon",
+      "why": "It has no preset loaded when it opens, and is silent until one is chosen. Its page says so.",
+      "by": "olofd",
+      "until": "2027-06-22"
+    },
+    {
+      "id": "klang/resonarium",
+      "check": "works.silent",
+      "about": "Resonarium (VST3), Intel",
+      "why": "It has no preset loaded when it opens, and is silent until one is chosen. Its page says so.",
+      "by": "olofd",
+      "until": "2027-06-22"
     }
   ]
 }
