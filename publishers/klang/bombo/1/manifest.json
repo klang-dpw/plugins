@@ -1,0 +1,189 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/bombo",
+  "revision": 1,
+  "product": {
+    "name": "Bombo",
+    "maker": "Hyperfocus DSP",
+    "tagline": "A kick drum and the rumble behind it, in one unruly machine.",
+    "summary": "For kicks that carry a whole track, from a short thump to a long, dark rumble. Shape the hit and its tail together, so the two never fight.",
+    "description": "Two voices make the kick: a deep one with a falling pitch, and a second that is a synthesizer or a sample of yours. After them come drive, a filter, a delay and a reverb, which you can put in another order.\n\nThe effects can duck out of the way of each hit, which gives the rolling bass of hard techno. When there are too many knobs, the six on the nose change several things at once.",
+    "features": [
+      "Two voices, one of them a synth or your sample",
+      "Drive, filter, delay and reverb in any order",
+      "Ducking for a rolling bass",
+      "Six knobs that each change several things",
+      "Bounces the kick to a WAV or AIFF file",
+      "Ten factory presets and seven looks"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Synthesizer"
+    ],
+    "notes": [
+      "It needs macOS 14 or later.",
+      "Its labels are small. Drag the corner to make the window larger.",
+      "While its window is in front, it can take keys that you meant for your DAW."
+    ]
+  },
+  "links": {
+    "website": "https://hyperfocusdsp.com",
+    "manual": null,
+    "source": "https://github.com/hyperfocusdsp/bombo"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/hyperfocusdsp/bombo/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d3a455c757ff669dc098bd269712a2067f48a01280f348c207282350f83c0e01",
+      "bytes": 83296,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 556,
+      "height": 949,
+      "alt": "The Bombo window: a rusty bomb-shaped panel with rows of knobs on coloured stripes and a green scope on top",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2026-05-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Bombo",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Bombo.clap",
+        "format": "CLAP",
+        "minimumMacos": "14.0",
+        "bytes": 35136677,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "com.hyperfocusdsp.bombo",
+            "name": "Bombo",
+            "plugin": "Bombo"
+          }
+        ]
+      },
+      {
+        "name": "Bombo.component",
+        "format": "AU",
+        "minimumMacos": "14.0",
+        "bytes": 35159289,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756d75:426f6d62:48666473",
+            "name": "Bombo",
+            "plugin": "Bombo"
+          }
+        ]
+      },
+      {
+        "name": "Bombo.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.0",
+        "bytes": 35777994,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb48666473426f6d62",
+            "name": "Bombo",
+            "plugin": "Bombo"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 72421163,
+          "sha256": "f37606f751eaf59f880913cb90db8fff45befca6f9aea88bf806724ea6f65dff",
+          "url": "https://github.com/hyperfocusdsp/bombo/releases/download/v1.0.1/bombo-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Bombo.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "GFZ6686AWT"
+        },
+        {
+          "bundle": "Bombo.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "GFZ6686AWT"
+        },
+        {
+          "bundle": "Bombo.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "GFZ6686AWT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hyperfocusdsp/bombo",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hyperfocusdsp/bombo"
+      }
+    ]
+  }
+}
