@@ -1,0 +1,195 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/paulxstretch",
+  "revision": 1,
+  "product": {
+    "name": "PaulXStretch",
+    "maker": "Sonosaurus",
+    "tagline": "Stretches any sound into a slow, shimmering cloud.",
+    "summary": "For ambient music, film and sound design. Give it a few seconds of anything, and it turns them into minutes or hours that glide by without a seam.",
+    "description": "Open a recording, or catch what passes through the track, and choose how far to stretch it. Then shift its pitch, spread it, filter it or lay octaves over it, in the order you like.\n\nFreeze holds one moment for as long as you want. What you like can be recorded live or saved as a file. It is made for turning a sound into something else, and not for small corrections of tempo or pitch.",
+    "features": [
+      "Extreme stretching without gaps",
+      "Freezes a single moment",
+      "Pitch, octaves, spread and filters in any order",
+      "Catches the sound of its track",
+      "Drawn filter curve",
+      "Saves the result as a file"
+    ],
+    "categories": [
+      "Sound design",
+      "Ambient",
+      "Spectral"
+    ],
+    "notes": [
+      "It is silent until you open a recording or capture some sound in its window.",
+      "It has not changed since 2022.",
+      "A slow Mac may need a smaller FFT size."
+    ]
+  },
+  "links": {
+    "website": "https://sonosaurus.com/paulxstretch/",
+    "manual": null,
+    "source": "https://github.com/essej/paulxstretch"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/essej/paulxstretch/blob/v1.6.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (C) 2022 Jesse Chappell",
+    "thirdParty": [
+      {
+        "name": "FFTW",
+        "licence": "GPL-2.0-or-later"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "16f8665297da7c6cd371b19a00d030a2ade7e596d10516424b577328fa77d68a",
+      "bytes": 43300,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 810,
+      "height": 745,
+      "alt": "The PaulXStretch window: rows of purple sliders over a chain of effects and an empty space for a recording",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.6.0",
+    "tag": "v1.6.0",
+    "publishedAt": "2022-06-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "PaulXStretch",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "PaulXStretch.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.10",
+        "bytes": 19083930,
+        "reportedVersion": "1.6.0",
+        "components": [
+          {
+            "nativeId": "com.sonosaurus.paulstretch.clap",
+            "name": "PaulXStretch",
+            "plugin": "PaulXStretch"
+          }
+        ]
+      },
+      {
+        "name": "PaulXStretch.component",
+        "format": "AU",
+        "minimumMacos": "10.10",
+        "bytes": 19349713,
+        "reportedVersion": "1.6.0",
+        "components": [
+          {
+            "nativeId": "61756d66:50787374:536f6e6f",
+            "name": "PaulXStretch",
+            "plugin": "PaulXStretch"
+          }
+        ]
+      },
+      {
+        "name": "PaulXStretch.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.10",
+        "bytes": 19439413,
+        "reportedVersion": "1.6.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb536f6e6f50787374",
+            "name": "PaulXStretch",
+            "plugin": "PaulXStretch"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 29398028,
+          "sha256": "c5bcba5215076f629c3442902eaba4825a7f71ac33fc2d793c7cb729bdeb17ad",
+          "url": "https://github.com/essej/paulxstretch/releases/download/v1.6.0/paulxstretch-1.6.0-mac.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "PaulXStretch.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XCS435894D"
+        },
+        {
+          "bundle": "PaulXStretch.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XCS435894D"
+        },
+        {
+          "bundle": "PaulXStretch.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XCS435894D"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/essej/paulxstretch",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/essej/paulxstretch"
+      }
+    ]
+  }
+}
