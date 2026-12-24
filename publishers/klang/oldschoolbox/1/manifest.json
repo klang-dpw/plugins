@@ -1,0 +1,167 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/oldschoolbox",
+  "revision": 1,
+  "product": {
+    "name": "OldSchoolBox",
+    "maker": "Fabrizio Salmi",
+    "tagline": "A groovebox for hard, hypnotic techno, with every sound made on the spot.",
+    "summary": "For patterns that keep moving. Six drums and two basses follow your song’s tempo, and dice, fills and scenes change them while they play.",
+    "description": "Each of the eight voices has its own few knobs, its own steps and its own effects, all in view at once. Draw a pattern, or have one made and lock what you like. Four scenes hold variations to switch between on the beat.\n\nTwo small samplers sit beside the voices, and a master section glues everything together. What you have made can be dragged into your song as sound or as MIDI.",
+    "features": [
+      "Six drum voices and two acid basses",
+      "Patterns of 1 to 64 steps, each voice its own length",
+      "Four scenes, fills and random variations",
+      "Two samplers with four pads each",
+      "Twelve factory presets",
+      "Drag out audio, stems or MIDI"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Synthesizer"
+    ],
+    "notes": [
+      "It needs macOS 15 or later.",
+      "Its patterns start with your song, or with Play in its window. Notes play it too: channels 1 and 2 are the two basses, and any other channel but 16 is the drums.",
+      "It opens with only the kick to be heard. Turn off the S beside Kick for the rest.",
+      "It is made for loud music. Turn it down before the first beat.",
+      "It asks GitHub for a newer version when its window opens."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/fabriziosalmi/oldschoolbox/blob/v1.0.0/docs/manual/OldSchoolBox-Manual-EN.md",
+    "source": "https://github.com/fabriziosalmi/oldschoolbox"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/fabriziosalmi/oldschoolbox/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Fabrizio Salmi",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "2a56faf5b0221c22f331ef650f88af58921b6f0d614dc117408b4900de822993",
+      "bytes": 102172,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 764,
+      "alt": "The OldSchoolBox window: eight voices with their knobs around a green step sequencer",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-14",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OldSchoolBox",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OldSchoolBox.component",
+        "format": "AU",
+        "minimumMacos": "15.0",
+        "bytes": 14135974,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4f736230:46626c62",
+            "name": "OldSchoolBox",
+            "plugin": "OldSchoolBox"
+          }
+        ]
+      },
+      {
+        "name": "OldSchoolBox.vst3",
+        "format": "VST3",
+        "minimumMacos": "15.0",
+        "bytes": 14162292,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb46626c624f736230",
+            "name": "OldSchoolBox",
+            "plugin": "OldSchoolBox"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16284072,
+          "sha256": "707f562ed7bccdebb3393e3c2b9da2d34da66df3e54bf78f8b3b765fb939c35a",
+          "url": "https://github.com/fabriziosalmi/oldschoolbox/releases/download/v1.0.0/OldSchoolBox-v1.0.0-macOS-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OldSchoolBox.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "7FC7ZTYMYU"
+        },
+        {
+          "bundle": "OldSchoolBox.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "7FC7ZTYMYU"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/fabriziosalmi/oldschoolbox",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/fabriziosalmi/oldschoolbox"
+      }
+    ]
+  }
+}
