@@ -1,0 +1,176 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/two-filters",
+  "revision": 1,
+  "product": {
+    "name": "Two Filters",
+    "maker": "BaconPaul",
+    "tagline": "Two filters that move to a pattern.",
+    "summary": "For a pad that pulses, a loop that talks, or a plain sound that needs a life of its own. Choose two filters, draw two patterns, and let them move together.",
+    "description": "The filters come in dozens of kinds, from smooth to unruly, and run one after the other or side by side, with feedback around them if you dare. Each has a curve that shows what it does.\n\nTwo step patterns, in time with your song, push the cutoff, the resonance, the mix and more. Smooth them for a slow swell, or leave them sharp for a stutter.",
+    "features": [
+      "Two filters, each with dozens of kinds",
+      "Four ways to connect them, with feedback",
+      "Two step patterns of up to 16 steps",
+      "Noise that can be mixed in",
+      "Factory presets",
+      "Optional oversampling"
+    ],
+    "categories": [
+      "Filter",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "Resonance and feedback can make it very loud at once. Keep the volume low while you explore.",
+      "There is an Audio Unit too, which isn’t offered here: it crashed in our test. The VST3 and CLAP did not.",
+      "It calls itself version 0.6.185."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/baconpaul/two-filters/blob/v1.0.0/doc/manual.md",
+    "source": "https://github.com/baconpaul/two-filters"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/baconpaul/two-filters/blob/v1.0.0/resources/LICENSE_GPL3",
+      "https://github.com/baconpaul/two-filters/blob/v1.0.0/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2025, Paul Walker",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "sst-filters, sst-basic-blocks",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "6d0817610d6ba80d438c2db2cb37880f907e5c1e6c3d4a4b5eb3201bbb9b0456",
+      "bytes": 48418,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 693,
+      "alt": "The Two Filters window: two orange filter curves side by side, each with a 16-step pattern below",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-07-03",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AU",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Two Filters",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Two Filters.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 24004985,
+        "reportedVersion": "0.6.185",
+        "components": [
+          {
+            "nativeId": "org.baconpaul.twofilters",
+            "name": "Two Filters",
+            "plugin": "Two Filters"
+          }
+        ]
+      },
+      {
+        "name": "Two Filters.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 24881513,
+        "reportedVersion": "0.6.185",
+        "components": [
+          {
+            "nativeId": "66fc6ab031f35d6d821b6251922fcca8",
+            "name": "Two Filters",
+            "plugin": "Two Filters"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 33796914,
+          "sha256": "3e023271218de19d58bf119ec1525aa33ea95c9fe414e9ce23b6b4a193f77ada",
+          "url": "https://github.com/baconpaul/two-filters/releases/download/v1.0.0/two-filters-macOS-2026-07-03-b6d9bd3.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Two Filters.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        },
+        {
+          "bundle": "Two Filters.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/baconpaul/two-filters",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/baconpaul/two-filters"
+      }
+    ]
+  }
+}
