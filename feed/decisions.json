@@ -202,6 +202,13 @@
       "why": "It has no preset loaded when it opens, and is silent until one is chosen. Its page says so.",
       "by": "olofd",
       "until": "2027-06-22"
+    },
+    {
+      "id": "klang/celine",
+      "check": "rights.licence",
+      "why": "It is AGPL 3, whose text is in COPYING. GitHub can't tell, as LICENSE holds the project's own notice. Nothing restrictive is added.",
+      "by": "olofd",
+      "until": "2027-06-22"
     }
   ]
 }
