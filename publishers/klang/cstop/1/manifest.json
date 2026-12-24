@@ -1,0 +1,184 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/cstop",
+  "revision": 1,
+  "product": {
+    "name": "cStop",
+    "maker": "Cal Goheen",
+    "tagline": "The sound of a tape machine being stopped.",
+    "summary": "For the end of a verse, or the breath before a drop. Press Stop and the music slows and sinks until it stands still; press Start and it winds up again.",
+    "description": "Stopping and starting each have a length, free or in time with your song, and a curve that you bend to taste. A filter can go with it.\n\nIt is easiest to use with automation: let your song switch it at the right moment. With Auto Bypass it steps aside by itself once the move is done.",
+    "features": [
+      "Stop, start and bypass on three buttons",
+      "A length and a curve for each",
+      "Free or in time with your song",
+      "Low-pass, high-pass or band-pass filter",
+      "Steps aside by itself when done"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Modulation"
+    ],
+    "notes": [
+      "Songs made with version 1 do not open their settings in this one."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/calgoheen/cStop"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/calgoheen/cStop/blob/2.0.1/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "abbb29fb31e4801e18f0c58622c6e400d979b636390b97fae9a21abd1630694e",
+      "bytes": 30258,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 640,
+      "height": 1120,
+      "alt": "The cStop window: narrow and dark, with Bypass, Stop and Start on top and a curve each for slowing down and speeding up",
+      "credit": "Cal Goheen (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "2.0.1",
+    "tag": "2.0.1",
+    "publishedAt": "2026-07-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "cStop",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "cStop.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 9136743,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "com.CalGoheen.cStop",
+            "name": "cStop",
+            "plugin": "cStop"
+          }
+        ]
+      },
+      {
+        "name": "cStop.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 9113500,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:4373746f:43616c67",
+            "name": "cStop",
+            "plugin": "cStop"
+          }
+        ]
+      },
+      {
+        "name": "cStop.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 9231803,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43616c674373746f",
+            "name": "cStop",
+            "plugin": "cStop"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 10668713,
+          "sha256": "ea1a582b6999943da7a60251c554961e7e18f1a55d1aa3c7baec8d8d49766e57",
+          "url": "https://github.com/calgoheen/cStop/releases/download/2.0.1/cStop.v2.0.1.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "cStop.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "T32QNTXQNC"
+        },
+        {
+          "bundle": "cStop.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "T32QNTXQNC"
+        },
+        {
+          "bundle": "cStop.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "T32QNTXQNC"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/calgoheen/cStop",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/calgoheen/cStop"
+      }
+    ]
+  }
+}
