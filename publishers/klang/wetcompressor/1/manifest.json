@@ -38,14 +38,14 @@
   },
   "media": [
     {
-      "sha256": "85c35ef59a9b6a9e864d3a2137b7ce5f3aa48f90bee0e9de4ca002e1e5f681b3",
-      "bytes": 20534,
+      "sha256": "ab22a01009f513166862ff664349de9a288ab5a4b35ad62fb07a35c659758bb9",
+      "bytes": 37160,
       "type": "image/webp",
       "role": "interface",
-      "width": 576,
-      "height": 384,
+      "width": 768,
+      "height": 512,
       "alt": "The WetCompressor window: a hardware style panel with input and output knobs, speed buttons and a gain reduction meter.",
-      "credit": "Klang"
+      "credit": "Yonie (MIT)"
     }
   ],
   "release": {
