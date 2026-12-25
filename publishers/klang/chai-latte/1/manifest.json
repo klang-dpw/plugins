@@ -1,0 +1,213 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chai-latte",
+  "revision": 1,
+  "product": {
+    "name": "Chai Latte",
+    "maker": "Michi71",
+    "tagline": "A string machine with a small synth, sampled strings and a choir beside it.",
+    "summary": "For warm, moving string pads in the manner of the 1970s, with orchestral strings and voices when you want them. Three parts play at once, layered or split across the keyboard.",
+    "description": "The first part is the string machine, with six registrations you can morph between, a phaser and an ensemble, or wavetables and FM in its place. The second is a small analog-style synth, the third sampled strings and choir.\n\nAn arpeggiator or a 32-step sequencer can play any of them, and two effects finish the sound.",
+    "features": [
+      "Three parts, layered or split",
+      "String machine, wavetables and FM",
+      "Sampled strings and five choir vowels",
+      "Arpeggiator and 32-step sequencer",
+      "MPE",
+      "60 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sampler",
+      "Analog"
+    ],
+    "notes": [
+      "A large download, about 670 MB, because the samples are built into each format."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Michi71/ChaiLatte",
+    "manual": null,
+    "source": "https://github.com/michi71/chailatte"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/michi71/chailatte/blob/v0.1.4/LICENSE",
+      "https://github.com/michi71/chailatte/blob/v0.1.4/THIRD_PARTY.md",
+      "https://github.com/michi71/chailatte/blob/v0.1.4/assets/samples/vsco_strings/LICENSE-CC0.txt",
+      "https://github.com/michi71/chailatte/blob/v0.1.4/assets/samples/musescore_strings/LICENSE.md",
+      "https://github.com/michi71/chailatte/blob/v0.1.4/assets/samples/epic_choir/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "VSCO 2 CE string samples",
+        "licence": "CC0-1.0"
+      },
+      {
+        "name": "MuseScore General string samples",
+        "licence": "MIT"
+      },
+      {
+        "name": "VocalSet choir samples via epic-choir",
+        "licence": "CC-BY-4.0"
+      },
+      {
+        "name": "Roboto Condensed font",
+        "licence": "Apache-2.0"
+      },
+      {
+        "name": "Roboto Mono font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "a084cba3bb8c3c78ccd6d9b650bb43328d6a3ad1b4a916d44e18891a2ca6dbc7",
+      "bytes": 64830,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1126,
+      "height": 628,
+      "alt": "The Chai Latte window: a brown panel with a cream preset display at the top, rows of orange knobs for the string section, an envelope graph and a keyboard below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.4",
+    "tag": "v0.1.4",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Chai Latte",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Chai Latte.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 197226092,
+        "reportedVersion": "0.1.4",
+        "components": [
+          {
+            "nativeId": "de.michi71.chailatte",
+            "name": "Chai Latte",
+            "plugin": "Chai Latte"
+          }
+        ]
+      },
+      {
+        "name": "Chai Latte.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 197410986,
+        "reportedVersion": "0.1.4",
+        "components": [
+          {
+            "nativeId": "61756d75:43684c74:4d693731",
+            "name": "Chai Latte",
+            "plugin": "Chai Latte"
+          }
+        ]
+      },
+      {
+        "name": "Chai Latte.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 197507120,
+        "reportedVersion": "0.1.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d69373143684c74",
+            "name": "Chai Latte",
+            "plugin": "Chai Latte"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 672226061,
+          "sha256": "ea0ec61ddf0a2fc9afcf69473d4d234698e1510a2281ece0975f7dc07dfb0e46",
+          "url": "https://github.com/Michi71/ChaiLatte/releases/download/v0.1.4/ChaiLatte-0.1.4-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Chai Latte.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        },
+        {
+          "bundle": "Chai Latte.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        },
+        {
+          "bundle": "Chai Latte.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Michi71/ChaiLatte",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/michi71/chailatte"
+      }
+    ]
+  }
+}
