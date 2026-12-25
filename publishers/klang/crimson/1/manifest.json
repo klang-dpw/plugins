@@ -1,0 +1,166 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/crimson",
+  "revision": 1,
+  "product": {
+    "name": "Crimson",
+    "maker": "Pyfessional",
+    "tagline": "A warm, metallic stereo chorus made with vocals in mind.",
+    "summary": "For widening a voice and giving it a shimmer, above all a tightly tuned one. Four knobs cover it, and the starting settings are meant to be usable as they are.",
+    "description": "A moving delay makes the chorus, with a filter that opens as the delay gets longer, so the effect brightens as it swings. A fixed high-pass keeps the low end tidy.\n\nRate, depth, feedback and mix are joined by four wave shapes for the movement. High feedback gets resonant and odd. It adds no latency.",
+    "features": [
+      "Rate, depth, feedback and mix",
+      "Sine, triangle, square and saw",
+      "Filter that moves with the delay",
+      "Stereo movement",
+      "No added latency"
+    ],
+    "categories": [
+      "Effects",
+      "Chorus",
+      "Modulation",
+      "Vocals"
+    ],
+    "notes": [
+      "There is no Audio Unit, so hosts that only load that format cannot use it."
+    ]
+  },
+  "links": {
+    "website": "https://pyfessional.tech",
+    "manual": null,
+    "source": "https://github.com/MichaelAngulo3232/crimson-chorus"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/MichaelAngulo3232/crimson-chorus/blob/v1.1.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "NIH-plug",
+        "licence": "ISC"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "bffc9465d756b60f261ba9feda268087589925680eebff6611e2f5c9fdd16d9e",
+      "bytes": 19852,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1276,
+      "height": 794,
+      "alt": "The Crimson window: a near black panel with four round knobs for rate, depth, feedback and mix, and four buttons for the wave shape.",
+      "credit": "Pyfessional (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.4",
+    "tag": "v1.1.4",
+    "publishedAt": "2026-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Crimson",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Crimson.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 7404494,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "tech.pyfessional.crimson",
+            "name": "Crimson",
+            "plugin": "Crimson"
+          }
+        ]
+      },
+      {
+        "name": "Crimson.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 7404494,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "5079666573734372696d736f6e563031",
+            "name": "Crimson",
+            "plugin": "Crimson"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 7373694,
+          "sha256": "cbf47d06274b2187fbbfd1f59a557396fe88256a5f804e5f701d95616ccce34d",
+          "url": "https://github.com/MichaelAngulo3232/crimson-chorus/releases/download/v1.1.4/Crimson-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Crimson.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "2HS2HDST86"
+        },
+        {
+          "bundle": "Crimson.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "2HS2HDST86"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/MichaelAngulo3232/crimson-chorus",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/MichaelAngulo3232/crimson-chorus"
+      }
+    ]
+  }
+}
