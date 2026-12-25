@@ -1,0 +1,192 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/this-is-the-voice",
+  "revision": 1,
+  "product": {
+    "name": "This Is The Voice",
+    "maker": "Pierre-Alain David",
+    "tagline": "A whole vocal chain in one strip, with a few friendly controls.",
+    "summary": "For getting a sung or spoken voice to sit well without building a chain of plugins. Pick a voice type, turn up the compression and tone to taste, then add echo and room.",
+    "description": "One knob handles compression, and four more shape body, middle, presence and air, with de-essing and warmth alongside. A radio effect, doubling and chorus are there for colour.\n\nEchoes and reverbs duck out of the way while you sing, and it adds no delay.",
+    "features": [
+      "Voice type switch",
+      "One knob compression",
+      "De-esser, saturation and tone controls",
+      "Radio, double and chorus",
+      "Tempo echo and four reverbs that duck",
+      "Seven factory presets"
+    ],
+    "categories": [
+      "Vocals",
+      "Effects",
+      "Dynamics"
+    ],
+    "notes": [
+      "It looks online at its project page for a newer version when you open it. Turn this off under the gear button, Updates."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/pehadavid/ThisIsTheVoice"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/pehadavid/ThisIsTheVoice/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Pierre-Alain David",
+    "thirdParty": [
+      {
+        "name": "DejaVu Sans font",
+        "licence": "Bitstream-Vera"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "35ac1d4d126dc275e49fa59991c918164b9355c4339a760b0fa3e5f4997493a8",
+      "bytes": 44086,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1582,
+      "height": 644,
+      "alt": "The This Is The Voice window: a dark single row strip with sections for input, compression, tone, colour, echo, space and output.",
+      "credit": "Pierre-Alain David (MIT)"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-09-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "This Is The Voice",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ThisIsTheVoice.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 3448086,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "io.github.pehadavid.thisisthevoice",
+            "name": "This Is The Voice",
+            "plugin": "This Is The Voice"
+          }
+        ]
+      },
+      {
+        "name": "ThisIsTheVoice.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 3482394,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:54695456:50656861",
+            "name": "This Is The Voice",
+            "plugin": "This Is The Voice"
+          }
+        ]
+      },
+      {
+        "name": "ThisIsTheVoice.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 3552230,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c635654695461686550",
+            "name": "This Is The Voice",
+            "plugin": "This Is The Voice"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 4565941,
+          "sha256": "2fc71fb1c6c48a5fb3a82c99d4366f282fd2e476a3fa13c8d664fe476599f482",
+          "url": "https://github.com/pehadavid/ThisIsTheVoice/releases/download/v1.0.0/ThisIsTheVoice-1.0.0-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ThisIsTheVoice.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ThisIsTheVoice.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ThisIsTheVoice.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/pehadavid/ThisIsTheVoice",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/pehadavid/ThisIsTheVoice"
+      }
+    ]
+  }
+}
