@@ -1,0 +1,267 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chord-analyzer",
+  "revision": 1,
+  "product": {
+    "name": "Chord Analyzer",
+    "maker": "Dusk Audio",
+    "tagline": "Shows the name of the chord you are playing, and what might come next.",
+    "summary": "For writing and practising with a keyboard or a MIDI part. It names the chord as you play, shows its place in the key and suggests chords that could follow.",
+    "description": "The MIDI passes straight through, so you can put it in front of any instrument. Recent chords stay on screen, inversions and slash chords are spelled out, and suggestions come in three levels of adventure.\n\nYou can record a progression and drag it into your song as MIDI.",
+    "features": [
+      "Chord names with inversions and slash chords",
+      "Roman numerals for the key you choose",
+      "Suggestions for the next chord at three levels",
+      "Record a progression and drag it out as MIDI",
+      "Follows the sustain pedal if you like"
+    ],
+    "categories": [
+      "MIDI",
+      "Utility"
+    ],
+    "notes": [
+      "It needs at least three notes to name a chord.",
+      "It comes in two forms, a MIDI effect and an instrument, because music programs differ in which they accept."
+    ]
+  },
+  "links": {
+    "website": "https://dusk-audio.github.io/",
+    "manual": "https://github.com/dusk-audio/dusk-audio-plugins/blob/chord-analyzer-v1.3.0/manuals/chord-analyzer.md",
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/chord-analyzer-v1.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "466a9507741ec2940e5a423b3bd46b9dde53973bc79b6c21b9f6dd799c74310a",
+      "bytes": 11296,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 800,
+      "height": 580,
+      "alt": "The Chord Analyzer window: a large chord name at the top, a strip of recent chords, key and mode menus, a panel of suggestions, and buttons to record, clear and drag the MIDI out.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.3.0",
+    "tag": "chord-analyzer-v1.3.0",
+    "publishedAt": "2026-09-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Chord Analyzer MIDI",
+        "kind": "midi"
+      },
+      {
+        "name": "Chord Analyzer",
+        "kind": "midi"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Chord Analyzer MIDI.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 16300916,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "61756d69:43684d69:4475736b",
+            "name": "Chord Analyzer MIDI",
+            "plugin": "Chord Analyzer MIDI"
+          }
+        ]
+      },
+      {
+        "name": "Chord Analyzer MIDI.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 17028084,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "56535443684d6963686f726420616e61",
+            "name": "Chord Analyzer MIDI",
+            "plugin": "Chord Analyzer MIDI"
+          }
+        ]
+      },
+      {
+        "name": "Chord Analyzer.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 16298915,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "com.dusk-audio.chord-analyzer",
+            "name": "Chord Analyzer",
+            "plugin": "Chord Analyzer"
+          }
+        ]
+      },
+      {
+        "name": "Chord Analyzer.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 16269122,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4368416e:4475736b",
+            "name": "Chord Analyzer",
+            "plugin": "Chord Analyzer"
+          }
+        ]
+      },
+      {
+        "name": "Chord Analyzer.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 17028065,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "5653544368416e63686f726420616e61",
+            "name": "Chord Analyzer",
+            "plugin": "Chord Analyzer"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 30118235,
+          "sha256": "b3c6d062d1a89883b2e1454577c0e3bedad0cb9db0094d2e3fd4bb200463ac2e",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/chord-analyzer-v1.3.0/chord-analyzer-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Chord Analyzer MIDI.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Chord Analyzer MIDI.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Chord Analyzer MIDI.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Chord Analyzer.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Chord Analyzer.clap",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Chord Analyzer.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Chord Analyzer.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Chord Analyzer.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "chord-analyzer-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}
