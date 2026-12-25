@@ -1,0 +1,188 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/flyball",
+  "revision": 1,
+  "product": {
+    "name": "Flyball",
+    "maker": "FX-Mechanics",
+    "tagline": "An eight band dynamic equalizer that reacts to what it hears.",
+    "summary": "For taming a harsh spot only when it shows up, or making room for a voice or a kick only when it plays. Each of eight bands can stay still or move with the level.",
+    "description": "Bands can cut, boost or expand, listen to the track or to a sidechain, and work on the middle, the sides or one channel.\n\nYou can choose how quickly and in what manner each band follows, with oversampling for the cleanest result. Factory presets give you common starting points.",
+    "features": [
+      "Eight bands, static or dynamic",
+      "Bell, shelf and cut filters",
+      "Compress, expand and upward modes",
+      "External sidechain",
+      "Mid, side, left or right per band",
+      "Oversampling up to four times"
+    ],
+    "categories": [
+      "Dynamic EQ",
+      "EQ",
+      "Dynamics"
+    ],
+    "notes": [
+      "Upward modes with high feedback can behave strongly; it warns you above 50 percent."
+    ]
+  },
+  "links": {
+    "website": "https://fx-mechanics.com",
+    "manual": null,
+    "source": "https://github.com/odoare/Flyball"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/odoare/Flyball/blob/v0.1.1/LICENSE",
+      "https://github.com/odoare/Flyball/blob/v0.1.1/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "b709ffa19c75186c7d5ab6752891dadb1026eb6c13ba617cafee9611de42f417",
+      "bytes": 61176,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 800,
+      "alt": "The Flyball window: a spectrum graph with coloured band points, input and output controls on the right, and filter, dynamics and detection settings for the selected band below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Flyball",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Flyball.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 14642032,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "com.fx-mechanics.Flyball",
+            "name": "Flyball",
+            "plugin": "Flyball"
+          }
+        ]
+      },
+      {
+        "name": "Flyball.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14655092,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:464c5942:46584d45",
+            "name": "Flyball",
+            "plugin": "Flyball"
+          }
+        ]
+      },
+      {
+        "name": "Flyball.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 14718671,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb46584d45464c5942",
+            "name": "Flyball",
+            "plugin": "Flyball"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26168353,
+          "sha256": "b4c73d05e0105d1b15e93adacdef24fdc5187748407bbbe0dd5c28d649a23924",
+          "url": "https://github.com/odoare/Flyball/releases/download/v0.1.1/Flyball-0.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Flyball.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Flyball.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Flyball.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/odoare/Flyball",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/odoare/Flyball"
+      }
+    ]
+  }
+}
