@@ -1,0 +1,180 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/drum-foundry",
+  "revision": 1,
+  "product": {
+    "name": "Drum Foundry",
+    "maker": "Theres Tears Records",
+    "tagline": "Draw your own kicks and snares, layer by layer, right over the waveform.",
+    "summary": "For making kick and snare sounds from scratch or around your own samples. You draw how pitch and loudness move over the hit, and add noise, clicks and effects until it sits right.",
+    "description": "Body, noise and click layers can each be synthesised or played from a sample, with three more layers on top. Many body styles cover soft, wooden, folded and hard clipped drums.\n\nThe effects, two drives, EQ, two compressors, two clippers and a gated reverb, can be dragged into any order. A spectrum view shows what leaves the plugin.",
+    "features": [
+      "Drawn pitch and level curves",
+      "Up to six layers, synthesised or sampled",
+      "Reorderable effects chain",
+      "Three LFOs you drag onto knobs",
+      "Built-in sample browser",
+      "Factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "It adds about 2 ms of latency.",
+      "An early version, 0.1.1."
+    ]
+  },
+  "links": {
+    "website": "https://therestears.com",
+    "manual": null,
+    "source": "https://github.com/donjmilligan/drum-foundary"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/donjmilligan/drum-foundary/blob/v0.1.1/LICENSE",
+      "https://github.com/donjmilligan/drum-foundary/blob/v0.1.1/NOTICE",
+      "https://github.com/donjmilligan/drum-foundary/blob/v0.1.1/libs/CloudSeedCore/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Cloud Seed",
+        "licence": "MIT"
+      },
+      {
+        "name": "Inter and Archivo fonts",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Maker’s logo images",
+        "licence": "LicenseRef-All-Rights-Reserved"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "753f9e86e2c374b085a670935ca5f4cb8b5e9b48ed843700e5eae1f1ca793ace",
+      "bytes": 69622,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 880,
+      "alt": "The Drum Foundry window: layer knobs across the top, a large waveform with a drawn level curve in the middle, and effects, EQ, spectrum and output panels below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-10-12",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Drum Foundry",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Drum Foundry.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 27654886,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "61756d75:44726631:4d6c676e",
+            "name": "Drum Foundry",
+            "plugin": "Drum Foundry"
+          }
+        ]
+      },
+      {
+        "name": "Drum Foundry.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 28245474,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d6c676e44726631",
+            "name": "Drum Foundry",
+            "plugin": "Drum Foundry"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 31020501,
+          "sha256": "8f9d205f00f1ac198e51a4caa050a184405a79f6b5a23c5ae54e22ca44e0a224",
+          "url": "https://github.com/donjmilligan/drum-foundary/releases/download/v0.1.1/DrumFoundry-0.1.1-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Drum Foundry.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Drum Foundry.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/donjmilligan/drum-foundary",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/donjmilligan/drum-foundary"
+      }
+    ]
+  }
+}
