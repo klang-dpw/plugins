@@ -1,0 +1,174 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/spectrum-analyzer",
+  "revision": 1,
+  "product": {
+    "name": "Spectrum Analyzer",
+    "maker": "Dusk Audio",
+    "tagline": "A spectrum, loudness and phase meter for checking a mix.",
+    "summary": "For seeing where the energy sits and how loud a mix is before you send it out. It shows the spectrum, loudness, true peak and stereo correlation in one window and leaves the sound untouched.",
+    "description": "You can look at the stereo signal, its mono sum, the middle or the sides, tilt the curve so a balanced mix reads flatter, and hold peaks to compare.\n\nLoudness is shown over short and long stretches along with its range, with three meter scales to mix against.",
+    "features": [
+      "Spectrum with three resolutions and peak hold",
+      "Momentary, short term and integrated loudness",
+      "Loudness range and true peak",
+      "Stereo correlation",
+      "Stereo, mono, mid and side views",
+      "K-12, K-14 and K-20 meter scales"
+    ],
+    "categories": [
+      "Metering",
+      "Mastering",
+      "Utility"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://dusk-audio.github.io/",
+    "manual": "https://github.com/dusk-audio/dusk-audio-plugins/blob/spectrum-analyzer-v1.0.2/manuals/spectrum-analyzer.md",
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/spectrum-analyzer-v1.0.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "2ba2e7ede82cacbe4b546da1a1daf160f8fac2bcb0cc1ba15d13830310242e12",
+      "bytes": 21956,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 900,
+      "height": 600,
+      "alt": "The Spectrum Analyzer window: a large spectrum curve with menus above it, two tall level meters on the right, and correlation, peak and loudness readings along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "spectrum-analyzer-v1.0.2",
+    "publishedAt": "2026-08-31",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Spectrum Analyzer",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Spectrum Analyzer.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 16209163,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756678:5370416e:4475736b",
+            "name": "Spectrum Analyzer",
+            "plugin": "Spectrum Analyzer"
+          }
+        ]
+      },
+      {
+        "name": "Spectrum Analyzer.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 16967981,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "5653545370416e737065637472756d20",
+            "name": "Spectrum Analyzer",
+            "plugin": "Spectrum Analyzer"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 12177358,
+          "sha256": "842bbcc0b1f9a93a8ec26a5d1fc0fefab10d6ad767094ba01948365a1ba4809f",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/spectrum-analyzer-v1.0.2/spectrum-analyzer-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Spectrum Analyzer.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Spectrum Analyzer.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Spectrum Analyzer.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "spectrum-analyzer-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}
