@@ -1,0 +1,176 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/phase-align",
+  "revision": 1,
+  "product": {
+    "name": "Phase Align",
+    "maker": "Leigh Pierce",
+    "tagline": "Lines up two recordings of the same source so they add instead of cancel.",
+    "summary": "For drums with several microphones, or a bass recorded both direct and through a speaker. Feed it the other track and it helps you match timing, phase and polarity.",
+    "description": "Delay moves in tiny steps either way, and a phase control turns the signal further where timing alone is not enough. Meters show how well the two agree, band by band.\n\nAn analyse button listens to both and suggests settings for you to try. Then trust your ears for the last step.",
+    "features": [
+      "Delay of up to 4 ms either way in fine steps",
+      "Phase rotation with three modes",
+      "Polarity switch",
+      "Sidechain correlation meter and views",
+      "Analyse button that suggests settings"
+    ],
+    "categories": [
+      "Utility",
+      "Stereo"
+    ],
+    "notes": [
+      "It needs the other track sent to its sidechain to measure anything.",
+      "The constant phase mode adds about 43 ms of delay, and the delay control about 4 ms."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tehguitarist/PhaseAlign"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/tehguitarist/PhaseAlign/blob/v1.0.2/LICENSE",
+      "https://github.com/tehguitarist/PhaseAlign/blob/v1.0.2/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DSEG and IBM Plex Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "14662c9c8ef17693eddc29b6383cfeb29c7359cba5d41ce37d470cf09331e27a",
+      "bytes": 53702,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 782,
+      "height": 490,
+      "alt": "The Phase Align window: a dark hardware style panel with a Delay knob on the left, a Phase knob on the right, three round buttons and a correlation meter screen with Meter and Analyse buttons.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "v1.0.2",
+    "publishedAt": "2026-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Phase Align",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Phase Align.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 7419518,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756678:5068416c:4c707263",
+            "name": "Phase Align",
+            "plugin": "Phase Align"
+          }
+        ]
+      },
+      {
+        "name": "Phase Align.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 7450440,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4c7072635068416c",
+            "name": "Phase Align",
+            "plugin": "Phase Align"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 7340201,
+          "sha256": "e446522f367eb481d5973fc32686ea2d17292a81ed7cf11adf1dba46aacd05af",
+          "url": "https://github.com/tehguitarist/PhaseAlign/releases/download/v1.0.2/PhaseAlign-macOS-v1.0.2.zip"
+        },
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 7877744,
+          "sha256": "af8d50308aaec4ac28f33140eb81a1bd5287d6454d8820d8252a032f4de1edb4",
+          "url": "https://github.com/tehguitarist/PhaseAlign/releases/download/v1.0.2/PhaseAlign-macOS-Intel-v1.0.2.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Phase Align.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        },
+        {
+          "bundle": "Phase Align.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tehguitarist/PhaseAlign",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tehguitarist/PhaseAlign"
+      }
+    ]
+  }
+}
