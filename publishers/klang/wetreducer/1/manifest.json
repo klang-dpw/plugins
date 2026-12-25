@@ -41,14 +41,14 @@
   },
   "media": [
     {
-      "sha256": "4a3b97287f936158672cd7b60b1032962ed5755612f44dd0577d117a08d250cc",
-      "bytes": 24710,
+      "sha256": "46f4de57c940328902ae9e42a8bbd4cea53963b555bc0ebae7df68a631e3cc23",
+      "bytes": 37332,
       "type": "image/webp",
       "role": "interface",
-      "width": 1140,
-      "height": 210,
+      "width": 1520,
+      "height": 280,
       "alt": "The WetReducer window: a wide beige rack panel with five coloured band knobs, switches for voices and response, and a note strip with draggable handles.",
-      "credit": "Klang"
+      "credit": "Yonie (MIT)"
     }
   ],
   "release": {
