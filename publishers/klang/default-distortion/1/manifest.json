@@ -1,0 +1,181 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/default-distortion",
+  "revision": 1,
+  "product": {
+    "name": "default_distortion",
+    "maker": "icanseesounds",
+    "tagline": "Thirty kinds of distortion, on the whole sound or band by band.",
+    "summary": "For anything from a little warmth on a voice to drums torn to pieces. Pick one of 30 kinds, drive it, and decide which part of the sound it touches.",
+    "description": "The list goes from soft clipping, tube and tape to folding, bit crushing and feedback. You can split the sound into bands and give each its own drive, or treat only the middle or the sides, or only the hits or the sustain.\n\nAutomatic gain keeps the level about where it was, so you hear the change in tone instead of the change in loudness. Oversampling is there when the edges get harsh.",
+    "features": [
+      "30 distortion kinds",
+      "Multiband mode",
+      "Mid and side or hit and sustain routing",
+      "Two automatic gain modes",
+      "Oversampling"
+    ],
+    "categories": [
+      "Distortion",
+      "Saturation",
+      "Lo-fi"
+    ],
+    "notes": [
+      "Looks for a new version about once a week by asking the maker’s release page. There is no switch to turn this off."
+    ]
+  },
+  "links": {
+    "website": "https://default-audio.github.io/",
+    "manual": null,
+    "source": "https://github.com/lsooxlla8/default_distortion"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/LICENSE.md",
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/LICENSES/AGPL-3.0.txt",
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/LICENSES/GPL-3.0.txt",
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/LICENSES/OFL-JetBrainsMono.txt",
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Clipping code from an open-source synthesizer",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "Tape hysteresis code by Jatin Chowdhury and contributors",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "JetBrains Mono",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "f79cca939d7bc0d4020f543660dd517223ffc2f7afecc8e17ba7a1fec3dc578d",
+      "bytes": 19848,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 810,
+      "height": 358,
+      "alt": "The default_distortion window: black and white blocks with a distortion kind on top, a grid of sliders for drive and routing, a curve showing the shaping, and a four-band strip along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.9.0",
+    "tag": "v0.9.0",
+    "publishedAt": "2026-09-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "default_distortion",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "default_distortion.component",
+        "format": "AU",
+        "minimumMacos": "14.0",
+        "bytes": 25673075,
+        "reportedVersion": "0.9.0",
+        "components": [
+          {
+            "nativeId": "61756678:44647374:49637373",
+            "name": "default_distortion",
+            "plugin": "default_distortion"
+          }
+        ]
+      },
+      {
+        "name": "default_distortion.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.0",
+        "bytes": 26298039,
+        "reportedVersion": "0.9.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4963737344647374",
+            "name": "default_distortion",
+            "plugin": "default_distortion"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 29490428,
+          "sha256": "d35a7bb2a043299732c8bfc0d023d21799ff52877ef83ffa6e7be848e37cd300",
+          "url": "https://github.com/lsooxlla8/default_distortion/releases/download/v0.9.0/default_distortion-0.9.0-macOS-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "default_distortion.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "default_distortion.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/lsooxlla8/default_distortion",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/lsooxlla8/default_distortion"
+      }
+    ]
+  }
+}
