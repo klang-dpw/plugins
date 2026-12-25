@@ -1,0 +1,185 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/grainbow",
+  "revision": 1,
+  "product": {
+    "name": "gRainbow",
+    "maker": "Strange Loops Audio",
+    "tagline": "A grain synth that finds the pitches in your audio and plays them in tune.",
+    "summary": "For turning any recording into a playable texture. Drop in a long, varied clip and it picks out spots that match each note, so the grains stay in tune across the keyboard.",
+    "description": "A small neural network listens to your clip and marks up to six places for every one of the twelve notes. Grains are then played from those spots, with little need for stretching.\n\nShape the grains for the whole sound or note by note, then move things with envelopes, LFOs and macros.",
+    "features": [
+      "Pitch detection picks grain positions",
+      "Up to 150 grains at once",
+      "Settings per note and per grain source",
+      "Three LFOs, envelopes and four macros",
+      "Presets carry their audio with them"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sampler",
+      "Ambient"
+    ],
+    "notes": [
+      "Silent until you load an audio file or a preset.",
+      "Some users report that notes above a certain point, or some samples, do not play."
+    ]
+  },
+  "links": {
+    "website": "https://strangeloopsaudio.gumroad.com/",
+    "manual": null,
+    "source": "https://github.com/StrangeLoopsAudio/gRainbow"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/StrangeLoopsAudio/gRainbow/blob/v1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "Pitch detection model",
+        "licence": "Apache-2.0"
+      },
+      {
+        "name": "ONNX Runtime",
+        "licence": "MIT"
+      },
+      {
+        "name": "RTNeural",
+        "licence": "BSD-3-Clause"
+      },
+      {
+        "name": "League Spartan font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "19ed05b465a2bb3447edc15bf012d498e559092160e05462b37e1a3209167d59",
+      "bytes": 41922,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 762,
+      "height": 400,
+      "alt": "The gRainbow window: a rainbow between two smiling clouds above a waveform and keyboard, grain and envelope controls on the left, macros and LFOs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "v1.0.3",
+    "publishedAt": "2024-02-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "gRainbow",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "gRainbow.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 25992071,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756d75:534c3031:534c6f6f",
+            "name": "gRainbow",
+            "plugin": "gRainbow"
+          }
+        ]
+      },
+      {
+        "name": "gRainbow.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 26065102,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb534c6f6f534c3031",
+            "name": "gRainbow",
+            "plugin": "gRainbow"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 27043000,
+          "sha256": "5256157ad626ea12bad5cab0ded3ea31075428cd2dcf59ddea6e906420fc0109",
+          "url": "https://github.com/StrangeLoopsAudio/gRainbow/releases/download/v1.0.3/gRainbow-1.0.3-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "gRainbow.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "JL55QKLQ4G"
+        },
+        {
+          "bundle": "gRainbow.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "JL55QKLQ4G"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/StrangeLoopsAudio/gRainbow",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/StrangeLoopsAudio/gRainbow"
+      }
+    ]
+  }
+}
