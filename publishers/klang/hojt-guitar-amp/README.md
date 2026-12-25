@@ -1,0 +1,67 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Hojt Guitar Amp
+
+**A guitar amp and a whole pedal board in one window.**
+
+![The Hojt Guitar Amp window: a studio scene with an amp head and a speaker cabinet on a wooden shelf, a red strip with meters and presets on top, and a row of colourful pedals along the bottom.](<1/media/hojt-guitar-amp.webp>)
+
+For plugging a guitar straight in and finding a sound, clean or heavy, without stacking other effects. Pick an amp, switch on the pedals you want and drag them into the order you like.
+
+There are sixteen amps of the maker’s own design, each with a cabinet, and pedals from gate, wah and fuzz to delay and reverb. Two amps can run at once, a heavy one and a clean one.
+
+The cabinets are made in the plugin, and you can load an impulse response of your own instead. A looper, a tuner and a metronome are there for practice.
+
+## What it offers
+
+- 16 amps with their own cabinets
+- 13 pedals in any order
+- Two amps side by side
+- Your own cabinet impulse responses
+- Looper, tuner and metronome
+- Factory presets and your own
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Højte Audio |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Effect: Effects, Guitar, Amp, Distortion |
+| Licence | [GPL-3.0-or-later](<https://github.com/FrankDrebin893/hojte-audio/blob/v0.10.0/LICENSE>) |
+| Parts under other terms | Bebas Neue, Bowlby One SC and IBM Plex Mono fonts: OFL-1.1 |
+| Version | 0.10.0, of 2026-12-24 |
+| Website | [hojte.net/hojte-audio/dsp/](<https://hojte.net/hojte-audio/dsp/>) |
+| Source | [github.com/FrankDrebin893/hojte-audio](<https://github.com/FrankDrebin893/hojte-audio>) |
+| Formats | CLAP, VST3 |
+| Its maker also has | Standalone |
+| Oldest macOS | 10.12 |
+| Newer versions are looked for at | [github.com/FrankDrebin893/hojte-audio](<https://github.com/FrankDrebin893/hojte-audio>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 189 MB |
+| Package | `klang/hojt-guitar-amp`, revision 1 |
+
+## Good to know
+
+- Saved presets and your cabinet files live in a Hojt Audio folder inside Documents.
+- Comes as VST3 and CLAP. There is no Audio Unit.
+- The maker says the Mac build has not yet been tried in a DAW.
+- Asks GitHub for a newer version when its window opens, about once a day. The OFF switch appears only on the line announcing a new version, and applies to that saved instance.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `HojtGuitarAmp-macos.zip` from [github.com/FrankDrebin893/hojte-audio/releases/download/v0.10.0/HojtGuitarAmp-macos.zip](<https://github.com/FrankDrebin893/hojte-audio/releases/download/v0.10.0/HojtGuitarAmp-macos.zip>), 173 MB<br>SHA-256 `08678aa153710dc6b99dd56e575063f7a00adb41eef9ac3b40482b6ebbffcb92`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `HojtGuitarAmp.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
+   - `HojtGuitarAmp.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `HojtGuitarAmp.clap` | Hojt Guitar Amp | `com.guitarpitchshifter.guitar-amp` | 1.0.0 | By no developer (ad-hoc) |
+| `HojtGuitarAmp.vst3` | Hojt Guitar Amp | `486f6a74477569746172416d70303033` | 1.0.0 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
