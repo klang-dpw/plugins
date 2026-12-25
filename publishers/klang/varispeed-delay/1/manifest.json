@@ -1,0 +1,177 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/varispeed-delay",
+  "revision": 1,
+  "product": {
+    "name": "VarispeedDelay",
+    "maker": "Valentine Silvansky",
+    "tagline": "A delay where every echo plays back at another tape speed.",
+    "summary": "For echoes that climb, sink or smear away from the note that made them. Each repeat is replayed faster or slower, so its pitch and length change together.",
+    "description": "Set the time freely or to your tempo, and the speed from a quarter to four times, with shortcuts for octaves, fourths and fifths. Speed can build up with each repeat or happen only once.\n\nA seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading shows when the echoes will stop dying away, and every control explains itself when you hover over it.",
+    "features": [
+      "Speed from 1/4x to 4x",
+      "Free or tempo-synced time, tap tempo",
+      "Feedback up to 2",
+      "Seven-band EQ on the repeats",
+      "Soft clip with loop gain reading",
+      "Resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Tape",
+      "Sound design"
+    ],
+    "notes": [
+      "With feedback and EQ boost the echoes can keep growing. Watch the loop gain reading.",
+      "The maker may still change settings in ways that break automation in older projects."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/USAGE.md",
+    "source": "https://github.com/silvansky/VarispeedDelay"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/LICENSE",
+      "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/LICENSE-MIT",
+      "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/COPYRIGHT.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "35cc53940e44026a32bed16c1230de13c828af451b2ebf6e697fdecf9a1b66eb",
+      "bytes": 21402,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 800,
+      "height": 500,
+      "alt": "The VarispeedDelay window: a dark blue panel with delay, speed and feedback knobs on top, a seven-band EQ below left and output faders below right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.4.0",
+    "tag": "v0.4.0",
+    "publishedAt": "2026-10-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "VarispeedDelay",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "VarispeedDelay.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 8565908,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "61756678:56737064:5653696c",
+            "name": "VarispeedDelay",
+            "plugin": "VarispeedDelay"
+          }
+        ]
+      },
+      {
+        "name": "VarispeedDelay.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 8648935,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5653696c56737064",
+            "name": "VarispeedDelay",
+            "plugin": "VarispeedDelay"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3374069,
+          "sha256": "6d2381344ca16cd7f98738a22da445a99dbc88f3267d591bba4dcf6ff492aabe",
+          "url": "https://github.com/silvansky/VarispeedDelay/releases/download/v0.4.0/VarispeedDelay-0.4.0-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3364090,
+          "sha256": "121a218a9b00b8fe7f3f91a05f4b9f4006e0ffe91f5ae500d6b7c5a3734abd63",
+          "url": "https://github.com/silvansky/VarispeedDelay/releases/download/v0.4.0/VarispeedDelay-0.4.0-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "VarispeedDelay.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "VarispeedDelay.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/silvansky/VarispeedDelay",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/silvansky/VarispeedDelay"
+      }
+    ]
+  }
+}
