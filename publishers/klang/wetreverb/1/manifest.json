@@ -1,0 +1,159 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wetreverb",
+  "revision": 1,
+  "product": {
+    "name": "WetReverb",
+    "maker": "Yonie",
+    "tagline": "A grainy old style digital reverb with five spaces.",
+    "summary": "For reverb with the soft, slightly rough character of early digital units. Choose a room, plate, hall, cathedral or endless space and place it on a send.",
+    "description": "Inside it runs at a lower sample rate with 12 bit resolution and a little crosstalk, which gives the tail its texture.\n\nThe controls are few and easy to read, with level meters and a window you can resize. It suits drums, voices and synths that want some age on them.",
+    "features": [
+      "Room, Plate, Hall, Cathedral and Cosmos modes",
+      "12 bit character at 24 kHz",
+      "Slight stereo crosstalk",
+      "Level meters",
+      "Window scales from 50 to 125 percent"
+    ],
+    "categories": [
+      "Reverb",
+      "Lo-fi"
+    ],
+    "notes": [
+      "It puts out only the reverb, so use it on a send."
+    ]
+  },
+  "links": {
+    "website": "https://wetvst.com/wetreverb/",
+    "manual": null,
+    "source": "https://github.com/yonie/wetreverb"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/yonie/wetreverb/blob/v1.3.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Ronald Klarenbeek (Yonie)",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "f86b3f1fb4fbe35cafd548f81611ef85dc1e305d2b50657aa3a98c3766c5d08b",
+      "bytes": 40234,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 526,
+      "height": 480,
+      "alt": "The WetReverb window: a hardware style panel with mode selection, a few large knobs and level meters.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.3.1",
+    "tag": "v1.3.1",
+    "publishedAt": "2026-11-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WetReverb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WetReverb.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 5628921,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "61756678:57727662:57657456",
+            "name": "WetReverb",
+            "plugin": "WetReverb"
+          }
+        ]
+      },
+      {
+        "name": "WetReverb.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 12171289,
+        "reportedVersion": "1.3.1.0",
+        "components": [
+          {
+            "nativeId": "c8d4e21f8a72b45a9f18c23d5b6e4f01",
+            "name": "WetReverb",
+            "plugin": "WetReverb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 7262162,
+          "sha256": "c2cc2c13e8d228f1d360e8abcc226234fc94fb7939d4cdbcfa272ed5c0b7a2fa",
+          "url": "https://github.com/yonie/WetReverb/releases/download/v1.3.1/WetReverb-v1.3.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WetReverb.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        },
+        {
+          "bundle": "WetReverb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yonie/WetReverb",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yonie/wetreverb"
+      }
+    ]
+  }
+}
