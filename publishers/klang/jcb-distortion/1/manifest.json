@@ -1,0 +1,179 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-distortion",
+  "revision": 1,
+  "product": {
+    "name": "JCBDistortion",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "A three-band distortion with eight shapes and a bit crusher.",
+    "summary": "For anything from mild grit to broken digital noise on drums, bass or synths. Split the sound into three bands and choose which one gets the treatment.",
+    "description": "Eight distortion shapes run from soft clipping to rectifying and fuzz, with drive, an asymmetry control, a tilt tone control and a resonant low-pass filter.\n\nA bit crusher and a downsampler add digital damage. A spectrum display with draggable band edges and a curve view show what is going on, and dry/wet keeps it in check.",
+    "features": [
+      "Eight distortion shapes",
+      "Three bands with solo",
+      "Tilt and resonant low-pass",
+      "Bit crusher and downsampler",
+      "Output ceiling and safety limiter",
+      "Spectrum and curve displays"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Saturation",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Drive goes to 50 times gain. Turn your monitors down before trying it.",
+      "Needs macOS 12 or later, though the maker’s page says older."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBDistortion"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBDistortion/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "json-parser",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "c4a68f2ef9567ca7fabe12276253f26169e703e5874887df836ca1059616d6a2",
+      "bytes": 35166,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 360,
+      "alt": "The JCBDistortion window: a wide panel with distortion knobs on the left, a spectrum with band markers in the middle and bit crusher controls on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2025-11-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBDistortion",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBDistortion.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 26125971,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f4535:436f6556",
+            "name": "JCBDistortion",
+            "plugin": "JCBDistortion"
+          }
+        ]
+      },
+      {
+        "name": "JCBDistortion.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 26754358,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4535",
+            "name": "JCBDistortion",
+            "plugin": "JCBDistortion"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 35364750,
+          "sha256": "3e51dfe0e52697e7dbcf52de4f48f8724a97d5d96d0e8422e39ae2cf7b76a730",
+          "url": "https://github.com/cjitter/JCBDistortion/releases/download/v1.0.1/JCBDistortion-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBDistortion.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBDistortion.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBDistortion",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBDistortion"
+      }
+    ]
+  }
+}
