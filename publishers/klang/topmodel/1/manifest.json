@@ -1,0 +1,168 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/topmodel",
+  "revision": 1,
+  "product": {
+    "name": "TopModel",
+    "maker": "mtyas",
+    "tagline": "A synthesizer that builds each note from a model of something struck, plucked or bowed.",
+    "summary": "For keys, plucked strings, mallets, basses and drones that answer to how hard you play. You choose what excites the sound, what vibrates and what it sits in, and every note is computed as you play it.",
+    "description": "Hit, pick, bow or shower a string, tine, bar, skin or plate with grains. Put it in a body, or load a recording of your own as one, and pick how it is picked up. Preamp, modulation and reverb finish it.\n\nEach section draws what it does, and you can drag the drawing to change it. There are 208 presets to start from.",
+    "features": [
+      "Four exciters and seven kinds of vibrating body",
+      "Morph from one resonator into another while it rings",
+      "Strings that pass vibration to each other",
+      "MPE, tuning files and shared microtuning",
+      "Right-click MIDI learn",
+      "208 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Physical modelling"
+    ],
+    "notes": [
+      "There is no Audio Unit, only VST3, CLAP and a standalone app, so some hosts will not load it."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/mtyas/TopModel/blob/v1.1.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/TopModel"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/mtyas/TopModel/blob/v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "e9d0e949385cd14ffd7b0cc3dd0643267a20b654de741707cfc2fff7a0db214e",
+      "bytes": 77390,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 820,
+      "alt": "The TopModel window: a drawing of the vibrating body across the top, rows of panels for exciter, resonator, body, pickup, preamp, modulation and reverb, and a piano keyboard below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TopModel",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TopModel.clap",
+        "format": "CLAP",
+        "minimumMacos": "26.0",
+        "bytes": 23991180,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.topmodel",
+            "name": "TopModel",
+            "plugin": "TopModel"
+          }
+        ]
+      },
+      {
+        "name": "TopModel.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 24591034,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d74796154704d64",
+            "name": "TopModel",
+            "plugin": "TopModel"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26719735,
+          "sha256": "9a5f07ec077687cc5ee1ffb044750d968ae5413153d6970cfd1f22772829fcf3",
+          "url": "https://github.com/mtyas/TopModel/releases/download/v1.1.0/TopModel-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TopModel.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TopModel.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/TopModel",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/TopModel"
+      }
+    ]
+  }
+}
