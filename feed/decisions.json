@@ -209,6 +209,61 @@
       "why": "It is AGPL 3, whose text is in COPYING. GitHub can't tell, as LICENSE holds the project's own notice. Nothing restrictive is added.",
       "by": "olofd",
       "until": "2027-06-22"
+    },
+    {
+      "id": "klang/paulxstretch",
+      "check": "rights.licence",
+      "why": "It is GPL 3. GitHub can’t tell, as a permission added by its makers stands above the text.",
+      "by": "olofd",
+      "until": "2027-06-23"
+    },
+    {
+      "id": "klang/paulxstretch",
+      "check": "works.silent",
+      "about": "PaulXStretch (AU), Apple silicon",
+      "why": "It stretches a recording, so it has nothing to play until one is opened or captured in its window. The page says so.",
+      "by": "olofd",
+      "until": "2027-06-23"
+    },
+    {
+      "id": "klang/paulxstretch",
+      "check": "works.silent",
+      "about": "PaulXStretch (CLAP), Apple silicon",
+      "why": "It stretches a recording, so it has nothing to play until one is opened or captured in its window. The page says so.",
+      "by": "olofd",
+      "until": "2027-06-23"
+    },
+    {
+      "id": "klang/paulxstretch",
+      "check": "works.silent",
+      "about": "PaulXStretch (VST3), Apple silicon",
+      "why": "It stretches a recording, so it has nothing to play until one is opened or captured in its window. The page says so.",
+      "by": "olofd",
+      "until": "2027-06-23"
+    },
+    {
+      "id": "klang/paulxstretch",
+      "check": "works.silent",
+      "about": "PaulXStretch (AU), Intel",
+      "why": "It stretches a recording, so it has nothing to play until one is opened or captured in its window. The page says so.",
+      "by": "olofd",
+      "until": "2027-06-23"
+    },
+    {
+      "id": "klang/paulxstretch",
+      "check": "works.silent",
+      "about": "PaulXStretch (CLAP), Intel",
+      "why": "It stretches a recording, so it has nothing to play until one is opened or captured in its window. The page says so.",
+      "by": "olofd",
+      "until": "2027-06-23"
+    },
+    {
+      "id": "klang/paulxstretch",
+      "check": "works.silent",
+      "about": "PaulXStretch (VST3), Intel",
+      "why": "It stretches a recording, so it has nothing to play until one is opened or captured in its window. The page says so.",
+      "by": "olofd",
+      "until": "2027-06-23"
     }
   ]
 }
