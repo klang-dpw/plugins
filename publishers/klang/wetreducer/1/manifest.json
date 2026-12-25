@@ -1,0 +1,160 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wetreducer",
+  "revision": 1,
+  "product": {
+    "name": "WetReducer",
+    "maker": "Yonie",
+    "tagline": "Rebuilds a sound from a few simple tones for a lo-fi, robotic voice.",
+    "summary": "For odd, chip like and vocoder like versions of voices, synths and loops. It listens in five bands and replaces what it hears with plain sine or square waves tuned to the nearest note.",
+    "description": "Choose how many voices it may use, how quickly it follows, and how loud each band is. Solo a band to hear what it is doing.\n\nDrag the handles on the note strip to move the borders between bands. Simple material such as a single voice gives the clearest result.",
+    "features": [
+      "Five bands",
+      "Sine or square tones snapped to notes",
+      "One to eight voices",
+      "Slow or fast tracking",
+      "Solo for each band"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "It delays the sound by 8192 samples, about 170 ms at 48 kHz, so it is not for live playing."
+    ]
+  },
+  "links": {
+    "website": "https://wetvst.com/wetreducer/",
+    "manual": null,
+    "source": "https://github.com/yonie/wetreducer"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/yonie/wetreducer/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Ronald Klarenbeek (Yonie)",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "4a3b97287f936158672cd7b60b1032962ed5755612f44dd0577d117a08d250cc",
+      "bytes": 24710,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1140,
+      "height": 210,
+      "alt": "The WetReducer window: a wide beige rack panel with five coloured band knobs, switches for voices and response, and a note strip with draggable handles.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2026-11-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WetReducer",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WetReducer.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 8439246,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:57726564:57657456",
+            "name": "WetReducer",
+            "plugin": "WetReducer"
+          }
+        ]
+      },
+      {
+        "name": "WetReducer.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 15154795,
+        "reportedVersion": "1.0.1.0",
+        "components": [
+          {
+            "nativeId": "47fe5f00820f48d9b73918bea26b7c13",
+            "name": "WetReducer",
+            "plugin": "WetReducer"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 12610436,
+          "sha256": "4335b7bae97d16c0dca96670a95fb6d1bde47cf8758b22c555fa639992fdd267",
+          "url": "https://github.com/yonie/WetReducer/releases/download/v1.0.1/WetReducer-v1.0.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WetReducer.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        },
+        {
+          "bundle": "WetReducer.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yonie/WetReducer",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yonie/wetreducer"
+      }
+    ]
+  }
+}
