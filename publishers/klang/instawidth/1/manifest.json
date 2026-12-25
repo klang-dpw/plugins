@@ -1,0 +1,179 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/instawidth",
+  "revision": 1,
+  "product": {
+    "name": "InstaWidth",
+    "maker": "Ariel Hartung",
+    "tagline": "Stereo width in three bands, with the low end kept in mono.",
+    "summary": "For widening or narrowing a mix or a bus without losing the centre. Each of three bands gets its own width, and a scope and correlation meter show what happens in mono.",
+    "description": "It works on the difference between left and right, so the middle stays as it was. A second low cut on that difference holds kick and bass in the centre, and a de-esser tames sharp sounds at the sides.\n\nChoose minimum phase for no added delay, or linear phase with a choice of precision. A tilt control leans the sides darker or brighter, and an automatic guard can rein in width that would cancel in mono.",
+    "features": [
+      "Width in three bands",
+      "Mono low end",
+      "Side de-esser and tilt",
+      "Minimum or linear phase",
+      "Scope and correlation meter",
+      "Automatic mono guard"
+    ],
+    "categories": [
+      "Effects",
+      "Stereo",
+      "Mastering",
+      "Metering"
+    ],
+    "notes": [
+      "Linear phase adds delay, from about 6 ms to over 100 ms at the higher settings."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/hariel1985/InstaWidth"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hariel1985/InstaWidth/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Rajdhani font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "00a6ea01fbaf3c5acd23a13ef68155c6d6ba7a01cbdc8e4fee45a9e3b097a33d",
+      "bytes": 103598,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 740,
+      "alt": "The InstaWidth window: a dark panel with a green stereo scope on the left, width, crossover and de-esser knobs on the right and correlation bars along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-05-17",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "InstaWidth",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "InstaWidth.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 23697678,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:49776964:496e7374",
+            "name": "InstaWidth",
+            "plugin": "InstaWidth"
+          }
+        ]
+      },
+      {
+        "name": "InstaWidth.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 24271056,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb496e737449776964",
+            "name": "InstaWidth",
+            "plugin": "InstaWidth"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8526292,
+          "sha256": "aea53ae37151b0afd0a9a978536413fa095e4f30806274c037cd07d1ab585a36",
+          "url": "https://github.com/hariel1985/InstaWidth/releases/download/v1.0.0/InstaWidth-AU-macOS.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8714081,
+          "sha256": "8db7a5632b6c45eb4a13cc3fcbbdedabd88efd3993688af2daa26075e861cd7d",
+          "url": "https://github.com/hariel1985/InstaWidth/releases/download/v1.0.0/InstaWidth-VST3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "InstaWidth.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "InstaWidth.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hariel1985/InstaWidth",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hariel1985/InstaWidth"
+      }
+    ]
+  }
+}
