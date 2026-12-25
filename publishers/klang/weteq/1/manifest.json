@@ -1,0 +1,159 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/weteq",
+  "revision": 1,
+  "product": {
+    "name": "WetEQ",
+    "maker": "Yonie",
+    "tagline": "A four band equalizer in the spirit of a classic mixing desk.",
+    "summary": "For broad, musical tone shaping on single tracks or groups. Four bands with high and low cut filters let you clean up and lift a sound, and pushing the input adds grit.",
+    "description": "The two middle bells get narrower or wider as you change the gain, so small moves stay gentle and big ones stay focused.\n\nSaturation and a little crosstalk add to the desk feel, and it adds no delay. It is easy to read, so you can work quickly and go by ear on any track.",
+    "features": [
+      "Low shelf, two mid bells and high shelf",
+      "High pass and low pass filters",
+      "Bandwidth that follows the gain",
+      "Stepped input drive up to 20 dB",
+      "No added latency"
+    ],
+    "categories": [
+      "EQ",
+      "Saturation"
+    ],
+    "notes": [
+      "The input drive is not level compensated, so turning it up also gets louder."
+    ]
+  },
+  "links": {
+    "website": "https://wetvst.com/weteq/",
+    "manual": null,
+    "source": "https://github.com/yonie/weteq"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/yonie/weteq/blob/v1.3.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Ronald Klarenbeek (Yonie)",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "f49ade279ba53006aa1fed68c437195ac42180543163a2ebb08ab29ed1817352",
+      "bytes": 31938,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 399,
+      "height": 600,
+      "alt": "The WetEQ window: a tall dark panel with a level meter, gain and filter knobs on the left and four coloured pairs of band knobs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.3.1",
+    "tag": "v1.3.1",
+    "publishedAt": "2026-11-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WetEQ",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WetEQ.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 11937432,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "61756678:57746571:57657456",
+            "name": "WetEQ",
+            "plugin": "WetEQ"
+          }
+        ]
+      },
+      {
+        "name": "WetEQ.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 18466596,
+        "reportedVersion": "1.3.1.0",
+        "components": [
+          {
+            "nativeId": "7a31f4c21d8b4e56a0c39b7e2f6d8104",
+            "name": "WetEQ",
+            "plugin": "WetEQ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 19887950,
+          "sha256": "5ff216d3277ef80b8eab54dd65d1ac29239a8a3d577a9f7d956e0ef2a2796c46",
+          "url": "https://github.com/yonie/WetEQ/releases/download/v1.3.1/WetEQ-v1.3.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WetEQ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        },
+        {
+          "bundle": "WetEQ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yonie/WetEQ",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yonie/weteq"
+      }
+    ]
+  }
+}
