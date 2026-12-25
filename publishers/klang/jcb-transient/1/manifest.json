@@ -1,0 +1,178 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-transient",
+  "revision": 1,
+  "product": {
+    "name": "JCBTransient",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "Shape the attack and the sustain of a sound separately.",
+    "summary": "For making drums snap harder or ring less, and for bringing plucked parts forward or back. Attack and sustain can each be raised or lowered by up to 18 dB.",
+    "description": "You set how sensitive it is and how its envelope moves, and a graph shows the input, the output and the change as it happens.\n\nA filtered or external sidechain decides what it reacts to, lookahead keeps fast peaks from slipping through, and Delta lets you hear only the attack or sustain change.",
+    "features": [
+      "Attack and sustain ±18 dB",
+      "Sensitivity and envelope controls",
+      "Internal or external sidechain",
+      "Lookahead up to 10 ms",
+      "Delta listening",
+      "Soft clipper and dry/wet"
+    ],
+    "categories": [
+      "Effects",
+      "Dynamics",
+      "Drums"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Made for stereo, with both sides always linked.",
+      "Needs macOS 12 or later, though the maker’s page says older."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBTransient"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBTransient/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "json-parser",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1d6a52b000e85598a42661f60396444de4e26e6261ae55a337c50ed099bdd31e",
+      "bytes": 33424,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 360,
+      "alt": "The JCBTransient window: a wide panel with attack and sustain knobs on the left, an envelope graph in the middle and timing knobs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2025-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBTransient",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBTransient.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 22530341,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f4533:436f6556",
+            "name": "JCBTransient",
+            "plugin": "JCBTransient"
+          }
+        ]
+      },
+      {
+        "name": "JCBTransient.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 23142062,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4533",
+            "name": "JCBTransient",
+            "plugin": "JCBTransient"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 32719501,
+          "sha256": "9a742290d54ee397480bad3269a75d0da396e0dd8169668550cd12576b7b0bab",
+          "url": "https://github.com/cjitter/JCBTransient/releases/download/v1.0.1/JCBTransient-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBTransient.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBTransient.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBTransient",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBTransient"
+      }
+    ]
+  }
+}

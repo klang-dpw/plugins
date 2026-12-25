@@ -1,0 +1,65 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# JCBTransient
+
+**Shape the attack and the sustain of a sound separately.**
+
+![The JCBTransient window: a wide panel with attack and sustain knobs on the left, an envelope graph in the middle and timing knobs on the right.](<1/media/jcbtransient.webp>)
+
+For making drums snap harder or ring less, and for bringing plucked parts forward or back. Attack and sustain can each be raised or lowered by up to 18 dB.
+
+You set how sensitive it is and how its envelope moves, and a graph shows the input, the output and the change as it happens.
+
+A filtered or external sidechain decides what it reacts to, lookahead keeps fast peaks from slipping through, and Delta lets you hear only the attack or sustain change.
+
+## What it offers
+
+- Attack and sustain ±18 dB
+- Sensitivity and envelope controls
+- Internal or external sidechain
+- Lookahead up to 10 ms
+- Delta listening
+- Soft clipper and dry/wet
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Juan Carlos Blancas |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Effect: Effects, Dynamics, Drums |
+| Licence | [GPL-3.0](<https://github.com/cjitter/JCBTransient/blob/v1.0.1/LICENSE>) |
+| Parts under other terms | JUCE 8: AGPL-3.0; gen\~ exported code: GPL-3.0; json-parser: BSD-2-Clause |
+| Version | 1.0.1, of 2025-11-24 |
+| Source | [github.com/cjitter/JCBTransient](<https://github.com/cjitter/JCBTransient>) |
+| Formats | AU, VST3 |
+| Its maker also has | AAX |
+| Oldest macOS | 12.0 |
+| Newer versions are looked for at | [github.com/cjitter/JCBTransient](<https://github.com/cjitter/JCBTransient>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 46 MB |
+| Package | `klang/jcb-transient`, revision 1 |
+
+## Good to know
+
+- The hover help starts in Spanish. A button at the bottom switches it to English.
+- Made for stereo, with both sides always linked.
+- Needs macOS 12 or later, though the maker’s page says older.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `JCBTransient-Installer.dmg` from [github.com/cjitter/JCBTransient/releases/download/v1.0.1/JCBTransient-Installer.dmg](<https://github.com/cjitter/JCBTransient/releases/download/v1.0.1/JCBTransient-Installer.dmg>), 33 MB<br>SHA-256 `9a742290d54ee397480bad3269a75d0da396e0dd8169668550cd12576b7b0bab`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `JCBTransient.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `JCBTransient.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `JCBTransient.component` | JCBTransient | `61756678:436f4533:436f6556` | 1.0.1 | Signed and notarized, team `R76A24RPN2` |
+| `JCBTransient.vst3` | JCBTransient | `abcdef019182faeb436f6556436f4533` | 1.0.1 | Signed and notarized, team `R76A24RPN2` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
