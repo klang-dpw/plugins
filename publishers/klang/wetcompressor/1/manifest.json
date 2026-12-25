@@ -1,0 +1,157 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wetcompressor",
+  "revision": 1,
+  "product": {
+    "name": "WetCompressor",
+    "maker": "Yonie",
+    "tagline": "A classic FET compressor with stepped knobs and fast action.",
+    "summary": "For bringing a voice, bass or drum forward and holding it there. Drive the input harder for more compression and set the output to match.",
+    "description": "It models the circuit of the compressor type it takes after, with a fixed threshold and stepped controls, so a setting is easy to repeat.\n\nThree speeds and a gain reduction meter are all you need to work it, and it adds no delay. Leave it on a track and ride the input until it sits right.",
+    "features": [
+      "Circuit modelled FET compression",
+      "Input and output in 21 steps",
+      "Fast, Normal and Slow speeds",
+      "Gain reduction meter",
+      "No added latency"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://wetvst.com/wetcompressor/",
+    "manual": null,
+    "source": "https://github.com/yonie/wetcompressor"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/yonie/wetcompressor/blob/v1.2.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Ronald Klarenbeek (Yonie)",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "85c35ef59a9b6a9e864d3a2137b7ce5f3aa48f90bee0e9de4ca002e1e5f681b3",
+      "bytes": 20534,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 576,
+      "height": 384,
+      "alt": "The WetCompressor window: a hardware style panel with input and output knobs, speed buttons and a gain reduction meter.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "publishedAt": "2026-11-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WetCompressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WetCompressor.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 7733878,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:57636d70:57657456",
+            "name": "WetCompressor",
+            "plugin": "WetCompressor"
+          }
+        ]
+      },
+      {
+        "name": "WetCompressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 14303978,
+        "reportedVersion": "1.2.1.0",
+        "components": [
+          {
+            "nativeId": "5c24a9e18b7346d091fe2a5c63047bd8",
+            "name": "WetCompressor",
+            "plugin": "WetCompressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 11483203,
+          "sha256": "15d26245003c2b5c5863829a7830271a067610a214731a5e91fd2cb204d7ace8",
+          "url": "https://github.com/yonie/WetCompressor/releases/download/v1.2.1/WetCompressor-v1.2.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WetCompressor.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        },
+        {
+          "bundle": "WetCompressor.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yonie/WetCompressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yonie/wetcompressor"
+      }
+    ]
+  }
+}
