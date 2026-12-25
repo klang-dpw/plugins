@@ -264,6 +264,14 @@
       "why": "It stretches a recording, so it has nothing to play until one is opened or captured in its window. The page says so.",
       "by": "olofd",
       "until": "2027-06-23"
+    },
+    {
+      "id": "klang/luftikus",
+      "check": "form.picture",
+      "about": "media 78371f58fe2f",
+      "why": "Its window is 720 by 205 points, and the picture shows the whole of it.",
+      "by": "olofd",
+      "until": "2027-06-23"
     }
   ]
 }
