@@ -1,0 +1,187 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/stairwell",
+  "revision": 1,
+  "product": {
+    "name": "Stairwell to Heaven",
+    "maker": "FX-Mechanics",
+    "tagline": "A reverb that climbs from a small room to an endless shimmer.",
+    "summary": "For space around voices, guitars and synths, from a tight room to a long wash. Five floors take you from a room through a stairwell, a plate and a hall up to a shimmering top.",
+    "description": "Decay is set in seconds, with separate control of how fast highs and lows die away, and pre-delay can follow the tempo.\n\nA freeze button holds the tail as a pad, and a view of the early reflections and decay shows what the knobs are doing. Factory presets help you begin.",
+    "features": [
+      "Five kinds of space",
+      "Decay set in seconds",
+      "Damping and bass multiplier",
+      "Pre-delay in milliseconds or note values",
+      "Freeze",
+      "Twelve factory presets"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient"
+    ],
+    "notes": [
+      "Its maker calls it still in development and open to feedback."
+    ]
+  },
+  "links": {
+    "website": "https://fx-mechanics.com",
+    "manual": null,
+    "source": "https://github.com/odoare/StairwellToHeaven"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/odoare/StairwellToHeaven/blob/v0.1.3/LICENSE",
+      "https://github.com/odoare/StairwellToHeaven/blob/v0.1.3/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "09de19d70604896be60ff64350cb0f672a8066a44aadffd774c1eb6e6e1ab6b7",
+      "bytes": 52400,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 900,
+      "height": 600,
+      "alt": "The Stairwell to Heaven window: graphs of early reflections and decay, a floor selector with a freeze button, rows of knobs for space, tone and motion, and faders with meters.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.3",
+    "tag": "v0.1.3",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "StairwellToHeaven",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "StairwellToHeaven.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 16023502,
+        "reportedVersion": "0.1.3",
+        "components": [
+          {
+            "nativeId": "com.fx-mechanics.StairwellToHeaven",
+            "name": "StairwellToHeaven",
+            "plugin": "StairwellToHeaven"
+          }
+        ]
+      },
+      {
+        "name": "StairwellToHeaven.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 16003681,
+        "reportedVersion": "0.1.3",
+        "components": [
+          {
+            "nativeId": "61756678:53545748:46584d45",
+            "name": "StairwellToHeaven",
+            "plugin": "StairwellToHeaven"
+          }
+        ]
+      },
+      {
+        "name": "StairwellToHeaven.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 16084085,
+        "reportedVersion": "0.1.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb46584d4553545748",
+            "name": "StairwellToHeaven",
+            "plugin": "StairwellToHeaven"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 33319256,
+          "sha256": "ab48237dfbb8af6cfc19412f79c0f70b32bfff5e5769d242f723e0d53a572be0",
+          "url": "https://github.com/odoare/StairwellToHeaven/releases/download/v0.1.3/StairwellToHeaven-macOS-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "StairwellToHeaven.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "StairwellToHeaven.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "StairwellToHeaven.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/odoare/StairwellToHeaven",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/odoare/StairwellToHeaven"
+      }
+    ]
+  }
+}
