@@ -1,0 +1,64 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# JCBCompressor
+
+**A detailed compressor with sidechain, lookahead and a live graph.**
+
+![The JCBCompressor window: a wide panel with compression knobs on the left, a curve over a moving waveform in the middle and timing knobs on the right.](<1/media/jcbcompressor.webp>)
+
+For controlling drums, voices or a whole mix when you want to see what the compressor does. A transfer curve and waveform show how much it turns down, and when.
+
+Besides threshold, ratio, attack, release and knee it has three ways of reading the level, up to 10 ms of lookahead and parallel mixing for keeping the punch.
+
+The sidechain can listen to the input or another track, with high and low cuts. Delta plays only what is being removed, and an optional soft clipper catches peaks at the end.
+
+## What it offers
+
+- Three detector modes
+- External sidechain with filters
+- Lookahead up to 10 ms
+- Dry, wet and parallel mix
+- Delta listening
+- Soft clipper on the output
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Juan Carlos Blancas |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Effect: Effects, Compressor, Dynamics |
+| Licence | [GPL-3.0](<https://github.com/cjitter/JCBCompressor/blob/v1.0.1/LICENSE>) |
+| Parts under other terms | JUCE 8: AGPL-3.0; gen\~ exported code: GPL-3.0; json-parser: BSD-2-Clause |
+| Version | 1.0.1, of 2025-11-24 |
+| Source | [github.com/cjitter/JCBCompressor](<https://github.com/cjitter/JCBCompressor>) |
+| Formats | AU, VST3 |
+| Its maker also has | AAX |
+| Oldest macOS | 12.0 |
+| Newer versions are looked for at | [github.com/cjitter/JCBCompressor](<https://github.com/cjitter/JCBCompressor>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 49 MB |
+| Package | `klang/jcb-compressor`, revision 1 |
+
+## Good to know
+
+- The hover help starts in Spanish. A button at the bottom switches it to English.
+- Needs macOS 12 or later, though the maker’s page says older.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `JCBCompressor-Installer.dmg` from [github.com/cjitter/JCBCompressor/releases/download/v1.0.1/JCBCompressor-Installer.dmg](<https://github.com/cjitter/JCBCompressor/releases/download/v1.0.1/JCBCompressor-Installer.dmg>), 38 MB<br>SHA-256 `bf7318b65de74fbeed25b80be5f7d1e6422851a5c798b2cec37059c30235acef`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `JCBCompressor.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `JCBCompressor.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `JCBCompressor.component` | JCBCompressor | `61756678:436f4531:436f6556` | 1.0.1 | Signed and notarized, team `R76A24RPN2` |
+| `JCBCompressor.vst3` | JCBCompressor | `abcdef019182faeb436f6556436f4531` | 1.0.1 | Signed and notarized, team `R76A24RPN2` |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

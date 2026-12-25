@@ -1,0 +1,177 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-compressor",
+  "revision": 1,
+  "product": {
+    "name": "JCBCompressor",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "A detailed compressor with sidechain, lookahead and a live graph.",
+    "summary": "For controlling drums, voices or a whole mix when you want to see what the compressor does. A transfer curve and waveform show how much it turns down, and when.",
+    "description": "Besides threshold, ratio, attack, release and knee it has three ways of reading the level, up to 10 ms of lookahead and parallel mixing for keeping the punch.\n\nThe sidechain can listen to the input or another track, with high and low cuts. Delta plays only what is being removed, and an optional soft clipper catches peaks at the end.",
+    "features": [
+      "Three detector modes",
+      "External sidechain with filters",
+      "Lookahead up to 10 ms",
+      "Dry, wet and parallel mix",
+      "Delta listening",
+      "Soft clipper on the output"
+    ],
+    "categories": [
+      "Effects",
+      "Compressor",
+      "Dynamics"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Needs macOS 12 or later, though the maker’s page says older."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBCompressor"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBCompressor/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "json-parser",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "74159644b9692ed699a74cb340f30ce0afa4e0f21a960177e8a8f93bcc07f226",
+      "bytes": 41844,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 360,
+      "alt": "The JCBCompressor window: a wide panel with compression knobs on the left, a curve over a moving waveform in the middle and timing knobs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2025-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBCompressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBCompressor.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 24275615,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f4531:436f6556",
+            "name": "JCBCompressor",
+            "plugin": "JCBCompressor"
+          }
+        ]
+      },
+      {
+        "name": "JCBCompressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 24903654,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4531",
+            "name": "JCBCompressor",
+            "plugin": "JCBCompressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 37729683,
+          "sha256": "bf7318b65de74fbeed25b80be5f7d1e6422851a5c798b2cec37059c30235acef",
+          "url": "https://github.com/cjitter/JCBCompressor/releases/download/v1.0.1/JCBCompressor-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBCompressor.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBCompressor.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBCompressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBCompressor"
+      }
+    ]
+  }
+}
