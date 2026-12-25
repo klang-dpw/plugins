@@ -39,14 +39,14 @@
   },
   "media": [
     {
-      "sha256": "95268ad7edf63113c6adb20f9a71633fe08fd0d90dea7f689e3ef6fc513cf82a",
-      "bytes": 31926,
+      "sha256": "275647cc49e4067d6b81a199f8e157ff61decc30fcfadb8032a20758ec93ef5d",
+      "bytes": 72166,
       "type": "image/webp",
       "role": "interface",
-      "width": 526,
-      "height": 480,
+      "width": 702,
+      "height": 640,
       "alt": "The WetDelay window: a hardware style panel with a delay time selector, a few knobs and level meters.",
-      "credit": "Klang"
+      "credit": "Yonie (MIT)"
     }
   ],
   "release": {
