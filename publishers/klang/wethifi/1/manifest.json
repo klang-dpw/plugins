@@ -1,0 +1,156 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wethifi",
+  "revision": 1,
+  "product": {
+    "name": "WetHiFi",
+    "maker": "Yonie",
+    "tagline": "Three knobs for tighter bass, clearer mids and silkier highs.",
+    "summary": "For a quick polish on a track or a mix when you do not want to think in frequencies. Turn up what you want more of, and at zero each knob leaves the sound alone.",
+    "description": "Tight Bass, Focused Mids and Silky Highs each do one job, with the top knob adding a little excitement as well as level.\n\nA round screen shows the signal as a scope or spectrum, and a small light warns about the output level. It is meant for moving fast and trusting what you hear.",
+    "features": [
+      "Tight Bass, Focused Mids and Silky Highs",
+      "Zero leaves the sound untouched",
+      "Scope and spectrum on a round screen",
+      "Output level light"
+    ],
+    "categories": [
+      "EQ",
+      "Saturation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://wetvst.com/",
+    "manual": null,
+    "source": "https://github.com/yonie/wethifi"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/yonie/wethifi/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Ronald Klarenbeek (Yonie)",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "b8c3729f930e67ae6a220bd7f30b09d9769d1cc68e30c00343b87bd095362263",
+      "bytes": 17854,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 659,
+      "height": 351,
+      "alt": "The WetHiFi window: three coloured knobs in a column on the left, a round scope screen on the right and a small light in the top corner.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-11-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WetHiFi",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WetHiFi.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 7159229,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:57686669:57657456",
+            "name": "WetHiFi",
+            "plugin": "WetHiFi"
+          }
+        ]
+      },
+      {
+        "name": "WetHiFi.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 13816537,
+        "reportedVersion": "1.0.0.0",
+        "components": [
+          {
+            "nativeId": "4b9e2d71a6034c589e17f3b25c80d64a",
+            "name": "WetHiFi",
+            "plugin": "WetHiFi"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10240887,
+          "sha256": "8b4620b06e72c6e77c0b6fea2a063895ee8bf63292eca2f827df6aa8030b07e6",
+          "url": "https://github.com/yonie/WetHiFi/releases/download/v1.0.0/WetHiFi-v1.0.0.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WetHiFi.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        },
+        {
+          "bundle": "WetHiFi.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yonie/WetHiFi",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yonie/wethifi"
+      }
+    ]
+  }
+}
