@@ -1,0 +1,218 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/firefly-synth-2",
+  "revision": 1,
+  "product": {
+    "name": "Firefly Synth 2",
+    "maker": "Sjoerd van Kreel",
+    "tagline": "A large semi-modular synthesizer with its routing laid out in view.",
+    "summary": "For sound designers who like to go deep: layered oscillators, many envelopes and LFOs, two sizes of matrix and a unison that spreads almost anything. It also comes as an effect for your own audio.",
+    "description": "Four oscillators cover classic waves, FM, additive, string and noise, sample playback and outside audio. Effects and echo run both per voice and on the whole sound, with much of the routing ready without touching the matrix.\n\nSeven multi stage envelopes, twelve LFOs and live graphs show what is moving.",
+    "features": [
+      "Four oscillators with AM and FM between them",
+      "Per-voice and global effects and echo",
+      "Editable 16-stage envelopes",
+      "Global unison with many parameters",
+      "Shared microtuning",
+      "Separate instrument and effect versions"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Sound design"
+    ],
+    "notes": [
+      "There is no Audio Unit, only VST3 and CLAP.",
+      "Copy the whole folder when you install or update it, not only the plugin file."
+    ]
+  },
+  "links": {
+    "website": "https://firefly-synth.com/",
+    "manual": "https://github.com/sjoerdvankreel/firefly-synth-2/blob/v2.1.8/static/Manual.md",
+    "source": "https://github.com/sjoerdvankreel/firefly-synth-2"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/sjoerdvankreel/firefly-synth-2/blob/v2.1.8/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Sjoerd van Kreel",
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d8d0c4b9c6058517df4948ac8dde4beace4949321d0650e180816436e7500940",
+      "bytes": 96178,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1300,
+      "height": 568,
+      "alt": "The Firefly Synth 2 window: a dense dark panel in blue and orange, with small graphs across the top and many rows of sliders and switches for oscillators, effects, modulators and the matrix.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.1.8",
+    "tag": "v2.1.8",
+    "publishedAt": "2026-12-04",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Firefly Synth 2",
+        "kind": "instrument"
+      },
+      {
+        "name": "Firefly Synth 2 FX",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FireflySynth2.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.2",
+        "bytes": 44892773,
+        "reportedVersion": "2",
+        "components": [
+          {
+            "nativeId": "754068b351a04db4813b58d562bdfc1f",
+            "name": "Firefly Synth 2",
+            "plugin": "Firefly Synth 2"
+          }
+        ]
+      },
+      {
+        "name": "FireflySynth2FX.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.2",
+        "bytes": 44892784,
+        "reportedVersion": "2",
+        "components": [
+          {
+            "nativeId": "e761431919ac4a2087b3cf8efcd6396f",
+            "name": "Firefly Synth 2 FX",
+            "plugin": "Firefly Synth 2 FX"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16950322,
+          "sha256": "6c8b9aefe4f5d47b4895e251e6d214ac1a6a45960705215abe400614f8879adc",
+          "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-mac-clap-Release.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16980663,
+          "sha256": "3fe76c20cff5d89137ea5c49a2843bc26ace8c5362cbff3f9d6e9760a872cac6",
+          "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-mac-vst3-Release.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16949855,
+          "sha256": "cabe7a692fb46b262fed1a197cc9456ad68e90e3c303683044eb0eaaaf59fe28",
+          "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2FX-mac-clap-Release.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16981467,
+          "sha256": "efeb940570527ed17a699338118008603978be51f9f57356fca6e5b2a01a314b",
+          "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2FX-mac-vst3-Release.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FireflySynth2.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "FireflySynth2.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "FireflySynth2FX.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "FireflySynth2FX.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/sjoerdvankreel/firefly-synth-2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/sjoerdvankreel/firefly-synth-2"
+      }
+    ]
+  }
+}
