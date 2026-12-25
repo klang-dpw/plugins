@@ -1,0 +1,155 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/sawstar",
+  "revision": 1,
+  "product": {
+    "name": "SAWSTAR",
+    "maker": "RobCZart82",
+    "tagline": "A straightforward synthesizer for trance leads, pads and plucks.",
+    "summary": "For wide leads, soft pads and short plucks without a long study first. The signal runs left to right on one page: oscillators, mixer, filter, envelopes, effects and output.",
+    "description": "Two oscillators stack up to seven detuned layers, joined by a sub oscillator and coloured noise. There are four filter modes with drive, two LFOs and an arpeggiator.\n\nChorus, delay, reverb and stereo width are built in. The preset browser explains how a saved sound is made, which helps when you want to learn from it.",
+    "features": [
+      "Two oscillators with seven-layer unison",
+      "Sub oscillator and noise",
+      "Low-pass, high-pass and band-pass filters",
+      "Arpeggiator and two LFOs",
+      "Chorus, delay and reverb",
+      "30 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "Only VST3: there is no Audio Unit.",
+      "It adds a small latency of 32 samples."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/RobCZart82/SAWSTAR",
+    "manual": "https://github.com/RobCZart82/SAWSTAR/blob/v1.2.2/docs/USER_MANUAL.md",
+    "source": "https://github.com/RobCZart82/SAWSTAR"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/RobCZart82/SAWSTAR/blob/v1.2.2/LICENSE",
+      "https://github.com/RobCZart82/SAWSTAR/blob/v1.2.2/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 RobCZart82",
+    "thirdParty": [
+      {
+        "name": "Orbitron font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Creator logo",
+        "licence": "LicenseRef-All-Rights-Reserved"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "a03d40851115433e8290b41daad24794ce65829b99f007e8d67e531a14e7f176",
+      "bytes": 77102,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 760,
+      "alt": "The SAWSTAR window: a dark blue panel with columns for oscillators, mixer, filter, envelopes, effects and output meter, and a keyboard along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.2",
+    "tag": "v1.2.2",
+    "publishedAt": "2026-11-13",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SAWSTAR",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "SAWSTAR.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 4672784,
+        "reportedVersion": "1.2.2",
+        "components": [
+          {
+            "nativeId": "f2aee70d00de4f4e5243383253775374",
+            "name": "SAWSTAR",
+            "plugin": "SAWSTAR"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 2992849,
+          "sha256": "8a9c4f872172e80cdd9ed1c3b04b9335990f65768c2d841edcda6d9befefcb4f",
+          "url": "https://github.com/RobCZart82/SAWSTAR/releases/download/v1.2.2/SAWSTAR-1.2.2-macOS-Universal-Manual.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "SAWSTAR.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "SAWSTAR.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/RobCZart82/SAWSTAR",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/RobCZart82/SAWSTAR"
+      }
+    ]
+  }
+}
