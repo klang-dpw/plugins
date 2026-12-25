@@ -1,0 +1,164 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/dm-timewarp",
+  "revision": 1,
+  "product": {
+    "name": "TimeWarp",
+    "maker": "Dave Mollen",
+    "tagline": "A grain delay, looper and sampler that stretches time and shifts pitch apart.",
+    "summary": "For turning a guitar, voice or loop into washes, stutters and playable layers. Capture what comes in or load a file, then change its speed and its pitch independently.",
+    "description": "Three modes share one grain engine: a delay, a looper with record, play and erase, and a sampler. Freeze holds what you have, scan and spray move through it, and feedback builds it up.\n\nConnect a MIDI keyboard and the captured sound becomes an instrument with its own envelope.",
+    "features": [
+      "Delay, looper and sampler modes",
+      "Stretch and pitch set independently",
+      "Freeze, scan and spray",
+      "Up to eight voices from MIDI",
+      "Loads common audio file formats",
+      "Tempo sync"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Sampler",
+      "Sound design"
+    ],
+    "notes": [
+      "An early version, 0.1.2."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/davemollen/dm-TimeWarp",
+    "manual": null,
+    "source": "https://github.com/davemollen/dm-TimeWarp"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/davemollen/dm-TimeWarp/blob/v0.1.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d9a0a35faa88cdb878666a2c155d69bb20a439b661dc3e0fc55dfdb010f78bb1",
+      "bytes": 88730,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1886,
+      "height": 690,
+      "alt": "The TimeWarp window: rows of round knobs for the grain and delay settings, envelope faders and dry and wet faders, a mode switch, and three foot switches along the bottom.",
+      "credit": "Dave Mollen (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.1.2",
+    "tag": "v0.1.2",
+    "publishedAt": "2026-12-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TimeWarp",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "dm-TimeWarp.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 26024041,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "dm-TimeWarp",
+            "name": "TimeWarp",
+            "plugin": "TimeWarp"
+          }
+        ]
+      },
+      {
+        "name": "dm-TimeWarp.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 26024041,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "646d2d54696d65576172702e2e2e2e2e",
+            "name": "TimeWarp",
+            "plugin": "TimeWarp"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 40584000,
+          "sha256": "87c6205a9f185a67c740fab0c14b0cc0af0744fe6b8f0c138138830c136f44b4",
+          "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.2/dm-TimeWarp-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "dm-TimeWarp.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "dm-TimeWarp.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/davemollen/dm-TimeWarp",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/davemollen/dm-TimeWarp"
+      }
+    ]
+  }
+}
