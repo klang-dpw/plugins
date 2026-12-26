@@ -71,5 +71,42 @@
       "caption": "The line in the grid is the curve; here it is still straight, so nothing is distorted."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Bent bass",
+      "listen": "New overtones buzz above the same notes.",
+      "set": [
+        "H Warp Type=Bend +",
+        "H Warp Amount=0.800000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd.flac",
+          "sha256": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd"
+        },
+        "from": 0,
+        "seconds": 5.81,
+        "bpm": 124,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Folded guitar",
+      "listen": "The clean guitar turns fuzzy and thick.",
+      "set": [
+        "V Warp Type=Bend +",
+        "V Warp Amount=0.900000",
+        "Oversample=4x"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

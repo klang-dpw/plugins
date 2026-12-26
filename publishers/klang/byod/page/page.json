@@ -47,5 +47,52 @@
       "caption": "Follow the cables from input to output; each coloured box is one module with its own knobs."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "High gain riff",
+      "listen": "The clean strings turn into a thick distorted wall.",
+      "program": "Modern Hi-Gain",
+      "set": [],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Chopped guitar",
+      "listen": "The chords are cut into pieces and swirl.",
+      "program": "Chopped Flange",
+      "set": [],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Bass with teeth",
+      "listen": "The bass gains a growl on top of its low end.",
+      "program": "Bass Face",
+      "set": [],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

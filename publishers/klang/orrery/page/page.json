@@ -75,5 +75,32 @@
       "caption": "Pick a mood at the left, then nudge the shape knobs at the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "First light",
+      "listen": "Single notes drift past, each lane on its own time.",
+      "program": "First Light",
+      "set": [
+        "Play=Playing",
+        "Clock=Free"
+      ],
+      "play": {
+        "notes": "first-light.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Singing bowls",
+      "listen": "Slow bell tones overlap and never quite repeat.",
+      "program": "Singing Bowls",
+      "set": [
+        "Play=Playing",
+        "Clock=Free"
+      ],
+      "play": {
+        "notes": "singing-bowls.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

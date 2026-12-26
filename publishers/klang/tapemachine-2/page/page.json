@@ -66,5 +66,44 @@
       "caption": "Two VU meters on top, the deck and tape choices beneath, and the knobs below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio kit",
+      "listen": "The hits round off and the kit sits closer together.",
+      "set": [
+        "Input Gain=12",
+        "Bias=75",
+        "Repro LF=4",
+        "Repro HF=-4"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Old piano reel",
+      "listen": "The held notes waver as if the reel turned unevenly.",
+      "set": [
+        "Wow=100",
+        "Flutter=70",
+        "Input Gain=6"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
+          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Kimiko Ishizaka (CC0)"
+      }
+    }
+  ]
 }

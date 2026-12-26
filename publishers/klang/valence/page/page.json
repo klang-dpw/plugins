@@ -74,5 +74,32 @@
       "caption": "The orbits are the layers; the count at the top tells when they line up again."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Held chord",
+      "listen": "One held chord becomes several patterns that shift apart.",
+      "program": "Phase Drift",
+      "set": [
+        "Play=Playing",
+        "Clock=Free"
+      ],
+      "play": {
+        "notes": "held-chord.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Glass patterns",
+      "listen": "Short bright notes circle around the chord you hold.",
+      "program": "Glass Cycles",
+      "set": [
+        "Play=Playing",
+        "Clock=Free"
+      ],
+      "play": {
+        "notes": "glass-patterns.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

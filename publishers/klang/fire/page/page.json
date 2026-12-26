@@ -54,5 +54,42 @@
       "caption": "Frequency bands show across the top; the chosen band's effect chain and Drive knob sit below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Gritty bass",
+      "listen": "The clean bass picks up a rough, buzzing edge.",
+      "set": [
+        "#1290485599=Off",
+        "#823957479=45.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Crushed beat",
+      "listen": "The loop turns coarse, like a very old sampler.",
+      "set": [
+        "BitDepth=6",
+        "DownSample=8.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70.flac",
+          "sha256": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

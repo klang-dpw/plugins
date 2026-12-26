@@ -78,5 +78,49 @@
       "caption": "Grain knobs sit on top, the mode switch below them, and record, play and erase at the bottom."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Voice in grains",
+      "listen": "Pieces of the voice trail behind it, an octave up.",
+      "set": [
+        "Record / Dub=On",
+        "Time=500 ms",
+        "Feedback=50.00 %",
+        "Pitch=12 st",
+        "Density=4.00",
+        "Size=200 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Scattered line",
+      "listen": "The line breaks into grains spread left and right.",
+      "set": [
+        "Record / Dub=On",
+        "Time=400 ms",
+        "Spray=300 ms",
+        "Stereo=100.00 %",
+        "Density=8.00",
+        "Size=120 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

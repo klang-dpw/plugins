@@ -58,5 +58,46 @@
       "caption": "OpenVoxKey goes on the accompaniment and shows the key it detects."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Snapped voice",
+      "listen": "Every slide becomes a hard step from note to note.",
+      "plugin": "OpenVoxTuner",
+      "set": [
+        "Speed=0",
+        "Humanize=0",
+        "Vibrato Preserve=0.00",
+        "Scale=Minor Pentatonic"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Three voices",
+      "listen": "Two more voices sing along, above and below.",
+      "plugin": "OpenVoxTuner",
+      "set": [
+        "Harmony Enable=On",
+        "Harmony Type=3rd Below + Above",
+        "Harmony Volume=1.00",
+        "Scale=Major"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }
