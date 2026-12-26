@@ -1,0 +1,188 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/toposhaper",
+  "revision": 1,
+  "product": {
+    "name": "Toposhaper",
+    "maker": "Ankalot",
+    "tagline": "A distortion that bends the shape between a sound’s own peaks.",
+    "summary": "For distortion that keeps the outline of a sound while its inside changes, from a gentle roundness to full ruin. You draw the bend on a blackboard and watch the result on a small oscilloscope.",
+    "description": "It finds the high and low points of the wave, pins them where they are, and reshapes only what lies between. Threshold decides which points count, so fine detail can stay or turn into texture.\n\nSmoothing calms the parts between the points before they are bent, and folding lets the curve turn back on itself. A few presets show the range.",
+    "features": [
+      "Curve you draw by hand",
+      "Threshold for which peaks are kept",
+      "Two kinds of smoothing",
+      "Optional folding",
+      "Oversampling up to 8 times",
+      "Oscilloscope that marks the pinned points"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Sound design"
+    ],
+    "notes": [
+      "Adds a delay of 2048 samples, so it is better for mixing than for playing through live."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Ankalot/Toposhaper",
+    "manual": null,
+    "source": "https://github.com/Ankalot/Toposhaper"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Ankalot/Toposhaper/blob/v0.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Caveat and Oswald fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "f67357657bb834675e7d17a98f78cbfaef086076b9656d7520b25af10d740f82",
+      "bytes": 65882,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 681,
+      "alt": "The Toposhaper window: a drawn laboratory with a sleeping cat on a shelf, a green blackboard holding the curve, three coloured flasks as controls and an oscilloscope showing the wave.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-10-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Toposhaper",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Toposhaper.component",
+        "format": "AU",
+        "minimumMacos": "10.11",
+        "bytes": 12093241,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:54707368:416e6b74",
+            "name": "Toposhaper",
+            "plugin": "Toposhaper"
+          }
+        ]
+      },
+      {
+        "name": "Toposhaper.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.11",
+        "bytes": 12343829,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb416e6b7454707368",
+            "name": "Toposhaper",
+            "plugin": "Toposhaper"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5140678,
+          "sha256": "bb9aee8a3cf7c9f288c9fc5ecddd98bf1f40e73131a2fe53313d72f91fb2ecf7",
+          "url": "https://github.com/Ankalot/Toposhaper/releases/download/v0.1.0/Toposhaper-v0.1.0-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5250305,
+          "sha256": "f24b32ee7156adf967873b7ba461263dfeaaaba82fa99b24542ef4b2469ab573",
+          "url": "https://github.com/Ankalot/Toposhaper/releases/download/v0.1.0/Toposhaper-v0.1.0-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Toposhaper.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Toposhaper.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Toposhaper.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Ankalot/Toposhaper",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Ankalot/Toposhaper"
+      }
+    ]
+  }
+}
