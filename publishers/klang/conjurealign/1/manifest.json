@@ -1,0 +1,204 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/conjurealign",
+  "revision": 1,
+  "product": {
+    "name": "ConjureAlign",
+    "maker": "ConjureDSP",
+    "tagline": "Lines up two microphones that heard the same thing at different moments.",
+    "summary": "For a close and a room mic on an amp or a drum that sound thin together. Put it on the later track, send it the other one, press Capture while the song plays, and it moves the track into place.",
+    "description": "It listens to both for a few seconds, finds the time between them to a fraction of a sample, and flips the polarity if that fits better. It can move a track earlier as well as later.\n\nYou see both waveforms overlaid and slide into line, with a graph marking the match it found. A trim control is there if your ears want it a little different.",
+    "features": [
+      "Finds the offset by itself",
+      "Fractions of a sample",
+      "Automatic polarity",
+      "Moves a track earlier or later",
+      "Overlaid waveforms and match graph",
+      "Manual trim"
+    ],
+    "categories": [
+      "Utility",
+      "Mastering"
+    ],
+    "notes": [
+      "It delays the sound by up to 200 ms, depending on how far apart the tracks may lie. The host makes up for it.",
+      "Needs the other track sent to its sidechain.",
+      "On first opening it asks whether it may share usage and crash data, and whether it may check for new versions. Both are off unless you say yes, and can be changed under the gear button."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/michaeljancsy/ConjureAlign",
+    "manual": null,
+    "source": "https://github.com/michaeljancsy/ConjureAlign"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/michaeljancsy/ConjureAlign/blob/v1.4.2/LICENSE",
+      "https://github.com/michaeljancsy/ConjureAlign/blob/v1.4.2/THIRD-PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "nih-plug",
+        "licence": "ISC"
+      },
+      {
+        "name": "vst3-sys",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "clap-wrapper",
+        "licence": "MIT"
+      },
+      {
+        "name": "Apple AudioUnitSDK",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1f4e4f436b9bd3a65199b9c4e21cc73b2bdb41e6107512f0217a35e83be4ba3b",
+      "bytes": 25202,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 600,
+      "height": 460,
+      "alt": "The ConjureAlign window: a status line with a green Capture button, two overlaid waveforms, a match graph with one marked peak below, and a row of align, polarity, trim, gate and max shift controls.",
+      "credit": "ConjureDSP (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.4.2",
+    "tag": "v1.4.2",
+    "publishedAt": "2026-11-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ConjureAlign",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ConjureAlign.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 15240730,
+        "reportedVersion": "1.4.2",
+        "components": [
+          {
+            "nativeId": "com.michaeljancsy.conjure-align",
+            "name": "ConjureAlign",
+            "plugin": "ConjureAlign"
+          }
+        ]
+      },
+      {
+        "name": "ConjureAlign.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 15242654,
+        "reportedVersion": "1.4.2",
+        "components": [
+          {
+            "nativeId": "61756678:414c474e:434f4e4a",
+            "name": "ConjureAlign",
+            "plugin": "ConjureAlign"
+          }
+        ]
+      },
+      {
+        "name": "ConjureAlign.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 15240730,
+        "reportedVersion": "1.4.2",
+        "components": [
+          {
+            "nativeId": "4d4a616e637379436f6e6a72416c676e",
+            "name": "ConjureAlign",
+            "plugin": "ConjureAlign"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 21414555,
+          "sha256": "90904a8e27e9da2a33b4a961de3f02616a485a306e1a2e534f69e0660d988bdf",
+          "url": "https://github.com/michaeljancsy/ConjureAlign/releases/download/v1.4.2/ConjureAlign-1.4.2-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ConjureAlign.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "A4R63LAVLS"
+        },
+        {
+          "bundle": "ConjureAlign.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "A4R63LAVLS"
+        },
+        {
+          "bundle": "ConjureAlign.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "A4R63LAVLS"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/michaeljancsy/ConjureAlign",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/michaeljancsy/ConjureAlign"
+      }
+    ]
+  }
+}
