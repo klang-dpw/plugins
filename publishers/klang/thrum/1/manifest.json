@@ -1,0 +1,171 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/thrum",
+  "revision": 1,
+  "product": {
+    "name": "Thrum",
+    "maker": "Audio Tools",
+    "tagline": "An electric guitar you play from your keyboard, strumming included.",
+    "summary": "For guitar parts when there is no guitarist or no guitar at hand. Hold a chord and it strums or picks it, or play single lines with bends, slides, mutes and hammered notes.",
+    "description": "No samples are used: the strings, pickups and hands are all calculated, so you can change the gauge, move a capo or age the strings. A virtual player picks sensible frets and shows them on the neck.\n\nBehind the six guitars stand thirteen pedals, four amps and a cabinet with two microphones. A clean direct output is there if you prefer your own amp.",
+    "features": [
+      "Six guitars and nine tunings",
+      "32 strum and 11 picking patterns",
+      "Ten playing techniques",
+      "13 pedals, four amps, movable microphones",
+      "MIDI export and MIDI out",
+      "69 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [
+      "To send its MIDI to other tracks, some hosts need the VST3 rather than the Audio Unit."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/thrum/",
+    "manual": "https://audiotools.com.ar/thrum/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/thrum-v1.0.3/LICENSE",
+      "https://github.com/palmereta/audio_tools/blob/thrum-v1.0.3/plugins/lacquer/assets/fonts/OFL-BarlowCondensed.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Barlow Condensed font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "a35c45e46df7e86d386b3df41c9734833b7289a2df2d10854898b0d6faf43a59",
+      "bytes": 59496,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1115,
+      "height": 697,
+      "alt": "The Thrum window: a fretboard with lit finger positions across the top, a rendered semi-hollow guitar on the left and guitar, string and pickup controls on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "thrum-v1.0.3",
+    "publishedAt": "2026-12-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Thrum",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Thrum.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 30554234,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756d75:5468726d:41746c73",
+            "name": "Audio Tools Thrum",
+            "plugin": "Audio Tools Thrum"
+          }
+        ]
+      },
+      {
+        "name": "Thrum.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 30664090,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c735468726d",
+            "name": "Audio Tools Thrum",
+            "plugin": "Audio Tools Thrum"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 80558986,
+          "sha256": "458b8e82493d107f0779bec04dd38ffbed0267f6e8f6495105a0300c713dbd24",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/thrum-v1.0.3/Thrum-1.0.3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Thrum.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Thrum.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "thrum-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
