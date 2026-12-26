@@ -1,0 +1,191 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/drosera",
+  "revision": 1,
+  "product": {
+    "name": "Drosera",
+    "maker": "codeskine",
+    "tagline": "A drone that feeds on itself, with a plant that shows what you hear.",
+    "summary": "For slow, living drones that start on their own and change when you touch them. Steer it with the knobs, send audio into it, or play it from a keyboard, up to three notes at once.",
+    "description": "A little noise enters two tuned strings, and their sound goes back into them again and again until it settles, swells or saturates. Frequency and Body choose where it lands, and Feedback decides how long it lives.\n\nReverb and echo sit inside the loop, so they change the drone and don’t only decorate it. A second echo bounces between left and right.",
+    "features": [
+      "Sounds without a single note played",
+      "Keyboard control when you want it",
+      "Up to three strings at once",
+      "Reverb and echo inside the loop",
+      "Audio input",
+      "16 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient",
+      "Physical modelling"
+    ],
+    "notes": [
+      "It sounds as soon as it loads, and the drone can swell. Turn your speakers down first.",
+      "Very low and very high notes may stay silent, and the reverb pulls played notes slightly out of tune."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/codeskine/Drosera",
+    "manual": "https://github.com/codeskine/Drosera/blob/v1.0.0/docs/MANUAL.md",
+    "source": "https://github.com/codeskine/Drosera"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/LICENSE",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/LICENSE-AudreyII",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/THIRD_PARTY_LICENSES.md",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/third_party/DaisySP/LICENSE",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/assets/fonts/OFL-Inter.txt",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/assets/fonts/OFL-Cormorant.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Audrey II firmware",
+        "licence": "MIT"
+      },
+      {
+        "name": "DaisySP",
+        "licence": "MIT"
+      },
+      {
+        "name": "ReverbSc and Tone from DaisySP",
+        "licence": "LGPL-2.1"
+      },
+      {
+        "name": "Inter and Cormorant Garamond fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "408da242bed56d905b68344ad982fae90daca721f54395e5bc88c873b496c1c6",
+      "bytes": 26454,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 900,
+      "height": 560,
+      "alt": "The Drosera window: a nearly black panel with a crimson sundew plant in the middle whose tentacles move with the sound, a large dial at each side and a row of small dials below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-11-04",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Drosera",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Drosera.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 23849346,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d75:44726f73:4364736b",
+            "name": "Drosera",
+            "plugin": "Drosera"
+          }
+        ]
+      },
+      {
+        "name": "Drosera.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 24438936,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4364736b44726f73",
+            "name": "Drosera",
+            "plugin": "Drosera"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 27095108,
+          "sha256": "e73ce042acb8d528c3edcc25893881add53f517380a3871f35b68759f5c6e687",
+          "url": "https://github.com/codeskine/Drosera/releases/download/v1.0.0/drosera-1.0.0-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Drosera.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Drosera.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/codeskine/Drosera",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/codeskine/Drosera"
+      }
+    ]
+  }
+}
