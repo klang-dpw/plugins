@@ -1,0 +1,188 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/weird-fuzz",
+  "revision": 1,
+  "product": {
+    "name": "WEIRD FUZZ",
+    "maker": "SpaceKidLabs",
+    "tagline": "A fuzz that bends each cycle of the sound before it distorts it.",
+    "summary": "For guitars, basses and synths that should tear in an unusual way. The window is six big words, and you drag the words themselves to change the sound.",
+    "description": "First each cycle is bent in one of three ways: wound tight around one spot, restarted too early, or played forwards and then back. A light crunch with a choice of diodes comes after.\n\nThen you can run it all twice, reduce it to a single bit, or change the order of its folding and smearing. The loudness stays close to the dry sound whatever you do, so it is easy to try things.",
+    "features": [
+      "Three ways to bend a cycle",
+      "Light crunch with two diode choices",
+      "A second pass on a click",
+      "One-bit stage with its own rate",
+      "Loudness that stays put",
+      "Twelve presets and a random button"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Sound design",
+      "Guitar"
+    ],
+    "notes": [
+      "It delays the sound by about 55 ms, so don’t play through it. The host makes up for it.",
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/weird-fuzz",
+    "manual": "https://spacekidlabs.com/tools/weird-fuzz/manual",
+    "source": "https://github.com/SpacekidLabs/weird-fuzz"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/weird-fuzz/blob/v0.1.0/LICENSE",
+      "https://github.com/SpacekidLabs/weird-fuzz/blob/v0.1.0/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "2bdfb0249e462b690141a4631108cb6b9111766762f7373c8c1340a7ab9d8285",
+      "bytes": 35934,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 720,
+      "alt": "The WEIRD FUZZ window: the words SPOT, CRUNCH, ×2, 1-BIT, ORDER and MIX in huge black and grey letters on white, with red handles on them and a red wave along the bottom.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WEIRD FUZZ",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WEIRD FUZZ.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 9799730,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "com.spacekidlabs.weirdfuzz",
+            "name": "WEIRD FUZZ",
+            "plugin": "WEIRD FUZZ"
+          }
+        ]
+      },
+      {
+        "name": "WEIRD FUZZ.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 9800202,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:577a467a:53704b4c",
+            "name": "WEIRD FUZZ",
+            "plugin": "WEIRD FUZZ"
+          }
+        ]
+      },
+      {
+        "name": "WEIRD FUZZ.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9799730,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "53704b4c576569726446757a7a303031",
+            "name": "WEIRD FUZZ",
+            "plugin": "WEIRD FUZZ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 14460183,
+          "sha256": "d736fe292a6033d0d194ffb2870f94aba13f4a1ca832e2b0071b4f1a22713d8f",
+          "url": "https://github.com/SpacekidLabs/weird-fuzz/releases/download/v0.1.0/WEIRD-FUZZ-0.1.0-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WEIRD FUZZ.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "WEIRD FUZZ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "WEIRD FUZZ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/weird-fuzz",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/weird-fuzz"
+      }
+    ]
+  }
+}
