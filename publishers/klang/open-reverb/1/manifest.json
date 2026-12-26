@@ -1,0 +1,183 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/open-reverb",
+  "revision": 1,
+  "product": {
+    "name": "Open Reverb",
+    "maker": "Hamelatoire",
+    "tagline": "A reverb with 29 spaces, from tight rooms to huge drifting ones.",
+    "summary": "For putting a voice or instrument in a believable room, or letting a pad hang in a very large one. Rooms, chambers, halls, plates, grainy older digital sounds and a gated mode are all here.",
+    "description": "A graph draws the early reflections and the tail, so you can see what the decay and damping knobs do. Pre-delay can follow the tempo.\n\nFreeze holds the tail for as long as you like, and ducking keeps the reverb out of the way while you play. A simple view keeps the everyday knobs in front.",
+    "features": [
+      "29 modes in six groups",
+      "Decay up to 20 seconds",
+      "Tempo synced pre-delay",
+      "Freeze and ducking",
+      "Low and high cut on the reverb",
+      "Factory and user presets"
+    ],
+    "categories": [
+      "Reverb",
+      "Effects",
+      "Ambient"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-reverb/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-reverb"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hamelatoire-plugins/open-reverb/blob/v0.6.0/COPYING"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "cb8709fd82e23a92634205157916a3f910a12dbe7897da08c49c57339b2c38f5",
+      "bytes": 46328,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1770,
+      "height": 990,
+      "alt": "The Open Reverb window: a dark panel with a large decay graph and level meters above groups of knobs for space, decay, tone and mix.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.6.0",
+    "tag": "v0.6.0",
+    "publishedAt": "2026-12-03",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Open Reverb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OpenReverb.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 13614686,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.hamelatoire.reverb",
+            "name": "Open Reverb",
+            "plugin": "Open Reverb"
+          }
+        ]
+      },
+      {
+        "name": "OpenReverb.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14554755,
+        "reportedVersion": "0.6.0",
+        "components": [
+          {
+            "nativeId": "61756678:52767262:486d6c74",
+            "name": "Open Reverb",
+            "plugin": "Open Reverb"
+          }
+        ]
+      },
+      {
+        "name": "OpenReverb.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 13614686,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "48616d656c61746f697265527672625f",
+            "name": "Open Reverb",
+            "plugin": "Open Reverb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 18970890,
+          "sha256": "1c2fedaf2fd993afe32731e865eb0ce9625750abbfbb8b89cdf0b48d9ac583f3",
+          "url": "https://github.com/hamelatoire-plugins/open-reverb/releases/download/v0.6.0/open-reverb-plugins-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OpenReverb.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenReverb.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenReverb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hamelatoire-plugins/open-reverb",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hamelatoire-plugins/open-reverb"
+      }
+    ]
+  }
+}
