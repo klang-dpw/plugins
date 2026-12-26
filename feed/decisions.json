@@ -458,6 +458,13 @@
       "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/airverbs",
+      "check": "rights.licence",
+      "why": "It is the Unlicense, word for word, with a paragraph added below that names the libraries’ own licences. That paragraph is why GitHub can’t tell.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
