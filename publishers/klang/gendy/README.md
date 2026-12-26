@@ -34,11 +34,11 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 | Website | [spacekidlabs.com/tools/gendy](<https://spacekidlabs.com/tools/gendy>) |
 | Manual | [spacekidlabs.com/tools/gendy/manual](<https://spacekidlabs.com/tools/gendy/manual>) |
 | Source | [github.com/SpacekidLabs/gendy](<https://github.com/SpacekidLabs/gendy>) |
-| Formats | CLAP, AU, VST3 |
+| Formats | CLAP, VST3 |
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/SpacekidLabs/gendy](<https://github.com/SpacekidLabs/gendy>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 29 MB |
+| Size on disk | 20 MB |
 | Package | `klang/gendy`, revision 1 |
 
 ## Good to know
@@ -53,7 +53,6 @@ A second wave can bend the first one. The modulation page moves nearly everythin
    - Apple silicon and Intel: `GENDY-1.2.2-universal.pkg` from [github.com/SpacekidLabs/gendy/releases/download/v1.2.2/GENDY-1.2.2-universal.pkg](<https://github.com/SpacekidLabs/gendy/releases/download/v1.2.2/GENDY-1.2.2-universal.pkg>), 15 MB<br>SHA-256 `8fea4282ec2c50e92c8b1c4ebe00d98a04810dfe13b11dee6b1f2cc616c2dbdf`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `GENDY-1.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
-   - `GENDY-1.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `GENDY-1.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
 3. Start your DAW again.
 
@@ -62,7 +61,6 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `GENDY-1.clap` | GENDY | `audio.gendy.gendy-1` | 1.2.2 | Signed and notarized, team `86824VTUD6` |
-| `GENDY-1.component` | GENDY | `61756d75:476e6479:53704b4c` | 1.2.2 | Signed and notarized, team `86824VTUD6` |
 | `GENDY-1.vst3` | GENDY | `47656e64794c6976696e675761766532` | 1.2.2 | Signed and notarized, team `86824VTUD6` |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

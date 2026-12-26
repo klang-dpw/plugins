@@ -93,20 +93,6 @@
         ]
       },
       {
-        "name": "GENDY-1.component",
-        "format": "AU",
-        "minimumMacos": "11.0",
-        "bytes": 9767370,
-        "reportedVersion": "1.2.2",
-        "components": [
-          {
-            "nativeId": "61756d75:476e6479:53704b4c",
-            "name": "GENDY",
-            "plugin": "GENDY"
-          }
-        ]
-      },
-      {
         "name": "GENDY-1.vst3",
         "format": "VST3",
         "minimumMacos": "11.0",
@@ -142,16 +128,6 @@
       "signing": [
         {
           "bundle": "GENDY-1.clap",
-          "for": [
-            "arm64",
-            "x86_64"
-          ],
-          "level": "notarized",
-          "sealed": true,
-          "team": "86824VTUD6"
-        },
-        {
-          "bundle": "GENDY-1.component",
           "for": [
             "arm64",
             "x86_64"
