@@ -601,6 +601,27 @@
       "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/lustretx",
+      "check": "works.channels",
+      "why": "The first version had no file for Apple silicon, so there is nothing to hold this one against. On its own it loads, plays and keeps its settings there.",
+      "by": "olofd",
+      "until": "2027-06-24"
+    },
+    {
+      "id": "klang/lustretx",
+      "check": "works.controls",
+      "why": "The first version had no file for Apple silicon, so there is nothing to hold this one against. On its own it loads, plays and keeps its settings there.",
+      "by": "olofd",
+      "until": "2027-06-24"
+    },
+    {
+      "id": "klang/lustretx",
+      "check": "works.state",
+      "why": "The first version had no file for Apple silicon, so there is nothing to hold this one against. On its own it loads, plays and keeps its settings there.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
