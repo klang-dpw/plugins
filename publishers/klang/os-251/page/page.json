@@ -43,7 +43,7 @@
         "does": "Sharpens the peak at the filter's edge."
       },
       {
-        "name": "Env -> Filter",
+        "name": "Env → Filter",
         "does": "Lets the envelope move the filter further."
       },
       {
@@ -80,7 +80,7 @@
       "listen": "Each low note starts bright and closes quickly.",
       "set": [
         "Frequency=300 Hz",
-        "Env -> Filter=0.7000",
+        "#1266086485=0.7000",
         "Decay=0.3500",
         "Sustain=0.3000",
         "Saw=0.5000",
