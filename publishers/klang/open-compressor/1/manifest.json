@@ -1,0 +1,184 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/open-compressor",
+  "revision": 1,
+  "product": {
+    "name": "Open Compressor",
+    "maker": "Hamelatoire",
+    "tagline": "A clear everyday compressor that draws what it is doing.",
+    "summary": "For evening out vocals, gluing drums or blending in a squashed copy. A few knobs cover most jobs, and the curve and history show how much the level is being turned down.",
+    "description": "An advanced view adds knee, detection, stereo link, lookahead and an external sidechain with its own filter. The simple view tells you if a hidden setting is changed.\n\nIt works in mono or stereo, has factory presets to start from, and lets you save your own.",
+    "features": [
+      "Simple and advanced views",
+      "Soft knee and ratios up to infinity",
+      "Auto release and auto makeup",
+      "Sidechain input with high-pass",
+      "Lookahead up to 10 ms",
+      "Wet and dry mix"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics"
+    ],
+    "notes": [
+      "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-compressor/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-compressor"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hamelatoire-plugins/open-compressor/blob/v0.7.0/COPYING"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "ef14d66e99c1db3e2ad9730c75f4fcd2fa38399fa7b42eac7ff69198ec3e3087",
+      "bytes": 46774,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1472,
+      "height": 900,
+      "alt": "The Open Compressor window: a dark panel with a transfer curve, a gain reduction graph and meters above a row of round knobs.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.7.0",
+    "tag": "v0.7.0",
+    "publishedAt": "2026-12-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Open Compressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Compressor.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 21107986,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.hamelatoire.compressor",
+            "name": "Open Compressor",
+            "plugin": "Open Compressor"
+          }
+        ]
+      },
+      {
+        "name": "Compressor.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 21973435,
+        "reportedVersion": "0.7.0",
+        "components": [
+          {
+            "nativeId": "61756678:436f6d70:486d6c74",
+            "name": "Open Compressor",
+            "plugin": "Open Compressor"
+          }
+        ]
+      },
+      {
+        "name": "Compressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 21107986,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "48616d656c61746f697265436f6d7072",
+            "name": "Open Compressor",
+            "plugin": "Open Compressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 38655331,
+          "sha256": "f2c529c3fb708664376d7122a4cce05a7c3de4080630e8035b72c9c5b8d1db1e",
+          "url": "https://github.com/hamelatoire-plugins/open-compressor/releases/download/v0.7.0/open-compressor-plugins-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Compressor.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Compressor.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Compressor.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hamelatoire-plugins/open-compressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hamelatoire-plugins/open-compressor"
+      }
+    ]
+  }
+}
