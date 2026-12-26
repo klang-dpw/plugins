@@ -23,7 +23,7 @@
     ],
     "notes": [
       "It makes MIDI, not sound. The preview synth is only for trying it out.",
-      "Some hosts pass on no MIDI from an Audio Unit instrument. Use the VST3 there, or the Audio Unit MIDI effect where your host takes those."
+      "Some hosts pass on no MIDI from an Audio Unit instrument. Use the VST3 there. The maker’s own download also has an Audio Unit MIDI effect, which isn’t installed here."
     ]
   },
   "links": {
@@ -67,29 +67,11 @@
   "contents": {
     "plugins": [
       {
-        "name": "Audio Tools Valence MIDI FX",
-        "kind": "midi"
-      },
-      {
         "name": "Audio Tools Valence",
         "kind": "instrument"
       }
     ],
     "bundles": [
-      {
-        "name": "Valence MIDI FX.component",
-        "format": "AU",
-        "minimumMacos": "11.0",
-        "bytes": 12286638,
-        "reportedVersion": "1.0.0",
-        "components": [
-          {
-            "nativeId": "61756d69:566c6e6d:41746c73",
-            "name": "Audio Tools Valence MIDI FX",
-            "plugin": "Audio Tools Valence MIDI FX"
-          }
-        ]
-      },
       {
         "name": "Valence.component",
         "format": "AU",
@@ -138,16 +120,6 @@
         }
       ],
       "signing": [
-        {
-          "bundle": "Valence MIDI FX.component",
-          "for": [
-            "arm64",
-            "x86_64"
-          ],
-          "level": "ad-hoc",
-          "sealed": true,
-          "team": null
-        },
         {
           "bundle": "Valence.component",
           "for": [

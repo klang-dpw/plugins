@@ -27,8 +27,7 @@ Step rows add accents, ties, ratchets and chance. It can fill out a chord from o
 | --- | --- |
 | Maker | Audio Tools |
 | Offered by | Klang, which has other people’s plugins |
-| Type | MIDI, Instrument: Sequencer |
-| Plugins in it | Audio Tools Valence MIDI FX, Audio Tools Valence |
+| Type | Instrument: MIDI, Sequencer |
 | Licence | [AGPL-3.0](<https://github.com/palmereta/audio_tools/blob/valence-v1.0.0/LICENSE>) |
 | Version | 1.0.0, of 2026-10-28 |
 | Website | [audiotools.com.ar/valence/](<https://audiotools.com.ar/valence/>) |
@@ -39,20 +38,19 @@ Step rows add accents, ties, ratchets and chance. It can fill out a chord from o
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 37 MB |
+| Size on disk | 25 MB |
 | Package | `klang/valence`, revision 1 |
 
 ## Good to know
 
 - It makes MIDI, not sound. The preview synth is only for trying it out.
-- Some hosts pass on no MIDI from an Audio Unit instrument. Use the VST3 there, or the Audio Unit MIDI effect where your host takes those.
+- Some hosts pass on no MIDI from an Audio Unit instrument. Use the VST3 there. The maker’s own download also has an Audio Unit MIDI effect, which isn’t installed here.
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
    - Apple silicon and Intel: `Valence-1.0.0-macOS.zip` from [github.com/palmereta/audio\_tools/releases/download/valence-v1.0.0/Valence-1.0.0-macOS.zip](<https://github.com/palmereta/audio_tools/releases/download/valence-v1.0.0/Valence-1.0.0-macOS.zip>), 22 MB<br>SHA-256 `89f3c75f5909f5c48f7dded7b10a442bfdb3668b7b37c44fb6f4f5b01157e23e`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
-   - `Valence MIDI FX.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Valence.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Valence.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
 3. Start your DAW again.
@@ -61,7 +59,6 @@ Step rows add accents, ties, ratchets and chance. It can fill out a chord from o
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Valence MIDI FX.component` | Audio Tools Valence MIDI FX | `61756d69:566c6e6d:41746c73` | 1.0.0 | By no developer (ad-hoc) |
 | `Valence.component` | Audio Tools Valence | `61756d75:566c6e63:41746c73` | 1.0.0 | By no developer (ad-hoc) |
 | `Valence.vst3` | Audio Tools Valence | `abcdef019182faeb41746c73566c6e63` | 1.0.0 | By no developer (ad-hoc) |
 
