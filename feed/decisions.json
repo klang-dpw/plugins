@@ -577,6 +577,14 @@
       "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/the-calm",
+      "check": "form.picture",
+      "about": "media 28173827e078",
+      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
