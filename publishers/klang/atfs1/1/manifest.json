@@ -1,0 +1,163 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/atfs1",
+  "revision": 1,
+  "product": {
+    "name": "ATFS1",
+    "maker": "Audio Tools",
+    "tagline": "A synth that sings, mumbles and talks in FM and formants.",
+    "summary": "For vowel choirs, talking basses and glassy keys that ordinary synths struggle to make. It recreates a Japanese rack synthesizer of 1998 that builds its sounds from FM and formants.",
+    "description": "Where the old box hid everything behind a tiny screen, here the algorithm, the envelopes and each operator’s spectrum are drawn large. A small front panel still works above the editor.\n\nFormant sequences make a held key pronounce syllables. Drop in a recording to make a new one from your own voice, or load sound files made for the original.",
+    "features": [
+      "8 voiced and 8 noise operators, 88 algorithms",
+      "Formant sequences, also from your recordings",
+      "Up to 32 voices, each with a filter",
+      "Imports and exports the original’s sysex",
+      "Built-in effects",
+      "32 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Vocals"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/atfs1/",
+    "manual": "https://audiotools.com.ar/atfs1/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/atfs1-v1.0.6/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "497eda4ca38e422747aa6527d95f39e4de9d2d8344246cd485a5b134f79eb407",
+      "bytes": 64712,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 792,
+      "alt": "The ATFS1 window: a silver rack front with a small green screen on top, then a preset list, large green graphs of the algorithm and spectrum, a few knobs and a keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.6",
+    "tag": "atfs1-v1.0.6",
+    "publishedAt": "2026-10-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools ATFS1",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ATFS1.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 27432746,
+        "reportedVersion": "1.0.6",
+        "components": [
+          {
+            "nativeId": "61756d75:41746673:41746c73",
+            "name": "Audio Tools ATFS1",
+            "plugin": "Audio Tools ATFS1"
+          }
+        ]
+      },
+      {
+        "name": "ATFS1.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 27574026,
+        "reportedVersion": "1.0.6",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341746673",
+            "name": "Audio Tools ATFS1",
+            "plugin": "Audio Tools ATFS1"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 43323020,
+          "sha256": "2dbfedeef0874b9d2795f645895b03b63ca091df6167ba19e6e642effbcf2589",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/atfs1-v1.0.6/ATFS1-1.0.6-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ATFS1.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ATFS1.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "atfs1-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
