@@ -1,0 +1,169 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/halation",
+  "revision": 1,
+  "product": {
+    "name": "Halation",
+    "maker": "Audio Tools",
+    "tagline": "Echo and reverb as one space, with a single slider between them.",
+    "summary": "For tails that start as clear echoes on the beat and melt into a huge room. Good on voices, synths and guitars, and for frozen or rising beds in ambient music.",
+    "description": "Move Delay to Space and the separate repeats blur into a dense room while the tail keeps its length. It can run for a fraction of a second or never end.\n\nInside the loop you can switch on shimmer, reverse, grains, a tuned resonator, stutter and ducking. Store two states and morph between them. The window shows the sound as light in a room.",
+    "features": [
+      "One control from echoes to room",
+      "Tails up to 60 seconds, or endless",
+      "Digital, tape, bucket-brigade and spring colours",
+      "Freeze, shimmer, reverse and grains",
+      "Two scenes with morph",
+      "30 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Reverb",
+      "Ambient"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/halation/",
+    "manual": "https://audiotools.com.ar/halation/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/halation-v1.0.3/LICENSE",
+      "https://github.com/palmereta/audio_tools/blob/halation-v1.0.3/plugins/halation/assets/fonts/OFL-Jost.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Jost font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "ec800c195b868072cc6af23d99aebc42e746bde2869238e6cca19a8b598b973f",
+      "bytes": 27668,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1008,
+      "height": 738,
+      "alt": "The Halation window: a glass-walled room filled with soft points of light above a long slider from Delay to Space, round knobs and a row of effect buttons.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "halation-v1.0.3",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Halation",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Halation.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 16555118,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756d66:48616c6f:41746c73",
+            "name": "Audio Tools Halation",
+            "plugin": "Audio Tools Halation"
+          }
+        ]
+      },
+      {
+        "name": "Halation.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 16656034,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7348616c6f",
+            "name": "Audio Tools Halation",
+            "plugin": "Audio Tools Halation"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 31863679,
+          "sha256": "6d17dcb498cba26d6a4a8305f20cd32a9bcc507d1142b96bf99b4a51482944bb",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/halation-v1.0.3/Halation-1.0.3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Halation.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Halation.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "halation-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
