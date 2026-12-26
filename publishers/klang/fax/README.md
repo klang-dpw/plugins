@@ -33,11 +33,11 @@ Then the line can go wrong: noise flips dots, dropouts make the receiver lose it
 | Website | [spacekidlabs.com/tools/fax](<https://spacekidlabs.com/tools/fax>) |
 | Manual | [spacekidlabs.com/tools/fax/manual](<https://spacekidlabs.com/tools/fax/manual>) |
 | Source | [github.com/SpacekidLabs/fax](<https://github.com/SpacekidLabs/fax>) |
-| Formats | CLAP, AU, VST3 |
+| Formats | CLAP, VST3 |
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/SpacekidLabs/fax](<https://github.com/SpacekidLabs/fax>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 27 MB |
+| Size on disk | 18 MB |
 | Package | `klang/fax`, revision 1 |
 
 ## Good to know
@@ -52,7 +52,6 @@ Then the line can go wrong: noise flips dots, dropouts make the receiver lose it
    - Apple silicon and Intel: `FAX-0.2.3-universal.pkg` from [github.com/SpacekidLabs/fax/releases/download/v0.2.3/FAX-0.2.3-universal.pkg](<https://github.com/SpacekidLabs/fax/releases/download/v0.2.3/FAX-0.2.3-universal.pkg>), 13 MB<br>SHA-256 `da1eb9248ee1d1d26d2d2edbf81866f9ed6251c271ed961cecbf8557f270cf7e`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `FAX.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
-   - `FAX.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `FAX.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
 3. Start your DAW again.
 
@@ -61,7 +60,6 @@ Then the line can go wrong: noise flips dots, dropouts make the receiver lose it
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `FAX.clap` | FAX | `com.spacekidlabs.fax` | 0.2.3 | Signed and notarized, team `86824VTUD6` |
-| `FAX.component` | FAX | `61756678:46617878:53704b4c` | 0.2.3 | Signed and notarized, team `86824VTUD6` |
 | `FAX.vst3` | FAX | `53704b4c4661784d616368696e652121` | 0.2.3 | Signed and notarized, team `86824VTUD6` |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
