@@ -378,6 +378,14 @@
       "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/tinyvu",
+      "check": "form.picture",
+      "about": "media ed287cd2e5d5",
+      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
