@@ -1,0 +1,174 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/junkyard",
+  "revision": 1,
+  "product": {
+    "name": "Junkyard",
+    "maker": "Junkyard Audio",
+    "tagline": "Turns clean sound into a bad download or a worn cassette.",
+    "summary": "For the sound of a cheap music file, a call that breaks up, or a tape copied three times. Use a little for age, or everything for a wreck.",
+    "description": "The first half squeezes the sound like a music file at a low rate, with swirls, missing treble and glitches. It can behave like an old file, a poor stream or something broken.\n\nThe second half is tape: slow and fast wobble, drive, hiss and wear. You choose which comes first, and the low end can be kept clean so the bass survives.",
+    "features": [
+      "Three kinds of digital damage",
+      "Bitrate from good to terrible",
+      "Tape wobble, hiss and wear",
+      "Either order",
+      "Keeps the lows clean if you like",
+      "18 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Tape",
+      "Sound design"
+    ],
+    "notes": [
+      "Adds a delay of roughly 30 ms, so it is better for mixing than for playing through live."
+    ]
+  },
+  "links": {
+    "website": "https://elifresco-ncny.github.io/junkyard",
+    "manual": null,
+    "source": "https://github.com/elifresco-ncny/junkyard"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/elifresco-ncny/junkyard/blob/v1.0.0/LICENSE",
+      "https://github.com/elifresco-ncny/junkyard/blob/v1.0.0/THIRD_PARTY_NOTICES.md",
+      "https://github.com/elifresco-ncny/junkyard/blob/v1.0.0/assets/fonts/OFL-BebasNeue.txt",
+      "https://github.com/elifresco-ncny/junkyard/blob/v1.0.0/assets/fonts/OFL-ShareTechMono.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Bebas Neue and Share Tech Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "38ad74a51658a360294c256db195ac16439ca6a6d7e17b239f815c22321979e6",
+      "bytes": 48992,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 560,
+      "alt": "The Junkyard window: dark metal plates with yellow warning stripes, a large bitrate dial beside a green display, a blue picture of the damaged sound with red marks, and a row of tape knobs.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-11-12",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Junkyard",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Junkyard.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 18294899,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:4a6b7931:4a6e6b79",
+            "name": "Junkyard",
+            "plugin": "Junkyard"
+          }
+        ]
+      },
+      {
+        "name": "Junkyard.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 18855051,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4a6e6b794a6b7931",
+            "name": "Junkyard",
+            "plugin": "Junkyard"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 13580441,
+          "sha256": "390a392acac95986d913bf7dbeeb71def17eb48e97c17200bb1bea710c9ff194",
+          "url": "https://github.com/elifresco-ncny/junkyard/releases/download/v1.0.0/Junkyard-1.0.0-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Junkyard.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "RZC93WHBJ3"
+        },
+        {
+          "bundle": "Junkyard.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "RZC93WHBJ3"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/elifresco-ncny/junkyard",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/elifresco-ncny/junkyard"
+      }
+    ]
+  }
+}
