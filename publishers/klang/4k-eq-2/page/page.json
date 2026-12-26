@@ -17,7 +17,39 @@
       "EQ",
       "Channel strip"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Drums that need more weight and snap",
+      "Clearing low rumble from a track",
+      "Desk-style tone shaping across a mix",
+      "Adding harmonics to a thin bass"
+    ],
+    "controls": [
+      {
+        "name": "HPF Frequency",
+        "does": "Cuts more of the low end once the high-pass filter is on."
+      },
+      {
+        "name": "LF Gain",
+        "does": "Boosts the low band, adding weight."
+      },
+      {
+        "name": "LM Gain",
+        "does": "Boosts the low-mid band."
+      },
+      {
+        "name": "HM Gain",
+        "does": "Boosts the high-mid band."
+      },
+      {
+        "name": "HF Gain",
+        "does": "Boosts the high band, adding brightness."
+      },
+      {
+        "name": "Saturation",
+        "does": "Adds more analog-style harmonics to the sound."
+      }
+    ]
   },
   "links": {
     "website": "https://duskaudio.com/",
@@ -28,9 +60,51 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The 4K EQ 2 window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark console panel with a flat response graph on top. Below are columns of grey, brown, blue, green and red knobs for filters, four bands and master levels, with a meter at each side.",
+      "credit": "Klang",
+      "caption": "The graph on top shows the curve; the coloured knobs below shape each of the four bands."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The kick gains weight, the boxiness drops and the cymbals brighten.",
+      "set": [
+        "LF Gain=7",
+        "LF Frequency=70",
+        "LM Gain=-7",
+        "LM Frequency=450",
+        "HF Gain=6"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Driven bass",
+      "listen": "Saturation adds harmonics on top of the bass notes.",
+      "set": [
+        "Saturation=70",
+        "LF Gain=3",
+        "LF Frequency=90"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "product": {
     "name": "FAX",
     "maker": "SpaceKidLabs",
-    "tagline": "Sends your sound down a phone line as a fax and plays what prints.",
+    "tagline": "A lo-fi effect that sends your sound down a fax line",
     "summary": "For drums, voices and synths that should come out as grainy, scratchy little ghosts of themselves. The sound becomes a black and white picture, travels a bad phone line, and is read back.",
     "description": "Every few milliseconds turn into one printed line, and you watch the paper come out, one strip for each side. Dither goes from hard fuzz to fine grain, and Resolution lowers the number of dots.\n\nThen the line can go wrong: noise flips dots, dropouts make the receiver lose its place, skew shifts the lines, and a slipping motor repeats or skips them. You never hear the fax tones themselves.",
     "features": [
@@ -24,6 +24,41 @@
       "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears.",
       "Adds about 8 ms of delay. Your host makes up for it.",
       "An open window keeps drawing even when nothing plays, and costs some processor."
+    ],
+    "goodFor": [
+      "Drum loops that should turn grainy and scratchy",
+      "Voices squeezed down a narrow phone line",
+      "Synth parts that need glitches and dropouts"
+    ],
+    "controls": [
+      {
+        "name": "Line",
+        "does": "Switches between the fax sound and a narrow telephone sound."
+      },
+      {
+        "name": "Dither",
+        "does": "Moves the grit from hard fuzz towards fine grain."
+      },
+      {
+        "name": "Resolution",
+        "does": "Raises the number of dots; turn it down for a rougher copy."
+      },
+      {
+        "name": "Line noise",
+        "does": "Flips more dots, adding noise to the line."
+      },
+      {
+        "name": "Dropouts",
+        "does": "Makes the receiver lose its place more often."
+      },
+      {
+        "name": "Paper feed",
+        "does": "Makes the motor slip, repeating or skipping lines."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the faxed sound."
+      }
     ]
   },
   "links": {
@@ -35,9 +70,65 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The FAX window: two strips of printed fax paper full of black and white dots, one for each side, above round white knobs for the scanner, the line and the output.",
-      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+      "alt": "A cream window with two large panels of black and white dots marked left line and right line. Below are round white knobs grouped as scanner, line and out, with a preset name and a Fax or Phone switch on top.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "The two printed strips show each side; the scanner, line and output knobs sit below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Faxed beat",
+      "listen": "The beat comes back as a grainy, scratchy copy.",
+      "set": [
+        "Dither=30.0 %",
+        "Resolution=60.0 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7.flac",
+          "sha256": "1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "bpm": 128,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Phone voice",
+      "listen": "The voice narrows to a telephone line with noise.",
+      "set": [
+        "Line=Phone",
+        "Line noise=20.0 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Broken transmission",
+      "listen": "Lines drop out, skew and repeat as the paper slips.",
+      "set": [
+        "Dropouts=45.0 %",
+        "Skew=30.0 %",
+        "Paper feed=40.0 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

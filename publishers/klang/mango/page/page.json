@@ -22,6 +22,25 @@
     "notes": [
       "Effects only happen on the blocks you draw, in time with your music program’s transport.",
       "Playing notes into it needs some routing, which differs between music programs."
+    ],
+    "goodFor": [
+      "Turning a loop into a moving pattern",
+      "Stutters and freezes on exact steps",
+      "Filter sweeps drawn in time with the song"
+    ],
+    "controls": [
+      {
+        "name": "Seed",
+        "does": "Picks a different, repeatable set of random choices."
+      },
+      {
+        "name": "L7 Dist Drive",
+        "does": "Drives the distortion on lane seven harder."
+      },
+      {
+        "name": "L1 Quantizer Downsample",
+        "does": "Makes lane one's quantizer sound rougher."
+      }
     ]
   },
   "links": {
@@ -33,8 +52,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Mango window with a pattern: six coloured lanes of effect blocks, one for each effect, and the settings of the chosen block at the right",
-      "credit": "FX-Mechanics (AGPL-3.0)"
+      "alt": "A dark window with six coloured lanes of effect blocks labelled Freeze, Gater, Grain, Delay, Dist and Filter, three round knobs at the top right, the chosen lane's settings below them and lane mixers at the bottom.",
+      "credit": "FX-Mechanics (AGPL-3.0)",
+      "caption": "Each coloured lane is one effect; its blocks show the steps where it is on."
     }
   ],
   "sounds": []

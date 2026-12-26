@@ -21,6 +21,38 @@
     ],
     "notes": [
       "With saturation in the feedback path every repeat gains energy, so turn the feedback down first."
+    ],
+    "goodFor": [
+      "Echoes that swing with a groove",
+      "Ping-pong repeats across the speakers",
+      "Worn, wobbling tape-style echoes",
+      "Echoes that duck while you play"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Chooses straight, ping-pong or tap echoes."
+      },
+      {
+        "name": "Swing",
+        "does": "Leans the timing of the repeats into a swing."
+      },
+      {
+        "name": "Saturation Post",
+        "does": "Adds more saturation to the echoes."
+      },
+      {
+        "name": "Wow Depth",
+        "does": "Deepens the tape-style pitch wobble."
+      },
+      {
+        "name": "Stereo Width",
+        "does": "Spreads the echoes wider."
+      },
+      {
+        "name": "Reverse",
+        "does": "Plays the echoes backwards."
+      }
     ]
   },
   "links": {
@@ -32,9 +64,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The QDelay window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark window with coral accents: a display of echoes fading out at the top left, rows of round knobs in the middle and along the bottom, an equaliser graph with four points at the right and a level meter.",
+      "credit": "Klang",
+      "caption": "The bars at top left show the repeats dying away; the feedback equaliser graph sits right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Swung guitar",
+      "listen": "Echoes bounce from side to side with a swing.",
+      "set": [
+        "#108124=0.45",
+        "Mode=Ping-Pong",
+        "Swing=0.50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Backwards piano",
+      "listen": "The piano notes return reversed behind the playing.",
+      "set": [
+        "#108124=0.45",
+        "Reverse=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    }
+  ]
 }

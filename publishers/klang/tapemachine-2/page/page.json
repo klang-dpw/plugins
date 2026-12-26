@@ -19,7 +19,38 @@
       "Saturation",
       "Tape"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Softening drum hits by driving tape",
+      "Adding wow and flutter to keys",
+      "Choosing a tape deck sound for a mix"
+    ],
+    "controls": [
+      {
+        "name": "Input Gain",
+        "does": "Drives the tape harder."
+      },
+      {
+        "name": "Wow",
+        "does": "Adds a slower, deeper pitch wobble."
+      },
+      {
+        "name": "Flutter",
+        "does": "Adds a faster pitch flutter."
+      },
+      {
+        "name": "Noise Amount",
+        "does": "Raises the tape noise."
+      },
+      {
+        "name": "Highpass Freq",
+        "does": "Cuts more of the low end."
+      },
+      {
+        "name": "Output Gain",
+        "does": "Raises the output level."
+      }
+    ]
   },
   "links": {
     "website": "https://duskaudio.com/",
@@ -30,9 +61,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The TapeMachine 2 window at its default settings",
-      "credit": "Klang"
+      "alt": "A silver rack panel with two large cream VU meters, a row of drop-down menus for machine, tape speed and tape type among others, and knobs for gain, bias, noise, wow, flutter and filters.",
+      "credit": "Klang",
+      "caption": "Two VU meters on top, the deck and tape choices beneath, and the knobs below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Driven kit",
+      "listen": "The drum hits soften as the tape is pushed.",
+      "set": [
+        "Input Gain=12"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Wavering piano",
+      "listen": "The notes waver in pitch over tape noise.",
+      "set": [
+        "Wow=50",
+        "Flutter=30",
+        "Noise Enabled=1",
+        "Noise Amount=30"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    }
+  ]
 }

@@ -19,7 +19,34 @@
       "Mastering",
       "Dynamics"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Live streams that must not clip",
+      "Limiting while monitoring without delay",
+      "Raising the loudness of a master"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Turning it down limits more and raises the level to match."
+      },
+      {
+        "name": "Output Gain",
+        "does": "Sets the output higher or lower, up to zero."
+      },
+      {
+        "name": "Mode",
+        "does": "Limits the whole sound at once or in separate bands."
+      },
+      {
+        "name": "Band Count",
+        "does": "Splits the sound into three, four or five bands."
+      },
+      {
+        "name": "Auto Release",
+        "does": "Lets the limiter set its own recovery time."
+      }
+    ]
   },
   "links": {
     "website": "https://jun-murakami.web.app/apps/zerolimit",
@@ -30,9 +57,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ZeroLimit window: a threshold fader on the left, an output fader on the right, tall input, reduction and output meters between them, and multiband settings below.",
-      "credit": "Klang"
+      "alt": "A small dark window with a blue Threshold fader at the left, an Output fader at the right, tall blue input and output meters around a reduction meter, and multiband settings below.",
+      "credit": "Klang",
+      "caption": "Threshold on the left, output on the right, and the reduction meter between the level meters."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Limited drums",
+      "listen": "The body of the kit comes up while peaks are held.",
+      "set": [
+        "Threshold=-15.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Dense rock master",
+      "listen": "The quieter parts move closer to the loud hits.",
+      "set": [
+        "Threshold=-12.0",
+        "Mode=Single"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
+    }
+  ]
 }

@@ -22,6 +22,21 @@
     "notes": [
       "A stereo signal is summed to mono.",
       "Set the interface level to your own input’s rating, or it will drive too much or too little."
+    ],
+    "goodFor": [
+      "Thickening a clean guitar with driven tape",
+      "Squashing a part until it sounds heavy",
+      "A touch of warmth before an amp"
+    ],
+    "controls": [
+      {
+        "name": "Saturation",
+        "does": "Drives the tape harder, from almost clean to heavy and squashed."
+      },
+      {
+        "name": "Volume",
+        "does": "Raises the output level of the pedal."
+      }
     ]
   },
   "links": {
@@ -33,9 +48,44 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Decorator window: a tall brushed steel pedal with a large Saturation knob, a smaller Volume knob, the name, a red light and a round footswitch.",
-      "credit": "Klang"
+      "alt": "A tall brushed steel pedal on a black background with a large Saturation knob, a smaller Volume knob, the name Decorator, a glowing red light and a metal footswitch. An interface level box sits below.",
+      "credit": "Klang",
+      "caption": "Two knobs and a footswitch, with the interface level setting at the bottom."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Thick guitar",
+      "listen": "The clean strum turns dense and squashed.",
+      "set": [
+        "Saturation=4:00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Warm bass line",
+      "listen": "The bass notes grow thicker with tape drive.",
+      "set": [
+        "Saturation=2:00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

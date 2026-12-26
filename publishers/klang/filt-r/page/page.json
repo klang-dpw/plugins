@@ -18,7 +18,38 @@
       "Filter",
       "Modulation"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Turning held chords into rhythmic movement",
+      "Drawn filter sweeps in time with the song",
+      "Filter moves triggered by audio or MIDI"
+    ],
+    "controls": [
+      {
+        "name": "Filter Type",
+        "does": "Picks the character and slope of the filter."
+      },
+      {
+        "name": "Filter Mode",
+        "does": "Chooses low, band, high, stop or peak filtering."
+      },
+      {
+        "name": "Sync",
+        "does": "Sets how long one pass of the pattern lasts."
+      },
+      {
+        "name": "Resonance",
+        "does": "Sharpens the peak at the cutoff point."
+      },
+      {
+        "name": "Filter Drive",
+        "does": "Pushes the filter harder for more grit."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the filtered sound."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/tiagolr/filtr",
@@ -29,9 +60,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The FILT-R window with a pattern: a line of rising and falling cutoff drawn over the sound in blue, with the controls above. An earlier version",
-      "credit": "tiagolr (AGPL-3.0)"
+      "alt": "A black window with blue controls: a row of twelve pattern numbers, knobs for cutoff, resonance and envelope, and a large grid where a white zigzag line is drawn over a blue waveform.",
+      "credit": "tiagolr (AGPL-3.0)",
+      "caption": "The white line on the grid is the drawn pattern, over the incoming sound in blue."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Sweeping guitar",
+      "listen": "The filter opens and closes over the strumming.",
+      "set": [
+        "Filter Type=Analog 24",
+        "Resonance=0.5000000",
+        "Sync=1/2"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Pulsing drums",
+      "listen": "A band-pass sweep moves through the kit on each beat.",
+      "set": [
+        "Filter Mode=Band Pass",
+        "Sync=Rate Hz",
+        "Rate Hz=1.77",
+        "Resonance=0.4000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
 }

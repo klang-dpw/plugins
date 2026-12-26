@@ -3,7 +3,7 @@
   "product": {
     "name": "WetHiFi",
     "maker": "Yonie",
-    "tagline": "Three knobs for tighter bass, clearer mids and silkier highs.",
+    "tagline": "A three-knob enhancer for bass, mids and highs",
     "summary": "For a quick polish on a track or a mix when you do not want to think in frequencies. Turn up what you want more of, and at zero each knob leaves the sound alone.",
     "description": "Tight Bass, Focused Mids and Silky Highs each do one job, with the top knob adding a little excitement as well as level.\n\nA round screen shows the signal as a scope or spectrum, and a small light warns about the output level. It is meant for moving fast and trusting what you hear.",
     "features": [
@@ -16,7 +16,26 @@
       "EQ",
       "Saturation"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "A quick polish on a finished mix",
+      "Tightening the bass without picking frequencies",
+      "Bringing a vocal's middle into focus"
+    ],
+    "controls": [
+      {
+        "name": "Tight Bass",
+        "does": "Tightens up the low end."
+      },
+      {
+        "name": "Focused Mids",
+        "does": "Brings the middle range into focus."
+      },
+      {
+        "name": "Silky Highs",
+        "does": "Adds level and a little excitement to the top."
+      }
+    ]
   },
   "links": {
     "website": "https://wetvst.com/",
@@ -27,9 +46,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WetHiFi window: three coloured knobs in a column on the left, a round scope screen on the right and a small light in the top corner.",
-      "credit": "Klang"
+      "alt": "A beige panel in a wooden frame with three brown knobs in a column, each on a pale coloured strip, a round black scope screen with a white waveform at the right and a green light in the corner.",
+      "credit": "Klang",
+      "caption": "Three knobs on the left, and a round scope showing the signal on the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Polished club mix",
+      "listen": "The bass firms up and the top gets more shine.",
+      "set": [
+        "Tight Bass=8.00",
+        "Silky Highs=8.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Forward vocal",
+      "listen": "The voice's middle and top step forward.",
+      "set": [
+        "Focused Mids=8.00",
+        "Silky Highs=6.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "product": {
     "name": "Unravel",
     "maker": "ZQ SFX",
-    "tagline": "Pulls a sound apart into tones, hits and noise, then lets you remix them.",
+    "tagline": "A splitter that remixes a sound's tones, hits and noise",
     "summary": "For softening drum attacks, turning down hiss or keeping only the breath and texture of a recording. It splits the sound into three streams as it plays.",
     "description": "Drag one point on a pad to balance the sustained tones against the noise, and use a fader for the hits. Each stream can be soloed or muted.\n\nWith all three at zero the sound comes out as it went in. Separation, focus, floor and brightness tune the split, and you can save your own presets.",
     "features": [
@@ -22,6 +22,37 @@
     "notes": [
       "It asks the maker’s page once a day for a newer version when its window opens; you can turn this off in the About box.",
       "An open report says the HQ button does not work on Mac."
+    ],
+    "goodFor": [
+      "Softening drum attacks",
+      "Turning down hiss in a recording",
+      "Keeping only the breath and texture"
+    ],
+    "controls": [
+      {
+        "name": "Transient Gain",
+        "does": "Makes the hits louder."
+      },
+      {
+        "name": "Tonal Gain",
+        "does": "Makes the sustained tones louder."
+      },
+      {
+        "name": "Noise Gain",
+        "does": "Makes the noise and breath louder."
+      },
+      {
+        "name": "Separation",
+        "does": "Tunes how strongly the three streams are split apart."
+      },
+      {
+        "name": "Solo Noise",
+        "does": "Plays only the noise stream."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the processed sound."
+      }
     ]
   },
   "links": {
@@ -33,9 +64,44 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Unravel window: a preset menu and spectrum display on top, a large square pad for tones against noise with a transient fader beside it, four knobs and solo and mute buttons below.",
-      "credit": "Klang"
+      "alt": "A dark window with a spectrum display on top, a large blue and pink square pad with an orange point, a yellow transient fader beside meters, five knobs below and solo and mute buttons at the bottom.",
+      "credit": "Klang",
+      "caption": "Drag the orange point to balance tones and noise; the yellow fader sets the hits."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Softened kit",
+      "listen": "The drum hits drop back, leaving ring and noise.",
+      "set": [
+        "Mute Transient=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Breath of voice",
+      "listen": "Only the breath and texture of the singing remain.",
+      "set": [
+        "Solo Noise=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

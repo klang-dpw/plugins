@@ -3,7 +3,7 @@
   "product": {
     "name": "Junkyard",
     "maker": "Junkyard Audio",
-    "tagline": "Turns clean sound into a bad download or a worn cassette.",
+    "tagline": "A lo-fi effect for bad-download damage and worn cassette wear",
     "summary": "For the sound of a cheap music file, a call that breaks up, or a tape copied three times. Use a little for age, or everything for a wreck.",
     "description": "The first half squeezes the sound like a music file at a low rate, with swirls, missing treble and glitches. It can behave like an old file, a poor stream or something broken.\n\nThe second half is tape: slow and fast wobble, drive, hiss and wear. You choose which comes first, and the low end can be kept clean so the bass survives.",
     "features": [
@@ -22,6 +22,45 @@
     ],
     "notes": [
       "Adds a delay of roughly 30 ms, so it is better for mixing than for playing through live."
+    ],
+    "goodFor": [
+      "Making a song sound like a bad download",
+      "Parts that should seem copied onto old tape",
+      "Calls and streams that break up"
+    ],
+    "controls": [
+      {
+        "name": "Bitrate",
+        "does": "Raises the quality; turn it down for more damage."
+      },
+      {
+        "name": "Swirl",
+        "does": "Adds more watery swirling to the sound."
+      },
+      {
+        "name": "Glitch",
+        "does": "Makes the sound break up more often."
+      },
+      {
+        "name": "Wow",
+        "does": "Makes the pitch wobble slowly and more deeply."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the tape harder into saturation."
+      },
+      {
+        "name": "Hiss",
+        "does": "Adds more tape hiss."
+      },
+      {
+        "name": "Age",
+        "does": "Makes the tape sound more worn."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the damaged sound."
+      }
     ]
   },
   "links": {
@@ -33,9 +72,51 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Junkyard window: dark metal plates with yellow warning stripes, a large bitrate dial beside a green display, a blue picture of the damaged sound with red marks, and a row of tape knobs.",
-      "credit": "Klang"
+      "alt": "Dark metal panels with yellow warning stripes: a large bitrate dial beside a green readout, a black display with a blue picture of the sound, a row of tape knobs and width, input, mix and output knobs.",
+      "credit": "Klang",
+      "caption": "Codec damage is top left, tape wear below it, and the display shows the sound."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Bad download",
+      "listen": "Treble goes missing and the song starts to swirl.",
+      "set": [
+        "Bitrate=16.0 kbps",
+        "Swirl=60 %",
+        "HF Loss=40 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Worn tape piano",
+      "listen": "The piano wobbles in pitch over tape hiss.",
+      "set": [
+        "Codec=Off",
+        "Tape=On",
+        "Wow=45 %",
+        "Flutter=25 %",
+        "Hiss=20 %",
+        "Age=60 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    }
+  ]
 }

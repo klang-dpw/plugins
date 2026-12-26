@@ -17,7 +17,38 @@
       "Guitar",
       "Amp"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Playing a guitar DI through an amp",
+      "Rhythm parts that need some crunch",
+      "Starting a guitar chain before a cabinet"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Drives the amp harder for more distortion."
+      },
+      {
+        "name": "Bass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Mid",
+        "does": "Brings the middle of the guitar forward."
+      },
+      {
+        "name": "Treble",
+        "does": "Makes the top end brighter."
+      },
+      {
+        "name": "Presence",
+        "does": "Adds more edge in the upper range."
+      },
+      {
+        "name": "Master",
+        "does": "Raises the amp's overall level."
+      }
+    ]
   },
   "links": {
     "website": "https://guitarml.com/",
@@ -28,9 +59,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Chameleon window at its default settings",
-      "credit": "Klang"
+      "alt": "An amp head with tweed-like edges, a black control strip with a three-way switch marked red, gold and green, six black knobs, the name Chameleon, a red light and a crosshatched grille cloth below.",
+      "credit": "Klang",
+      "caption": "The switch at the left picks red, gold or green; the six knobs sit beside it."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Crunchy strum",
+      "listen": "The clean guitar picks up distortion from the amp.",
+      "set": [
+        "Gain=0.80"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Bright picking",
+      "listen": "Low gain with more treble and presence.",
+      "set": [
+        "Gain=0.25",
+        "Treble=5.00",
+        "Presence=4.00",
+        "Bass=-3.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 3,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

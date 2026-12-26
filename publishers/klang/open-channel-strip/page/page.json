@@ -22,6 +22,45 @@
     ],
     "notes": [
       "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ],
+    "goodFor": [
+      "Shaping a drum track in one window",
+      "Gating bleed, then compressing and equalising",
+      "Adding desk or tape colour to tracks"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raising it lets more of the signal pass uncompressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Compresses the loud parts more strongly."
+      },
+      {
+        "name": "Low shelf gain",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Low mid gain",
+        "does": "Boosts the low mids."
+      },
+      {
+        "name": "High shelf gain",
+        "does": "Makes the top brighter."
+      },
+      {
+        "name": "Colour",
+        "does": "Chooses one of six saturation flavours, from clean to tape."
+      },
+      {
+        "name": "Colour amount",
+        "does": "Adds more of the chosen saturation."
+      },
+      {
+        "name": "Gate threshold",
+        "does": "Sets a higher level a sound must reach to open the gate."
+      }
     ]
   },
   "links": {
@@ -33,9 +72,52 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Open Channel Strip window: a dark panel with colour buttons on top, columns of knobs for filters, EQ, compressor and output, meters and a response curve.",
-      "credit": "Hamelatoire (GPL-3.0)"
+      "alt": "A dark blue panel with colour buttons on top, boxes of blue-ringed knobs for filters, EQ, compressor, colour and output, level meters at the right and a response curve along the bottom.",
+      "credit": "Hamelatoire (GPL-3.0)",
+      "caption": "Each box is one section of the strip; the curve below draws the filters and EQ."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Tight kit",
+      "listen": "The kit is gated, compressed and brighter, with less box.",
+      "set": [
+        "Gate on=On",
+        "Gate threshold=-32.0 dB",
+        "Threshold=-30.0 dB",
+        "Makeup=6.0 dB",
+        "Low mid gain=-6.0 dB",
+        "High shelf gain=5.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Tape bass",
+      "listen": "Tape colour thickens the bass notes.",
+      "set": [
+        "Colour=Tape",
+        "Colour amount=80%",
+        "Low shelf gain=3.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

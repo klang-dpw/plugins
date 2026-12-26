@@ -3,7 +3,7 @@
   "product": {
     "name": "Sensu",
     "maker": "Osamuyuu",
-    "tagline": "Wider sides and livelier hits in the middle.",
+    "tagline": "A stereo widener that also sharpens hits in the centre",
     "summary": "For a mix that feels narrow or a little sleepy. It opens the sides and sharpens only the hits in the centre, and a paper fan in the window opens as wide as your sound has become.",
     "description": "The low part of the sides can be widened by itself, and the deepest bass kept in the middle. Attack can be aimed at the kick or at the snare and consonants, and softened as well as raised.\n\nWhat you hear in mono does not change with the width. Since louder always seems better, a display shows how much louder it became, and a button takes that away for a fair comparison.",
     "features": [
@@ -24,6 +24,33 @@
       "It cannot widen a mono recording; there is nothing to widen.",
       "It delays the sound by about 13 ms, so don’t sing or play through it.",
       "Raising the attack raises peaks. Leave room, or put a limiter after it."
+    ],
+    "goodFor": [
+      "Mixes that feel narrow or sleepy",
+      "Livelier kick and snare in a mix",
+      "Widening while keeping the deep bass centred"
+    ],
+    "controls": [
+      {
+        "name": "Width",
+        "does": "Makes the sides wider."
+      },
+      {
+        "name": "Attack",
+        "does": "Sharpens the hits in the centre; turn down to soften them."
+      },
+      {
+        "name": "Low Mono",
+        "does": "Keeps bass below the chosen point in the middle."
+      },
+      {
+        "name": "Focus",
+        "does": "Aims the attack from the kick towards snare and consonants."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more drive to the sound."
+      }
     ]
   },
   "links": {
@@ -35,9 +62,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Sensu window: a pale pink rack panel with a half-open paper fan on a white screen in the middle, a large white width knob at the left, an attack knob at the right and small knobs below.",
-      "credit": "Klang"
+      "alt": "A pale pink rack panel with a half-open paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.",
+      "credit": "Klang",
+      "caption": "The fan in the middle opens with the width, between the Width and Attack knobs."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Wider rock",
+      "listen": "The sides open out and the centre hits sharpen.",
+      "set": [
+        "Width=+6.0 dB",
+        "Attack=+6.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
+    },
+    {
+      "title": "Punchier club beat",
+      "listen": "The hits in the middle jump forward.",
+      "set": [
+        "Attack=+10.0 dB",
+        "Low Mono=120 Hz"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }
