@@ -1,0 +1,164 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/semitone",
+  "revision": 1,
+  "product": {
+    "name": "Semitone",
+    "maker": "Pedro Seibel",
+    "tagline": "A pitch shifter that keeps drum hits tight and the stereo picture whole.",
+    "summary": "For moving a voice, a loop or a whole mix up or down by as much as an octave, right on the track. Set the interval with one big fader and read it as semitones, as a ratio or by its musical name.",
+    "description": "Three modes trade smoothness against delay. Smooth suits vocals, bass, keys and full mixes, Balanced sits in the middle, and Tight is for drums and percussion.\n\nAttack Lock keeps the start of each hit and note from smearing. A fine control moves the pitch by cents, and the dry sound is held back to line up with the shifted one when you mix the two.",
+    "features": [
+      "Twelve semitones up or down, plus fine tuning in cents",
+      "Three modes, from smooth to quick",
+      "Attack Lock for drums and plucked notes",
+      "Left and right are treated alike, so the stereo picture stays put",
+      "Dry and shifted sound in time with each other"
+    ],
+    "categories": [
+      "Effects",
+      "Pitch",
+      "Vocals",
+      "Drums"
+    ],
+    "notes": [
+      "It delays the sound by 21 to 85 milliseconds, depending on the mode. The host makes up for it in playback, but it is not for playing live through.",
+      "Keep bass and chords out of Tight mode, which cannot separate low notes that lie close together."
+    ]
+  },
+  "links": {
+    "website": "https://pedroseibel.com.br",
+    "manual": null,
+    "source": "https://github.com/pedroseibel/semitone"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/pedroseibel/semitone/blob/v0.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "156348f23c052a46cdb1a43df8e155f446082541f5f0ed43361151950e318e77",
+      "bytes": 17698,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 640,
+      "height": 400,
+      "alt": "The Semitone window: a cream panel with a tall pitch fader at the left, a green display showing plus seven semitones and a perfect fifth, three mode buttons and small sliders for fine pitch, mix and output.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-11-10",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Semitone",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Semitone.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 7703118,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:536d7431:536d746e",
+            "name": "Semitone",
+            "plugin": "Semitone"
+          }
+        ]
+      },
+      {
+        "name": "Semitone.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 7784774,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb536d746e536d7431",
+            "name": "Semitone",
+            "plugin": "Semitone"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9754866,
+          "sha256": "f89973ef63a8bfa26b0371acbaf1da0c0e7b5f63a55451c254426a2b735df9e8",
+          "url": "https://github.com/pedroseibel/semitone/releases/download/v0.1.0/Semitone-0.1.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Semitone.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Semitone.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/pedroseibel/semitone",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/pedroseibel/semitone"
+      }
+    ]
+  }
+}
