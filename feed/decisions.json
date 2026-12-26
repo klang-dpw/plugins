@@ -293,6 +293,13 @@
       "why": "It is AGPL-3.0: the licence file was read at the release. GitHub’s own guess doesn’t recognise the file.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/gallery",
+      "check": "rights.licence",
+      "why": "It is AGPL-3.0: the licence file was read at the release. GitHub’s own guess doesn’t recognise the file.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
