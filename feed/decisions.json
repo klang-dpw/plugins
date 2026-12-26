@@ -302,21 +302,6 @@
       "until": "2027-06-24"
     },
     {
-      "id": "klang/stomptuner",
-      "check": "form.picture",
-      "about": "media 9756d9d90950",
-      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
-      "by": "olofd",
-      "until": "2027-06-24"
-    },
-    {
-      "id": "klang/stomptuner",
-      "check": "rights.licence",
-      "why": "It is GPL-3.0: the licence file was read at the release. GitHub’s own guess doesn’t recognise the file.",
-      "by": "olofd",
-      "until": "2027-06-24"
-    },
-    {
       "id": "klang/default-distortion",
       "check": "form.picture",
       "about": "media f79cca939d7b",
@@ -439,22 +424,6 @@
       "id": "klang/wstd-smthr",
       "check": "form.picture",
       "about": "media d5c0b93bcaea",
-      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
-      "by": "olofd",
-      "until": "2027-06-24"
-    },
-    {
-      "id": "klang/papu",
-      "check": "form.picture",
-      "about": "media 68970daa3501",
-      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
-      "by": "olofd",
-      "until": "2027-06-24"
-    },
-    {
-      "id": "klang/sid",
-      "check": "form.picture",
-      "about": "media 61a9bfb7de71",
       "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
       "by": "olofd",
       "until": "2027-06-24"
