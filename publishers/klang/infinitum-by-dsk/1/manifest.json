@@ -1,0 +1,184 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/infinitum-by-dsk",
+  "revision": 1,
+  "product": {
+    "name": "Infinitum by DSK",
+    "maker": "DSK Music",
+    "tagline": "Press play, and a landscape of sound drifts by for hours.",
+    "summary": "For ambient music, film and quiet rooms, when you want something that moves but never loops. Choose a mood, press Play, and turn four large knobs from night to day and from room to cathedral.",
+    "description": "Drone, pad, texture, shimmer, wind, bells, bass and melody come and go by themselves, over chords that can change with your song’s tempo. Hold a chord on the keyboard and everything follows it.\n\nEach journey starts from a number, and the same number always gives the same one. Six moving landscapes show what you hear, and you can save an hour of it as a sound file or a video.",
+    "features": [
+      "Eight layers that play themselves",
+      "292 presets in 14 moods",
+      "Follows the chords you hold",
+      "Same start number, same result",
+      "Export of up to three hours",
+      "A separate output for each layer"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "Video export needs the free program ffmpeg. If Homebrew is on your Mac, a button in the export page installs it."
+    ]
+  },
+  "links": {
+    "website": "https://www.dskmusic.com/infinitum/",
+    "manual": null,
+    "source": "https://github.com/dskmusic/infinitum-by-dsk"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dskmusic/infinitum-by-dsk/blob/v1.2.1/LICENSE",
+      "https://github.com/dskmusic/infinitum-by-dsk/blob/v1.2.1/licenses/Orbitron-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Orbitron font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "47d3e8bfd4b6ed5ba6989d05a3085bf2d9ab55d7bcddcaf07b580aa9d660cc74",
+      "bytes": 85780,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "The Infinitum window: a wide view of snowy mountains over a lake at sunrise, and below it dark blue panels for harmony, a round play button, four large dials and a keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Infinitum by DSK",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Infinitum by DSK.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 17592129,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "61756d75:496e666d:44736b6d",
+            "name": "Infinitum by DSK",
+            "plugin": "Infinitum by DSK"
+          }
+        ]
+      },
+      {
+        "name": "Infinitum by DSK.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 17661929,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb44736b6d496e666d",
+            "name": "Infinitum by DSK",
+            "plugin": "Infinitum by DSK"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6214249,
+          "sha256": "ee216b3e9cbe8015604338c86d3d49eef28a391062d6dea8f2554726e09f13ff",
+          "url": "https://github.com/dskmusic/infinitum-by-dsk/releases/download/v1.2.1/Infinitum-by-DSK-macos-universal-au.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6202304,
+          "sha256": "2ea77b65765fb970fbaf28986c5242fb9f44c2a3442561bd7bd196b37b9f8cde",
+          "url": "https://github.com/dskmusic/infinitum-by-dsk/releases/download/v1.2.1/Infinitum-by-DSK-macos-universal-vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Infinitum by DSK.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Infinitum by DSK.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dskmusic/infinitum-by-dsk",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dskmusic/infinitum-by-dsk"
+      }
+    ]
+  }
+}
