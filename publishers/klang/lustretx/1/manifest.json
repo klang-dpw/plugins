@@ -1,0 +1,160 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/lustretx",
+  "revision": 1,
+  "product": {
+    "name": "Lustre TX",
+    "maker": "Holtackers Audio",
+    "tagline": "Quiet saturation for a finished mix: warmth below, air above.",
+    "summary": "For a mix that is clean but a little thin. Red adds presence to the highs, Blue adds weight to the lows, and what they add stays small enough that you feel it more than you hear it.",
+    "description": "The music itself passes nearly untouched. Each colour works on its own part of the sound, and only the harmonics it makes are blended back. Crystal Drive is a gentle soft clip after both.\n\nAuto Gain and Match hold the level still while you turn, so you judge colour and not volume. Tolerance gives left and right the small differences of two real channels.",
+    "features": [
+      "Red for the highs, Blue for the lows, or both",
+      "Crystal Drive, a gentle soft clip",
+      "Auto Gain and Match for fair comparison",
+      "2x, 4x or 8x oversampling",
+      "Dry and wet blend, and a mono check",
+      "Level meters with calibration"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Mastering"
+    ],
+    "notes": [
+      "There is no Audio Unit, so hosts that only load that format cannot use it.",
+      "It delays the sound by 78 milliseconds. The host makes up for it, but it is not for playing live through."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/Sengarion/LustreTX/wiki",
+    "source": "https://github.com/Sengarion/LustreTX"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Sengarion/LustreTX/blob/v3.3.0/LICENSE",
+      "https://github.com/Sengarion/LustreTX/blob/v3.3.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "0fb9a46477b4da5f74556c4303d269f38ee878831e966bcf3c40159e9032117a",
+      "bytes": 19332,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 660,
+      "height": 252,
+      "alt": "The Lustre TX window: a black rack panel in three framed parts, with a red input knob at the left, blue, red and cream knobs in the middle, and level bars with two more knobs at the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "3.3.0",
+    "tag": "v3.3.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Lustre TX",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Lustre TX.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 9345122,
+        "reportedVersion": "3.3.0",
+        "components": [
+          {
+            "nativeId": "ch.holtackers.lustretx",
+            "name": "Lustre TX",
+            "plugin": "Lustre TX"
+          }
+        ]
+      },
+      {
+        "name": "Lustre TX.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9355321,
+        "reportedVersion": "3.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb486c74614c737478",
+            "name": "Lustre TX",
+            "plugin": "Lustre TX"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10928303,
+          "sha256": "f4179382851e7ed6ceadafe6202a493b27b2fd2ed7ae6f4584961cb6182a1ff1",
+          "url": "https://github.com/Sengarion/LustreTX/releases/download/v3.3.0/Lustre-TX-3.3.0-macOS-Intel.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Lustre TX.clap",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Lustre TX.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Sengarion/LustreTX",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Sengarion/LustreTX"
+      }
+    ]
+  }
+}
