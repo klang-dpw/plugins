@@ -23,6 +23,45 @@
     "notes": [
       "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
       "VST3 only. There is no Audio Unit or CLAP version."
+    ],
+    "goodFor": [
+      "Kicks and snares that sound too small",
+      "808s that need more low weight",
+      "Dirtying a whole drum track"
+    ],
+    "controls": [
+      {
+        "name": "Magnitude",
+        "does": "Applies more of everything you have set up."
+      },
+      {
+        "name": "Punch",
+        "does": "Makes the attack of each hit stand out more."
+      },
+      {
+        "name": "Boost",
+        "does": "Adds more low end at the chosen frequency."
+      },
+      {
+        "name": "Sub",
+        "does": "Adds more sub bass made from the sound itself."
+      },
+      {
+        "name": "Heat",
+        "does": "Adds more distortion."
+      },
+      {
+        "name": "Sizzle",
+        "does": "Adds more to the top end."
+      },
+      {
+        "name": "Width",
+        "does": "Makes the stereo image wider."
+      },
+      {
+        "name": "Clip",
+        "does": "Clips the peaks harder."
+      }
     ]
   },
   "links": {
@@ -34,9 +73,71 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The FH Boom window: a dark drum machine panel with a silver top, orange lettering, a large glowing Magnitude knob in the middle, smaller silver knobs around it and a row of orange, yellow and grey buttons.",
-      "credit": "Klang"
+      "alt": "A dark drum machine panel with a silver top and orange lettering. A large glowing knob sits in the middle, smaller knobs around it, a row of orange, yellow and grey buttons and more knobs below.",
+      "credit": "Klang",
+      "caption": "The large Magnitude knob in the middle sets how much of all the processing you hear."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Heavy electronic drums",
+      "listen": "The kick gets more sub and a harder attack.",
+      "set": [
+        "Punch=60 %",
+        "Boost=55 %",
+        "Boost Mode=808",
+        "Sub=50 %",
+        "Heat=30 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70.flac",
+          "sha256": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Studio drums",
+      "listen": "Each hit has a sharper attack, more body and more top.",
+      "set": [
+        "Punch=75 %",
+        "Body=50 %",
+        "Sizzle=45 %",
+        "Boost=35 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Dirty big beat",
+      "listen": "Fuzz roughens the whole beat.",
+      "set": [
+        "Heat=75 %",
+        "Heat Mode=Fuzz",
+        "Punch=40 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7.flac",
+          "sha256": "1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7"
+        },
+        "from": 0,
+        "seconds": 5.63,
+        "bpm": 128,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

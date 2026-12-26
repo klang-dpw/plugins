@@ -22,6 +22,42 @@
     "notes": [
       "The hover help starts in Spanish. A button at the bottom switches it to English.",
       "Needs macOS 12 or later, though the maker’s page says older."
+    ],
+    "goodFor": [
+      "Evening out drums with uneven hits",
+      "Holding a voice or bass steady",
+      "Seeing exactly when a compressor turns down",
+      "Parallel compression that keeps the punch"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raising it leaves more of the sound uncompressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Turns down whatever passes the threshold more strongly."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before turning down."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the compressor take longer to let go."
+      },
+      {
+        "name": "Knee",
+        "does": "Makes compression set in more gradually around the threshold."
+      },
+      {
+        "name": "Makeup Gain",
+        "does": "Makes the compressed sound louder."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Changes the balance between the dry and compressed sound."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The JCBCompressor window: a wide panel with compression knobs on the left, a curve over a moving waveform in the middle and timing knobs on the right.",
-      "credit": "Klang"
+      "alt": "A wide purple and teal window with round knobs on both sides, a graph with a white curve over a blue waveform in the middle and level faders at the edges.",
+      "credit": "Klang",
+      "caption": "The middle graph draws the transfer curve over the moving waveform."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The loud hits come down and the room comes forward.",
+      "set": [
+        "Threshold=-32.0",
+        "Ratio=8.0 : 1",
+        "Attack=10.0 ms",
+        "Release=120 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Steady bass",
+      "listen": "The bass notes come out more even in level.",
+      "set": [
+        "Threshold=-32.0",
+        "Ratio=6.0 : 1",
+        "Release=200 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

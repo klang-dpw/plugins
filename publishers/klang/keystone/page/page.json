@@ -21,6 +21,41 @@
     "notes": [
       "The maker has not yet tried it in a music program on a real Mac.",
       "Choosing notes from a keyboard does not work in Logic Pro, only in hosts that load the VST3."
+    ],
+    "goodFor": [
+      "Keeping a singer in tune while they sing",
+      "The hard, stepped voice effect",
+      "Adding harmony voices to a lead"
+    ],
+    "controls": [
+      {
+        "name": "Key",
+        "does": "Chooses the key that notes are pulled toward."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses which notes of the key are allowed."
+      },
+      {
+        "name": "Retune Speed",
+        "does": "Higher values pull notes into place more slowly."
+      },
+      {
+        "name": "Humanize",
+        "does": "Lets slides and long notes breathe more."
+      },
+      {
+        "name": "Harmony Voice 1",
+        "does": "Chooses the interval of the first added harmony voice."
+      },
+      {
+        "name": "Harmony Level",
+        "does": "Makes the harmony voices louder."
+      },
+      {
+        "name": "Throat",
+        "does": "Changes the apparent size of the singer's throat."
+      }
     ]
   },
   "links": {
@@ -32,9 +67,45 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Keystone window: polished black metal with blue light rings, a half-round tuning meter with a red needle, two large knobs below it and a second panel with notes, tuning and harmony.",
-      "credit": "Klang"
+      "alt": "A tall black window with blue light rings: key and scale menus at the top, a half-round tuning meter with a red needle, two large knobs and rows of buttons below.",
+      "credit": "Klang",
+      "caption": "The half-round meter shows the note being sung and how far off it is."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Hard tuning",
+      "listen": "The slides between notes turn into sudden steps.",
+      "set": [
+        "Retune Speed=0 ms",
+        "Humanize=0 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Octave below",
+      "listen": "A second voice sings an octave under the lead.",
+      "set": [
+        "Harmony Voice 1=Octave down",
+        "Harmony Level=75 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 7,
+        "seconds": 6,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

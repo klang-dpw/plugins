@@ -20,6 +20,37 @@
     ],
     "notes": [
       "Looks for a new version about once a week by asking the maker’s release page. There is no switch to turn this off."
+    ],
+    "goodFor": [
+      "A little warmth on a thin voice",
+      "Tearing drums to pieces",
+      "Dirt on one band, leaving the rest"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Chooses which of the thirty kinds of distortion shapes the sound."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the sound harder into the distortion."
+      },
+      {
+        "name": "Tone",
+        "does": "Changes the tonal balance of the distorted sound."
+      },
+      {
+        "name": "Asymmetry",
+        "does": "Shapes the two halves of the wave more unequally."
+      },
+      {
+        "name": "Multiband Band Count",
+        "does": "Sets how many bands multiband mode splits the sound into."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the distorted sound."
+      }
     ]
   },
   "links": {
@@ -31,9 +62,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The default_distortion window: black and white blocks with a distortion kind on top, a grid of sliders for drive and routing, a curve showing the shaping, and a four-band strip along the bottom.",
-      "credit": "Klang"
+      "alt": "A black and white window of square blocks: the distortion kind at the top, a grid of small sliders at the left, level meters, a curve at the right and a bottom strip.",
+      "credit": "Klang",
+      "caption": "The curve at the right shows how the chosen distortion bends the signal."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Tube bass",
+      "listen": "The bass notes gain a rough edge.",
+      "set": [
+        "Mode=Triode Stage",
+        "Drive=18.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Crushed drums",
+      "listen": "The drum hits break up into coarse grit.",
+      "set": [
+        "Mode=Bit Crusher",
+        "Drive=18.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

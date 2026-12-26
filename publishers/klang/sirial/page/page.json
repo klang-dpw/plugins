@@ -20,6 +20,37 @@
     ],
     "notes": [
       "With much feedback and saturation the echoes can grow louder than the music. Turn the feedback down first."
+    ],
+    "goodFor": [
+      "Echoes that play their own rhythm",
+      "Call-back repeats around a voice or guitar",
+      "Patterns that jump between left and right"
+    ],
+    "controls": [
+      {
+        "name": "Num Taps",
+        "does": "Adds more echoes to the pattern."
+      },
+      {
+        "name": "Time Sync",
+        "does": "Sets the note value that the echo timing follows."
+      },
+      {
+        "name": "Mode",
+        "does": "Chooses mono, stereo or ping-pong echoes."
+      },
+      {
+        "name": "Mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "Sat Drive",
+        "does": "Adds more saturation."
+      },
+      {
+        "name": "highcut",
+        "does": "Raising it lets more high end through."
+      }
     ]
   },
   "links": {
@@ -31,9 +62,51 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Sirial window: four blue echoes standing on a time line, with knobs for mix, feedback and ducking below",
-      "credit": "Klang"
+      "alt": "A dark window with a grid where four cyan lines stand along a time line, knobs below and at the right, and a level meter at the far right.",
+      "credit": "Klang",
+      "caption": "Each upright line on the grid is one echo, standing where it will fall."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Bouncing guitar",
+      "listen": "The echoes jump from side to side after each phrase.",
+      "set": [
+        "Mode=Ping-Pong",
+        "Num Taps=6",
+        "Time Sync=1/8",
+        "#108124=0.45"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Echo rhythm",
+      "listen": "Loud and soft echoes make a pattern around the drums.",
+      "set": [
+        "Num Taps=4",
+        "Time Sync=1/16",
+        "Tap 2 Amp Left=0.2000000",
+        "Tap 2 Amp Right=0.2000000",
+        "#108124=0.45"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

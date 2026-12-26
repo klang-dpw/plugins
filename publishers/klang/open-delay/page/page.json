@@ -21,6 +21,42 @@
     ],
     "notes": [
       "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ],
+    "goodFor": [
+      "Slapback on a voice or guitar",
+      "Dotted eighths that stay in time",
+      "Long dubby trails with worn repeats",
+      "Echoes that duck while you play"
+    ],
+    "controls": [
+      {
+        "name": "Note",
+        "does": "Chooses the echo's note length when synced to the song."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "High cut",
+        "does": "Raising it keeps the repeats brighter."
+      },
+      {
+        "name": "Wow & flutter",
+        "does": "Makes the pitch of the echoes waver more."
+      },
+      {
+        "name": "Tape drive",
+        "does": "Adds more drive to the echoes."
+      },
+      {
+        "name": "Duck",
+        "does": "Turns the echoes down more while you play."
+      }
     ]
   },
   "links": {
@@ -32,9 +68,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Open Delay window: a dark panel with a large drawing of the left and right echoes and meters above knobs for time, feedback and mix.",
-      "credit": "Hamelatoire (GPL-3.0)"
+      "alt": "A dark window with a large drawing of echoes as blue bars above the middle line and orange bars below, level meters at the right and three panels of knobs.",
+      "credit": "Hamelatoire (GPL-3.0)",
+      "caption": "Blue bars show the left echoes and orange bars the right ones, placed in time."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Wandering voice",
+      "listen": "The echoes swap sides and waver as they fade.",
+      "set": [
+        "Mode=Ping-pong",
+        "Wow & flutter=45%",
+        "Tape drive=40%",
+        "Feedback=55%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Guitar slapback",
+      "listen": "One quick echo sits right behind each note.",
+      "set": [
+        "Sync=Off",
+        "Time=110.0 ms",
+        "Feedback=10%",
+        "Mix=40%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

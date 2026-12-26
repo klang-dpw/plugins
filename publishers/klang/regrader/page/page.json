@@ -19,6 +19,37 @@
     ],
     "notes": [
       "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+    ],
+    "goodFor": [
+      "Echoes that decay into digital grit",
+      "Wrecking a part that sounded finished",
+      "Automating damage in time with the beat"
+    ],
+    "controls": [
+      {
+        "name": "Delay time",
+        "does": "Makes the gap between repeats longer."
+      },
+      {
+        "name": "Delay feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Delay mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "Bit resolution",
+        "does": "Keeps more bits; turn it down for grittier repeats."
+      },
+      {
+        "name": "Filter cutoff",
+        "does": "Raises the point where the filter starts to work."
+      },
+      {
+        "name": "Flanger width",
+        "does": "Widens the flanger's sweep."
+      }
     ]
   },
   "links": {
@@ -30,9 +61,52 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Regrader window at its default settings",
-      "credit": "Klang"
+      "alt": "A green on black window in the style of an old terminal, with five boxes of sliders for echoes, bit crushing, rate, filter and wobble, and a short note at the lower right.",
+      "credit": "Klang",
+      "caption": "Each box of sliders is one kind of damage done to the echoes."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Crumbling drums",
+      "listen": "The repeats turn grainy behind the clean hits.",
+      "set": [
+        "Delay feedback=0.60 0 - 1",
+        "Bit resolution=0.25 0 - 16",
+        "Decimator resolution=0.30 1 - 32",
+        "Decimator rate=0.40 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Wobbling synth",
+      "listen": "The echoes sweep and warble while the line plays.",
+      "set": [
+        "Delay feedback=0.60 0 - 1",
+        "Flanger LFO rate=1.50 Hz",
+        "Flanger width=0.70 %",
+        "Flanger feedback=0.60 %",
+        "Filter LFO rate=1.00 Hz"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

@@ -22,6 +22,42 @@
     ],
     "notes": [
       "Recorded loops are stored inside the project, so projects can grow."
+    ],
+    "goodFor": [
+      "Guitar phrases that bloom into clouds",
+      "Glitched rhythms from simple playing",
+      "Holding a chord while you play on",
+      "Layering loops on top of the effect"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Chooses one of eleven ways of looping, scattering or echoing."
+      },
+      {
+        "name": "Variation",
+        "does": "Chooses one of four variations of the mode."
+      },
+      {
+        "name": "Activity",
+        "does": "Makes the effect busier."
+      },
+      {
+        "name": "Repeats",
+        "does": "Makes the repeats carry on longer."
+      },
+      {
+        "name": "Space",
+        "does": "Adds more reverb."
+      },
+      {
+        "name": "Filter",
+        "does": "Opens the filter so more high end comes through."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the effect."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The MoteField window: a clear plastic case with white panels and knobs, a mode dial at the left, a silver blob of fluid in a black screen in the middle and a waveform looper with buttons along the bottom.",
-      "credit": "Klang"
+      "alt": "A clear plastic case with white panels and knobs, a mode dial at the left, a green blob in a black screen in the middle and a looper with transport buttons along the bottom.",
+      "credit": "Klang",
+      "caption": "Choose a mode on the left dial, and record loops with the buttons along the bottom."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Blooming guitar",
+      "listen": "The phrase spreads into repeats around the playing.",
+      "set": [
+        "Space=0.5000000",
+        "Activity=0.6500000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Chopped drums",
+      "listen": "Pieces of the groove come back in a new pattern.",
+      "set": [
+        "Mode=Chop",
+        "Activity=0.7000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

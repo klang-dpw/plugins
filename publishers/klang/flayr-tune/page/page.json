@@ -20,6 +20,41 @@
     ],
     "notes": [
       "It is new, first published in late 2026."
+    ],
+    "goodFor": [
+      "Keeping a vocal in tune on the fly",
+      "The hard stepped vocal effect",
+      "Fixing single sung notes by hand"
+    ],
+    "controls": [
+      {
+        "name": "Key",
+        "does": "Chooses the key that notes are pulled toward."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses which notes of the key are allowed."
+      },
+      {
+        "name": "Retune Speed",
+        "does": "Higher values pull notes into tune more slowly and gently."
+      },
+      {
+        "name": "Humanize",
+        "does": "Lets long notes and slides stay more natural."
+      },
+      {
+        "name": "Formant Shift",
+        "does": "Raises the character of the voice without changing the notes."
+      },
+      {
+        "name": "Vibrato Depth",
+        "does": "Adds a deeper vibrato to the voice."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the tuned voice."
+      }
     ]
   },
   "links": {
@@ -31,9 +66,43 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Flayr Tune window: a dark panel with a pitch graph above a one-octave keyboard, a large retune speed knob at right and rows of voice, vibrato and output knobs below.",
-      "credit": "Klang"
+      "alt": "A dark window with a pitch graph with teal lines above a one-octave keyboard, a large retune speed knob at the right and rows of smaller knobs along the bottom.",
+      "credit": "Klang",
+      "caption": "The graph shows the sung pitch, and the large knob at the right sets the retune speed."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Stepped voice",
+      "listen": "The slides between notes turn into sudden steps.",
+      "set": [
+        "Retune Speed=0.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Reshaped voice",
+      "listen": "The voice changes character while singing the same notes.",
+      "set": [
+        "Formant Shift=4.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 7,
+        "seconds": 6,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

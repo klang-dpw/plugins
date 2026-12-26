@@ -18,6 +18,21 @@
     ],
     "notes": [
       "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ],
+    "goodFor": [
+      "Early sampler grain on drums",
+      "Game console grit on a synth line",
+      "A broken voice that stays readable"
+    ],
+    "controls": [
+      {
+        "name": "Crshr",
+        "does": "Allows more steps, so the sound gets cleaner."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the crushed sound."
+      }
     ]
   },
   "links": {
@@ -29,9 +44,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WSTD CRSHR window: a small dark panel with a plum title bar and two large round knobs for crush and mix.",
-      "credit": "Wasted Audio (GPL-3.0)"
+      "alt": "A small dark window with a plum title bar and two large round knobs, a teal one for crush and an olive one for mix.",
+      "credit": "Wasted Audio (GPL-3.0)",
+      "caption": "The left knob sets how coarse the sound gets, the right one how much you hear."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Grainy synth",
+      "listen": "The synth line turns coarse and buzzy.",
+      "set": [
+        "Crshr=10",
+        "Mix=100.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 5.45,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Crunchy beat",
+      "listen": "Grit surrounds the hits while the beat stays readable.",
+      "set": [
+        "Crshr=6",
+        "Mix=60.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

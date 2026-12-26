@@ -17,7 +17,42 @@
       "Guitar",
       "Amp"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Dry guitar that needs an amp and cabinet",
+      "Trying captured amps for the first time",
+      "Running pedal or full chain captures"
+    ],
+    "controls": [
+      {
+        "name": "INPUT",
+        "does": "Sends a stronger signal into the loaded model."
+      },
+      {
+        "name": "BASS",
+        "does": "Raises the low end."
+      },
+      {
+        "name": "MID",
+        "does": "Raises the middle of the sound."
+      },
+      {
+        "name": "TREBLE",
+        "does": "Raises the high end."
+      },
+      {
+        "name": "PRESENCE",
+        "does": "Raises the presence range in the upper part of the sound."
+      },
+      {
+        "name": "DEPTH",
+        "does": "Raises the depth of the low end."
+      },
+      {
+        "name": "OUTPUT",
+        "does": "Makes the whole output louder."
+      }
+    ]
   },
   "links": {
     "website": "https://aida-x.cc/",
@@ -28,9 +63,43 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The AIDA-X window at its default settings",
-      "credit": "Klang"
+      "alt": "A purple frame around a dark amp panel with a bright green display showing a large AX logo and two loaded file names. A row of switches and white knobs runs below.",
+      "credit": "Klang",
+      "caption": "The loaded model and cabinet sit at the right of the display, the tone knobs below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Clean guitar",
+      "listen": "The dry guitar takes on the sound of an amp and cabinet.",
+      "set": [],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Dry bass",
+      "listen": "The bass goes into the model harder, with more low end.",
+      "set": [
+        "INPUT=9",
+        "BASS=3"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

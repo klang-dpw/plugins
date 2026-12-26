@@ -21,6 +21,25 @@
       "Made to be followed by an amp and speaker plugin.",
       "The lamp lights when the pedal is bypassed, not when it is on.",
       "Only VST3, so Logic Pro and GarageBand can’t load it."
+    ],
+    "goodFor": [
+      "Guitar leads that should buzz and sing",
+      "Fuzz on a bass line",
+      "Harsh bite on a synth or drum loop"
+    ],
+    "controls": [
+      {
+        "name": "Circuit",
+        "does": "Chooses germanium, silicon or one feeding the other."
+      },
+      {
+        "name": "Fuzz",
+        "does": "Drives the sound into heavier fuzz."
+      },
+      {
+        "name": "Volume",
+        "does": "Makes the output louder."
+      }
     ]
   },
   "links": {
@@ -32,9 +51,44 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Vari-Fuzz window: a dark blue pedal on a white ground with two black knobs, a small metal switch with three positions, a round footswitch and its name in turquoise.",
-      "credit": "Klang"
+      "alt": "A dark blue pedal face with two black knobs with orange labels, a three-way metal switch at the upper right, a round footswitch below it and the name in turquoise.",
+      "credit": "Klang",
+      "caption": "The three-way switch at the upper right chooses the kind of fuzz."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Germanium guitar",
+      "listen": "The clean notes turn into a soft, lopsided fuzz.",
+      "set": [
+        "Circuit=Ge"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Silicon bass",
+      "listen": "The bass gets a harder fuzz on every note.",
+      "set": [
+        "Circuit=Si"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

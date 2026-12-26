@@ -17,7 +17,26 @@
       "Delay",
       "Sound design"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Echo patterns that branch into other echoes",
+      "Turning a simple tap into a rhythm",
+      "Experimental delay textures with pitch and distortion"
+    ],
+    "controls": [
+      {
+        "name": "Wet",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Sync",
+        "does": "Switching it on ties the delay times to the song's tempo."
+      },
+      {
+        "name": "Insanity Reset",
+        "does": "Switching it on resets the insanity modulation."
+      }
+    ]
   },
   "links": {
     "website": "https://chowdsp.com/products.html",
@@ -28,9 +47,44 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ChowMatrix window: two trees of numbered purple and orange delay lines, over a table with each one’s settings",
-      "credit": "chowdsp (BSD-3-Clause)"
+      "alt": "A dark blue window with two trees of numbered purple and orange circles under soft coloured bands, an Insanity slider, and a table of settings for each node.",
+      "credit": "chowdsp (BSD-3-Clause)",
+      "caption": "Each numbered circle is one delay line, and the table below lists its settings."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Dry groove",
+      "listen": "Echoes follow the drum hits and fill the space between them.",
+      "set": [
+        "Wet=-6.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Guitar echoes",
+      "listen": "Each guitar phrase is repeated behind the playing.",
+      "set": [
+        "Wet=-6.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

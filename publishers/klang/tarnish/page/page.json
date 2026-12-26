@@ -20,7 +20,47 @@
       "Lo-fi",
       "Saturation"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Warming a clean mix a little",
+      "Wrecking a loop on purpose",
+      "Telephone or radio voices",
+      "Tape stops at the end of phrases"
+    ],
+    "controls": [
+      {
+        "name": "Machine",
+        "does": "Chooses tape, video, vinyl, radio or phone."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the signal harder onto the machine."
+      },
+      {
+        "name": "Saturation",
+        "does": "Adds more tape saturation."
+      },
+      {
+        "name": "Wow",
+        "does": "Makes the pitch drift slowly further."
+      },
+      {
+        "name": "Flutter",
+        "does": "Makes the pitch shake faster and more."
+      },
+      {
+        "name": "Wear",
+        "does": "Makes the machine sound more worn."
+      },
+      {
+        "name": "Dropouts",
+        "does": "Makes the sound drop out more."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the processed sound."
+      }
+    ]
   },
   "links": {
     "website": "https://audiotools.com.ar/tarnish/",
@@ -31,9 +71,65 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Tarnish window: a drawing of a cassette with a level meter and a magnetic curve beside it, buttons for the six machines and rows of cream knobs.",
-      "credit": "Klang"
+      "alt": "A brown window with two large tape reels, a needle level meter and a small scope at the right, six machine buttons, a row of cream knobs and tabs with more controls.",
+      "credit": "Klang",
+      "caption": "Pick one of six machines with the buttons under the reels."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Worn cassette",
+      "listen": "The piano's pitch wavers as on a tired cassette.",
+      "set": [
+        "Machine=Cassette",
+        "Wear=55.0000000",
+        "Wow=0.3500000",
+        "Flutter=0.1500000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    },
+    {
+      "title": "Phone call",
+      "listen": "The voice shrinks to a telephone line.",
+      "set": [
+        "Machine=Phone"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Old record",
+      "listen": "Crackle and scratches run over the drums.",
+      "set": [
+        "Machine=Vinyl",
+        "Crackle=45.0000000",
+        "Scratches=2"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

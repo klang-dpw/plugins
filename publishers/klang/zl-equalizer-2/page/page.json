@@ -20,6 +20,22 @@
     ],
     "notes": [
       "Apple silicon and Intel have separate downloads."
+    ],
+    "goodFor": [
+      "Shaping a full mix on a curve",
+      "Taming a range only when it gets loud",
+      "Finding where two tracks fight",
+      "Treating the middle and sides apart"
+    ],
+    "controls": [
+      {
+        "name": "Freq0",
+        "does": "Moves the first band higher in frequency."
+      },
+      {
+        "name": "Q0",
+        "does": "Makes the first band narrower."
+      }
     ]
   },
   "links": {
@@ -31,8 +47,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ZL Equalizer 2 window with a few bands set",
-      "credit": "Klang"
+      "alt": "A dark window filled by a frequency graph with a thick yellow curve over thinner coloured ones, four coloured dots at its peaks and dip, and a slim bar of settings on top.",
+      "credit": "Klang",
+      "caption": "Each coloured dot is a band, and the yellow line is their combined curve."
     }
   ],
   "sounds": []
