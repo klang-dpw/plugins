@@ -22,6 +22,33 @@
     ],
     "notes": [
       "Video export needs the free program ffmpeg. If Homebrew is on your Mac, a button in the export page installs it."
+    ],
+    "goodFor": [
+      "Ambient beds that never loop",
+      "Film scenes that need slow movement",
+      "Calm sound for a quiet room"
+    ],
+    "controls": [
+      {
+        "name": "Evolution",
+        "does": "Makes the landscape change more."
+      },
+      {
+        "name": "Density",
+        "does": "Fills the landscape with more sound."
+      },
+      {
+        "name": "Light",
+        "does": "Turns the mood from night towards day."
+      },
+      {
+        "name": "Space",
+        "does": "Moves the sound from a room towards a cathedral."
+      },
+      {
+        "name": "Pad Level",
+        "does": "Brings up the pad layer."
+      }
     ]
   },
   "links": {
@@ -33,9 +60,35 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Infinitum window: a wide view of snowy mountains over a lake at sunrise, and below it dark blue panels for harmony, a round play button, four large dials and a keyboard.",
-      "credit": "Klang"
+      "alt": "A window with a wide view of snowy mountains over a lake, and below it dark blue panels for harmony, a round play button, four large dials, session settings and a keyboard.",
+      "credit": "Klang",
+      "caption": "Choose a landscape under the view, then turn the four large dials."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Pale water",
+      "listen": "Layers come and go by themselves over a held chord.",
+      "program": "Pale Lagoon",
+      "set": [
+        "Fade In=0.1000000"
+      ],
+      "play": {
+        "notes": "pale-water.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Wet streets",
+      "listen": "Another mood, following a new chord halfway through.",
+      "program": "Rain-Soaked Streets",
+      "set": [
+        "Fade In=0.1000000"
+      ],
+      "play": {
+        "notes": "wet-streets.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

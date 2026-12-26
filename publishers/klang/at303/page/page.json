@@ -20,7 +20,38 @@
       "Sequencer",
       "Bass"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Acid lines that squelch and slide",
+      "Bass patterns that build as accents pile up",
+      "Finding a new riff with a line generator"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and makes the line brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Sharpens the filter's peak for more squelch."
+      },
+      {
+        "name": "Env Mod",
+        "does": "Makes the filter sweep deeper on each note."
+      },
+      {
+        "name": "Decay",
+        "does": "Lengthens the filter sweep after each note."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented notes stand out more."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the drive stage harder for a rougher tone."
+      }
+    ]
   },
   "links": {
     "website": "https://audiotools.com.ar/at303/",
@@ -31,9 +62,35 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The AT303 window: a graphite box with a tempo display, five large knobs, sixteen lit step buttons and a one-octave keyboard, with a pattern editor underneath.",
-      "credit": "Klang"
+      "alt": "A graphite box with an orange tempo display, five large knobs, sixteen lit step buttons and a grey one-octave keyboard. A dark pattern editor with note, accent and slide rows lies underneath.",
+      "credit": "Klang",
+      "caption": "Five large knobs shape the sound; the whole pattern shows in the editor below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Acid line",
+      "listen": "Notes slide into each other and accents jump out.",
+      "program": "First Squelch",
+      "set": [
+        "Mode=MIDI"
+      ],
+      "play": {
+        "notes": "acid.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Fuzzy worm",
+      "listen": "A rough, driven line with slides between some notes.",
+      "program": "Fuzz Worm",
+      "set": [
+        "Mode=MIDI"
+      ],
+      "play": {
+        "notes": "fuzzy-worm.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

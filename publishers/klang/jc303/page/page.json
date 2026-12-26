@@ -19,7 +19,38 @@
       "Synthesizer",
       "Bass"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Classic acid bass lines",
+      "Programming riffs in a sixteen-step sequencer",
+      "Acid pushed through modelled drive pedals"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and brightens the line."
+      },
+      {
+        "name": "Resonance",
+        "does": "Sharpens the filter's peak for more squelch."
+      },
+      {
+        "name": "EnvMod",
+        "does": "Makes each note's envelope move the filter further."
+      },
+      {
+        "name": "Decay",
+        "does": "Lengthens the filter's fall after each note."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented notes stronger."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the overdrive harder."
+      }
+    ]
   },
   "links": {
     "website": "https://midilab.co/jc303/",
@@ -30,9 +61,31 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The JC303 window at its default settings",
-      "credit": "Klang"
+      "alt": "A silver panel with a row of eight large knobs, a melting yellow smiley sticker, a green text display, mod and overdrive boxes, a small keyboard and sixteen lit steps.",
+      "credit": "Klang",
+      "caption": "The top row holds the classic knobs; the sixteen-step sequencer runs along the bottom."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Silver squelch",
+      "listen": "A squelching line with slides and harder accents.",
+      "program": "Squelch",
+      "set": [],
+      "play": {
+        "notes": "acid.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Crushed rail",
+      "listen": "Short, hard notes with a dirtier edge.",
+      "program": "Rail Crusher",
+      "set": [],
+      "play": {
+        "notes": "bass-growl.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

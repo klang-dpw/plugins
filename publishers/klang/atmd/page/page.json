@@ -20,7 +20,38 @@
       "Analog",
       "Bass"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Round, heavy bass under a track",
+      "Leads that glide from note to note",
+      "Thick mono lines from three oscillators"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff Frequency",
+        "does": "Opens the ladder filter and brightens the sound."
+      },
+      {
+        "name": "Emphasis",
+        "does": "Raises the filter's peak until it whistles on its own."
+      },
+      {
+        "name": "Amount of Contour",
+        "does": "Makes the filter envelope sweep further."
+      },
+      {
+        "name": "Filter Decay",
+        "does": "Makes the filter close more slowly after each attack."
+      },
+      {
+        "name": "Osc 1 Volume",
+        "does": "Pushes the first oscillator harder into the filter."
+      },
+      {
+        "name": "Glide",
+        "does": "Slides longer from one note to the next."
+      }
+    ]
   },
   "links": {
     "website": "https://audiotools.com.ar/atmd/",
@@ -31,9 +62,34 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ATMD window: a black control panel with silver knobs and blue and orange rocker switches, set in brown wood above a keyboard with two wheels.",
-      "credit": "Klang"
+      "alt": "A synth in a wooden case: a black panel with silver knobs and blue and orange rocker switches, above a long keyboard with two wheels at the left.",
+      "credit": "Klang",
+      "caption": "The panel reads left to right: controllers, oscillators, mixer, filter and loudness, output."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Heavy glide",
+      "listen": "Each bass note slides heavily into the next.",
+      "program": "Fat Bass",
+      "set": [
+        "#1435988153=On",
+        "#98444197=3.0"
+      ],
+      "play": {
+        "notes": "bass-glide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Singing lead",
+      "listen": "One voice sings the melody, a note at a time.",
+      "program": "Lucky Lead",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

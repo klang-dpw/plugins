@@ -23,6 +23,37 @@
     "notes": [
       "It sounds as soon as it loads, and the drone can swell. Turn your speakers down first.",
       "Very low and very high notes may stay silent, and the reverb pulls played notes slightly out of tune."
+    ],
+    "goodFor": [
+      "Slow drones that start on their own",
+      "Beds under film scenes and ambient pieces",
+      "Feeding outside audio into a feedback loop"
+    ],
+    "controls": [
+      {
+        "name": "Frequency",
+        "does": "Raises where the drone's pitch tends to settle."
+      },
+      {
+        "name": "Body",
+        "does": "Lengthens the body, changing where the drone lands."
+      },
+      {
+        "name": "Feedback",
+        "does": "Feeds more sound back, so the drone lives longer and swells."
+      },
+      {
+        "name": "Lowpass",
+        "does": "Lets more high end through."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Puts more reverb inside the loop."
+      },
+      {
+        "name": "Echo Send",
+        "does": "Sends more of the drone into the echo."
+      }
     ]
   },
   "links": {
@@ -34,9 +65,31 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Drosera window: a nearly black panel with a crimson sundew plant in the middle whose tentacles move with the sound, a large dial at each side and a row of small dials below.",
-      "credit": "Klang"
+      "alt": "A nearly black window with a crimson sundew plant in the middle, a large dial on each side and a row of small dials for filter, reverb and echo below.",
+      "credit": "Klang",
+      "caption": "The plant moves with the sound; Frequency and Body sit on either side of it."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Glass wind",
+      "listen": "A drone that changes by itself, without being played.",
+      "program": "Glass Wind",
+      "set": [],
+      "play": {
+        "notes": "drone.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Played strings",
+      "listen": "Held notes bloom and linger into one another.",
+      "program": "Keys (play notes)",
+      "set": [],
+      "play": {
+        "notes": "played-strings.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

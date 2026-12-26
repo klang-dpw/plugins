@@ -18,7 +18,34 @@
       "Synthesizer",
       "Bass"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Deep, solid bass lines",
+      "Adding weight under a kick drum",
+      "Shaping bass tone with one gesture"
+    ],
+    "controls": [
+      {
+        "name": "Width",
+        "does": "Changes how wide each pulse of the wave is."
+      },
+      {
+        "name": "Drive",
+        "does": "Drives the pulse harder, from soft towards buzzy."
+      },
+      {
+        "name": "Octave",
+        "does": "Moves the bass up by octaves."
+      },
+      {
+        "name": "Glide",
+        "does": "Slides longer from one note to the next."
+      },
+      {
+        "name": "Tune",
+        "does": "Raises the pitch in fine steps."
+      }
+    ]
   },
   "links": {
     "website": "https://audiodev.blog/bombaz/",
@@ -29,9 +56,38 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Bombaz window: a grey panel with a large square pad for Drive and Width holding a pink dot, and an octave button with Tuning and Glide knobs on the right.",
-      "credit": "Klang"
+      "alt": "A grey textured window with a large square pad holding a pink dot, its axes marked Drive and Width. An octave button and two white knobs, Tuning and Glide, stand at the right.",
+      "credit": "Klang",
+      "caption": "Drag the pink dot: up and down for Drive, side to side for Width."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Soft floor",
+      "listen": "A soft, low bass that leaves room around it.",
+      "set": [
+        "Octave=0",
+        "Drive=8.00",
+        "Width=50.00"
+      ],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Buzzing slide",
+      "listen": "A harder, buzzier bass that slides between notes.",
+      "set": [
+        "Octave=0",
+        "Drive=85.00",
+        "Width=18.00",
+        "Glide=0.20 s"
+      ],
+      "play": {
+        "notes": "bass-glide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

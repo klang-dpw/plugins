@@ -20,6 +20,45 @@
     ],
     "notes": [
       "The publisher's installer also places a tuning library in the system Library. The plugin runs without them, and the catalog does not install them."
+    ],
+    "goodFor": [
+      "Kicks built like an early drum machine",
+      "Bass lines that follow the keyboard",
+      "Tuning a kick to your song"
+    ],
+    "controls": [
+      {
+        "name": "Frequency",
+        "does": "Raises the pitch at which the drum rings."
+      },
+      {
+        "name": "Q",
+        "does": "Makes the filter ring longer and clearer."
+      },
+      {
+        "name": "Damping",
+        "does": "Damps the ringing of the filter more."
+      },
+      {
+        "name": "Tight",
+        "does": "Tightens the hit."
+      },
+      {
+        "name": "Bounce",
+        "does": "Adds more bounce to the hit."
+      },
+      {
+        "name": "Tone",
+        "does": "Lets more of the upper end through."
+      },
+      {
+        "name": "Pulse Width [ms]",
+        "does": "Makes the pulse that strikes the filter longer."
+      },
+      {
+        "name": "Noise Amount",
+        "does": "Adds more noise to the strike."
+      }
     ]
   },
   "links": {
@@ -31,9 +70,33 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ChowKick window at its default settings",
-      "credit": "Klang"
+      "alt": "A blue-grey window with a pulse display on the left and a filter curve on the right, rows of grey knobs with orange rings, a level slider and a keyboard below.",
+      "credit": "Klang",
+      "caption": "Watch the two displays: the pulse on the left strikes the filter on the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Ringing kick",
+      "listen": "A round, pitched kick on each beat.",
+      "set": [
+        "Frequency=60.00 Hz",
+        "Q=0.70"
+      ],
+      "play": {
+        "notes": "kick.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Bouncing kick",
+      "listen": "The same drum, with a bounce in each hit.",
+      "program": "Bouncy",
+      "set": [],
+      "play": {
+        "notes": "kick.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

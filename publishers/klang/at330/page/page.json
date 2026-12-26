@@ -22,6 +22,41 @@
     ],
     "notes": [
       "The vocoder presets, marked Audio In, are silent until you route a voice into the side input."
+    ],
+    "goodFor": [
+      "Wide string pads with a slow swirl",
+      "Hazy choir voices behind a song",
+      "Making a voice speak through chords"
+    ],
+    "controls": [
+      {
+        "name": "Strings Level",
+        "does": "Brings the strings forward."
+      },
+      {
+        "name": "Choir Level",
+        "does": "Brings the choir voices forward."
+      },
+      {
+        "name": "Strings Attack",
+        "does": "Makes the strings swell in more slowly."
+      },
+      {
+        "name": "Strings Tone",
+        "does": "Makes the strings brighter."
+      },
+      {
+        "name": "Ensemble Depth",
+        "does": "Deepens the slow swirl of the ensemble effect."
+      },
+      {
+        "name": "Release",
+        "does": "Lets notes linger longer after you let go."
+      },
+      {
+        "name": "Space",
+        "does": "Adds more of the plate reverb around the sound."
+      }
     ]
   },
   "links": {
@@ -33,9 +68,31 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The AT330 window: a dark panel in walnut with knobs, coloured tablets for strings, choir and vocoder, a small band display and a long keyboard.",
-      "credit": "Klang"
+      "alt": "A dark keyboard instrument framed in walnut, with sections for pitch shift, vibrato, strings, choir, vocoder and master. Coloured tablets and black knobs sit above a long keyboard.",
+      "credit": "Klang",
+      "caption": "The coloured tablets switch strings, choir and vocoder on; the small display shows the bands."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "String tune",
+      "listen": "The strings swirl gently as the parts move.",
+      "program": "Ensemble Strings",
+      "set": [],
+      "play": {
+        "notes": "strings-section.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Choir haze",
+      "listen": "Voices fill the long chords with a slow shimmer.",
+      "program": "Full Choir",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

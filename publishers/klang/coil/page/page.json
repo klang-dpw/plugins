@@ -22,6 +22,41 @@
     "notes": [
       "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
       "An open window keeps drawing even when nothing plays, and costs some processor."
+    ],
+    "goodFor": [
+      "Plucks that snap into place",
+      "Pads that shimmer as if turning",
+      "Bell tones stretched out of true"
+    ],
+    "controls": [
+      {
+        "name": "Twist",
+        "does": "Pushes the harmonics of a note further against each other."
+      },
+      {
+        "name": "Twist env",
+        "does": "Makes the envelope twist each note further."
+      },
+      {
+        "name": "Twist decay",
+        "does": "Lets the twist take longer to spring back."
+      },
+      {
+        "name": "Spin",
+        "does": "Away from zero, keeps the twist turning faster while a key is held."
+      },
+      {
+        "name": "Bright",
+        "does": "Brings out more of the high harmonics."
+      },
+      {
+        "name": "Stretch",
+        "does": "Spreads the harmonics apart, towards bells."
+      },
+      {
+        "name": "Ripple",
+        "does": "Carves stronger vowel-like peaks across the harmonics."
+      }
     ]
   },
   "links": {
@@ -33,9 +68,54 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The COIL window: sixteen wavy lines across a pale panel, the top one orange, above a long row of small sliders for twist, brightness, timbre and level.",
-      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+      "alt": "A pale window with sixteen wavy lines stacked across it, the top one orange and the rest black. A long row of vertical sliders in groups runs along the bottom.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "Each line is one harmonic; the Twist sliders at the lower left move them."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Snapping plucks",
+      "listen": "Each note springs into place as it starts.",
+      "set": [
+        "Twist env=+160",
+        "Twist decay=0.25 s",
+        "Decay=0.50 s",
+        "Sustain=0 %",
+        "Release=0.50 s"
+      ],
+      "play": {
+        "notes": "pluck.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Turning pad",
+      "listen": "The shimmer keeps turning while each chord is held.",
+      "set": [
+        "Spin=0.40  Hz",
+        "Ripple=60 %",
+        "Attack=800 ms",
+        "Release=2.00 s"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Bent bells",
+      "listen": "Stretched harmonics ring out like small bells.",
+      "set": [
+        "Stretch=+60",
+        "Decay=3.00 s",
+        "Sustain=0 %",
+        "Release=3.00 s"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

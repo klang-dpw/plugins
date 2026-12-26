@@ -25,6 +25,37 @@
       "VST3 only. There is no Audio Unit or CLAP version.",
       "Silent until you load a sample or an instrument. It comes with no sounds of its own.",
       "It can host other VST3 instruments, and starts a small helper of its own to check them."
+    ],
+    "goodFor": [
+      "Seating your own string samples like an orchestra",
+      "Brass and choir parts in one shared hall",
+      "Making layered instruments sound less like one machine"
+    ],
+    "controls": [
+      {
+        "name": "Distance",
+        "does": "Moves the listener further from the players."
+      },
+      {
+        "name": "Reverb",
+        "does": "Adds more of the hall's sound."
+      },
+      {
+        "name": "Reverb Time",
+        "does": "Makes the hall ring longer."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the hall larger."
+      },
+      {
+        "name": "Timing Spread",
+        "does": "Loosens the players' timing against each other."
+      },
+      {
+        "name": "Velocity Spread",
+        "does": "Varies how hard the players strike."
+      }
     ]
   },
   "links": {
@@ -36,8 +67,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The FH Ensemble Player window: an orchestra of small figures on a wooden stage in a concert hall, a list of twelve instruments at the left, knobs for the chosen one below and a keyboard along the bottom.",
-      "credit": "Klang"
+      "alt": "A window with a list of twelve empty instrument slots at the left, a wooden stage in a concert hall with seven hall thumbnails, knobs for humanizing and the hall below, and a keyboard.",
+      "credit": "Klang",
+      "caption": "Pick one of seven halls below the stage, then load instruments into the slots."
     }
   ],
   "sounds": []

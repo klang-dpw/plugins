@@ -21,6 +21,37 @@
     ],
     "notes": [
       "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears."
+    ],
+    "goodFor": [
+      "Metallic plucks that cut through a mix",
+      "Glassy pads that keep slowly shifting",
+      "Basses with a bite filters don't give"
+    ],
+    "controls": [
+      {
+        "name": "Ratio",
+        "does": "Raises the folding rate against the note, moving where the harmonics land."
+      },
+      {
+        "name": "Env amount",
+        "does": "Sets how far, and which way, the envelope moves the rate."
+      },
+      {
+        "name": "Env decay",
+        "does": "Makes the envelope's movement of the rate last longer."
+      },
+      {
+        "name": "LFO depth",
+        "does": "Lets the slow wave move the rate further up and down."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and lets more high harmonics through."
+      },
+      {
+        "name": "Decay",
+        "does": "Makes each held note take longer to fall to its sustain level."
+      }
     ]
   },
   "links": {
@@ -32,9 +63,42 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ALIAS window: a cream panel with red knobs ringed in blue, a strip of red and blue bars showing the harmonics, and sections for rate, tone and playing.",
-      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+      "alt": "A cream window with a wide pink strip of red and blue bars across the top. Below are three panels of red knobs ringed in blue, labelled Rate, Tone and Play.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "The strip of bars shows each harmonic; the Rate panel at the left does the folding."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Metal plucks",
+      "listen": "Each note starts bright and metallic, then dies away.",
+      "set": [
+        "Rate mode=Tracked",
+        "Ratio=7.00×",
+        "Env amount=-2.00 oct",
+        "Env decay=300 ms",
+        "Decay=500 ms",
+        "Sustain=0 %"
+      ],
+      "play": {
+        "notes": "pluck.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Glass pad",
+      "listen": "The harmonics slide slowly while each chord is held.",
+      "set": [
+        "Env amount=0.00 oct",
+        "LFO rate=0.20 Hz",
+        "LFO depth=0.80 oct",
+        "Attack=700 ms",
+        "Release=2.00 s"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

@@ -23,6 +23,37 @@
     "notes": [
       "It adds about 2 ms of latency.",
       "An early version, 0.1.1."
+    ],
+    "goodFor": [
+      "Kicks and snares made from scratch",
+      "Layering synthesis around your own samples",
+      "Drawing exactly how a hit falls in pitch"
+    ],
+    "controls": [
+      {
+        "name": "Tune",
+        "does": "Raises the pitch of the drum's body."
+      },
+      {
+        "name": "Length",
+        "does": "Makes the whole hit last longer."
+      },
+      {
+        "name": "Noise Level",
+        "does": "Brings up the noise layer."
+      },
+      {
+        "name": "Click Level",
+        "does": "Brings up the click at the start."
+      },
+      {
+        "name": "Drive 2",
+        "does": "Pushes the second drive harder."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more of the gated reverb."
+      }
     ]
   },
   "links": {
@@ -34,9 +65,38 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Drum Foundry window: layer knobs across the top, a large waveform with a drawn level curve in the middle, and effects, EQ, spectrum and output panels below.",
-      "credit": "Klang"
+      "alt": "A dark window with layer knobs in blue and pink across the top, a large waveform with a blue pitch line in the middle, and drive, spectrum, output and master panels below.",
+      "credit": "Klang",
+      "caption": "The blue line over the waveform is the drawn pitch; layers sit above it."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Wired snare",
+      "listen": "A snare with its noisy wires, then more room.",
+      "set": [
+        "Key Track=Off",
+        "Reverb Mix=20%"
+      ],
+      "play": {
+        "notes": "wired-snare.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Built kick",
+      "listen": "The same window, now making a low kick.",
+      "set": [
+        "Key Track=Off",
+        "Body Style=Kick",
+        "Tune=52 Hz",
+        "Noise Level=-inf",
+        "Length=500 ms"
+      ],
+      "play": {
+        "notes": "built-kick.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

@@ -22,6 +22,41 @@
       "It plays one note at a time. Use one copy for each melody.",
       "The language you choose in the plugin lasts only while its window is open; otherwise it follows your system.",
       "A few extra presets come only with the maker’s own installer. The 12 sounds are all here."
+    ],
+    "goodFor": [
+      "Melodies for a Chinese bamboo flute",
+      "Ornamented lines with trills and slides",
+      "Playing a flute part from a wind controller"
+    ],
+    "controls": [
+      {
+        "name": "Breath",
+        "does": "Blows harder into the flute."
+      },
+      {
+        "name": "Membrane",
+        "does": "Brings out more of the membrane's buzz."
+      },
+      {
+        "name": "Air noise",
+        "does": "Adds more breath noise."
+      },
+      {
+        "name": "Tongue",
+        "does": "Makes the tonguing at each note stronger."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Deepens the vibrato."
+      },
+      {
+        "name": "Humanize",
+        "does": "Varies each phrase more."
+      },
+      {
+        "name": "Room",
+        "does": "Adds more of the small hall."
+      }
     ]
   },
   "links": {
@@ -33,9 +68,31 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Jade Dizi window: a dark green panel with a drawing of a bamboo flute at the top, fifteen round knobs, two rows of buttons for playing techniques and a piano keyboard.",
-      "credit": "Klang"
+      "alt": "A dark green window with a drawing of a bamboo flute at the top, a row of round knobs, two rows of playing technique buttons and a piano keyboard.",
+      "credit": "Klang",
+      "caption": "The flute drawing shows which holes are closed; the technique buttons sit above the keys."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Breathing tune",
+      "listen": "One line with the membrane's buzz in its tone.",
+      "program": "01  Natural - D Qudi",
+      "set": [],
+      "play": {
+        "notes": "flute.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Quick tongue",
+      "listen": "Fast repeated notes, each tongued twice.",
+      "program": "05  Fast Double Tongue - G Bangdi",
+      "set": [],
+      "play": {
+        "notes": "quick-tongue.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

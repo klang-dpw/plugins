@@ -3,7 +3,7 @@
   "product": {
     "name": "Firefly Synth 2",
     "maker": "Sjoerd van Kreel",
-    "tagline": "A large semi-modular synthesizer with its routing laid out in view.",
+    "tagline": "A deep semi-modular synth with all its routing in view.",
     "summary": "For sound designers who like to go deep: layered oscillators, many envelopes and LFOs, two sizes of matrix and a unison that spreads almost anything. It also comes as an effect for your own audio.",
     "description": "Four oscillators cover classic waves, FM, additive, string and noise, sample playback and outside audio. Effects and echo run both per voice and on the whole sound, with much of the routing ready without touching the matrix.\n\nSeven multi stage envelopes, twelve LFOs and live graphs show what is moving.",
     "features": [
@@ -23,6 +23,33 @@
     "notes": [
       "There is no Audio Unit, only VST3 and CLAP.",
       "Copy the whole folder when you install or update it, not only the plugin file."
+    ],
+    "goodFor": [
+      "Deep sound design with much modulation",
+      "Layering four oscillators of different kinds",
+      "Wide unison sounds that move"
+    ],
+    "controls": [
+      {
+        "name": "Osc 1 Coarse",
+        "does": "Raises the first oscillator's pitch in semitones."
+      },
+      {
+        "name": "Osc 1 Gain",
+        "does": "Makes the first oscillator louder."
+      },
+      {
+        "name": "Unison Voice Fine Spread",
+        "does": "Detunes the unison voices further apart."
+      },
+      {
+        "name": "Unison Osc Pan Spread",
+        "does": "Spreads the unison oscillators wider across left and right."
+      },
+      {
+        "name": "Voice Porta Length Time",
+        "does": "Makes the slide between notes take longer."
+      }
     ]
   },
   "links": {
@@ -34,9 +61,31 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Firefly Synth 2 window: a dense dark panel in blue and orange, with small graphs across the top and many rows of sliders and switches for oscillators, effects, modulators and the matrix.",
-      "credit": "Klang"
+      "alt": "A dense dark window with blue and orange accents: small graphs across the top, tabs for main, matrix and unison, and many rows of sliders and switches.",
+      "credit": "Klang",
+      "caption": "The graphs along the top show what moves; the rows below are oscillators, effects and modulators."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Echo arpeggio",
+      "listen": "Echoes trail between the notes of the moving chords.",
+      "plugin": "Firefly Synth 2",
+      "set": [],
+      "play": {
+        "notes": "arp-slow.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Low line",
+      "listen": "Its opening patch playing a low bass line.",
+      "plugin": "Firefly Synth 2",
+      "set": [],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

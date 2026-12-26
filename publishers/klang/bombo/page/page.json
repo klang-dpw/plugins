@@ -23,6 +23,41 @@
       "It needs macOS 14 or later.",
       "Its labels are small. Drag the corner to make the window larger.",
       "While its window is in front, it can take keys that you meant for your DAW."
+    ],
+    "goodFor": [
+      "Kicks that carry a whole track",
+      "Long, dark rumbles for hard techno",
+      "Layering a sample with a synth kick"
+    ],
+    "controls": [
+      {
+        "name": "Pitch Start",
+        "does": "Starts each hit at a higher pitch."
+      },
+      {
+        "name": "Pitch Decay",
+        "does": "Makes the pitch take longer to fall."
+      },
+      {
+        "name": "Amp Decay",
+        "does": "Makes each kick ring longer."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the kick harder into distortion."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb behind the hit."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Adds more echoes after the hit."
+      },
+      {
+        "name": "Duck Depth",
+        "does": "Pulls the effects down further under each hit."
+      }
     ]
   },
   "links": {
@@ -34,9 +69,39 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Bombo window: a rusty bomb-shaped panel with rows of knobs on coloured stripes and a green scope on top",
-      "credit": "Klang"
+      "alt": "A rusty, bomb-shaped panel with a green scope on top, columns of knobs on coloured stripes in the middle and six larger knobs on the orange nose.",
+      "credit": "Klang",
+      "caption": "Each coloured column is one stage, from the two voices to ducking."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Short thump",
+      "listen": "A tight, dry hit on each beat.",
+      "set": [
+        "Delay Mix=0.00",
+        "Reverb Mix=0.00",
+        "Amp Decay=300 ms"
+      ],
+      "play": {
+        "notes": "kick.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Rolling rumble",
+      "listen": "A dark tail swells back between the kicks.",
+      "set": [
+        "Reverb Mix=0.45",
+        "Reverb Decay=0.75",
+        "Duck Routing=AB",
+        "Duck Depth=0.90",
+        "Duck Rel=180 ms"
+      ],
+      "play": {
+        "notes": "kick.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

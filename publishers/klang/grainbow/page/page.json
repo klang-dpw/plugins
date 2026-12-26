@@ -22,6 +22,29 @@
     "notes": [
       "Silent until you load an audio file or a preset.",
       "Some users report that notes above a certain point, or some samples, do not play."
+    ],
+    "goodFor": [
+      "Turning any recording into a playable texture",
+      "Playing grains from a clip in tune",
+      "Pads grown from your own recordings"
+    ],
+    "controls": [
+      {
+        "name": "Master Grain Rate",
+        "does": "Changes how fast the grains are fired."
+      },
+      {
+        "name": "Master Grain Tilt",
+        "does": "Tilts the shape of each grain towards its end."
+      },
+      {
+        "name": "Amp Env Decay",
+        "does": "Makes notes take longer to fall to their sustain."
+      },
+      {
+        "name": "Amp Env Sustain",
+        "does": "Keeps held notes louder."
+      }
     ]
   },
   "links": {
@@ -33,9 +56,31 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The gRainbow window: a rainbow between two smiling clouds above a waveform and keyboard, grain and envelope controls on the left, macros and LFOs on the right.",
-      "credit": "Klang"
+      "alt": "A grey window with a rainbow between two sleeping clouds, a waveform and keyboard under it, grain and envelope graphs at the left, and macros and an LFO at the right.",
+      "credit": "Klang",
+      "caption": "The rainbow shows grains playing; grain shape and envelopes are at the left."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Grain chords",
+      "listen": "Long chords made from grains of one recording.",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Slow grains",
+      "listen": "With fewer grains a second, the texture starts to pulse.",
+      "set": [
+        "Master Grain Rate=3.0000000"
+      ],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }
