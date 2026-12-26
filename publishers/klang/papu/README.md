@@ -10,7 +10,7 @@ For chiptune leads, basses and noisy drums. It recreates the sound chip of a cla
 
 Two pulse channels, a wave channel and a noise channel can each go left, right or both. Sweep and vibrato give the familiar swoops and wobbles.
 
-Start from one of the presets for bass, pad, pluck or noise hat, then change the wave shape, envelopes and tone controls to taste.
+Pick the wave shape first, then shape the sound with the envelopes and tone controls.
 
 ## What it offers
 
@@ -19,7 +19,6 @@ Start from one of the presets for bass, pad, pluck or noise hat, then change the
 - Bass and treble controls
 - One to eight voices
 - MIDI learn
-- Presets for leads, basses, pads and noise
 
 ## Facts
 
@@ -43,6 +42,7 @@ Start from one of the presets for bass, pad, pluck or noise hat, then change the
 
 ## Good to know
 
+- The maker’s presets come only with the maker’s own installer, so they aren’t here: you start from one plain sound.
 - When you open it, it asks socalabs.com for updates and news, at most once a day, and sends the plugin’s name and version, your system and your music program’s name. We found no switch to turn this off.
 - If the maker’s crash reporter app is installed, the plugin starts it, and it uploads crash reports.
 
