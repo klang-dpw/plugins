@@ -1,0 +1,173 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-expander",
+  "revision": 1,
+  "product": {
+    "name": "JCBExpander",
+    "maker": "Coeval",
+    "tagline": "An expander for pulling down bleed and noise between the notes.",
+    "summary": "For cleaning up drum microphones, vocals or anything with spill, more gently than a gate. You set how far the quiet parts drop, how soft the knee is and how quickly it moves.",
+    "description": "The detector can listen through high and low pass filters or to an external sidechain. Up to 10 ms of lookahead keeps transients whole.\n\nDelta lets you hear only what is being removed, and a soft clipper sits on the output. Two settings can be compared with A/B.",
+    "features": [
+      "Threshold, ratio, range and soft knee",
+      "Attack, hold and release",
+      "Filtered or external sidechain",
+      "Lookahead up to 10 ms",
+      "Delta listening",
+      "Output soft clipper"
+    ],
+    "categories": [
+      "Dynamics",
+      "Effects"
+    ],
+    "notes": [
+      "The greyed buttons for oversampling, dual mono, mid/side and MIDI are not built yet.",
+      "Needs macOS 12 or later.",
+      "Its tooltips are in Spanish or English; a button switches between them."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBExpander"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBExpander/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "359fee2661abb458a3e55fea11dc2132f38bb386ffadcae05faeaec121346365",
+      "bytes": 37800,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 360,
+      "alt": "The JCBExpander window: a wide purple and teal strip with dynamics knobs on the left, a transfer curve and level display in the middle and timing knobs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2025-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBExpander",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBExpander.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 22518549,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f4532:436f6556",
+            "name": "JCBExpander",
+            "plugin": "JCBExpander"
+          }
+        ]
+      },
+      {
+        "name": "JCBExpander.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 23146822,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4532",
+            "name": "JCBExpander",
+            "plugin": "JCBExpander"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 32628014,
+          "sha256": "4de58d154d68ffa150251f8739fcbfbbeb77fffa967693ab28f2a91f10c936e3",
+          "url": "https://github.com/cjitter/JCBExpander/releases/download/v1.0.1/JCBExpander-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBExpander.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBExpander.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBExpander",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBExpander"
+      }
+    ]
+  }
+}
