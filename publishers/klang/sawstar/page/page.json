@@ -85,7 +85,7 @@
         "Cutoff=900.00 Hz",
         "Env Amount=36.000 st",
         "F Decay=180.00 ms",
-        "Decay=220.00 ms",
+        "#2=220.00 ms",
         "Sustain=0.100 ratio",
         "Mix=60.000 %",
         "Delay=On"
