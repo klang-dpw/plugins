@@ -1,0 +1,184 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/open-loudness-meter",
+  "revision": 1,
+  "product": {
+    "name": "Open Loudness Meter",
+    "maker": "Hamelatoire",
+    "tagline": "A loudness meter that shows where your mix sits against a target.",
+    "summary": "For getting a mix or a podcast to the right level before you send it out. It reads momentary, short term and whole programme loudness, the loudness range and the true peak.",
+    "description": "Pick a target for streaming or broadcast, and the readings and history graph are drawn against it.\n\nIt can also set an output gain so the programme lands on the target. The sound passes through with no added delay. It keeps measuring while its window is closed, so long programmes are counted whole.",
+    "features": [
+      "Momentary, short term and integrated loudness",
+      "Loudness range and true peak",
+      "History graph up to 5 minutes",
+      "Targets for streaming and broadcast",
+      "Gain to target"
+    ],
+    "categories": [
+      "Metering",
+      "Mastering",
+      "Utility"
+    ],
+    "notes": [
+      "It changes the level of the sound when Output or Auto-gain is used. Set Output back to 0 dB before printing if you only wanted to measure."
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-loudness-meter/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-loudness-meter"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hamelatoire-plugins/open-loudness-meter/blob/v0.4.0/COPYING"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "abbd2ea3c9d95db9b85ff349430928cb6b16e010c3dc23cc92f68d3d86181b87",
+      "bytes": 37906,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 985,
+      "height": 599,
+      "alt": "The Open Loudness Meter window: a dark panel with horizontal peak and loudness bars on the left and a history graph on the right.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.4.0",
+    "tag": "v0.4.0",
+    "publishedAt": "2026-12-06",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Open Loudness Meter",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Open Loudness Meter.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 13187467,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.hamelatoire.loudness",
+            "name": "Open Loudness Meter",
+            "plugin": "Open Loudness Meter"
+          }
+        ]
+      },
+      {
+        "name": "Open Loudness Meter.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14127674,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "61756678:4c646e73:486d6c74",
+            "name": "Open Loudness Meter",
+            "plugin": "Open Loudness Meter"
+          }
+        ]
+      },
+      {
+        "name": "Open Loudness Meter.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 13187467,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "48616d656c61746f6972654c6f75646e",
+            "name": "Open Loudness Meter",
+            "plugin": "Open Loudness Meter"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 18372652,
+          "sha256": "d5c216a2f2ed05860bac49e772d47396580bc04474d417def193d5133c095d45",
+          "url": "https://github.com/hamelatoire-plugins/open-loudness-meter/releases/download/v0.4.0/open-loudness-meter-plugins-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Open Loudness Meter.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Open Loudness Meter.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Open Loudness Meter.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hamelatoire-plugins/open-loudness-meter",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hamelatoire-plugins/open-loudness-meter"
+      }
+    ]
+  }
+}
