@@ -20,6 +20,46 @@
     ],
     "notes": [
       "Its maker calls it still in development and open to feedback."
+    ],
+    "goodFor": [
+      "Space around a dry voice",
+      "Long washes behind guitars and synths",
+      "Shimmering tails above held notes",
+      "Freezing a tail into a pad"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Chooses the kind of space, from room to shimmer."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more reverb against the dry sound."
+      },
+      {
+        "name": "Decay",
+        "does": "Makes the tail last longer."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the space larger."
+      },
+      {
+        "name": "Pre-delay",
+        "does": "Leaves a longer gap before the reverb begins."
+      },
+      {
+        "name": "Damping",
+        "does": "Makes the high end die away faster."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Adds more of the pitched shimmer in the top mode."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the current tail so it sounds on."
+      }
     ]
   },
   "links": {
@@ -31,9 +71,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Stairwell to Heaven window: graphs of early reflections and decay, a floor selector with a freeze button, rows of knobs for space, tone and motion, and faders with meters.",
-      "credit": "Klang"
+      "alt": "A dark window with a dot plot of early reflections and a bar graph of decay on top, a numbered mode selector at the left, rows of orange-ringed knobs and faders with meters at the right.",
+      "credit": "Klang",
+      "caption": "Pick one of five spaces at the left; the top graphs show reflections and decay."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Voice on plate",
+      "listen": "A tail follows each sung phrase.",
+      "set": [
+        "Mode=Plate",
+        "Mix=40.0",
+        "Decay=2.20"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Heavenly guitar",
+      "listen": "A higher shimmer rises out of the long tail.",
+      "set": [
+        "Mode=Heaven",
+        "Mix=45.0",
+        "Decay=6.00",
+        "Shimmer=75.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

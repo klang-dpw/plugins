@@ -23,6 +23,38 @@
       "The greyed buttons for oversampling, dual mono, mid/side and MIDI are not built yet.",
       "Needs macOS 12 or later.",
       "Its tooltips are in Spanish or English; a button switches between them."
+    ],
+    "goodFor": [
+      "Narrowing the low end of a mix",
+      "Opening up the top of a bus",
+      "Checking which band sounds too wide",
+      "Converting between XY and mid/side signals"
+    ],
+    "controls": [
+      {
+        "name": "Low Width",
+        "does": "Spreads the low band wider."
+      },
+      {
+        "name": "Mid Width",
+        "does": "Spreads the middle band wider."
+      },
+      {
+        "name": "High Width",
+        "does": "Spreads the top band wider."
+      },
+      {
+        "name": "Freq 1",
+        "does": "Moves the split between low and middle bands higher."
+      },
+      {
+        "name": "Freq 2",
+        "does": "Moves the split between middle and top bands higher."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more of the processed sound over the original."
+      }
     ]
   },
   "links": {
@@ -34,9 +66,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The JCBImager window: a wide purple and teal strip with a spectrum on the left, large LOW, MID and HIGH knobs in the middle and a goniometer on the right.",
-      "credit": "Klang"
+      "alt": "A wide purple and teal window with a spectrum at the left, three large knobs marked LOW, MID and HIGH with position sliders in the middle, a goniometer at the right and level faders at both edges.",
+      "credit": "Klang",
+      "caption": "LOW, MID and HIGH set each band's width; the goniometer at the right shows the result."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Club mix",
+      "listen": "The low end draws to the middle while the top spreads.",
+      "set": [
+        "Low Width=0.00",
+        "Mid Width=1.30",
+        "High Width=2.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Hall orchestra",
+      "listen": "The orchestra spreads further to the sides.",
+      "set": [
+        "Mid Width=1.80",
+        "High Width=2.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/6712f3288b4f3dda2960b3c71a5a16fbbbb6d89f6816fb5f0cd961fe09f11f4f.flac",
+          "sha256": "6712f3288b4f3dda2960b3c71a5a16fbbbb6d89f6816fb5f0cd961fe09f11f4f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Musopen (public domain)"
+      }
+    }
+  ]
 }

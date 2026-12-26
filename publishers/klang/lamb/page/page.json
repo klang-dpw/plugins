@@ -24,6 +24,46 @@
       "It is heavy on the processor.",
       "In fixed latency mode it delays by 100 ms, so use the minimum mode for playing live.",
       "It does not limit peaks between samples."
+    ],
+    "goodFor": [
+      "Holding peaks down on a mix",
+      "Levelling an uneven bass or vocal track",
+      "Clean loudness with adjustable release",
+      "Dirty clipping on purpose"
+    ],
+    "controls": [
+      {
+        "name": "input_gain",
+        "does": "Drives the sound harder into the limiter."
+      },
+      {
+        "name": "thresh",
+        "does": "Raises the level where gain reduction begins."
+      },
+      {
+        "name": "ratio",
+        "does": "Holds down what passes the threshold more firmly."
+      },
+      {
+        "name": "release",
+        "does": "Lets the gain come back more slowly."
+      },
+      {
+        "name": "knee",
+        "does": "Makes the change around the threshold more gradual."
+      },
+      {
+        "name": "adaptive_release",
+        "does": "Lets the release adjust more to the material."
+      },
+      {
+        "name": "link",
+        "does": "Ties the left and right gain reduction more closely together."
+      },
+      {
+        "name": "output_gain",
+        "does": "Makes the result louder."
+      }
     ]
   },
   "links": {
@@ -35,9 +75,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The lamb window: a light panel with a large gain reduction graph and level meters on top, and horizontal sliders for gain, attack, release and latency below, beside a curve view.",
-      "credit": "magnetophon (AGPL-3.0)"
+      "alt": "A light window with a wide gain reduction graph on top, level meters at its right, rows of horizontal sliders below and a curve view at the lower right.",
+      "credit": "magnetophon (AGPL-3.0)",
+      "caption": "The red and blue lines on the top graph show how far the gain is pulled down."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The loudest hits are held down and the quieter detail rises.",
+      "set": [
+        "input_gain=12.0  dB",
+        "thresh=-6.0  dB",
+        "release=80.00  ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Bass line",
+      "listen": "The notes come out more even in level.",
+      "set": [
+        "ratio=4.00:1",
+        "thresh=-24.0  dB",
+        "release=200.00  ms",
+        "knee=6.0  dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

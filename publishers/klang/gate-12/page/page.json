@@ -18,7 +18,47 @@
       "Gate",
       "Modulation"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Side-chain style pumping without a side-chain",
+      "Cutting held chords into a rhythm",
+      "Drawing your own tremolo shape",
+      "Changing the pattern for a new section"
+    ],
+    "controls": [
+      {
+        "name": "Sync",
+        "does": "Chooses how long one pass of the drawn shape lasts."
+      },
+      {
+        "name": "Trigger",
+        "does": "Chooses what starts the shape: tempo, MIDI, audio or free running."
+      },
+      {
+        "name": "Pattern",
+        "does": "Switches between the twelve drawn shapes."
+      },
+      {
+        "name": "Min",
+        "does": "Raises the quietest level the shape can reach."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the volume rise more gently."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the volume fall more gently."
+      },
+      {
+        "name": "Smooth",
+        "does": "Rounds off the sharp corners of the volume changes."
+      },
+      {
+        "name": "Mix",
+        "does": "Applies the shape more strongly over the original."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/tiagolr/gate12",
@@ -29,9 +69,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The GATE-12 window at its default settings",
-      "credit": "Klang"
+      "alt": "A black window with orange buttons, a row of numbered patterns and seven round knobs. The lower half is a large grid with a white triangular volume shape drawn on it.",
+      "credit": "Klang",
+      "caption": "The line on the grid is the volume over time; drag its points to reshape it."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Held strings",
+      "listen": "The held orchestra is cut into an even pulse.",
+      "set": [
+        "Trigger=Free",
+        "Sync=Rate Hz",
+        "Rate Hz=2.00000"
+      ],
+      "asItIs": true,
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7.flac",
+          "sha256": "4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Czech National Symphony Orchestra / Musopen; composer Edvard Grieg (public domain)"
+      }
+    },
+    {
+      "title": "Guitar tremolo",
+      "listen": "The volume flutters quickly under the playing.",
+      "set": [
+        "Trigger=Free",
+        "Sync=Rate Hz",
+        "Rate Hz=6.00000",
+        "Min=0.15"
+      ],
+      "asItIs": true,
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

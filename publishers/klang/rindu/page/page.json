@@ -20,7 +20,47 @@
       "Guitar",
       "Ambient"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Clean chiming guitar parts",
+      "Layered chords that hang in the air",
+      "Light crunch without changing amps",
+      "Swelling notes under a shimmer"
+    ],
+    "controls": [
+      {
+        "name": "Volume",
+        "does": "Drives the amp harder, towards crunch."
+      },
+      {
+        "name": "Chorus",
+        "does": "Adds more chorus to the sound."
+      },
+      {
+        "name": "Echo",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Repeats",
+        "does": "Gives more echoes after each note."
+      },
+      {
+        "name": "Reverb",
+        "does": "Puts more of the long reverb behind the playing."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Adds more of an octave above into the reverb."
+      },
+      {
+        "name": "Swell",
+        "does": "Fades each note in more."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more overdrive from the pedal."
+      }
+    ]
   },
   "links": {
     "website": "https://clayshentrup.github.io/rindu/",
@@ -31,9 +71,66 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Rindu window: a midnight blue panel crossed by fine golden cracks, with golden rings around rows of knobs for the pedal, the amp, and the chorus, echo and reverb.",
-      "credit": "Klang"
+      "alt": "A midnight blue window crossed by thin golden cracks, with gold-ringed blue knobs in three rows under the headings The Pedal, The Amp and The Air.",
+      "credit": "Klang",
+      "caption": "The pedal sits at the top, the amp in the middle and chorus, echo and reverb below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Chiming chords",
+      "listen": "Echoes and a long hall trail behind the clean guitar.",
+      "set": [
+        "Echo=5.0",
+        "Reverb=5.5",
+        "Chorus=4.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Swelling guitar",
+      "listen": "Notes fade in and an octave glows in the reverb.",
+      "set": [
+        "Swell=5.0",
+        "Shimmer=7.0",
+        "Reverb=7.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Edge of crunch",
+      "listen": "The same amp breaks up a little.",
+      "set": [
+        "Volume=7.5",
+        "Drive=3.0",
+        "Echo=1.5",
+        "Reverb=2.5"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

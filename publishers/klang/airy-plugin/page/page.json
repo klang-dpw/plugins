@@ -22,6 +22,42 @@
     ],
     "notes": [
       "On a mono vocal the width needs a stereo track or bus to be heard."
+    ],
+    "goodFor": [
+      "Vocals that sound dull",
+      "A voice that sits too far back",
+      "Bright top end without harsh consonants",
+      "Widening only the highs of a voice"
+    ],
+    "controls": [
+      {
+        "name": "Air",
+        "does": "Lifts the very top of the sound further."
+      },
+      {
+        "name": "Sparkle",
+        "does": "Adds more new overtones for extra brightness."
+      },
+      {
+        "name": "Focus",
+        "does": "Moves the start of the new overtones higher up."
+      },
+      {
+        "name": "De-ess",
+        "does": "Holds sharp consonants back more."
+      },
+      {
+        "name": "Width",
+        "does": "Spreads the highs further out to the sides."
+      },
+      {
+        "name": "Saturation",
+        "does": "Chooses a tube or a tape manner for the new overtones."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the processed sound over the original."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Airy window: three dark displays at the top showing a curve, orange bars and a green stereo trace, with white panels of silver knobs for air, sparkle and space below them.",
-      "credit": "Klang"
+      "alt": "A window with three dark displays on top: a blue curve, orange bars and a green dotted stereo trace. Below, white panels hold silver knobs with blue, orange and green rings, and a bottom strip has three more knobs.",
+      "credit": "Klang",
+      "caption": "Each column pairs a display with its knobs: Air, Sparkle and Space, with De-ess below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Solo voice",
+      "listen": "The voice comes forward with a brighter top, the esses held.",
+      "set": [
+        "Air=+9.0 dB",
+        "Sparkle=60%",
+        "De-ess=55%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Clean guitar",
+      "listen": "Tape-style overtones add brightness to the strings.",
+      "set": [
+        "Saturation=Tape",
+        "Sparkle=75%",
+        "Drive=50%",
+        "Focus=3.0 kHz",
+        "Air=+7.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

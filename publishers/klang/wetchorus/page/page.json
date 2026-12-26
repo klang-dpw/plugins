@@ -19,6 +19,26 @@
     ],
     "notes": [
       "Its depth switch has two positions and nothing between."
+    ],
+    "goodFor": [
+      "Wide, watery clean guitar",
+      "Wavering electric piano chords",
+      "A gentle detune at slow speeds",
+      "A proper vibrato wobble"
+    ],
+    "controls": [
+      {
+        "name": "Speed",
+        "does": "Makes the wavering faster."
+      },
+      {
+        "name": "Mode",
+        "does": "Moves from vibrato towards chorus."
+      },
+      {
+        "name": "Depth",
+        "does": "Switches between a subtle and a full waver."
+      }
     ]
   },
   "links": {
@@ -30,9 +50,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WetChorus window: two knobs, a switch and three level meters",
-      "credit": "Klang"
+      "alt": "A black box-like window with an olive panel holding two silver knobs and a switch with a red light, and a black panel with the name and three level meters.",
+      "credit": "Klang",
+      "caption": "Speed, Depth and Mode are on the left; meters for input and output on the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Watery guitar",
+      "listen": "The chords widen and sway.",
+      "set": [
+        "Depth=DEEP",
+        "Speed=4.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Wobbling piano",
+      "listen": "The pitch of the piano wobbles.",
+      "set": [
+        "Mode=VIB",
+        "Depth=DEEP",
+        "Speed=7.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/c520690ae1a1611216996c91a0d1caecb7c7e7a12453935260f301378983c4df.flac",
+          "sha256": "c520690ae1a1611216996c91a0d1caecb7c7e7a12453935260f301378983c4df"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Kimiko Ishizaka (CC0)"
+      }
+    }
+  ]
 }

@@ -18,7 +18,39 @@
       "EQ",
       "Dynamic EQ"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Clearing mud from a crowded track",
+      "Adding sparkle to a dull recording",
+      "Shaping mid and side separately",
+      "Taming a band only when it jumps out"
+    ],
+    "controls": [
+      {
+        "name": "Band 2 Gain",
+        "does": "Boosts the low end."
+      },
+      {
+        "name": "Band 3 Gain",
+        "does": "Boosts the area around this band's frequency."
+      },
+      {
+        "name": "Band 3 Frequency",
+        "does": "Moves the band's point of action higher."
+      },
+      {
+        "name": "Band 3 Q",
+        "does": "Narrows the range the band works on."
+      },
+      {
+        "name": "Band 6 Gain",
+        "does": "Boosts the upper range around this band's frequency."
+      },
+      {
+        "name": "Band 3 Saturation",
+        "does": "Chooses the kind of harmonic colour added by the band."
+      }
+    ]
   },
   "links": {
     "website": "https://duskaudio.com/plugins/multi-q/",
@@ -29,9 +61,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Multi-Q window with a few bands set",
-      "credit": "Klang"
+      "alt": "A black window with a large graph of coloured curves and numbered band points under a white sum curve, level meters at both sides, a row of band frequencies and a strip of knobs at the bottom.",
+      "credit": "Klang",
+      "caption": "Drag the numbered points; the white line shows what all the bands do together."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Clean guitar",
+      "listen": "Less mud low down and more sparkle on top.",
+      "set": [
+        "Band 3 Gain=-8.0",
+        "Band 3 Frequency=300.0000000",
+        "Band 6 Gain=8.0",
+        "Band 6 Frequency=5000.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Studio drums",
+      "listen": "The low end gets bigger and the boxy middle drops back.",
+      "set": [
+        "Band 2 Gain=6.0",
+        "Band 4 Gain=-7.0",
+        "Band 6 Gain=5.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
 }

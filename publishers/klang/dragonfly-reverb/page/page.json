@@ -18,6 +18,42 @@
     ],
     "notes": [
       "No Audio Unit is published, so Logic Pro cannot use it."
+    ],
+    "goodFor": [
+      "Putting a voice in a wide hall",
+      "Giving dry drums a believable room",
+      "Bright, dense plate space around a sound",
+      "Placing a source without adding a tail"
+    ],
+    "controls": [
+      {
+        "name": "Late Level",
+        "does": "Makes the reverb tail louder."
+      },
+      {
+        "name": "Decay",
+        "does": "Makes the reverb ring longer."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the space larger."
+      },
+      {
+        "name": "Predelay",
+        "does": "Leaves a longer gap before the reverb begins."
+      },
+      {
+        "name": "Early Level",
+        "does": "Makes the first reflections louder."
+      },
+      {
+        "name": "High Cut",
+        "does": "Lets more of the high end into the reverb."
+      },
+      {
+        "name": "Dry Level",
+        "does": "Makes the untreated sound louder."
+      }
     ]
   },
   "links": {
@@ -29,27 +65,72 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Dragonfly Hall Reverb window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark grey window titled Dragonfly Hall with a green dragonfly, green knobs, four level faders at the left, a preset list at the top and a decay display in the middle.",
+      "credit": "Klang",
+      "caption": "The middle display shows how long each frequency rings in the hall."
     },
     {
       "file": "window-2.webp",
       "role": "interface",
-      "alt": "The Dragonfly Room Reverb window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark grey window titled Dragonfly Room with a blue dragonfly, blue knobs, four level faders, a preset list and a decay display.",
+      "credit": "Klang",
+      "caption": "Pick a room from the list at the top, then adjust size and decay at the left."
     },
     {
       "file": "window-3.webp",
       "role": "interface",
-      "alt": "The Dragonfly Plate Reverb window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark grey window titled Dragonfly Plate with a yellow dragonfly, dry and wet faders, a decay display, preset and reverb type lists and yellow knobs.",
+      "credit": "Klang",
+      "caption": "The plate has its presets and three reverb types along the top."
     },
     {
       "file": "window-4.webp",
       "role": "interface",
-      "alt": "The Dragonfly Early Reflections window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark grey window titled Dragonfly Early Reflections with an orange dragonfly, dry and wet faders, a list of reflection types and four orange knobs.",
+      "credit": "Klang",
+      "caption": "Choose a reflection type in the middle; size, width and the cuts sit at the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Voice in a hall",
+      "listen": "The voice sits in a hall that rings after each phrase.",
+      "plugin": "Dragonfly Hall Reverb",
+      "set": [
+        "Late Level=40.000000 %",
+        "Decay=2.800000 s",
+        "Size=36.000000 m",
+        "Predelay=25.000000 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Dry kit",
+      "listen": "A room appears around the close drums.",
+      "plugin": "Dragonfly Room Reverb",
+      "set": [
+        "Early Level=35.000000 %",
+        "Late Level=40.000000 %",
+        "Decay=0.900000 s"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

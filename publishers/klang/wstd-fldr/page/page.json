@@ -19,6 +19,26 @@
     ],
     "notes": [
       "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ],
+    "goodFor": [
+      "Giving a sine bass new overtones",
+      "Making a soft lead buzz",
+      "Wrecking a loop on purpose",
+      "Blending fold grit under the original"
+    ],
+    "controls": [
+      {
+        "name": "Fldr",
+        "does": "Folds the peaks harder, making the sound busier and brighter."
+      },
+      {
+        "name": "Lmtr",
+        "does": "Switches on a limiter that holds the level near the input's."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the folded sound over the original."
+      }
     ]
   },
   "links": {
@@ -30,9 +50,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WSTD FLDR window: a dark panel with a plum title bar, a red fold knob, a limiter switch and a green mix knob.",
-      "credit": "Wasted Audio (GPL-3.0)"
+      "alt": "A small dark window with a plum title bar, a large red knob marked Fldr, a green on-off switch marked Lmtr and a large green knob marked Mix.",
+      "credit": "Wasted Audio (GPL-3.0)",
+      "caption": "One red knob folds, the switch holds the level and the green knob mixes."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Simple bass",
+      "listen": "The bass grows new buzzing overtones.",
+      "set": [
+        "Fldr=5.000000",
+        "Mix=70.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Synth line",
+      "listen": "The line turns bright and busy.",
+      "set": [
+        "Fldr=7.000000",
+        "Mix=60.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

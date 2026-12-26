@@ -21,6 +21,34 @@
     ],
     "notes": [
       "Adds a delay of 2048 samples, so it is better for mixing than for playing through live."
+    ],
+    "goodFor": [
+      "Distortion that keeps a sound's outline",
+      "Gentle roundness on a synth line",
+      "Turning fine detail into texture",
+      "Ruining a loop by hand-drawn curve"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Bends the wave between its peaks more strongly."
+      },
+      {
+        "name": "Threshold",
+        "does": "Keeps only larger peaks fixed, so less detail is preserved."
+      },
+      {
+        "name": "Smooth Mix",
+        "does": "Calms the parts between the peaks more before bending."
+      },
+      {
+        "name": "Smooth Mode",
+        "does": "Chooses between the two kinds of smoothing."
+      },
+      {
+        "name": "Oversampling",
+        "does": "Raises the oversampling rate, up to 8 times."
+      }
     ]
   },
   "links": {
@@ -32,9 +60,45 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Toposhaper window: a drawn laboratory with a sleeping cat on a shelf, a green blackboard holding the curve, three coloured flasks as controls and an oscilloscope showing the wave.",
-      "credit": "Klang"
+      "alt": "A cartoon laboratory with a sleeping cat on a shelf, a green blackboard with a rising curve, three flasks marked Drive, Thresh and Smooth, and an oscilloscope showing a blue wave with dots.",
+      "credit": "Klang",
+      "caption": "Draw the bend on the blackboard; dots on the oscilloscope mark the peaks that stay put."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Analogue line",
+      "listen": "The tone changes while the line keeps its outline.",
+      "set": [
+        "Threshold=0.30"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Dry bass",
+      "listen": "New edge grows on the bass notes.",
+      "set": [
+        "Threshold=0.05"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

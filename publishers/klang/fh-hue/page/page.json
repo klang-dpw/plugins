@@ -25,6 +25,46 @@
       "VST3 only. There is no Audio Unit or CLAP version.",
       "The two better quality settings add 43 or 85 ms of delay, too much for playing live.",
       "Following the key of the song needs the maker’s separate FH Key Finder plugin."
+    ],
+    "goodFor": [
+      "A sample that clashes with your key",
+      "Turning major chords into minor ones",
+      "Fitting a finished loop to a song",
+      "Letting the key ring on like strings"
+    ],
+    "controls": [
+      {
+        "name": "Key",
+        "does": "Chooses the root note of the key to move into."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses which scale or chord the notes are moved into."
+      },
+      {
+        "name": "Direction",
+        "does": "Sets whether stray notes move up, down or to the nearest."
+      },
+      {
+        "name": "In Key",
+        "does": "Moves more of the stray notes into the key."
+      },
+      {
+        "name": "Snap",
+        "does": "Pulls each note more exactly onto pitch."
+      },
+      {
+        "name": "Punch",
+        "does": "Keeps the attacks crisper."
+      },
+      {
+        "name": "Color",
+        "does": "Lets the notes of the key ring along more."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the shifted sound over the original."
+      }
     ]
   },
   "links": {
@@ -36,9 +76,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The FH Hue window: a large colour wheel of the twelve notes with the key C minor in the middle, two big rings for In Key and Color at the right and small round knobs below them.",
-      "credit": "Klang"
+      "alt": "A light window with a large colour wheel of the twelve notes at the left, the key in its centre. At the right are two big rings, In Key and Color, small round knobs, a rainbow range bar and two level knobs.",
+      "credit": "Klang",
+      "caption": "Coloured notes on the wheel belong to the key; click them to build your own scale."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Piano aria",
+      "listen": "The major-key piece is moved towards minor.",
+      "set": [
+        "Key=G",
+        "Scale=Minor",
+        "Snap=50 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
+          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Kimiko Ishizaka (CC0)"
+      }
+    },
+    {
+      "title": "Ringing guitar",
+      "listen": "Notes of the key ring on behind the playing.",
+      "set": [
+        "Color=65 %",
+        "Decay=2.50 s"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

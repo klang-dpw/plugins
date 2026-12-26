@@ -21,6 +21,46 @@
     ],
     "notes": [
       "The limiter adds 5 ms of delay, which is reported to your music program."
+    ],
+    "goodFor": [
+      "Drums that need to hit harder",
+      "Softening sharp hits on percussion",
+      "Bringing out the tail of a kit",
+      "Shaping lows without touching the highs"
+    ],
+    "controls": [
+      {
+        "name": "Transient SB",
+        "does": "Makes each hit's attack stronger."
+      },
+      {
+        "name": "Tail SB",
+        "does": "Makes each hit ring longer."
+      },
+      {
+        "name": "Threshold",
+        "does": "Raises the level that decides what gets shaped."
+      },
+      {
+        "name": "Single/Multi",
+        "does": "Chooses between shaping the whole sound or three bands."
+      },
+      {
+        "name": "NYC",
+        "does": "Blends in more parallel processing."
+      },
+      {
+        "name": "Presence",
+        "does": "Adds more presence to help drums sit forward."
+      },
+      {
+        "name": "Air",
+        "does": "Adds more air at the top."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the shaped sound over the original."
+      }
     ]
   },
   "links": {
@@ -32,9 +72,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Pakku window: a dark panel with a waveform and threshold line in the middle, input and output meters beside Transients and Length faders, and switches and knobs below.",
-      "credit": "Klang"
+      "alt": "A dark window with a white waveform and a dashed threshold line in the middle, meters and tall faders on both sides, and blue-ringed knobs and two switches along the bottom.",
+      "credit": "Klang",
+      "caption": "The Transients and Length faders flank the waveform; the dashed line is the threshold."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Dry groove",
+      "listen": "Each hit strikes harder and stops sooner.",
+      "set": [
+        "Threshold=-30.00 dB",
+        "Transient SB=0.75",
+        "Tail SB=-0.60"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Tabla loop",
+      "listen": "The strikes soften and their ring comes forward.",
+      "set": [
+        "Threshold=-30.00 dB",
+        "Transient SB=-0.65",
+        "Tail SB=0.75"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6.flac",
+          "sha256": "91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "lezaarth (CC0)"
+      }
+    }
+  ]
 }

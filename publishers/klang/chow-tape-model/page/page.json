@@ -18,7 +18,43 @@
       "Saturation",
       "Tape"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Drums that need rounder, softer hits",
+      "Giving a clean track faint tape colour",
+      "Wobbly pitch for an old recording feel",
+      "The sound of a damaged, chewed reel"
+    ],
+    "controls": [
+      {
+        "name": "Tape Drive",
+        "does": "Pushes the tape harder, so it colours the sound more."
+      },
+      {
+        "name": "Tape Saturation",
+        "does": "Makes the tape saturate more."
+      },
+      {
+        "name": "Tape Speed",
+        "does": "Runs the tape faster, which changes what playback loses."
+      },
+      {
+        "name": "Wow Depth",
+        "does": "Makes the slow drifting of pitch wider."
+      },
+      {
+        "name": "Flutter Depth",
+        "does": "Makes the fast wavering of pitch stronger."
+      },
+      {
+        "name": "Chew Depth",
+        "does": "Makes the damaged, chewed reel effect stronger."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more of the tape sound over the original."
+      }
+    ]
   },
   "links": {
     "website": "https://chowdsp.com/products.html",
@@ -29,9 +65,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The CHOW Tape Model window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark red window with four grey panels side by side: gain knobs, tape knobs, loss sliders and flutter knobs. A bar along the bottom holds oversampling, mode, mix group and preset choices.",
+      "credit": "Klang",
+      "caption": "Four panels run from gain through tape and playback losses to flutter, each with tabs above."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The hits turn rounder and the kit darker.",
+      "set": [
+        "Tape Drive=0.90",
+        "Tape Saturation=0.85",
+        "Input Gain=6.00 dB",
+        "Tape Speed=7.50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Worn piano",
+      "listen": "The pitch of the notes drifts and wavers.",
+      "set": [
+        "Wow Depth=0.45",
+        "Flutter Depth=0.25",
+        "Tape Speed=7.50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    }
+  ]
 }
