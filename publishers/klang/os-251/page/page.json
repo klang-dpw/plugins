@@ -92,8 +92,8 @@
       }
     },
     {
-      "title": "Chorus pad",
-      "listen": "Slow chords swell in and spread wide.",
+      "title": "Slow pad",
+      "listen": "Slow chords swell in and fade away.",
       "set": [
         "Chorus=ON",
         "Attack=0.3500",
