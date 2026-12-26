@@ -1,0 +1,170 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jadedizi",
+  "revision": 1,
+  "product": {
+    "name": "Jade Dizi",
+    "maker": "lipd",
+    "tagline": "A Chinese bamboo flute, worked out from breath, bamboo and membrane.",
+    "summary": "For melodies on a dizi, with its buzzing skin and lively ornaments, without a single recording. Choose one of 25 flutes and 12 sounds, and play it from a keyboard, a wind controller or the letters on your computer.",
+    "description": "Trills, turns, flutter tonguing, slides and other ways of playing are picked with a click, a number key or silent low keys on the keyboard. Knobs set the breath, the tightness of the membrane, the tonguing and how much each phrase varies.\n\nA drawing of the flute shows which holes are closed, and you can click them to play. A small hall can be added, and one preset leaves it off so you can use your own reverb.",
+    "features": [
+      "25 flute keys",
+      "12 sounds",
+      "24 playing techniques",
+      "Computed, no samples",
+      "Key switches and controllers",
+      "English, Chinese, Japanese and Korean"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": [
+      "It plays one note at a time. Use one copy for each melody.",
+      "The language you choose in the plugin lasts only while its window is open; otherwise it follows your system.",
+      "A few extra presets come only with the maker’s own installer. The 12 sounds are all here."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/lipd/JadeDizi",
+    "manual": "https://github.com/lipd/JadeDizi/blob/v1.1.0/docs/i18n/README.en.md",
+    "source": "https://github.com/lipd/JadeDizi"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/lipd/JadeDizi/blob/v1.1.0/LICENSE",
+      "https://github.com/lipd/JadeDizi/blob/v1.1.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 lipd",
+    "thirdParty": [
+      {
+        "name": "VST3 interfaces",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "259b8bde03274087a893e9b2056dcd8869809bcde199bcbe1028c049c3d2d6de",
+      "bytes": 56748,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 948,
+      "height": 609,
+      "alt": "The Jade Dizi window: a dark green panel with a drawing of a bamboo flute at the top, fifteen round knobs, two rows of buttons for playing techniques and a piano keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Jade Dizi",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Jade Dizi.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 776181,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4a645232:4a616465",
+            "name": "Jade Dizi",
+            "plugin": "Jade Dizi"
+          }
+        ]
+      },
+      {
+        "name": "Jade Dizi.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 1241146,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "efafffa1ba2950ada016043a0c4e2ffc",
+            "name": "Jade Dizi",
+            "plugin": "Jade Dizi"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 2332053,
+          "sha256": "6ea8fa7a4dee577919a069e01dc329642c8b23e0a1ae7ebab917517e7adaf5a0",
+          "url": "https://github.com/lipd/JadeDizi/releases/download/v1.1.0/JadeDizi-1.1.0-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Jade Dizi.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "ZLQT8Y5J46"
+        },
+        {
+          "bundle": "Jade Dizi.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "ZLQT8Y5J46"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/lipd/JadeDizi",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/lipd/JadeDizi"
+      }
+    ]
+  }
+}
