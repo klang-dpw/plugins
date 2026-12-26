@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Ison",
+    "maker": "Akashic Trance Machines",
+    "tagline": "A choir that holds one long note for you to sing or play over.",
+    "summary": "For drones under a voice, a flute or a quiet improvisation. A swarm of soft oscillators and a small choir of singers hold the note, and move slowly on their own.",
+    "description": "The choir morphs between two vowels, and each singer has a vibrato, a drift and a breath of their own. When you change the chord or the key, the voices cross to the new notes one after another, without a gap.\n\nThree slow modulators can move any knob, and a sequencer of eight steps changes the chords. A side-chain input lets you play an instrument through a reverb of its own.",
+    "features": [
+      "Two voices: a swarm and a choir",
+      "Vowels that morph, singers that breathe",
+      "Chord sequencer with eight steps",
+      "Three slow LFOs for any knob",
+      "Reverb with shimmer",
+      "A separate reverb for an instrument you play in"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient"
+    ],
+    "notes": [
+      "Needs macOS 14 or newer.",
+      "It drones by itself. A MIDI note changes the key; it does not play like a keyboard synth."
+    ]
+  },
+  "links": {
+    "website": "https://akashic-trance-machines.github.io/Ison/",
+    "manual": "https://akashic-trance-machines.github.io/Ison/manual/",
+    "source": "https://github.com/Akashic-Trance-Machines/Ison"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Ison window: dark grey panels with sand-coloured decks of knobs, wave drawings in orange and teal, a vowel curve, and a row for slow modulators, key and scale below.",
+      "credit": "Akashic Trance Machines (MPL-2.0)"
+    }
+  ],
+  "sounds": []
+}

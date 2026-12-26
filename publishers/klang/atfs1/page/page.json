@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ATFS1",
+    "maker": "Audio Tools",
+    "tagline": "A synth that sings, mumbles and talks in FM and formants.",
+    "summary": "For vowel choirs, talking basses and glassy keys that ordinary synths struggle to make. It recreates a Japanese rack synthesizer of 1998 that builds its sounds from FM and formants.",
+    "description": "Where the old box hid everything behind a tiny screen, here the algorithm, the envelopes and each operator’s spectrum are drawn large. A small front panel still works above the editor.\n\nFormant sequences make a held key pronounce syllables. Drop in a recording to make a new one from your own voice, or load sound files made for the original.",
+    "features": [
+      "8 voiced and 8 noise operators, 88 algorithms",
+      "Formant sequences, also from your recordings",
+      "Up to 32 voices, each with a filter",
+      "Imports and exports the original’s sysex",
+      "Built-in effects",
+      "32 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Vocals"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/atfs1/",
+    "manual": "https://audiotools.com.ar/atfs1/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ATFS1 window: a silver rack front with a small green screen on top, then a preset list, large green graphs of the algorithm and spectrum, a few knobs and a keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

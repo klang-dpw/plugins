@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Sublyte",
+    "maker": "metavillain",
+    "tagline": "Rolls calm chord loops for you to play along with.",
+    "summary": "For an evening with a guitar or a piano and nothing prepared. Pick a mood, roll the dice and press play: strings, a low drone, slow broken chords and a floating melody go round for as long as you like.",
+    "description": "The loop changes a little on every pass. You can lock the chords or any layer and roll the rest, click a chord to change it, and read which notes fit when you want to play a solo.\n\nRecordings of strings, harp, piano, erhu, zithers and a medieval lyre are blended with synthesized sounds, and one knob moves between the two. In a host it follows the tempo, and you can play over it from a keyboard.",
+    "features": [
+      "Nine moods",
+      "Loops of two to eight chords",
+      "Four layers with their own sounds",
+      "Locks and a way back",
+      "Chord and scale notes on screen",
+      "Learns your MIDI controller"
+    ],
+    "categories": [
+      "Instrument",
+      "Ambient",
+      "Sequencer"
+    ],
+    "notes": [
+      "The maker calls the moods, sounds and controls first drafts.",
+      "The download is large, about 85 MB, because of the recordings."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/metavillain/Sublyte",
+    "manual": null,
+    "source": "https://github.com/metavillain/Sublyte"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Sublyte window: a dark blue page with nine mood buttons, four chord cards with the second one glowing, a Roll button with a die and four panels for chords, drone, arpeggio and melody.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Odin 2",
+    "maker": "The Wave Warden",
+    "tagline": "A semi-modular powerhouse with a wooden frame and endless routing.",
+    "summary": "A 24-voice synthesizer with three flexible oscillators, modelled filters, effects and a large modulation matrix.",
+    "description": "Odin 2 invites exploration. Each of its three oscillators can be analog, wavetable, vector, FM, chip-style or drawn by hand, and two filters per voice can be routed in series or parallel before a global one.\n\nThe modulation matrix reaches nearly everything, and an arpeggiator and step sequencer add movement. It looks and sounds like far more than a free instrument.",
+    "features": [
+      "Three oscillators with many synthesis types",
+      "Two filters per voice and one global filter",
+      "Modulation matrix with scaling",
+      "Arpeggiator and step sequencer",
+      "Delay, phaser, chorus, flanger and reverb",
+      "Draw your own waveforms",
+      "24-voice polyphony"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "The publisher's installer creates a folder for user patches in the system Library. Saving patches there needs that folder."
+    ]
+  },
+  "links": {
+    "website": "https://thewavewarden.com/pages/odin-2",
+    "manual": null,
+    "source": "https://github.com/TheWaveWarden/odin2"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Odin 2 window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

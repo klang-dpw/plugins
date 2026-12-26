@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "AT20V",
+    "maker": "Audio Tools",
+    "tagline": "A patchable mono synth with a bite, its two filters ready to scream.",
+    "summary": "For snarling basses, howling leads and odd noises you wire up yourself. It recreates a semi-modular Japanese synthesizer of 1978, with two oscillators and cables you drag between the sockets.",
+    "description": "Play it as it stands, then start patching: the sockets can bend pitch and filters in ways the knobs alone cannot. Both filters ring into their own tone when pushed.\n\nA signal from outside can steer it, so a voice or a guitar can drive the synth, or speak through the added vocoder. A second version works as an effect on an audio track.",
+    "features": [
+      "Two oscillators, high-pass and low-pass filters",
+      "35 sockets with cables you drag",
+      "Vocoder with 8 to 20 bands",
+      "Up to 12 voices, with unison",
+      "Effect version for audio tracks",
+      "Delay and plate reverb"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [
+      "With many voices at the highest quality setting it is heavy on the processor.",
+      "Presets marked Audio In stay quiet until you route a sound into its side input."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at20v/",
+    "manual": "https://audiotools.com.ar/at20v/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The AT20V window: a black synthesizer panel full of knobs on the left, a square of patch sockets with yellow, blue and red cables on the right, and a keyboard below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

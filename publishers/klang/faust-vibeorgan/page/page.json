@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Faust VibeOrgan",
+    "maker": "GRAME",
+    "tagline": "Ten pipe organs, each in its own church, computed pipe by pipe.",
+    "summary": "For organ parts that need a real instrument’s stops and a real building around it. Choose an organ, from an Italian one of 1600 to a French one of 1960, pull some stops and play.",
+    "description": "Nothing is sampled. The wind, the pipes and the room are calculated while you play, so the bellows sag under a big chord and each division sounds from its own place in the church.\n\nEach MIDI channel plays one keyboard of the organ, and the pedal has its own. There are couplers, tremulants, a swell box and eleven old and new tunings. Ready registrations and a demo help you begin.",
+    "features": [
+      "Ten organs, in styles from 1600 to 1960",
+      "Drawstops, couplers and tremulants to click",
+      "Church with direct, early and late sound",
+      "Eleven temperaments",
+      "Swell box on MIDI controller 11",
+      "Ready registrations"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": [
+      "Big registrations and full chords are heavy on the processor.",
+      "Each keyboard of the organ listens to its own MIDI channel, the first one to channel 1."
+    ]
+  },
+  "links": {
+    "website": "https://sletz.github.io/faust-vibeorgan/",
+    "manual": null,
+    "source": "https://github.com/sletz/faust-vibeorgan"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Faust VibeOrgan window: a brown console with three groups of cream and brown stop buttons, coupler bars, three keyboards and a row of ten small knobs.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

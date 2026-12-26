@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Tune the Angels",
+    "maker": "mtyas",
+    "tagline": "Four singing angels who sing the words you type.",
+    "summary": "For a small choir that sings your own lyrics from a keyboard. Type the words and play chords, let them hold plain vowels for a pad, or have them speak a line on every key.",
+    "description": "No recordings are used: each of the four voices is worked out from lungs, vocal folds and mouth, so breath, age, purity and vibrato can all be turned. Play a melody with one finger and the others add their parts, up to a four-part hymn.\n\nWords can be timed to the bars of your song, and eight languages are understood. The choir stands in a cathedral you can make as large as you like, and a stage shows them singing. A playful mode rewards well-tuned chords.",
+    "features": [
+      "Bass, tenor, alto and soprano",
+      "Sings, hums or speaks",
+      "Eight languages, church Latin among them",
+      "Harmony from one finger",
+      "Cathedral reverb in 13 sizes",
+      "A stage in 3D"
+    ],
+    "categories": [
+      "Instrument",
+      "Vocals",
+      "Physical modelling"
+    ],
+    "notes": [
+      "Four computed voices can ask a lot of the processor. The Classic quality is the lighter one."
+    ]
+  },
+  "links": {
+    "website": "https://mtyas.com",
+    "manual": "https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/tune-the-angels-plugin"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Tune the Angels window: four simple angels in blue, green, pink and gold under a round church window, two square maps for the voice at the right and a keyboard with coloured keys below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

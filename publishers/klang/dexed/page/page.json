@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Dexed",
+    "maker": "Digital Suburban",
+    "tagline": "The digital sound of the 1980s, six operators at a time.",
+    "summary": "A faithful six-operator FM synthesizer that loads the original cartridge format, and can act as an editor for the hardware.",
+    "description": "Dexed recreates the FM synthesizer behind countless electric pianos, basses and bells. All six operators are visible on one panel, with their envelopes, levels and ratios, so you can finally see what a patch is doing.\n\nIt loads the classic cartridge files, and there are tens of thousands of them. Owners of the hardware can use it to edit and store sounds.",
+    "features": [
+      "Six-operator FM with all 32 algorithms",
+      "Loads and saves cartridge files",
+      "All operators on one screen",
+      "Choice of engine resolution",
+      "Microtuning support",
+      "Works as a hardware editor over MIDI"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://asb2m10.github.io/dexed/",
+    "manual": null,
+    "source": "https://github.com/asb2m10/dexed"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Dexed window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

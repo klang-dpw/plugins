@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "GENDY",
+    "maker": "SpaceKidLabs",
+    "tagline": "A synth whose waveform wanders a little with every cycle.",
+    "summary": "For drones that breathe, uneasy pads and notes that crumble into noise. You see one cycle of the wave, and its points take a small random step each time round.",
+    "description": "Keep the steps tiny and the tone only seems alive; let them grow and it breaks up. You pull a dot across a field to say how far time and height may drift, choose how the randomness behaves, and freeze the wave when you like it.\n\nA second wave can bend the first one. The modulation page moves nearly everything, five effects follow, and a drone can hold while you play over it. It is built on an idea from the early days of computer music.",
+    "features": [
+      "A waveform that keeps changing",
+      "Several kinds of chance and chaos",
+      "Second oscillator that bends the first",
+      "Modulation grid, seven by fourteen",
+      "Drone beside eight voices",
+      "Five effects"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears.",
+      "In some hosts that lock plugins in, the presets you save there may not show up in other programs.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/gendy",
+    "manual": "https://spacekidlabs.com/tools/gendy/manual",
+    "source": "https://github.com/SpacekidLabs/gendy"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The GENDY window: rounded panels in blue, pink, green, purple and yellow, with the waveform and its green points at the top left and a field with one red dot at the right.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "sounds": []
+}

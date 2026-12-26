@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Organ",
+    "maker": "SocaLabs",
+    "tagline": "A tonewheel organ with drawbars, two manuals and pedals.",
+    "summary": "For gospel, rock and jazz organ without setting up a whole rig. Pull the drawbars, add percussion, and speed the rotating speaker up when the chorus comes.",
+    "description": "The sound comes from an open-source model of an electromechanical organ: its tonewheels, vibrato scanner, key click, overdriven preamplifier and rotating speaker. Each manual and the pedals have drawbars of their own.\n\nPlay it from one keyboard with the keys split between the parts, or from several on separate MIDI channels.",
+    "features": [
+      "Drawbars for two manuals and pedals",
+      "Vibrato, chorus and percussion",
+      "Rotating speaker, slow and fast",
+      "Overdrive and reverb",
+      "Split for a single keyboard"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": [
+      "It comes with a single preset, so the drawbars are where you begin.",
+      "Asks its maker’s server for a newer version and for news about once a day, and says which version, system and music program you have. It can’t be turned off."
+    ]
+  },
+  "links": {
+    "website": "https://socalabs.com/",
+    "manual": null,
+    "source": "https://github.com/FigBug/Organ"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Organ window with drawbars, two manuals and pedals",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

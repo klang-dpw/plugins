@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Memoria by DSK",
+    "maker": "DSK Music",
+    "tagline": "A piano wrapped in tape, rain and dust, that can also play by itself.",
+    "summary": "For lo-fi beats, sad film scenes and late evenings. One slider takes the piano from a clear studio to an old tape found in the attic, and rain, vinyl or a fireplace can join it.",
+    "description": "The piano is calculated and not sampled, and it can also be an upright, a music box, a vibraphone or an electric piano. Half pedalling works, and strings you don’t strike ring along.\n\nIf you don’t play, let the hands do it. They write a whole song in one of twenty styles, and you can drag it into your music program as MIDI or as sound.",
+    "features": [
+      "Eleven modelled instruments",
+      "One slider for age and memory",
+      "Tape, vinyl, rain, wind and fire",
+      "Writes songs in twenty styles",
+      "Drag the song out as MIDI or WAV",
+      "232 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The moving room is drawn by your graphics card. Choose a lower quality in Settings if the window feels slow.",
+      "The self-playing hands keep their own time and do not follow your song."
+    ]
+  },
+  "links": {
+    "website": "https://www.dskmusic.com/memoria/",
+    "manual": null,
+    "source": "https://github.com/dskmusic/memoria-by-dsk"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Memoria window: a dim room with an old piano by a sunlit window, a coloured map of the song beside it, and dark blue panels of knobs above a keyboard.",
+      "credit": "DSK Music (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}
