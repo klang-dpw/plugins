@@ -1,0 +1,168 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/flayr-tune",
+  "revision": 1,
+  "product": {
+    "name": "Flayr Tune",
+    "maker": "Flayr Labs",
+    "tagline": "Pitch correction with a note-by-note drawing mode.",
+    "summary": "For tuning a vocal on the fly, subtly or as a hard effect, and for fixing single notes by hand. Choose the key and how quickly it pulls toward it.",
+    "description": "Humanize and expression controls keep slides and long notes natural. Vibrato can be kept, scaled or added, and formants can be shifted on purpose.\n\nGraph mode records the pitch along your song so you can draw, slide or drag notes. Live mode keeps the delay small enough for singing through it.",
+    "features": [
+      "Key learning",
+      "Graph mode editing",
+      "Live mode with low delay",
+      "Formant shift",
+      "Vibrato controls",
+      "MIDI note control"
+    ],
+    "categories": [
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "It is new, first published in late 2026."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/FlayrLabs/flayr-tune",
+    "manual": null,
+    "source": "https://github.com/FlayrLabs/flayr-tune"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/FlayrLabs/flayr-tune/blob/v1.3.1/LICENSE",
+      "https://github.com/FlayrLabs/flayr-tune/blob/v1.3.1/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "fcb0e863d739a526d067269ccbeba2f258c3e0f2cf633492f95d13aabad95e2d",
+      "bytes": 34112,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 640,
+      "alt": "The Flayr Tune window: a dark panel with a pitch graph above a one-octave keyboard, a large retune speed knob at right and rows of voice, vibrato and output knobs below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.3.1",
+    "tag": "v1.3.1",
+    "publishedAt": "2026-10-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Flayr Tune",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Flayr Tune.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 8388295,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "61756d66:4654756e:466c7972",
+            "name": "Flayr Tune",
+            "plugin": "Flayr Tune"
+          }
+        ]
+      },
+      {
+        "name": "Flayr Tune.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8383811,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb466c79724654756e",
+            "name": "Flayr Tune",
+            "plugin": "Flayr Tune"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 7367779,
+          "sha256": "29fe7d224cacaf24436040ab1302b87820ac4ea7235cffe036ffface3c75eeee",
+          "url": "https://github.com/FlayrLabs/flayr-tune/releases/download/v1.3.1/FlayrTune-1.3.1-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Flayr Tune.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "NRNU83UJ68"
+        },
+        {
+          "bundle": "Flayr Tune.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "NRNU83UJ68"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/FlayrLabs/flayr-tune",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/FlayrLabs/flayr-tune"
+      }
+    ]
+  }
+}
