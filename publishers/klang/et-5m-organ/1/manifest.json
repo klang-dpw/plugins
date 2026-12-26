@@ -1,0 +1,166 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/et-5m-organ",
+  "revision": 1,
+  "product": {
+    "name": "ET-5M Organ",
+    "maker": "Yuguen Organ (ゆうげんオルガン)",
+    "tagline": "A home organ from 1965, with two keyboards and pedals.",
+    "summary": "For the warm, slightly reedy organ of an old living room or a small chapel. Tilt a few stop tabs, add tremolo or spring reverb, and play it with one keyboard or three.",
+    "description": "The circuits are modelled part by part, from the tone makers to the reverb spring. The upper keyboard, the lower one and the pedals have their own stops, and listen to their own MIDI channels or share one keyboard by a split.\n\nNotes can ring on after you let go, on the upper keyboard and the pedals. A knee lever and an expression pedal answer to MIDI.",
+    "features": [
+      "44 upper keys, 44 lower keys and 13 pedals",
+      "Ten stops in all",
+      "Tremolo and vibrato",
+      "Built-in spring reverb",
+      "Split for a single keyboard",
+      "Five presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Analog"
+    ],
+    "notes": [
+      "You hear the organ’s direct signal. The amplifier and cabinet of older versions were taken out, so add your own if you miss them.",
+      "The three keyboards can each listen to their own MIDI channel. With one keyboard, switch to Split."
+    ]
+  },
+  "links": {
+    "website": "https://organ.yuguen.net/plugins/et-5m-organ",
+    "manual": null,
+    "source": "https://github.com/yugen-tanaka/et-5m-organ"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/yugen-tanaka/et-5m-organ/blob/v0.3.0/LICENSE",
+      "https://github.com/yugen-tanaka/et-5m-organ/blob/v0.3.0/THIRD_PARTY_LICENSES.md",
+      "https://github.com/yugen-tanaka/et-5m-organ/blob/v0.3.0/LICENSES/Apache-2.0.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "479ebb49988e65def1a36dce715dfa2bc974714d4dfb2e2c6755baca249c90e7",
+      "bytes": 52258,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 920,
+      "height": 620,
+      "alt": "The ET-5M Organ window: a dark red-brown console with cream stop tabs in three groups, cream pointer knobs, two sustain tabs and a panel for MIDI channels and splits over a striped grille.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "v0.3.0",
+    "publishedAt": "2026-12-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ET-5M Organ",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ET-5M Organ.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 17715505,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4554354d:59674f72",
+            "name": "ET-5M Organ",
+            "plugin": "ET-5M Organ"
+          }
+        ]
+      },
+      {
+        "name": "ET-5M Organ.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 18271624,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb59674f724554354d",
+            "name": "ET-5M Organ",
+            "plugin": "ET-5M Organ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 21089744,
+          "sha256": "c94e38920311f579f1c488981cec9b4a50c41d37fe6d6dc8c6ea6884a37abf29",
+          "url": "https://github.com/yugen-tanaka/et-5m-organ/releases/download/v0.3.0/ET-5M-Organ-macOS-Universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ET-5M Organ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ET-5M Organ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yugen-tanaka/et-5m-organ",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yugen-tanaka/et-5m-organ"
+      }
+    ]
+  }
+}
