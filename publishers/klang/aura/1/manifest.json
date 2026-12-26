@@ -1,0 +1,202 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/aura",
+  "revision": 1,
+  "product": {
+    "name": "AURA",
+    "maker": "Céline Audio",
+    "tagline": "An equaliser that learns a reference sound and shapes yours toward it.",
+    "summary": "For bringing a take or a mix closer in tone to one you like. Let it listen to your track, then to the reference, and it draws the curve between them.",
+    "description": "You decide how much of that curve to use, how smooth it is and between which pitches it works. It can keep updating from the last few seconds while you play.\n\nMinimum phase adds no delay, linear phase keeps the timing of the waves intact, and the result can be saved as an impulse response.",
+    "features": [
+      "Learns from your track or a file",
+      "Adjustable amount and smoothing",
+      "Limit the match to a band",
+      "Running update",
+      "Minimum or linear phase",
+      "Exports the curve as a WAV"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "Linear phase adds delay.",
+      "On first opening it asks whether to look for new versions online. It stays off unless you say yes."
+    ]
+  },
+  "links": {
+    "website": "https://celine-audio.github.io/CelineWebsite/",
+    "manual": null,
+    "source": "https://github.com/Celine-audio/AURA"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Celine-audio/AURA/blob/v2.0.0/LICENSE",
+      "https://github.com/Celine-audio/AURA/blob/v2.0.0/COPYING",
+      "https://github.com/Celine-audio/AURA/blob/v2.0.0/THIRD-PARTY-NOTICES"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Jura, JetBrains Mono and Nico Moji fonts",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Font Awesome Free icons",
+        "licence": "CC-BY-4.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "eb501d0de7604c9879b10bf1452435ee2ba2a302ee88de6dcd322bfdc2efff73",
+      "bytes": 29708,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 600,
+      "alt": "The AURA window: a large spectrum graph showing the current sound, the reference and the correction curve with two band handles, and controls for phase, amount, smoothing and output.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.0.0",
+    "tag": "v2.0.0",
+    "publishedAt": "2026-12-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "AURA",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "AURA.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 19997958,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "com.celineaudio.aura",
+            "name": "AURA",
+            "plugin": "AURA"
+          }
+        ]
+      },
+      {
+        "name": "AURA.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 20004296,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:43454e32:43656c69",
+            "name": "AURA",
+            "plugin": "AURA"
+          }
+        ]
+      },
+      {
+        "name": "AURA.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 20102731,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43656c6943454e32",
+            "name": "AURA",
+            "plugin": "AURA"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 32140949,
+          "sha256": "d86503958f165858cd658df12da5b39d1e640596df04cc158bbd456f4aff4f2f",
+          "url": "https://github.com/Celine-audio/AURA/releases/download/v2.0.0/AURA-2.0.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "AURA.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AURA.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AURA.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Celine-audio/AURA",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Celine-audio/AURA"
+      }
+    ]
+  }
+}
