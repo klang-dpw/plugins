@@ -31,7 +31,7 @@
   },
   "licence": {
     "plugin": "AGPL-3.0",
-    "source": "AGPL-3.0",
+    "source": "MIT",
     "texts": [
       "https://github.com/ytkimirti/open-tine/blob/v1.1.0/LICENSE",
       "https://github.com/ytkimirti/open-tine/blob/v1.1.0/plugin/LICENSE-PLUGIN.txt"

@@ -27,7 +27,7 @@ The view shows the whole piano, one key taken out and cut open, or the tine in f
 | Maker | ytkimirti |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Piano, Physical modelling |
-| Licence | [AGPL-3.0](<https://github.com/ytkimirti/open-tine/blob/v1.1.0/LICENSE>) |
+| Licence | [AGPL-3.0](<https://github.com/ytkimirti/open-tine/blob/v1.1.0/LICENSE>); its source is under MIT |
 | Copyright | Copyright (c) 2026 ytkimirti |
 | Parts under other terms | JUCE 8: AGPL-3.0; three.js: MIT; Caprasimo and Figtree fonts: OFL-1.1 |
 | Version | 1.1.0, of 2026-12-24 |
