@@ -1,0 +1,198 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/deep-field-free-reverb-vst",
+  "revision": 1,
+  "product": {
+    "name": "Deep Field",
+    "maker": "EtherLiminal",
+    "tagline": "A slow, wide space reverb with tails of up to two minutes.",
+    "summary": "For ambient guitar, pads and single notes that should hang in the air. The tail can swell in slowly, move by itself and shimmer an octave up or down, and Freeze holds it for as long as you like.",
+    "description": "Bloom decides how gently the reverb arrives after a note, and Movement lets its colour and place drift without bending the pitch. Twinkle picks small bright notes out of the tail and scatters them to the sides, with an echo and an envelope of their own.\n\nThere are few controls and each has a plain description under it. Only the reverb comes out, with none of the original sound, so it belongs on a send track or behind your host’s own mix control.",
+    "features": [
+      "Tails from 1.5 seconds to two minutes",
+      "Slow swell of up to six seconds",
+      "Octave shimmer up, down or both",
+      "Star glints in octaves, fifths, fourths or thirds",
+      "Freeze",
+      "Movement that leaves the pitch alone"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "The Mac version is new, and the maker had not yet tried it in a music program when this version came out.",
+      "It has no dry control. Use it on a send, or with your host’s mix knob."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/etherliminal/deep-field-free-reverb-vst",
+    "manual": null,
+    "source": "https://github.com/etherliminal/deep-field-free-reverb-vst"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/etherliminal/deep-field-free-reverb-vst/blob/v1.3.1/LICENSE",
+      "https://github.com/etherliminal/deep-field-free-reverb-vst/blob/v1.3.1/release/THIRD-PARTY-NOTICES.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 EtherLiminal",
+    "thirdParty": [
+      {
+        "name": "DISTRHO Plugin Framework",
+        "licence": "ISC"
+      },
+      {
+        "name": "Montserrat font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1a85d2faaf8fd001fc0f210beaa9c16bd60247072a904e4626964101aac2ba72",
+      "bytes": 63078,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 600,
+      "alt": "The Deep Field window: a dark sky full of stars and small galaxies with five large round controls in a row, a snowflake button for freeze and a framed panel of smaller controls below.",
+      "credit": "EtherLiminal (MIT)"
+    }
+  ],
+  "release": {
+    "version": "1.3.1",
+    "tag": "v1.3.1",
+    "publishedAt": "2026-12-07",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Deep Field",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "DeepField.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 2552695,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "com.etherliminal.deep-field",
+            "name": "Deep Field",
+            "plugin": "Deep Field"
+          }
+        ]
+      },
+      {
+        "name": "DeepField.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 2571941,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "61756678:44704664:4574684c",
+            "name": "Deep Field",
+            "plugin": "Deep Field"
+          }
+        ]
+      },
+      {
+        "name": "DeepField.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 2634567,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "2046504473616c63644670444c687445",
+            "name": "Deep Field",
+            "plugin": "Deep Field"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3749400,
+          "sha256": "0496c6b1010efc8f7eed73aa7c2997bf680ba16ae6d3d85136cd9b3265f072a2",
+          "url": "https://github.com/etherliminal/deep-field-free-reverb-vst/releases/download/v1.3.1/Deep-Field-1.3.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "DeepField.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "DeepField.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "DeepField.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/etherliminal/deep-field-free-reverb-vst",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/etherliminal/deep-field-free-reverb-vst"
+      }
+    ]
+  }
+}
