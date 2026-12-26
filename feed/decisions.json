@@ -593,6 +593,14 @@
       "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/krunch",
+      "check": "form.picture",
+      "about": "media d6070c093004",
+      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
