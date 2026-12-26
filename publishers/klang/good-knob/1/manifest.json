@@ -1,0 +1,189 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/good-knob",
+  "revision": 1,
+  "product": {
+    "name": "Good Knob",
+    "maker": "Sebastian Mattar",
+    "tagline": "A mix finisher: denser, more even, a little wider, then louder.",
+    "summary": "For the last place on a mix or master, when it is good but does not hold together yet. One knob brings density, evenness and width, and a limiter behind it takes care of the loudness.",
+    "description": "Character works on lows, mids and highs in their own way: the bass is held steady, the middle is levelled slowly so drum hits get through, and the top only has its peaks caught. A simple equalizer sits in front of it.\n\nThe limiter has a punchy mode and a clean one. Match Loudness turns the result down to the level of the input, so you compare the sound and not the volume.",
+    "features": [
+      "One Character knob from 0 to 200 percent",
+      "Three-band equalizer in front",
+      "Limiter with two modes and a true-peak ceiling",
+      "Match Loudness for honest comparison",
+      "Two settings to switch between, undo and redo",
+      "Loudness and true-peak readouts"
+    ],
+    "categories": [
+      "Effects",
+      "Mastering",
+      "Limiter",
+      "Compressor"
+    ],
+    "notes": [
+      "Stereo tracks only.",
+      "Quiet passages come up by several decibels, so compare with Match Loudness on, and switch it off for the final render."
+    ]
+  },
+  "links": {
+    "website": "https://sebastianmattar.github.io/good-knob/",
+    "manual": null,
+    "source": "https://github.com/sebastianmattar/good-knob"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/sebastianmattar/good-knob/blob/v0.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "a974347b36819220e0cbca5f01c51ccdbe800a187ab7707caac743abd8e3109b",
+      "bytes": 33746,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "The Good Knob window: five coloured cards in a row on cream paper, orange, yellow, green, teal and blue, for input, equalizer, character, limiter and output, with white knobs and black bar meters.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "v0.3.0",
+    "publishedAt": "2026-12-10",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Good Knob",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Good Knob.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 13073288,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "com.sebastianmattar.goodknob",
+            "name": "Good Knob",
+            "plugin": "Good Knob"
+          }
+        ]
+      },
+      {
+        "name": "Good Knob.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 13078526,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "61756678:47646b6e:536d7472",
+            "name": "Good Knob",
+            "plugin": "Good Knob"
+          }
+        ]
+      },
+      {
+        "name": "Good Knob.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 13174752,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb536d747247646b6e",
+            "name": "Good Knob",
+            "plugin": "Good Knob"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 22508927,
+          "sha256": "0e07c353ef0fcbd45748e1fdd4b1524750dd8f71636a2864e3dcbb4a1bf70f94",
+          "url": "https://github.com/sebastianmattar/good-knob/releases/download/v0.3.0/Good-Knob-0.3.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Good Knob.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Good Knob.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Good Knob.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/sebastianmattar/good-knob",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/sebastianmattar/good-knob"
+      }
+    ]
+  }
+}
