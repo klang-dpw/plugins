@@ -34,7 +34,8 @@ and the owner's team, and GitHub refuses the ruleset as long as they are there: 
 [policy](https://gh.io/securely-using-pull_request_target#default-policy-for-pull_request_target) allows it. Allow it for two workflows, before anybody but
 collaborators may propose. *Post* uses it when a proposal is closed, to judge its commit again for another one that proposes the same. *Waiting* uses it to see
 that a sender has pushed again; without it their proposal could be closed as unanswered. Neither reads or runs anything of a proposal. Until then such runs
-end as “Startup failure”, which does no harm.
+end as “Startup failure”, and GitHub writes a mail about each. So both workflows are turned off until the App is there. Turn them on together with that
+policy: `gh workflow enable Post` and `gh workflow enable Waiting`.
 
 **The plugins this feed serves itself**, and their source, are too large for git and Pages. They lie in a release of a
 repository of their own, as nothing here can be added to a release once it is made. The variable `FILES_RELEASE` names it,

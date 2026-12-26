@@ -42,7 +42,14 @@ rm -f publishers/*/*/*/hosted.json
 klang-feed init --name "A drill" --no-passphrase > /dev/null
 git add --all
 git commit --quiet --signoff --message "A feed for the drill"
-klang-feed approve --unchecked --yes > "$here/work/approved" 2>&1 || { sed -n '/^Not approved/,$p' "$here/work/approved"; exit 1; }
+first() { klang-feed approve --unchecked --yes > "$here/work/approved" 2>&1; }
+# A proposal may hold a plugin with a warning that the owner hasn't answered yet. The drill does without that one.
+if ! first; then
+  unanswered=$(sed -n '/^Not approved/,$p' "$here/work/approved" | sed -nE 's|^([a-z0-9-]+/[a-z0-9-]+) [0-9]+: .* warns.*|\1|p' | sort -u)
+  for id in $unanswered; do rm -rf "publishers/$id"; done
+  if [ -n "$unanswered" ]; then git add --all; git commit --quiet --signoff --message "Without what waits for an answer"; fi
+  first || { sed -n '/^Not approved/,$p' "$here/work/approved"; exit 1; }
+fi
 says '{ "open": true, "repository": "https://github.com/drill/plugins" }'
 klang-feed pages > /dev/null
 git add --all
