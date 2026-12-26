@@ -410,6 +410,14 @@
       "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/wstd-dlay",
+      "check": "form.picture",
+      "about": "media 6696d6d0b7aa",
+      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
