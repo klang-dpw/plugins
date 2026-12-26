@@ -1,0 +1,165 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/at700",
+  "revision": 1,
+  "product": {
+    "name": "AT700",
+    "maker": "Audio Tools",
+    "tagline": "A wall of a modular synth with its own three-row sequencer.",
+    "summary": "For patching your own voice from the ground up and letting a sequencer play it for minutes on end. It recreates the main console and sequencer of a large Japanese modular system of 1976.",
+    "description": "Cables run between oscillators, filters, amplifiers, a spring reverb and a phaser, much of it already connected inside so a sound comes without patching. The keyboard can play two notes at once.\n\nThe sequencer has three rows of twelve steps, or one line of thirty-six. You can zoom to one cabinet or see them all.",
+    "features": [
+      "Three oscillators, two filters, two amplifiers",
+      "137 sockets with cables",
+      "Sequencer of 3 x 12 or 36 steps",
+      "Spring reverb and eight-stage phaser",
+      "Up to 8 voices",
+      "31 presets and a blank start"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "Sequencer"
+    ],
+    "notes": [
+      "Eight voices at high quality can use a third of a processor core on some computers."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at700/",
+    "manual": "https://audiotools.com.ar/at700/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/at700-v1.0.5/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "abc7ce5e4cf4d8491897a6870c0002bc8a87e3b174a3658da28713ec32959eab",
+      "bytes": 62256,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1116,
+      "height": 716,
+      "alt": "The AT700 window: a tall black modular panel with rows of sockets, sliders, knobs and two meters, crossed by red, blue and yellow cables.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.5",
+    "tag": "at700-v1.0.5",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools AT700",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "AT700.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 26487562,
+        "reportedVersion": "1.0.5",
+        "components": [
+          {
+            "nativeId": "61756d75:41743730:41746c73",
+            "name": "Audio Tools AT700",
+            "plugin": "Audio Tools AT700"
+          }
+        ]
+      },
+      {
+        "name": "AT700.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 26595706,
+        "reportedVersion": "1.0.5",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341743730",
+            "name": "Audio Tools AT700",
+            "plugin": "Audio Tools AT700"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 57217099,
+          "sha256": "17025bcaa3dbe171f6c6f0c8dc4c8ad9dbc956f861a41614887168cf629e97ae",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at700-v1.0.5/AT700-1.0.5-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "AT700.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT700.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "at700-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
