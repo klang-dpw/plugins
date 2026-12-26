@@ -20,6 +20,41 @@
     ],
     "notes": [
       "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+    ],
+    "goodFor": [
+      "Making a synth or guitar seem to talk",
+      "Turning one held note into a part",
+      "Vowel sweeps that differ left and right"
+    ],
+    "controls": [
+      {
+        "name": "Vowel L",
+        "does": "Moves the left side's filter toward another vowel."
+      },
+      {
+        "name": "Vowel L LFO rate",
+        "does": "Makes the left vowel sweep faster."
+      },
+      {
+        "name": "Vowel L LFO depth",
+        "does": "Makes the left vowel sweep reach further."
+      },
+      {
+        "name": "Vowel Sync",
+        "does": "Switching it on links the left and right vowels."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more distortion."
+      },
+      {
+        "name": "Distortion Type",
+        "does": "Chooses between shaping the wave and crushing the bits."
+      },
+      {
+        "name": "Dry/wet mix",
+        "does": "Brings in more of the processed sound against the original."
+      }
     ]
   },
   "links": {
@@ -31,9 +66,51 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Transformant window at its default settings",
-      "credit": "Klang"
+      "alt": "A tall black window with red lettering and a thin red frame. Round arc knobs for threshold, two vowels, oscillator speeds and depths, drive and dry/wet are joined by dashed red lines.",
+      "credit": "Klang",
+      "caption": "The two vowel knobs sit near the top, their oscillators below, then drive and mix."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Talking riff",
+      "listen": "The riff opens and closes like a mouth.",
+      "set": [
+        "Vowel L LFO rate=1.50 Hz",
+        "Vowel L LFO depth=100 %",
+        "Dry/wet mix=100 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144.flac",
+          "sha256": "c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144"
+        },
+        "from": 0,
+        "seconds": 6.8,
+        "credit": "davidkyoku (CC0)"
+      }
+    },
+    {
+      "title": "Crushed synth",
+      "listen": "Two sides talk at different speeds, with crushed edges.",
+      "set": [
+        "Vowel Sync=Off",
+        "Vowel L LFO rate=0.80 Hz",
+        "Vowel R LFO rate=2.20 Hz",
+        "Distortion Type=Bitcrusher",
+        "Drive=40 % 0 - 1",
+        "Dry/wet mix=100 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

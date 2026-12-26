@@ -17,7 +17,42 @@
     "categories": [
       "Reverb"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Putting a dry guitar in a hall",
+      "Long tails behind a voice or keys",
+      "Reverb length matched to a song's tempo"
+    ],
+    "controls": [
+      {
+        "name": "Decay Time",
+        "does": "Makes the reverb tail ring longer."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the reverberating space larger."
+      },
+      {
+        "name": "Pre-Delay",
+        "does": "Waits longer before the reverb starts."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more reverb against the original."
+      },
+      {
+        "name": "Diffusion",
+        "does": "Smears the reflections into a smoother wash."
+      },
+      {
+        "name": "Treble Multiply",
+        "does": "Lets the high part of the tail ring longer."
+      },
+      {
+        "name": "Hi Cut",
+        "does": "Lets more of the high end through the reverb."
+      }
+    ]
   },
   "links": {
     "website": "https://duskaudio.com/",
@@ -28,9 +63,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The DuskVerb 2 window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark grey rack-style window with an amber display at the top left, a very large Decay knob beside it, rows of smaller knobs in labelled groups, and level meters down both sides.",
+      "credit": "Klang",
+      "caption": "The amber display names the engine and decay time; the large Decay knob sits beside it."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Clean guitar",
+      "listen": "A long tail rings on after the notes.",
+      "set": [
+        "Decay Time=3.00 s",
+        "Size=60.0%",
+        "Dry/Wet=40.0%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Dry drums",
+      "listen": "Each hit now trails off into a large space.",
+      "set": [
+        "Decay Time=2.00 s",
+        "Size=45.0%",
+        "Pre-Delay=40 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

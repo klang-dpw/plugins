@@ -23,6 +23,41 @@
     "notes": [
       "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
       "An open window keeps drawing even when nothing plays, and costs some processor."
+    ],
+    "goodFor": [
+      "Guitar or keys that should slowly turn",
+      "Pads that sweep in time with the song",
+      "Drum loops whose hits push the sweep"
+    ],
+    "controls": [
+      {
+        "name": "Motion",
+        "does": "Chooses a free sweep, one in time, or one following hits."
+      },
+      {
+        "name": "Rate",
+        "does": "Makes the free sweep move faster."
+      },
+      {
+        "name": "Depth",
+        "does": "Makes the sweep travel further."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the notches and peaks stand out more."
+      },
+      {
+        "name": "Stages",
+        "does": "Sets how many notches move through the sound."
+      },
+      {
+        "name": "Centre",
+        "does": "Moves the sweep higher up."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the phased sound against the original."
+      }
     ]
   },
   "links": {
@@ -34,9 +69,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The PHASER window: a lime green panel with ridges like a mountain range showing the moving notches, buttons for motion and stages at the left and a row of round knobs below.",
-      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+      "alt": "A lime green window with black lines stacked like mountain ridges in a large grid. Motion, rate and stage buttons are on the left, and a row of round knobs runs along the bottom.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "The ridges show the notches moving; Motion at the top left chooses what drives them."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Turning guitar",
+      "listen": "A sweep moves slowly through the notes.",
+      "set": [
+        "Motion=Free",
+        "Rate=0.50  Hz",
+        "Feedback=75  %",
+        "Stages=12"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Pushed drums",
+      "listen": "Each loud hit pushes the sweep upward.",
+      "set": [
+        "Motion=Hits",
+        "Sensitivity=-24.0  dB",
+        "Glide=250  ms",
+        "Feedback=75  %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

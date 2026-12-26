@@ -23,6 +23,33 @@
     "notes": [
       "The hover help starts in Spanish. A button at the bottom switches it to English.",
       "Needs macOS 12 or later, though the maker’s page says older."
+    ],
+    "goodFor": [
+      "Making a finished track louder",
+      "Keeping peaks under a set ceiling",
+      "Hearing exactly what a limiter takes away"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Pushes the sound louder into the ceiling."
+      },
+      {
+        "name": "Ceiling",
+        "does": "Raises the highest level the peaks may reach."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the limiting take hold more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the limiting let go more slowly."
+      },
+      {
+        "name": "DELTA",
+        "does": "Switching it on plays only what is being limited."
+      }
     ]
   },
   "links": {
@@ -34,9 +61,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The JCBMaximizer window: a wide panel with gain and ceiling knobs on the left, a limiting curve over a waveform in the middle and timing knobs on the right.",
-      "credit": "Klang"
+      "alt": "A wide purple and blue window with Gain and Ceiling knobs on the left, a graph with a green diagonal line over a blue waveform in the middle, four round timing controls on the right and meters at both ends.",
+      "credit": "Klang",
+      "caption": "The middle graph shows the limiting; Gain and Ceiling are at its left."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Louder drums",
+      "listen": "The same hits come out louder under the ceiling.",
+      "set": [
+        "Gain=9.0"
+      ],
+      "asItIs": true,
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Club mix",
+      "listen": "The sharpest hits are held down and the body moves forward.",
+      "set": [
+        "Gain=12.0",
+        "Attack=1.0 ms",
+        "Release=50 ms",
+        "Detection=Peak"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

@@ -24,6 +24,37 @@
       "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
       "VST3 only. There is no Audio Unit or CLAP version.",
       "Removing old reverb adds about 45 ms of delay, and shortens sounds that ring for long."
+    ],
+    "goodFor": [
+      "Putting a dry voice in a church",
+      "Giving a drum kit a room you can see",
+      "Moving an instrument further from the listener"
+    ],
+    "controls": [
+      {
+        "name": "Room Type",
+        "does": "Chooses the place, from a studio to a forest."
+      },
+      {
+        "name": "Listener Y",
+        "does": "Moves the listener across the room."
+      },
+      {
+        "name": "Furnishing",
+        "does": "Fills the room with more furniture."
+      },
+      {
+        "name": "Length",
+        "does": "Makes the reverb last longer."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the room against the original."
+      },
+      {
+        "name": "Late",
+        "does": "Makes the later reverb tail louder."
+      }
     ]
   },
   "links": {
@@ -35,9 +66,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The FH Reverb 4D window: a furnished room seen in 3D with a source and a listener joined by lines, tiles for room types and materials at the right, and sliders along the bottom.",
-      "credit": "Klang"
+      "alt": "A light window with a 3D view of a furnished bar room, where a source and a listener are marked and joined by lines. Room and material tiles are on the right, sliders along the bottom.",
+      "credit": "Klang",
+      "caption": "Drag Source and Listener in the room; pick the place from the tiles at the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Church voice",
+      "listen": "The voice moves back into a large, echoing place.",
+      "set": [
+        "Room Type=Church",
+        "Listener Y=10 %",
+        "Mix=50 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Stairwell kit",
+      "listen": "The dry drums are now heard inside a stairwell.",
+      "set": [
+        "Room Type=Stairwell",
+        "Mix=45 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

@@ -24,6 +24,37 @@
       "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
       "Adds about 11 ms of delay. Your host makes up for it.",
       "An open window keeps drawing even when nothing plays, and costs some processor."
+    ],
+    "goodFor": [
+      "Drum breaks that should turn to metal",
+      "Voices that sound like a broken toy",
+      "Sweeps that no normal filter makes"
+    ],
+    "controls": [
+      {
+        "name": "Ceiling",
+        "does": "Raises the line above which sound is folded back down."
+      },
+      {
+        "name": "Reso",
+        "does": "Lets the edge at the ceiling ring more."
+      },
+      {
+        "name": "Wide",
+        "does": "Sets the left and right ceilings further apart."
+      },
+      {
+        "name": "Floor",
+        "does": "Switching it on adds a wall below that folds lows upward."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the folded sound against the original."
+      },
+      {
+        "name": "Output",
+        "does": "Makes the result louder."
+      }
     ]
   },
   "links": {
@@ -35,9 +66,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ALIAS FILTER window: a cream panel with bars in red, blue and pale grey under two blue lines for the ceilings, a large red Ceiling knob and four smaller ones below.",
-      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+      "alt": "A cream window with a wide display of thin bars in grey, red and blue, crossed by upright red and blue lines. Below are a large red knob, four smaller red knobs and a blue Floor button.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "The red and blue bars show what stayed and what was folded; Ceiling is the large knob."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Big beat",
+      "listen": "The break turns metallic as its highs fold back down.",
+      "set": [
+        "Ceiling=1.50 kHz",
+        "Reso=30 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7.flac",
+          "sha256": "1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "bpm": 128,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Toy voice",
+      "listen": "The voice turns strange, with a ringing edge.",
+      "set": [
+        "Ceiling=2.00 kHz",
+        "Reso=60 %",
+        "Floor=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

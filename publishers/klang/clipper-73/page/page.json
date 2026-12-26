@@ -21,6 +21,17 @@
     ],
     "notes": [
       "It looks for a new version on GitHub only when you press the button in the about box."
+    ],
+    "goodFor": [
+      "Drums that should come forward without peaks",
+      "A bass that needs more body up front",
+      "A voice that pokes out too sharply"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Pushes the sound harder, so more of its peaks are rounded."
+      }
     ]
   },
   "links": {
@@ -32,9 +43,45 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Clipper 73 window: a worn blue-grey metal plate with four screws, one large red knob with a gain scale around it, two amber displays and a blue embossed label.",
-      "credit": "Klang"
+      "alt": "A worn blue-grey metal plate with a screw in each corner. A large red knob with a numbered scale sits at the left, two black displays with amber digits at the right, under a blue label.",
+      "credit": "Klang",
+      "caption": "Turn the red knob and watch the Clipped display at its right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The sharp hits are rounded and the drums come forward.",
+      "set": [
+        "Gain=+55.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Dry bass",
+      "listen": "The bass gets denser as its peaks are rounded.",
+      "set": [
+        "Gain=+60.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

@@ -20,7 +20,42 @@
       "Ambient",
       "Sound design"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Turning a held note into a moving texture",
+      "Scattering a piano phrase into grains",
+      "Freezing a moment of voice and drifting through"
+    ],
+    "controls": [
+      {
+        "name": "Size",
+        "does": "Makes each grain longer."
+      },
+      {
+        "name": "Density",
+        "does": "Plays more grains every second."
+      },
+      {
+        "name": "Spray",
+        "does": "Scatters the grains further apart in time."
+      },
+      {
+        "name": "Pitch Random",
+        "does": "Scatters the grains further apart in pitch."
+      },
+      {
+        "name": "Feedback",
+        "does": "Feeds more of the grains back into the cloud."
+      },
+      {
+        "name": "Freeze",
+        "does": "Switching it on holds the last seconds and drifts through them."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the grain cloud against the original."
+      }
+    ]
   },
   "links": {
     "website": "https://audiotools.com.ar/murmur/",
@@ -31,9 +66,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Murmur window: a dark timeline of the recorded sound with small bird shapes for grains, beside large round controls and a freeze button.",
-      "credit": "Klang"
+      "alt": "A dark window with a large timeline showing the recorded sound and a cluster of small white bird shapes. Round controls stand in a column on the right and a row below, with a Freeze button.",
+      "credit": "Klang",
+      "caption": "Each bird on the timeline is a grain; Size, Density and Mix are at the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Scattered piano",
+      "listen": "The phrase breaks into a cloud of small pieces.",
+      "set": [
+        "Spray=1.00 s",
+        "Density=40 /s",
+        "Mix=65 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    },
+    {
+      "title": "Climbing voice",
+      "listen": "Octaves build up in a cloud behind the voice.",
+      "set": [
+        "Shimmer=60 %",
+        "Feedback=60 %",
+        "Size=400 ms",
+        "Mix=55 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

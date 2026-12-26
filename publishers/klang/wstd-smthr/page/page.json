@@ -19,6 +19,25 @@
     ],
     "notes": [
       "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ],
+    "goodFor": [
+      "Warming up a plain bass line",
+      "Rounding off sharp drum loop peaks",
+      "Soft dirt on a synth"
+    ],
+    "controls": [
+      {
+        "name": "Smthr",
+        "does": "Pushes harder into the curve, for more soft dirt."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the dirty sound."
+      },
+      {
+        "name": "Lmtr",
+        "does": "Switching it on keeps the level close to what went in."
+      }
     ]
   },
   "links": {
@@ -30,9 +49,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WSTD SMTHR window: a dark panel with a plum title bar, a blue drive knob, a limiter switch and a green mix knob.",
-      "credit": "Wasted Audio (GPL-3.0)"
+      "alt": "A small dark window with a plum title bar, a large blue knob marked Smthr, a grey switch marked Lmtr in the middle and a green Mix knob.",
+      "credit": "Wasted Audio (GPL-3.0)",
+      "caption": "Smthr adds the dirt, Mix blends it in, and the switch between them is the limiter."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The peaks bend and the loop gets dirtier.",
+      "set": [
+        "Smthr=7.000000",
+        "Mix=100.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Synth bass",
+      "listen": "A soft grit grows around the bass notes.",
+      "set": [
+        "Smthr=8.000000",
+        "Mix=80.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd.flac",
+          "sha256": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd"
+        },
+        "from": 0,
+        "seconds": 5.81,
+        "bpm": 124,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

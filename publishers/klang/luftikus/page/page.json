@@ -20,6 +20,41 @@
     "notes": [
       "This version for today’s Macs was built by Alessandro Presta, from the source that its maker gave away.",
       "It calls itself version 1.3.0."
+    ],
+    "goodFor": [
+      "Opening up a dull voice",
+      "Lifting a finished mix a little",
+      "Broad tone changes without hunting for frequencies"
+    ],
+    "controls": [
+      {
+        "name": "Gain High",
+        "does": "Adds more air on top."
+      },
+      {
+        "name": "Type High",
+        "does": "Chooses the point where the high boost begins."
+      },
+      {
+        "name": "Gain 2.5 kHz",
+        "does": "Raises a wide band around 2.5 kHz."
+      },
+      {
+        "name": "Gain 640 Hz",
+        "does": "Raises a wide band around 640 Hz."
+      },
+      {
+        "name": "Gain 160 Hz",
+        "does": "Raises a wide band around 160 Hz."
+      },
+      {
+        "name": "Gain 40 Hz",
+        "does": "Raises a wide band around 40 Hz."
+      },
+      {
+        "name": "Keep Gain",
+        "does": "Switching it on makes up for the change in loudness."
+      }
     ]
   },
   "links": {
@@ -31,9 +66,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Luftikus window: five large coloured knobs and a sixth for the high boost on a worn blue panel",
-      "credit": "Klang"
+      "alt": "A worn blue panel with five large knobs in blue, green, red, orange and yellow, a sixth yellow High Boost knob with a column of small lamps, and red switches along the bottom.",
+      "credit": "Klang",
+      "caption": "Five band knobs stand in a row, with High Boost and its starting points at the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Airy voice",
+      "listen": "The top of the voice opens up.",
+      "set": [
+        "Type High=0.6",
+        "Gain High=0.8"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Rock lift",
+      "listen": "More weight below and more sheen above.",
+      "set": [
+        "Gain 40 Hz=0.75",
+        "Gain 640 Hz=0.3",
+        "Type High=0.4",
+        "Gain High=0.7"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 5,
+        "seconds": 7,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
+    }
+  ]
 }

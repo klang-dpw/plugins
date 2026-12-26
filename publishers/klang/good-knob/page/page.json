@@ -23,6 +23,37 @@
     "notes": [
       "Stereo tracks only.",
       "Quiet passages come up by several decibels, so compare with Match Loudness on, and switch it off for the final render."
+    ],
+    "goodFor": [
+      "A mix that doesn't yet hold together",
+      "Making a master denser and more even",
+      "Adding loudness at the end of the chain"
+    ],
+    "controls": [
+      {
+        "name": "Character",
+        "does": "Makes the mix denser, more even and a little wider."
+      },
+      {
+        "name": "Limiter Input Gain",
+        "does": "Pushes harder into the limiter, for more loudness."
+      },
+      {
+        "name": "EQ Low Gain",
+        "does": "Raises the low end."
+      },
+      {
+        "name": "EQ Mid Gain",
+        "does": "Raises the middle range."
+      },
+      {
+        "name": "EQ High Gain",
+        "does": "Raises the top end."
+      },
+      {
+        "name": "Match Loudness",
+        "does": "Switching it on turns the result down to the input's level."
+      }
     ]
   },
   "links": {
@@ -34,9 +65,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Good Knob window: five coloured cards in a row on cream paper, orange, yellow, green, teal and blue, for input, equalizer, character, limiter and output, with white knobs and black bar meters.",
-      "credit": "Klang"
+      "alt": "A cream window with five upright cards in orange, yellow, green, teal and blue for input, equalizer, character, limiter and output, joined by arrows, with white knobs and black bar meters.",
+      "credit": "Klang",
+      "caption": "The signal runs left to right, with the big Amount knob of Character in the middle."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Club mix",
+      "listen": "The mix gets denser and more even.",
+      "set": [
+        "Character=0.900",
+        "Limiter Input Gain=8.000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Rock band",
+      "listen": "Quieter parts come up closer to the hits.",
+      "set": [
+        "Character=1.000",
+        "EQ High Gain=2.000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 5,
+        "seconds": 7,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
+    }
+  ]
 }

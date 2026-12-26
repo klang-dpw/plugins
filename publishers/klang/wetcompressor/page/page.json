@@ -17,7 +17,26 @@
       "Compressor",
       "Dynamics"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "A voice that should stay up front",
+      "Bass notes that jump out unevenly",
+      "Drums that need to be held forward"
+    ],
+    "controls": [
+      {
+        "name": "Input",
+        "does": "Drives the sound harder, for more compression."
+      },
+      {
+        "name": "Output",
+        "does": "Makes the compressed sound louder."
+      },
+      {
+        "name": "Mode",
+        "does": "Chooses fast, normal or slow action."
+      }
+    ]
   },
   "links": {
     "website": "https://wetvst.com/wetcompressor/",
@@ -28,9 +47,45 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WetCompressor window: a hardware style panel with input and output knobs, speed buttons and a gain reduction meter.",
-      "credit": "Yonie (MIT)"
+      "alt": "A black hardware-style panel with green input and output meters at the sides, an orange gain reduction meter in the middle, two large grey knobs and three speed buttons.",
+      "credit": "Yonie (MIT)",
+      "caption": "Input is at the left, Output at the right, and the middle meter shows gain reduction."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Held voice",
+      "listen": "Quiet and loud words come closer together.",
+      "set": [
+        "Input=+18 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Studio drums",
+      "listen": "The hits are held down and the room between comes up.",
+      "set": [
+        "Input=+20 dB",
+        "Mode=FAST"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
 }

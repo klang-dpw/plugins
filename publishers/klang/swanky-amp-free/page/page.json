@@ -22,6 +22,41 @@
     "notes": [
       "In your plugin list it is called Swanky Amp Free 2.",
       "Up to once a day it looks on its maker’s website for a newer version when its window opens. That also lets the maker count installations."
+    ],
+    "goodFor": [
+      "A direct guitar that needs an amp",
+      "Clean tones that answer to your playing",
+      "Building your own drive, stage by stage"
+    ],
+    "controls": [
+      {
+        "name": "Preamp Drive",
+        "does": "Drives the preamp harder, for more distortion."
+      },
+      {
+        "name": "Stages",
+        "does": "Adds preamp stages that build up the drive."
+      },
+      {
+        "name": "Power Drive",
+        "does": "Pushes the power amp harder."
+      },
+      {
+        "name": "Power Sag",
+        "does": "Makes the power amp feel spongier."
+      },
+      {
+        "name": "Preamp Tight",
+        "does": "Makes the preamp's response tighter."
+      },
+      {
+        "name": "Presence",
+        "does": "Adds more bite in the upper range."
+      },
+      {
+        "name": "Cabinet Distance",
+        "does": "Moves the sound further from the cabinet."
+      }
     ]
   },
   "links": {
@@ -33,9 +68,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Swanky Amp Free window at its default settings, with a signal playing",
-      "credit": "Klang"
+      "alt": "A dark grey window in six boxes: levels, cabinet, preamp, staging, power amp and tone, filled with silver knobs, with level meters at the top left and a few red accents.",
+      "credit": "Klang",
+      "caption": "Preamp and power amp are on the left; cabinet, staging and tone on the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Glassy guitar",
+      "listen": "The direct guitar now sounds through an amp and cabinet.",
+      "set": [
+        "Preamp Drive=-0.80",
+        "Power Drive=-0.60"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Thick drive",
+      "listen": "The same guitar is pushed into thick drive.",
+      "set": [
+        "Preamp Drive=0.60",
+        "Power Drive=0.40",
+        "Stages=4.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 3,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

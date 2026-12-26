@@ -16,7 +16,42 @@
     "categories": [
       "Reverb"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Giving a close-miked kit a room",
+      "Learning what each part of reverb does",
+      "Trying rooms while keeping chosen settings locked"
+    ],
+    "controls": [
+      {
+        "name": "Decay",
+        "does": "Makes the late reverb ring longer."
+      },
+      {
+        "name": "Late Reverb Level",
+        "does": "Makes the reverb tail louder."
+      },
+      {
+        "name": "Early Reflections Level",
+        "does": "Makes the first echoes off the walls louder."
+      },
+      {
+        "name": "Predelay",
+        "does": "Waits longer before the late reverb starts."
+      },
+      {
+        "name": "Dry Level",
+        "does": "Makes the original sound louder."
+      },
+      {
+        "name": "Diffusion",
+        "does": "Smears the echoes into a smoother tail."
+      },
+      {
+        "name": "Stereo Width",
+        "does": "Spreads the reverb wider between left and right."
+      }
+    ]
   },
   "links": {
     "website": "https://www.elephantdsp.com/",
@@ -27,9 +62,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Room Reverb window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark grey window with three panels, Output, Early Reflections and Late Reverb, filled with horizontal red sliders, each with a value box and a small padlock.",
+      "credit": "Klang",
+      "caption": "Output and early reflections are on the left, the late reverb on the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Close kit",
+      "listen": "A room now surrounds the dry drums.",
+      "set": [
+        "Decay=1.40",
+        "Late Reverb Level=55",
+        "Early Reflections Level=30"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Soft piano",
+      "listen": "A long tail carries on behind the piano.",
+      "set": [
+        "Decay=4.00",
+        "Late Reverb Level=50",
+        "Predelay=30.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/3e83c08aafa683f37ec922fa9e1b6e578e7d47a090b566b3bab2c40dd20546ff.flac",
+          "sha256": "3e83c08aafa683f37ec922fa9e1b6e578e7d47a090b566b3bab2c40dd20546ff"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Musopen (public domain)"
+      }
+    }
+  ]
 }
