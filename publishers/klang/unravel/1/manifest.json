@@ -1,0 +1,181 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/unravel",
+  "revision": 1,
+  "product": {
+    "name": "Unravel",
+    "maker": "ZQ SFX",
+    "tagline": "Pulls a sound apart into tones, hits and noise, then lets you remix them.",
+    "summary": "For softening drum attacks, turning down hiss or keeping only the breath and texture of a recording. It splits the sound into three streams as it plays.",
+    "description": "Drag one point on a pad to balance the sustained tones against the noise, and use a fader for the hits. Each stream can be soloed or muted.\n\nWith all three at zero the sound comes out as it went in. Separation, focus, floor and brightness tune the split, and you can save your own presets.",
+    "features": [
+      "Tonal, transient and noise streams",
+      "Balance pad with zoom",
+      "Solo and mute for each",
+      "Eight factory presets",
+      "A and B comparison",
+      "Exact rebuild at unity"
+    ],
+    "categories": [
+      "Spectral",
+      "Sound design",
+      "Utility"
+    ],
+    "notes": [
+      "It asks the maker’s page once a day for a newer version when its window opens; you can turn this off in the About box.",
+      "An open report says the HQ button does not work on Mac."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/themightyzq/unravel-vst",
+    "manual": "https://github.com/themightyzq/unravel-vst/blob/v1.7.0/docs/USER_GUIDE.md",
+    "source": "https://github.com/themightyzq/unravel-vst"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/themightyzq/unravel-vst/blob/v1.7.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "zqsfx_ui",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "Barlow Condensed, VT323, IBM Plex Mono",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "g200kg KnobGallery knobs",
+        "licence": "CC0-1.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "924412ab29daa9b4e921d08885f3f62baeebefeb340a811f691867a36d38f8b5",
+      "bytes": 29146,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 480,
+      "height": 600,
+      "alt": "The Unravel window: a preset menu and spectrum display on top, a large square pad for tones against noise with a transient fader beside it, four knobs and solo and mute buttons below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.7.0",
+    "tag": "v1.7.0",
+    "publishedAt": "2026-12-04",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Unravel",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Unravel.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 15069248,
+        "reportedVersion": "1.7.0",
+        "components": [
+          {
+            "nativeId": "61756678:556e5276:5a515346",
+            "name": "Unravel",
+            "plugin": "Unravel"
+          }
+        ]
+      },
+      {
+        "name": "Unravel.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 15185520,
+        "reportedVersion": "1.7.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a515346556e5276",
+            "name": "Unravel",
+            "plugin": "Unravel"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 25353903,
+          "sha256": "3621cd21b8fde0c1ecd9f60cbd0c51fff1e4ba01db529cdef94c60b2fb4efd48",
+          "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.7.0/Unravel-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Unravel.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Unravel.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/themightyzq/unravel-vst",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/themightyzq/unravel-vst"
+      }
+    ]
+  }
+}
