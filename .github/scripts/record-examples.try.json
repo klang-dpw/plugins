@@ -1,0 +1,36 @@
+[
+  {
+    "id": "klang/wetreverb"
+  },
+  {
+    "id": "klang/wetreverb",
+    "sound": {
+      "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467",
+      "format": "flac"
+    },
+    "from": 0,
+    "seconds": 6.79,
+    "set": [],
+    "title": "Studio drums",
+    "listen": "A room rises behind each hit.",
+    "credit": "esares (CC0)"
+  },
+  {
+    "id": "klang/tapemachine-2"
+  },
+  {
+    "id": "klang/jcb-transient"
+  },
+  {
+    "id": "klang/zeroeq"
+  },
+  {
+    "id": "klang/swanky-amp-free"
+  },
+  {
+    "id": "klang/open-reverb"
+  },
+  {
+    "id": "klang/semitone"
+  }
+]
