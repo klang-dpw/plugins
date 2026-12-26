@@ -531,6 +531,14 @@
       "why": "It is GPL-3.0-or-later: the licence file was read at the release. GitHub’s own guess doesn’t recognise the file.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/keystone",
+      "check": "form.picture",
+      "about": "media 3f0b0a7b1ef1",
+      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
