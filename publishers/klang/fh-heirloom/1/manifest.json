@@ -1,0 +1,142 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-heirloom",
+  "revision": 1,
+  "product": {
+    "name": "FH Heirloom",
+    "maker": "Faderhaus",
+    "tagline": "Makes a clean sound feel like an old recording.",
+    "summary": "For keys, beats and samples that are too clean. Turn one big dial to lower the sample rate, then add warmth, wobble, a slow chorus and the noise of an old machine.",
+    "description": "The large dial works like tuning a radio, from full quality down to a ghostly murmur. Filters before and after it soften the edges, and bit depth and tape loss wear the sound further.\n\nBelow it are saturation in two flavours, a steady or random wobble, a chorus and thirteen kinds of noise, from cassette and vinyl to hum and shortwave. All the noise is made by the plugin, so no recordings are played.",
+    "features": [
+      "Sample rate from full down to a murmur",
+      "Tape or tube saturation",
+      "Steady or random wobble",
+      "Thirteen noises, all generated",
+      "Slow and fast chorus",
+      "Automatic gain"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Tape",
+      "Saturation"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-heirloom"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-heirloom/blob/v0.1.0/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-heirloom/blob/v0.1.0/Resources/fonts/LICENSE-SpecialElite-Apache2.txt",
+      "https://github.com/Faderhaus-vst/fh-heirloom/blob/v0.1.0/Resources/fonts/OFL-BarlowCondensed.txt",
+      "https://github.com/Faderhaus-vst/fh-heirloom/blob/v0.1.0/Resources/fonts/OFL-Yesteryear.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "0620a40dff9bb23baa59e8b592d0e477b7162776de26c2d4706966a47fbddab0",
+      "bytes": 62364,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "The FH Heirloom window: a cream panel in a wooden case like an old radio, with a glowing tuning scale, a large brown dial at the right and rows of dark knobs and switches below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-06",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Heirloom",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Heirloom.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 24484162,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617952656c63",
+            "name": "FH Heirloom",
+            "plugin": "FH Heirloom"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 11486191,
+          "sha256": "3d7770ae64800fd2e5a409cfaa04262388ceaa62b1af8b7b8b99afc05350c07a",
+          "url": "https://github.com/Faderhaus-vst/fh-heirloom/releases/download/v0.1.0/FHHeirloom-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Heirloom.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-heirloom",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-heirloom"
+      }
+    ]
+  }
+}
