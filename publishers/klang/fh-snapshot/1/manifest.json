@@ -1,0 +1,143 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-snapshot",
+  "revision": 1,
+  "product": {
+    "name": "FH Snapshot",
+    "maker": "Faderhaus",
+    "tagline": "Turns a clean sound into an old holiday picture of itself.",
+    "summary": "For keys, guitars and beats that should sound remembered rather than recorded. One slider goes from today back to 1950 and brings in noise, wobble, warmth and wear together.",
+    "description": "Six cards hold the parts: Dust for noise and crackle, Sway for wobble, Warmth for saturation, Crunch for old samplers and phones, Glow for reverb and Fade for worn tape. Each has several types, fine controls, a range of frequencies and a flicker that makes it uneven.\n\nDouble Exposure adds an echo in time with the song. Surprise me finds a new mix when you don’t want to choose.",
+    "features": [
+      "Six modules with several types each",
+      "One slider from today to 1950",
+      "Flicker for uneven, living wear",
+      "Echo in time with the song",
+      "Light and dark view, A and B",
+      "Thirteen presets"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Tape",
+      "Saturation"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "The Mac version is made with extra scripts, which are public in the maker’s mac-build repository."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-snapshot"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.0/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.0/Resources/fonts/OFL-CaveatBrush.txt",
+      "https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.0/Resources/fonts/OFL-Shrikhand.txt",
+      "https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.0/Resources/fonts/OFL-VarelaRound.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c70f9419e35eef7cec727e175f2e97b1507149581344d6466e620a3d73c35109",
+      "bytes": 78002,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1120,
+      "height": 735,
+      "alt": "The FH Snapshot window: six paper cards taped to a cream page, each with a small painted picture and sliders, a film strip for the echo below and a year counter showing 1950.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Snapshot",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Snapshot.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23842994,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb50626179536e6170",
+            "name": "FH Snapshot",
+            "plugin": "FH Snapshot"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10531392,
+          "sha256": "52cd26e968cb99abc07af6f874b8226c15854d2fb171cb3ad5f5cd04c439c759",
+          "url": "https://github.com/Faderhaus-vst/fh-snapshot/releases/download/v1.0.0/FHSnapshot-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Snapshot.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-snapshot",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-snapshot"
+      }
+    ]
+  }
+}
