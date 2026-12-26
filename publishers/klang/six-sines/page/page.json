@@ -3,7 +3,7 @@
   "product": {
     "name": "Six Sines",
     "maker": "BaconPaul",
-    "tagline": "A synthesizer of six sine waves that modulate one another",
+    "tagline": "A synthesizer of six sine waves that modulate one another.",
     "summary": "A compact synthesizer that explores phase, frequency and amplitude modulation between six operators, laid out as a matrix you can see.",
     "description": "Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.\n\nIt is small, fast and expressive, with solid support for modern controllers. A second version sends the operators to separate outputs.",
     "features": [

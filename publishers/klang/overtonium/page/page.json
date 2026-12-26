@@ -3,7 +3,7 @@
   "product": {
     "name": "Overtonium",
     "maker": "Dehli Musikk",
-    "tagline": "An additive synthesizer with thirty-two sine waves on a mixing desk",
+    "tagline": "An additive synthesizer with thirty-two sine waves on a mixing desk.",
     "summary": "Build a sound one harmonic at a time, each with its own level, tuning, envelope and movement. Good for organs, glassy pads and tones that slowly come apart into chords.",
     "description": "An additive synthesizer usually hides its many parts. This one lays them out as a mixer: a channel for each harmonic, coloured by its interval, with the same controls on every strip.\n\nStart with the tuning knobs. At one end every harmonic fits the note exactly and they melt into one tone; at the other each moves to the nearest key of the piano, and the same sound opens into a chord. Resonating strings, echo, reverb and a choice of output colours come after the mixer.",
     "features": [
