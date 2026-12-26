@@ -1,0 +1,188 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/odd-diode",
+  "revision": 1,
+  "product": {
+    "name": "ODD DIODE",
+    "maker": "SpaceKidLabs",
+    "tagline": "A distortion with a different diode for each half of the wave.",
+    "summary": "For guitars, drums and basses that want a lopsided kind of dirt. Pick one part for the top of the wave and another for the bottom, and the mismatch gives the tone.",
+    "description": "Three of the diodes behave like real ones: silicon is firm, germanium early and soft, LED late and open. Three more go wrong on purpose, choking on loud hits, dulling quiet ones, or biting thinly.\n\nBeside them, five odd harmonics can be mixed in by hand. Boost pushes much harder, the loudness stays close while you turn knobs, and the window shows both halves of the wave as they are cut.",
+    "features": [
+      "Six diodes for each side",
+      "Five odd harmonics, set one by one",
+      "Boost for 24 dB more",
+      "Loudness evened out by itself",
+      "No clicks when you change presets",
+      "18 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Guitar",
+      "Saturation"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
+      "If you automated the choice of diode in version 0.1, set that automation again."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/odd-diode",
+    "manual": "https://spacekidlabs.com/tools/odd-diode/manual",
+    "source": "https://github.com/SpacekidLabs/odd-diode"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/odd-diode/blob/v0.2.0/LICENSE",
+      "https://github.com/SpacekidLabs/odd-diode/blob/v0.2.0/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "ae5be730cc5e883193f0f1bb0c24e1da1c843a0638efc364beab6786c617d3ac",
+      "bytes": 115104,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2040,
+      "height": 1088,
+      "alt": "The ODD DIODE window: the top half lavender, the bottom half black, each with buttons for its diode and a live drawing of its half of the wave, and a band of round knobs between them.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "release": {
+    "version": "0.2.0",
+    "tag": "v0.2.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ODD DIODE",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ODD DIODE.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 8699358,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "com.spacekidlabs.odd-diode",
+            "name": "ODD DIODE",
+            "plugin": "ODD DIODE"
+          }
+        ]
+      },
+      {
+        "name": "ODD DIODE.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 8699862,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:4f644469:53704b4c",
+            "name": "ODD DIODE",
+            "plugin": "ODD DIODE"
+          }
+        ]
+      },
+      {
+        "name": "ODD DIODE.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8699358,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "53704b4c4f646444696f6465436c6970",
+            "name": "ODD DIODE",
+            "plugin": "ODD DIODE"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 13163633,
+          "sha256": "4564ee2bcaf7d11d4ea264016e8de1597b159ea5ec1c89a3815f2c1301ad2855",
+          "url": "https://github.com/SpacekidLabs/odd-diode/releases/download/v0.2.0/ODD-DIODE-0.2.0-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ODD DIODE.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "ODD DIODE.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "ODD DIODE.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/odd-diode",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/odd-diode"
+      }
+    ]
+  }
+}
