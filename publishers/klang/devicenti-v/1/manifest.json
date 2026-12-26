@@ -1,0 +1,176 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/devicenti-v",
+  "revision": 1,
+  "product": {
+    "name": "DeviceNTI V",
+    "maker": "Audio Tools",
+    "tagline": "A four-track FM groovebox for slow, smoky grooves.",
+    "summary": "For sketching a whole downtempo, trip hop or dark ambient track inside one window: bass, keys, pads and drums. Each of four tracks is an FM synth, an FM drum kit or a MIDI output.",
+    "description": "A 64-step sequencer does the arranging. Single steps can hold their own settings, play only sometimes or ratchet, and patterns chain into a song. Chord mode remembers up to eight chords you play.\n\nTape wear, dub-style echoes, reverbs and a bus compressor give the loops their haze. Knobs can be learned to a controller.",
+    "features": [
+      "Four tracks of four-operator FM",
+      "Eight-lane FM drum machine per track",
+      "64 steps with locks and conditions",
+      "Chord memory, strum and arpeggiator",
+      "Delay and reverb sends, tape on the master",
+      "82 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Drums"
+    ],
+    "notes": [
+      "Version 1.0.0 was called DeVicenti. If you installed it by hand, remove it so your host does not list the plugin twice."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/devicenti/",
+    "manual": "https://audiotools.com.ar/devicenti/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/devicenti-v1.0.2/LICENSE",
+      "https://github.com/palmereta/audio_tools/blob/devicenti-v1.0.2/plugins/devicenti/assets/fonts/Archivo-OFL.txt",
+      "https://github.com/palmereta/audio_tools/blob/devicenti-v1.0.2/plugins/devicenti/assets/fonts/Yellowtail-LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Archivo font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Yellowtail font",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "08264107b03550db17e6ba0a41c940cc9ccd87c670689dcdd91515c258e3ba6f",
+      "bytes": 98000,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1120,
+      "height": 830,
+      "alt": "The DeviceNTI V window: an orange and cream desktop box seen at an angle, with coloured blocks of knobs for four operators and a row of sixteen step keys.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "devicenti-v1.0.2",
+    "publishedAt": "2026-10-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools DeviceNTI V",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "DeviceNTI V.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 21961730,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756d75:44766374:41746c73",
+            "name": "Audio Tools DeviceNTI V",
+            "plugin": "Audio Tools DeviceNTI V"
+          }
+        ]
+      },
+      {
+        "name": "DeviceNTI V.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22022226,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7344766374",
+            "name": "Audio Tools DeviceNTI V",
+            "plugin": "Audio Tools DeviceNTI V"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 44439486,
+          "sha256": "eca84ab2243dae70ccd5bf192046255e929acb7adfd86af8b3c2dbff59548a98",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/devicenti-v1.0.2/DeviceNTI-V-1.0.2-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "DeviceNTI V.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "DeviceNTI V.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "devicenti-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
