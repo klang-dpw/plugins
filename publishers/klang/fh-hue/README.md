@@ -4,13 +4,27 @@
 
 **Moves the notes of a finished sound into your key.**
 
-![The FH Hue window: a large colour wheel of the twelve notes with the key C minor in the middle, two big rings for In Key and Color at the right and small round knobs below them.](<1/media/fh-hue.webp>)
+![A light window with a large colour wheel of the twelve notes at the left, the key in its centre. At the right are two big rings, In Key and Color, small round knobs, a rainbow range bar and two level knobs.](<2/media/window.webp>)
+
+*Coloured notes on the wheel belong to the key; click them to build your own scale.*
 
 For samples, chords and loops that don’t fit the key of your song. It listens to every semitone on its own and shifts only the notes that are outside the key.
 
 Pick one of 21 scales and chords, or click the notes in the colour wheel to build your own. You choose how much is moved, in which direction, and whether each note lands exactly on pitch. Attacks can be kept crisp.
 
 Color lets the key ring along like strings, from a soft shine to noise that becomes a chord. Three quality settings trade a cleaner sound against delay.
+
+## Hear it
+
+- **Piano aria**: [without it](<2/media/piano-aria-before.flac>), [with it](<2/media/piano-aria.flac>). The major-key piece is moved towards minor. Set to: Key G, Scale Minor, Snap 50 %.
+- **Ringing guitar**: [without it](<2/media/ringing-guitar-before.flac>), [with it](<2/media/ringing-guitar.flac>). Notes of the key ring on behind the playing. Set to: Color 65 %, Decay 2.50 s ms.
+
+## Good for
+
+- A sample that clashes with your key
+- Turning major chords into minor ones
+- Fitting a finished loop to a song
+- Letting the key ring on like strings
 
 ## What it offers
 
@@ -20,6 +34,19 @@ Color lets the key ring along like strings, from a soft shine to noise that beco
 - The key can ring along as colour
 - Limits itself to a range of frequencies
 - Quality settings from no delay to 85 ms
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Key | Chooses the root note of the key to move into. |
+| Scale | Chooses which scale or chord the notes are moved into. |
+| Direction | Sets whether stray notes move up, down or to the nearest. |
+| In Key | Moves more of the stray notes into the key. |
+| Snap | Pulls each note more exactly onto pitch. |
+| Punch | Keeps the attacks crisper. |
+| Color | Lets the notes of the key ring along more. |
+| Mix | Brings in more of the shifted sound over the original. |
 
 ## Facts
 
@@ -36,7 +63,7 @@ Color lets the key ring along like strings, from a soft shine to noise that beco
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-hue](<https://github.com/Faderhaus-vst/fh-hue>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 23 MB |
-| Package | `klang/fh-hue`, revision 1 |
+| Package | `klang/fh-hue`, revision 2 |
 
 ## Before it is installed
 

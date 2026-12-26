@@ -4,13 +4,21 @@
 
 **Turns recorded music into MIDI notes.**
 
-![The NeuralNote window with a song in it: its waveform above, and the notes it found below, in one colour for each instrument](<2/media/neuralnote.webp>)
+![A dark window listing four instruments on the left, a grey waveform across the top, and a piano roll of teal, blue, purple and grey notes beside a keyboard.](<3/media/window.webp>)
+
+*Each instrument has its own colour in the piano roll, under the recording's waveform.*
 
 Record or drop in a piece of audio, and get its notes back in a piano roll, sorted by instrument. Drag them onto a track, or save them as a MIDI file.
 
 NeuralNote listens to a recording and writes down what is played, also when several instruments play at once. You can hear the result beside the original while it is still being worked out, with a level, mute and solo for each instrument.
 
 The work is done on your own Mac, on its graphics processor where there is one that suits, and the audio never leaves it. How long it takes depends on the size of the model you choose and on the machine.
+
+## Good for
+
+- Working out the notes of a recording
+- Getting parts of a band recording as MIDI
+- Turning a played idea into editable notes
 
 ## What it offers
 
@@ -19,6 +27,13 @@ The work is done on your own Mac, on its graphics processor where there is one t
 - Built-in synthesizer to check the result
 - Drag the notes out as MIDI
 - Opens WAV, AIFF, FLAC, MP3 and OGG files
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mix | Moves playback from the original recording toward the transcribed notes. |
+| Master Gain | Raises the playback level. |
 
 ## Facts
 
@@ -39,7 +54,7 @@ The work is done on your own Mac, on its graphics processor where there is one t
 | Newer versions are looked for at | [github.com/DamRsn/NeuralNote](<https://github.com/DamRsn/NeuralNote>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 86 MB |
-| Package | `klang/neuralnote`, revision 2 |
+| Package | `klang/neuralnote`, revision 3 |
 
 ## Good to know
 

@@ -4,13 +4,27 @@
 
 **A tempo delay with ping-pong, tape wear and ducking.**
 
-![The Open Delay window: a dark panel with a large drawing of the left and right echoes and meters above knobs for time, feedback and mix.](<1/media/open-delay.webp>)
+![A dark window with a large drawing of echoes as blue bars above the middle line and orange bars below, level meters at the right and three panels of knobs.](<2/media/window.webp>)
+
+*Blue bars show the left echoes and orange bars the right ones, placed in time.*
 
 For slapbacks, dotted eighths and long dubby trails that stay in time with the song. The echoes are drawn on screen, so you can see where each one will land.
 
 Echoes can run in stereo, bounce from side to side or keep separate left and right times. Filters in the feedback path make every repeat thinner and darker.
 
 Wow, drive and a darker chip style voicing add age, and ducking clears space while you play.
+
+## Hear it
+
+- **Wandering voice**: [without it](<2/media/wandering-voice-before.flac>), [with it](<2/media/wandering-voice.flac>). The echoes swap sides and waver as they fade. Set to: Mode Ping-pong, Wow & flutter 45%, Tape drive 40%, Feedback 55%.
+- **Guitar slapback**: [without it](<2/media/guitar-slapback-before.flac>), [with it](<2/media/guitar-slapback.flac>). One quick echo sits right behind each note. Set to: Sync Off, Time 110.0 ms, Feedback 10%, Mix 40%.
+
+## Good for
+
+- Slapback on a voice or guitar
+- Dotted eighths that stay in time
+- Long dubby trails with worn repeats
+- Echoes that duck while you play
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Wow, drive and a darker chip style voicing add age, and ducking clears space whi
 - Wow, drive and modulation
 - Ducking and width
 - Factory and user presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Note | Chooses the echo's note length when synced to the song. |
+| Feedback | Makes the echoes repeat more times. |
+| Mix | Makes the echoes louder against the dry sound. |
+| High cut | Raising it keeps the repeats brighter. |
+| Wow & flutter | Makes the pitch of the echoes waver more. |
+| Tape drive | Adds more drive to the echoes. |
+| Duck | Turns the echoes down more while you play. |
 
 ## Facts
 
@@ -37,7 +63,7 @@ Wow, drive and a darker chip style voicing add age, and ducking clears space whi
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-delay](<https://github.com/hamelatoire-plugins/open-delay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 64 MB |
-| Package | `klang/open-delay`, revision 1 |
+| Package | `klang/open-delay`, revision 2 |
 
 ## Before it is installed
 

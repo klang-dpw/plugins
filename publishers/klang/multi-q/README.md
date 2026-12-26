@@ -4,13 +4,27 @@
 
 **One equalizer, three characters: clean digital, British console and tube.**
 
-![The Multi-Q window with a few bands set](<1/media/editor.webp>)
+![A black window with a large graph of coloured curves and numbered band points under a white sum curve, level meters at both sides, a row of band frequencies and a strip of knobs at the bottom.](<2/media/window.webp>)
+
+*Drag the numbered points; the white line shows what all the bands do together.*
 
 An eight-band equalizer that switches between a precise digital mode, a console mode and a warm tube mode, with a real-time analyzer and draggable bands.
 
 In its digital mode Multi-Q is a modern parametric equalizer: eight coloured bands on a large graph, each with its own routing to left, right, mid or side, and dynamics per band when a static cut is too much.
 
 Switch the mode and the same window becomes a console equalizer with two voicings or a tube equalizer with harmonic colour. It suits anyone who would rather learn one plugin well than open three.
+
+## Hear it
+
+- **Clean guitar**: [without it](<2/media/clean-guitar-before.flac>), [with it](<2/media/clean-guitar.flac>). Less mud low down and more sparkle on top. Set to: Band 3 Gain -8.0, Band 3 Frequency 300.0​000000, Band 6 Gain 8.0, Band 6 Frequency 5000.0​009766.
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The low end gets bigger and the boxy middle drops back. Set to: Band 2 Gain 6.0, Band 4 Gain -7.0, Band 6 Gain 5.0.
+
+## Good for
+
+- Clearing mud from a crowded track
+- Adding sparkle to a dull recording
+- Shaping mid and side separately
+- Taming a band only when it jumps out
 
 ## What it offers
 
@@ -20,6 +34,17 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 - Real-time spectrum analyzer, before or after the EQ
 - Per-band saturation
 - Oversampling for high-frequency accuracy
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band 2 Gain | Boosts the low end. |
+| Band 3 Gain | Boosts the area around this band's frequency. |
+| Band 3 Frequency | Moves the band's point of action higher. |
+| Band 3 Q | Narrows the range the band works on. |
+| Band 6 Gain | Boosts the upper range around this band's frequency. |
+| Band 3 Saturation | Chooses the kind of harmonic colour added by the band. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/multi-q`, revision 1 |
+| Package | `klang/multi-q`, revision 2 |
 
 ## Before it is installed
 

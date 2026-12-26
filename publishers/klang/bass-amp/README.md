@@ -4,13 +4,28 @@
 
 **A whole bass rig in one window, from tuner to looper.**
 
-![The Bass Amp window: rows of coloured pedals above and below a silver amplifier head with glowing tubes, a tuner, an equalizer with faders, level bars and a strip with player, looper and metronome.](<1/media/bass-amp.webp>)
+![A gold-brown window of dark panels. Coloured pedals run along the top and lower right, a silver amp head with glowing tubes sits in the middle, with a green tuner, level meters, an equalizer and a bottom strip for player, looper and metronome.](<2/media/window.webp>)
+
+*The amp head sits in the middle, with pedals above and below and the tuner at left.*
 
 For practising, writing and recording bass without a real amp. Pick one of the ready sounds, or build your own from pedals, seven amps, a cabinet and an equalizer.
 
 The amps run from clean and modern to round, old and tube-driven, and you can load a neural capture or a cabinet impulse of your own. Pedals are dragged into the order you like, and each has a few settings to start from.
 
 For practice there is a player for backing tracks, a four-track looper, a metronome and a tuner. Hover over anything for a second and it tells you what it does.
+
+## Hear it
+
+- **Amp and cabinet**: [without it](<2/media/octave-below-before.flac>), [with it](<2/media/amp-and-cabinet.flac>). The clean direct bass turns into an amp in a room. Set to: Gain 6.0.
+- **Fuzz bass**: [without it](<2/media/fuzz-bass-before.flac>), [with it](<2/media/fuzz-bass.flac>). The notes turn thick and buzzing. Set to: Fuzz On On, Fuzz 75 %.
+- **Octave below**: [without it](<2/media/octave-below-before.flac>), [with it](<2/media/octave-below.flac>). A lower voice follows each note. Set to: Octaver On On, Octaver Sub 90 %.
+
+## Good for
+
+- Recording bass at home without an amp
+- Trying pedal orders while writing a line
+- Practising along with a backing track
+- Looping an idea and playing over it
 
 ## What it offers
 
@@ -20,6 +35,19 @@ For practice there is a player for backing tracks, a four-track looper, a metron
 - Looper, player, metronome and tuner
 - 24 presets, matched in loudness
 - MIDI learn for knobs, switches and pads
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Amp Model | Switches between the amps, or loads your own capture. |
+| Gain | Drives the amp harder. |
+| Bass | Adds weight to the low end. |
+| Mid | Brings the middle of the bass forward. |
+| Treble | Adds brightness and string detail. |
+| Cabinet | Chooses the speaker cabinet, or takes it away. |
+| DI Blend | Mixes more of the direct bass in beside the amp. |
+| Master | Makes the whole output louder. |
 
 ## Facts
 
@@ -39,7 +67,7 @@ For practice there is a player for backing tracks, a four-track looper, a metron
 | Newer versions are looked for at | [github.com/Weylland/bass-amp](<https://github.com/Weylland/bass-amp>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/bass-amp`, revision 1 |
+| Package | `klang/bass-amp`, revision 2 |
 
 ## Before it is installed
 

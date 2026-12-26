@@ -4,13 +4,27 @@
 
 **A modelled gayageum, the Korean zither with twelve strings and movable bridges.**
 
-![The GayageumSynth window: a title bar with a switch between two play modes, twelve upright faders, one for each string’s bridge, and knobs for damping, body and pluck.](<1/media/gayageumsynth.webp>)
+![A dark window with blue accents: twelve upright faders in a row, numbered and named with notes, three round knobs under Tone at the right and two dimmed knobs under Doubling.](<2/media/window.webp>)
+
+*Each of the twelve faders is one string's bridge, with its note named above.*
 
 For plucked lines with the colour of a gayageum, without any samples. Play the twelve strings as they are tuned on the instrument, or play freely across the keyboard.
 
 In Traditional mode an octave of keys plays the twelve strings, and a fader for each moves its bridge to set the pitch. Free Play gives every note its own pitch, up to sixteen at once, with an optional detuned second string.
 
 Damping, body resonance and the sharpness of the pluck shape the tone.
+
+## Hear it
+
+- **Twelve strings**: [listen](<2/media/twelve-strings.flac>), [the notes](<2/media/twelve-strings.mid>). Single plucks ring out across the traditional tuning.
+- **Doubled strings**: [listen](<2/media/doubled-strings.flac>), [the notes](<2/media/doubled-strings.mid>). Two slightly detuned strings sound on every note. Set to: Free Play Mode On, Double Strings On.
+
+## Good for
+
+- Plucked melodies with a Korean zither colour
+- Quiet parts for film and game scenes
+- Sparse lines that let single strings ring
+- Retuning strings by moving their bridges
 
 ## What it offers
 
@@ -19,6 +33,17 @@ Damping, body resonance and the sharpness of the pluck shape the tone.
 - Body resonance and damping
 - Blend from soft to bright plucks
 - Detuned double strings in Free Play
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Excitation Type | Blends the pluck between soft and bright. |
+| Damping | Changes how long the plucked strings ring. |
+| Body Resonance | Brings out more of the instrument's body. |
+| Free Play Mode | Gives every key its own pitch instead of twelve strings. |
+| Double Strings | Adds a second string to each note in Free Play. |
+| Double Detune | Sets the second string further from the first in pitch. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ Damping, body resonance and the sharpness of the pluck shape the tone.
 | Newer versions are looked for at | [github.com/dhilowitz/GayageumSynth](<https://github.com/dhilowitz/GayageumSynth>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/gayageum`, revision 1 |
+| Package | `klang/gayageum`, revision 2 |
 
 ## Good to know
 

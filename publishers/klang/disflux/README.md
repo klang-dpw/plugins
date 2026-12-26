@@ -4,13 +4,27 @@
 
 **Smears the attack of a sound into a zap, a chirp or a thicker punch.**
 
-![The Disflux window: a dark panel with an oscilloscope and large knobs for the dispersion controls.](<1/media/disflux.webp>)
+![A small slate-grey window with a black oscilloscope showing two white waveforms in the middle, round knobs with green arcs at both sides and a frequency slider below.](<2/media/window.webp>)
+
+*The scope in the middle shows the waveform, with Amount and Spread left, Mix and Pinch right.*
 
 For kicks, basses and synth stabs that need a new kind of snap. It delays some frequencies more than others, which changes the shape of each hit without changing its tone much.
 
 A chain of all pass filters does the work. Amount and spread set how strong it is, while frequency and pinch say where in the range it happens.
 
 A built in scope shows the change to the waveform, and there are presets and colour themes. Small amounts add punch, large ones turn a kick into a laser.
+
+## Hear it
+
+- **Zapping kick**: [without it](<2/media/zapping-kick-before.flac>), [with it](<2/media/zapping-kick.flac>). Each kick turns into a falling zap. Set to: Amount 48, Frequency 100.
+- **Punchy synth bass**: [without it](<2/media/punchy-synth-bass-before.flac>), [with it](<2/media/punchy-synth-bass.flac>). The start of each note gets a new snap. Set to: Amount 10, Frequency 150.
+
+## Good for
+
+- Turning a kick into a laser zap
+- Adding punch to a soft bass
+- New snap for synth stabs
+- Changing a hit's shape, not much its tone
 
 ## What it offers
 
@@ -19,6 +33,16 @@ A built in scope shows the change to the waveform, and there are presets and col
 - Built in oscilloscope
 - Presets
 - Colour themes
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Amount | Strengthens the smear, from added punch to a laser zap. |
+| Frequency | Moves the effect higher up in the range. |
+| Spread | Spreads the effect wider, changing how strong the chirp is. |
+| Pinch | Tightens the effect around its place in the range. |
+| Mix | Brings in more of the processed sound. |
 
 ## Facts
 
@@ -38,7 +62,7 @@ A built in scope shows the change to the waveform, and there are presets and col
 | Newer versions are looked for at | [github.com/Dimethoxy/Disflux](<https://github.com/Dimethoxy/Disflux>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/disflux`, revision 1 |
+| Package | `klang/disflux`, revision 2 |
 
 ## Good to know
 

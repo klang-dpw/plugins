@@ -4,13 +4,22 @@
 
 **A spectrum, loudness and phase meter for checking a mix.**
 
-![The Spectrum Analyzer window: a large spectrum curve with menus above it, two tall level meters on the right, and correlation, peak and loudness readings along the bottom.](<1/media/spectrum-analyzer.webp>)
+![A dark window with a blue spectrum of narrow peaks in a large grid, two tall green and yellow level meters on the right, and readings along the bottom.](<2/media/window.webp>)
+
+*The blue curve shows the spectrum; correlation, true peak and loudness readings run along the bottom.*
 
 For seeing where the energy sits and how loud a mix is before you send it out. It shows the spectrum, loudness, true peak and stereo correlation in one window and leaves the sound untouched.
 
 You can look at the stereo signal, its mono sum, the middle or the sides, tilt the curve so a balanced mix reads flatter, and hold peaks to compare.
 
 Loudness is shown over short and long stretches along with its range, with three meter scales to mix against.
+
+## Good for
+
+- Seeing where a mix piles up energy
+- Checking loudness and true peak before release
+- Spotting stereo trouble that mono would reveal
+- Comparing middle and sides of a mix
 
 ## What it offers
 
@@ -20,6 +29,17 @@ Loudness is shown over short and long stretches along with its range, with three
 - Stereo correlation
 - Stereo, mono, mid and side views
 - K-12, K-14 and K-20 meter scales
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Channel Mode | Chooses whether you view stereo, mono, middle or sides. |
+| FFT Resolution | Shows finer detail in frequency. |
+| Slope | Tilts the drawn curve, raising the highs against the lows. |
+| Smoothing | Makes the curve move more calmly. |
+| Peak Hold | Keeps the highest peaks on screen for comparison. |
+| K-System Type | Chooses the meter scale that you mix against. |
 
 ## Facts
 
@@ -40,7 +60,7 @@ Loudness is shown over short and long stretches along with its range, with three
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/spectrum-analyzer`, revision 1 |
+| Package | `klang/spectrum-analyzer`, revision 2 |
 
 ## Before it is installed
 

@@ -1,0 +1,318 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/drum-foundry",
+  "revision": 2,
+  "product": {
+    "name": "Drum Foundry",
+    "maker": "Theres Tears Records",
+    "tagline": "Draw your own kicks and snares, layer by layer, right over the waveform.",
+    "summary": "For making kick and snare sounds from scratch or around your own samples. You draw how pitch and loudness move over the hit, and add noise, clicks and effects until it sits right.",
+    "description": "Body, noise and click layers can each be synthesised or played from a sample, with three more layers on top. Many body styles cover soft, wooden, folded and hard clipped drums.\n\nThe effects, two drives, EQ, two compressors, two clippers and a gated reverb, can be dragged into any order. A spectrum view shows what leaves the plugin.",
+    "features": [
+      "Drawn pitch and level curves",
+      "Up to six layers, synthesised or sampled",
+      "Reorderable effects chain",
+      "Three LFOs you drag onto knobs",
+      "Built-in sample browser",
+      "Factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "It adds about 2 ms of latency.",
+      "An early version, 0.1.1."
+    ],
+    "goodFor": [
+      "Kicks and snares made from scratch",
+      "Layering synthesis around your own samples",
+      "Drawing exactly how a hit falls in pitch"
+    ],
+    "controls": [
+      {
+        "name": "Tune",
+        "does": "Raises the pitch of the drum's body."
+      },
+      {
+        "name": "Length",
+        "does": "Makes the whole hit last longer."
+      },
+      {
+        "name": "Noise Level",
+        "does": "Brings up the noise layer."
+      },
+      {
+        "name": "Click Level",
+        "does": "Brings up the click at the start."
+      },
+      {
+        "name": "Drive 2",
+        "does": "Pushes the second drive harder."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more of the gated reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://therestears.com",
+    "manual": null,
+    "source": "https://github.com/donjmilligan/drum-foundary"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/donjmilligan/drum-foundary/blob/v0.1.1/LICENSE",
+      "https://github.com/donjmilligan/drum-foundary/blob/v0.1.1/NOTICE",
+      "https://github.com/donjmilligan/drum-foundary/blob/v0.1.1/libs/CloudSeedCore/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Cloud Seed",
+        "licence": "MIT"
+      },
+      {
+        "name": "Inter and Archivo fonts",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Maker’s logo images",
+        "licence": "LicenseRef-All-Rights-Reserved"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "62caf5704c03521dce0f6cbb4a46a652ca4b602bf5aff5ece25e4a06ec7cd805",
+      "bytes": 168976,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2880,
+      "height": 1760,
+      "alt": "A dark window with layer knobs in blue and pink across the top, a large waveform with a blue pitch line in the middle, and drive, spectrum, output and master panels below.",
+      "caption": "The blue line over the waveform is the drawn pitch; layers sit above it.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "1c547a4900a7ac275d896e7286573abd8f5dfaa6a0a43a757d5748465f8c9a92",
+      "bytes": 423926,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wired snare",
+      "alt": "A snare with its noisy wires, then more room.",
+      "plugin": "Drum Foundry",
+      "version": "0.1.1",
+      "settings": "Key Track Off, Reverb Mix 20%",
+      "matched": true,
+      "before": null,
+      "notes": "5fbd4bcce83d218ef398b4babfe9ca99d5fed289d18d5394575f48f075474685",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "520451660",
+            "name": "Key Track",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "1213107897",
+            "name": "Reverb Mix",
+            "value": 0.20000000298023224,
+            "says": "20%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:44726631:4d6c676e"
+      }
+    },
+    {
+      "sha256": "5fbd4bcce83d218ef398b4babfe9ca99d5fed289d18d5394575f48f075474685",
+      "bytes": 133,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "8e2ce5682885ed79d6c88885bed4d80ab5f36faed1b175ccc3fc0476ea177530",
+      "bytes": 185964,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 384000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Built kick",
+      "alt": "The same window, now making a low kick.",
+      "plugin": "Drum Foundry",
+      "version": "0.1.1",
+      "settings": "Key Track Off, Body Style Kick, Tune 52 Hz, Noise Level -inf, Length 500 ms",
+      "matched": true,
+      "before": null,
+      "notes": "117fa577cf77fbfcf1190df1c58a466dc0bda155b5d6f841aef38d03d027a02e",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "520451660",
+            "name": "Key Track",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "1241950511",
+            "name": "Body Style",
+            "value": 4,
+            "says": "Kick"
+          },
+          {
+            "id": "3571704",
+            "name": "Tune",
+            "value": 0.38288605213165283,
+            "says": "52 Hz"
+          },
+          {
+            "id": "1354425482",
+            "name": "Noise Level",
+            "value": 0,
+            "says": "-inf"
+          },
+          {
+            "id": "1041119974",
+            "name": "Length",
+            "value": 0.5533686280250549,
+            "says": "500 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:44726631:4d6c676e"
+      }
+    },
+    {
+      "sha256": "117fa577cf77fbfcf1190df1c58a466dc0bda155b5d6f841aef38d03d027a02e",
+      "bytes": 202,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-10-12",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Drum Foundry",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Drum Foundry.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 27654886,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "61756d75:44726631:4d6c676e",
+            "name": "Drum Foundry",
+            "plugin": "Drum Foundry"
+          }
+        ]
+      },
+      {
+        "name": "Drum Foundry.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 28245474,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d6c676e44726631",
+            "name": "Drum Foundry",
+            "plugin": "Drum Foundry"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 31020501,
+          "sha256": "8f9d205f00f1ac198e51a4caa050a184405a79f6b5a23c5ae54e22ca44e0a224",
+          "url": "https://github.com/donjmilligan/drum-foundary/releases/download/v0.1.1/DrumFoundry-0.1.1-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Drum Foundry.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Drum Foundry.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/donjmilligan/drum-foundary",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/donjmilligan/drum-foundary"
+      }
+    ]
+  }
+}

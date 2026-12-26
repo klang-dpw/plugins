@@ -1,0 +1,259 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/clipper-73",
+  "revision": 2,
+  "product": {
+    "name": "Clipper 73",
+    "maker": "Anotr Fuckn Plugn",
+    "tagline": "One red knob that pushes a sound into an old console and rounds its peaks.",
+    "summary": "For drums, bass or a voice that should come forward without getting peaky. Turn the one knob until the display shows a few decibels shaved off, and stop there.",
+    "description": "It copies the first stage of a classic British console channel, followed by a soft clipper that treats the two sides of the wave a little differently. The level stays the same as you turn, so you hear the change and not the loudness.\n\nA little weight in the lowest notes and a small difference between left and right come with it, as they do in the original.",
+    "features": [
+      "One gain knob",
+      "Shows how much was clipped",
+      "Oversampling up to 8 times, or off",
+      "Type a value by double-clicking",
+      "Resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Distortion",
+      "Mastering"
+    ],
+    "notes": [
+      "It looks for a new version on GitHub only when you press the button in the about box."
+    ],
+    "goodFor": [
+      "Drums that should come forward without peaks",
+      "A bass that needs more body up front",
+      "A voice that pokes out too sharply"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Pushes the sound harder, so more of its peaks are rounded."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Creme74/Clipper-73",
+    "manual": null,
+    "source": "https://github.com/Creme74/Clipper-73"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Creme74/Clipper-73/blob/v1.0/LICENSE",
+      "https://github.com/Creme74/Clipper-73/blob/v1.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "35fdf87a67fbad0845acbc1ab70e98bc8884e31c85e8abade609368919580a65",
+      "bytes": 246750,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 928,
+      "height": 812,
+      "alt": "A worn blue-grey metal plate with a screw in each corner. A large red knob with a numbered scale sits at the left, two black displays with amber digits at the right, under a blue label.",
+      "caption": "Turn the red knob and watch the Clipped display at its right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "0149c632529634bf190dc99a8edfe93d6f5d68b8746d71ef1bdede15708a878f",
+      "bytes": 827617,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The sharp hits are rounded and the drums come forward.",
+      "plugin": "Clipper 73",
+      "version": "1.0",
+      "settings": "Gain +75.00",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3165055",
+            "name": "Gain",
+            "value": 0.9444444179534912,
+            "says": "+75.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:43373370:416e4670"
+      }
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "36f30a073c13b317361542a7e021e135a7bee670428adb688a3f453e9896c832",
+      "bytes": 238203,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry bass",
+      "alt": "The bass gets denser as its peaks are rounded.",
+      "plugin": "Clipper 73",
+      "version": "1.0",
+      "settings": "Gain +60.00",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3165055",
+            "name": "Gain",
+            "value": 0.7777777910232544,
+            "says": "+60.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:43373370:416e4670"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0",
+    "tag": "v1.0",
+    "publishedAt": "2026-11-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Clipper 73",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Clipper 73.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14280155,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:43373370:416e4670",
+            "name": "Clipper 73",
+            "plugin": "Clipper 73"
+          }
+        ]
+      },
+      {
+        "name": "Clipper 73.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 14364270,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb416e467043373370",
+            "name": "Clipper 73",
+            "plugin": "Clipper 73"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 15836529,
+          "sha256": "1884ac7adec5a22c2c247ac86f2ee98d8a61eebaa6069800e797cf7bc59804c1",
+          "url": "https://github.com/Creme74/Clipper-73/releases/download/v1.0/Clipper-73-1.0.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Clipper 73.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Clipper 73.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Creme74/Clipper-73",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Creme74/Clipper-73"
+      }
+    ]
+  }
+}

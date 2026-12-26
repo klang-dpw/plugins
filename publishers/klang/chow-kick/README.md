@@ -4,13 +4,26 @@
 
 **A kick drum synthesizer built from an old drum machine circuit.**
 
-![The ChowKick window at its default settings](<1/media/editor.webp>)
+![A blue-grey window with a pulse display on the left and a filter curve on the right, rows of grey knobs with orange rings, a level slider and a keyboard below.](<2/media/window.webp>)
+
+*Watch the two displays: the pulse on the left strikes the filter on the right.*
 
 A dedicated kick drum instrument that shapes a pulse and sends it through a tuned resonant filter, the way early drum machines did.
 
 ChowKick models how the circuit makes the sound. A pulse with adjustable width, decay and noise hits a resonant filter, and the filter rings as the drum. The two displays show pulse and filter as you tune them.
 
 Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Bounce, tone and tightness take it from soft to hard.
+
+## Hear it
+
+- **Ringing kick**: [listen](<2/media/ringing-kick.flac>), [the notes](<2/media/bouncing-kick.mid>). A round, pitched kick on each beat. Set to: Frequency 60.00 Hz, Q 0.70.
+- **Bouncing kick**: [listen](<2/media/bouncing-kick.flac>), [the notes](<2/media/bouncing-kick.mid>). The same drum, with a bounce in each hit. Set to: Bouncy.
+
+## Good for
+
+- Kicks built like an early drum machine
+- Bass lines that follow the keyboard
+- Tuning a kick to your song
 
 ## What it offers
 
@@ -20,6 +33,19 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 - Portamento and polyphony
 - Tuning support
 - Factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Frequency | Raises the pitch at which the drum rings. |
+| Q | Makes the filter ring longer and clearer. |
+| Damping | Damps the ringing of the filter more. |
+| Tight | Tightens the hit. |
+| Bounce | Adds more bounce to the hit. |
+| Tone | Lets more of the upper end through. |
+| Pulse Width \[ms\] | Makes the pulse that strikes the filter longer. |
+| Noise Amount | Adds more noise to the strike. |
 
 ## Facts
 
@@ -40,7 +66,7 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/ChowKick](<https://github.com/Chowdhury-DSP/ChowKick>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/chow-kick`, revision 1 |
+| Package | `klang/chow-kick`, revision 2 |
 
 ## Good to know
 

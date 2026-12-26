@@ -4,13 +4,22 @@
 
 **See your sound as a waveform, a stereo field or a spectrum.**
 
-![The Signalizer window with its stereo scope, with a signal playing](<1/media/signalizer.webp>)
+![A black window with a tangle of bright green lines around the centre of two crossing axes, marked left and right at the corners, with thin meters along the right and bottom edges.](<2/media/window.webp>)
+
+*The stereo scope draws the signal: the corners mark left and right.*
 
 For finding out what you hear. An oscilloscope, a stereo scope and a spectrum analyser share one window and leave the sound alone.
 
 The oscilloscope can lock on to a note, so that a bass line stands still while you look at it. The spectrum shows a line graph or a spectrogram over time, and lets you choose how it trades detail in pitch for detail in time.
 
 Every view can be zoomed, coloured and set up closely, and the settings saved as presets. Move the pointer to the top of its window for the views and their settings.
+
+## Good for
+
+- Checking how wide a mix is
+- Watching a bass wave stand still
+- Finding where in the spectrum something sits
+- Comparing several tracks in one view
 
 ## What it offers
 
@@ -20,6 +29,16 @@ Every view can be zoomed, coloured and set up closely, and the settings saved as
 - Several tracks compared in one view
 - Built-in signal generator
 - Presets for each view
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| VS.OpMode | Switches the stereo scope between Lissajous and polar views. |
+| VS.InputGain | Draws the signal larger in the stereo scope. |
+| OS.WindowSize | Shows a longer stretch of time in the oscilloscope. |
+| OS.TrgMode | Chooses how the oscilloscope locks the wave in place. |
+| SC.DispMode | Switches the spectrum between a line graph and colours over time. |
 
 ## Facts
 
@@ -40,7 +59,7 @@ Every view can be zoomed, coloured and set up closely, and the settings saved as
 | Newer versions are looked for at | [github.com/jthorborg/signalizer](<https://github.com/jthorborg/signalizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/signalizer`, revision 1 |
+| Package | `klang/signalizer`, revision 2 |
 
 ## Before it is installed
 

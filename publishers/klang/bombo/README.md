@@ -4,13 +4,26 @@
 
 **A kick drum and the rumble behind it, in one unruly machine.**
 
-![The Bombo window: a rusty bomb-shaped panel with rows of knobs on coloured stripes and a green scope on top](<1/media/bombo.webp>)
+![A rusty, bomb-shaped panel with a green scope on top, columns of knobs on coloured stripes in the middle and six larger knobs on the orange nose.](<2/media/window.webp>)
+
+*Each coloured column is one stage, from the two voices to ducking.*
 
 For kicks that carry a whole track, from a short thump to a long, dark rumble. Shape the hit and its tail together, so the two never fight.
 
 Two voices make the kick: a deep one with a falling pitch, and a second that is a synthesizer or a sample of yours. After them come drive, a filter, a delay and a reverb, which you can put in another order.
 
 The effects can duck out of the way of each hit, which gives the rolling bass of hard techno. When there are too many knobs, the six on the nose change several things at once.
+
+## Hear it
+
+- **Short thump**: [listen](<2/media/short-thump.flac>), [the notes](<2/media/rolling-rumble.mid>). A tight, dry hit on each beat. Set to: Delay Mix 0.00, Reverb Mix 0.00, Amp Decay 300 ms.
+- **Rolling rumble**: [listen](<2/media/rolling-rumble.flac>), [the notes](<2/media/rolling-rumble.mid>). A dark tail swells back between the kicks. Set to: Reverb Mix 0.45, Reverb Decay 0.75, Duck Routing AB, Duck Depth 0.90, Duck Rel 180 ms.
+
+## Good for
+
+- Kicks that carry a whole track
+- Long, dark rumbles for hard techno
+- Layering a sample with a synth kick
 
 ## What it offers
 
@@ -20,6 +33,18 @@ The effects can duck out of the way of each hit, which gives the rolling bass of
 - Six knobs that each change several things
 - Bounces the kick to a WAV or AIFF file
 - Ten factory presets and seven looks
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Pitch Start | Starts each hit at a higher pitch. |
+| Pitch Decay | Makes the pitch take longer to fall. |
+| Amp Decay | Makes each kick ring longer. |
+| Drive | Pushes the kick harder into distortion. |
+| Reverb Mix | Adds more reverb behind the hit. |
+| Delay Mix | Adds more echoes after the hit. |
+| Duck Depth | Pulls the effects down further under each hit. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ The effects can duck out of the way of each hit, which gives the rolling bass of
 | Newer versions are looked for at | [github.com/hyperfocusdsp/bombo](<https://github.com/hyperfocusdsp/bombo>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 106 MB |
-| Package | `klang/bombo`, revision 1 |
+| Package | `klang/bombo`, revision 2 |
 
 ## Good to know
 

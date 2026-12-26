@@ -1,0 +1,312 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-snapshot",
+  "revision": 2,
+  "product": {
+    "name": "FH Snapshot",
+    "maker": "Faderhaus",
+    "tagline": "A lo-fi effect that ages a sound with noise, wobble and wear.",
+    "summary": "For keys, guitars and beats that should sound remembered rather than recorded. One slider goes from today back to 1950 and brings in noise, wobble, warmth and wear together.",
+    "description": "Six cards hold the parts: Dust for noise and crackle, Sway for wobble, Warmth for saturation, Crunch for old samplers and phones, Glow for reverb and Fade for worn tape. Each has several types, fine controls, a range of frequencies and a flicker that makes it uneven.\n\nDouble Exposure adds an echo in time with the song. Surprise me finds a new mix when you don’t want to choose.",
+    "features": [
+      "Six modules with several types each",
+      "One slider from today to 1950",
+      "Flicker for uneven, living wear",
+      "Echo in time with the song",
+      "Light and dark view, A and B",
+      "Thirteen presets"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Tape",
+      "Saturation"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "The Mac version is made with extra scripts, which are public in the maker’s mac-build repository."
+    ],
+    "goodFor": [
+      "Keys that should sound remembered",
+      "Ageing a clean guitar or beat",
+      "Noise, wobble and wear in one place"
+    ],
+    "controls": [
+      {
+        "name": "Vintage",
+        "does": "Takes all the ageing further back, from today towards 1950."
+      },
+      {
+        "name": "Dust Amount",
+        "does": "Adds more noise and crackle."
+      },
+      {
+        "name": "Sway Amount",
+        "does": "Makes the pitch and movement wobble more."
+      },
+      {
+        "name": "Warmth Amount",
+        "does": "Adds more saturation."
+      },
+      {
+        "name": "Crunch Amount",
+        "does": "Adds more of the old sampler or telephone grit."
+      },
+      {
+        "name": "Glow Amount",
+        "does": "Adds more spring, plate or room reverb."
+      },
+      {
+        "name": "Fade Amount",
+        "does": "Makes the sound more worn, like old tape."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-snapshot"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.0/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.0/Resources/fonts/OFL-CaveatBrush.txt",
+      "https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.0/Resources/fonts/OFL-Shrikhand.txt",
+      "https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.0/Resources/fonts/OFL-VarelaRound.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "4e1767bd4528bf9dc03ce7dfb63c1964fb8e12a0b2521a0621263cd168b47fc5",
+      "bytes": 184800,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2240,
+      "height": 1470,
+      "alt": "A cream window with six paper cards taped side by side, each with a small coloured picture and sliders. Below are a film strip of echoes and a counter showing 1950 beside a slider.",
+      "caption": "Six cards hold the kinds of wear; the year slider at the bottom moves them together.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c84a8ac4fd46ecd71836ab496db7954feda0532594df64001a1b6a1947093ced",
+      "bytes": 639655,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Old guitar",
+      "alt": "Crackle, wobble and warmth settle over the clean guitar.",
+      "plugin": "FH Snapshot",
+      "version": "1.0.0",
+      "settings": "Dust Amount 40 %, Dust Type Vinyl 1, Sway Amount 55 %, Warmth Amount 50 %, Fade Amount 40 %",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2015392182",
+            "name": "Dust Amount",
+            "value": 0.4000000059604645,
+            "says": "40 %"
+          },
+          {
+            "id": "200709388",
+            "name": "Dust Type",
+            "value": 0.3333333432674408,
+            "says": "Vinyl 1"
+          },
+          {
+            "id": "336345740",
+            "name": "Sway Amount",
+            "value": 0.550000011920929,
+            "says": "55 %"
+          },
+          {
+            "id": "1124377859",
+            "name": "Warmth Amount",
+            "value": 0.5,
+            "says": "50 %"
+          },
+          {
+            "id": "1056033196",
+            "name": "Fade Amount",
+            "value": 0.4000000059604645,
+            "says": "40 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb50626179536e6170"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "bea7c8a56d1b1a99386f914953b63a986ccb80ac845cbbeb355e7651f8187ebd",
+      "bytes": 663273,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Sampled drums",
+      "alt": "The drums turn grainy, with noise between the hits.",
+      "plugin": "FH Snapshot",
+      "version": "1.0.0",
+      "settings": "Crunch Amount 75 %, Dust Amount 35 %, Warmth Amount 40 %",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "122581211",
+            "name": "Crunch Amount",
+            "value": 0.75,
+            "says": "75 %"
+          },
+          {
+            "id": "2015392182",
+            "name": "Dust Amount",
+            "value": 0.3499999940395355,
+            "says": "35 %"
+          },
+          {
+            "id": "1124377859",
+            "name": "Warmth Amount",
+            "value": 0.4000000059604645,
+            "says": "40 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb50626179536e6170"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Snapshot",
+        "kind": "effect",
+        "presets": {
+          "count": 13,
+          "names": [
+            "Summer '77",
+            "Basement Tape",
+            "Dusty Keys",
+            "Lo-Fi Drums",
+            "Old Radio",
+            "Wobbly Cassette",
+            "Warm Vocal",
+            "Crushed Sampler",
+            "Spring Dream",
+            "Faded Postcard",
+            "Telephone Call",
+            "Double Exposure"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Snapshot.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23842994,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb50626179536e6170",
+            "name": "FH Snapshot",
+            "plugin": "FH Snapshot"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10531392,
+          "sha256": "52cd26e968cb99abc07af6f874b8226c15854d2fb171cb3ad5f5cd04c439c759",
+          "url": "https://github.com/Faderhaus-vst/fh-snapshot/releases/download/v1.0.0/FHSnapshot-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Snapshot.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-snapshot",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-snapshot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/atfs1",
+  "revision": 2,
+  "product": {
+    "name": "ATFS1",
+    "maker": "Audio Tools",
+    "tagline": "A synth that sings, mumbles and talks in FM and formants.",
+    "summary": "For vowel choirs, talking basses and glassy keys that ordinary synths struggle to make. It recreates a Japanese rack synthesizer of 1998 that builds its sounds from FM and formants.",
+    "description": "Where the old box hid everything behind a tiny screen, here the algorithm, the envelopes and each operator’s spectrum are drawn large. A small front panel still works above the editor.\n\nFormant sequences make a held key pronounce syllables. Drop in a recording to make a new one from your own voice, or load sound files made for the original.",
+    "features": [
+      "8 voiced and 8 noise operators, 88 algorithms",
+      "Formant sequences, also from your recordings",
+      "Up to 32 voices, each with a filter",
+      "Imports and exports the original’s sysex",
+      "Built-in effects",
+      "32 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Vocals"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Vowel choirs held under a song",
+      "Bass lines that seem to talk",
+      "Glassy keys out of the ordinary",
+      "Words and syllables from a held key"
+    ],
+    "controls": [
+      {
+        "name": "Formant",
+        "does": "Shifts the vowel-like peaks of the sound upward."
+      },
+      {
+        "name": "FM",
+        "does": "Makes the operators modulate harder, adding overtones."
+      },
+      {
+        "name": "Fseq Speed",
+        "does": "Makes the formant sequence pronounce its syllables faster."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter, letting more highs through."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the filter's edge more sharply."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Lets notes ring longer after the keys are let go."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/atfs1/",
+    "manual": "https://audiotools.com.ar/atfs1/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/atfs1-v1.0.6/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "12dd7db314bf3de6028cf7a59a59b019eaadfcae4c10a87ddaa9f78fd87308bf",
+      "bytes": 149018,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2560,
+      "height": 1584,
+      "alt": "A silver rack front with a small green screen and black knobs, above a dark editor with a preset list, two large green graphs, a column of small knobs and a keyboard.",
+      "caption": "The large green graphs show how the eight operators connect and the spectrum coming out.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "56e2ecaeb226f27e4c9754c726429cdb8efaa21de541e03c1719b6fa492f6c06",
+      "bytes": 571043,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Vowel choir",
+      "alt": "Slow chords sung on vowels without a recording.",
+      "plugin": "Audio Tools ATFS1",
+      "version": "1.0.6",
+      "settings": "Vowel Choir",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "Vowel Choir",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:41746673:41746c73"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "c29793b9b232361d9050505b5e7b000f7258a8e44bd4955fe98f37b1f3e83e4b",
+      "bytes": 525061,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 432000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Talking keys",
+      "alt": "Each held key runs through its own syllables.",
+      "plugin": "Audio Tools ATFS1",
+      "version": "1.0.6",
+      "settings": "Talking Formants",
+      "matched": true,
+      "before": null,
+      "notes": "846abc59052a922e63efd1cb2282449f5ce08ae08565f1b00a376a513a9d9005",
+      "start": {
+        "program": "Talking Formants",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:41746673:41746c73"
+      }
+    },
+    {
+      "sha256": "846abc59052a922e63efd1cb2282449f5ce08ae08565f1b00a376a513a9d9005",
+      "bytes": 81,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "2ef46ab00e5d9376169a9d242400c3e1326f548fffc8413444da405427ca095e",
+      "bytes": 455535,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Glassy keys",
+      "alt": "Seventh chords with a small melody on top.",
+      "plugin": "Audio Tools ATFS1",
+      "version": "1.0.6",
+      "settings": "Tine Piano",
+      "matched": true,
+      "before": null,
+      "notes": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "start": {
+        "program": "Tine Piano",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:41746673:41746c73"
+      }
+    },
+    {
+      "sha256": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "bytes": 329,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.6",
+    "tag": "atfs1-v1.0.6",
+    "publishedAt": "2026-10-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools ATFS1",
+        "kind": "instrument",
+        "presets": {
+          "count": 32,
+          "names": [
+            "Talking Formants",
+            "Shoo Bee Doo",
+            "Uno Dos Tres",
+            "Robot Voice",
+            "Vowel Choir",
+            "High Choir",
+            "La La Lead",
+            "Whisper Pad",
+            "Vowel Morph Pad",
+            "Yah Yah Riff",
+            "Wah Bass",
+            "Robot Talk Seq",
+            "Formant Strings",
+            "Glass Choir",
+            "Noise Wind",
+            "Resonant Sweep Pad",
+            "Odd Pad",
+            "Formant Lead",
+            "Odd Square Lead",
+            "Res Brass",
+            "Tine Piano",
+            "Formant Bells",
+            "Glass Marimba",
+            "Formant Clav"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ATFS1.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 27432746,
+        "reportedVersion": "1.0.6",
+        "components": [
+          {
+            "nativeId": "61756d75:41746673:41746c73",
+            "name": "Audio Tools ATFS1",
+            "plugin": "Audio Tools ATFS1"
+          }
+        ]
+      },
+      {
+        "name": "ATFS1.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 27574026,
+        "reportedVersion": "1.0.6",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341746673",
+            "name": "Audio Tools ATFS1",
+            "plugin": "Audio Tools ATFS1"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 43323020,
+          "sha256": "2dbfedeef0874b9d2795f645895b03b63ca091df6167ba19e6e642effbcf2589",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/atfs1-v1.0.6/ATFS1-1.0.6-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ATFS1.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ATFS1.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "atfs1-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}

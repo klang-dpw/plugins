@@ -1,0 +1,245 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/openvoxtuner",
+  "revision": 2,
+  "product": {
+    "name": "OpenVoxTuner",
+    "maker": "EiffelBS",
+    "tagline": "Pitch correction, from a light touch to a hard, robotic snap.",
+    "summary": "For vocals that need to land on the note, or to jump there on purpose. Choose a key and a scale, set speed and amount, and watch the voice and its correction as two lines.",
+    "description": "The curve editor lets you draw the pitch yourself where the automatic correction isn’t what you want. Humanize and Vibrato keep a singer sounding like one.\n\nIt can add up to four harmony voices made from the voice itself, and has a gate, a compressor, formant control and a reverb. OpenVoxKey comes with it: put it on the accompaniment and it tells OpenVoxTuner the key.",
+    "features": [
+      "Automatic correction to a key and scale",
+      "Pitch curves drawn by hand",
+      "Up to four harmony voices",
+      "Formant control",
+      "Key detection, also from another track",
+      "Keeps vibrato if you want it"
+    ],
+    "categories": [
+      "Vocals",
+      "Pitch correction"
+    ],
+    "notes": [
+      "It is young: this is version 0.1, and its maker releases often.",
+      "It looks for a newer version on GitHub when its window opens.",
+      "Some of its code was written with AI, which its maker says people review.",
+      "Its correction delays the sound by 12 ms at the default settings, which your program makes up for in playback."
+    ],
+    "goodFor": [
+      "Bringing a vocal onto the note",
+      "A hard, robotic snap on purpose",
+      "Drawing a pitch line by hand",
+      "Adding harmony voices from one singer"
+    ],
+    "controls": [
+      {
+        "name": "Group",
+        "does": "Picks the group on which OpenVoxKey shares the detected key."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://openvoxtuner.eiffelbs.ovh/",
+    "manual": null,
+    "source": "https://github.com/EiffelBS/OpenVoxTuner"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/EiffelBS/OpenVoxTuner/blob/v0.1.71/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c208bd634f9cd3914f08a2409c0ea19f4b788de3615350b14f452181b3574d59",
+      "bytes": 74312,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2200,
+      "height": 1300,
+      "alt": "A dark window with blue accents: a piano keyboard beside a wide pitch graph, and below it panels with Speed and Amount knobs, a key and scale picker and harmony controls.",
+      "caption": "Speed and Amount are at the lower left, key and scale in the middle, under the pitch graph.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "9d1ac195e3e392058b5143ef9895cdb8213634fed39630100217593849e9354c",
+      "bytes": 17964,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 640,
+      "height": 400,
+      "alt": "A small dark window titled OpenVoxKey with a short instruction, a Group menu, a Send button and the words No signal in large grey letters.",
+      "caption": "OpenVoxKey goes on the accompaniment and shows the key it detects.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.71",
+    "tag": "v0.1.71",
+    "publishedAt": "2026-08-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OpenVoxKey",
+        "kind": "effect"
+      },
+      {
+        "name": "OpenVoxTuner",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OpenVoxKey.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 16969848,
+        "reportedVersion": "0.1.71",
+        "components": [
+          {
+            "nativeId": "61756678:4f76744b:45696666",
+            "name": "OpenVoxKey",
+            "plugin": "OpenVoxKey"
+          }
+        ]
+      },
+      {
+        "name": "OpenVoxKey.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 17578678,
+        "reportedVersion": "0.1.71",
+        "components": [
+          {
+            "nativeId": "5653544f76744b6f70656e766f786b65",
+            "name": "OpenVoxKey",
+            "plugin": "OpenVoxKey"
+          }
+        ]
+      },
+      {
+        "name": "OpenVoxTuner.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 24251156,
+        "reportedVersion": "0.1.71",
+        "components": [
+          {
+            "nativeId": "61756d66:4f767450:45696666",
+            "name": "OpenVoxTuner",
+            "plugin": "OpenVoxTuner"
+          }
+        ]
+      },
+      {
+        "name": "OpenVoxTuner.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 24895499,
+        "reportedVersion": "0.1.71",
+        "components": [
+          {
+            "nativeId": "5653544f7674506f70656e766f787475",
+            "name": "OpenVoxTuner",
+            "plugin": "OpenVoxTuner"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 38501800,
+          "sha256": "06b3a4456793f3201cff648a020d877e6c7273a8deeed6b3788206c375c1e159",
+          "url": "https://github.com/EiffelBS/OpenVoxTuner/releases/download/v0.1.71/OpenVoxTuner-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OpenVoxKey.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XXBTBG8N7M"
+        },
+        {
+          "bundle": "OpenVoxKey.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XXBTBG8N7M"
+        },
+        {
+          "bundle": "OpenVoxTuner.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XXBTBG8N7M"
+        },
+        {
+          "bundle": "OpenVoxTuner.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XXBTBG8N7M"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/EiffelBS/OpenVoxTuner",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/EiffelBS/OpenVoxTuner"
+      },
+      {
+        "title": "Its website",
+        "url": "https://openvoxtuner.eiffelbs.ovh/"
+      }
+    ]
+  }
+}

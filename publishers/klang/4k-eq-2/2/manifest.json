@@ -1,0 +1,334 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/4k-eq-2",
+  "revision": 2,
+  "product": {
+    "name": "4K EQ 2",
+    "maker": "Dusk Audio",
+    "tagline": "British console EQ with the weight and bite of a large-format desk.",
+    "summary": "A four-band console equalizer with high-pass and low-pass filters, two desk voicings and modelled analog saturation, drawn as a clean hardware panel with a live response curve.",
+    "description": "4K EQ 2 brings the familiar layout of a British mixing desk to a single window: low, low-mid, high-mid and high bands with colour-coded knobs, and filters at both ends. Two voicings, Brown and Black, change how the bands interact and how broad the curves feel.\n\nDrive the saturation for harmonics, or leave it low and use it as a musical tone shaper. The graph above the panel shows the resulting curve while you turn the knobs.",
+    "features": [
+      "Four bands with colour-coded controls",
+      "High-pass and low-pass filters",
+      "Brown and Black console voicings",
+      "Modelled analog saturation",
+      "2x and 4x oversampling"
+    ],
+    "categories": [
+      "EQ",
+      "Channel strip"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Drums that need more weight and snap",
+      "Clearing low rumble from a track",
+      "Desk-style tone shaping across a mix",
+      "Adding harmonics to a thin bass"
+    ],
+    "controls": [
+      {
+        "name": "HPF Frequency",
+        "does": "Cuts more of the low end once the high-pass filter is on."
+      },
+      {
+        "name": "LF Gain",
+        "does": "Boosts the low band, adding weight."
+      },
+      {
+        "name": "LM Gain",
+        "does": "Boosts the low-mid band."
+      },
+      {
+        "name": "HM Gain",
+        "does": "Boosts the high-mid band."
+      },
+      {
+        "name": "HF Gain",
+        "does": "Boosts the high band, adding brightness."
+      },
+      {
+        "name": "Saturation",
+        "does": "Adds more analog-style harmonics to the sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/4k-eq-2-v1.0.6/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d2d4c6d27030e4b206d96582888960372a0f0b4fe9056d6347d7777c06fd7d85",
+      "bytes": 91408,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1280,
+      "alt": "A dark console panel with a flat response graph on top. Below are columns of grey, brown, blue, green and red knobs for filters, four bands and master levels, with a meter at each side.",
+      "caption": "The graph on top shows the curve; the coloured knobs below shape each of the four bands.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "795b79796128f37fd9186625d7037aea3d353cf5ba4265b7d1a0422a07816f18",
+      "bytes": 707889,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "2a380bb1e5a0cee3f088b614114c573fbdf2746cbc8c025d025f0854c18c448a",
+      "bytes": 741499,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The kick gains weight, the boxiness drops and the cymbals brighten.",
+      "plugin": "4K EQ 2",
+      "version": "1.0.6",
+      "settings": "LF Gain 7, LF Frequency 70, LM Gain -7, LM Frequency 450, HF Gain 6",
+      "matched": true,
+      "before": "795b79796128f37fd9186625d7037aea3d353cf5ba4265b7d1a0422a07816f18",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "4",
+            "name": "LF Gain",
+            "value": 7.000001249999999,
+            "says": "7"
+          },
+          {
+            "id": "5",
+            "name": "LF Frequency",
+            "value": 69.99996,
+            "says": "70"
+          },
+          {
+            "id": "7",
+            "name": "LM Gain",
+            "value": -6.9999975,
+            "says": "-7"
+          },
+          {
+            "id": "8",
+            "name": "LM Frequency",
+            "value": 449.9999375,
+            "says": "450"
+          },
+          {
+            "id": "13",
+            "name": "HF Gain",
+            "value": 6,
+            "says": "6"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44734671:4475736b"
+      }
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "96dac65fd960b55b83094a83a6f20f850379ffb152928bbf101afdfe9098cea1",
+      "bytes": 206998,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Driven bass",
+      "alt": "Saturation adds harmonics on top of the bass notes.",
+      "plugin": "4K EQ 2",
+      "version": "1.0.6",
+      "settings": "Saturation 100, Input Gain 12, LF Gain 4, LF Frequency 90",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "20",
+            "name": "Saturation",
+            "value": 100,
+            "says": "100"
+          },
+          {
+            "id": "18",
+            "name": "Input Gain",
+            "value": 12,
+            "says": "12"
+          },
+          {
+            "id": "4",
+            "name": "LF Gain",
+            "value": 4.000001249999999,
+            "says": "4"
+          },
+          {
+            "id": "5",
+            "name": "LF Frequency",
+            "value": 90.000045,
+            "says": "90"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44734671:4475736b"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.6",
+    "tag": "4k-eq-2-v1.0.6",
+    "publishedAt": "2026-11-17",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "4K EQ 2",
+        "kind": "effect",
+        "presets": {
+          "count": 14,
+          "names": [
+            "Vocal Presence",
+            "Kick Punch",
+            "Snare Crack",
+            "Drum Bus Punch",
+            "Bass Warmth",
+            "Bass Guitar Polish",
+            "Acoustic Guitar",
+            "Piano Brilliance",
+            "Bright Mix",
+            "Glue Bus",
+            "Telephone EQ",
+            "Air & Silk",
+            "Master Sheen",
+            "Master Bus Sweetening"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "4k-eq-2.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 5755700,
+        "reportedVersion": "1.0.6",
+        "components": [
+          {
+            "nativeId": "61756678:44734671:4475736b",
+            "name": "4K EQ 2",
+            "plugin": "4K EQ 2"
+          }
+        ]
+      },
+      {
+        "name": "4k-eq-2.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 5839023,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c63714673446b737544",
+            "name": "4K EQ 2",
+            "plugin": "4K EQ 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10363281,
+          "sha256": "eb70c82e788ae96223f990fb3d9c4e1e16aba01cb172bae96da4601f652580f9",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/4k-eq-2-v1.0.6/4k-eq-2-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "4k-eq-2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "4k-eq-2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "4k-eq-2-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}

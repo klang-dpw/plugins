@@ -4,13 +4,26 @@
 
 **A true-peak limiter with a clear view of every peak.**
 
-![The ZL Limiter window at its default settings](<1/media/editor.webp>)
+![A nearly black window with a toolbar for ceiling and oversampling, a large empty display with level lines, and a small panel of five round knobs at the lower left.](<2/media/window.webp>)
+
+*Ceiling is set at the top; lookahead, recovery, attack and release sit at the lower left.*
 
 An early but capable limiter with true-peak control, lookahead, adaptive recovery and a scrolling display of gain reduction and loudness.
 
 ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.
 
 The project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). Peaks are held while the quieter sounds come up. Set to: Input Gain 20.00.
+- **Club mix**: [without it](<2/media/club-mix-before.flac>), [with it](<2/media/club-mix.flac>). The full mix turns denser and the hits flatten. Set to: Input Gain 18.00, Release 30.00.
+
+## Good for
+
+- Raising a master without peaks going over
+- Catching stray drum peaks
+- Seeing which peaks get limited
 
 ## What it offers
 
@@ -19,6 +32,16 @@ The project is young and still changing, so treat it as a promising preview and 
 - Adjustable lookahead and adaptive recovery
 - Channel link control to preserve width
 - Scrolling waveform and loudness metering
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Input Gain | Pushes the sound harder into the limiter. |
+| Output Ceiling | Lets the output peaks reach a higher level. |
+| Attack | Makes the limiter's attack stage take longer. |
+| Release | Makes the limiter take longer to let go. |
+| Lookahead | Lets the limiter see peaks further ahead. |
 
 ## Facts
 
@@ -37,7 +60,7 @@ The project is young and still changing, so treat it as a promising preview and 
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLLimiter](<https://github.com/ZL-Audio/ZLLimiter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/zl-limiter`, revision 1 |
+| Package | `klang/zl-limiter`, revision 2 |
 
 ## Before it is installed
 

@@ -2,15 +2,28 @@
 
 # Sensu
 
-**Wider sides and livelier hits in the middle.**
+**A stereo widener that also sharpens hits in the centre.**
 
-![The Sensu window: a pale pink rack panel with a half-open paper fan on a white screen in the middle, a large white width knob at the left, an attack knob at the right and small knobs below.](<1/media/sensu.webp>)
+![A pale pink rack panel with a half-open paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.](<2/media/window.webp>)
+
+*The fan in the middle opens with the width, between the Width and Attack knobs.*
 
 For a mix that feels narrow or a little sleepy. It opens the sides and sharpens only the hits in the centre, and a paper fan in the window opens as wide as your sound has become.
 
 The low part of the sides can be widened by itself, and the deepest bass kept in the middle. Attack can be aimed at the kick or at the snare and consonants, and softened as well as raised.
 
 What you hear in mono does not change with the width. Since louder always seems better, a display shows how much louder it became, and a button takes that away for a fair comparison.
+
+## Hear it
+
+- **Wider rock**: [without it](<2/media/wider-rock-before.flac>), [with it](<2/media/wider-rock.flac>). The sides open out and the centre hits sharpen. Set to: Width +6.0 dB, Attack +6.0 dB.
+- **Punchier club beat**: [without it](<2/media/punchier-club-beat-before.flac>), [with it](<2/media/punchier-club-beat.flac>). The hits in the middle jump forward. Set to: Attack +10.0 dB, Low Mono 120 Hz.
+
+## Good for
+
+- Mixes that feel narrow or sleepy
+- Livelier kick and snare in a mix
+- Widening while keeping the deep bass centred
 
 ## What it offers
 
@@ -20,6 +33,16 @@ What you hear in mono does not change with the width. Since louder always seems 
 - Loudness match
 - Mono and side listening
 - Compare A and B, with undo
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Width | Makes the sides wider. |
+| Attack | Sharpens the hits in the centre; turn down to soften them. |
+| Low Mono | Keeps bass below the chosen point in the middle. |
+| Focus | Aims the attack from the kick towards snare and consonants. |
+| Drive | Adds more drive to the sound. |
 
 ## Facts
 
@@ -37,7 +60,7 @@ What you hear in mono does not change with the width. Since louder always seems 
 | Newer versions are looked for at | [github.com/Osamuyuu/sensu](<https://github.com/Osamuyuu/sensu>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/sensu`, revision 1 |
+| Package | `klang/sensu`, revision 2 |
 
 ## Before it is installed
 

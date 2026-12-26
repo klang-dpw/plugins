@@ -4,13 +4,27 @@
 
 **Dense, grainy digital reverb from the age of levers and red LEDs.**
 
-![The REV-246 window at its default settings](<1/media/editor.webp>)
+![A dark blue-green hardware panel with red LED readouts on top, six tapered red levers with black buttons below, programme buttons at the left and three faders at the right.](<2/media/window.webp>)
+
+*The red readouts show what the six levers set; the programme buttons are at the left.*
 
 A reverb inspired by a rare studio unit of the 1980s, with five programmes, six levers, switchable 16-bit character and modern width and ducking.
 
 REV-246 is a reverb you play with your hands. Six levers set filtering, reflections and how decay behaves at low and high frequencies, while glowing readouts show the values. The tails are smooth and thick, with a little grit.
 
 Switch the 16-bit stage or the transformer on and off to choose how much period character you want. A non-linear programme covers gated and reversed drums, and width, ducking and presets bring it up to date.
+
+## Hear it
+
+- **Voice in a hall**: [without it](<2/media/voice-in-a-hall-before.flac>), [with it](<2/media/voice-in-a-hall.flac>). A thick, grainy tail follows each line. Set to: Program L: long reverb, Decay RT 2.2 s, Mix 40.00 %.
+- **Gated drums**: [without it](<2/media/gated-drums-before.flac>), [with it](<2/media/gated-drums.flac>). Each hit gets a burst of reverb that stops short. Set to: Program N: non-linear, Mix 45.00 %.
+
+## Good for
+
+- Thick, grainy tails behind a voice
+- Gated and reversed drum sounds
+- Anything from tight rooms to long cathedrals
+- Reverb that ducks while the music plays
 
 ## What it offers
 
@@ -20,6 +34,19 @@ Switch the 16-bit stage or the transformer on and off to choose how much period 
 - Non-linear programme for gated sounds
 - Input-keyed ducker and width control
 - 65 factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Program | Picks short, medium, long, 250 or non-linear reverb. |
+| Decay RT | Makes the reverb ring longer. |
+| Mix | Adds more reverb against the plain sound. |
+| Lowpass | Raising it lets more highs through. |
+| Decay HF | Lets the high end ring longer. |
+| Decay LF | Lets the low end ring longer. |
+| Reflections delay | Puts more time before the early reflections. |
+| Stereo width | Widens the reverb. |
 
 ## Facts
 
@@ -37,7 +64,7 @@ Switch the 16-bit stage or the transformer on and off to choose how much period 
 | Newer versions are looked for at | [github.com/tehguitarist/REV-246](<https://github.com/tehguitarist/REV-246>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/rev-246`, revision 1 |
+| Package | `klang/rev-246`, revision 2 |
 
 ## Without an installer
 

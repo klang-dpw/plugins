@@ -1,0 +1,305 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/luftikus",
+  "revision": 2,
+  "product": {
+    "name": "Luftikus",
+    "maker": "lkjb",
+    "tagline": "A simple equalizer with a lot of air.",
+    "summary": "For opening up a voice, or lifting a finished mix a little. Five broad bands sit at fixed places, and a sixth knob adds air on top.",
+    "description": "There is nothing to aim: each band is wide and gentle, so you turn a knob and listen. The high boost begins at the point you choose, and at its highest settings most of it lies above what we hear, which leaves only a soft sheen.\n\nMastering turns the knobs in small, even steps. Keep Gain makes up for the change in loudness, so that you judge the sound and not the volume.",
+    "features": [
+      "Five wide bands at fixed places",
+      "High boost at one of five points",
+      "Fine steps for mastering",
+      "Keeps the loudness even",
+      "Optional analog colour"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "This version for today’s Macs was built by Alessandro Presta, from the source that its maker gave away.",
+      "It calls itself version 1.3.0."
+    ],
+    "goodFor": [
+      "Opening up a dull voice",
+      "Lifting a finished mix a little",
+      "Broad tone changes without hunting for frequencies"
+    ],
+    "controls": [
+      {
+        "name": "Gain High",
+        "does": "Adds more air on top."
+      },
+      {
+        "name": "Type High",
+        "does": "Chooses the point where the high boost begins."
+      },
+      {
+        "name": "Gain 2.5 kHz",
+        "does": "Raises a wide band around 2.5 kHz."
+      },
+      {
+        "name": "Gain 640 Hz",
+        "does": "Raises a wide band around 640 Hz."
+      },
+      {
+        "name": "Gain 160 Hz",
+        "does": "Raises a wide band around 160 Hz."
+      },
+      {
+        "name": "Gain 40 Hz",
+        "does": "Raises a wide band around 40 Hz."
+      },
+      {
+        "name": "Keep Gain",
+        "does": "Switching it on makes up for the change in loudness."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/apresta/luftikus"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/apresta/luftikus/blob/1.3.1/licence.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2019 lkjb",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "5a321d5063949a228934ece52eb41a9fd779300833ca9d2a265210584adf4cae",
+      "bytes": 67178,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 410,
+      "alt": "A worn blue panel with five large knobs in blue, green, red, orange and yellow, a sixth yellow High Boost knob with a column of small lamps, and red switches along the bottom.",
+      "caption": "Five band knobs stand in a row, with High Boost and its starting points at the right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "0dba858607d9aedf6d8a5711097a66c6bb4b64b357f8fc822011f594f2b03acb",
+      "bytes": 478985,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Airy voice",
+      "alt": "The top of the voice opens up.",
+      "plugin": "Luftikus",
+      "version": "1.3.1",
+      "settings": "Type High 0.6, Gain High 0.8",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "54",
+            "name": "Type High",
+            "value": 0.6000000238418579,
+            "says": "0.6"
+          },
+          {
+            "id": "53",
+            "name": "Gain High",
+            "value": 0.800000011920929,
+            "says": "0.8"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:6c6b6c4b:4c6b6a62"
+      }
+    },
+    {
+      "sha256": "b2e504401c7afa8bc612e07fe002165ddd14bf827ffbbd11034f086d2bfa4a45",
+      "bytes": 758701,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "bainmack (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "eb617e6c9088a35c4ef27b9444ce414306397c1dbe36e628738e5183c4797267",
+      "bytes": 823473,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Rock lift",
+      "alt": "More weight below and more sheen above.",
+      "plugin": "Luftikus",
+      "version": "1.3.1",
+      "settings": "Gain 40 Hz 0.75, Gain 640 Hz 0.3, Type High 0.4, Gain High 0.7",
+      "matched": true,
+      "before": "b2e504401c7afa8bc612e07fe002165ddd14bf827ffbbd11034f086d2bfa4a45",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "49",
+            "name": "Gain 40 Hz",
+            "value": 0.75,
+            "says": "0.75"
+          },
+          {
+            "id": "51",
+            "name": "Gain 640 Hz",
+            "value": 0.30000001192092896,
+            "says": "0.3"
+          },
+          {
+            "id": "54",
+            "name": "Type High",
+            "value": 0.4000000059604645,
+            "says": "0.4"
+          },
+          {
+            "id": "53",
+            "name": "Gain High",
+            "value": 0.699999988079071,
+            "says": "0.7"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:6c6b6c4b:4c6b6a62"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.3.1",
+    "tag": "1.3.1",
+    "publishedAt": "2025-10-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Luftikus",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "lkjb_Luftikus.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 8355276,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "61756678:6c6b6c4b:4c6b6a62",
+            "name": "Luftikus",
+            "plugin": "Luftikus"
+          }
+        ]
+      },
+      {
+        "name": "lkjb_Luftikus.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 8369520,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4c6b6a626c6b6c4b",
+            "name": "Luftikus",
+            "plugin": "Luftikus"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9873249,
+          "sha256": "44c0da58e1e5b17ccff0f79e29ab2c49905169a2c4641e8dc6120f450fa09987",
+          "url": "https://github.com/apresta/luftikus/releases/download/1.3.1/luftikus-1.3.1-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "lkjb_Luftikus.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "lkjb_Luftikus.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/apresta/luftikus",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/apresta/luftikus"
+      }
+    ]
+  }
+}

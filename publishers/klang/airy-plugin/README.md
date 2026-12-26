@@ -4,13 +4,27 @@
 
 **Air, sparkle and width for a voice, in one window.**
 
-![The Airy window: three dark displays at the top showing a curve, orange bars and a green stereo trace, with white panels of silver knobs for air, sparkle and space below them.](<1/media/airy-v2-2.webp>)
+![A window with three dark displays on top: a blue curve, orange bars and a green dotted stereo trace. Below, white panels hold silver knobs with blue, orange and green rings, and a bottom strip has three more knobs.](<2/media/window.webp>)
+
+*Each column pairs a display with its knobs: Air, Sparkle and Space, with De-ess below.*
 
 For a vocal that sounds dull or sits too far back. Lift the very top, add a little harmonic brightness and spread it to the sides, while a built-in de-esser keeps the sharp consonants in check.
 
 The air can stay the same all the time or follow the singing. Sparkle makes new overtones in a tube or a tape manner, and Focus decides where they begin.
 
 Space widens only what lies above a pitch you choose, and is made so that nothing disappears in mono. Three small displays show the curve, the overtones and the width, and every control explains itself when you hold the mouse over it.
+
+## Hear it
+
+- **Solo voice**: [without it](<2/media/solo-voice-before.flac>), [with it](<2/media/solo-voice.flac>). The voice comes forward with a brighter top, the esses held. Set to: Air +9.0 dB, Sparkle 60%, De-ess 55%.
+- **Clean guitar**: [without it](<2/media/clean-guitar-before.flac>), [with it](<2/media/clean-guitar.flac>). Tape-style overtones add brightness to the strings. Set to: Saturation Tape, Sparkle 100%, Drive 100%, Focus 3.0 kHz, Air +12.0 dB.
+
+## Good for
+
+- Vocals that sound dull
+- A voice that sits too far back
+- Bright top end without harsh consonants
+- Widening only the highs of a voice
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Space widens only what lies above a pitch you choose, and is made so that nothin
 - Width above a chosen frequency
 - Mix and output controls
 - Window from 70 to 200 percent
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Air | Lifts the very top of the sound further. |
+| Sparkle | Adds more new overtones for extra brightness. |
+| Focus | Moves the start of the new overtones higher up. |
+| De-ess | Holds sharp consonants back more. |
+| Width | Spreads the highs further out to the sides. |
+| Saturation | Chooses a tube or a tape manner for the new overtones. |
+| Mix | Brings in more of the processed sound over the original. |
 
 ## Facts
 
@@ -38,7 +64,7 @@ Space widens only what lies above a pitch you choose, and is made so that nothin
 | Newer versions are looked for at | [github.com/EwinAM/airy-plugin](<https://github.com/EwinAM/airy-plugin>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/airy-plugin`, revision 1 |
+| Package | `klang/airy-plugin`, revision 2 |
 
 ## Before it is installed
 

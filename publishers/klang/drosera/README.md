@@ -4,13 +4,26 @@
 
 **A drone that feeds on itself, with a plant that shows what you hear.**
 
-![The Drosera window: a nearly black panel with a crimson sundew plant in the middle whose tentacles move with the sound, a large dial at each side and a row of small dials below.](<1/media/drosera.webp>)
+![A nearly black window with a crimson sundew plant in the middle, a large dial on each side and a row of small dials for filter, reverb and echo below.](<2/media/window.webp>)
+
+*The plant moves with the sound; Frequency and Body sit on either side of it.*
 
 For slow, living drones that start on their own and change when you touch them. Steer it with the knobs, send audio into it, or play it from a keyboard, up to three notes at once.
 
 A little noise enters two tuned strings, and their sound goes back into them again and again until it settles, swells or saturates. Frequency and Body choose where it lands, and Feedback decides how long it lives.
 
 Reverb and echo sit inside the loop, so they change the drone and don’t only decorate it. A second echo bounces between left and right.
+
+## Hear it
+
+- **Glass wind**: [listen](<2/media/glass-wind.flac>), [the notes](<2/media/glass-wind.mid>). A drone that changes by itself, without being played. Set to: Glass Wind.
+- **Played strings**: [listen](<2/media/played-strings.flac>), [the notes](<2/media/played-strings.mid>). Held notes bloom and linger into one another. Set to: Keys (play notes).
+
+## Good for
+
+- Slow drones that start on their own
+- Beds under film scenes and ambient pieces
+- Feeding outside audio into a feedback loop
 
 ## What it offers
 
@@ -20,6 +33,17 @@ Reverb and echo sit inside the loop, so they change the drone and don’t only d
 - Reverb and echo inside the loop
 - Audio input
 - 16 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Frequency | Raises where the drone's pitch tends to settle. |
+| Body | Lengthens the body, changing where the drone lands. |
+| Feedback | Feeds more sound back, so the drone lives longer and swells. |
+| Lowpass | Lets more high end through. |
+| Reverb Mix | Puts more reverb inside the loop. |
+| Echo Send | Sends more of the drone into the echo. |
 
 ## Facts
 
@@ -40,7 +64,7 @@ Reverb and echo sit inside the loop, so they change the drone and don’t only d
 | Newer versions are looked for at | [github.com/codeskine/Drosera](<https://github.com/codeskine/Drosera>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/drosera`, revision 1 |
+| Package | `klang/drosera`, revision 2 |
 
 ## Before it is installed
 

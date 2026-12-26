@@ -4,13 +4,26 @@
 
 **A synth that makes music out of digital folding.**
 
-![The ALIAS window: a cream panel with red knobs ringed in blue, a strip of red and blue bars showing the harmonics, and sections for rate, tone and playing.](<1/media/alias.webp>)
+![A cream window with a wide pink strip of red and blue bars across the top. Below are three panels of red knobs ringed in blue, labelled Rate, Tone and Play.](<2/media/window.webp>)
+
+*The strip of bars shows each harmonic; the Rate panel at the left does the folding.*
 
 For metallic plucks, glassy pads and basses with a bite that ordinary filters don’t give. The part of the sound that a cheap sampler would get wrong is here the thing you play with.
 
 Each note is a stack of harmonics, heard as if through a sampler running far too slowly. What doesn’t fit folds back down, and as you move the rate the harmonics slide, bounce and cross.
 
 Tie the rate to the note and every key has the same colour; leave it fixed and each one differs. An envelope, a slow wave, velocity or the wheel can move it. There are eight waves, one of which you draw, and five effects to add.
+
+## Hear it
+
+- **Metal plucks**: [listen](<2/media/metal-plucks.flac>), [the notes](<2/media/metal-plucks.mid>). Each note starts bright and metallic, then dies away. Set to: Rate mode Tracked, Ratio 7.00×, Env amount -2.00 oct, Env decay 300 ms, Decay 500 ms, Sustain 0 %.
+- **Glass pad**: [listen](<2/media/glass-pad.flac>), [the notes](<2/media/glass-pad.mid>). The harmonics slide slowly while each chord is held. Set to: Env amount 0 oct, LFO rate 0.20 Hz, LFO depth 0.80 oct, Attack 700 ms, Release 2.00 s.
+
+## Good for
+
+- Metallic plucks that cut through a mix
+- Glassy pads that keep slowly shifting
+- Basses with a bite filters don't give
 
 ## What it offers
 
@@ -20,6 +33,17 @@ Tie the rate to the note and every key has the same colour; leave it fixed and e
 - Modulation for any knob
 - Five effects to put in a chain
 - 21 factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Ratio | Raises the folding rate against the note, moving where the harmonics land. |
+| Env amount | Sets how far, and which way, the envelope moves the rate. |
+| Env decay | Makes the envelope's movement of the rate last longer. |
+| LFO depth | Lets the slow wave move the rate further up and down. |
+| Cutoff | Opens the filter and lets more high harmonics through. |
+| Decay | Makes each held note take longer to fall to its sustain level. |
 
 ## Facts
 
@@ -39,7 +63,7 @@ Tie the rate to the note and every key has the same colour; leave it fixed and e
 | Newer versions are looked for at | [github.com/SpacekidLabs/alias](<https://github.com/SpacekidLabs/alias>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/alias`, revision 1 |
+| Package | `klang/alias`, revision 2 |
 
 ## Good to know
 

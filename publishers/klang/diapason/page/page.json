@@ -1,0 +1,53 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "diapason",
+    "maker": "memoriainfinita",
+    "tagline": "A strobe tuner that also tells you how sure it is.",
+    "summary": "For tuning guitars, pianos, winds or anything else that holds a note. Turning rings show the note and its first six overtones, and it calls a note in tune only when the reading is certain enough.",
+    "description": "With vibrato it finds the pitch in the middle, the one a player tunes to. On a piano or stiff strings it measures how far the overtones are stretched and shows them where they really lie.\n\nThe reference can be set from 400 to 480 Hz, and note names shown as letters, solfège or the German way. Everything can be reached from the keyboard and read by a screen reader. Your sound passes through unchanged.",
+    "features": [
+      "Strobe rings for the first six overtones",
+      "Every reading with its uncertainty",
+      "Finds the centre of a vibrato",
+      "Measures stretched overtones",
+      "Three looks, English and Spanish",
+      "Works with screen readers"
+    ],
+    "categories": [
+      "Utility",
+      "Metering",
+      "Pitch"
+    ],
+    "notes": [
+      "The maker had not yet tried the standalone app with a real input on a Mac, nor anything on an Intel Mac."
+    ],
+    "goodFor": [
+      "Tuning a guitar or bass closely",
+      "Tuning a piano with its stretched overtones",
+      "Finding the centre of a note with vibrato",
+      "Checking pitch with a screen reader"
+    ],
+    "controls": [
+      {
+        "name": "A4",
+        "does": "Raises the reference pitch that every note is measured against."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/memoriainfinita/diapason",
+    "manual": "https://github.com/memoriainfinita/diapason/blob/v0.2.0/docs/guide/README.md",
+    "source": "https://github.com/memoriainfinita/diapason"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black textured panel with a half circle of black and cream checkered rings under a tan dial with a red needle. An amber note name stands in the middle, with round buttons and numbers below.",
+      "credit": "Klang",
+      "caption": "Read the note and its offset in the middle, inside the strobe rings."
+    }
+  ],
+  "sounds": []
+}

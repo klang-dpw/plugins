@@ -1,0 +1,100 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "REEV-R",
+    "maker": "tiagolr",
+    "tagline": "Convolution reverb with a drawable envelope on the send and the tail.",
+    "summary": "A convolution reverb with patterns you draw: gate the input, duck the tail or swell it in time with the song.",
+    "description": "REEV-R loads impulse responses and lets you stretch, trim, reverse and equalize them. What sets it apart is the pattern editor. One envelope controls what reaches the reverb and another controls what comes out.\n\nDraw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. Twelve patterns can be switched by MIDI notes.",
+    "features": [
+      "Convolution with your own impulse responses",
+      "Stretch, trim, reverse, attack and decay",
+      "Equalizer for tone and for decay",
+      "Drawable envelopes before and after the reverb",
+      "Twelve patterns switched by MIDI",
+      "Audio and MIDI triggers"
+    ],
+    "categories": [
+      "Reverb",
+      "Modulation"
+    ],
+    "notes": [
+      "The Audio Unit fails Apple's validation tool on Intel (a parameter does not keep its value), so Logic Pro may refuse it. The VST3 works."
+    ],
+    "goodFor": [
+      "Ducking a reverb tail under the kick",
+      "Reverse swells leading into a vocal",
+      "Rhythmic gated reverb in time with songs",
+      "Using your own impulse responses"
+    ],
+    "controls": [
+      {
+        "name": "DryWet Mix",
+        "does": "Brings the reverb forward against the dry sound."
+      },
+      {
+        "name": "IR Stretch",
+        "does": "Stretches the impulse response longer."
+      },
+      {
+        "name": "Pre-Delay",
+        "does": "Leaves a longer gap before the reverb starts."
+      },
+      {
+        "name": "Width",
+        "does": "Spreads the reverb wider in stereo."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/reevr",
+    "manual": null,
+    "source": "https://github.com/tiagolr/reevr"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black window with blue-violet accents: a small impulse response view at the upper left, two rows of knobs beside it, and a large graph below with a rising white curve over the waveform.",
+      "credit": "tiagolr (GPL-3.0)",
+      "caption": "The large curve is the drawn pattern; the small view at left shows the impulse response."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Room on drums",
+      "listen": "A room tail follows each drum hit.",
+      "set": [
+        "DryWet Mix=0.3500000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Stretched drum space",
+      "listen": "The same impulse stretched, so the space lasts longer.",
+      "set": [
+        "DryWet Mix=0.4000000",
+        "IR Stretch=0.6000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

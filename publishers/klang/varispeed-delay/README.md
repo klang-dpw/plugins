@@ -4,13 +4,27 @@
 
 **A delay where every echo plays back at another tape speed.**
 
-![The VarispeedDelay window: a dark blue panel with delay, speed and feedback knobs on top, a seven-band EQ below left and output faders below right.](<1/media/varispeeddelay.webp>)
+![A dark blue window with delay, speed and feedback knobs across the top, a seven-band equalizer at the lower left, and a clip knob with dry and wet faders at the lower right.](<2/media/window.webp>)
+
+*Delay, speed and feedback are on top; the equalizer below shapes the repeats.*
 
 For echoes that climb, sink or smear away from the note that made them. Each repeat is replayed faster or slower, so its pitch and length change together.
 
 Set the time freely or to your tempo, and the speed from a quarter to four times, with shortcuts for octaves, fourths and fifths. Speed can build up with each repeat or happen only once.
 
 A seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading shows when the echoes will stop dying away, and every control explains itself when you hover over it.
+
+## Hear it
+
+- **Climbing voice**: [without it](<2/media/climbing-voice-before.flac>), [with it](<2/media/climbing-voice.flac>). Each echo comes back higher and shorter. Set to: Speed 1.500x, Time 350 ms, Feedback 0.65.
+- **Sinking tabla**: [without it](<2/media/sinking-tabla-before.flac>), [with it](<2/media/sinking-tabla.flac>). The echoes drop in pitch and stretch out. Set to: Speed 0.500x, Time 333 ms, Feedback 0.60.
+
+## Good for
+
+- Echoes that climb away from a voice
+- Repeats that sink lower and longer
+- Reversed echoes behind a melody
+- Tempo echoes that change pitch as they repeat
 
 ## What it offers
 
@@ -20,6 +34,17 @@ A seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading s
 - Seven-band EQ on the repeats
 - Soft clip with loop gain reading
 - Resizable window
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Time | Puts more time between the echoes. |
+| Speed | Plays the echoes faster, so they rise and shorten. |
+| Feedback | Makes the echoes repeat for longer. |
+| Direction | Chooses whether echoes play forwards, backwards or alternately. |
+| Sync | Locks the delay time to your tempo. |
+| Wet | Makes the echoes louder. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ A seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading s
 | Newer versions are looked for at | [github.com/silvansky/VarispeedDelay](<https://github.com/silvansky/VarispeedDelay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/varispeed-delay`, revision 1 |
+| Package | `klang/varispeed-delay`, revision 2 |
 
 ## Before it is installed
 

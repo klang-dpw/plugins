@@ -4,13 +4,27 @@
 
 **A console-style compressor and limiter with an amber glow.**
 
-![The Kohaku window: a pink rack panel with two cream needle meters at the top, amber knobs for compressor and limiter in two groups below, and small levers beside round lamps.](<1/media/kohaku.webp>)
+![A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.](<2/media/window.webp>)
+
+*The left needle shows gain reduction; compressor knobs sit lower left and limiter knobs beside them.*
 
 For holding a mix, a drum bus or a voice together with some weight. The harder it works, the more colour it adds, and Drive pushes the transformers behind it without changing the level.
 
 Compressor and limiter each have their own release, with automatic settings that let go quickly after a peak and slowly after a long loud part. A lever takes all the added colour out and leaves only the control.
 
 Mix blends in the uncompressed sound, and the two channels can be tied together or left free. Two sets of settings can be compared, and every step can be undone.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The kit sits closer together and gains colour. Set to: Comp Threshold -30 dBFS, Comp Ratio 4:1, Comp Gain +8 dB, Drive +6.0 dB.
+- **Steady voice**: [without it](<2/media/steady-voice-before.flac>), [with it](<2/media/steady-voice.flac>). Quiet and loud words come closer in level. Set to: Comp Threshold -34 dBFS, Comp Ratio 3:1, Comp Gain +8 dB.
+
+## Good for
+
+- Holding a drum bus together with weight
+- Keeping a voice steady and forward
+- Gluing a whole mix gently
+- Parallel compression with the dry sound
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 - Parallel mix
 - Needles for reduction and level
 - Compare A and B, with undo
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Comp Threshold | Raising it leaves more of the sound uncompressed. |
+| Comp Ratio | Holds loud parts down more firmly. |
+| Comp Recovery | Sets how long the compressor takes to let go. |
+| Comp Gain | Makes the compressed sound louder. |
+| Drive | Pushes the transformers harder without changing the level. |
+| Limit Level | Raises the ceiling, so the limiter acts less. |
+| Mix | Blends in more of the compressed sound. |
 
 ## Facts
 
@@ -37,7 +63,7 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 | Newer versions are looked for at | [github.com/Osamuyuu/kohaku](<https://github.com/Osamuyuu/kohaku>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 54 MB |
-| Package | `klang/kohaku`, revision 1 |
+| Package | `klang/kohaku`, revision 2 |
 
 ## Before it is installed
 

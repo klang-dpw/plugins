@@ -4,13 +4,28 @@
 
 **A wall of a modular synth with its own three-row sequencer.**
 
-![The AT700 window: a tall black modular panel with rows of sockets, sliders, knobs and two meters, crossed by red, blue and yellow cables.](<1/media/at700.webp>)
+![A wide black modular panel in two rows of cabinets, full of round sockets, small knobs and upright sliders, with two cream meters at the upper right. A dark frame surrounds it.](<2/media/window.webp>)
+
+*The console view: oscillators on the left, filters and amplifiers in the middle, two meters on the right.*
 
 For patching your own voice from the ground up and letting a sequencer play it for minutes on end. It recreates the main console and sequencer of a large Japanese modular system of 1976.
 
 Cables run between oscillators, filters, amplifiers, a spring reverb and a phaser, much of it already connected inside so a sound comes without patching. The keyboard can play two notes at once.
 
 The sequencer has three rows of twelve steps, or one line of thirty-six. You can zoom to one cabinet or see them all.
+
+## Hear it
+
+- **Saw lead**: [listen](<2/media/saw-lead.flac>), [the notes](<2/media/saw-lead.mid>). A thick single voice plays a singing melody. Set to: Fat Saw Lead.
+- **Phased pad**: [listen](<2/media/phased-pad.flac>), [the notes](<2/media/phased-pad.mid>). The phaser moves slowly through long chords. Set to: Phaser Pad, Keyboard Voices Poly 6.
+- **Modular bass**: [listen](<2/media/modular-bass.flac>), [the notes](<2/media/modular-bass.mid>). A round bass line with room between the notes. Set to: 700 Bass.
+
+## Good for
+
+- Patching your own voice from the ground up
+- Sequences that run on for minutes
+- Big leads, basses and slow phased pads
+- Sound effects such as wind and thunder
 
 ## What it offers
 
@@ -20,6 +35,18 @@ The sequencer has three rows of twelve steps, or one line of thirty-six. You can
 - Spring reverb and eight-stage phaser
 - Up to 8 voices
 - 31 presets and a blank start
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| VCF1 Cutoff | Opens the first filter and lets more highs through. |
+| VCF1 Resonance | Makes the first filter ring more around its cutoff. |
+| ADSR1 Attack | Makes the first envelope rise more slowly. |
+| ADSR1 Release | Lets the first envelope fall more slowly after a key is released. |
+| Phaser Intensity | Deepens the sweep of the phaser. |
+| Reverb In VCA1 | Sends more of the first amplifier into the spring reverb. |
+| Clock Rate | Speeds up the sequencer's own clock. |
 
 ## Facts
 
@@ -39,7 +66,7 @@ The sequencer has three rows of twelve steps, or one line of thirty-six. You can
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/at700`, revision 1 |
+| Package | `klang/at700`, revision 2 |
 
 ## Before it is installed
 

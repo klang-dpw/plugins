@@ -2,15 +2,29 @@
 
 # Kings into Clowns
 
-**A breath, a ringing body and a cloud that remembers.**
+**Breath, ringing strings and glass that dissolve into a haze.**
 
-![The Kings into Clowns window: a night-blue panel with an ember, a set of green rings and a drifting cloud drawn across the top, three groups of dials below and a strip of small waves at the bottom.](<1/media/kings-into-clowns.webp>)
+![A night-blue window. A large picture shows an orange ring, a green ring and a blue waveform; below are three panels of dials and a strip of modulators.](<2/media/window.webp>)
+
+*Across the top the sound travels from breath to body to sky, with the dials for each below.*
 
 For bowed strings, glass and bells that dissolve into a haze. One part makes a breath or a strike, the next rings like a string or a plate, and the last catches a few seconds and scatters them.
 
 Nearly every dial can be moved by three slow waves, three envelopes and a small melody maker that repeats itself with changes. A large living picture shows the sound, and you can strum it or drag through time in it.
 
 It can also take a track’s own sound and let that ring the body and the cloud. Deeper inside are your own samples, tunings and waves, and a pad that blends four patches.
+
+## Hear it
+
+- **Glass cathedral**: [listen](<2/media/glass-cathedral.flac>), [the notes](<2/media/glass-cathedral.mid>). Each struck note rings on and drifts into a haze. Set to: II. Cathedral of Glass & Iron.
+- **Frozen cello**: [listen](<2/media/frozen-cello.flac>), [the notes](<2/media/frozen-cello.mid>). The bowed line leaves a fog behind it. Set to: IV. Bowed Cello in Subzero Fog.
+
+## Good for
+
+- Bowed strings that melt into mist
+- Glass and bell tones for slow scenes
+- Evolving textures from a single held chord
+- Letting a track's sound ring and scatter
 
 ## What it offers
 
@@ -20,6 +34,18 @@ It can also take a track’s own sound and let that ring the body and the cloud.
 - Three LFOs, three envelopes and a melody maker
 - Works as an effect too
 - Tunings, MPE and separate outputs
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Voice Model | Chooses what kind of breath or strike sets the sound going. |
+| Resonator Model | Chooses the body that rings, such as strings, a bell or a plate. |
+| Rings Brightness | Makes the ringing body brighter. |
+| Cloud Mix | Lets more of the scattered cloud into the sound. |
+| Cloud Feedback | Feeds the cloud back into itself so it lingers longer. |
+| Cloud Freeze | Holds what the cloud has caught, so it keeps sounding. |
+| Space Reverb | Adds more room around the sound. |
 
 ## Facts
 
@@ -41,7 +67,7 @@ It can also take a track’s own sound and let that ring the body and the cloud.
 | Newer versions are looked for at | [github.com/mtyas/Kings-into-Clowns](<https://github.com/mtyas/Kings-into-Clowns>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 67 MB |
-| Package | `klang/kings-into-clowns`, revision 1 |
+| Package | `klang/kings-into-clowns`, revision 2 |
 
 ## Before it is installed
 

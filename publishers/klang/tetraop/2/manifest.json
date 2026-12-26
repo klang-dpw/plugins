@@ -1,0 +1,400 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tetraop",
+  "revision": 2,
+  "product": {
+    "name": "TetraOP",
+    "maker": "tiagolr",
+    "tagline": "Four wavetable oscillators that can modulate each other.",
+    "summary": "For basses, bells and metallic leads that move while you hold them. It joins the sweep of wavetables with the bite of FM.",
+    "description": "Each of the four oscillators plays a wavetable, has up to sixteen voices of unison, and can bend or multiply any of the others. Ten ready layouts get you going, and a matrix lets you draw your own.\n\nModulation is dragged where you want it: envelopes, LFOs, macros, velocity and more, onto nearly any knob. Two filters and an effects page finish the sound.",
+    "features": [
+      "Four wavetable oscillators",
+      "FM and ring modulation between any of them",
+      "Up to 16 unison voices each",
+      "Two filters",
+      "Drag-and-drop modulation",
+      "Presets and wavetables included"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [
+      "It can load wavetables but has no editor to draw them."
+    ],
+    "goodFor": [
+      "Metallic basses that bite",
+      "Bell tones built with FM",
+      "Wide leads with stacked unison",
+      "Building sounds by dragging modulation onto knobs"
+    ],
+    "controls": [
+      {
+        "name": "A Morph",
+        "does": "Sweeps oscillator A further through its wavetable."
+      },
+      {
+        "name": "FM AB",
+        "does": "Adds frequency modulation between oscillators A and B."
+      },
+      {
+        "name": "A Unison Voices",
+        "does": "Stacks more detuned copies of oscillator A."
+      },
+      {
+        "name": "Filter1 Cutoff",
+        "does": "Opens the first filter, letting more highs through."
+      },
+      {
+        "name": "Env1 Attack",
+        "does": "Makes notes fade in more slowly."
+      },
+      {
+        "name": "Env1 Release",
+        "does": "Lets notes ring longer after the keys are let go."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tiagolr/tetraop"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/tetraop/blob/v1.0.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "89a3e3f23b879eecba72f91c5aaa951f3f8ae02b3f0068eadce3e0cf098573ad",
+      "bytes": 160598,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1986,
+      "height": 1332,
+      "alt": "A dark grey window with four oscillator panels and two filters, waveform displays for the first two, a red envelope graph and a green LFO graph below.",
+      "caption": "Four oscillators fill the top; the envelope and LFO graphs sit underneath.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "1f5946e122e1889a062e023bbf76561d763a4d4c4547bb9acf326f923452a36a",
+      "bytes": 168171,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 329143,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Metal bass",
+      "alt": "Short bass notes with a clanging FM edge.",
+      "plugin": "TetraOP",
+      "version": "1.0.4",
+      "settings": "FM BA 0.45, B Level 0.35, B Pitch Semis 19, Mono On",
+      "matched": true,
+      "before": null,
+      "notes": "562c5e7c49a3cceb209c39283c8833e5cf8cbeaeb3e0cd1d8f724a02a7efef50",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "97540791",
+            "name": "FM BA",
+            "value": 0.44999998807907104,
+            "says": "0.45"
+          },
+          {
+            "id": "1751166311",
+            "name": "B Level",
+            "value": 0.3499999940395355,
+            "says": "0.35"
+          },
+          {
+            "id": "8499369",
+            "name": "B Pitch Semis",
+            "value": 0.7638888955116272,
+            "says": "19"
+          },
+          {
+            "id": "3357411",
+            "name": "Mono",
+            "value": 1,
+            "says": "On"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:74346f70:54696c72"
+      }
+    },
+    {
+      "sha256": "562c5e7c49a3cceb209c39283c8833e5cf8cbeaeb3e0cd1d8f724a02a7efef50",
+      "bytes": 229,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "8e81dff565a0145500c9d519e2c310ba901afa51072b5e692f869879d760661c",
+      "bytes": 354905,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "FM bells",
+      "alt": "Struck notes that ring out and fade.",
+      "plugin": "TetraOP",
+      "version": "1.0.4",
+      "settings": "FM BA 0.25, B Level 0.25, B Pitch Semis 31, Env1 Decay 1.50000, Env1 Sustain 0.0000000, Env1 Release 1.500000",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "97540791",
+            "name": "FM BA",
+            "value": 0.25,
+            "says": "0.25"
+          },
+          {
+            "id": "1751166311",
+            "name": "B Level",
+            "value": 0.25,
+            "says": "0.25"
+          },
+          {
+            "id": "8499369",
+            "name": "B Pitch Semis",
+            "value": 0.9305555820465088,
+            "says": "31"
+          },
+          {
+            "id": "50279975",
+            "name": "Env1 Decay",
+            "value": 0.40709051489830017,
+            "says": "1.50000"
+          },
+          {
+            "id": "50294902",
+            "name": "Env1 Sustain",
+            "value": 0,
+            "says": "0.0000000"
+          },
+          {
+            "id": "50293438",
+            "name": "Env1 Release",
+            "value": 0.4070131480693817,
+            "says": "1.500000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:74346f70:54696c72"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "69fba4fdc5a663f11697c0c0a0e8aaeb772cedc430bd54f633bfcece028cf878",
+      "bytes": 1286304,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wide lead",
+      "alt": "A melody on two stacks of detuned voices.",
+      "plugin": "TetraOP",
+      "version": "1.0.4",
+      "settings": "A Unison Voices 7, B Unison Voices 5, A Morph 0.6600000, B Morph 0.6600000, B Level 0.60",
+      "matched": true,
+      "before": null,
+      "notes": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1509550688",
+            "name": "A Unison Voices",
+            "value": 0.4000000059604645,
+            "says": "7"
+          },
+          {
+            "id": "869618849",
+            "name": "B Unison Voices",
+            "value": 0.2666666805744171,
+            "says": "5"
+          },
+          {
+            "id": "864880554",
+            "name": "A Morph",
+            "value": 0.6600000262260437,
+            "says": "0.6600000"
+          },
+          {
+            "id": "1752384235",
+            "name": "B Morph",
+            "value": 0.6600000262260437,
+            "says": "0.6600000"
+          },
+          {
+            "id": "1751166311",
+            "name": "B Level",
+            "value": 0.5999999642372131,
+            "says": "0.60"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:74346f70:54696c72"
+      }
+    },
+    {
+      "sha256": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "bytes": 151,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "v1.0.4",
+    "publishedAt": "2026-12-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TetraOP",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TetraOP.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 16295279,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756d75:74346f70:54696c72",
+            "name": "TetraOP",
+            "plugin": "TetraOP"
+          }
+        ]
+      },
+      {
+        "name": "TetraOP.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 16323881,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7274346f70",
+            "name": "TetraOP",
+            "plugin": "TetraOP"
+          }
+        ]
+      }
+    ],
+    "data": [
+      {
+        "to": "Application Support/TetraOP/presets",
+        "purpose": "Presets"
+      },
+      {
+        "to": "Application Support/TetraOP/wavetables",
+        "purpose": "Wavetables"
+      }
+    ]
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [
+        {
+          "from": "tetraop-macos-vst3/presets",
+          "to": "Application Support/TetraOP/presets"
+        },
+        {
+          "from": "tetraop-macos-vst3/wavetables",
+          "to": "Application Support/TetraOP/wavetables"
+        }
+      ],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14039940,
+          "sha256": "89b0cd261b28fc8fa49c63b08a92b665827be8229fa87166712ddb60cd5c3262",
+          "url": "https://github.com/tiagolr/tetraop/releases/download/v1.0.4/tetraop-macos-vst3-v1.0.4.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TetraOP.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TetraOP.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/tetraop",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/tetraop"
+      }
+    ]
+  }
+}

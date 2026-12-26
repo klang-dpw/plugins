@@ -2,15 +2,28 @@
 
 # Junkyard
 
-**Turns clean sound into a bad download or a worn cassette.**
+**A lo-fi effect for bad-download damage and worn cassette wear.**
 
-![The Junkyard window: dark metal plates with yellow warning stripes, a large bitrate dial beside a green display, a blue picture of the damaged sound with red marks, and a row of tape knobs.](<1/media/junkyard.webp>)
+![Dark metal panels with yellow warning stripes: a large bitrate dial beside a green readout, a black display with a blue picture of the sound, a row of tape knobs and width, input, mix and output knobs.](<2/media/window.webp>)
+
+*Codec damage is top left, tape wear below it, and the display shows the sound.*
 
 For the sound of a cheap music file, a call that breaks up, or a tape copied three times. Use a little for age, or everything for a wreck.
 
 The first half squeezes the sound like a music file at a low rate, with swirls, missing treble and glitches. It can behave like an old file, a poor stream or something broken.
 
 The second half is tape: slow and fast wobble, drive, hiss and wear. You choose which comes first, and the low end can be kept clean so the bass survives.
+
+## Hear it
+
+- **Bad download**: [without it](<2/media/bad-download-before.flac>), [with it](<2/media/bad-download.flac>). Treble goes missing and the song starts to swirl. Set to: Bitrate 16 kbps, Swirl 60 %, HF Loss 40 %.
+- **Worn tape piano**: [without it](<2/media/worn-tape-piano-before.flac>), [with it](<2/media/worn-tape-piano.flac>). The piano wobbles in pitch over tape hiss. Set to: Codec Off, Tape On, Wow 45 %, Flutter 25 %, Hiss 20 %, Age 60 %.
+
+## Good for
+
+- Making a song sound like a bad download
+- Parts that should seem copied onto old tape
+- Calls and streams that break up
 
 ## What it offers
 
@@ -20,6 +33,19 @@ The second half is tape: slow and fast wobble, drive, hiss and wear. You choose 
 - Either order
 - Keeps the lows clean if you like
 - 18 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Bitrate | Raises the quality; turn it down for more damage. |
+| Swirl | Adds more watery swirling to the sound. |
+| Glitch | Makes the sound break up more often. |
+| Wow | Makes the pitch wobble slowly and more deeply. |
+| Drive | Pushes the tape harder into saturation. |
+| Hiss | Adds more tape hiss. |
+| Age | Makes the tape sound more worn. |
+| Mix | Blends in more of the damaged sound. |
 
 ## Facts
 
@@ -38,7 +64,7 @@ The second half is tape: slow and fast wobble, drive, hiss and wear. You choose 
 | Newer versions are looked for at | [github.com/elifresco-ncny/junkyard](<https://github.com/elifresco-ncny/junkyard>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 37 MB |
-| Package | `klang/junkyard`, revision 1 |
+| Package | `klang/junkyard`, revision 2 |
 
 ## Good to know
 

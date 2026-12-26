@@ -1,0 +1,316 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/phaser",
+  "revision": 3,
+  "product": {
+    "name": "PHASER",
+    "maker": "SpaceKidLabs",
+    "tagline": "A phaser that drifts, keeps time or follows the drums.",
+    "summary": "For guitars, keys, pads and drum loops that should slowly turn. Let it sweep freely, lock it to the bars of your song, or have every loud hit push it up.",
+    "description": "Four, eight or twelve stages set how many notches move through the sound, and a second chain can be laid on top. Each stage wanders a little on its own, so the sweep never feels quite mechanical.\n\nThree tick boxes add an input transformer, a rounder feedback and a softer top. Space and Orbit place the phased sound behind and around the dry one, and Cross makes the two sides sweep against each other.",
+    "features": [
+      "Free, in time or following the hits",
+      "4, 8 or 12 stages, single or dual",
+      "Stages that drift on their own",
+      "Sides that sweep opposite ways",
+      "Never goes above full level",
+      "No latency"
+    ],
+    "categories": [
+      "Effects",
+      "Modulation",
+      "Stereo",
+      "Guitar"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ],
+    "goodFor": [
+      "Guitar or keys that should slowly turn",
+      "Pads that sweep in time with the song",
+      "Drum loops whose hits push the sweep"
+    ],
+    "controls": [
+      {
+        "name": "Motion",
+        "does": "Chooses a free sweep, one in time, or one following hits."
+      },
+      {
+        "name": "Rate",
+        "does": "Makes the free sweep move faster."
+      },
+      {
+        "name": "Depth",
+        "does": "Makes the sweep travel further."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the notches and peaks stand out more."
+      },
+      {
+        "name": "Stages",
+        "does": "Sets how many notches move through the sound."
+      },
+      {
+        "name": "Centre",
+        "does": "Moves the sweep higher up."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the phased sound against the original."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/phaser",
+    "manual": "https://spacekidlabs.com/tools/phaser/manual",
+    "source": "https://github.com/SpacekidLabs/phaser"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/phaser/blob/v0.1.1/LICENSE",
+      "https://github.com/SpacekidLabs/phaser/blob/v0.1.1/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "68046ec36867a5c4729614f111e4c66fe3dcbfa3deece184a24ebfa9d5fca1ab",
+      "bytes": 212440,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2040,
+      "height": 1088,
+      "alt": "A lime green window with black lines stacked like mountain ridges in a large grid. Motion, rate and stage buttons are on the left, and a row of round knobs runs along the bottom.",
+      "caption": "The ridges show the notches moving; Motion at the top left chooses what drives them.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "6dc161ca2d3ecbfebba3949871fb7d59e471334b824130cedb2d4d40c86ca7f1",
+      "bytes": 442492,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Turning guitar",
+      "alt": "A sweep moves slowly through the notes.",
+      "plugin": "PHASER",
+      "version": "0.1.1",
+      "settings": "Motion Free, Rate 0.50  Hz, Feedback 75  %, Stages 12",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1079164854",
+            "name": "Motion",
+            "value": 0,
+            "says": "Free"
+          },
+          {
+            "id": "3493088",
+            "name": "Rate",
+            "value": 0.557125,
+            "says": "0.50  Hz"
+          },
+          {
+            "id": "1955982213",
+            "name": "Feedback",
+            "value": 0.833375,
+            "says": "75  %"
+          },
+          {
+            "id": "1254989109",
+            "name": "Stages",
+            "value": 1,
+            "says": "12"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "53704b4c506861736572447269667431"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "564118e919825368316804349ae194ab4ba2bad3858c0ca4ea0733bf6bb2646d",
+      "bytes": 496366,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Pushed drums",
+      "alt": "Each loud hit pushes the sweep upward.",
+      "plugin": "PHASER",
+      "version": "0.1.1",
+      "settings": "Motion Hits, Sensitivity -24.0  dB, Glide 250  ms, Feedback 75  %",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1079164854",
+            "name": "Motion",
+            "value": 1,
+            "says": "Hits"
+          },
+          {
+            "id": "3526551",
+            "name": "Sensitivity",
+            "value": 0.5,
+            "says": "-24.0  dB"
+          },
+          {
+            "id": "98444197",
+            "name": "Glide",
+            "value": 0.46075,
+            "says": "250  ms"
+          },
+          {
+            "id": "1955982213",
+            "name": "Feedback",
+            "value": 0.833375,
+            "says": "75  %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "53704b4c506861736572447269667431"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-12-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "PHASER",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "PHASER.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 9176418,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "com.spacekidlabs.phaser",
+            "name": "PHASER",
+            "plugin": "PHASER"
+          }
+        ]
+      },
+      {
+        "name": "PHASER.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9176418,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "53704b4c506861736572447269667431",
+            "name": "PHASER",
+            "plugin": "PHASER"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 13450069,
+          "sha256": "cde73d851ef37d9805095fbd124e688fd23d9064998fdef6f8c616ccc7efe53e",
+          "url": "https://github.com/SpacekidLabs/phaser/releases/download/v0.1.1/PHASER-0.1.1-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "PHASER.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "PHASER.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/phaser",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/phaser"
+      }
+    ]
+  }
+}

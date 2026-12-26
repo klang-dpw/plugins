@@ -4,13 +4,21 @@
 
 **The sound of a tape machine being stopped.**
 
-![The cStop window: narrow and dark, with Bypass, Stop and Start on top and a curve each for slowing down and speeding up](<1/media/cstop.webp>)
+![A tall, narrow dark window with Bypass, Stop and Start on top, a square curve and a Length knob each for Slowdown and Speedup, and a filter section with an orange frame below.](<2/media/window.webp>)
+
+*Bend the two curves to shape how the music slows down and winds up again.*
 
 For the end of a verse, or the breath before a drop. Press Stop and the music slows and sinks until it stands still; press Start and it winds up again.
 
 Stopping and starting each have a length, free or in time with your song, and a curve that you bend to taste. A filter can go with it.
 
 It is easiest to use with automation: let your song switch it at the right moment. With Auto Bypass it steps aside by itself once the move is done.
+
+## Good for
+
+- The end of a verse
+- The breath just before a drop
+- Automating a tape stop in time with a song
 
 ## What it offers
 
@@ -19,6 +27,18 @@ It is easiest to use with automation: let your song switch it at the right momen
 - Free or in time with your song
 - Low-pass, high-pass or band-pass filter
 - Steps aside by itself when done
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mode | Switches between bypass, stopping the music and starting it again. |
+| Slowdown Length | Makes the stop take longer, when Sync is off. |
+| Slowdown Curve | Bends how the speed falls on the way down. |
+| Speedup Length | Makes the wind-up take longer, when Sync is off. |
+| Sync | Times the stop and start to your song. |
+| Filter Cutoff | Sets where the filter cuts; higher moves it up. |
+| Auto Bypass | Steps aside by itself once the move is done. |
 
 ## Facts
 
@@ -35,7 +55,7 @@ It is easiest to use with automation: let your song switch it at the right momen
 | Newer versions are looked for at | [github.com/calgoheen/cStop](<https://github.com/calgoheen/cStop>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/cstop`, revision 1 |
+| Package | `klang/cstop`, revision 2 |
 
 ## Good to know
 

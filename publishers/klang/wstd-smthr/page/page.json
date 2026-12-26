@@ -1,0 +1,77 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WSTD SMTHR",
+    "maker": "Wasted Audio",
+    "tagline": "Rounds a sound’s peaks into soft, warm dirt with one knob.",
+    "summary": "For rounding off and warming up a bass, a drum loop or a synth. Turn up Smthr for more dirt and blend it in with the mix knob.",
+    "description": "The drive pushes the signal into a smooth curve that bends the peaks instead of chopping them.\n\nA built-in limiter can be switched on to keep the result close to the level that went in, so more drive does not simply mean louder. There is nothing else to set.",
+    "features": [
+      "Soft clipping",
+      "One drive knob",
+      "Switchable automatic limiter",
+      "Dry and wet mix",
+      "Stereo"
+    ],
+    "categories": [
+      "Distortion",
+      "Saturation"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ],
+    "goodFor": [
+      "Warming up a plain bass line",
+      "Rounding off sharp drum loop peaks",
+      "Soft dirt on a synth"
+    ],
+    "controls": [
+      {
+        "name": "Smthr",
+        "does": "Pushes harder into the curve, for more soft dirt."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the dirty sound."
+      },
+      {
+        "name": "Lmtr",
+        "does": "Switching it on keeps the level close to what went in."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_smthr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-smthr"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A small dark window with a plum title bar, a large blue knob marked Smthr, a grey switch marked Lmtr in the middle and a green Mix knob.",
+      "credit": "Wasted Audio (GPL-3.0)",
+      "caption": "Smthr adds the dirt, Mix blends it in, and the switch between them is the limiter."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Synth bass",
+      "listen": "A soft grit grows around the bass notes.",
+      "set": [
+        "Smthr=8.000000",
+        "Mix=80.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd.flac",
+          "sha256": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd"
+        },
+        "from": 0,
+        "seconds": 5.81,
+        "bpm": 124,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

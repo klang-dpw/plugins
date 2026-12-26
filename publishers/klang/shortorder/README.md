@@ -4,13 +4,27 @@
 
 **Turns a guitar into a one note synth that answers within a few milliseconds.**
 
-![The ShortOrder window: a pale panel with a large latency knob, a guitar neck of green and grey dots, and buttons for note shape, wave, octave and chords.](<1/media/shortorder.webp>)
+![A pale cream window with a large latency dial at upper left and a guitar neck of green and grey dots beside it. Below are buttons for note shape, wave shape, octave and chord.](<2/media/window.webp>)
+
+*Green dots on the neck show which frets are heard at the set latency.*
 
 For playing synth leads and basses straight from a guitar without a special pickup. Each note snaps to the nearest semitone, and you can trade low range for a quicker response.
 
 A large knob sets the delay, and a picture of the neck shows which frets can be heard at that setting. Lower notes come back by dropping the voice by up to three octaves.
 
 There are eight wave shapes, controls for how notes glide and fade, a freeze that holds recent notes into a chord, and harmony in a key you choose.
+
+## Hear it
+
+- **Saw guitar lead**: [without it](<2/media/frozen-chord-before.flac>), [with it](<2/media/saw-guitar-lead.flac>). The guitar line comes out as a synth.
+- **Square wave bass**: [without it](<2/media/frozen-chord-before.flac>), [with it](<2/media/square-wave-bass.flac>). The same notes, two octaves down as a synth bass. Set to: Wave Square, Octave −2.
+- **Frozen chord**: [without it](<2/media/frozen-chord-before.flac>), [with it](<2/media/frozen-chord.flac>). Recent notes hang on together as a chord. Set to: Chord Freeze, Wave Triangle.
+
+## Good for
+
+- Synth leads played from an ordinary guitar
+- Synth basses without a special pickup
+- Holding notes as a chord to play over
 
 ## What it offers
 
@@ -20,6 +34,17 @@ There are eight wave shapes, controls for how notes glide and fade, a freeze tha
 - Down to three octaves below
 - Chord freeze
 - Harmony in a chosen key
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Latency | Answers faster, but fewer low notes can be heard. |
+| Octave | Sets how far the synth voice drops, up to three octaves. |
+| Wave | Steps through eight wave shapes for the synth voice. |
+| Sustain | Makes each synth note hold longer. |
+| Retune | Sets how quickly the pitch moves to a new note. |
+| Chord | Chooses single notes, a frozen chord or harmony in a key. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ There are eight wave shapes, controls for how notes glide and fade, a freeze tha
 | Newer versions are looked for at | [github.com/duncanwold/ShortOrder](<https://github.com/duncanwold/ShortOrder>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/shortorder`, revision 1 |
+| Package | `klang/shortorder`, revision 2 |
 
 ## Good to know
 

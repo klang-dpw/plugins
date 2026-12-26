@@ -4,13 +4,25 @@
 
 **Rounds a sound’s peaks into soft, warm dirt with one knob.**
 
-![The WSTD SMTHR window: a dark panel with a plum title bar, a blue drive knob, a limiter switch and a green mix knob.](<2/media/wstd-smthr.webp>)
+![A small dark window with a plum title bar, a large blue knob marked Smthr, a grey switch marked Lmtr in the middle and a green Mix knob.](<3/media/window.webp>)
+
+*Smthr adds the dirt, Mix blends it in, and the switch between them is the limiter.*
 
 For rounding off and warming up a bass, a drum loop or a synth. Turn up Smthr for more dirt and blend it in with the mix knob.
 
 The drive pushes the signal into a smooth curve that bends the peaks instead of chopping them.
 
 A built-in limiter can be switched on to keep the result close to the level that went in, so more drive does not simply mean louder. There is nothing else to set.
+
+## Hear it
+
+- **Synth bass**: [without it](<3/media/synth-bass-before.flac>), [with it](<3/media/synth-bass.flac>). A soft grit grows around the bass notes. Set to: Smthr 8.000000, Mix 80.000000.
+
+## Good for
+
+- Warming up a plain bass line
+- Rounding off sharp drum loop peaks
+- Soft dirt on a synth
 
 ## What it offers
 
@@ -19,6 +31,14 @@ A built-in limiter can be switched on to keep the result close to the level that
 - Switchable automatic limiter
 - Dry and wet mix
 - Stereo
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Smthr | Pushes harder into the curve, for more soft dirt. |
+| Mix | Blends in more of the dirty sound. |
+| Lmtr | Switching it on keeps the level close to what went in. |
 
 ## Facts
 
@@ -38,7 +58,7 @@ A built-in limiter can be switched on to keep the result close to the level that
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-smthr](<https://github.com/Wasted-Audio/wstd-smthr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-smthr`, revision 2 |
+| Package | `klang/wstd-smthr`, revision 3 |
 
 ## Good to know
 

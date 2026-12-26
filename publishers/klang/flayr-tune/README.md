@@ -4,13 +4,26 @@
 
 **Pitch correction with a note-by-note drawing mode.**
 
-![The Flayr Tune window: a dark panel with a pitch graph above a one-octave keyboard, a large retune speed knob at right and rows of voice, vibrato and output knobs below.](<1/media/flayr-tune.webp>)
+![A dark window with a pitch graph with teal lines above a one-octave keyboard, a large retune speed knob at the right and rows of smaller knobs along the bottom.](<2/media/window.webp>)
+
+*The graph shows the sung pitch, and the large knob at the right sets the retune speed.*
 
 For tuning a vocal on the fly, subtly or as a hard effect, and for fixing single notes by hand. Choose the key and how quickly it pulls toward it.
 
 Humanize and expression controls keep slides and long notes natural. Vibrato can be kept, scaled or added, and formants can be shifted on purpose.
 
 Graph mode records the pitch along your song so you can draw, slide or drag notes. Live mode keeps the delay small enough for singing through it.
+
+## Hear it
+
+- **Stepped voice**: [without it](<2/media/stepped-voice-before.flac>), [with it](<2/media/stepped-voice.flac>). The slides between notes turn into sudden steps. Set to: Retune Speed 0.0.
+- **Reshaped voice**: [without it](<2/media/reshaped-voice-before.flac>), [with it](<2/media/reshaped-voice.flac>). The voice changes character while singing the same notes. Set to: Formant Shift 4.0.
+
+## Good for
+
+- Keeping a vocal in tune on the fly
+- The hard stepped vocal effect
+- Fixing single sung notes by hand
 
 ## What it offers
 
@@ -20,6 +33,18 @@ Graph mode records the pitch along your song so you can draw, slide or drag note
 - Formant shift
 - Vibrato controls
 - MIDI note control
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Key | Chooses the key that notes are pulled toward. |
+| Scale | Chooses which notes of the key are allowed. |
+| Retune Speed | Higher values pull notes into tune more slowly and gently. |
+| Humanize | Lets long notes and slides stay more natural. |
+| Formant Shift | Raises the character of the voice without changing the notes. |
+| Vibrato Depth | Adds a deeper vibrato to the voice. |
+| Mix | Blends in more of the tuned voice. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ Graph mode records the pitch along your song so you can draw, slide or drag note
 | Newer versions are looked for at | [github.com/FlayrLabs/flayr-tune](<https://github.com/FlayrLabs/flayr-tune>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/flayr-tune`, revision 1 |
+| Package | `klang/flayr-tune`, revision 2 |
 
 ## Good to know
 

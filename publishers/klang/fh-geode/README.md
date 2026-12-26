@@ -4,13 +4,27 @@
 
 **Tunes any sound to a chord, from drums to noise.**
 
-![The FH Geode window: a dark ring of purple crystals around the name of the chord, with faceted purple, green, blue and grey knobs on all sides.](<1/media/fh-geode.webp>)
+![A pale window with a large dark opening lined with purple, green and pink crystals, the chord name C Minor in its middle. Faceted knobs in purple, pink, green, blue and grey surround it.](<2/media/window.webp>)
+
+*The chord and its notes are named in the middle of the ring of crystals.*
 
 For turning drums, noise or a voice into chords. Choose a note and a scale, or play the notes over MIDI, and whatever goes in rings at those pitches.
 
 Short decay times give plucks, long ones swell for up to ten seconds. The notes can sound together or one after the other, at random or in time with the song.
 
 The overtones of the ringing can be squeezed, stretched, left to wander or set pulsing. A filter shapes it, and Scoop takes the same notes out of the dry sound so that the chord has room.
+
+## Hear it
+
+- **Tuned groove**: [without it](<2/media/tuned-groove-before.flac>), [with it](<2/media/tuned-groove.flac>). Each drum hit rings out as a chord. Set to: Chord Minor 9, Decay 600 ms, Scoop 50 %.
+- **Arpeggio voice**: [without it](<2/media/arpeggio-voice-before.flac>), [with it](<2/media/arpeggio-voice.flac>). Notes of a chord step upwards behind the voice. Set to: Chord Major 7, Arp Up, Decay 500 ms.
+
+## Good for
+
+- Drum loops that should play a chord
+- Turning noise into pads and plucks
+- Voices that ring in a chosen key
+- Chords played over MIDI from any sound
 
 ## What it offers
 
@@ -20,6 +34,18 @@ The overtones of the ringing can be squeezed, stretched, left to wander or set p
 - From short plucks to long swells
 - Room made for the chord in the dry sound
 - No latency
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Root | Moves the chord to another starting note. |
+| Chord | Chooses which chord or scale the sound rings in. |
+| Decay | Turns short plucks into longer swells. |
+| Arp | Chooses whether the notes sound together or one after another. |
+| Drift | Lets the overtones of the ringing wander more. |
+| Scoop | Clears more room in the dry sound for the chord. |
+| Mix | Brings up more of the ringing against the dry sound. |
 
 ## Facts
 
@@ -36,7 +62,7 @@ The overtones of the ringing can be squeezed, stretched, left to wander or set p
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-geode](<https://github.com/Faderhaus-vst/fh-geode>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 23 MB |
-| Package | `klang/fh-geode`, revision 1 |
+| Package | `klang/fh-geode`, revision 2 |
 
 ## Before it is installed
 

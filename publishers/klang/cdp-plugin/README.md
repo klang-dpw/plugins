@@ -4,13 +4,22 @@
 
 **Wire hundreds of strange sound transformations together, and play the result.**
 
-![The Composer's Desktop Plug-in window: a menu bar over a green desktop with a Source box and an Output box](<1/media/cdp-plugin.webp>)
+![A bright green desktop with a white menu bar in black pixel letters. Two white windows sit on it, Source at the left and Output at the right with a Run button.](<2/media/window.webp>)
+
+*Load or generate a sound in the Source box, then press Run in the Output box.*
 
 For sounds nobody has a preset for. Load a recording or generate a tone, send it through a chain of small windows, and play what comes out from the keyboard.
 
 It puts a well-known collection of experimental sound programs, decades in the making, into one friendly window. Each program is a box with its own settings; draw a cable from one to the next, press Run, and see and hear the outcome.
 
 It works on sound files rather than live, so there is no hurry: a transformation may take a moment, and the result is then ready under your fingers. Ready-made recipes show where to begin, and every program has its help beside it.
+
+## Good for
+
+- Making sounds that no preset holds
+- Twisting a recording into something new
+- Sketching textures for film or ambient pieces
+- Playing a processed sound from the keyboard
 
 ## What it offers
 
@@ -20,6 +29,16 @@ It works on sound files rather than live, so there is no hurry: a transformation
 - Results played from the keyboard
 - Ready-made recipes and built-in help
 - Finished sounds dragged out as files
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Attack | Makes each played note fade in more slowly. |
+| Release | Lets a note fade longer after you let go of the key. |
+| Decay | Lengthens the fall from the start of a note to its held level. |
+| Sustain | Raises the level of a note while the key is held. |
+| Gain | Makes the played result louder. |
 
 ## Facts
 
@@ -40,7 +59,7 @@ It works on sound files rather than live, so there is no hurry: a transformation
 | Newer versions are looked for at | [github.com/cdp-wasm-suite/cdp-plugin](<https://github.com/cdp-wasm-suite/cdp-plugin>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 78 MB |
-| Package | `klang/cdp-plugin`, revision 1 |
+| Package | `klang/cdp-plugin`, revision 2 |
 
 ## Good to know
 

@@ -4,13 +4,27 @@
 
 **A guitar and bass cabinet worked out from its physics, with mics you move by hand.**
 
-![The PHONICS window: a 3D drawing of a speaker cabinet with microphones in front, plans of the cabinet and tables of its speakers on the right, and response graphs along the bottom.](<1/media/phonics.webp>)
+![A dark window with a 3D speaker cabinet and a microphone at upper left, front and side plans in the middle, tables of settings on the right and two response graphs along the bottom.](<2/media/window.webp>)
+
+*Drag the mic at the left; the graphs below show the response and impedance.*
 
 For putting an amp sound in a speaker and a room without loading any recordings. Pick a cabinet or build your own, then drag microphones around it.
 
 Choose the size, wood and drivers, and whether the back is open or closed. Up to four close mics and two room mics pick it up, and moving them changes the tone.
 
 There are controls for how the speaker is driven by the amp, and the whole setup can be saved as an impulse response.
+
+## Hear it
+
+- **Closed cabinet**: [without it](<2/media/open-back-before.flac>), [with it](<2/media/closed-cabinet.flac>). The riff now comes out of a speaker. Set to: Room 15%.
+- **Open back**: [without it](<2/media/open-back-before.flac>), [with it](<2/media/open-back.flac>). An open cabinet in a large room. Set to: Open Back On, Room 75%, Room Size 85%.
+
+## Good for
+
+- Giving a direct guitar a speaker
+- Building a cabinet of your own
+- Trying mic positions without real mics
+- Saving a setup as an impulse response
 
 ## What it offers
 
@@ -20,6 +34,18 @@ There are controls for how the speaker is driven by the amp, and the whole setup
 - Room with stereo mics
 - Stereo or dual mono
 - Exports as a WAV
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Cabinet | Chooses one of the ready-made cabinets. |
+| Mic Distance | Moves the first mic further from the speaker. |
+| Mic X | Moves the first mic sideways across the cabinet. |
+| Room | Adds more of the room around the cabinet. |
+| Room Size | Makes the room larger. |
+| Open Back | Opens the back of the cabinet. |
+| Speaker Drive | Drives the speaker harder. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ There are controls for how the speaker is driven by the amp, and the whole setup
 | Newer versions are looked for at | [github.com/Celine-audio/PHONICS](<https://github.com/Celine-audio/PHONICS>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 50 MB |
-| Package | `klang/phonics`, revision 1 |
+| Package | `klang/phonics`, revision 2 |
 
 ## Before it is installed
 

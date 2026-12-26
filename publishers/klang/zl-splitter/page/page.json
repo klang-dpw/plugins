@@ -1,0 +1,71 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ZL Splitter",
+    "maker": "ZL Audio",
+    "tagline": "Split one track into two parts you can process separately.",
+    "summary": "A utility that separates audio into left and right, mid and side, low and high, or transient and steady parts, and sends each to its own output.",
+    "description": "ZL Splitter is the plumbing behind many mixing tricks. Split a drum loop into attacks and body, or a synth into lows and highs, then process the two outputs on separate tracks and add them back together.\n\nFrequency splits can use matched analog-style or linear-phase filters, and a spectrum view shows both halves.",
+    "features": [
+      "Left/right, mid/side, low/high splitting",
+      "Transient and steady separation",
+      "Peak and steady separation",
+      "Matched or linear-phase crossover filters",
+      "Spectrum and waveform displays"
+    ],
+    "categories": [
+      "Utility",
+      "Routing"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ],
+    "goodFor": [
+      "Processing drum attacks apart from their body",
+      "Effecting highs while the lows stay put",
+      "Working on mid and side separately",
+      "Splitting left and right onto two tracks"
+    ],
+    "controls": [
+      {
+        "name": "Split Type",
+        "does": "Chooses which two parts the sound is divided into."
+      },
+      {
+        "name": "LH Freq",
+        "does": "Moves the low and high split upwards."
+      },
+      {
+        "name": "LH Slope",
+        "does": "Separates the lows and highs more sharply."
+      },
+      {
+        "name": "TS Balance",
+        "does": "Shifts the border between transient and steady sound."
+      },
+      {
+        "name": "LH Filter Type",
+        "does": "Chooses matched analog-style or linear-phase crossover filters."
+      },
+      {
+        "name": "Swap",
+        "does": "Trades the two parts between the outputs."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlsplitter/",
+    "manual": "https://zl-audio.github.io/plugins/zlsplitter/manual/",
+    "source": "https://github.com/ZL-Audio/ZLSplitter"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A very dark window with an empty frequency grid and a row of small icons and view names along the top.",
+      "credit": "Klang",
+      "caption": "Choose the kind of split with the icons along the top."
+    }
+  ],
+  "sounds": []
+}

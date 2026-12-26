@@ -2,15 +2,24 @@
 
 # Céline
 
-**Draw a circuit, and play through it.**
+**Draw a preamp or pedal circuit, and play your sound through it.**
 
-![The Céline window with a small circuit: a resistor, two diodes and a volume knob between input and output](<1/media/celine.webp>)
+![A dark drawing sheet with a white list of parts at the left, a small circuit of a resistor, two diodes and a volume pot in the middle, shortcut help at the right and knobs along the bottom.](<2/media/window.webp>)
+
+*Pick parts at the left, wire them on the sheet, and play your knobs along the bottom.*
 
 For everyone who has wondered what another capacitor would do. Put parts on a sheet, wire them up, and hear your own preamp or distortion pedal at once.
 
 Pick resistors, transistors, valves and op-amps from a list, connect them, and press Rebuild. The circuit is then worked out live for every sample that passes, and each knob you drew becomes a real one along the bottom of the window.
 
 Probes show the voltage anywhere in the drawing while you play. It is a fine way to learn how a circuit works, and a finished one can be taken to a program for circuit boards.
+
+## Good for
+
+- Hearing what another capacitor or resistor does
+- Building your own preamp or distortion pedal
+- Learning how a circuit works by ear
+- Trying a pedal idea before building it
 
 ## What it offers
 
@@ -20,6 +29,13 @@ Probes show the voltage anywhere in the drawing while you play. It is a fine way
 - Oversampling up to 16 times
 - Drawings saved in a library
 - Export to KiCad
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Input (dB) | Drives your signal harder into the circuit. |
+| Output (dB) | Makes what leaves the circuit louder. |
 
 ## Facts
 
@@ -38,7 +54,7 @@ Probes show the voltage anywhere in the drawing while you play. It is a fine way
 | Newer versions are looked for at | [github.com/Celine-audio/Celine](<https://github.com/Celine-audio/Celine>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 62 MB |
-| Package | `klang/celine`, revision 1 |
+| Package | `klang/celine`, revision 2 |
 
 ## Before it is installed
 

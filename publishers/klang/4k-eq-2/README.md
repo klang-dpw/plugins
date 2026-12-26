@@ -4,13 +4,27 @@
 
 **British console EQ with the weight and bite of a large-format desk.**
 
-![The 4K EQ 2 window at its default settings](<1/media/editor.webp>)
+![A dark console panel with a flat response graph on top. Below are columns of grey, brown, blue, green and red knobs for filters, four bands and master levels, with a meter at each side.](<2/media/window.webp>)
+
+*The graph on top shows the curve; the coloured knobs below shape each of the four bands.*
 
 A four-band console equalizer with high-pass and low-pass filters, two desk voicings and modelled analog saturation, drawn as a clean hardware panel with a live response curve.
 
 4K EQ 2 brings the familiar layout of a British mixing desk to a single window: low, low-mid, high-mid and high bands with colour-coded knobs, and filters at both ends. Two voicings, Brown and Black, change how the bands interact and how broad the curves feel.
 
 Drive the saturation for harmonics, or leave it low and use it as a musical tone shaper. The graph above the panel shows the resulting curve while you turn the knobs.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The kick gains weight, the boxiness drops and the cymbals brighten. Set to: LF Gain 7, LF Frequency 70, LM Gain -7, LM Frequency 450, HF Gain 6.
+- **Driven bass**: [without it](<2/media/driven-bass-before.flac>), [with it](<2/media/driven-bass.flac>). Saturation adds harmonics on top of the bass notes. Set to: Saturation 100, Input Gain 12, LF Gain 4, LF Frequency 90.
+
+## Good for
+
+- Drums that need more weight and snap
+- Clearing low rumble from a track
+- Desk-style tone shaping across a mix
+- Adding harmonics to a thin bass
 
 ## What it offers
 
@@ -19,6 +33,17 @@ Drive the saturation for harmonics, or leave it low and use it as a musical tone
 - Brown and Black console voicings
 - Modelled analog saturation
 - 2x and 4x oversampling
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| HPF Frequency | Cuts more of the low end once the high-pass filter is on. |
+| LF Gain | Boosts the low band, adding weight. |
+| LM Gain | Boosts the low-mid band. |
+| HM Gain | Boosts the high-mid band. |
+| HF Gain | Boosts the high band, adding brightness. |
+| Saturation | Adds more analog-style harmonics to the sound. |
 
 ## Facts
 
@@ -37,7 +62,7 @@ Drive the saturation for harmonics, or leave it low and use it as a musical tone
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/4k-eq-2`, revision 1 |
+| Package | `klang/4k-eq-2`, revision 2 |
 
 ## Before it is installed
 

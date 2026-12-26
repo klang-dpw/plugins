@@ -4,13 +4,22 @@
 
 **Multiband distortion with deep modulation and a library of sounds.**
 
-![The Fire window at its default settings](<2/media/editor.webp>)
+![A dark blue window with a frequency display across the top, tabs and four macro knobs below it, and a list of effects at left beside a large Drive knob, a waveform box and two small knobs.](<3/media/window.webp>)
+
+*Frequency bands show across the top; the chosen band's effect chain and Drive knob sit below.*
 
 A multiband distortion that splits the spectrum, gives each band its own chain of effects, and lets envelopes, oscillators and macros move all of it.
 
 Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the parameters.
 
 A large preset library shows what it can do, and four macros keep a complex patch playable. Choose between several skins, from a warm wooden cabinet to plain line art.
+
+## Good for
+
+- Grit on one band, leaving others clean
+- Designing moving distortion textures
+- Driving a different shape into each band
+- Playing a complex patch from four macros
 
 ## What it offers
 
@@ -20,6 +29,14 @@ A large preset library shows what it can do, and four macros keep a complex patc
 - External side-chain
 - Loudness-matched A/B comparison
 - Several interface skins
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| NumBands | Splits the signal into more bands, each with its own effects. |
+| GlobalMix | Lets more of the processed sound through over the original. |
+| LfoSmooth | Rounds off the movement of a modulation oscillator. |
 
 ## Facts
 
@@ -40,7 +57,7 @@ A large preset library shows what it can do, and four macros keep a complex patc
 | Looked at for what it does | A reviewer, version 2.1.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 85 MB |
-| Package | `klang/fire`, revision 2 |
+| Package | `klang/fire`, revision 3 |
 
 ## Before it is installed
 

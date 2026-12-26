@@ -4,13 +4,27 @@
 
 **Punch, weight and dirt for drums and 808s, on one big knob.**
 
-![The FH Boom window: a dark drum machine panel with a silver top, orange lettering, a large glowing Magnitude knob in the middle, smaller silver knobs around it and a row of orange, yellow and grey buttons.](<1/media/fh-boom.webp>)
+![A dark drum machine panel with a silver top and orange lettering. A large glowing knob sits in the middle, smaller knobs around it, a row of orange, yellow and grey buttons and more knobs below.](<2/media/window.webp>)
+
+*The large Magnitude knob in the middle sets how much of all the processing you hear.*
 
 For kicks, snares, 808s and whole drum tracks that sound too small. Set the attack, a low boost, extra sub and some dirt, then turn one large knob for how much of it all you want.
 
 Eight blocks sit in a row: Punch for the attack, Boost and Sub for the low end, Body, Heat for distortion, Sizzle for the top, Width and Clip. Each has its own switch, so you can hear what it adds.
 
 The low boost has settings for two kinds of kick, for 808s and for sub. A filter and a three-band equalizer follow, and automatic gain helps you compare at the same loudness. It adds no delay to the track.
+
+## Hear it
+
+- **Heavy electronic drums**: [without it](<2/media/heavy-electronic-drums-before.flac>), [with it](<2/media/heavy-electronic-drums.flac>). The kick gets more sub and a harder attack. Set to: Punch 60 %, Boost 55 %, Boost Mode 808, Sub 50 %, Heat 30 %.
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). Each hit has a sharper attack, more body and more top. Set to: Punch 75 %, Body 50 %, Sizzle 45 %, Boost 35 %.
+- **Dirty big beat**: [without it](<2/media/dirty-big-beat-before.flac>), [with it](<2/media/dirty-big-beat.flac>). Fuzz roughens the whole beat. Set to: Heat 75 %, Heat Mode Fuzz, Punch 40 %.
+
+## Good for
+
+- Kicks and snares that sound too small
+- 808s that need more low weight
+- Dirtying a whole drum track
 
 ## What it offers
 
@@ -20,6 +34,19 @@ The low boost has settings for two kinds of kick, for 808s and for sub. A filter
 - Bass kept in mono while the rest gets wider
 - Filter and three-band EQ
 - No latency
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Magnitude | Applies more of everything you have set up. |
+| Punch | Makes the attack of each hit stand out more. |
+| Boost | Adds more low end at the chosen frequency. |
+| Sub | Adds more sub bass made from the sound itself. |
+| Heat | Adds more distortion. |
+| Sizzle | Adds more to the top end. |
+| Width | Makes the stereo image wider. |
+| Clip | Clips the peaks harder. |
 
 ## Facts
 
@@ -36,7 +63,7 @@ The low boost has settings for two kinds of kick, for 808s and for sub. A filter
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-boom](<https://github.com/Faderhaus-vst/fh-boom>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/fh-boom`, revision 1 |
+| Package | `klang/fh-boom`, revision 2 |
 
 ## Before it is installed
 

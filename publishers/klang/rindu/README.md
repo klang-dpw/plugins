@@ -4,13 +4,28 @@
 
 **A clean guitar amp for chime and glass, with echoes and a hall behind it.**
 
-![The Rindu window: a midnight blue panel crossed by fine golden cracks, with golden rings around rows of knobs for the pedal, the amp, and the chorus, echo and reverb.](<1/media/rindu.webp>)
+![A midnight blue window crossed by thin golden cracks, with gold-ringed blue knobs in three rows under the headings The Pedal, The Amp and The Air.](<2/media/window.webp>)
+
+*The pedal sits at the top, the amp in the middle and chorus, echo and reverb below.*
 
 For clean, layered guitar that rings and hangs in the air, up to a crunch at the edges. One amp covers three characters, and you move between them with the knobs, not with a switch.
 
 The amp was designed as a circuit first, and the plugin follows that circuit sample by sample, down to a power supply that sags when you play hard. A pedal with overdrive and fuzz sits in front of it.
 
 Behind it come a wide chorus, a delay that ages from clear to worn tape, and a long reverb with an octave above. Swell fades each note in.
+
+## Hear it
+
+- **Chiming chords**: [without it](<2/media/swelling-guitar-before.flac>), [with it](<2/media/chiming-chords.flac>). Echoes and a long hall trail behind the clean guitar. Set to: Echo 5.0, Reverb 5.5, Chorus 4.0.
+- **Swelling guitar**: [without it](<2/media/swelling-guitar-before.flac>), [with it](<2/media/swelling-guitar.flac>). Notes fade in and an octave glows in the reverb. Set to: Swell 5.0, Shimmer 7.0, Reverb 7.0.
+- **Edge of crunch**: [without it](<2/media/edge-of-crunch-before.flac>), [with it](<2/media/edge-of-crunch.flac>). The same amp breaks up a little. Set to: Volume 7.5, Drive 3.0, Echo 1.5, Reverb 2.5.
+
+## Good for
+
+- Clean chiming guitar parts
+- Layered chords that hang in the air
+- Light crunch without changing amps
+- Swelling notes under a shimmer
 
 ## What it offers
 
@@ -20,6 +35,19 @@ Behind it come a wide chorus, a delay that ages from clear to worn tape, and a l
 - Delay that ages into tape
 - Reverb with shimmer
 - Eight presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Volume | Drives the amp harder, towards crunch. |
+| Chorus | Adds more chorus to the sound. |
+| Echo | Makes the echoes louder. |
+| Repeats | Gives more echoes after each note. |
+| Reverb | Puts more of the long reverb behind the playing. |
+| Shimmer | Adds more of an octave above into the reverb. |
+| Swell | Fades each note in more. |
+| Drive | Adds more overdrive from the pedal. |
 
 ## Facts
 
@@ -39,7 +67,7 @@ Behind it come a wide chorus, a delay that ages from clear to worn tape, and a l
 | Newer versions are looked for at | [github.com/ClayShentrup/rindu](<https://github.com/ClayShentrup/rindu>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/rindu`, revision 1 |
+| Package | `klang/rindu`, revision 2 |
 
 ## Before it is installed
 

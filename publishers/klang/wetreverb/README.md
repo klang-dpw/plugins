@@ -4,13 +4,26 @@
 
 **A grainy old style digital reverb with five spaces.**
 
-![The WetReverb window: a hardware style panel with mode selection, a few large knobs and level meters.](<1/media/wetreverb.webp>)
+![A tan hardware-style panel with green level meters for input and output, the name WetReverb in large dark letters, and five square numbered buttons with the first one lit.](<2/media/window.webp>)
+
+*The five numbered buttons choose the space; the meters on top show input and output.*
 
 For reverb with the soft, slightly rough character of early digital units. Choose a room, plate, hall, cathedral or endless space and place it on a send.
 
 Inside it runs at a lower sample rate with 12 bit resolution and a little crosstalk, which gives the tail its texture.
 
 The controls are few and easy to read, with level meters and a window you can resize. It suits drums, voices and synths that want some age on them.
+
+## Hear it
+
+- **Grainy plate voice**: [without it](<2/media/cathedral-voice-before.flac>), [with it](<2/media/grainy-plate-voice.flac>). Reverb only, no dry voice: a grainy plate tail. Set to: Reverb Mode Plate.
+- **Cathedral voice**: [without it](<2/media/cathedral-voice-before.flac>), [with it](<2/media/cathedral-voice.flac>). Reverb only: a much larger space around the voice. Set to: Reverb Mode Cathedral.
+
+## Good for
+
+- Drums, voices or synths that want age
+- A grainy old digital tail on a send
+- Very large, endless spaces behind a part
 
 ## What it offers
 
@@ -19,6 +32,12 @@ The controls are few and easy to read, with level meters and a window you can re
 - Slight stereo crosstalk
 - Level meters
 - Window scales from 50 to 125 percent
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Reverb Mode | Steps through room, plate, hall, cathedral and an endless space. |
 
 ## Facts
 
@@ -37,7 +56,7 @@ The controls are few and easy to read, with level meters and a window you can re
 | Newer versions are looked for at | [github.com/yonie/WetReverb](<https://github.com/yonie/WetReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/wetreverb`, revision 1 |
+| Package | `klang/wetreverb`, revision 2 |
 
 ## Good to know
 

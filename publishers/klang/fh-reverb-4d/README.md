@@ -4,13 +4,26 @@
 
 **A reverb you furnish and walk around in.**
 
-![The FH Reverb 4D window: a furnished room seen in 3D with a source and a listener joined by lines, tiles for room types and materials at the right, and sliders along the bottom.](<1/media/fh-reverb-4d.webp>)
+![A light window with a 3D view of a furnished bar room, where a source and a listener are marked and joined by lines. Room and material tiles are on the right, sliders along the bottom.](<2/media/window.webp>)
+
+*Drag Source and Listener in the room; pick the place from the tiles at the right.*
 
 For placing a voice, a drum kit or an amp in a room you can see. Drag the source and the listener through a 3D picture, and the reverb follows where they stand.
 
 There are fifteen places, from a studio, a church and a stairwell to a car, a forest and a concert hall. Change the size, the walls, floor and ceiling, and how much furniture stands in it, and the reverb changes with it.
 
 The source can point in a direction, and you can listen as with your own ears or through microphones. If the sound already has reverb in it, that can be taken out first.
+
+## Hear it
+
+- **Church voice**: [without it](<2/media/church-voice-before.flac>), [with it](<2/media/church-voice.flac>). The voice moves back into a large, echoing place. Set to: Room Type Church, Listener Y 10 %, Mix 50 %.
+- **Stairwell kit**: [without it](<2/media/stairwell-kit-before.flac>), [with it](<2/media/stairwell-kit.flac>). The dry drums are now heard inside a stairwell. Set to: Room Type Stairwell, Mix 45 %.
+
+## Good for
+
+- Putting a dry voice in a church
+- Giving a drum kit a room you can see
+- Moving an instrument further from the listener
 
 ## What it offers
 
@@ -20,6 +33,17 @@ The source can point in a direction, and you can listen as with your own ears or
 - Several instances can share a room
 - Removes reverb that is already there
 - No latency while that is off
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Room Type | Chooses the place, from a studio to a forest. |
+| Listener Y | Moves the listener across the room. |
+| Furnishing | Fills the room with more furniture. |
+| Length | Makes the reverb last longer. |
+| Mix | Brings in more of the room against the original. |
+| Late | Makes the later reverb tail louder. |
 
 ## Facts
 
@@ -36,7 +60,7 @@ The source can point in a direction, and you can listen as with your own ears or
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-reverb-4d](<https://github.com/Faderhaus-vst/fh-reverb-4d>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 23 MB |
-| Package | `klang/fh-reverb-4d`, revision 1 |
+| Package | `klang/fh-reverb-4d`, revision 2 |
 
 ## Before it is installed
 

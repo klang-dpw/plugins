@@ -4,13 +4,27 @@
 
 **A wave folder that turns simple sounds into bright, buzzing ones.**
 
-![The WSTD FLDR window: a dark panel with a plum title bar, a red fold knob, a limiter switch and a green mix knob.](<1/media/wstd-fldr.webp>)
+![A small dark window with a plum title bar, a large red knob marked Fldr, a green on-off switch marked Lmtr and a large green knob marked Mix.](<2/media/window.webp>)
+
+*One red knob folds, the switch holds the level and the green knob mixes.*
 
 For making a sine bass or a soft lead grow new overtones, or for wrecking a loop on purpose. Push one knob and listen to the tone change.
 
 Instead of clipping, the peaks fold back on themselves, so the sound gets busier the harder you drive it.
 
 A limiter can be switched on to hold the level near what went in, and a mix knob keeps some of the original underneath. It runs as a stereo effect in your DAW.
+
+## Hear it
+
+- **Simple bass**: [without it](<2/media/simple-bass-before.flac>), [with it](<2/media/simple-bass.flac>). The bass grows new buzzing overtones. Set to: Fldr 5.000000, Mix 70.000000.
+- **Synth line**: [without it](<2/media/synth-line-before.flac>), [with it](<2/media/synth-line.flac>). The line turns bright and busy. Set to: Fldr 13.000000, Mix 100.000000.
+
+## Good for
+
+- Giving a sine bass new overtones
+- Making a soft lead buzz
+- Wrecking a loop on purpose
+- Blending fold grit under the original
 
 ## What it offers
 
@@ -19,6 +33,14 @@ A limiter can be switched on to hold the level near what went in, and a mix knob
 - Switchable automatic limiter
 - Dry and wet mix
 - Stereo
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Fldr | Folds the peaks harder, making the sound busier and brighter. |
+| Lmtr | Switches on a limiter that holds the level near the input's. |
+| Mix | Brings in more of the folded sound over the original. |
 
 ## Facts
 
@@ -38,7 +60,7 @@ A limiter can be switched on to hold the level near what went in, and a mix knob
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-fldr](<https://github.com/Wasted-Audio/wstd-fldr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-fldr`, revision 1 |
+| Package | `klang/wstd-fldr`, revision 2 |
 
 ## Good to know
 

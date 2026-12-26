@@ -4,7 +4,9 @@
 
 **The grain of an early sampler, on two knobs.**
 
-![The WSTD CRSHR window: a small dark panel with a plum title bar and two large round knobs for crush and mix.](<2/media/wstd-crshr.webp>)
+![A small dark window with a plum title bar and two large round knobs, a teal one for crush and an olive one for mix.](<3/media/window.webp>)
+
+*The left knob sets how coarse the sound gets, the right one how much you hear.*
 
 For the grainy edge of early samplers and game consoles on drums, synths or voice. One knob sets how coarse it gets and the other how much you hear.
 
@@ -12,12 +14,30 @@ The first knob chooses how many steps the sound is allowed to use, from 512 down
 
 The mix knob blends it with the clean sound, which keeps a beat readable while still sounding broken.
 
+## Hear it
+
+- **Grainy synth**: [without it](<3/media/grainy-synth-before.flac>), [with it](<3/media/grainy-synth.flac>). The synth line turns coarse and buzzy. Set to: Crshr 24, Mix 80.000000.
+- **Crunchy beat**: [without it](<3/media/crunchy-beat-before.flac>), [with it](<3/media/crunchy-beat.flac>). Grit surrounds the hits while the beat stays readable. Set to: Crshr 6, Mix 60.000004.
+
+## Good for
+
+- Early sampler grain on drums
+- Game console grit on a synth line
+- A broken voice that stays readable
+
 ## What it offers
 
 - From 512 steps down to 2
 - Dry and wet mix
 - Stereo
 - Double click to reset
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Crshr | Allows more steps, so the sound gets cleaner. |
+| Mix | Blends in more of the crushed sound. |
 
 ## Facts
 
@@ -37,7 +57,7 @@ The mix knob blends it with the clean sound, which keeps a beat readable while s
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-crshr](<https://github.com/Wasted-Audio/wstd-crshr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-crshr`, revision 2 |
+| Package | `klang/wstd-crshr`, revision 3 |
 
 ## Good to know
 

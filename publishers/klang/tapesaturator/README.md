@@ -4,13 +4,26 @@
 
 **A wooden-sided tape machine with turning reels, made for the mix bus.**
 
-![The TapeSaturator window at its default settings](<1/media/editor.webp>)
+![A tape machine with wooden sides: two silver reels, two amber VU meters and a brushed metal panel below with black knobs and two toggle switches.](<2/media/window.webp>)
+
+*The controls below the reels are grouped as Tape, Transport, Slap Delay and Output.*
 
 A tape emulation for buses and masters with magnetic hysteresis, head bump, wow and flutter, slap delay and an air control, in a detailed animated deck.
 
 TapeSaturator looks like a tape machine and behaves like one. Push the input and peaks round off while the body thickens, with the VU meters telling you how hard the tape is working. The reels turn, and tape moves from one to the other.
 
 Tape speed brings its low-end lift and soft top, and a slap delay and hiss are there when you want the full picture. Auto gain keeps the comparison honest.
+
+## Hear it
+
+- **Thicker tape bass**: [without it](<2/media/thicker-tape-bass-before.flac>), [with it](<2/media/thicker-tape-bass.flac>). The bass gets thicker and its peaks round off. Set to: Input +9.0 dB, Saturation 90 %, Speed 7.5 ips.
+- **Wobbly slap guitar**: [without it](<2/media/wobbly-slap-guitar-before.flac>), [with it](<2/media/wobbly-slap-guitar.flac>). A short echo, and the pitch wavers like tape. Set to: Delay Mix 40 %, Wow & Flutter 70 %.
+
+## Good for
+
+- Rounding off peaks on a mix bus
+- Giving a bass more body
+- Adding a slap echo with tape wobble
 
 ## What it offers
 
@@ -20,6 +33,18 @@ Tape speed brings its low-end lift and soft top, and a slap delay and hiss are t
 - Air control for added sheen
 - Auto gain and latency-compensated mix
 - Animated reels and VU meters
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Input | Pushes the tape harder, rounding peaks and thickening the body. |
+| Saturation | Adds more tape saturation. |
+| Air | Adds more sheen at the top. |
+| Wow & Flutter | Makes the pitch waver more, like an unsteady tape. |
+| Delay Mix | Brings in more of the slap delay. |
+| Noise | Adds more tape hiss. |
+| Dry/Wet | Gives more of the tape sound, less of the original. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ Tape speed brings its low-end lift and soft top, and a slap delay and hiss are t
 | Newer versions are looked for at | [github.com/notpumbaa/TapeSaturator](<https://github.com/notpumbaa/TapeSaturator>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/tapesaturator`, revision 1 |
+| Package | `klang/tapesaturator`, revision 2 |
 
 ## Before it is installed
 

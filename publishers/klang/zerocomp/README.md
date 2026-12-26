@@ -4,13 +4,26 @@
 
 **A compressor with four characters and no added delay.**
 
-![The ZeroComp window: threshold and ratio faders on the left, a transfer curve in the middle, input, reduction and output meters, an output fader, and mode buttons with attack and release below.](<1/media/zerocomp.webp>)
+![A dark window with blue threshold and ratio faders on the left, a curve graph in the middle, level meters and an output fader on the right, and mode buttons and sliders below.](<2/media/window.webp>)
+
+*The curve shows the settings; meters beside it show input, reduction and output.*
 
 For evening out a voice or a mix while you are live, or anywhere a delay would get in the way. A curve on screen shows what the settings do and where the sound is now.
 
 Choose a clean mode, a slow optical one, a gritty transistor one or a warm, soft tube one. Threshold, ratio, knee, attack and release are all there.
 
 One button makes up part of the lost level. Meters show input, reduction and output, and a waveform view draws the same over the last few seconds.
+
+## Hear it
+
+- **Even voice**: [without it](<2/media/even-voice-before.flac>), [with it](<2/media/even-voice.flac>). Quiet and loud words come closer in level. Set to: Threshold -32.0, Ratio 6.0​000005, Auto Makeup On.
+- **Squashed drums**: [without it](<2/media/squashed-drums-before.flac>), [with it](<2/media/squashed-drums.flac>). The hits flatten and the tails come forward. Set to: Mode FET, Threshold -34.0, Ratio 11.9​999990, Attack 1.0​000001, Release 80.0​000839, Auto Makeup On.
+
+## Good for
+
+- Evening out a voice while live
+- Compressing without added delay
+- Seeing what the compressor is doing
 
 ## What it offers
 
@@ -20,6 +33,18 @@ One button makes up part of the lost level. Meters show input, reduction and out
 - Soft knee
 - Live transfer curve
 - Loudness meters and waveform view
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Raising it lets more of the signal pass uncompressed. |
+| Ratio | Holds loud parts down harder. |
+| Attack | Lets more of each hit through before compressing. |
+| Release | Takes longer to let go after a loud part. |
+| Mode | Chooses the clean, optical, transistor or tube character. |
+| Knee | Makes the start of compression more gradual. |
+| Output Gain | Makes the output louder. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ One button makes up part of the lost level. Meters show input, reduction and out
 | Newer versions are looked for at | [github.com/Jun-Murakami/ZeroComp](<https://github.com/Jun-Murakami/ZeroComp>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/zerocomp`, revision 1 |
+| Package | `klang/zerocomp`, revision 2 |
 
 ## Without an installer
 

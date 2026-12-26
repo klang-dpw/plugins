@@ -4,13 +4,28 @@
 
 **A string machine with a small synth, sampled strings and a choir beside it.**
 
-![The Chai Latte window: a brown panel with a cream preset display at the top, rows of orange knobs for the string section, an envelope graph and a keyboard below.](<1/media/chai-latte.webp>)
+![A brown panel with a cream preset display at the top, rows of orange knobs for the string machine, an envelope graph and help text at the right, and a keyboard below.](<2/media/window.webp>)
+
+*Each row is one stage of the string machine; the buttons on top open the other parts.*
 
 For warm, moving string pads in the manner of the 1970s, with orchestral strings and voices when you want them. Three parts play at once, layered or split across the keyboard.
 
 The first part is the string machine, with six registrations you can morph between, a phaser and an ensemble, or wavetables and FM in its place. The second is a small analog-style synth, the third sampled strings and choir.
 
 An arpeggiator or a 32-step sequencer can play any of them, and two effects finish the sound.
+
+## Hear it
+
+- **String machine**: [listen](<2/media/string-machine.flac>), [the notes](<2/media/string-machine.mid>). A slow tune moving over held string voices. Set to: Chai Strings.
+- **Choir and celli**: [listen](<2/media/choir-and-celli.flac>), [the notes](<2/media/choir-and-celli.mid>). Voices and low strings on four long chords. Set to: Choir + Celli.
+- **Plucked strings**: [listen](<2/media/plucked-strings.flac>), [the notes](<2/media/plucked-strings.mid>). A light broken pattern with air around each note. Set to: Pizzicato.
+
+## Good for
+
+- Warm string pads with a 1970s manner
+- A choir underneath slow chords
+- Plucked string patterns
+- Splitting strings and synth across the keyboard
 
 ## What it offers
 
@@ -20,6 +35,17 @@ An arpeggiator or a 32-step sequencer can play any of them, and two effects fini
 - Arpeggiator and 32-step sequencer
 - MPE
 - 60 factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Texture Variation | Morphs the string machine from one registration toward the next. |
+| Ensemble Amount | Deepens the ensemble effect on the string machine. |
+| Texture Env Attack | Makes the string machine swell in more slowly. |
+| Texture Env Release | Lets the string machine fade longer after the keys. |
+| FX 2 Mix | Brings more of the second effect into the sound. |
+| FX 2 Shimmer | Adds more shimmer to the second effect. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ An arpeggiator or a 32-step sequencer can play any of them, and two effects fini
 | Newer versions are looked for at | [github.com/Michi71/ChaiLatte](<https://github.com/Michi71/ChaiLatte>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 592 MB |
-| Package | `klang/chai-latte`, revision 1 |
+| Package | `klang/chai-latte`, revision 2 |
 
 ## Good to know
 

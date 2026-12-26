@@ -4,13 +4,27 @@
 
 **A drum machine that keeps finding new grooves.**
 
-![The Mutadrums window: a dark panel with eight coloured pads along the top, a square pattern map at the left, a red drum waveform in the middle and curves for tone, drive and compressor below.](<1/media/mutadrums.webp>)
+![A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.](<2/media/window.webp>)
+
+*Drag the point on the map at the left to change the groove; the pads are on top.*
 
 For beats that never repeat themselves quite the same. Drag a point across a map of drum patterns, set how busy the kick, snare and hats are, and chance fills in the rest across eight voices.
 
 Twelve drum sounds go from round analog kicks to ringing metal, or drop your own samples on the pads. When something good goes by, the last bars can be caught, edited step by step or dragged into your song as MIDI.
 
 Each voice has its own equalizer, drive, compressor and sends, and the pictures of them can be pulled with the mouse. One knob moves the whole kit between two versions of itself.
+
+## Hear it
+
+- **Dusty head nod**: [listen](<2/media/dusty-head-nod.flac>), [the notes](<2/media/dusty-head-nod.mid>). The kit plays its own groove, with no keys to follow. Set to: Hip Hop Boom Bap 90s, Sync To Host Off, Internal BPM 92.0 BPM.
+- **Deep dub pulse**: [listen](<2/media/deep-dub-pulse.flac>), [the notes](<2/media/deep-dub-pulse.mid>). Another kit and groove, shifting a little by chance. Set to: Techno Dub Subspace, Sync To Host Off, Internal BPM 122.0 BPM, Topo Chaos 25%.
+
+## Good for
+
+- Beats that keep changing by themselves
+- Finding a groove for a new track
+- Catching a good pattern to drag into a song
+- Shaping each drum of a kit separately
 
 ## What it offers
 
@@ -20,6 +34,19 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 - A channel strip for every voice
 - Eight stereo outputs
 - Tape echo and reverb
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Topo Map X | Moves across the map to other drum patterns. |
+| Topo BD Density | Adds more kick hits to the pattern. |
+| Topo SD Density | Adds more snare hits to the pattern. |
+| Topo HH Density | Adds more hi-hat hits to the pattern. |
+| Topo Chaos | Lets chance change the pattern more. |
+| Swing | Delays every other step for a looser feel. |
+| Morph | Moves the whole kit toward its second version. |
+| Master Drive | Drives the whole kit harder. |
 
 ## Facts
 
@@ -40,7 +67,7 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 | Newer versions are looked for at | [github.com/mtyas/mutadrums](<https://github.com/mtyas/mutadrums>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 39 MB |
-| Package | `klang/mutadrums`, revision 1 |
+| Package | `klang/mutadrums`, revision 2 |
 
 ## Before it is installed
 

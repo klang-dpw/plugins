@@ -1,0 +1,300 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-geode",
+  "revision": 2,
+  "product": {
+    "name": "FH Geode",
+    "maker": "Faderhaus",
+    "tagline": "Tunes any sound to a chord, from drums to noise.",
+    "summary": "For turning drums, noise or a voice into chords. Choose a note and a scale, or play the notes over MIDI, and whatever goes in rings at those pitches.",
+    "description": "Short decay times give plucks, long ones swell for up to ten seconds. The notes can sound together or one after the other, at random or in time with the song.\n\nThe overtones of the ringing can be squeezed, stretched, left to wander or set pulsing. A filter shapes it, and Scoop takes the same notes out of the dry sound so that the chord has room.",
+    "features": [
+      "21 chords and scales, or notes from MIDI",
+      "Arpeggio, free or in time",
+      "Overtones that stretch, drift and pulse",
+      "From short plucks to long swells",
+      "Room made for the chord in the dry sound",
+      "No latency"
+    ],
+    "categories": [
+      "Effects",
+      "Sound design",
+      "Physical modelling",
+      "Ambient"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "Following the key of the song needs the maker’s separate FH Key Finder plugin."
+    ],
+    "goodFor": [
+      "Drum loops that should play a chord",
+      "Turning noise into pads and plucks",
+      "Voices that ring in a chosen key",
+      "Chords played over MIDI from any sound"
+    ],
+    "controls": [
+      {
+        "name": "Root",
+        "does": "Moves the chord to another starting note."
+      },
+      {
+        "name": "Chord",
+        "does": "Chooses which chord or scale the sound rings in."
+      },
+      {
+        "name": "Decay",
+        "does": "Turns short plucks into longer swells."
+      },
+      {
+        "name": "Arp",
+        "does": "Chooses whether the notes sound together or one after another."
+      },
+      {
+        "name": "Drift",
+        "does": "Lets the overtones of the ringing wander more."
+      },
+      {
+        "name": "Scoop",
+        "does": "Clears more room in the dry sound for the chord."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings up more of the ringing against the dry sound."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-geode"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-geode/blob/v0.1.0/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-geode/blob/v0.1.0/Resources/fonts/OFL-Marcellus.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "7b4e55e22788837a8998788bb4f7807b4312260cafff6f9975458a30cffc6a64",
+      "bytes": 201222,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2200,
+      "height": 1400,
+      "alt": "A pale window with a large dark opening lined with purple, green and pink crystals, the chord name C Minor in its middle. Faceted knobs in purple, pink, green, blue and grey surround it.",
+      "caption": "The chord and its notes are named in the middle of the ring of crystals.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "713f6ea134b6a865b7f1f0c044bbec45f148c8be4db54b022a04b0166608fe4d",
+      "bytes": 531468,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tuned groove",
+      "alt": "Each drum hit rings out as a chord.",
+      "plugin": "FH Geode",
+      "version": "0.1.0",
+      "settings": "Chord Minor 9, Decay 600 ms, Scoop 50 %",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "94637148",
+            "name": "Chord",
+            "value": 0.6000000238418579,
+            "says": "Minor 9"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay",
+            "value": 0.5347843766212463,
+            "says": "600 ms"
+          },
+          {
+            "id": "109264448",
+            "name": "Scoop",
+            "value": 0.5,
+            "says": "50 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb5062617947656f64"
+      }
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "25fda0bc4bd762f6fb1908e6ecf6bd7459f398bdd2f5b4071f5789ed283c5517",
+      "bytes": 418123,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Arpeggio voice",
+      "alt": "Notes of a chord step upwards behind the voice.",
+      "plugin": "FH Geode",
+      "version": "0.1.0",
+      "settings": "Chord Major 7, Arp Up, Decay 500 ms",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "94637148",
+            "name": "Chord",
+            "value": 0.4000000059604645,
+            "says": "Major 7"
+          },
+          {
+            "id": "96863",
+            "name": "Arp",
+            "value": 0.3333333432674408,
+            "says": "Up"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay",
+            "value": 0.51297926902771,
+            "says": "500 ms"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb5062617947656f64"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Geode",
+        "kind": "effect",
+        "presets": {
+          "count": 14,
+          "names": [
+            "Drums - Tuned Drums",
+            "Drums - Chord Hats",
+            "Drums - Percussion Arp",
+            "Vocals - Vocal Halo",
+            "Vocals - Robot Choir",
+            "Textures - Crystal Pad",
+            "Textures - Rain on Glass",
+            "Textures - Noise to Chord",
+            "Rhythm - Chord Pulse",
+            "Rhythm - Random Arp",
+            "Special - Metal Plate",
+            "Special - Bent Glass",
+            "Special - Growl Chord"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Geode.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22576325,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617947656f64",
+            "name": "FH Geode",
+            "plugin": "FH Geode"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9990502,
+          "sha256": "3b6b81c02751cf29c8ef31d38b62f1d7c27342185e8270da7d9396beb26e9447",
+          "url": "https://github.com/Faderhaus-vst/fh-geode/releases/download/v0.1.0/FHGeode-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Geode.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-geode",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-geode"
+      }
+    ]
+  }
+}

@@ -4,13 +4,28 @@
 
 **A tonewheel organ with a motor you can switch off mid-chord.**
 
-![The LazyWheel window: a wooden organ top with white, brown and black drawbars, cream rocker switches, a half-moon switch for the rotor speed and a keyboard with dark preset keys.](<1/media/lazywheel.webp>)
+![A wooden organ top with white, brown and black drawbars over a dark panel, cream rocker switches and black knobs below, a half-moon speed switch and a keyboard with dark preset keys.](<2/media/window.webp>)
+
+*Drawbars sit on top, effects in the middle, and the speed switch at lower left.*
 
 For jazz, gospel and rock organ with drawbars, percussion and a turning speaker. Switch the motor off and the whole organ sinks in pitch and fades, then climbs back when you start it again.
 
 Three sets of drawbars, a chorus, a drive and a spring reverb come before the rotary speaker and its tube amp. Kick the spring and it crashes, as if you had bumped the organ.
 
 The lowest octave can hold your registrations, so you change them with a key while you play. The rotary speaker is also there as an effect of its own, for a guitar or a voice.
+
+## Hear it
+
+- **Gospel walk**: [listen](<2/media/gospel-walk.flac>), [the notes](<2/media/gospel-walk.mid>). Full chords climb while the speaker spins fast. Set to: Gospel, Rotor Speed Fast.
+- **Soft flutes**: [listen](<2/media/soft-flutes.flac>), [the notes](<2/media/soft-flutes.mid>). Gentle voices answer each other with the speaker turning slowly. Set to: Soft Flutes.
+- **Percussive stabs**: [listen](<2/media/percussive-stabs.flac>), [the notes](<2/media/percussive-stabs.mid>). Short off-beat chords with a percussive attack on them. Set to: Percussive Pop.
+
+## Good for
+
+- Jazz, gospel and rock organ parts
+- Stopping the organ motor for a pitch dive
+- Changing registrations by key while you play
+- Putting a turning speaker on guitar or voice
 
 ## What it offers
 
@@ -20,6 +35,18 @@ The lowest octave can hold your registrations, so you change them with a key whi
 - Spring reverb you can kick
 - Registrations on the lowest keys
 - The rotary speaker as a separate effect
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Rotor Speed | Chooses whether the turning speaker spins slowly, stops or spins fast. |
+| Motor Run | Switched off, the organ sinks in pitch and fades. |
+| Drawbar Upper 0 | Adds more of the lowest drawbar tone to the upper keyboard. |
+| Percussion On/Off | Adds a percussive attack to the notes. |
+| Overdrive | Switches the drive on. |
+| Reverb | Adds more reverb behind the organ. |
+| Key Click | Makes the click at each key press louder. |
 
 ## Facts
 
@@ -40,7 +67,7 @@ The lowest octave can hold your registrations, so you change them with a key whi
 | Newer versions are looked for at | [github.com/easysteve-coder/LazyWheel](<https://github.com/easysteve-coder/LazyWheel>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 42 MB |
-| Package | `klang/lazywheel`, revision 1 |
+| Package | `klang/lazywheel`, revision 2 |
 
 ## Good to know
 

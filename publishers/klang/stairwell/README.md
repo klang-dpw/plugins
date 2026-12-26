@@ -4,13 +4,27 @@
 
 **A reverb that climbs from a small room to an endless shimmer.**
 
-![The Stairwell to Heaven window: graphs of early reflections and decay, a floor selector with a freeze button, rows of knobs for space, tone and motion, and faders with meters.](<1/media/stairwelltoheaven.webp>)
+![A dark window with a dot plot of early reflections and a bar graph of decay on top, a numbered mode selector at the left, rows of orange-ringed knobs and faders with meters at the right.](<2/media/window.webp>)
+
+*Pick one of five spaces at the left; the top graphs show reflections and decay.*
 
 For space around voices, guitars and synths, from a tight room to a long wash. Five floors take you from a room through a stairwell, a plate and a hall up to a shimmering top.
 
 Decay is set in seconds, with separate control of how fast highs and lows die away, and pre-delay can follow the tempo.
 
 A freeze button holds the tail as a pad, and a view of the early reflections and decay shows what the knobs are doing. Factory presets help you begin.
+
+## Hear it
+
+- **Voice on plate**: [without it](<2/media/voice-on-plate-before.flac>), [with it](<2/media/voice-on-plate.flac>). A tail follows each sung phrase. Set to: Mode Plate, Mix 40.0, Decay 2.20.
+- **Heavenly guitar**: [without it](<2/media/heavenly-guitar-before.flac>), [with it](<2/media/heavenly-guitar.flac>). A higher shimmer rises out of the long tail. Set to: Mode Heaven, Mix 45.0, Decay 6.00, Shimmer 75.0.
+
+## Good for
+
+- Space around a dry voice
+- Long washes behind guitars and synths
+- Shimmering tails above held notes
+- Freezing a tail into a pad
 
 ## What it offers
 
@@ -20,6 +34,19 @@ A freeze button holds the tail as a pad, and a view of the early reflections and
 - Pre-delay in milliseconds or note values
 - Freeze
 - Twelve factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mode | Chooses the kind of space, from room to shimmer. |
+| Mix | Brings in more reverb against the dry sound. |
+| Decay | Makes the tail last longer. |
+| Size | Makes the space larger. |
+| Pre-delay | Leaves a longer gap before the reverb begins. |
+| Damping | Makes the high end die away faster. |
+| Shimmer | Adds more of the pitched shimmer in the top mode. |
+| Freeze | Holds the current tail so it sounds on. |
 
 ## Facts
 
@@ -38,7 +65,7 @@ A freeze button holds the tail as a pad, and a view of the early reflections and
 | Newer versions are looked for at | [github.com/odoare/StairwellToHeaven](<https://github.com/odoare/StairwellToHeaven>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/stairwell`, revision 1 |
+| Package | `klang/stairwell`, revision 2 |
 
 ## Before it is installed
 

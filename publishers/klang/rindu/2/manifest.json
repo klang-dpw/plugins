@@ -1,0 +1,402 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/rindu",
+  "revision": 2,
+  "product": {
+    "name": "Rindu",
+    "maker": "Clay Shentrup",
+    "tagline": "A clean guitar amp for chime and glass, with echoes and a hall behind it.",
+    "summary": "For clean, layered guitar that rings and hangs in the air, up to a crunch at the edges. One amp covers three characters, and you move between them with the knobs, not with a switch.",
+    "description": "The amp was designed as a circuit first, and the plugin follows that circuit sample by sample, down to a power supply that sags when you play hard. A pedal with overdrive and fuzz sits in front of it.\n\nBehind it come a wide chorus, a delay that ages from clear to worn tape, and a long reverb with an octave above. Swell fades each note in.",
+    "features": [
+      "One amp from clean chime to crunch",
+      "Overdrive and fuzz pedal",
+      "Chorus from wide to deep",
+      "Delay that ages into tape",
+      "Reverb with shimmer",
+      "Eight presets"
+    ],
+    "categories": [
+      "Effects",
+      "Amp",
+      "Guitar",
+      "Ambient"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Clean chiming guitar parts",
+      "Layered chords that hang in the air",
+      "Light crunch without changing amps",
+      "Swelling notes under a shimmer"
+    ],
+    "controls": [
+      {
+        "name": "Volume",
+        "does": "Drives the amp harder, towards crunch."
+      },
+      {
+        "name": "Chorus",
+        "does": "Adds more chorus to the sound."
+      },
+      {
+        "name": "Echo",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Repeats",
+        "does": "Gives more echoes after each note."
+      },
+      {
+        "name": "Reverb",
+        "does": "Puts more of the long reverb behind the playing."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Adds more of an octave above into the reverb."
+      },
+      {
+        "name": "Swell",
+        "does": "Fades each note in more."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more overdrive from the pedal."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://clayshentrup.github.io/rindu/",
+    "manual": null,
+    "source": "https://github.com/ClayShentrup/rindu"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ClayShentrup/rindu/blob/v2.2.1/LICENSE",
+      "https://github.com/ClayShentrup/rindu/blob/v2.2.1/resources/OFL-PoiretOne.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Poiret One font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1c266feee74d6280370e1eb83089e89e07f1f36a9335add41825b8772f1d574a",
+      "bytes": 171942,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1960,
+      "height": 1280,
+      "alt": "A midnight blue window crossed by thin golden cracks, with gold-ringed blue knobs in three rows under the headings The Pedal, The Amp and The Air.",
+      "caption": "The pedal sits at the top, the amp in the middle and chorus, echo and reverb below.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "46de971c7969de15beaf19b3bd2e535b51325a42f840f28ea21b4272c7a2adbe",
+      "bytes": 305266,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "2ea0f657173f58c67d60f2d3793aa43581eb7b079b23a0dff2ceaead5c9f5275",
+      "bytes": 500545,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Chiming chords",
+      "alt": "Echoes and a long hall trail behind the clean guitar.",
+      "plugin": "Rindu",
+      "version": "2.2.1",
+      "settings": "Echo 5.0, Reverb 5.5, Chorus 4.0",
+      "matched": true,
+      "before": "46de971c7969de15beaf19b3bd2e535b51325a42f840f28ea21b4272c7a2adbe",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3107365",
+            "name": "Echo",
+            "value": 0.5,
+            "says": "5.0"
+          },
+          {
+            "id": "3194937",
+            "name": "Reverb",
+            "value": 0.550000011920929,
+            "says": "5.5"
+          },
+          {
+            "id": "786268582",
+            "name": "Chorus",
+            "value": 0.4000000059604645,
+            "says": "4.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:526e6475:526e6475"
+      }
+    },
+    {
+      "sha256": "f0db1a8a61be84d459e41a6191bdd184809e25cb54837bc866076e1efa2410bf",
+      "bytes": 804400,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Swelling guitar",
+      "alt": "Notes fade in and an octave glows in the reverb.",
+      "plugin": "Rindu",
+      "version": "2.2.1",
+      "settings": "Swell 5.0, Shimmer 7.0, Reverb 7.0",
+      "matched": true,
+      "before": "46de971c7969de15beaf19b3bd2e535b51325a42f840f28ea21b4272c7a2adbe",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109850561",
+            "name": "Swell",
+            "value": 0.5,
+            "says": "5.0"
+          },
+          {
+            "id": "2061464833",
+            "name": "Shimmer",
+            "value": 0.699999988079071,
+            "says": "7.0"
+          },
+          {
+            "id": "3194937",
+            "name": "Reverb",
+            "value": 0.699999988079071,
+            "says": "7.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:526e6475:526e6475"
+      }
+    },
+    {
+      "sha256": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "bytes": 284152,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "64c8672370982d03b7e4ee36692f724e700e71ae558c2772e62770dd51645fc8",
+      "bytes": 542946,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Edge of crunch",
+      "alt": "The same amp breaks up a little.",
+      "plugin": "Rindu",
+      "version": "2.2.1",
+      "settings": "Volume 7.5, Drive 3.0, Echo 1.5, Reverb 2.5",
+      "matched": true,
+      "before": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1336600346",
+            "name": "Volume",
+            "value": 0.75,
+            "says": "7.5"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.30000001192092896,
+            "says": "3.0"
+          },
+          {
+            "id": "3107365",
+            "name": "Echo",
+            "value": 0.15000000596046448,
+            "says": "1.5"
+          },
+          {
+            "id": "3194937",
+            "name": "Reverb",
+            "value": 0.25,
+            "says": "2.5"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:526e6475:526e6475"
+      }
+    }
+  ],
+  "release": {
+    "version": "2.2.1",
+    "tag": "v2.2.1",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Rindu",
+        "kind": "effect",
+        "presets": {
+          "count": 8,
+          "names": [
+            "Kintsugi Station",
+            "Dimension Wash",
+            "Blue Cascade",
+            "Underwater Glass",
+            "Tape and Embers",
+            "Honey and Fuzz",
+            "Swell and Cathedral",
+            "Bare Chime"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Rindu.clap",
+        "format": "CLAP",
+        "minimumMacos": "26.0",
+        "bytes": 8902593,
+        "reportedVersion": "2.2.1",
+        "components": [
+          {
+            "nativeId": "com.rindu.amp",
+            "name": "Rindu",
+            "plugin": "Rindu"
+          }
+        ]
+      },
+      {
+        "name": "Rindu.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 8844742,
+        "reportedVersion": "2.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:526e6475:526e6475",
+            "name": "Rindu",
+            "plugin": "Rindu"
+          }
+        ]
+      },
+      {
+        "name": "Rindu.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 8946759,
+        "reportedVersion": "2.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb526e6475526e6475",
+            "name": "Rindu",
+            "plugin": "Rindu"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15089902,
+          "sha256": "1abc9bfbfdeaba73cb40b644567ec59c317f61c41705e54984a5376f462ed945",
+          "url": "https://github.com/ClayShentrup/rindu/releases/download/v2.2.1/Rindu-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Rindu.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Rindu.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Rindu.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ClayShentrup/rindu",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ClayShentrup/rindu"
+      }
+    ]
+  }
+}

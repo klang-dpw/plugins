@@ -4,13 +4,27 @@
 
 **A choir that holds one long note for you to sing or play over.**
 
-![The Ison window: dark grey panels with sand-coloured decks of knobs, wave drawings in orange and teal, a vowel curve, and a row for slow modulators, key and scale below.](<1/media/ison.webp>)
+![A grid of fifteen small dark screens with round knobs under each, showing wave drawings, spectra, breathing bars, a sequencer and a piano keyboard in orange, teal, purple, green and yellow.](<2/media/window.webp>)
+
+*Each small screen is one page, from the two voices to the sequencer, effects and scale.*
 
 For drones under a voice, a flute or a quiet improvisation. A swarm of soft oscillators and a small choir of singers hold the note, and move slowly on their own.
 
 The choir morphs between two vowels, and each singer has a vibrato, a drift and a breath of their own. When you change the chord or the key, the voices cross to the new notes one after another, without a gap.
 
 Three slow modulators can move any knob, and a sequencer of eight steps changes the chords. A side-chain input lets you play an instrument through a reverb of its own.
+
+## Hear it
+
+- **Held drone**: [listen](<2/media/held-drone.flac>), [the notes](<2/media/held-drone.mid>). The voices cross over when the held note changes.
+- **Stepping chords**: [listen](<2/media/stepping-chords.flac>), [the notes](<2/media/stepping-chords.mid>). The sequencer moves the choir from chord to chord. Set to: Seq on 1, Seq BPM 100.0, Glide 1.00.
+
+## Good for
+
+- A drone under a singer or flute
+- Quiet improvisation over one held note
+- Slow meditative backgrounds
+- Playing an instrument through its own reverb
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Three slow modulators can move any knob, and a sequencer of eight steps changes 
 - Three slow LFOs for any knob
 - Reverb with shimmer
 - A separate reverb for an instrument you play in
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| B · Vowel mix | Morphs the choir from one vowel toward the other. |
+| Breathe | Makes the singers' breathing more noticeable. |
+| Motion | Increases the slow movement of the sound. |
+| Glide | Makes voices take longer to cross to new notes. |
+| Reverb | Puts the voices further into the reverb. |
+| Shimmer | Adds more shimmer to the reverb. |
+| Size | Makes the reverb's space larger. |
 
 ## Facts
 
@@ -40,7 +66,7 @@ Three slow modulators can move any knob, and a sequencer of eight steps changes 
 | Newer versions are looked for at | [github.com/Akashic-Trance-Machines/Ison](<https://github.com/Akashic-Trance-Machines/Ison>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/ison`, revision 1 |
+| Package | `klang/ison`, revision 2 |
 
 ## Before it is installed
 

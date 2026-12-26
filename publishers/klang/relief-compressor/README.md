@@ -2,15 +2,29 @@
 
 # Relief Compressor
 
-**A clean compressor that shows you what it is doing.**
+**Clean compression with a sidechain equaliser you can shape.**
 
-![The Relief Compressor window: a transfer curve and meters on the left, and on the right two tabs with yellow, green and grey knobs and detector buttons.](<1/media/relief-compressor.webp>)
+![A pale green window with a transfer curve and level meters on the left, a gain reduction meter beside it, and yellow, green and grey knobs with detector buttons on the right.](<2/media/window.webp>)
+
+*The curve and the GR meter at the left show what the compressor is doing.*
 
 For everyday compression on tracks and buses. Choose how it listens, shape what it listens to with a small sidechain equaliser, and watch the curve and gain reduction as you set it.
 
 The detector can follow peaks or average level, work in linear or decibel terms, and optionally use a mode that lowers distortion on bass. A short lookahead can be switched on.
 
 Threshold, ratio, knee, attack and release are all there, with makeup, mix, input and output. A second page filters the sidechain so a kick does not pull everything down.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The loud hits are held closer to the quiet ones. Set to: Threshold -30.0 dB, Ratio 8.0 .
+- **Even bass**: [without it](<2/media/even-bass-before.flac>), [with it](<2/media/even-bass.flac>). The notes come out more even in level. Set to: Detector Type RMS, Threshold -28.0 dB, Ratio 6.0 , Attack 30.0 ms.
+
+## Good for
+
+- Evening out a track without added colour
+- Holding a drum bus together
+- Stopping a kick from pulling everything down
+- Learning compression by watching the curve
 
 ## What it offers
 
@@ -19,6 +33,18 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 - Optional short lookahead
 - Soft knee and dry mix
 - Curve and gain reduction meters
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Raises the level where compression starts, so less gets compressed. |
+| Ratio | Holds down more of what rises above the threshold. |
+| Attack | Lets more of each hit through before the compressor reacts. |
+| Release | Takes longer to let go after a loud moment. |
+| Knee | Makes compression set in more gradually around the threshold. |
+| Makeup | Raises the level after compression. |
+| Mix | Brings up more of the compressed sound against the dry one. |
 
 ## Facts
 
@@ -36,7 +62,7 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 | Newer versions are looked for at | [github.com/Kiriki-liszt/Relief\_Compressor](<https://github.com/Kiriki-liszt/Relief_Compressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 4 MB |
-| Package | `klang/relief-compressor`, revision 1 |
+| Package | `klang/relief-compressor`, revision 2 |
 
 ## Before it is installed
 

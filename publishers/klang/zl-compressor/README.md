@@ -4,13 +4,27 @@
 
 **A transparent, visual compressor that also expands and shapes.**
 
-![The ZL Compressor window at its default settings](<1/media/editor.webp>)
+![A near-black window with an orange transfer curve over faint level lines. Small icons run down the left edge and a strip of dark round knobs and buttons lies along the bottom.](<2/media/window.webp>)
+
+*The orange curve shows the response; the main knobs run along the bottom.*
 
 A precise dynamics processor with four compression styles, four processing directions and a live display of what it does to the signal.
 
 ZL Compressor shows the signal, its level and the gain change on one scrolling display, so you set it by eye as well as by ear. Compress downwards, inflate upwards, expand or shape: the same controls cover all four directions.
 
 A side-chain equalizer with eight bands decides what the detector hears, and lookahead and oversampling keep fast settings clean. It is a good first choice when you want control without colour.
+
+## Hear it
+
+- **Rising drum room**: [without it](<2/media/rising-drum-room-before.flac>), [with it](<2/media/rising-drum-room.flac>). The room rises after each hit. Set to: Threshold (dB) -42.0, Ratio 10.00, Attack 5.00, Release 120.00.
+- **Tightened kit**: [without it](<2/media/tightened-kit-before.flac>), [with it](<2/media/tightened-kit.flac>). Expanding: the quiet ringing between hits drops back. Set to: Compression Direction Expand, Threshold (dB) -34.0, Ratio 2.00, Attack 1.00, Release 120.00.
+
+## Good for
+
+- Controlling level without adding colour
+- Seeing gain changes while you set them
+- Expanding quiet parts away from loud ones
+- Keeping the detector from reacting to lows
 
 ## What it offers
 
@@ -20,6 +34,18 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 - Lookahead and up to 8x oversampling
 - Optional clipper after the compressor
 - Peak and RMS display in real time
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold (dB) | Moves the level where processing starts higher. |
+| Ratio | Makes the processing above the threshold stronger. |
+| Attack | Makes the level change set in more slowly. |
+| Release | Takes longer to let go after a loud moment. |
+| Compression Direction | Picks compress, inflate, expand or shape. |
+| Makeup Gain | Raises the level after processing. |
+| Wet | Gives more of the processed sound, less of the original. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLCompressor](<https://github.com/ZL-Audio/ZLCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/zl-compressor`, revision 1 |
+| Package | `klang/zl-compressor`, revision 2 |
 
 ## Before it is installed
 

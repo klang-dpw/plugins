@@ -1,0 +1,314 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/varispeed-delay",
+  "revision": 2,
+  "product": {
+    "name": "VarispeedDelay",
+    "maker": "Valentine Silvansky",
+    "tagline": "A delay where every echo plays back at another tape speed.",
+    "summary": "For echoes that climb, sink or smear away from the note that made them. Each repeat is replayed faster or slower, so its pitch and length change together.",
+    "description": "Set the time freely or to your tempo, and the speed from a quarter to four times, with shortcuts for octaves, fourths and fifths. Speed can build up with each repeat or happen only once.\n\nA seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading shows when the echoes will stop dying away, and every control explains itself when you hover over it.",
+    "features": [
+      "Speed from 1/4x to 4x",
+      "Free or tempo-synced time, tap tempo",
+      "Feedback up to 2",
+      "Seven-band EQ on the repeats",
+      "Soft clip with loop gain reading",
+      "Resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Tape",
+      "Sound design"
+    ],
+    "notes": [
+      "With feedback and EQ boost the echoes can keep growing. Watch the loop gain reading.",
+      "The maker may still change settings in ways that break automation in older projects."
+    ],
+    "goodFor": [
+      "Echoes that climb away from a voice",
+      "Repeats that sink lower and longer",
+      "Reversed echoes behind a melody",
+      "Tempo echoes that change pitch as they repeat"
+    ],
+    "controls": [
+      {
+        "name": "Time",
+        "does": "Puts more time between the echoes."
+      },
+      {
+        "name": "Speed",
+        "does": "Plays the echoes faster, so they rise and shorten."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the echoes repeat for longer."
+      },
+      {
+        "name": "Direction",
+        "does": "Chooses whether echoes play forwards, backwards or alternately."
+      },
+      {
+        "name": "Sync",
+        "does": "Locks the delay time to your tempo."
+      },
+      {
+        "name": "Wet",
+        "does": "Makes the echoes louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/USAGE.md",
+    "source": "https://github.com/silvansky/VarispeedDelay"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/LICENSE",
+      "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/LICENSE-MIT",
+      "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/COPYRIGHT.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "e1b143430720f002e6a78256a70fa6b1b3dd605aa892c980ca075e15e7088ce9",
+      "bytes": 48614,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1000,
+      "alt": "A dark blue window with delay, speed and feedback knobs across the top, a seven-band equalizer at the lower left, and a clip knob with dry and wet faders at the lower right.",
+      "caption": "Delay, speed and feedback are on top; the equalizer below shapes the repeats.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "0fea828a5366072ba7195a08583f78366db73563d1186245e7eb33aebd9bab57",
+      "bytes": 438844,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Climbing voice",
+      "alt": "Each echo comes back higher and shorter.",
+      "plugin": "VarispeedDelay",
+      "version": "0.4.0",
+      "settings": "Speed 1.500x, Time 350 ms, Feedback 0.65",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109641799",
+            "name": "Speed",
+            "value": 0.6462405920028687,
+            "says": "1.500x"
+          },
+          {
+            "id": "833556568",
+            "name": "Time",
+            "value": 0.29708096385002136,
+            "says": "350 ms"
+          },
+          {
+            "id": "1955982213",
+            "name": "Feedback",
+            "value": 0.32499998807907104,
+            "says": "0.65"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:56737064:5653696c"
+      }
+    },
+    {
+      "sha256": "bac44eb8f7282b0d66890bc69e90083dc3c99cd362061b2fe4ad6d7e9f509f41",
+      "bytes": 260427,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "lezaarth (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "edb1960d8b1c54694fb5521a0851f10d873373dd2652e1d3b68ba3df5034f52a",
+      "bytes": 276184,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Sinking tabla",
+      "alt": "The echoes drop in pitch and stretch out.",
+      "plugin": "VarispeedDelay",
+      "version": "0.4.0",
+      "settings": "Speed 0.500x, Time 333 ms, Feedback 0.60",
+      "matched": true,
+      "before": "bac44eb8f7282b0d66890bc69e90083dc3c99cd362061b2fe4ad6d7e9f509f41",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109641799",
+            "name": "Speed",
+            "value": 0.25,
+            "says": "0.500x"
+          },
+          {
+            "id": "833556568",
+            "name": "Time",
+            "value": 0.29267510771751404,
+            "says": "333 ms"
+          },
+          {
+            "id": "1955982213",
+            "name": "Feedback",
+            "value": 0.30000001192092896,
+            "says": "0.60"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:56737064:5653696c"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.4.0",
+    "tag": "v0.4.0",
+    "publishedAt": "2026-10-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "VarispeedDelay",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "VarispeedDelay.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 8565908,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "61756678:56737064:5653696c",
+            "name": "VarispeedDelay",
+            "plugin": "VarispeedDelay"
+          }
+        ]
+      },
+      {
+        "name": "VarispeedDelay.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 8648935,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5653696c56737064",
+            "name": "VarispeedDelay",
+            "plugin": "VarispeedDelay"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3374069,
+          "sha256": "6d2381344ca16cd7f98738a22da445a99dbc88f3267d591bba4dcf6ff492aabe",
+          "url": "https://github.com/silvansky/VarispeedDelay/releases/download/v0.4.0/VarispeedDelay-0.4.0-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3364090,
+          "sha256": "121a218a9b00b8fe7f3f91a05f4b9f4006e0ffe91f5ae500d6b7c5a3734abd63",
+          "url": "https://github.com/silvansky/VarispeedDelay/releases/download/v0.4.0/VarispeedDelay-0.4.0-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "VarispeedDelay.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "VarispeedDelay.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/silvansky/VarispeedDelay",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/silvansky/VarispeedDelay"
+      }
+    ]
+  }
+}

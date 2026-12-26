@@ -1,0 +1,309 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tapesaturator",
+  "revision": 2,
+  "product": {
+    "name": "TapeSaturator",
+    "maker": "notpumbaa",
+    "tagline": "A wooden-sided tape machine with turning reels, made for the mix bus.",
+    "summary": "A tape emulation for buses and masters with magnetic hysteresis, head bump, wow and flutter, slap delay and an air control, in a detailed animated deck.",
+    "description": "TapeSaturator looks like a tape machine and behaves like one. Push the input and peaks round off while the body thickens, with the VU meters telling you how hard the tape is working. The reels turn, and tape moves from one to the other.\n\nTape speed brings its low-end lift and soft top, and a slap delay and hiss are there when you want the full picture. Auto gain keeps the comparison honest.",
+    "features": [
+      "Magnetic hysteresis with oversampling",
+      "Speed-dependent head bump and roll-off",
+      "Wow, flutter, hiss and slap delay",
+      "Air control for added sheen",
+      "Auto gain and latency-compensated mix",
+      "Animated reels and VU meters"
+    ],
+    "categories": [
+      "Saturation",
+      "Tape"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Rounding off peaks on a mix bus",
+      "Giving a bass more body",
+      "Adding a slap echo with tape wobble"
+    ],
+    "controls": [
+      {
+        "name": "Input",
+        "does": "Pushes the tape harder, rounding peaks and thickening the body."
+      },
+      {
+        "name": "Saturation",
+        "does": "Adds more tape saturation."
+      },
+      {
+        "name": "Air",
+        "does": "Adds more sheen at the top."
+      },
+      {
+        "name": "Wow & Flutter",
+        "does": "Makes the pitch waver more, like an unsteady tape."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Brings in more of the slap delay."
+      },
+      {
+        "name": "Noise",
+        "does": "Adds more tape hiss."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Gives more of the tape sound, less of the original."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://notpumbaa.de/plugins/tapesaturator/",
+    "manual": null,
+    "source": "https://github.com/notpumbaa/TapeSaturator"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/notpumbaa/TapeSaturator/blob/v1.2.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Fonts Barlow Condensed and Playfair Display SC",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "35e1dee7156d01c0b2a4d933339acdbae91b2897352dd0edb90ebb969cf1f01a",
+      "bytes": 169082,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2520,
+      "height": 1040,
+      "alt": "A tape machine with wooden sides: two silver reels, two amber VU meters and a brushed metal panel below with black knobs and two toggle switches.",
+      "caption": "The controls below the reels are grouped as Tape, Transport, Slap Delay and Output.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "e57b4725ed044f3dd0c4fdcc09db300cbb6c348b8f1a3c60972930231c3775f9",
+      "bytes": 196030,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Thicker tape bass",
+      "alt": "The bass gets thicker and its peaks round off.",
+      "plugin": "TapeSaturator",
+      "version": "1.2.1",
+      "settings": "Input +9.0 dB, Saturation 90 %, Speed 7.5 ips",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "100358090",
+            "name": "Input",
+            "value": 0.75,
+            "says": "+9.0 dB"
+          },
+          {
+            "id": "1916992466",
+            "name": "Saturation",
+            "value": 0.9,
+            "says": "90 %"
+          },
+          {
+            "id": "109641799",
+            "name": "Speed",
+            "value": 0,
+            "says": "7.5 ips"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:54736174:4e747062"
+      }
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "10799cdb699d7539c19436027e279f35a1c055ea631df03e9e9c06632ebec068",
+      "bytes": 277218,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wobbly slap guitar",
+      "alt": "A short echo, and the pitch wavers like tape.",
+      "plugin": "TapeSaturator",
+      "version": "1.2.1",
+      "settings": "Delay Mix 40 %, Wow & Flutter 70 %",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "816144857",
+            "name": "Delay Mix",
+            "value": 0.3995,
+            "says": "40 %"
+          },
+          {
+            "id": "1387149340",
+            "name": "Wow & Flutter",
+            "value": 0.699375,
+            "says": "70 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:54736174:4e747062"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "publishedAt": "2026-11-14",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TapeSaturator",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TapeSaturator.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 9079779,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:54736174:4e747062",
+            "name": "TapeSaturator",
+            "plugin": "TapeSaturator"
+          }
+        ]
+      },
+      {
+        "name": "TapeSaturator.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9122355,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4e74706254736174",
+            "name": "TapeSaturator",
+            "plugin": "TapeSaturator"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3747115,
+          "sha256": "d38edb08c84644138e833b229a8b36391e6b6f2648b192177f9f490733f8dc85",
+          "url": "https://github.com/notpumbaa/TapeSaturator/releases/download/v1.2.1/TapeSaturator-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3731942,
+          "sha256": "8f0340d9b9874dba632e2389101931660667fa57cca0168b1d7cb52d5ee3d37a",
+          "url": "https://github.com/notpumbaa/TapeSaturator/releases/download/v1.2.1/TapeSaturator-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TapeSaturator.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TapeSaturator.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/notpumbaa/TapeSaturator",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/notpumbaa/TapeSaturator"
+      }
+    ]
+  }
+}

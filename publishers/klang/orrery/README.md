@@ -4,13 +4,22 @@
 
 **Writes slow, ever-changing music and plays it on your synths.**
 
-![The orrery window: a list of moods on the left, coloured dots circling a glowing chord name in the middle, and five shape controls on the right.](<1/media/orrery.webp>)
+![A dark blue window with a list of moods at the left, coloured dots on rings around a glowing chord name in the middle, five shape knobs at the right and eight part switches below.](<2/media/window.webp>)
+
+*Pick a mood at the left, then nudge the shape knobs at the right.*
 
 For ambient, drone, sleep or focus music that goes on for hours without repeating itself soon. It sends notes to other instruments on eight separate parts.
 
 Pick a mood and press play, then nudge density, motion and tension. All parts share one slowly moving harmony while their loops, of different lengths, drift past one another.
 
 Sessions can fade in and out on their own. The same variation number gives the same notes again, and what you hear can be captured as a MIDI file.
+
+## Good for
+
+- Ambient beds that go on for hours
+- Slow music for sleep, focus or meditation
+- Feeding several synths with one shared harmony
+- Sketching drones and capturing them as MIDI
 
 ## What it offers
 
@@ -20,6 +29,18 @@ Sessions can fade in and out on their own. The same variation number gives the s
 - Timed sessions with slow fades
 - MIDI ports, clock and capture
 - 21 presets in seven moods
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Play | Starts and stops the music. |
+| Density | Makes the parts play more notes. |
+| Motion | Makes the music move more. |
+| Tension | Makes the harmony tenser. |
+| Scale | Changes the scale that all parts share. |
+| Tempo | Makes everything move faster. |
+| Variation | Picks another set of notes that you can return to. |
 
 ## Facts
 
@@ -39,7 +60,7 @@ Sessions can fade in and out on their own. The same variation number gives the s
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/orrery`, revision 1 |
+| Package | `klang/orrery`, revision 2 |
 
 ## Before it is installed
 

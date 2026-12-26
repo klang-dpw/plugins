@@ -2,15 +2,29 @@
 
 # Two Filters
 
-**Two filters that move to a pattern.**
+**Two filters that dance to patterns you draw yourself.**
 
-![The Two Filters window: two orange filter curves side by side, each with a 16-step pattern below](<1/media/two-filters.webp>)
+![A dark grey window with two filter graphs on top, one filled with an orange curve, two step pattern grids below them, rows of small knobs, and a column of main knobs on the left.](<2/media/window.webp>)
+
+*Filter curves are on top; draw each step pattern in the grid beneath.*
 
 For a pad that pulses, a loop that talks, or a plain sound that needs a life of its own. Choose two filters, draw two patterns, and let them move together.
 
 The filters come in dozens of kinds, from smooth to unruly, and run one after the other or side by side, with feedback around them if you dare. Each has a curve that shows what it does.
 
 Two step patterns, in time with your song, push the cutoff, the resonance, the mix and more. Smooth them for a slow swell, or leave them sharp for a stutter.
+
+## Hear it
+
+- **Pulsing synth**: [without it](<2/media/pulsing-synth-before.flac>), [with it](<2/media/pulsing-synth.flac>). The filter flips open and shut. Set to: To F1 CO 30.00 semitones, Steps 2, Step 1.1 100.00 %, Step 1.2 -100.00 %, Resonance 1 45.00 %, Cutoff 1 700.00 Hz.
+- **Slow swell**: [without it](<2/media/slow-swell-before.flac>), [with it](<2/media/slow-swell.flac>). The sound opens and closes smoothly. Set to: To F1 CO 36.00 semitones, Steps 4, Step 1.3 100.00 %, Rate 2.00 Hz, Smooth 2.00 , Resonance 1 35.00 %.
+
+## Good for
+
+- Making a held pad pulse
+- Loops that seem to talk
+- Slow filter swells in time
+- Stutters from sharp step patterns
 
 ## What it offers
 
@@ -20,6 +34,17 @@ Two step patterns, in time with your song, push the cutoff, the resonance, the m
 - Noise that can be mixed in
 - Factory presets
 - Optional oversampling
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Cutoff 1 | Raises the first filter's cutoff frequency. |
+| Resonance 1 | Makes the first filter's peak sharper. |
+| To F1 CO | Lets the pattern move the first filter's cutoff further. |
+| Mode | Runs the filters one after the other or side by side. |
+| Feedback | Feeds more sound back around the filters. |
+| Mix | Brings in more of the filtered sound. |
 
 ## Facts
 
@@ -40,7 +65,7 @@ Two step patterns, in time with your song, push the cutoff, the resonance, the m
 | Newer versions are looked for at | [github.com/baconpaul/two-filters](<https://github.com/baconpaul/two-filters>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/two-filters`, revision 1 |
+| Package | `klang/two-filters`, revision 2 |
 
 ## Good to know
 

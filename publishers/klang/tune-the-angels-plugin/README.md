@@ -4,13 +4,28 @@
 
 **Four singing angels who sing the words you type.**
 
-![The Tune the Angels window: four simple angels in blue, green, pink and gold under a round church window, two square maps for the voice at the right and a keyboard with coloured keys below.](<1/media/tune-the-angels.webp>)
+![A dark window showing four simple angel figures in blue, green, pink and gold under a round window, two square pads for the voice at the right and a keyboard below.](<2/media/window.webp>)
+
+*The four angels show who sings; the two pads at the right shape the chosen voice.*
 
 For a small choir that sings your own lyrics from a keyboard. Type the words and play chords, let them hold plain vowels for a pad, or have them speak a line on every key.
 
 No recordings are used: each of the four voices is worked out from lungs, vocal folds and mouth, so breath, age, purity and vibrato can all be turned. Play a melody with one finger and the others add their parts, up to a four-part hymn.
 
 Words can be timed to the bars of your song, and eight languages are understood. The choir stands in a cathedral you can make as large as you like, and a stage shows them singing. A playful mode rewards well-tuned chords.
+
+## Hear it
+
+- **Held vowels**: [listen](<2/media/held-vowels.flac>), [the notes](<2/media/held-vowels.mid>). Four voices move by step on slow chords. Set to: Ahh Pad.
+- **Low monks**: [listen](<2/media/low-monks.flac>), [the notes](<2/media/low-monks.mid>). A slow low line under a held note. Set to: Monks.
+- **Spoken herald**: [listen](<2/media/spoken-herald.flac>), [the notes](<2/media/spoken-herald.mid>). Each key speaks its part of a line. Set to: Herald Speaks.
+
+## Good for
+
+- A small choir singing your own lyrics
+- Vowel pads under a song
+- Hymns from a one-finger melody
+- Spoken lines triggered from the keys
 
 ## What it offers
 
@@ -20,6 +35,18 @@ Words can be timed to the bars of your song, and eight languages are understood.
 - Harmony from one finger
 - Cathedral reverb in 13 sizes
 - A stage in 3D
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Voice mode | Switches between held vowels, sung lyrics and speech. |
+| Auto harmony | Chooses the parts the others add to your melody. |
+| Sung vibrato | Makes the voices waver more. |
+| Glide time | Makes voices slide longer between notes. |
+| Reverb amount | Puts the choir further into the cathedral. |
+| Cathedral | Chooses the size of the space the choir stands in. |
+| Shimmer | Adds more shimmer to the reverb. |
 
 ## Facts
 
@@ -41,7 +68,7 @@ Words can be timed to the bars of your song, and eight languages are understood.
 | Newer versions are looked for at | [github.com/mtyas/tune-the-angels-plugin](<https://github.com/mtyas/tune-the-angels-plugin>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 58 MB |
-| Package | `klang/tune-the-angels-plugin`, revision 1 |
+| Package | `klang/tune-the-angels-plugin`, revision 2 |
 
 ## Before it is installed
 

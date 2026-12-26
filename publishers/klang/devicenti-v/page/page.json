@@ -1,0 +1,109 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "DeviceNTI V",
+    "maker": "Audio Tools",
+    "tagline": "A four-track FM groovebox for slow, smoky grooves.",
+    "summary": "For sketching a whole downtempo, trip hop or dark ambient track inside one window: bass, keys, pads and drums. Each of four tracks is an FM synth, an FM drum kit or a MIDI output.",
+    "description": "A 64-step sequencer does the arranging. Single steps can hold their own settings, play only sometimes or ratchet, and patterns chain into a song. Chord mode remembers up to eight chords you play.\n\nTape wear, dub-style echoes, reverbs and a bus compressor give the loops their haze. Knobs can be learned to a controller.",
+    "features": [
+      "Four tracks of four-operator FM",
+      "Eight-lane FM drum machine per track",
+      "64 steps with locks and conditions",
+      "Chord memory, strum and arpeggiator",
+      "Delay and reverb sends, tape on the master",
+      "82 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Drums"
+    ],
+    "notes": [
+      "Version 1.0.0 was called DeVicenti. If you installed it by hand, remove it so your host does not list the plugin twice."
+    ],
+    "goodFor": [
+      "Sketching a downtempo track in one window",
+      "Smoky bass and keys for trip hop",
+      "Dark ambient pads that loop",
+      "Slow drum grooves with tape haze"
+    ],
+    "controls": [
+      {
+        "name": "Tempo",
+        "does": "Makes the sequencer run faster."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays the off-beats further, for a lazier groove."
+      },
+      {
+        "name": "Tape",
+        "does": "Adds more tape wear to the whole mix."
+      },
+      {
+        "name": "Delay feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Reverb decay",
+        "does": "Makes the reverb tail ring longer."
+      },
+      {
+        "name": "Glue",
+        "does": "Presses the mix together harder with the bus compressor."
+      },
+      {
+        "name": "Duck",
+        "does": "Makes the ducking deeper."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/devicenti/",
+    "manual": "https://audiotools.com.ar/devicenti/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "An orange and cream desktop instrument seen at an angle on a dark background. Yellow and orange blocks of black knobs for four operators, a blue panel on top and a row of sixteen step keys below.",
+      "credit": "Klang",
+      "caption": "Four coloured blocks hold the four operators, with sixteen step keys along the front."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Fretless walk",
+      "listen": "A slow bass line with space around each note.",
+      "program": "Round Fretless",
+      "set": [],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Velvet keys",
+      "listen": "Soft and hard strikes on warm seventh chords.",
+      "program": "Velvet Tine",
+      "set": [],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Sleepy drums",
+      "listen": "A lazy drum groove from one of the FM kits.",
+      "program": "Sleepwalk Kit",
+      "set": [],
+      "play": {
+        "notes": "sleepy-drums.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

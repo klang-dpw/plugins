@@ -1,0 +1,209 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/neural-amp-modeler",
+  "revision": 2,
+  "product": {
+    "name": "Neural Amp Modeler",
+    "maker": "Steven Atkinson",
+    "tagline": "Plays neural captures of real amps with striking realism.",
+    "summary": "A player for neural models of amplifiers and pedals, with a noise gate, a simple equalizer and a slot for cabinet impulse responses.",
+    "description": "Neural Amp Modeler loads a file that someone trained from real equipment and plays it back with the feel of the original. A large community shares such models, covering everything from small combos to full rigs.\n\nThe plugin itself stays simple: input, gate, tone controls and output, and one slot for a cabinet. It arrives without models, so download or train one first.",
+    "features": [
+      "Loads community and self-trained amp models",
+      "Cabinet impulse response loader",
+      "Noise gate",
+      "Bass, middle and treble controls",
+      "Clean, focused interface"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [
+      "The plugin arrives without models. It passes the sound through until one is loaded."
+    ],
+    "goodFor": [
+      "Playing guitar through a captured amp",
+      "Re-amping a dry take after recording",
+      "Trying amps and cabinets without the gear"
+    ],
+    "controls": [
+      {
+        "name": "Input",
+        "does": "Sends a stronger signal into the loaded model."
+      },
+      {
+        "name": "Threshold",
+        "does": "Makes the noise gate close on louder sounds."
+      },
+      {
+        "name": "Bass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Middle",
+        "does": "Brings the middle range forward."
+      },
+      {
+        "name": "Treble",
+        "does": "Adds more top end."
+      },
+      {
+        "name": "Output",
+        "does": "Makes the result louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.neuralampmodeler.com/",
+    "manual": null,
+    "source": "https://github.com/sdatkinson/NeuralAmpModelerPlugin"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/sdatkinson/NeuralAmpModelerPlugin/blob/v0.8.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2022 Steven Atkinson",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "3d67e4069d8777795fb8306f80f5ab1be08789c5d70df8ef3fa90c4f9245cdb6",
+      "bytes": 50944,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 800,
+      "alt": "A dark panel with six knobs in a row for input, gate threshold, bass, middle, treble and output, blue switches for noise gate and EQ, and two file slots for model and cabinet below.",
+      "caption": "Load an amp model and a cabinet in the two slots at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.8.2",
+    "tag": "v0.8.2",
+    "publishedAt": "2026-12-10",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Neural Amp Modeler",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "NeuralAmpModeler.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 16598545,
+        "reportedVersion": "0.8.2",
+        "components": [
+          {
+            "nativeId": "61756678:3159456f:53444161",
+            "name": "NeuralAmpModeler",
+            "plugin": "Neural Amp Modeler"
+          }
+        ]
+      },
+      {
+        "name": "NeuralAmpModeler.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 16795479,
+        "reportedVersion": "0.8.2",
+        "components": [
+          {
+            "nativeId": "f2aee70d00de4f4e534441613159456f",
+            "name": "NeuralAmpModeler",
+            "plugin": "Neural Amp Modeler"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 11737789,
+          "sha256": "bca252765cd60822a925d63f067b683d8ed0bdfef75dfb29cad6649972f484d2",
+          "url": "https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/download/v0.8.2/NeuralAmpModeler-v0.8.2-mac.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "NeuralAmpModeler.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "NeuralAmpModeler.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "NeuralAmpModeler.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "NeuralAmpModeler.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/sdatkinson/NeuralAmpModelerPlugin",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/sdatkinson/NeuralAmpModelerPlugin"
+      }
+    ]
+  }
+}

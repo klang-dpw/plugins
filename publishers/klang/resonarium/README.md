@@ -4,13 +4,28 @@
 
 **Strings and tubes that only exist as mathematics.**
 
-![The Resonarium window with its first model open](<1/media/resonarium.webp>)
+![A dark window with exciter knobs down the left, a grid of eight resonators in the middle, envelopes and curves below and effects down the right, with purple accents.](<2/media/window.webp>)
+
+*The middle grid sets eight resonators; the sources that strike them are on the left.*
 
 For plucked, bowed and struck sounds that respond like objects rather than recordings. At its best with a controller that senses pressure and movement.
 
 Resonarium sends short impulses, noise or a recording into groups of resonators that can feed each other. Small changes matter: the same model can be a harp, a bell or a sheet of metal in the wind.
 
 It follows MPE controllers, so pressing or sliding a finger bends the resonance itself. Hover over a control and it tells you what it does.
+
+## Hear it
+
+- **Wooden bells**: [listen](<2/media/wooden-bells.flac>), [the notes](<2/media/wooden-bells.mid>). High notes struck and left to ring. Set to: Wooden Bells.
+- **Plain bass**: [listen](<2/media/plain-bass.flac>), [the notes](<2/media/plain-bass.mid>). A round bass line with room between the notes. Set to: Simple Bass.
+- **Modal keys**: [listen](<2/media/modal-keys.flac>), [the notes](<2/media/modal-keys.mid>). Seventh chords with a small melody on resonators. Set to: Modal Keys.
+
+## Good for
+
+- Plucked and struck sounds like physical objects
+- Bells and metal that don't exist
+- Expressive playing with a pressure-sensing controller
+- Sound design from impulses, noise or recordings
 
 ## What it offers
 
@@ -20,6 +35,16 @@ It follows MPE controllers, so pressing or sliding a finger bends the resonance 
 - Drawable envelopes, LFOs and random sources
 - Chorus, phaser, distortion and delay
 - 16 factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Reverb Mix | Brings more reverb into the sound. |
+| Reverb Decay | Makes the reverb tail last longer. |
+| Delay Mix | Makes the echoes louder against the dry sound. |
+| Delay Feedback | Makes the echoes repeat longer. |
+| Output Gain | Makes the whole instrument louder. |
 
 ## Facts
 
@@ -37,7 +62,7 @@ It follows MPE controllers, so pressing or sliding a finger bends the resonance 
 | Newer versions are looked for at | [github.com/gabrielsoule/resonarium](<https://github.com/gabrielsoule/resonarium>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 68 MB |
-| Package | `klang/resonarium`, revision 1 |
+| Package | `klang/resonarium`, revision 2 |
 
 ## Good to know
 

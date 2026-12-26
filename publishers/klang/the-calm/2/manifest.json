@@ -1,0 +1,345 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/the-calm",
+  "revision": 2,
+  "product": {
+    "name": "The Calm",
+    "maker": "BetaRabbit",
+    "tagline": "A sleepy octave pedal that leaps, stutters and rings.",
+    "summary": "For guitar parts that suddenly leap an octave and come back when you let go. Hold a switch and the pitch rises, grainy and slightly broken, then make it worse with three gentle-sounding knobs.",
+    "description": "Chill adds two detuned voices, from a soft chorus to real dissonance. Order makes the pitch wander and stutter, and Sloth rings like metal, or smears into an unsteady drone when the two are used together.\n\nThe switches can go one octave up or two, held or latched, and Rise sets how long the climb takes, in seconds or in time with the song. Everything can be played from a MIDI foot controller.",
+    "features": [
+      "One or two octaves up, held or latched",
+      "Rise time, free or in tempo",
+      "Detune, wobble and metallic ringing",
+      "Noise gate and dry blend",
+      "MIDI learn for every control",
+      "Nine presets, and your own"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Pitch",
+      "Distortion"
+    ],
+    "notes": [
+      "It passes the dry sound until you hold UP or WAY UP. Right-click a switch to make it stay on.",
+      "The Audio Unit is a music effect, so some hosts list it under MIDI-controlled effects."
+    ],
+    "goodFor": [
+      "Guitar parts that suddenly leap an octave",
+      "Latched octaves with detuned, broken voices",
+      "Metallic ringing and unsteady drones",
+      "Octave jumps played from a foot controller"
+    ],
+    "controls": [
+      {
+        "name": "Way Up",
+        "does": "Lifts the pitch two octaves while on."
+      },
+      {
+        "name": "Rise",
+        "does": "Makes the climb in pitch take longer."
+      },
+      {
+        "name": "Chill",
+        "does": "Detunes two added voices further, from soft chorus to dissonance."
+      },
+      {
+        "name": "Order",
+        "does": "Makes the pitch wander and stutter more."
+      },
+      {
+        "name": "Sloth",
+        "does": "Adds more metallic ringing."
+      },
+      {
+        "name": "Gate",
+        "does": "Raises the level below which noise is cut off."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/wn6134/the-calm#readme",
+    "source": "https://github.com/wn6134/the-calm"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/wn6134/the-calm/blob/v1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "942d86673f33d4389fb2fab0f2837cdf75830b40bcc25ef6da45592898d5174e",
+      "bytes": 125954,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 720,
+      "height": 1080,
+      "alt": "A tall cream pedal painted with clouds, daisies and a sleeping rabbit, with large green, blue and orange knobs, small knobs and meters at the top and two metal foot switches at the bottom.",
+      "caption": "The two foot switches, UP and WAY UP, make the pitch leap.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c3a3f55350d7dc6fdebe713ee90f9583ffde05978d70cfcfb3b12055135a8b9b",
+      "bytes": 556945,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Octave guitar",
+      "alt": "The guitar jumps an octave up, grainy and unsteady.",
+      "plugin": "The Calm",
+      "version": "1.0",
+      "settings": "Up On, Up Latch On",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "525597825",
+            "name": "Up",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1037600365",
+            "name": "Up Latch",
+            "value": 1,
+            "says": "On"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:54636c6d:42747262"
+      }
+    },
+    {
+      "sha256": "42ff4b58fadf917d89476e52fc55525b7c065006b9c4f6c3a0aba8b92fd95101",
+      "bytes": 276974,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "fc2c38415804034959d73e87a4778919586d2c99ffbcc6e478c24b314854d030",
+      "bytes": 713739,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wild guitar",
+      "alt": "Two octaves up, stuttering and ringing like metal.",
+      "plugin": "The Calm",
+      "version": "1.0",
+      "settings": "Way Up On, Way Up Latch On, Order 75%, Sloth 75%",
+      "matched": true,
+      "before": "42ff4b58fadf917d89476e52fc55525b7c065006b9c4f6c3a0aba8b92fd95101",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "525597826",
+            "name": "Way Up",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1037600366",
+            "name": "Way Up Latch",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "94623616",
+            "name": "Order",
+            "value": 0.75,
+            "says": "75%"
+          },
+          {
+            "id": "109641799",
+            "name": "Sloth",
+            "value": 0.75,
+            "says": "75%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:54636c6d:42747262"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0",
+    "tag": "v1.0",
+    "publishedAt": "2026-10-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "The Calm",
+        "kind": "effect",
+        "presets": {
+          "count": 9,
+          "names": [
+            "Clean Up",
+            "Nap Time",
+            "Slow Morning",
+            "Sloth Mode",
+            "Overthinking",
+            "Half Asleep",
+            "On The Beat",
+            "Total Calm"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "The Calm.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 15839356,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "com.betarabbit.thecalm",
+            "name": "The Calm",
+            "plugin": "The Calm"
+          }
+        ]
+      },
+      {
+        "name": "The Calm.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 15881613,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "61756d66:54636c6d:42747262",
+            "name": "The Calm",
+            "plugin": "The Calm"
+          }
+        ]
+      },
+      {
+        "name": "The Calm.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 15961119,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4274726254636c6d",
+            "name": "The Calm",
+            "plugin": "The Calm"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 28549658,
+          "sha256": "774363e15987f170b41dc876bd3ee82e24e809483eb9212aca599ef8080e8849",
+          "url": "https://github.com/wn6134/the-calm/releases/download/v1.0/TheCalm-1.0-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "The Calm.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "The Calm.clap",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "The Calm.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "The Calm.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/wn6134/the-calm",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wn6134/the-calm"
+      }
+    ]
+  }
+}

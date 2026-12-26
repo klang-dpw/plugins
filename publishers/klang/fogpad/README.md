@@ -4,13 +4,27 @@
 
 **A reverb you can freeze, pitch, filter and wear down to dust.**
 
-![The Fogpad window at its default settings](<1/media/editor.webp>)
+![A black window with hand-drawn lettering, light blue section banners, white ring knobs in two rows and rough blue brush strokes like clouds at the lower right.](<2/media/window.webp>)
+
+*The sections Mist, Hue, Murk, Bother and Commingle group the knobs, with dry and wet in Commingle.*
 
 An ambient reverb whose reflections can be frozen, filtered, pitch-shifted and slowly disintegrated.
 
 Fogpad is a reverb for texture rather than rooms. Hold a chord in the freeze, detune it, then let the bit crusher and filter eat away at what remains.
 
 The hand-drawn panel has few labels you will recognise and no wrong settings. Try it as a send on something plain.
+
+## Hear it
+
+- **Washed voice**: [without it](<2/media/washed-voice-before.flac>), [with it](<2/media/washed-voice.flac>). The reverb tail wavers behind the voice. Set to: Size 0.85 0 - 1, Wobble 0.85 0 - 1, Wet mix 0.45 0 - 1, Dry mix 0.75 0 - 1.
+- **Crumbling keys**: [without it](<2/media/crumbling-keys-before.flac>), [with it](<2/media/crumbling-keys.flac>). The reverb turns grainy and worn. Set to: Size 0.75 0 - 1, Wet mix 0.45 0 - 1, Bother bits 0.65 0 - 1, Bother pre/post Post-reverb mix.
+
+## Good for
+
+- Ambient washes behind a plain part
+- Freezing a chord into an endless bed
+- Reverb tails that wobble and decay to grit
+- Texture as a send, rather than rooms
 
 ## What it offers
 
@@ -19,6 +33,18 @@ The hand-drawn panel has few labels you will recognise and no wrong settings. Tr
 - Filter with modulation
 - Bit crushing before or after the reverb
 - Separate dry and wet levels
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Size | Makes the reverb larger. |
+| Wet mix | Adds more reverb. |
+| Freeze | Holds the reflections endlessly. |
+| Wobble | Makes the reverb's pitch waver more. |
+| Filter cutoff | Raises the filter, letting more highs through. |
+| Bother bits | Crushes the sound into rougher bits. |
+| Bother pre/post | Puts the crushing before or after the reverb. |
 
 ## Facts
 
@@ -38,7 +64,7 @@ The hand-drawn panel has few labels you will recognise and no wrong settings. Tr
 | Newer versions are looked for at | [github.com/igorski/fogpad](<https://github.com/igorski/fogpad>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/fogpad`, revision 1 |
+| Package | `klang/fogpad`, revision 2 |
 
 ## Good to know
 

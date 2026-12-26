@@ -4,13 +4,28 @@
 
 **A semi-modular powerhouse with a wooden frame and endless routing.**
 
-![The Odin 2 window at its default settings](<1/media/editor.webp>)
+![A grey synthesizer window with wooden sides: blue oscillator and filter panels, empty slots for more, envelope sliders at left, an effect panel and a modulation table at lower right.](<2/media/window.webp>)
+
+*Oscillators and filters are on top, envelopes and LFOs left, the modulation table lower right.*
 
 A 24-voice synthesizer with three flexible oscillators, modelled filters, effects and a large modulation matrix.
 
 Odin 2 invites exploration. Each of its three oscillators can be analog, wavetable, vector, FM, chip-style or drawn by hand, and two filters per voice can be routed in series or parallel before a global one.
 
 The modulation matrix reaches nearly everything, and an arpeggiator and step sequencer add movement. It looks and sounds like far more than a free instrument.
+
+## Hear it
+
+- **Moving arpeggio**: [listen](<2/media/moving-arpeggio.flac>), [the notes](<2/media/moving-arpeggio.mid>). Held chords break into a running pattern with echoes. Set to: Arpeggiator On 1, Delay On 1, Filter1 Frequency 3500.0​009766, Filter1 Resonance 0.3​000000, AmpEnv Release 0.2​000000.
+- **Filter bass**: [listen](<2/media/filter-bass.flac>), [the notes](<2/media/filter-bass.mid>). Short notes with the filter snapping shut after each. Set to: Filter1 Frequency 299.9​999084, Filter1 Resonance 0.5​000000, Filter1 Envelope Amount 0.6​000000, FilterEnv Decay 0.3​000001.
+- **Slow pad**: [listen](<2/media/slow-pad.flac>), [the notes](<2/media/slow-pad.mid>). Chords swell in and trail off in reverb. Set to: AmpEnv Attack 0.6​000001, AmpEnv Release 1.4​999999, Filter1 Frequency 2500.0​000000, Chorus On 1, Reverb On 1.
+
+## Good for
+
+- Moving arpeggios from held chords
+- Filtered synth basses
+- Wide pads with effects
+- Designing sounds with deep modulation routing
 
 ## What it offers
 
@@ -21,6 +36,18 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 - Delay, phaser, chorus, flanger and reverb
 - Draw your own waveforms
 - 24-voice polyphony
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Filter1 Frequency | Opens the first filter, letting more highs through. |
+| Filter1 Resonance | Emphasises the first filter's edge more sharply. |
+| AmpEnv Attack | Makes each note fade in more slowly. |
+| AmpEnv Release | Lets notes ring longer after the keys are let go. |
+| Unison Detune | Spreads stacked voices further out of tune. |
+| Delay Feedback | Makes the echoes repeat longer. |
+| Reverb DryWet | Brings more reverb into the sound. |
 
 ## Facts
 
@@ -40,7 +67,7 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 | Newer versions are looked for at | [github.com/TheWaveWarden/odin2](<https://github.com/TheWaveWarden/odin2>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 155 MB |
-| Package | `klang/odin-2`, revision 1 |
+| Package | `klang/odin-2`, revision 2 |
 
 ## Before it is installed
 

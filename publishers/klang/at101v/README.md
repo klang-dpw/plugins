@@ -4,13 +4,27 @@
 
 **Rubbery bass lines and running sequences from one lively voice.**
 
-![The AT101V window: a grey synthesizer with a row of faders, a few knobs and sequencer buttons above a keyboard, and the name in dotted letters.](<2/media/at101v.webp>)
+![A grey synthesizer panel with rows of black faders with coloured marks, a few round knobs and small buttons above a large keyboard. The name stands in dotted letters on the right.](<3/media/window.webp>)
+
+*The faders run from modulator and oscillator on the left to filter and envelope on the right.*
 
 For bass that bounces, leads that whistle and patterns that keep going while you turn the filter. It recreates a small Japanese mono synth of 1982, with its arpeggiator and step sequencer.
 
 Everything is on the front as faders, so a sound takes a minute to shape. One oscillator gives saw, pulse and a sub an octave or two down, into a filter that can sing by itself.
 
 The sequencer can be loaded from the keys as on the old machine, or drawn step by step with accents, slides and chance, then saved as a MIDI file.
+
+## Hear it
+
+- **Rubber bass**: [listen](<3/media/rubber-bass.flac>), [the notes](<3/media/rubber-bass.mid>). A short, springy bass with gaps between the notes. Set to: Rubber Bass.
+- **Whistle tune**: [listen](<3/media/whistle-tune.flac>), [the notes](<3/media/whistle-tune.mid>). One high voice carries a slow melody. Set to: Whistle.
+- **Running keys**: [listen](<3/media/running-keys.flac>), [the notes](<3/media/running-keys.mid>). The arpeggiator turns held chords into a running line. Set to: Arp Up.
+
+## Good for
+
+- Bass lines that bounce under a track
+- Whistling leads over a slow tune
+- Running patterns you shape while they play
 
 ## What it offers
 
@@ -20,6 +34,18 @@ The sequencer can be loaded from the keys as on the old machine, or drawn step b
 - Up to 8 voices, or unison
 - Chorus, delay, reverb and drive
 - 44 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| VCF Freq | Opens the filter and lets more highs through. |
+| VCF Res | Makes the filter ring more strongly around its cutoff. |
+| VCF Env | Lets the envelope move the filter further on each note. |
+| Env Decay | Lengthens the fall of the envelope after each note starts. |
+| Mixer Sub Osc | Adds more of the sub oscillator below the note. |
+| Portamento | Slows the slide in pitch from one note to the next. |
+| Drive | Adds more drive to the sound. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ The sequencer can be loaded from the keys as on the old machine, or drawn step b
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/at101v`, revision 2 |
+| Package | `klang/at101v`, revision 3 |
 
 ## Before it is installed
 

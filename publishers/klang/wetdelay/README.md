@@ -4,7 +4,9 @@
 
 **A short, grainy delay for slapback and thickening.**
 
-![The WetDelay window: a hardware style panel with a delay time selector, a few knobs and level meters.](<1/media/wetdelay.webp>)
+![A dark brushed metal panel with green level meters for input and output, large pale lettering reading WET DELAY, and a row of six time buttons with one lit red.](<2/media/window.webp>)
+
+*Six buttons pick the echo time; meters above show what goes in and out.*
 
 For slapback on voices and guitars, or for doubling a part so it sounds bigger. Pick one of six short times and blend it in on a send.
 
@@ -12,12 +14,29 @@ It runs at 24 kHz with 12 bit resolution and some crosstalk, so the repeats sit 
 
 There is also a hidden tap tempo: tap the logo to set the time by hand. Few controls mean you set it in seconds and get back to playing.
 
+## Hear it
+
+- **Late voice**: [without it](<2/media/late-voice-before.flac>), [with it](<2/media/late-voice.flac>). Echoes only: the voice comes back grainy, without the dry sound. Set to: Delay Time 120 ms.
+- **Late guitar**: [without it](<2/media/late-guitar-before.flac>), [with it](<2/media/late-guitar.flac>). Echoes only: the guitar arrives late and rougher. Set to: Delay Time 400 ms.
+
+## Good for
+
+- Slapback on voices and guitars
+- Doubling a part to sound bigger
+- A quick grainy echo on a send
+
 ## What it offers
 
 - Six times from 20 to 400 ms
 - 12 bit character
 - Stereo crosstalk
 - Tap tempo on the logo
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Delay Time | Spaces the echo further from the original sound. |
 
 ## Facts
 
@@ -36,7 +55,7 @@ There is also a hidden tap tempo: tap the logo to set the time by hand. Few cont
 | Newer versions are looked for at | [github.com/yonie/WetDelay](<https://github.com/yonie/WetDelay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/wetdelay`, revision 1 |
+| Package | `klang/wetdelay`, revision 2 |
 
 ## Good to know
 

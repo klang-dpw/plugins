@@ -1,0 +1,78 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "MOSAIC",
+    "maker": "fenrikos",
+    "tagline": "A pad sampler that fits the pads you already have.",
+    "summary": "For playing your own samples from a pad controller, live or in a song. Make a grid of up to eight by eight pads, drop a sound on each and choose whether it holds, runs to its end or loops.",
+    "description": "Each pad has its own pitch, speed, envelope, filter and place in the stereo picture. Three ways of changing pitch are offered: like tape, in small grains, or a cleaner one that costs more of the processor.\n\nThree slow movements can be sent to all pads or to one. The sounds and the controller’s mapping are saved apart, so you can change kits and keep your hands where they are, and pads can leave through eight outputs.",
+    "features": [
+      "Grids from 1×1 to 8×8 pads",
+      "Hold, one-shot and loop for each pad",
+      "Three pitch and time engines",
+      "A filter and envelope on every pad",
+      "Learns notes and knobs from your controller",
+      "Up to eight stereo outputs"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Drums"
+    ],
+    "notes": [
+      "It brings no sounds of its own. It is silent until you drop samples on the pads.",
+      "Asks GitHub at most once a day whether there is a newer version, when its window opens. It sends only the request itself. Click the version text in the window to turn it off."
+    ],
+    "goodFor": [
+      "Playing your own samples from a pad controller",
+      "Building a kit for a live set",
+      "Looping and pitching pieces of recordings",
+      "Sending pads to separate mixer channels"
+    ],
+    "controls": [
+      {
+        "name": "Play Mode (Pad 1)",
+        "does": "Chooses whether the pad holds, runs to its end or loops."
+      },
+      {
+        "name": "Pitch (Pad 1)",
+        "does": "Raises the pitch of the pad's sample."
+      },
+      {
+        "name": "Sample Start (Pad 1)",
+        "does": "Starts the sample later."
+      },
+      {
+        "name": "Attack (Pad 1)",
+        "does": "Makes the pad's sound fade in more slowly."
+      },
+      {
+        "name": "Release (Pad 1)",
+        "does": "Lets the pad's sound fade out longer."
+      },
+      {
+        "name": "Filter (Pad 1)",
+        "does": "Turned up it cuts lows; turned down it cuts highs."
+      },
+      {
+        "name": "Volume (Pad 1)",
+        "does": "Makes the pad louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://fenrikos.gumroad.com/l/MOSAIC",
+    "manual": null,
+    "source": "https://github.com/FenrirRhogar/MOSAIC"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark panel between wooden sides: an empty sample screen on top, a row of black knobs, eight coloured rubber pads below and three modulators at the right.",
+      "credit": "Klang",
+      "caption": "Drop a sample on a pad below, then shape it with the row of knobs above."
+    }
+  ],
+  "sounds": []
+}

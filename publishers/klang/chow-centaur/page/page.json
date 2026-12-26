@@ -1,0 +1,90 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ChowCentaur",
+    "maker": "chowdsp",
+    "tagline": "A famously transparent overdrive pedal, modelled three ways.",
+    "summary": "An overdrive modelled on a sought-after guitar pedal, with three knobs and a switch between circuit modelling and a neural network.",
+    "description": "ChowCentaur has the three knobs of the pedal it studies: gain, tone and level. At low gain it fattens without hiding the guitar, and higher up it turns into a smooth, mid-forward drive.\n\nThe model began as a university project and can run as a traditional circuit simulation or as a recurrent neural network. Compare the two with one menu.",
+    "features": [
+      "Three-knob pedal layout",
+      "Traditional circuit model or neural network",
+      "Mono and stereo operation",
+      "Bypass inside the plugin",
+      "Very low processor use"
+    ],
+    "categories": [
+      "Overdrive",
+      "Guitar"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Thickening a clean guitar without hiding it",
+      "Smooth, mid-forward drive for lead lines",
+      "Comparing circuit modelling with a neural network"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Drives harder, from a thicker tone to a smooth overdrive."
+      },
+      {
+        "name": "Treble",
+        "does": "Makes the top end of the sound brighter."
+      },
+      {
+        "name": "Level",
+        "does": "Makes the pedal's output louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": null,
+    "source": "https://github.com/jatinchowdhury18/KlonCentaur"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A mustard yellow window with three large grey knobs with blue arcs, labelled Gain, Tone and Level. Three buttons stand at the right and a black rectangle at the top right.",
+      "credit": "Klang",
+      "caption": "Gain, tone and level sit in a row; the menu at right picks the model."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Fattened clean guitar",
+      "listen": "The notes get thicker while the picking stays clear.",
+      "set": [
+        "Gain=0.35",
+        "Treble=0.60"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Smooth driven guitar",
+      "listen": "With the gain right up, the notes turn into overdrive.",
+      "set": [
+        "Gain=1.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

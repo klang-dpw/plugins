@@ -2,15 +2,28 @@
 
 # Unravel
 
-**Pulls a sound apart into tones, hits and noise, then lets you remix them.**
+**A splitter that remixes a sound's tones, hits and noise.**
 
-![The Unravel window: a preset menu and spectrum display on top, a large square pad for tones against noise with a transient fader beside it, four knobs and solo and mute buttons below.](<1/media/unravel.webp>)
+![A dark window with a spectrum display on top, a large blue and pink square pad with an orange point, a yellow transient fader beside meters, five knobs below and solo and mute buttons at the bottom.](<2/media/window.webp>)
+
+*Drag the orange point to balance tones and noise; the yellow fader sets the hits.*
 
 For softening drum attacks, turning down hiss or keeping only the breath and texture of a recording. It splits the sound into three streams as it plays.
 
 Drag one point on a pad to balance the sustained tones against the noise, and use a fader for the hits. Each stream can be soloed or muted.
 
 With all three at zero the sound comes out as it went in. Separation, focus, floor and brightness tune the split, and you can save your own presets.
+
+## Hear it
+
+- **Softened kit**: [without it](<2/media/softened-kit-before.flac>), [with it](<2/media/softened-kit.flac>). The drum hits drop back, leaving ring and noise. Set to: Mute Transient On.
+- **Breath of voice**: [without it](<2/media/breath-of-voice-before.flac>), [with it](<2/media/breath-of-voice.flac>). Only the breath and texture of the singing remain. Set to: Solo Noise On.
+
+## Good for
+
+- Softening drum attacks
+- Turning down hiss in a recording
+- Keeping only the breath and texture
 
 ## What it offers
 
@@ -20,6 +33,17 @@ With all three at zero the sound comes out as it went in. Separation, focus, flo
 - Eight factory presets
 - A and B comparison
 - Exact rebuild at unity
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Transient Gain | Makes the hits louder. |
+| Tonal Gain | Makes the sustained tones louder. |
+| Noise Gain | Makes the noise and breath louder. |
+| Separation | Tunes how strongly the three streams are split apart. |
+| Solo Noise | Plays only the noise stream. |
+| Mix | Blends in more of the processed sound. |
 
 ## Facts
 
@@ -40,7 +64,7 @@ With all three at zero the sound comes out as it went in. Separation, focus, flo
 | Newer versions are looked for at | [github.com/themightyzq/unravel-vst](<https://github.com/themightyzq/unravel-vst>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/unravel`, revision 1 |
+| Package | `klang/unravel`, revision 2 |
 
 ## Before it is installed
 

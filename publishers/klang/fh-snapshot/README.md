@@ -2,15 +2,28 @@
 
 # FH Snapshot
 
-**Turns a clean sound into an old holiday picture of itself.**
+**A lo-fi effect that ages a sound with noise, wobble and wear.**
 
-![The FH Snapshot window: six paper cards taped to a cream page, each with a small painted picture and sliders, a film strip for the echo below and a year counter showing 1950.](<1/media/fh-snapshot.webp>)
+![A cream window with six paper cards taped side by side, each with a small coloured picture and sliders. Below are a film strip of echoes and a counter showing 1950 beside a slider.](<2/media/window.webp>)
+
+*Six cards hold the kinds of wear; the year slider at the bottom moves them together.*
 
 For keys, guitars and beats that should sound remembered rather than recorded. One slider goes from today back to 1950 and brings in noise, wobble, warmth and wear together.
 
 Six cards hold the parts: Dust for noise and crackle, Sway for wobble, Warmth for saturation, Crunch for old samplers and phones, Glow for reverb and Fade for worn tape. Each has several types, fine controls, a range of frequencies and a flicker that makes it uneven.
 
 Double Exposure adds an echo in time with the song. Surprise me finds a new mix when you don’t want to choose.
+
+## Hear it
+
+- **Old guitar**: [without it](<2/media/old-guitar-before.flac>), [with it](<2/media/old-guitar.flac>). Crackle, wobble and warmth settle over the clean guitar. Set to: Dust Amount 40 %, Dust Type Vinyl 1, Sway Amount 55 %, Warmth Amount 50 %, Fade Amount 40 %.
+- **Sampled drums**: [without it](<2/media/sampled-drums-before.flac>), [with it](<2/media/sampled-drums.flac>). The drums turn grainy, with noise between the hits. Set to: Crunch Amount 75 %, Dust Amount 35 %, Warmth Amount 40 %.
+
+## Good for
+
+- Keys that should sound remembered
+- Ageing a clean guitar or beat
+- Noise, wobble and wear in one place
 
 ## What it offers
 
@@ -20,6 +33,18 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 - Echo in time with the song
 - Light and dark view, A and B
 - Thirteen presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Vintage | Takes all the ageing further back, from today towards 1950. |
+| Dust Amount | Adds more noise and crackle. |
+| Sway Amount | Makes the pitch and movement wobble more. |
+| Warmth Amount | Adds more saturation. |
+| Crunch Amount | Adds more of the old sampler or telephone grit. |
+| Glow Amount | Adds more spring, plate or room reverb. |
+| Fade Amount | Makes the sound more worn, like old tape. |
 
 ## Facts
 
@@ -36,7 +61,7 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-snapshot](<https://github.com/Faderhaus-vst/fh-snapshot>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/fh-snapshot`, revision 1 |
+| Package | `klang/fh-snapshot`, revision 2 |
 
 ## Before it is installed
 

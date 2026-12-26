@@ -2,15 +2,28 @@
 
 # Room Reverb
 
-**Natural algorithmic reverb with everything visible at once.**
+**A natural-sounding room, with every control on one page.**
 
-![The Room Reverb window at its default settings](<1/media/editor.webp>)
+![A dark grey window with three panels, Output, Early Reflections and Late Reverb, filled with horizontal red sliders, each with a value box and a small padlock.](<2/media/window.webp>)
+
+*Output and early reflections are on the left, the late reverb on the right.*
 
 A clear algorithmic reverb for mono and stereo sources, with separate early and late sections and a generous set of presets.
 
 Room Reverb lays its whole signal flow on one page: output levels, early reflections and the late reverb, each with labelled sliders and a lock for settings you want to keep while you browse presets.
 
 It is an easy recommendation for someone learning reverb, and quick enough for someone who is not. A and B slots make comparisons simple.
+
+## Hear it
+
+- **Close kit**: [without it](<2/media/close-kit-before.flac>), [with it](<2/media/close-kit.flac>). A room now surrounds the dry drums. Set to: Decay 1.40, Late Reverb Level 55, Early Reflections Level 30.
+- **Soft piano**: [without it](<2/media/soft-piano-before.flac>), [with it](<2/media/soft-piano.flac>). A long tail carries on behind the piano. Set to: Decay 4.00, Late Reverb Level 50, Predelay 30.0.
+
+## Good for
+
+- Giving a close-miked kit a room
+- Learning what each part of reverb does
+- Trying rooms while keeping chosen settings locked
 
 ## What it offers
 
@@ -19,6 +32,18 @@ It is an easy recommendation for someone learning reverb, and quick enough for s
 - Many presets for rooms, halls and ambience
 - Lock any control while changing preset
 - A/B comparison
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Decay | Makes the late reverb ring longer. |
+| Late Reverb Level | Makes the reverb tail louder. |
+| Early Reflections Level | Makes the first echoes off the walls louder. |
+| Predelay | Waits longer before the late reverb starts. |
+| Dry Level | Makes the original sound louder. |
+| Diffusion | Smears the echoes into a smoother tail. |
+| Stereo Width | Spreads the reverb wider between left and right. |
 
 ## Facts
 
@@ -37,7 +62,7 @@ It is an easy recommendation for someone learning reverb, and quick enough for s
 | Newer versions are looked for at | [github.com/cvde/RoomReverb](<https://github.com/cvde/RoomReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/room-reverb`, revision 1 |
+| Package | `klang/room-reverb`, revision 2 |
 
 ## Without an installer
 

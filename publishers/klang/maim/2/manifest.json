@@ -1,0 +1,301 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/maim",
+  "revision": 2,
+  "product": {
+    "name": "Maim",
+    "maker": "Wildergarden",
+    "tagline": "Ruins sound the way a bad MP3 does, and then much further.",
+    "summary": "For a voice from an old phone, drums under water or a loop falling apart. Turn the bitrate down for the sound of an early download, or bend the encoder until it breaks.",
+    "description": "There are real encoders inside: two that make MP3s, each with a character of its own, and a newer one. They run live, so every knob can be turned and automated while the music plays.\n\nThe rest of its panel does what no encoder was meant to do. Send frequencies to the wrong places, feed the spectrum back into itself, or drag two strange little squares and listen to what happens.",
+    "features": [
+      "Two MP3 encoders and Opus",
+      "Bitrate from fine to hopeless",
+      "A grid that sends frequencies elsewhere",
+      "Spectral shift and feedback",
+      "Two controls for wild damage",
+      "High cut, low cut and mix"
+    ],
+    "categories": [
+      "Distortion",
+      "Lo-fi",
+      "Spectral"
+    ],
+    "notes": [
+      "Some settings get extremely loud. Put a limiter after it, and turn down before you explore.",
+      "It adds a delay of 60 milliseconds, which your DAW makes up for. That is too much to play through live.",
+      "A song made with version 1.0.0 may not find this one."
+    ],
+    "goodFor": [
+      "A voice through an old phone",
+      "Drums that seem to be under water",
+      "A loop that falls apart over time",
+      "The sound of an early music download"
+    ],
+    "controls": [
+      {
+        "name": "Bitrate",
+        "does": "Higher settings keep more of the sound intact."
+      },
+      {
+        "name": "Encoder",
+        "does": "Switches between two MP3 encoders and Opus."
+      },
+      {
+        "name": "MDCT feedback",
+        "does": "Feeds more of the spectrum back into itself."
+      },
+      {
+        "name": "drive",
+        "does": "Pushes the signal harder into the encoder."
+      },
+      {
+        "name": "High cut",
+        "does": "Raising it lets more of the highs through."
+      },
+      {
+        "name": "Low cut",
+        "does": "Removes more of the low end."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the damaged sound."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/ArdenButterfield/Maim/blob/v1.1.1/Docs/Manual.md",
+    "source": "https://github.com/ArdenButterfield/Maim"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/ArdenButterfield/Maim/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "LAME",
+        "licence": "LGPL-2.0-or-later"
+      },
+      {
+        "name": "BladeEnc",
+        "licence": "LGPL-2.1-or-later"
+      },
+      {
+        "name": "Opus",
+        "licence": "BSD-3-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "a3f11a2a88c118f581bd73e945e80e2dbcedd04c4ca061c11a2e884da0b3973c",
+      "bytes": 76070,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1000,
+      "alt": "A grey window in the style of an old computer, with a blue and orange name plate, a large white bitrate dial, a grid of blue squares, a spectrum display, two small square pads and a column of knobs at right.",
+      "caption": "The big dial in the middle sets the bitrate; the frequency grid sits at lower left.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ed5c5b17e928ee561ecdca6d50dc43e3a236215a92c6d18a03c6e4b63d2e5f3e",
+      "bytes": 252833,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Low bitrate voice",
+      "alt": "The voice turns watery and thin.",
+      "plugin": "Maim",
+      "version": "1.1.1",
+      "settings": "Bitrate 16",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2045213549",
+            "name": "Bitrate",
+            "value": 1,
+            "says": "16"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:4d413031:41776262"
+      }
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ddfa63670fc3900b50f54b4c528ca387c4e70337f88936d2db9a3d6957bc702a",
+      "bytes": 387869,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Broken drums",
+      "alt": "The drums smear and ring back into themselves.",
+      "plugin": "Maim",
+      "version": "1.1.1",
+      "settings": "Bitrate 24, MDCT feedback 0.50",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2045213549",
+            "name": "Bitrate",
+            "value": 2,
+            "says": "24"
+          },
+          {
+            "id": "200815565",
+            "name": "MDCT feedback",
+            "value": 0.5,
+            "says": "0.50"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:4d413031:41776262"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2025-03-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Maim",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Maim.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 16716458,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756d66:4d413031:41776262",
+            "name": "Maim",
+            "plugin": "Maim"
+          }
+        ]
+      },
+      {
+        "name": "Maim.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 16787095,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb417762624d413031",
+            "name": "Maim",
+            "plugin": "Maim"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 17636483,
+          "sha256": "6527b266948277b9bcc281a35d9a4bb6a70bd5667baf98664a6579b793919ee4",
+          "url": "https://github.com/ArdenButterfield/Maim/releases/download/v1.1.1/Maim-1.1.1-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Maim.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "YJ3K5FGWCU"
+        },
+        {
+          "bundle": "Maim.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "YJ3K5FGWCU"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ArdenButterfield/Maim",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ArdenButterfield/Maim"
+      }
+    ]
+  }
+}

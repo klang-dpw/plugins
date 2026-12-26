@@ -1,0 +1,349 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/two-filters",
+  "revision": 2,
+  "product": {
+    "name": "Two Filters",
+    "maker": "BaconPaul",
+    "tagline": "Two filters that dance to patterns you draw yourself.",
+    "summary": "For a pad that pulses, a loop that talks, or a plain sound that needs a life of its own. Choose two filters, draw two patterns, and let them move together.",
+    "description": "The filters come in dozens of kinds, from smooth to unruly, and run one after the other or side by side, with feedback around them if you dare. Each has a curve that shows what it does.\n\nTwo step patterns, in time with your song, push the cutoff, the resonance, the mix and more. Smooth them for a slow swell, or leave them sharp for a stutter.",
+    "features": [
+      "Two filters, each with dozens of kinds",
+      "Four ways to connect them, with feedback",
+      "Two step patterns of up to 16 steps",
+      "Noise that can be mixed in",
+      "Factory presets",
+      "Optional oversampling"
+    ],
+    "categories": [
+      "Filter",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "Resonance and feedback can make it very loud at once. Keep the volume low while you explore.",
+      "There is an Audio Unit too, which isn’t offered here: it crashed in our test. The VST3 and CLAP did not.",
+      "It calls itself version 0.6.185."
+    ],
+    "goodFor": [
+      "Making a held pad pulse",
+      "Loops that seem to talk",
+      "Slow filter swells in time",
+      "Stutters from sharp step patterns"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff 1",
+        "does": "Raises the first filter's cutoff frequency."
+      },
+      {
+        "name": "Resonance 1",
+        "does": "Makes the first filter's peak sharper."
+      },
+      {
+        "name": "To F1 CO",
+        "does": "Lets the pattern move the first filter's cutoff further."
+      },
+      {
+        "name": "Mode",
+        "does": "Runs the filters one after the other or side by side."
+      },
+      {
+        "name": "Feedback",
+        "does": "Feeds more sound back around the filters."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the filtered sound."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/baconpaul/two-filters/blob/v1.0.0/doc/manual.md",
+    "source": "https://github.com/baconpaul/two-filters"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/baconpaul/two-filters/blob/v1.0.0/resources/LICENSE_GPL3",
+      "https://github.com/baconpaul/two-filters/blob/v1.0.0/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2025, Paul Walker",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "sst-filters, sst-basic-blocks",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "ccb9f5b047289b89fb9634d549d9d6b152ea1ddef5708056900f0dde6bfbea41",
+      "bytes": 111790,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1386,
+      "alt": "A dark grey window with two filter graphs on top, one filled with an orange curve, two step pattern grids below them, rows of small knobs, and a column of main knobs on the left.",
+      "caption": "Filter curves are on top; draw each step pattern in the grid beneath.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "27d0b049cdcadfe7bce8208ab295e2196669660c3ccc37802069ff34f82990ac",
+      "bytes": 631672,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c9947d129013ac5ebc9be19a1ca0b8736d91909581fd4bdbabf87b86ab4462c5",
+      "bytes": 360592,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Pulsing synth",
+      "alt": "The filter flips open and shut.",
+      "plugin": "Two Filters",
+      "version": "1.0.0",
+      "settings": "To F1 CO 30.00 semitones, Steps 2, Step 1.1 100.00 %, Step 1.2 -100.00 %, Resonance 1 45.00 %, Cutoff 1 700.00 Hz",
+      "matched": true,
+      "before": "27d0b049cdcadfe7bce8208ab295e2196669660c3ccc37802069ff34f82990ac",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "5020",
+            "name": "To F1 CO",
+            "value": 0.9166666666666666,
+            "says": "30.00 semitones"
+          },
+          {
+            "id": "5002",
+            "name": "Steps",
+            "value": 0.06666666666666667,
+            "says": "2"
+          },
+          {
+            "id": "5100",
+            "name": "Step 1.1",
+            "value": 1,
+            "says": "100.00 %"
+          },
+          {
+            "id": "5101",
+            "name": "Step 1.2",
+            "value": 0,
+            "says": "-100.00 %"
+          },
+          {
+            "id": "501",
+            "name": "Resonance 1",
+            "value": 0.44999998807907104,
+            "says": "45.00 %"
+          },
+          {
+            "id": "500",
+            "name": "Cutoff 1",
+            "value": 0.5233708968529335,
+            "says": "700.00 Hz"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "66fc6ab031f35d6d821b6251922fcca8"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "2fbacd6e299a63ae5553f2dae9a41f15580f0e5f994ed05bca160529e54b9a58",
+      "bytes": 326301,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Slow swell",
+      "alt": "The sound opens and closes smoothly.",
+      "plugin": "Two Filters",
+      "version": "1.0.0",
+      "settings": "To F1 CO 36.00 semitones, Steps 4, Step 1.3 100.00 %, Rate 2.00 Hz, Smooth 2.00 , Resonance 1 35.00 %",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "5020",
+            "name": "To F1 CO",
+            "value": 1,
+            "says": "36.00 semitones"
+          },
+          {
+            "id": "5002",
+            "name": "Steps",
+            "value": 0.2,
+            "says": "4"
+          },
+          {
+            "id": "5102",
+            "name": "Step 1.3",
+            "value": 1,
+            "says": "100.00 %"
+          },
+          {
+            "id": "5000",
+            "name": "Rate",
+            "value": 0.3333333333333333,
+            "says": "2.00 Hz"
+          },
+          {
+            "id": "5001",
+            "name": "Smooth",
+            "value": 1,
+            "says": "2.00 "
+          },
+          {
+            "id": "501",
+            "name": "Resonance 1",
+            "value": 0.3499999940395355,
+            "says": "35.00 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "66fc6ab031f35d6d821b6251922fcca8"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-07-03",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AU",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Two Filters",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Two Filters.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 24004985,
+        "reportedVersion": "0.6.185",
+        "components": [
+          {
+            "nativeId": "org.baconpaul.twofilters",
+            "name": "Two Filters",
+            "plugin": "Two Filters"
+          }
+        ]
+      },
+      {
+        "name": "Two Filters.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 24881513,
+        "reportedVersion": "0.6.185",
+        "components": [
+          {
+            "nativeId": "66fc6ab031f35d6d821b6251922fcca8",
+            "name": "Two Filters",
+            "plugin": "Two Filters"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 33796914,
+          "sha256": "3e023271218de19d58bf119ec1525aa33ea95c9fe414e9ce23b6b4a193f77ada",
+          "url": "https://github.com/baconpaul/two-filters/releases/download/v1.0.0/two-filters-macOS-2026-07-03-b6d9bd3.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Two Filters.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        },
+        {
+          "bundle": "Two Filters.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/baconpaul/two-filters",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/baconpaul/two-filters"
+      }
+    ]
+  }
+}

@@ -4,13 +4,22 @@
 
 **Listens to your mix and sets up a mastering chain to suit it.**
 
-![The Lacquer window: a drawn record on the left, style buttons, three large knobs, loudness readings, a tone graph and a list of what was done.](<1/media/lacquer.webp>)
+![A pale grey-green window with a large drawn record on the left, six style buttons and three black knobs on the right, a dark loudness panel, and two boxes along the bottom.](<2/media/window.webp>)
+
+*Pick a style and target at the top; the lower right box lists what was done.*
 
 For getting a finished song to a sensible loudness and balance without building a chain yourself. Let it listen on the master bus, or drop a mix file on it and export the master.
 
 It measures loudness, tone, width and harshness, then applies only as much EQ, compression, saturation and limiting as it judges the mix to need, and lists each step it took.
 
 You choose one of six styles, a strength and a loudness target, and compare with the original at matched level. It is a rule-based helper, so your ears still decide.
+
+## Good for
+
+- A first master without building a chain
+- Bringing a song to a streaming loudness
+- Comparing a master fairly with the mix
+- Seeing which processing a mix was given
 
 ## What it offers
 
@@ -20,6 +29,17 @@ You choose one of six styles, a strength and a loudness target, and compare with
 - Loudness-matched comparison
 - Works live or on a file
 - Written report of what it changed
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Style | Chooses the character the master leans toward. |
+| Intensity | Makes the processing act more strongly. |
+| Target | Chooses the loudness the master aims for. |
+| Ceiling | Raising it lets the limiter allow higher peaks. |
+| Compare (original, same loudness) | Switched on, plays your original at the same loudness. |
+| Hear it as | Lets you audition the master as a chosen service would play it. |
 
 ## Facts
 
@@ -40,7 +60,7 @@ You choose one of six styles, a strength and a loudness target, and compare with
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 38 MB |
-| Package | `klang/lacquer`, revision 1 |
+| Package | `klang/lacquer`, revision 2 |
 
 ## Before it is installed
 

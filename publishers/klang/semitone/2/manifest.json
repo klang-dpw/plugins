@@ -1,0 +1,285 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/semitone",
+  "revision": 2,
+  "product": {
+    "name": "Semitone",
+    "maker": "Pedro Seibel",
+    "tagline": "A pitch shifter that keeps drum hits tight and the stereo picture whole.",
+    "summary": "For moving a voice, a loop or a whole mix up or down by as much as an octave, right on the track. Set the interval with one big fader and read it as semitones, as a ratio or by its musical name.",
+    "description": "Three modes trade smoothness against delay. Smooth suits vocals, bass, keys and full mixes, Balanced sits in the middle, and Tight is for drums and percussion.\n\nAttack Lock keeps the start of each hit and note from smearing. A fine control moves the pitch by cents, and the dry sound is held back to line up with the shifted one when you mix the two.",
+    "features": [
+      "Twelve semitones up or down, plus fine tuning in cents",
+      "Three modes, from smooth to quick",
+      "Attack Lock for drums and plucked notes",
+      "Left and right are treated alike, so the stereo picture stays put",
+      "Dry and shifted sound in time with each other"
+    ],
+    "categories": [
+      "Effects",
+      "Pitch",
+      "Vocals",
+      "Drums"
+    ],
+    "notes": [
+      "It delays the sound by 21 to 85 milliseconds, depending on the mode. The host makes up for it in playback, but it is not for playing live through.",
+      "Keep bass and chords out of Tight mode, which cannot separate low notes that lie close together."
+    ],
+    "goodFor": [
+      "Moving a drum loop down in pitch",
+      "Trying a song in another key",
+      "Adding a harmony line to a voice",
+      "Small detuning in cents"
+    ],
+    "controls": [
+      {
+        "name": "Semitones",
+        "does": "Raises the pitch in semitone steps."
+      },
+      {
+        "name": "Fine",
+        "does": "Raises the pitch by cents."
+      },
+      {
+        "name": "Mode",
+        "does": "Trades smoothness for a shorter delay."
+      },
+      {
+        "name": "Attack Lock",
+        "does": "Keeps the start of hits and notes from smearing."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the shifted sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://pedroseibel.com.br",
+    "manual": null,
+    "source": "https://github.com/pedroseibel/semitone"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/pedroseibel/semitone/blob/v0.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "38aff87ce9044b02fa964dbd06144cb391e10e53a71f199db38ad74f6aea6035",
+      "bytes": 38904,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "A cream window with a tall black pitch fader at left, a green digital display across the top, three mode buttons, an attack lock button and three small sliders at right.",
+      "caption": "The tall fader sets the interval and the green display names it.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "3bbea716aa60258710b4cce76c1f64cfd71e08a6bae6679633ed605551d718d5",
+      "bytes": 558600,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 270240,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "773e5a2e595fbc445f2a3498e09d4f2d816e1fe6e8e742a781c90128c13aecf5",
+      "bytes": 471868,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 270240,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Lowered big beat",
+      "alt": "The loop drops in pitch while the hits stay tight.",
+      "plugin": "Semitone",
+      "version": "0.1.0",
+      "settings": "Semitones -5, Mode Tight",
+      "matched": true,
+      "before": "3bbea716aa60258710b4cce76c1f64cfd71e08a6bae6679633ed605551d718d5",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1449093779",
+            "name": "Semitones",
+            "value": 0.2916666567325592,
+            "says": "-5"
+          },
+          {
+            "id": "3357091",
+            "name": "Mode",
+            "value": 2,
+            "says": "Tight"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:536d7431:536d746e"
+      }
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "9943b0c3443c89a410e68a43b1c43430180c9c3266b689a25b6d2fcf9e2f7b8c",
+      "bytes": 408470,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Voice in fifths",
+      "alt": "A second voice sings a fifth above.",
+      "plugin": "Semitone",
+      "version": "0.1.0",
+      "settings": "Semitones +7, Mix 50",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1449093779",
+            "name": "Semitones",
+            "value": 0.7916666865348816,
+            "says": "+7"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.5,
+            "says": "50"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:536d7431:536d746e"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-11-10",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Semitone",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Semitone.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 7703118,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:536d7431:536d746e",
+            "name": "Semitone",
+            "plugin": "Semitone"
+          }
+        ]
+      },
+      {
+        "name": "Semitone.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 7784774,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb536d746e536d7431",
+            "name": "Semitone",
+            "plugin": "Semitone"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9754866,
+          "sha256": "f89973ef63a8bfa26b0371acbaf1da0c0e7b5f63a55451c254426a2b735df9e8",
+          "url": "https://github.com/pedroseibel/semitone/releases/download/v0.1.0/Semitone-0.1.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Semitone.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Semitone.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/pedroseibel/semitone",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/pedroseibel/semitone"
+      }
+    ]
+  }
+}

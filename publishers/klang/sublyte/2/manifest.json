@@ -1,0 +1,323 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/sublyte",
+  "revision": 2,
+  "product": {
+    "name": "Sublyte",
+    "maker": "metavillain",
+    "tagline": "Rolls calm chord loops for you to play along with.",
+    "summary": "For an evening with a guitar or a piano and nothing prepared. Pick a mood, roll the dice and press play: strings, a low drone, slow broken chords and a floating melody go round for as long as you like.",
+    "description": "The loop changes a little on every pass. You can lock the chords or any layer and roll the rest, click a chord to change it, and read which notes fit when you want to play a solo.\n\nRecordings of strings, harp, piano, erhu, zithers and a medieval lyre are blended with synthesized sounds, and one knob moves between the two. In a host it follows the tempo, and you can play over it from a keyboard.",
+    "features": [
+      "Nine moods",
+      "Loops of two to eight chords",
+      "Four layers with their own sounds",
+      "Locks and a way back",
+      "Chord and scale notes on screen",
+      "Learns your MIDI controller"
+    ],
+    "categories": [
+      "Instrument",
+      "Ambient",
+      "Sequencer"
+    ],
+    "notes": [
+      "The maker calls the moods, sounds and controls first drafts.",
+      "The download is large, about 85 MB, because of the recordings."
+    ],
+    "goodFor": [
+      "An evening of jamming with nothing prepared",
+      "Calm backing to solo over",
+      "Finding chords to start a song",
+      "Quiet background music that slowly changes"
+    ],
+    "controls": [
+      {
+        "name": "Mood",
+        "does": "Chooses the mood that the loop is made in."
+      },
+      {
+        "name": "Roll",
+        "does": "Rolls a new loop for the unlocked parts."
+      },
+      {
+        "name": "Tempo",
+        "does": "Makes the loop go round faster."
+      },
+      {
+        "name": "Variation",
+        "does": "Lets the loop change more from pass to pass."
+      },
+      {
+        "name": "Density",
+        "does": "Fills the loop with more notes."
+      },
+      {
+        "name": "Brightness",
+        "does": "Brightens the whole sound."
+      },
+      {
+        "name": "Space",
+        "does": "Adds more room around the layers."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/metavillain/Sublyte",
+    "manual": null,
+    "source": "https://github.com/metavillain/Sublyte"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/metavillain/Sublyte/blob/v0.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Versilian and sfzinstruments recordings",
+        "licence": "CC0-1.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "a5ba1c2b0fb33286914dd9e4cae4d87bbf33b0a57f8c638be5b4cea86d56e737",
+      "bytes": 106464,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1280,
+      "alt": "A dark blue window with mood buttons on top, four chord cards, a Roll button with a die, four panels for chords, drone, arpeggio and melody, and a row of knobs.",
+      "caption": "The four cards show the chords of the loop; each panel below is one layer.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "7a6e37ccbdd81cd83c532de7750956bfe656e9c4a97329988bff7661d575a394",
+      "bytes": 835648,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Calm loop",
+      "alt": "Strings, drone, harp and violin go round by themselves.",
+      "plugin": "Sublyte",
+      "version": "0.3.0",
+      "settings": "Play / stop On, Tempo 96, Bars per chord 1 bar, Arpeggio speed Flowing",
+      "matched": true,
+      "before": null,
+      "notes": "4a6e72765f6b86779b4939312fe59f7ce9fcbd20ac433534e7cf6d391f49e797",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3443508",
+            "name": "Play / stop",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "110245659",
+            "name": "Tempo",
+            "value": 0.46666666865348816,
+            "says": "96"
+          },
+          {
+            "id": "3016384",
+            "name": "Bars per chord",
+            "value": 0,
+            "says": "1 bar"
+          },
+          {
+            "id": "795291328",
+            "name": "Arpeggio speed",
+            "value": 1,
+            "says": "Flowing"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:53626c31:53626c79"
+      }
+    },
+    {
+      "sha256": "4a6e72765f6b86779b4939312fe59f7ce9fcbd20ac433534e7cf6d391f49e797",
+      "bytes": 43,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "6a3517c0941b9d8b0e6ab9f9b2656551f96a5f73f7a97aea7d06875d3c1dcaa8",
+      "bytes": 928717,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Ancient loop",
+      "alt": "A different mood with lyre and erhu in the layers.",
+      "plugin": "Sublyte",
+      "version": "0.3.0",
+      "settings": "Mood Ancient, Play / stop On, Tempo 96, Bars per chord 1 bar, Arpeggio sound Medieval Lyre, Melody sound Erhu",
+      "matched": true,
+      "before": null,
+      "notes": "4a6e72765f6b86779b4939312fe59f7ce9fcbd20ac433534e7cf6d391f49e797",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357431",
+            "name": "Mood",
+            "value": 7,
+            "says": "Ancient"
+          },
+          {
+            "id": "3443508",
+            "name": "Play / stop",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "110245659",
+            "name": "Tempo",
+            "value": 0.46666666865348816,
+            "says": "96"
+          },
+          {
+            "id": "3016384",
+            "name": "Bars per chord",
+            "value": 0,
+            "says": "1 bar"
+          },
+          {
+            "id": "1033052975",
+            "name": "Arpeggio sound",
+            "value": 7,
+            "says": "Medieval Lyre"
+          },
+          {
+            "id": "452099840",
+            "name": "Melody sound",
+            "value": 6,
+            "says": "Erhu"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:53626c31:53626c79"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "v0.3.0",
+    "publishedAt": "2026-12-07",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Sublyte",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Sublyte.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 33298075,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "61756d75:53626c31:53626c79",
+            "name": "Sublyte",
+            "plugin": "Sublyte"
+          }
+        ]
+      },
+      {
+        "name": "Sublyte.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 33296937,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb53626c7953626c31",
+            "name": "Sublyte",
+            "plugin": "Sublyte"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 85397527,
+          "sha256": "a866a71ad14a48075c7a15604d923a73fe5af95aad5a614bd96a7c4bd2ac2981",
+          "url": "https://github.com/metavillain/Sublyte/releases/download/v0.3.0/Sublyte-0.3.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Sublyte.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Sublyte.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/metavillain/Sublyte",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/metavillain/Sublyte"
+      }
+    ]
+  }
+}

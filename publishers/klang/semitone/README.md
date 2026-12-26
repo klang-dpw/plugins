@@ -4,13 +4,27 @@
 
 **A pitch shifter that keeps drum hits tight and the stereo picture whole.**
 
-![The Semitone window: a cream panel with a tall pitch fader at the left, a green display showing plus seven semitones and a perfect fifth, three mode buttons and small sliders for fine pitch, mix and output.](<1/media/semitone.webp>)
+![A cream window with a tall black pitch fader at left, a green digital display across the top, three mode buttons, an attack lock button and three small sliders at right.](<2/media/window.webp>)
+
+*The tall fader sets the interval and the green display names it.*
 
 For moving a voice, a loop or a whole mix up or down by as much as an octave, right on the track. Set the interval with one big fader and read it as semitones, as a ratio or by its musical name.
 
 Three modes trade smoothness against delay. Smooth suits vocals, bass, keys and full mixes, Balanced sits in the middle, and Tight is for drums and percussion.
 
 Attack Lock keeps the start of each hit and note from smearing. A fine control moves the pitch by cents, and the dry sound is held back to line up with the shifted one when you mix the two.
+
+## Hear it
+
+- **Lowered big beat**: [without it](<2/media/lowered-big-beat-before.flac>), [with it](<2/media/lowered-big-beat.flac>). The loop drops in pitch while the hits stay tight. Set to: Semitones -5, Mode Tight.
+- **Voice in fifths**: [without it](<2/media/voice-in-fifths-before.flac>), [with it](<2/media/voice-in-fifths.flac>). A second voice sings a fifth above. Set to: Semitones +7, Mix 50.
+
+## Good for
+
+- Moving a drum loop down in pitch
+- Trying a song in another key
+- Adding a harmony line to a voice
+- Small detuning in cents
 
 ## What it offers
 
@@ -19,6 +33,16 @@ Attack Lock keeps the start of each hit and note from smearing. A fine control m
 - Attack Lock for drums and plucked notes
 - Left and right are treated alike, so the stereo picture stays put
 - Dry and shifted sound in time with each other
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Semitones | Raises the pitch in semitone steps. |
+| Fine | Raises the pitch by cents. |
+| Mode | Trades smoothness for a shorter delay. |
+| Attack Lock | Keeps the start of hits and notes from smearing. |
+| Mix | Blends in more of the shifted sound. |
 
 ## Facts
 
@@ -37,7 +61,7 @@ Attack Lock keeps the start of each hit and note from smearing. A fine control m
 | Newer versions are looked for at | [github.com/pedroseibel/semitone](<https://github.com/pedroseibel/semitone>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/semitone`, revision 1 |
+| Package | `klang/semitone`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,26 @@
 
 **Makes a track louder and keeps its peaks under a hard ceiling.**
 
-![The JCBMaximizer window: a wide panel with gain and ceiling knobs on the left, a limiting curve over a waveform in the middle and timing knobs on the right.](<2/media/jcbmaximizer.webp>)
+![A wide purple and blue window with Gain and Ceiling knobs on the left, a graph with a green diagonal line over a blue waveform in the middle, four round timing controls on the right and meters at both ends.](<3/media/window.webp>)
+
+*The middle graph shows the limiting; Gain and Ceiling are at its left.*
 
 For the end of a mix or a loud bus, where you want more level and no peaks over a set ceiling. Raise the input gain and set the ceiling.
 
 It follows either peaks or average level, with attack, a release you can set or leave automatic, and up to 5 ms of lookahead that the host compensates.
 
 Delta lets you hear what is being limited. A low cut removes rumble and offset, and a dither switch is there for a final 16-bit bounce.
+
+## Hear it
+
+- **Louder drums**: [without it](<3/media/louder-drums-before.flac>), [with it](<3/media/louder-drums.flac>). The same hits come out louder under the ceiling. Set to: Gain 9.0. It is not made equally loud.
+- **Club mix**: [without it](<3/media/club-mix-before.flac>), [with it](<3/media/club-mix.flac>). The sharpest hits are held down and the body moves forward. Set to: Gain 22.0, Attack 1.0 ms, Release 50.0 ms, Detection Peak.
+
+## Good for
+
+- Making a finished track louder
+- Keeping peaks under a set ceiling
+- Hearing exactly what a limiter takes away
 
 ## What it offers
 
@@ -20,6 +33,16 @@ Delta lets you hear what is being limited. A low cut removes rumble and offset, 
 - Lookahead up to 5 ms
 - Delta listening
 - 16-bit dither
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Gain | Pushes the sound louder into the ceiling. |
+| Ceiling | Raises the highest level the peaks may reach. |
+| Attack | Makes the limiting take hold more slowly. |
+| Release | Makes the limiting let go more slowly. |
+| DELTA | Switching it on plays only what is being limited. |
 
 ## Facts
 
@@ -38,7 +61,7 @@ Delta lets you hear what is being limited. A low cut removes rumble and offset, 
 | Newer versions are looked for at | [github.com/cjitter/JCBMaximizer](<https://github.com/cjitter/JCBMaximizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/jcb-maximizer`, revision 2 |
+| Package | `klang/jcb-maximizer`, revision 3 |
 
 ## Good to know
 

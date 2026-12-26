@@ -4,13 +4,27 @@
 
 **A detailed compressor with sidechain, lookahead and a live graph.**
 
-![The JCBCompressor window: a wide panel with compression knobs on the left, a curve over a moving waveform in the middle and timing knobs on the right.](<1/media/jcbcompressor.webp>)
+![A wide purple and teal window with round knobs on both sides, a graph with a white curve over a blue waveform in the middle and level faders at the edges.](<2/media/window.webp>)
+
+*The middle graph draws the transfer curve over the moving waveform.*
 
 For controlling drums, voices or a whole mix when you want to see what the compressor does. A transfer curve and waveform show how much it turns down, and when.
 
 Besides threshold, ratio, attack, release and knee it has three ways of reading the level, up to 10 ms of lookahead and parallel mixing for keeping the punch.
 
 The sidechain can listen to the input or another track, with high and low cuts. Delta plays only what is being removed, and an optional soft clipper catches peaks at the end.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The loud hits come down and the room comes forward. Set to: Threshold -32.0, Ratio 8.0 : 1, Attack 10.0 ms, Release 120 ms.
+- **Steady bass**: [without it](<2/media/steady-bass-before.flac>), [with it](<2/media/steady-bass.flac>). The bass notes come out more even in level. Set to: Threshold -32.0, Ratio 6.0 : 1, Release 200 ms.
+
+## Good for
+
+- Evening out drums with uneven hits
+- Holding a voice or bass steady
+- Seeing exactly when a compressor turns down
+- Parallel compression that keeps the punch
 
 ## What it offers
 
@@ -20,6 +34,18 @@ The sidechain can listen to the input or another track, with high and low cuts. 
 - Dry, wet and parallel mix
 - Delta listening
 - Soft clipper on the output
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Raising it leaves more of the sound uncompressed. |
+| Ratio | Turns down whatever passes the threshold more strongly. |
+| Attack | Lets more of each hit through before turning down. |
+| Release | Makes the compressor take longer to let go. |
+| Knee | Makes compression set in more gradually around the threshold. |
+| Makeup Gain | Makes the compressed sound louder. |
+| Dry/Wet | Changes the balance between the dry and compressed sound. |
 
 ## Facts
 
@@ -38,7 +64,7 @@ The sidechain can listen to the input or another track, with high and low cuts. 
 | Newer versions are looked for at | [github.com/cjitter/JCBCompressor](<https://github.com/cjitter/JCBCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/jcb-compressor`, revision 1 |
+| Package | `klang/jcb-compressor`, revision 2 |
 
 ## Good to know
 

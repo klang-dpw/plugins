@@ -1,0 +1,372 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/airverbs",
+  "revision": 2,
+  "product": {
+    "name": "Airverbs",
+    "maker": "mtyas",
+    "tagline": "Four reverbs at once, and a listener you can move between them.",
+    "summary": "For spaces that change while you listen, from a small room to something that can’t exist. Choose four from 53 reverbs, decide how they feed each other, and drag a point between them to hear more of one or another.",
+    "description": "The four can run side by side, one after another, split by pitch, or split into attacks and sustained sound. The listening point can also circle by itself, in time with the song, so the room slowly turns.\n\nSize, decay and tone move all four at once, and Freeze holds the moment. The reverb can duck under a voice or a beat, every change can be undone, and a finished space can be saved as a recording for other reverbs.",
+    "features": [
+      "53 reverbs to choose from",
+      "Seven ways to connect four of them",
+      "A listener that moves by itself",
+      "Two LFOs and an envelope follower",
+      "Ducking from input, sidechain or beat",
+      "41 presets and full undo"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Sound design",
+      "Modulation"
+    ],
+    "notes": [
+      "Four reverbs at a time can be heavy on the processor. Each panel shows how much its reverb uses.",
+      "The version is 0.78: the maker does not call it finished yet."
+    ],
+    "goodFor": [
+      "Spaces that change while the music plays",
+      "Blending a small room with something impossible",
+      "Keeping reverb out of a voice's way",
+      "Holding one moment as an endless backdrop"
+    ],
+    "controls": [
+      {
+        "name": "Mix",
+        "does": "Brings up more of the reverbs against the dry sound."
+      },
+      {
+        "name": "Size",
+        "does": "Makes all four spaces larger at once."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets all four reverbs ring longer."
+      },
+      {
+        "name": "Tone",
+        "does": "Makes the tone of all four reverbs brighter."
+      },
+      {
+        "name": "Duck",
+        "does": "Pulls the reverb down further while a voice or beat plays."
+      },
+      {
+        "name": "Low Cut",
+        "does": "Removes more of the low end from the reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/mtyas/airverbs",
+    "manual": null,
+    "source": "https://github.com/mtyas/airverbs"
+  },
+  "licence": {
+    "plugin": "Unlicense",
+    "source": "Unlicense",
+    "texts": [
+      "https://github.com/mtyas/airverbs/blob/v0.78/LICENSE",
+      "https://github.com/mtyas/airverbs/blob/v0.78/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Airwindows reverbs",
+        "licence": "MIT"
+      },
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9f1e874b0255d12a1f386a896d64685e7d955e08393c8487e99ebda0155dfa19",
+      "bytes": 251292,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 1560,
+      "alt": "A dark grey window with four panels of coloured knobs, one in each corner, around a black screen where four glowing stars surround a grid and a small ring. Rows of larger knobs and buttons run along the bottom.",
+      "caption": "Four reverbs sit in the corners; drag the ring on the middle screen to move between them.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7899fd6d508b21b4423a7a79b63e11559dd19811d7c9a3d52c64962287f6d720",
+      "bytes": 603228,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry voice",
+      "alt": "A lone voice gains a long space around it.",
+      "plugin": "Airverbs",
+      "version": "0.78",
+      "settings": "Mix 45%, Decay +30%",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "45%"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay",
+            "value": 0.6499999761581421,
+            "says": "+30%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:41766231:4d747973"
+      }
+    },
+    {
+      "sha256": "bac44eb8f7282b0d66890bc69e90083dc3c99cd362061b2fe4ad6d7e9f509f41",
+      "bytes": 260427,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "lezaarth (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "a75d958390403335d76e252bedb266dc77d4b60b8a37c73a64b6281afaae2646",
+      "bytes": 422100,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tabla in space",
+      "alt": "Each stroke leaves a larger, longer trail behind it.",
+      "plugin": "Airverbs",
+      "version": "0.78",
+      "settings": "Mix 45%, Size +60%, Decay +40%, Vector X 100%, Vector Y 100%",
+      "matched": true,
+      "before": "bac44eb8f7282b0d66890bc69e90083dc3c99cd362061b2fe4ad6d7e9f509f41",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "45%"
+          },
+          {
+            "id": "3530753",
+            "name": "Size",
+            "value": 0.800000011920929,
+            "says": "+60%"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay",
+            "value": 0.699999988079071,
+            "says": "+40%"
+          },
+          {
+            "id": "112082573",
+            "name": "Vector X",
+            "value": 1,
+            "says": "100%"
+          },
+          {
+            "id": "112082574",
+            "name": "Vector Y",
+            "value": 1,
+            "says": "100%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:41766231:4d747973"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.78",
+    "tag": "v0.78",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Airverbs",
+        "kind": "effect",
+        "presets": {
+          "count": 41,
+          "names": [
+            "Bowie Booth",
+            "Wooden Stage 1972",
+            "Small Live Room",
+            "Tiled Bathroom",
+            "Concrete Stairwell",
+            "Glass Cathedral",
+            "Recital Hall",
+            "Arena Rockstar",
+            "Stone Nave",
+            "Midnight Concert Hall",
+            "Abbey Plates",
+            "Vocal Plate Deluxe",
+            "Silver Plate 140",
+            "Ballad Bloom",
+            "Creamy Backing Vox",
+            "Gated Brightness",
+            "Snare Chamber",
+            "Overhead Air",
+            "Kick Tunnel",
+            "Galactic Drift",
+            "Infinite Nebula",
+            "Event Horizon",
+            "Aurora Pad",
+            "Starchild Echoes"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Airverbs.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 30548398,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.airverbs",
+            "name": "Airverbs",
+            "plugin": "Airverbs"
+          }
+        ]
+      },
+      {
+        "name": "Airverbs.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 30529871,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "61756d66:41766231:4d747973",
+            "name": "Airverbs",
+            "plugin": "Airverbs"
+          }
+        ]
+      },
+      {
+        "name": "Airverbs.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 30607811,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d74797341766231",
+            "name": "Airverbs",
+            "plugin": "Airverbs"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 71611735,
+          "sha256": "9ee37c0dd7a69ff2f633361f2cc91903518944d21767d492fa37a22f73306afb",
+          "url": "https://github.com/mtyas/airverbs/releases/download/v0.78/Airverbs-0.78-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Airverbs.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Airverbs.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Airverbs.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/airverbs",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/airverbs"
+      }
+    ]
+  }
+}

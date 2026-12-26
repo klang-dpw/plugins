@@ -4,13 +4,26 @@
 
 **A filter that folds the highs back instead of cutting them.**
 
-![The ALIAS FILTER window: a cream panel with bars in red, blue and pale grey under two blue lines for the ceilings, a large red Ceiling knob and four smaller ones below.](<2/media/alias-filter.webp>)
+![A cream window with a wide display of thin bars in grey, red and blue, crossed by upright red and blue lines. Below are a large red knob, four smaller red knobs and a blue Floor button.](<3/media/window.webp>)
+
+*The red and blue bars show what stayed and what was folded; Ceiling is the large knob.*
 
 For drums that turn to metal, voices like a broken toy and sweeps no normal filter makes. Pull the ceiling down, and what was above it comes back below, somewhere else.
 
 A bit crusher does something like it, but leaves a layer of extra sound above. Here nothing extra is left above the ceiling, so the result is odd but clean.
 
 Reso lets the edge ring, Wide gives left and right a ceiling each, and Floor adds a second wall below for the lows to bounce off. The display shows in red what stayed and in blue what was folded. It never goes above full level.
+
+## Hear it
+
+- **Big beat**: [without it](<3/media/big-beat-before.flac>), [with it](<3/media/big-beat.flac>). The break turns metallic as its highs fold back down. Set to: Ceiling 1.50 kHz, Reso 30 %.
+- **Toy voice**: [without it](<3/media/toy-voice-before.flac>), [with it](<3/media/toy-voice.flac>). The voice turns strange, with a ringing edge. Set to: Ceiling 2.00 kHz, Reso 60 %, Floor On.
+
+## Good for
+
+- Drum breaks that should turn to metal
+- Voices that sound like a broken toy
+- Sweeps that no normal filter makes
 
 ## What it offers
 
@@ -20,6 +33,17 @@ Reso lets the edge ring, Wide gives left and right a ceiling each, and Floor add
 - A floor that folds the lows up
 - Shows what was folded, and from where
 - Twelve presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Ceiling | Raises the line above which sound is folded back down. |
+| Reso | Lets the edge at the ceiling ring more. |
+| Wide | Sets the left and right ceilings further apart. |
+| Floor | Switching it on adds a wall below that folds lows upward. |
+| Mix | Brings in more of the folded sound against the original. |
+| Output | Makes the result louder. |
 
 ## Facts
 
@@ -38,7 +62,7 @@ Reso lets the edge ring, Wide gives left and right a ceiling each, and Floor add
 | Newer versions are looked for at | [github.com/SpacekidLabs/alias-filter](<https://github.com/SpacekidLabs/alias-filter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/alias-filter`, revision 2 |
+| Package | `klang/alias-filter`, revision 3 |
 
 ## Good to know
 

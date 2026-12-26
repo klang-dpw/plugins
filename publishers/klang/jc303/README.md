@@ -4,13 +4,26 @@
 
 **The squelching silver bass box, with a sequencer and pedals inside.**
 
-![The JC303 window at its default settings](<1/media/editor.webp>)
+![A silver panel with a row of eight large knobs, a melting yellow smiley sticker, a green text display, mod and overdrive boxes, a small keyboard and sixteen lit steps.](<2/media/window.webp>)
+
+*The top row holds the classic knobs; the sixteen-step sequencer runs along the bottom.*
 
 An acid bass synthesizer with the classic knobs, a sixteen-step sequencer, several filter models and a neural overdrive.
 
 JC303 has the controls that made acid: cutoff, resonance, envelope, decay and accent, on a silver panel with a smile. Program the built-in sequencer with slides and accents, or play it from your host.
 
 Modifications go beyond the original with extra oscillator models, alternative filters, a modulation section and modelled drive pedals.
+
+## Hear it
+
+- **Silver squelch**: [listen](<2/media/silver-squelch.flac>), [the notes](<2/media/silver-squelch.mid>). A squelching line with slides and harder accents. Set to: Squelch.
+- **Crushed rail**: [listen](<2/media/crushed-rail.flac>), [the notes](<2/media/crushed-rail.mid>). Short, hard notes with a dirtier edge. Set to: Rail Crusher.
+
+## Good for
+
+- Classic acid bass lines
+- Programming riffs in a sixteen-step sequencer
+- Acid pushed through modelled drive pedals
 
 ## What it offers
 
@@ -20,6 +33,17 @@ Modifications go beyond the original with extra oscillator models, alternative f
 - Extra oscillator models
 - Neural overdrive with several pedals
 - Four-slot modulation matrix
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Cutoff | Opens the filter and brightens the line. |
+| Resonance | Sharpens the filter's peak for more squelch. |
+| EnvMod | Makes each note's envelope move the filter further. |
+| Decay | Lengthens the filter's fall after each note. |
+| Accent | Makes accented notes stronger. |
+| Drive | Pushes the overdrive harder. |
 
 ## Facts
 
@@ -40,7 +64,7 @@ Modifications go beyond the original with extra oscillator models, alternative f
 | Newer versions are looked for at | [github.com/midilab/jc303](<https://github.com/midilab/jc303>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 56 MB |
-| Package | `klang/jc303`, revision 1 |
+| Package | `klang/jc303`, revision 2 |
 
 ## Before it is installed
 

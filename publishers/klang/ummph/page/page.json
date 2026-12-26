@@ -1,0 +1,118 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Ummph",
+    "maker": "Joe2Pro",
+    "tagline": "Crushes a drum room mic until the room breathes.",
+    "summary": "For the drum sound where every hit is clamped hard and the room swells up behind it. Put it on the room microphone, turn Crush until the meter swings, and set how soon the room comes back.",
+    "description": "Crush sets how hard it squeezes, Breathe how fast the room returns, and Drive adds grit after that. Smash switches between an extreme, biting version and a clean, quick limiter.\n\nA low cut keeps the kick from making everything duck, and Tone tames bright cymbals. Mix blends in the untouched drums, in time, for a softer touch on the whole kit.",
+    "features": [
+      "Four large knobs for crush, drive, tone and mix",
+      "Recovery from 50 ms to 1.1 seconds",
+      "Smash switch for the extreme version",
+      "Low cut ahead of the squeeze",
+      "Meters for squeeze and output"
+    ],
+    "categories": [
+      "Effects",
+      "Compressor",
+      "Drums",
+      "Dynamics"
+    ],
+    "notes": [
+      "It needs a recording with a real room in it. It cannot add one.",
+      "The maker has used it by hand in one host only; in others it has passed the standard tests.",
+      "With Smash on, the first instant of a hit can come out louder than it went in. Watch the output meter.",
+      "The maker’s presets come only with the maker’s own installer, so they aren’t here."
+    ],
+    "goodFor": [
+      "Crushing a drum room microphone",
+      "Making the room swell behind each hit",
+      "Adding grit and weight to drums",
+      "Blending heavy squeeze under a whole kit"
+    ],
+    "controls": [
+      {
+        "name": "Crush",
+        "does": "Squeezes the sound harder."
+      },
+      {
+        "name": "Breathe",
+        "does": "Makes the room take longer to swell back."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more grit after the squeeze."
+      },
+      {
+        "name": "Tone",
+        "does": "Makes the top end brighter."
+      },
+      {
+        "name": "Low Cut",
+        "does": "Stops more of the low end from triggering the squeeze."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the squeezed sound."
+      },
+      {
+        "name": "Smash",
+        "does": "Switches from a clean limiter to the extreme, biting version."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://rafetangorra-tech.github.io/ummph/",
+    "manual": null,
+    "source": "https://github.com/rafetangorra-tech/ummph"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black stitched leather window with a cream script nameplate, four large knobs in a row, three small knobs below, a metal toggle switch and two level bars at lower right.",
+      "credit": "Klang",
+      "caption": "Four large knobs set crush, drive, tone and mix; the bars show squeeze and output."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Breathing room",
+      "listen": "The room swells up after every hit.",
+      "set": [
+        "Crush=8.0",
+        "Breathe=200 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Blended squeeze",
+      "listen": "The kit gets denser while the untouched hits remain.",
+      "set": [
+        "Crush=8.0",
+        "Smash=Off",
+        "Mix=60 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

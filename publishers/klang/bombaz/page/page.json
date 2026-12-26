@@ -1,0 +1,92 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Bombaz",
+    "maker": "audiodev.blog",
+    "tagline": "A simple bass synth with one big pad to shape the sound.",
+    "summary": "For deep, solid bass lines and for adding weight under a kick or another bass. It plays one note at a time, and you shape the tone by dragging a point around a single pad.",
+    "description": "One direction of the pad sets how wide each pulse is and the other how hard it is driven, so you go from a soft low tone to a buzzy one in a single movement.\n\nOctave, fine tune, glide and pitch bend are there for playing it, and little else gets in the way.",
+    "features": [
+      "One note at a time",
+      "XY pad for width and drive",
+      "Octave switch down to two below",
+      "Fine tune up to 100 cents",
+      "Glide and pitch bend of seven semitones"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Bass"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Deep, solid bass lines",
+      "Adding weight under a kick drum",
+      "Shaping bass tone with one gesture"
+    ],
+    "controls": [
+      {
+        "name": "Width",
+        "does": "Changes how wide each pulse of the wave is."
+      },
+      {
+        "name": "Drive",
+        "does": "Drives the pulse harder, from soft towards buzzy."
+      },
+      {
+        "name": "Octave",
+        "does": "Moves the bass up by octaves."
+      },
+      {
+        "name": "Glide",
+        "does": "Slides longer from one note to the next."
+      },
+      {
+        "name": "Tune",
+        "does": "Raises the pitch in fine steps."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiodev.blog/bombaz/",
+    "manual": null,
+    "source": "https://github.com/hollance/bombaz"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A grey textured window with a large square pad holding a pink dot, its axes marked Drive and Width. An octave button and two white knobs, Tuning and Glide, stand at the right.",
+      "credit": "Klang",
+      "caption": "Drag the pink dot: up and down for Drive, side to side for Width."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Soft floor",
+      "listen": "A soft, low bass that leaves room around it.",
+      "set": [
+        "Octave=0",
+        "Drive=8.00",
+        "Width=50.00"
+      ],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Buzzing bass",
+      "listen": "The same bass, harder and with a buzz on every note.",
+      "set": [
+        "Octave=0",
+        "Drive=85.00",
+        "Width=18.00"
+      ],
+      "play": {
+        "notes": "bass-glide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

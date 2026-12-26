@@ -4,13 +4,22 @@
 
 **A pad sampler that fits the pads you already have.**
 
-![The MOSAIC window: a dark panel between wooden sides with a waveform on a screen at the top, a row of black knobs across the middle, eight rubber pads below and three modulators at the right.](<1/media/mosaic.webp>)
+![A dark panel between wooden sides: an empty sample screen on top, a row of black knobs, eight coloured rubber pads below and three modulators at the right.](<2/media/window.webp>)
+
+*Drop a sample on a pad below, then shape it with the row of knobs above.*
 
 For playing your own samples from a pad controller, live or in a song. Make a grid of up to eight by eight pads, drop a sound on each and choose whether it holds, runs to its end or loops.
 
 Each pad has its own pitch, speed, envelope, filter and place in the stereo picture. Three ways of changing pitch are offered: like tape, in small grains, or a cleaner one that costs more of the processor.
 
 Three slow movements can be sent to all pads or to one. The sounds and the controller’s mapping are saved apart, so you can change kits and keep your hands where they are, and pads can leave through eight outputs.
+
+## Good for
+
+- Playing your own samples from a pad controller
+- Building a kit for a live set
+- Looping and pitching pieces of recordings
+- Sending pads to separate mixer channels
 
 ## What it offers
 
@@ -20,6 +29,18 @@ Three slow movements can be sent to all pads or to one. The sounds and the contr
 - A filter and envelope on every pad
 - Learns notes and knobs from your controller
 - Up to eight stereo outputs
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Play Mode (Pad 1) | Chooses whether the pad holds, runs to its end or loops. |
+| Pitch (Pad 1) | Raises the pitch of the pad's sample. |
+| Sample Start (Pad 1) | Starts the sample later. |
+| Attack (Pad 1) | Makes the pad's sound fade in more slowly. |
+| Release (Pad 1) | Lets the pad's sound fade out longer. |
+| Filter (Pad 1) | Turned up it cuts lows; turned down it cuts highs. |
+| Volume (Pad 1) | Makes the pad louder. |
 
 ## Facts
 
@@ -39,7 +60,7 @@ Three slow movements can be sent to all pads or to one. The sounds and the contr
 | Newer versions are looked for at | [github.com/FenrirRhogar/MOSAIC](<https://github.com/FenrirRhogar/MOSAIC>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/mosaic`, revision 1 |
+| Package | `klang/mosaic`, revision 2 |
 
 ## Before it is installed
 

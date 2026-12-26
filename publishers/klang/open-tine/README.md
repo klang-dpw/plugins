@@ -4,13 +4,27 @@
 
 **Two electric pianos you can play and look inside.**
 
-![The Open Tine window: a three-dimensional electric piano with a gold lid on chrome legs, a pedal below, standing on a rainbow stripe that curves through a dark room.](<1/media/open-tine.webp>)
+![A three-dimensional electric piano with a gold lid and black case on thin chrome legs, a pedal below, standing on a curving rainbow stripe in a dark room.](<2/media/window.webp>)
+
+*The whole piano in the live view, with its keys, legs and pedal.*
 
 For the soft bell of a tine piano and the growl of a reed piano, both in one plugin. Play them, or open the lid and watch each hammer, tine and pickup move as you do.
 
 Nothing is sampled. The metal, the hammers and the pickups are calculated for every note, so a hard strike barks and a held pedal lets the other notes stir.
 
 The view shows the whole piano, one key taken out and cut open, or the tine in front of its magnet, in slow motion if you like. Hammer noise, age, preamp, cabinet and room can be set to taste.
+
+## Hear it
+
+- **Tine ballad**: [listen](<2/media/tine-ballad.flac>), [the notes](<2/media/tine-ballad.mid>). Soft chords, then hard strikes that bark. Set to: Piano Tine.
+- **Reed groove**: [listen](<2/media/reed-groove.flac>), [the notes](<2/media/reed-groove.mid>). Short chords and hard accents on the reed piano. Set to: Piano Reed, Drive 0.4​500000, Vibrato 0.3​500000.
+
+## Good for
+
+- Soft bell-like electric piano chords
+- Reed piano parts with a growl
+- Seeing how hammer, tine and pickup move
+- Ballads that lean on the pedal
 
 ## What it offers
 
@@ -19,6 +33,18 @@ The view shows the whole piano, one key taken out and cut open, or the tine in f
 - Preamp, effects, cabinet and room
 - Hammer and key noise, and age
 - Pedal that stirs the other notes
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Piano | Chooses between the tine piano and the reed piano. |
+| Drive | Adds more drive to the piano. |
+| Vibrato | Deepens the vibrato. |
+| Chorus | Adds more chorus to the sound. |
+| Hammer tips | Changes the hammer tips, and with them the attack. |
+| Room | Adds more of the room around the piano. |
+| Age | Makes the piano behave like an older one. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ The view shows the whole piano, one key taken out and cut open, or the tine in f
 | Newer versions are looked for at | [github.com/ytkimirti/open-tine](<https://github.com/ytkimirti/open-tine>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/open-tine`, revision 1 |
+| Package | `klang/open-tine`, revision 2 |
 
 ## Before it is installed
 

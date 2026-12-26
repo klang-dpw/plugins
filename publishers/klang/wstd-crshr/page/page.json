@@ -1,0 +1,90 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WSTD CRSHR",
+    "maker": "Wasted Audio",
+    "tagline": "The grain of an early sampler, on two knobs.",
+    "summary": "For the grainy edge of early samplers and game consoles on drums, synths or voice. One knob sets how coarse it gets and the other how much you hear.",
+    "description": "The first knob chooses how many steps the sound is allowed to use, from 512 down to 2. Fewer steps mean more grit, until only a harsh buzz is left.\n\nThe mix knob blends it with the clean sound, which keeps a beat readable while still sounding broken.",
+    "features": [
+      "From 512 steps down to 2",
+      "Dry and wet mix",
+      "Stereo",
+      "Double click to reset"
+    ],
+    "categories": [
+      "Lo-fi",
+      "Distortion"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ],
+    "goodFor": [
+      "Early sampler grain on drums",
+      "Game console grit on a synth line",
+      "A broken voice that stays readable"
+    ],
+    "controls": [
+      {
+        "name": "Crshr",
+        "does": "Allows more steps, so the sound gets cleaner."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the crushed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_crshr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-crshr"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A small dark window with a plum title bar and two large round knobs, a teal one for crush and an olive one for mix.",
+      "credit": "Wasted Audio (GPL-3.0)",
+      "caption": "The left knob sets how coarse the sound gets, the right one how much you hear."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Grainy synth",
+      "listen": "The synth line turns coarse and buzzy.",
+      "set": [
+        "Crshr=24",
+        "Mix=80.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 5.45,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Crunchy beat",
+      "listen": "Grit surrounds the hits while the beat stays readable.",
+      "set": [
+        "Crshr=6",
+        "Mix=60.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

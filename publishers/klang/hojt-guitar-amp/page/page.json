@@ -1,0 +1,134 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Hojt Guitar Amp",
+    "maker": "Højte Audio",
+    "tagline": "A guitar amp and a whole pedal board in one window.",
+    "summary": "For plugging a guitar straight in and finding a sound, clean or heavy, without stacking other effects. Pick an amp, switch on the pedals you want and drag them into the order you like.",
+    "description": "There are sixteen amps of the maker’s own design, each with a cabinet, and pedals from gate, wah and fuzz to delay and reverb. Two amps can run at once, a heavy one and a clean one.\n\nThe cabinets are made in the plugin, and you can load an impulse response of your own instead. A looper, a tuner and a metronome are there for practice.",
+    "features": [
+      "16 amps with their own cabinets",
+      "13 pedals in any order",
+      "Two amps side by side",
+      "Your own cabinet impulse responses",
+      "Looper, tuner and metronome",
+      "Factory presets and your own"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp",
+      "Distortion"
+    ],
+    "notes": [
+      "Saved presets and your cabinet files live in a Hojt Audio folder inside Documents.",
+      "Comes as VST3 and CLAP. There is no Audio Unit.",
+      "The maker says the Mac build has not yet been tried in a DAW.",
+      "Asks GitHub for a newer version when its window opens, about once a day. The OFF switch appears only on the line announcing a new version, and applies to that saved instance."
+    ],
+    "goodFor": [
+      "Plugging in a guitar and finding a sound",
+      "Heavy and clean amps played side by side",
+      "A pedal board in any order",
+      "Practising with looper, tuner and metronome"
+    ],
+    "controls": [
+      {
+        "name": "Amp",
+        "does": "Chooses which of the sixteen amps you play through."
+      },
+      {
+        "name": "Gain",
+        "does": "Drives the amp harder for more distortion."
+      },
+      {
+        "name": "Master",
+        "does": "Raises the amp's level."
+      },
+      {
+        "name": "Drive",
+        "does": "Switches on the drive pedal."
+      },
+      {
+        "name": "Fuzz",
+        "does": "Switches on the fuzz pedal."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more room around the guitar."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hojte.net/hojte-audio/dsp/",
+    "manual": null,
+    "source": "https://github.com/FrankDrebin893/hojte-audio"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A studio scene with an amp head marked ROAR and a four-speaker cabinet on a wooden shelf, a red strip with meters and presets on top, and a row of coloured pedals along the bottom joined by cables.",
+      "credit": "Højte Audio (GPL-3.0-or-later)",
+      "caption": "The amp and cabinet stand in the middle, with the pedals in a row along the bottom."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Crunch rhythm",
+      "listen": "The dry guitar comes out of an amp with crunch.",
+      "set": [
+        "Gain=7.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Clean and spacious",
+      "listen": "A clean amp with chorus and a reverb tail.",
+      "set": [
+        "Amp=Clear",
+        "Chorus=On",
+        "Reverb=On",
+        "Reverb Mix=35 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 3,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Fuzz lead",
+      "listen": "The fuzz pedal turns the picking thick and distorted.",
+      "set": [
+        "Fuzz=On",
+        "Fuzz Amount=7.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 1,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

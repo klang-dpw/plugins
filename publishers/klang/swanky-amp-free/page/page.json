@@ -1,0 +1,113 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Swanky Amp Free",
+    "maker": "Resonant DSP",
+    "tagline": "A tube amplifier that goes from glassy clean to thick drive.",
+    "summary": "For guitar that should answer to how hard you play. Set how many stages the preamp has, push the power amp, and let it sag.",
+    "description": "Instead of copying one amplifier it models tubes, tone stack and power stage, and gives you the controls to build your own from them. Stages, Overhead and Low Cut decide how the drive builds up, Tight and Sag how it feels.\n\nA cabinet is built in, with brightness and distance, and can be switched off if you use one of your own.",
+    "features": [
+      "One to five preamp stages",
+      "Separate preamp and power amp drive",
+      "Sag, from stiff to spongy",
+      "Built-in cabinet you can switch off",
+      "Ten factory presets",
+      "Automatic or fixed oversampling"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Distortion"
+    ],
+    "notes": [
+      "In your plugin list it is called Swanky Amp Free 2.",
+      "Up to once a day it looks on its maker’s website for a newer version when its window opens. That also lets the maker count installations."
+    ],
+    "goodFor": [
+      "A direct guitar that needs an amp",
+      "Clean tones that answer to your playing",
+      "Building your own drive, stage by stage"
+    ],
+    "controls": [
+      {
+        "name": "Preamp Drive",
+        "does": "Drives the preamp harder, for more distortion."
+      },
+      {
+        "name": "Stages",
+        "does": "Adds preamp stages that build up the drive."
+      },
+      {
+        "name": "Power Drive",
+        "does": "Pushes the power amp harder."
+      },
+      {
+        "name": "Power Sag",
+        "does": "Makes the power amp feel spongier."
+      },
+      {
+        "name": "Preamp Tight",
+        "does": "Makes the preamp's response tighter."
+      },
+      {
+        "name": "Presence",
+        "does": "Adds more bite in the upper range."
+      },
+      {
+        "name": "Cabinet Distance",
+        "does": "Moves the sound further from the cabinet."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://resonantdsp.com/products/swanky-amp-free/",
+    "manual": "https://resonantdsp.com/manuals/swanky-amp-free/",
+    "source": "https://github.com/resonantdsp/SwankyAmp"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark grey window in six boxes: levels, cabinet, preamp, staging, power amp and tone, filled with silver knobs, with level meters at the top left and a few red accents.",
+      "credit": "Klang",
+      "caption": "Preamp and power amp are on the left; cabinet, staging and tone on the right."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Glassy guitar",
+      "listen": "The direct guitar now sounds through an amp and cabinet.",
+      "set": [
+        "Preamp Drive=-0.80",
+        "Power Drive=-0.60"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Thick drive",
+      "listen": "The same guitar is pushed into thick drive.",
+      "set": [
+        "Preamp Drive=0.60",
+        "Power Drive=0.40",
+        "Stages=4.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 3,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

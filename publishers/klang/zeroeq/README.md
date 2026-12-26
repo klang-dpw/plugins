@@ -4,13 +4,26 @@
 
 **An equaliser with eleven fixed bands, a live spectrum and no added delay.**
 
-![The ZeroEQ window: a spectrum with an equaliser curve and coloured points, a row of coloured band knobs underneath, and an output meter and fader on the right.](<1/media/zeroeq.webp>)
+![A blue grey window with a dark spectrum display crossed by a white curve with coloured points. Columns of coloured knobs for each band sit below, with level meters and an output fader at right.](<2/media/window.webp>)
+
+*Drag the coloured points on the spectrum, or turn the matching knobs below.*
 
 For shaping a mix, a voice or a live feed by dragging points on the spectrum. The bands are always in the same places, so your hands learn where everything is.
 
 There are two high-pass filters, a low shelf, six bells, a high shelf and a low-pass, each with its own colour. Drag a point for pitch and gain, and scroll over it for width or slope.
 
 The spectrum before and after is drawn behind the curve, and can be switched off. An output fader and level meters sit at the side.
+
+## Hear it
+
+- **Curved rock mix**: [without it](<2/media/curved-rock-mix-before.flac>), [with it](<2/media/curved-rock-mix.flac>). The bottom and top rise while the low middle clears. Set to: Band 3 Gain 5.0, Band 5 Gain -6.0, Band 9 Gain 5.0.
+- **Narrow voice**: [without it](<2/media/narrow-voice-before.flac>), [with it](<2/media/narrow-voice.flac>). The voice loses its lows and highs, as through a phone. Set to: Band 1 On On, Band 1 Freq 400.0​000000, Band 11 On On, Band 11 Freq 2999.9​997559.
+
+## Good for
+
+- Shaping a whole mix by dragging points
+- Clearing up a voice for a live feed
+- Cutting rumble and hiss with filters
 
 ## What it offers
 
@@ -20,6 +33,16 @@ The spectrum before and after is drawn behind the curve, and can be switched off
 - Spectrum before and after
 - Five vertical scales
 - Output gain and meters
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band 3 Gain | Boosts the low shelf. |
+| Band 5 Gain | Boosts a bell in the lower middle. |
+| Band 9 Gain | Boosts a bell in the highs. |
+| Band 1 Freq | Moves the first high-pass higher, when that band is on. |
+| Band 11 Freq | Moves the low-pass higher, when that band is on. |
 
 ## Facts
 
@@ -39,7 +62,7 @@ The spectrum before and after is drawn behind the curve, and can be switched off
 | Newer versions are looked for at | [github.com/Jun-Murakami/ZeroEQ](<https://github.com/Jun-Murakami/ZeroEQ>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/zeroeq`, revision 1 |
+| Package | `klang/zeroeq`, revision 2 |
 
 ## Without an installer
 

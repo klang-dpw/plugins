@@ -4,13 +4,27 @@
 
 **An expander for pulling down bleed and noise between the notes.**
 
-![The JCBExpander window: a wide purple and teal strip with dynamics knobs on the left, a transfer curve and level display in the middle and timing knobs on the right.](<1/media/jcbexpander.webp>)
+![A wide purple and teal strip with four knobs and three smaller ones at the left, a level display with a white transfer curve in the middle and five timing knobs at the right.](<2/media/window.webp>)
+
+*The white line in the middle shows how quiet parts are lowered, over the moving level.*
 
 For cleaning up drum microphones, vocals or anything with spill, more gently than a gate. You set how far the quiet parts drop, how soft the knee is and how quickly it moves.
 
 The detector can listen through high and low pass filters or to an external sidechain. Up to 10 ms of lookahead keeps transients whole.
 
 Delta lets you hear only what is being removed, and a soft clipper sits on the output. Two settings can be compared with A/B.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The room drops away between the hits. Set to: Threshold -16.0, Ratio 10.0 : 1, Range -40.0 dB, Release 90.0 ms. It is not made equally loud.
+- **What gets removed**: [without it](<2/media/what-gets-removed-before.flac>), [with it](<2/media/what-gets-removed.flac>). Only the sound that the expander takes away. Set to: Threshold -16.0, Ratio 10.0 : 1, Range -40.0 dB, DELTA-LISTEN 1. It is not made equally loud.
+
+## Good for
+
+- Lowering spill between drum hits
+- Quieting noise between sung lines
+- Cleanup that is gentler than a gate
+- Checking what gets removed from a track
 
 ## What it offers
 
@@ -20,6 +34,19 @@ Delta lets you hear only what is being removed, and a soft clipper sits on the o
 - Lookahead up to 10 ms
 - Delta listening
 - Output soft clipper
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Raises the level below which the sound is pulled down. |
+| Ratio | Pulls quiet parts down more steeply. |
+| Range | Toward zero, limits how far quiet parts can drop. |
+| Attack | Makes the expander react more slowly at the start of hits. |
+| Release | Makes the expander change back more slowly. |
+| Hold | Holds longer after each hit before pulling down. |
+| Knee | Softens the bend around the threshold. |
+| DELTA-LISTEN | Plays only what is being removed. |
 
 ## Facts
 
@@ -38,7 +65,7 @@ Delta lets you hear only what is being removed, and a soft clipper sits on the o
 | Newer versions are looked for at | [github.com/cjitter/JCBExpander](<https://github.com/cjitter/JCBExpander>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 46 MB |
-| Package | `klang/jcb-expander`, revision 1 |
+| Package | `klang/jcb-expander`, revision 2 |
 
 ## Good to know
 

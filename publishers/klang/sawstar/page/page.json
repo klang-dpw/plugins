@@ -1,0 +1,115 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "SAWSTAR",
+    "maker": "RobCZart82",
+    "tagline": "A straightforward synthesizer for trance leads, pads and plucks.",
+    "summary": "For wide leads, soft pads and short plucks without a long study first. The signal runs left to right on one page: oscillators, mixer, filter, envelopes, effects and output.",
+    "description": "Two oscillators stack up to seven detuned layers, joined by a sub oscillator and coloured noise. There are four filter modes with drive, two LFOs and an arpeggiator.\n\nChorus, delay, reverb and stereo width are built in. The preset browser explains how a saved sound is made, which helps when you want to learn from it.",
+    "features": [
+      "Two oscillators with seven-layer unison",
+      "Sub oscillator and noise",
+      "Low-pass, high-pass and band-pass filters",
+      "Arpeggiator and two LFOs",
+      "Chorus, delay and reverb",
+      "30 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "Only VST3: there is no Audio Unit.",
+      "It adds a small latency of 32 samples."
+    ],
+    "goodFor": [
+      "Wide trance leads",
+      "Short plucked arpeggios",
+      "Soft pads under a breakdown",
+      "Learning from how presets are made"
+    ],
+    "controls": [
+      {
+        "name": "Mix",
+        "does": "Brings in more of the detuned layers on the first oscillator."
+      },
+      {
+        "name": "Detune",
+        "does": "Spreads those layers further apart in pitch."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and makes the sound brighter."
+      },
+      {
+        "name": "Env Amount",
+        "does": "Lets the filter envelope move the cutoff further."
+      },
+      {
+        "name": "Decay",
+        "does": "Makes each note take longer to fall to its held level."
+      },
+      {
+        "name": "OSC2",
+        "does": "Adds more of the second oscillator."
+      },
+      {
+        "name": "Delay",
+        "does": "Switches on the echoes."
+      },
+      {
+        "name": "Reverb",
+        "does": "Switches on the reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/RobCZart82/SAWSTAR",
+    "manual": "https://github.com/RobCZart82/SAWSTAR/blob/v1.2.2/docs/USER_MANUAL.md",
+    "source": "https://github.com/RobCZart82/SAWSTAR"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark blue window with columns for oscillators, mixer, filter, two envelopes, effects and an output meter, and a keyboard along the bottom.",
+      "credit": "Klang",
+      "caption": "Read it left to right, from the oscillators through filter and envelopes to effects and output."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Trance pluck",
+      "listen": "Short bright notes echo behind the line.",
+      "set": [
+        "Cutoff=900.00 Hz",
+        "Env Amount=36.000 st",
+        "F Decay=180.00 ms",
+        "#2=220.00 ms",
+        "Sustain=0.100 ratio",
+        "Mix=60.000 %",
+        "Delay=On"
+      ],
+      "play": {
+        "notes": "arp-fast.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Soft wide pad",
+      "listen": "Stacked, detuned chords swell in slowly.",
+      "set": [
+        "Attack=700.00 ms",
+        "Release=1500.00 ms",
+        "Mix=70.000 %",
+        "Cutoff=3000.00 Hz",
+        "Chorus=On",
+        "Reverb=On"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

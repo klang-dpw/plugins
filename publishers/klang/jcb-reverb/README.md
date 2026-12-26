@@ -4,13 +4,27 @@
 
 **A stereo reverb with its own EQ and compressor for the tail.**
 
-![The JCBReverb window: a wide, low panel with purple and teal halves, reverb knobs on the left, a glowing waveform in the middle and compressor knobs on the right.](<1/media/jcbreverb.webp>)
+![A wide, low window shading from purple to teal. Reverb knobs sit left, a glowing green waveform in the middle, dimmed EQ knobs right, and level meters at both ends.](<2/media/window.webp>)
+
+*Reverb knobs are on the left, filters on top and the tail's EQ on the right.*
 
 For rooms and long tails on voices, instruments or a mix bus. The echo sound can be shaped with a three-band EQ and a compressor without adding other plugins.
 
 It is a classic digital reverb design with controls for size, early reflections, damping and stereo width. Freeze holds the tail as a pad that goes on.
 
 The EQ and compressor work only on the reverb, and a pump option lets the compressor move it. A display shows the spectrum or waveform, and you can compare two settings.
+
+## Hear it
+
+- **Clear voice**: [without it](<2/media/clear-voice-before.flac>), [with it](<2/media/clear-voice.flac>). A long tail with its lows cut follows the words. Set to: Filters On, HPF 500, Size 3.00, Dry/Wet 45%.
+- **Pumping room**: [without it](<2/media/pumping-room-before.flac>), [with it](<2/media/pumping-room.flac>). The room swells and ducks around the hits. Set to: Comp On, Pump On, Threshold -36.0, Ratio 10.0, Size 2.50, Dry/Wet 45%.
+
+## Good for
+
+- Long tails on a voice without mud
+- Shaping the reverb without extra plugins
+- Rooms that pump with the drums
+- Holding a tail as a pad
 
 ## What it offers
 
@@ -20,6 +34,18 @@ The EQ and compressor work only on the reverb, and a pump option lets the compre
 - Freeze
 - Factory and user presets
 - A/B and undo
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Dry/Wet | Brings in more reverb and less dry sound. |
+| Size | Makes the room larger and the tail longer. |
+| Damping | Darkens the tail by damping it more. |
+| HPF | Removes more low end when the filters are on. |
+| Reflections | Sets how much of the early reflections you hear. |
+| Ratio | Makes the compressor hold the tail down harder. |
+| Freeze | Holds the tail so it goes on as a pad. |
 
 ## Facts
 
@@ -38,7 +64,7 @@ The EQ and compressor work only on the reverb, and a pump option lets the compre
 | Newer versions are looked for at | [github.com/cjitter/JCBReverb](<https://github.com/cjitter/JCBReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 52 MB |
-| Package | `klang/jcb-reverb`, revision 1 |
+| Package | `klang/jcb-reverb`, revision 2 |
 
 ## Good to know
 

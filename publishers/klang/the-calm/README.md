@@ -2,15 +2,29 @@
 
 # The Calm
 
-**An octave pedal with a sleeping rabbit and a wild streak.**
+**A sleepy octave pedal that leaps, stutters and rings.**
 
-![The The Calm window: a tall cream pedal painted with clouds, daisies and a sleeping rabbit, with a green, a blue and an orange knob, small knobs and meters at the top and two metal foot switches below.](<1/media/the-calm.webp>)
+![A tall cream pedal painted with clouds, daisies and a sleeping rabbit, with large green, blue and orange knobs, small knobs and meters at the top and two metal foot switches at the bottom.](<2/media/window.webp>)
+
+*The two foot switches, UP and WAY UP, make the pitch leap.*
 
 For guitar parts that suddenly leap an octave and come back when you let go. Hold a switch and the pitch rises, grainy and slightly broken, then make it worse with three gentle-sounding knobs.
 
 Chill adds two detuned voices, from a soft chorus to real dissonance. Order makes the pitch wander and stutter, and Sloth rings like metal, or smears into an unsteady drone when the two are used together.
 
 The switches can go one octave up or two, held or latched, and Rise sets how long the climb takes, in seconds or in time with the song. Everything can be played from a MIDI foot controller.
+
+## Hear it
+
+- **Octave guitar**: [without it](<2/media/octave-guitar-before.flac>), [with it](<2/media/octave-guitar.flac>). The guitar jumps an octave up, grainy and unsteady. Set to: Up On, Up Latch On.
+- **Wild guitar**: [without it](<2/media/wild-guitar-before.flac>), [with it](<2/media/wild-guitar.flac>). Two octaves up, stuttering and ringing like metal. Set to: Way Up On, Way Up Latch On, Order 75%, Sloth 75%.
+
+## Good for
+
+- Guitar parts that suddenly leap an octave
+- Latched octaves with detuned, broken voices
+- Metallic ringing and unsteady drones
+- Octave jumps played from a foot controller
 
 ## What it offers
 
@@ -20,6 +34,17 @@ The switches can go one octave up or two, held or latched, and Rise sets how lon
 - Noise gate and dry blend
 - MIDI learn for every control
 - Nine presets, and your own
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Way Up | Lifts the pitch two octaves while on. |
+| Rise | Makes the climb in pitch take longer. |
+| Chill | Detunes two added voices further, from soft chorus to dissonance. |
+| Order | Makes the pitch wander and stutter more. |
+| Sloth | Adds more metallic ringing. |
+| Gate | Raises the level below which noise is cut off. |
 
 ## Facts
 
@@ -37,7 +62,7 @@ The switches can go one octave up or two, held or latched, and Rise sets how lon
 | Newer versions are looked for at | [github.com/wn6134/the-calm](<https://github.com/wn6134/the-calm>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/the-calm`, revision 1 |
+| Package | `klang/the-calm`, revision 2 |
 
 ## Before it is installed
 

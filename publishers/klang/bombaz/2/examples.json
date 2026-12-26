@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "b96e5884ab8b122867ce27010866cbbf716903b540e32648c0472ac0568fc02f",
+      "key": "21d16695cae1d62b4a9247ca70cc555dfdbe3c0daf0c004b54cf35f7a89f75fd",
+      "material": {
+        "name": "bass-round.mid",
+        "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+        "from": 0,
+        "seconds": 9.795918367346939
+      },
+      "format": "AU",
+      "nativeId": "61756d75:4262617a:4476626c",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -6.013
+      },
+      "madeWith": "klang-feed 0.2.0"
+    },
+    {
+      "sha256": "33cacfdbae38c81b1cadf75f3b824e9e3365abbce747c1b6b6fa2630181129e6",
+      "key": "aeca86b0e9a9ca967c9fb254f9cc08e5b15ecd821a6345b89154e3a2262efacd",
+      "material": {
+        "name": "bass-glide.mid",
+        "sha256": "3baa4f63edeb2009c60dff6546d5572c824bc760abcb78ea5c63c62a143ee823",
+        "from": 0,
+        "seconds": 9
+      },
+      "format": "AU",
+      "nativeId": "61756d75:4262617a:4476626c",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -8.223
+      },
+      "madeWith": "klang-feed 0.2.0"
+    }
+  ]
+}

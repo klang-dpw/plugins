@@ -4,13 +4,26 @@
 
 **A low-pass filter that adds grit as you turn it up.**
 
-![The Krunch window: a dark panel with a large coloured arc knob labelled Krunch, two small sliders for mix and output above it, and two small buttons in the middle.](<1/media/krunch.webp>)
+![A small dark panel with a large arc knob labelled Krunch, coloured pink to orange, two short blue sliders for mix and output above it and two small buttons inside it.](<2/media/window.webp>)
+
+*The big arc is the one main control, with mix and output above it.*
 
 For roughing up drums, loops or a synth that sounds too clean. One large knob does the work, and a little of it is often enough.
 
 The filter underneath changes how much it filters as the signal moves, and that movement adds harmonics of its own. Turning Krunch higher filters more, but some crunch is there even at low settings.
 
 It works well with part of the dry sound mixed back in, to keep the top end. The output slider makes up any level lost, and oversampling can be switched on for a cleaner result.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The kit turns darker and grittier. Set to: Krunch 80 %.
+- **Synth bass**: [without it](<2/media/synth-bass-before.flac>), [with it](<2/media/synth-bass.flac>). Grit on the bass, with dry top mixed back. Set to: Krunch 90 %, Mix 70 %.
+
+## Good for
+
+- Roughing up a clean drum loop
+- Adding grit to a polite synth
+- Darkening a part while keeping some bite
 
 ## What it offers
 
@@ -19,6 +32,15 @@ It works well with part of the dry sound mixed back in, to keep the top end. The
 - Output level
 - Oversampling on or off
 - Bypass for comparing
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Krunch | Filters more of the top away and adds grit. |
+| Mix | Lets more of the filtered sound through, less of the dry. |
+| Output | Makes up for level lost in the filter. |
+| Oversample | Gives a cleaner result, and can change the tone. |
 
 ## Facts
 
@@ -37,7 +59,7 @@ It works well with part of the dry sound mixed back in, to keep the top end. The
 | Newer versions are looked for at | [github.com/hollance/krunch](<https://github.com/hollance/krunch>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/krunch`, revision 1 |
+| Package | `klang/krunch`, revision 2 |
 
 ## Good to know
 

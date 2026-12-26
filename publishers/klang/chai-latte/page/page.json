@@ -1,0 +1,105 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Chai Latte",
+    "maker": "Michi71",
+    "tagline": "A string machine with a small synth, sampled strings and a choir beside it.",
+    "summary": "For warm, moving string pads in the manner of the 1970s, with orchestral strings and voices when you want them. Three parts play at once, layered or split across the keyboard.",
+    "description": "The first part is the string machine, with six registrations you can morph between, a phaser and an ensemble, or wavetables and FM in its place. The second is a small analog-style synth, the third sampled strings and choir.\n\nAn arpeggiator or a 32-step sequencer can play any of them, and two effects finish the sound.",
+    "features": [
+      "Three parts, layered or split",
+      "String machine, wavetables and FM",
+      "Sampled strings and five choir vowels",
+      "Arpeggiator and 32-step sequencer",
+      "MPE",
+      "60 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sampler",
+      "Analog"
+    ],
+    "notes": [
+      "A large download, about 670 MB, because the samples are built into each format."
+    ],
+    "goodFor": [
+      "Warm string pads with a 1970s manner",
+      "A choir underneath slow chords",
+      "Plucked string patterns",
+      "Splitting strings and synth across the keyboard"
+    ],
+    "controls": [
+      {
+        "name": "Texture Variation",
+        "does": "Morphs the string machine from one registration toward the next."
+      },
+      {
+        "name": "Ensemble Amount",
+        "does": "Deepens the ensemble effect on the string machine."
+      },
+      {
+        "name": "Texture Env Attack",
+        "does": "Makes the string machine swell in more slowly."
+      },
+      {
+        "name": "Texture Env Release",
+        "does": "Lets the string machine fade longer after the keys."
+      },
+      {
+        "name": "FX 2 Mix",
+        "does": "Brings more of the second effect into the sound."
+      },
+      {
+        "name": "FX 2 Shimmer",
+        "does": "Adds more shimmer to the second effect."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Michi71/ChaiLatte",
+    "manual": null,
+    "source": "https://github.com/michi71/chailatte"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A brown panel with a cream preset display at the top, rows of orange knobs for the string machine, an envelope graph and help text at the right, and a keyboard below.",
+      "credit": "Klang",
+      "caption": "Each row is one stage of the string machine; the buttons on top open the other parts."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "String machine",
+      "listen": "A slow tune moving over held string voices.",
+      "program": "Chai Strings",
+      "set": [],
+      "play": {
+        "notes": "strings-section.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Choir and celli",
+      "listen": "Voices and low strings on four long chords.",
+      "program": "Choir + Celli",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Plucked strings",
+      "listen": "A light broken pattern with air around each note.",
+      "program": "Pizzicato",
+      "set": [],
+      "play": {
+        "notes": "pluck.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

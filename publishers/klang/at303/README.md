@@ -4,13 +4,26 @@
 
 **The squelching acid bass box, with its sequencer made easier to see.**
 
-![The AT303 window: a graphite box with a tempo display, five large knobs, sixteen lit step buttons and a one-octave keyboard, with a pattern editor underneath.](<1/media/at303.webp>)
+![A graphite box with an orange tempo display, five large knobs, sixteen lit step buttons and a grey one-octave keyboard. A dark pattern editor with note, accent and slide rows lies underneath.](<2/media/window.webp>)
+
+*Five large knobs shape the sound; the whole pattern shows in the editor below.*
 
 For acid lines that squelch, slide and build as the accents pile up. It recreates a classic 1981 bass line synthesizer, and shows the whole pattern on screen while it plays.
 
 Write the notes and the rhythm separately as the old machine did, or let the line generator invent a pattern and mutate it until it grabs you. Then ride the five knobs.
 
 A page of well-known circuit changes pushes it further, with drive and a delay after. It can also be played from your own MIDI, where hard hits accent and overlapping notes slide.
+
+## Hear it
+
+- **Acid line**: [listen](<2/media/acid-line.flac>), [the notes](<2/media/acid-line.mid>). Notes slide into each other and accents jump out. Set to: First Squelch, Mode MIDI.
+- **Fuzzy worm**: [listen](<2/media/fuzzy-worm.flac>), [the notes](<2/media/fuzzy-worm.mid>). A rough, driven line with slides between some notes. Set to: Fuzz Worm, Mode MIDI.
+
+## Good for
+
+- Acid lines that squelch and slide
+- Bass patterns that build as accents pile up
+- Finding a new riff with a line generator
 
 ## What it offers
 
@@ -20,6 +33,17 @@ A page of well-known circuit changes pushes it further, with drive and a delay a
 - 16 circuit modifications
 - Drive and synced ping-pong delay
 - 34 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Cutoff | Opens the filter and makes the line brighter. |
+| Resonance | Sharpens the filter's peak for more squelch. |
+| Env Mod | Makes the filter sweep deeper on each note. |
+| Decay | Lengthens the filter sweep after each note. |
+| Accent | Makes accented notes stand out more. |
+| Drive | Pushes the drive stage harder for a rougher tone. |
 
 ## Facts
 
@@ -39,7 +63,7 @@ A page of well-known circuit changes pushes it further, with drive and a delay a
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 26 MB |
-| Package | `klang/at303`, revision 1 |
+| Package | `klang/at303`, revision 2 |
 
 ## Before it is installed
 

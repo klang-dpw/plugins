@@ -1,0 +1,105 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "AIDA-X",
+    "maker": "Aida DSP",
+    "tagline": "A colourful amp-model player with a cabinet and tone section.",
+    "summary": "An amp-model player with built-in cabinet simulation, a full tone section and an included model, so it makes a sound as soon as it opens.",
+    "description": "AIDA-X plays neural models of amplifiers, pedals or complete chains and follows them with a cabinet impulse response. The tone section can sit before or after the model, as an amp or as a mixer would have it.\n\nIt ships with a model and a cabinet, which makes it a friendly first step into captured amps.",
+    "features": [
+      "Loads trained amp, pedal and chain models",
+      "Cabinet simulation with impulse responses",
+      "Bass, middle, treble, depth and presence",
+      "Tone section before or after the model",
+      "Model and cabinet included"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Dry guitar that needs an amp and cabinet",
+      "Trying captured amps for the first time",
+      "Running pedal or full chain captures"
+    ],
+    "controls": [
+      {
+        "name": "INPUT",
+        "does": "Sends a stronger signal into the loaded model."
+      },
+      {
+        "name": "BASS",
+        "does": "Raises the low end."
+      },
+      {
+        "name": "MID",
+        "does": "Raises the middle of the sound."
+      },
+      {
+        "name": "TREBLE",
+        "does": "Raises the high end."
+      },
+      {
+        "name": "PRESENCE",
+        "does": "Raises the presence range in the upper part of the sound."
+      },
+      {
+        "name": "DEPTH",
+        "does": "Raises the depth of the low end."
+      },
+      {
+        "name": "OUTPUT",
+        "does": "Makes the whole output louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://aida-x.cc/",
+    "manual": null,
+    "source": "https://github.com/AidaDSP/AIDA-X"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A purple frame around a dark amp panel with a bright green display showing a large AX logo and two loaded file names. A row of switches and white knobs runs below.",
+      "credit": "Klang",
+      "caption": "The loaded model and cabinet sit at the right of the display, the tone knobs below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Clean guitar",
+      "listen": "The dry guitar takes on the sound of an amp and cabinet.",
+      "set": [],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Dry bass",
+      "listen": "The bass goes into the model harder, with more low end.",
+      "set": [
+        "INPUT=9",
+        "BASS=3"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
+}

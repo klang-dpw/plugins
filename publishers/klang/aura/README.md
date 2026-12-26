@@ -4,13 +4,21 @@
 
 **An equaliser that learns a reference sound and shapes yours toward it.**
 
-![The AURA window: a large spectrum graph showing the current sound, the reference and the correction curve with two band handles, and controls for phase, amount, smoothing and output.](<1/media/aura.webp>)
+![A dark window with a large spectrum graph in blue-grey lines, a row below for learning the current and reference sounds and matching, and sliders for phase, amount, smoothing and link along the bottom.](<2/media/window.webp>)
+
+*Learn your sound and the reference in the middle row, then press Match.*
 
 For bringing a take or a mix closer in tone to one you like. Let it listen to your track, then to the reference, and it draws the curve between them.
 
 You decide how much of that curve to use, how smooth it is and between which pitches it works. It can keep updating from the last few seconds while you play.
 
 Minimum phase adds no delay, linear phase keeps the timing of the waves intact, and the result can be saved as an impulse response.
+
+## Good for
+
+- A mix that should sit closer to a reference
+- Takes recorded on different days that don’t match
+- Saving a tone match as an impulse response
 
 ## What it offers
 
@@ -20,6 +28,18 @@ Minimum phase adds no delay, linear phase keeps the timing of the waves intact, 
 - Running update
 - Minimum or linear phase
 - Exports the curve as a WAV
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Amount | Applies more of the learned curve to your sound. |
+| Smoothing | Rounds off the fine detail in the correction curve. |
+| Low Freq | Raises the lowest pitch that the match reaches. |
+| High Freq | Raises the highest pitch that the match reaches. |
+| Phase | Chooses no added delay, or keeping the timing of waves intact. |
+| Running | Keeps updating the match from the last few seconds you played. |
+| Output | Makes the result louder or quieter. |
 
 ## Facts
 
@@ -39,7 +59,7 @@ Minimum phase adds no delay, linear phase keeps the timing of the waves intact, 
 | Newer versions are looked for at | [github.com/Celine-audio/AURA](<https://github.com/Celine-audio/AURA>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 60 MB |
-| Package | `klang/aura`, revision 1 |
+| Package | `klang/aura`, revision 2 |
 
 ## Before it is installed
 

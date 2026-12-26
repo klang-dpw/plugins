@@ -1,0 +1,333 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zeroeq",
+  "revision": 2,
+  "product": {
+    "name": "ZeroEQ",
+    "maker": "Jun Murakami",
+    "tagline": "An equaliser with eleven fixed bands, a live spectrum and no added delay.",
+    "summary": "For shaping a mix, a voice or a live feed by dragging points on the spectrum. The bands are always in the same places, so your hands learn where everything is.",
+    "description": "There are two high-pass filters, a low shelf, six bells, a high shelf and a low-pass, each with its own colour. Drag a point for pitch and gain, and scroll over it for width or slope.\n\nThe spectrum before and after is drawn behind the curve, and can be switched off. An output fader and level meters sit at the side.",
+    "features": [
+      "Eleven fixed bands",
+      "No added latency",
+      "Slopes from 6 to 48 dB per octave",
+      "Spectrum before and after",
+      "Five vertical scales",
+      "Output gain and meters"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Shaping a whole mix by dragging points",
+      "Clearing up a voice for a live feed",
+      "Cutting rumble and hiss with filters"
+    ],
+    "controls": [
+      {
+        "name": "Band 3 Gain",
+        "does": "Boosts the low shelf."
+      },
+      {
+        "name": "Band 5 Gain",
+        "does": "Boosts a bell in the lower middle."
+      },
+      {
+        "name": "Band 9 Gain",
+        "does": "Boosts a bell in the highs."
+      },
+      {
+        "name": "Band 1 Freq",
+        "does": "Moves the first high-pass higher, when that band is on."
+      },
+      {
+        "name": "Band 11 Freq",
+        "does": "Moves the low-pass higher, when that band is on."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://jun-murakami.web.app/apps/zeroeq",
+    "manual": null,
+    "source": "https://github.com/Jun-Murakami/ZeroEQ"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Jun-Murakami/ZeroEQ/blob/v1.0.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Jost and Red Hat Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "467e2e76a39bb882cebc464ca0a90f4310388a8aefefb702a178a18410e80339",
+      "bytes": 73030,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1520,
+      "height": 1080,
+      "alt": "A blue grey window with a dark spectrum display crossed by a white curve with coloured points. Columns of coloured knobs for each band sit below, with level meters and an output fader at right.",
+      "caption": "Drag the coloured points on the spectrum, or turn the matching knobs below.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "09178f4cab34c01f97ffa76f59d2f50965cdfe600986b0f275c1a6a27bb8cdab",
+      "bytes": 820078,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 354240,
+      "credit": "bainmack (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "370c0d75fe932cd8bc057fb40c1e82fe60c7cfc2227cbd0ef638f48a4432b400",
+      "bytes": 822088,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 354240,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Curved rock mix",
+      "alt": "The bottom and top rise while the low middle clears.",
+      "plugin": "ZeroEQ",
+      "version": "1.0.7",
+      "settings": "Band 3 Gain 5.0, Band 5 Gain -6.0, Band 9 Gain 5.0",
+      "matched": true,
+      "before": "09178f4cab34c01f97ffa76f59d2f50965cdfe600986b0f275c1a6a27bb8cdab",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "784403937",
+            "name": "Band 3 Gain",
+            "value": 0.578125,
+            "says": "5.0"
+          },
+          {
+            "id": "841662239",
+            "name": "Band 5 Gain",
+            "value": 0.40625,
+            "says": "-6.0"
+          },
+          {
+            "id": "956178843",
+            "name": "Band 9 Gain",
+            "value": 0.578125,
+            "says": "5.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:5a724571:4a6d6263"
+      }
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "57afdc7884ca8f3940c32e03ce24bf1892c4ba6639e41712562a89217e9cd9a6",
+      "bytes": 256892,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Narrow voice",
+      "alt": "The voice loses its lows and highs, as through a phone.",
+      "plugin": "ZeroEQ",
+      "version": "1.0.7",
+      "settings": "Band 1 On On, Band 1 Freq 400.0000000, Band 11 On On, Band 11 Freq 2999.9997559",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1064442883",
+            "name": "Band 1 On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "727132060",
+            "name": "Band 1 Freq",
+            "value": 0.43367666006088257,
+            "says": "400.0000000"
+          },
+          {
+            "id": "785013482",
+            "name": "Band 11 On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "630933699",
+            "name": "Band 11 Freq",
+            "value": 0.7253637313842773,
+            "says": "2999.9997559"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:5a724571:4a6d6263"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.7",
+    "tag": "v1.0.7",
+    "publishedAt": "2026-07-08",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "AAX",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZeroEQ",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZeroEQ.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 10739547,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "com.junmurakami.zeroeq",
+            "name": "ZeroEQ",
+            "plugin": "ZeroEQ"
+          }
+        ]
+      },
+      {
+        "name": "ZeroEQ.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 11374993,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "61756678:5a724571:4a6d6263",
+            "name": "ZeroEQ",
+            "plugin": "ZeroEQ"
+          }
+        ]
+      },
+      {
+        "name": "ZeroEQ.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 11470565,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4a6d62635a724571",
+            "name": "ZeroEQ",
+            "plugin": "ZeroEQ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 27339185,
+          "sha256": "cd01413c41ae6b8788153c2b1f19a9a22a33a697379894b726075d4bc4960f10",
+          "url": "https://github.com/Jun-Murakami/ZeroEQ/releases/download/v1.0.7/ZeroEQ_1.0.7_macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZeroEQ.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "ZeroEQ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "ZeroEQ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Jun-Murakami/ZeroEQ",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Jun-Murakami/ZeroEQ"
+      }
+    ]
+  }
+}

@@ -4,13 +4,27 @@
 
 **Hundreds of characterful effects from one developer, in a single plugin.**
 
-![The Airwindows Consolidated window at its default settings](<2/media/editor.webp>)
+![A dark window with the effect name Galactic in a black bar on top, five round knobs with value boxes at the left and a long text from the author at the right.](<3/media/window.webp>)
+
+*The chosen effect is named on top, with its knobs at the left and the author's notes beside them.*
 
 A browser for the whole Airwindows collection: consoles, tapes, reverbs, compressors, dithers and oddities, each with its own notes from the author.
 
 Airwindows is known for small effects that each do one thing with conviction. This plugin gathers all of them behind one interface with search, favourites, collections and the author's own explanation beside the controls.
 
 There are no meters and no graphs to steer by, which is the point. Pick one, read what it is for, and listen.
+
+## Hear it
+
+- **Voice in Galactic**: [without it](<3/media/voice-in-galactic-before.flac>), [with it](<3/media/voice-in-galactic.flac>). A wide, long space opens behind the voice. Set to: Dry/Wet   0.4000, Replace   0.4000.
+- **Synth in Galactic**: [without it](<3/media/synth-in-galactic-before.flac>), [with it](<3/media/synth-in-galactic.flac>). The line leaves a drifting, detuned space behind it. Set to: Dry/Wet   0.4500, Detune   0.8000, Brightness   0.7000.
+
+## Good for
+
+- Trying many kinds of effect from one slot
+- Choosing by ear, without meters or graphs
+- Reading what an effect is for while using it
+- Deep ambient spaces around pads
 
 ## What it offers
 
@@ -19,6 +33,16 @@ There are no meters and no graphs to steer by, which is the point. Pick one, rea
 - Author's notes shown beside each effect
 - Favourites and curated collections
 - Resizable interface with light and dark modes
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Dry/Wet | Brings in more of the effect and less of the plain sound. |
+| Replace | Lets new sound replace more of the reverb space already there. |
+| Brightness | Makes the reverb brighter, both going in and coming out. |
+| Detune | Shifts the pitch of both channels further, widening the sound. |
+| Bigness | Enlarges the reverb space. |
 
 ## Facts
 
@@ -41,7 +65,7 @@ There are no meters and no graphs to steer by, which is the point. Pick one, rea
 | Newer versions are looked for at | [github.com/baconpaul/airwin2rack](<https://github.com/baconpaul/airwin2rack>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 77 MB |
-| Package | `klang/airwindows-consolidated`, revision 2 |
+| Package | `klang/airwindows-consolidated`, revision 3 |
 
 ## Good to know
 

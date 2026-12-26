@@ -1,0 +1,101 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Open Tine",
+    "maker": "ytkimirti",
+    "tagline": "Two electric pianos you can play and look inside.",
+    "summary": "For the soft bell of a tine piano and the growl of a reed piano, both in one plugin. Play them, or open the lid and watch each hammer, tine and pickup move as you do.",
+    "description": "Nothing is sampled. The metal, the hammers and the pickups are calculated for every note, so a hard strike barks and a held pedal lets the other notes stir.\n\nThe view shows the whole piano, one key taken out and cut open, or the tine in front of its magnet, in slow motion if you like. Hammer noise, age, preamp, cabinet and room can be set to taste.",
+    "features": [
+      "Tine piano with 73 keys, reed piano with 64",
+      "Live 3D view of the moving parts",
+      "Preamp, effects, cabinet and room",
+      "Hammer and key noise, and age",
+      "Pedal that stirs the other notes"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling"
+    ],
+    "notes": [
+      "The window is a live 3D scene, so it uses the graphics chip while it is open."
+    ],
+    "goodFor": [
+      "Soft bell-like electric piano chords",
+      "Reed piano parts with a growl",
+      "Seeing how hammer, tine and pickup move",
+      "Ballads that lean on the pedal"
+    ],
+    "controls": [
+      {
+        "name": "Piano",
+        "does": "Chooses between the tine piano and the reed piano."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more drive to the piano."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Deepens the vibrato."
+      },
+      {
+        "name": "Chorus",
+        "does": "Adds more chorus to the sound."
+      },
+      {
+        "name": "Hammer tips",
+        "does": "Changes the hammer tips, and with them the attack."
+      },
+      {
+        "name": "Room",
+        "does": "Adds more of the room around the piano."
+      },
+      {
+        "name": "Age",
+        "does": "Makes the piano behave like an older one."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://open-tine.vercel.app",
+    "manual": null,
+    "source": "https://github.com/ytkimirti/open-tine"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A three-dimensional electric piano with a gold lid and black case on thin chrome legs, a pedal below, standing on a curving rainbow stripe in a dark room.",
+      "credit": "ytkimirti (AGPL-3.0)",
+      "caption": "The whole piano in the live view, with its keys, legs and pedal."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Tine ballad",
+      "listen": "Soft chords, then hard strikes that bark.",
+      "set": [
+        "Piano=Tine"
+      ],
+      "play": {
+        "notes": "tine-ballad.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Reed groove",
+      "listen": "Short chords and hard accents on the reed piano.",
+      "set": [
+        "Piano=Reed",
+        "Drive=0.4500000",
+        "Vibrato=0.3500000"
+      ],
+      "play": {
+        "notes": "reed-groove.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

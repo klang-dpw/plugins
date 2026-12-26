@@ -4,13 +4,26 @@
 
 **A filter with patterns you draw for cutoff and resonance.**
 
-![The FILT-R window with a pattern: a line of rising and falling cutoff drawn over the sound in blue, with the controls above. An earlier version](<2/media/editor.webp>)
+![A black window with blue controls: a row of twelve pattern numbers, knobs for cutoff, resonance and envelope, and a large grid where a white zigzag line is drawn over a blue waveform.](<3/media/window.webp>)
+
+*The white line on the grid is the drawn pattern, over the incoming sound in blue.*
 
 An envelope-driven filter with many filter types and a paint-style editor for rhythmic cutoff and resonance movement.
 
 FILT-R turns a static sound into a rhythm. Draw the cutoff movement on a grid, choose a filter with the right attitude and let it run in sync with the host, or retrigger it from audio or MIDI.
 
 Resonance has its own pattern, so peaks can land where you want them. A sequencer and a randomizer help when the grid is empty.
+
+## Hear it
+
+- **Sweeping guitar**: [without it](<3/media/sweeping-guitar-before.flac>), [with it](<3/media/sweeping-guitar.flac>). The filter opens and closes over the strumming. Set to: Filter Type Analog 24, Resonance 0.5​000000, Sync 1/2.
+- **Pulsing drums**: [without it](<3/media/pulsing-drums-before.flac>), [with it](<3/media/pulsing-drums.flac>). A band-pass sweep moves through the kit on each beat. Set to: Filter Mode Band Pass, Sync Rate Hz, Rate Hz 1.77, Resonance 0.4​000000.
+
+## Good for
+
+- Turning held chords into rhythmic movement
+- Drawn filter sweeps in time with the song
+- Filter moves triggered by audio or MIDI
 
 ## What it offers
 
@@ -20,6 +33,17 @@ Resonance has its own pattern, so peaks can land where you want them. A sequence
 - Paint mode with your own shapes
 - Envelope followers
 - Sequencer and randomizer
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Filter Type | Picks the character and slope of the filter. |
+| Filter Mode | Chooses low, band, high, stop or peak filtering. |
+| Sync | Sets how long one pass of the pattern lasts. |
+| Resonance | Sharpens the peak at the cutoff point. |
+| Filter Drive | Pushes the filter harder for more grit. |
+| Mix | Blends in more of the filtered sound. |
 
 ## Facts
 
@@ -38,7 +62,7 @@ Resonance has its own pattern, so peaks can land where you want them. A sequence
 | Newer versions are looked for at | [github.com/tiagolr/filtr](<https://github.com/tiagolr/filtr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/filt-r`, revision 2 |
+| Package | `klang/filt-r`, revision 3 |
 
 ## Before it is installed
 

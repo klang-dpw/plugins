@@ -4,13 +4,27 @@
 
 **Bends pitch and space in three bands, like a sound remembered in a fever.**
 
-![The Delirion window: a dark, glitchy panel with a pink hand-drawn title, three triangles of knobs for low, mid and high, and a row for bottom, freeze and mix.](<1/media/delirion.webp>)
+![A dark, scratchy window with a pink hand-drawn title. Three chalk triangles, marked low, mid and hi, each hold three round knobs with pink marks. Sliders for bottom and mix and a freeze box sit below.](<2/media/window.webp>)
+
+*The three triangles hold the knobs for low, mid and high; freeze and mix are below.*
 
 For turning a pad, a voice or a loop into something seasick and dreamlike. It moves the pitch of the lows, mids and highs separately, then adds grit and a long room.
 
 Each band has two slow movements that can be linked or left to drift apart. Their direction can be reversed, and they can follow your tempo.
 
 Distortion and reverb colour the result, the reverb tail can be frozen and held, and a mix knob decides how far from the original you go.
+
+## Hear it
+
+- **Swaying synth**: [without it](<2/media/swaying-synth-before.flac>), [with it](<2/media/swaying-synth.flac>). The line's pitch sways in lows, mids and highs. Set to: Low LFO even 0.30, Mid LFO even 0.40, Mid LFO odd 0.30, Hi LFO even 0.40.
+- **Drifting voice**: [without it](<2/media/drifting-voice-before.flac>), [with it](<2/media/drifting-voice.flac>). The voice wavers and trails into a room. Set to: Mid LFO even 0.35, Mid LFO odd 0.25, Hi LFO even 0.25, Wet / dry mix 0.70.
+
+## Good for
+
+- Pads that should feel seasick and dreamlike
+- Voices that drift away from their pitch
+- Loops that need grit and a long room
+- Freezing a reverb tail into a drone
 
 ## What it offers
 
@@ -20,6 +34,17 @@ Distortion and reverb colour the result, the reverb tail can be frozen and held,
 - Reverb freeze
 - Distortion
 - Dry and wet mix
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Wet / dry mix | Moves the sound further from the original. |
+| Low drive | Adds more grit to the low end. |
+| Beat sync | Makes the slow movements follow your tempo. |
+| Invert | Reverses the direction of the slow movements. |
+| Mid LFO link | Ties the two slow movements of the mids together. |
+| Freeze | Holds the reverb tail for as long as it is on. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ Distortion and reverb colour the result, the reverb tail can be frozen and held,
 | Newer versions are looked for at | [github.com/igorski/delirion](<https://github.com/igorski/delirion>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/delirion`, revision 1 |
+| Package | `klang/delirion`, revision 2 |
 
 ## Without an installer
 

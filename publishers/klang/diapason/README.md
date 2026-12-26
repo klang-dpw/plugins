@@ -4,13 +4,22 @@
 
 **A strobe tuner that also tells you how sure it is.**
 
-![The diapason window: a black textured device with a half circle of black and cream strobe rings under a dial, the note C3 in amber in the middle and tables of amber numbers below.](<1/media/diapason.webp>)
+![A black textured panel with a half circle of black and cream checkered rings under a tan dial with a red needle. An amber note name stands in the middle, with round buttons and numbers below.](<2/media/window.webp>)
+
+*Read the note and its offset in the middle, inside the strobe rings.*
 
 For tuning guitars, pianos, winds or anything else that holds a note. Turning rings show the note and its first six overtones, and it calls a note in tune only when the reading is certain enough.
 
 With vibrato it finds the pitch in the middle, the one a player tunes to. On a piano or stiff strings it measures how far the overtones are stretched and shows them where they really lie.
 
 The reference can be set from 400 to 480 Hz, and note names shown as letters, solfège or the German way. Everything can be reached from the keyboard and read by a screen reader. Your sound passes through unchanged.
+
+## Good for
+
+- Tuning a guitar or bass closely
+- Tuning a piano with its stretched overtones
+- Finding the centre of a note with vibrato
+- Checking pitch with a screen reader
 
 ## What it offers
 
@@ -20,6 +29,12 @@ The reference can be set from 400 to 480 Hz, and note names shown as letters, so
 - Measures stretched overtones
 - Three looks, English and Spanish
 - Works with screen readers
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| A4 | Raises the reference pitch that every note is measured against. |
 
 ## Facts
 
@@ -40,7 +55,7 @@ The reference can be set from 400 to 480 Hz, and note names shown as letters, so
 | Newer versions are looked for at | [github.com/memoriainfinita/diapason](<https://github.com/memoriainfinita/diapason>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 38 MB |
-| Package | `klang/diapason`, revision 1 |
+| Package | `klang/diapason`, revision 2 |
 
 ## Before it is installed
 

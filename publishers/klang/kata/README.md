@@ -4,13 +4,22 @@
 
 **Cuts a loop into pieces and shuffles them into new patterns.**
 
-![The KATA window: a white page with a sliced waveform at the top, a row of pattern steps below, a large orange Shuffle button and a side panel where the slices are joined like stars.](<1/media/kata.webp>)
+![A white window with a sliced waveform on top, rows of numbered pattern steps, a large orange Shuffle button and pads below, and a side panel of dots joined by lines.](<2/media/window.webp>)
+
+*Press the orange Shuffle button; the steps above show which slice plays where.*
 
 For getting a fresh beat out of a loop you already like. Drop it in, press Shuffle until something hits, lock the steps you want to keep and shuffle the rest, always in time with your song.
 
 Up to four loops can be mixed, matched to your tempo and key. A map at the side shows every piece as a star, bright ones high and heavy ones low, and you can drag them into the pattern or play them from the keyboard.
 
 Steps can go to two racks of effects. On a Mac it also takes the sound and pictures of a video, cuts both to the pattern and saves the result. Patterns can be dragged straight into your song as audio or MIDI.
+
+## Good for
+
+- Fresh beats from a loop you like
+- Trying new patterns in your song's tempo
+- Mixing pieces of up to four loops
+- Cutting video to a new drum pattern
 
 ## What it offers
 
@@ -20,6 +29,17 @@ Steps can go to two racks of effects. On a Mac it also takes the sound and pictu
 - Two effect racks
 - Video cut to the pattern
 - Drag out as WAV, MIDI or MP4
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Style | Chooses the kind of groove that Shuffle aims for. |
+| Sensitivity | Changes how readily the loop is cut at its hits. |
+| Steps | Makes the pattern longer. |
+| Busy | Makes shuffled patterns busier. |
+| Swing | Delays the off-beats for a looser feel. |
+| Skip | Raises the chance that steps are left out. |
 
 ## Facts
 
@@ -39,7 +59,7 @@ Steps can go to two racks of effects. On a Mac it also takes the sound and pictu
 | Newer versions are looked for at | [github.com/Kimina-Santuri/kata](<https://github.com/Kimina-Santuri/kata>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/kata`, revision 1 |
+| Package | `klang/kata`, revision 2 |
 
 ## Before it is installed
 

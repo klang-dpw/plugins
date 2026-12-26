@@ -1,0 +1,370 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-boom",
+  "revision": 2,
+  "product": {
+    "name": "FH Boom",
+    "maker": "Faderhaus",
+    "tagline": "Punch, weight and dirt for drums and 808s, on one big knob.",
+    "summary": "For kicks, snares, 808s and whole drum tracks that sound too small. Set the attack, a low boost, extra sub and some dirt, then turn one large knob for how much of it all you want.",
+    "description": "Eight blocks sit in a row: Punch for the attack, Boost and Sub for the low end, Body, Heat for distortion, Sizzle for the top, Width and Clip. Each has its own switch, so you can hear what it adds.\n\nThe low boost has settings for two kinds of kick, for 808s and for sub. A filter and a three-band equalizer follow, and automatic gain helps you compare at the same loudness. It adds no delay to the track.",
+    "features": [
+      "One knob for the amount of everything",
+      "Sub made from the sound, also an octave down",
+      "Four kinds of distortion",
+      "Bass kept in mono while the rest gets wider",
+      "Filter and three-band EQ",
+      "No latency"
+    ],
+    "categories": [
+      "Effects",
+      "Drums",
+      "Bass",
+      "Distortion"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version."
+    ],
+    "goodFor": [
+      "Kicks and snares that sound too small",
+      "808s that need more low weight",
+      "Dirtying a whole drum track"
+    ],
+    "controls": [
+      {
+        "name": "Magnitude",
+        "does": "Applies more of everything you have set up."
+      },
+      {
+        "name": "Punch",
+        "does": "Makes the attack of each hit stand out more."
+      },
+      {
+        "name": "Boost",
+        "does": "Adds more low end at the chosen frequency."
+      },
+      {
+        "name": "Sub",
+        "does": "Adds more sub bass made from the sound itself."
+      },
+      {
+        "name": "Heat",
+        "does": "Adds more distortion."
+      },
+      {
+        "name": "Sizzle",
+        "does": "Adds more to the top end."
+      },
+      {
+        "name": "Width",
+        "does": "Makes the stereo image wider."
+      },
+      {
+        "name": "Clip",
+        "does": "Clips the peaks harder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-boom"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-boom/blob/v0.1.0/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-boom/blob/v0.1.0/Resources/fonts/OFL-BarlowCondensed.txt",
+      "https://github.com/Faderhaus-vst/fh-boom/blob/v0.1.0/Resources/fonts/OFL-RussoOne.txt",
+      "https://github.com/Faderhaus-vst/fh-boom/blob/v0.1.0/Resources/fonts/OFL-ShareTechMono.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "740ca2a915fc38b30c7cd3293c18a1f6e7b662cec1eefdf07cd238dec352496c",
+      "bytes": 241988,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2160,
+      "height": 1280,
+      "alt": "A dark drum machine panel with a silver top and orange lettering. A large glowing knob sits in the middle, smaller knobs around it, a row of orange, yellow and grey buttons and more knobs below.",
+      "caption": "The large Magnitude knob in the middle sets how much of all the processing you hear.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "16b6ec90953e492189bb57068c87ef0416c603e153e69f8154d02240f37febc0",
+      "bytes": 510473,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "cba38df90cccd0679fc6d7a4bf2e4c5bc025421c7a51fb91e93dee5af3eddeac",
+      "bytes": 566739,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Heavy electronic drums",
+      "alt": "The kick gets more sub and a harder attack.",
+      "plugin": "FH Boom",
+      "version": "0.1.0",
+      "settings": "Punch 60 %, Boost 55 %, Boost Mode 808, Sub 50 %, Heat 30 %",
+      "matched": true,
+      "before": "16b6ec90953e492189bb57068c87ef0416c603e153e69f8154d02240f37febc0",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "107028782",
+            "name": "Punch",
+            "value": 0.6000000238418579,
+            "says": "60 %"
+          },
+          {
+            "id": "93922211",
+            "name": "Boost",
+            "value": 0.550000011920929,
+            "says": "55 %"
+          },
+          {
+            "id": "124602342",
+            "name": "Boost Mode",
+            "value": 0.6666666865348816,
+            "says": "808"
+          },
+          {
+            "id": "114240",
+            "name": "Sub",
+            "value": 0.5,
+            "says": "50 %"
+          },
+          {
+            "id": "3198448",
+            "name": "Heat",
+            "value": 0.30000001192092896,
+            "says": "30 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb50626179426f6f6d"
+      }
+    },
+    {
+      "sha256": "546a8157fc62167307ddb2b770fca0166fe3182feac8c7c295ecbbab95facfb7",
+      "bytes": 682273,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "efa60b28e1149f5b19c939da1138f5e9c550a1992d6e14a4172da34b3a0dda44",
+      "bytes": 608722,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "Each hit has a sharper attack, more body and more top.",
+      "plugin": "FH Boom",
+      "version": "0.1.0",
+      "settings": "Punch 75 %, Body 50 %, Sizzle 45 %, Boost 35 %",
+      "matched": true,
+      "before": "546a8157fc62167307ddb2b770fca0166fe3182feac8c7c295ecbbab95facfb7",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "107028782",
+            "name": "Punch",
+            "value": 0.75,
+            "says": "75 %"
+          },
+          {
+            "id": "3029410",
+            "name": "Body",
+            "value": 0.5,
+            "says": "50 %"
+          },
+          {
+            "id": "1245593615",
+            "name": "Sizzle",
+            "value": 0.44999998807907104,
+            "says": "45 %"
+          },
+          {
+            "id": "93922211",
+            "name": "Boost",
+            "value": 0.3499999940395355,
+            "says": "35 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb50626179426f6f6d"
+      }
+    },
+    {
+      "sha256": "3bbea716aa60258710b4cce76c1f64cfd71e08a6bae6679633ed605551d718d5",
+      "bytes": 558600,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 270240,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "6c47f41df5c5f6d9b91585ada734a34aee39873a1c260170862542fa252e77f9",
+      "bytes": 625478,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 270240,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dirty big beat",
+      "alt": "Fuzz roughens the whole beat.",
+      "plugin": "FH Boom",
+      "version": "0.1.0",
+      "settings": "Heat 75 %, Heat Mode Fuzz, Punch 40 %",
+      "matched": true,
+      "before": "3bbea716aa60258710b4cce76c1f64cfd71e08a6bae6679633ed605551d718d5",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3198448",
+            "name": "Heat",
+            "value": 0.75,
+            "says": "75 %"
+          },
+          {
+            "id": "1046283187",
+            "name": "Heat Mode",
+            "value": 0.6666666865348816,
+            "says": "Fuzz"
+          },
+          {
+            "id": "107028782",
+            "name": "Punch",
+            "value": 0.4000000059604645,
+            "says": "40 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb50626179426f6f6d"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-06",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Boom",
+        "kind": "effect",
+        "presets": {
+          "count": 10,
+          "names": [
+            "Kick Punch",
+            "Kick Thump",
+            "808 Round",
+            "808 Dirt",
+            "808 Sub Oct",
+            "Snare Crack",
+            "Hats Air",
+            "Drum Bus",
+            "Lo-Fi Drums"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Boom.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23842882,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb50626179426f6f6d",
+            "name": "FH Boom",
+            "plugin": "FH Boom"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10958914,
+          "sha256": "eb3b74bd828ecf09101125855923d5d846db7f825365a22fd57c21ee24fc381a",
+          "url": "https://github.com/Faderhaus-vst/fh-boom/releases/download/v0.1.0/FHBoom-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Boom.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-boom",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-boom"
+      }
+    ]
+  }
+}

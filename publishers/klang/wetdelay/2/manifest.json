@@ -1,0 +1,250 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wetdelay",
+  "revision": 2,
+  "product": {
+    "name": "WetDelay",
+    "maker": "Yonie",
+    "tagline": "A short, grainy delay for slapback and thickening.",
+    "summary": "For slapback on voices and guitars, or for doubling a part so it sounds bigger. Pick one of six short times and blend it in on a send.",
+    "description": "It runs at 24 kHz with 12 bit resolution and some crosstalk, so the repeats sit behind the dry sound and do not compete with it.\n\nThere is also a hidden tap tempo: tap the logo to set the time by hand. Few controls mean you set it in seconds and get back to playing.",
+    "features": [
+      "Six times from 20 to 400 ms",
+      "12 bit character",
+      "Stereo crosstalk",
+      "Tap tempo on the logo"
+    ],
+    "categories": [
+      "Delay",
+      "Lo-fi"
+    ],
+    "notes": [
+      "It puts out only the echoes, so use it on a send."
+    ],
+    "goodFor": [
+      "Slapback on voices and guitars",
+      "Doubling a part to sound bigger",
+      "A quick grainy echo on a send"
+    ],
+    "controls": [
+      {
+        "name": "Delay Time",
+        "does": "Spaces the echo further from the original sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://wetvst.com/wetdelay/",
+    "manual": null,
+    "source": "https://github.com/yonie/wetdelay"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/yonie/wetdelay/blob/v1.4.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Ronald Klarenbeek (Yonie)",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "275647cc49e4067d6b81a199f8e157ff61decc30fcfadb8032a20758ec93ef5d",
+      "bytes": 72166,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 702,
+      "height": 640,
+      "alt": "A dark brushed metal panel with green level meters for input and output, large pale lettering reading WET DELAY, and a row of six time buttons with one lit red.",
+      "caption": "Six buttons pick the echo time; meters above show what goes in and out.",
+      "credit": "Yonie (MIT)"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "2a598a9ade42d00437477466405f15c8319d8b37a7fc4ff63a7e9687a014a387",
+      "bytes": 388797,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Late voice",
+      "alt": "Echoes only: the voice comes back grainy, without the dry sound.",
+      "plugin": "WetDelay",
+      "version": "1.4.1",
+      "settings": "Delay Time 120 ms",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "0",
+            "name": "Delay Time",
+            "value": 0.6000000238418579,
+            "says": "120 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:57646c79:57657456"
+      }
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1924f4f051b6c94566fcd6db1349a7cd35131f7b1160dc8e926784ce1e605d26",
+      "bytes": 346962,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Late guitar",
+      "alt": "Echoes only: the guitar arrives late and rougher.",
+      "plugin": "WetDelay",
+      "version": "1.4.1",
+      "settings": "Delay Time 400 ms",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "0",
+            "name": "Delay Time",
+            "value": 1,
+            "says": "400 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:57646c79:57657456"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.4.1",
+    "tag": "v1.4.1",
+    "publishedAt": "2026-11-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WetDelay",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WetDelay.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 5257438,
+        "reportedVersion": "1.4.1",
+        "components": [
+          {
+            "nativeId": "61756678:57646c79:57657456",
+            "name": "WetDelay",
+            "plugin": "WetDelay"
+          }
+        ]
+      },
+      {
+        "name": "WetDelay.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 11811093,
+        "reportedVersion": "1.4.1.0",
+        "components": [
+          {
+            "nativeId": "b4c7b10dbfb05b3c9a71dcad9e9f2bd9",
+            "name": "WetDelay",
+            "plugin": "WetDelay"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6513700,
+          "sha256": "bff63f1319c66a25e973754a44b0a88d80e54abbdd77d01aff120b1a67815c96",
+          "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.1/WetDelay-v1.4.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WetDelay.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        },
+        {
+          "bundle": "WetDelay.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yonie/WetDelay",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yonie/wetdelay"
+      }
+    ]
+  }
+}

@@ -4,13 +4,27 @@
 
 **A stereo width tool that works on three frequency bands.**
 
-![The JCBImager window: a wide purple and teal strip with a spectrum on the left, large LOW, MID and HIGH knobs in the middle and a goniometer on the right.](<1/media/jcbimager.webp>)
+![A wide purple and teal window with a spectrum at the left, three large knobs marked LOW, MID and HIGH with position sliders in the middle, a goniometer at the right and level faders at both edges.](<2/media/window.webp>)
+
+*LOW, MID and HIGH set each band's width; the goniometer at the right shows the result.*
 
 For narrowing the low end and opening up the top of a mix or a bus. Each of the three bands has its own width and position, with solo and mute to hear what you are changing.
 
 Move the two crossover points to decide where the bands meet. A goniometer, correlation and balance meters and a spectrum show what happens to the stereo image.
 
 It can also read and write XY or mid and side signals. A dry and wet knob blends it with the original.
+
+## Hear it
+
+- **Club mix**: [without it](<2/media/club-mix-before.flac>), [with it](<2/media/club-mix.flac>). The mix opens up to both sides while the low end stays put. Set to: Mid Width 2.00, High Width 2.00.
+- **Hall orchestra**: [without it](<2/media/hall-orchestra-before.flac>), [with it](<2/media/hall-orchestra.flac>). The orchestra spreads further to the sides. Set to: Mid Width 1.80, High Width 2.00.
+
+## Good for
+
+- Narrowing the low end of a mix
+- Opening up the top of a bus
+- Checking which band sounds too wide
+- Converting between XY and mid/side signals
 
 ## What it offers
 
@@ -20,6 +34,17 @@ It can also read and write XY or mid and side signals. A dry and wet knob blends
 - Goniometer and correlation meter
 - XY and mid/side conversion
 - A/B comparison
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Low Width | Spreads the low band wider. |
+| Mid Width | Spreads the middle band wider. |
+| High Width | Spreads the top band wider. |
+| Freq 1 | Moves the split between low and middle bands higher. |
+| Freq 2 | Moves the split between middle and top bands higher. |
+| Dry/Wet | Brings in more of the processed sound over the original. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ It can also read and write XY or mid and side signals. A dry and wet knob blends
 | Newer versions are looked for at | [github.com/cjitter/JCBImager](<https://github.com/cjitter/JCBImager>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 51 MB |
-| Package | `klang/jcb-imager`, revision 1 |
+| Package | `klang/jcb-imager`, revision 2 |
 
 ## Good to know
 

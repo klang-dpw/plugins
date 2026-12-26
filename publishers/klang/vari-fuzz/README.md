@@ -4,7 +4,9 @@
 
 **Three old fuzz characters behind one switch.**
 
-![The Vari-Fuzz window: a dark blue pedal on a white ground with two black knobs, a small metal switch with three positions, a round footswitch and its name in turquoise.](<1/media/vari-fuzz.webp>)
+![A dark blue pedal face with two black knobs with orange labels, a three-way metal switch at the upper right, a round footswitch below it and the name in turquoise.](<2/media/window.webp>)
+
+*The three-way switch at the upper right chooses the kind of fuzz.*
 
 For a guitar or bass that should buzz and sing, from warm and uneven to tight and sharp. Two knobs and a switch are all there is, so you find a sound in seconds.
 
@@ -12,12 +14,31 @@ The switch chooses the kind of fuzz: the soft, lopsided one of early germanium p
 
 It is a pedal and not a whole guitar rig, so put an amp and speaker plugin right after it. Straight into the monitors it sounds bright and harsh, which can also be what you want on a synth or a drum loop.
 
+## Hear it
+
+- **Germanium guitar**: [without it](<2/media/germanium-guitar-before.flac>), [with it](<2/media/germanium-guitar.flac>). The clean notes turn into a soft, lopsided fuzz. Set to: Circuit Ge.
+- **Silicon bass**: [without it](<2/media/silicon-bass-before.flac>), [with it](<2/media/silicon-bass.flac>). The bass gets a harder fuzz on every note. Set to: Circuit Si.
+
+## Good for
+
+- Guitar leads that should buzz and sing
+- Fuzz on a bass line
+- Harsh bite on a synth or drum loop
+
 ## What it offers
 
 - Three fuzz characters
 - Fuzz and volume
 - Bypass switch
 - Works in stereo
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Circuit | Chooses germanium, silicon or one feeding the other. |
+| Fuzz | Drives the sound into heavier fuzz. |
+| Volume | Makes the output louder. |
 
 ## Facts
 
@@ -37,7 +58,7 @@ It is a pedal and not a whole guitar rig, so put an amp and speaker plugin right
 | Newer versions are looked for at | [github.com/cva-labs/vari-fuzz](<https://github.com/cva-labs/vari-fuzz>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/vari-fuzz`, revision 1 |
+| Package | `klang/vari-fuzz`, revision 2 |
 
 ## Before it is installed
 

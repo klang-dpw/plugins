@@ -4,13 +4,27 @@
 
 **Ten pipe organs, each in its own church, computed pipe by pipe.**
 
-![The Faust VibeOrgan window: a brown console with three groups of cream and brown stop buttons, coupler bars, three keyboards and a row of ten small knobs.](<1/media/faustvibeorgan.webp>)
+![A dark brown console with three boxes of cream and brown stop buttons, coupler bars, two manuals and a pedalboard, and a row of round knobs along the bottom.](<2/media/window.webp>)
+
+*Click the stops in the three boxes; the knobs below set the church and tremulant.*
 
 For organ parts that need a real instrument’s stops and a real building around it. Choose an organ, from an Italian one of 1600 to a French one of 1960, pull some stops and play.
 
 Nothing is sampled. The wind, the pipes and the room are calculated while you play, so the bellows sag under a big chord and each division sounds from its own place in the church.
 
 Each MIDI channel plays one keyboard of the organ, and the pedal has its own. There are couplers, tremulants, a swell box and eleven old and new tunings. Ready registrations and a demo help you begin.
+
+## Hear it
+
+- **Baroque voices**: [listen](<2/media/baroque-voices.flac>), [the notes](<2/media/baroque-voices.mid>). Three voices answering each other in a North German organ. Set to: Organ North German Baroque 1690.
+- **Symphonic chords**: [listen](<2/media/symphonic-chords.flac>), [the notes](<2/media/symphonic-chords.mid>). Long chords and the church around them on a French organ. Set to: Organ French Symphonic 1880, Church 3.0.
+
+## Good for
+
+- Organ parts that need a church around them
+- Hymns and slow preludes
+- Comparing organs from different centuries
+- Trying old tunings on real stops
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Each MIDI channel plays one keyboard of the organ, and the pedal has its own. Th
 - Eleven temperaments
 - Swell box on MIDI controller 11
 - Ready registrations
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Organ | Chooses which of the ten organs you play. |
+| Church | Raises the level of the building's sound. |
+| Direct | Raises the sound that reaches you straight from the pipes. |
+| Late | Raises the long tail of the church. |
+| Temperament | Chooses the tuning the organ is set to. |
+| Trem. depth | Makes the tremulant's wavering stronger. |
+| Width | Spreads the organ wider between left and right. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ Each MIDI channel plays one keyboard of the organ, and the pedal has its own. Th
 | Newer versions are looked for at | [github.com/sletz/faust-vibeorgan](<https://github.com/sletz/faust-vibeorgan>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 50 MB |
-| Package | `klang/faust-vibeorgan`, revision 1 |
+| Package | `klang/faust-vibeorgan`, revision 2 |
 
 ## Before it is installed
 

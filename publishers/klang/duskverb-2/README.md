@@ -4,13 +4,26 @@
 
 **A studio reverb unit with many engines and a decay that means what it says.**
 
-![The DuskVerb 2 window at its default settings](<1/media/editor.webp>)
+![A dark grey rack-style window with an amber display at the top left, a very large Decay knob beside it, rows of smaller knobs in labelled groups, and level meters down both sides.](<2/media/window.webp>)
+
+*The amber display names the engine and decay time; the large Decay knob sits beside it.*
 
 An algorithmic reverb in the form of a rack unit, with engines from plates and halls to gated, reverse and shimmer, and detailed control over each.
 
 DuskVerb 2 gathers a rack of reverbs behind one display. Pick an engine and a preset, then shape size, pre-delay, damping, modulation and early reflections from a panel that keeps the main decay control large.
 
 The decay value follows the audible tail length, which makes matching a reverb to a tempo quick. Ducking keeps long tails out of the way of a vocal.
+
+## Hear it
+
+- **Clean guitar**: [without it](<2/media/clean-guitar-before.flac>), [with it](<2/media/clean-guitar.flac>). A long tail rings on after the notes. Set to: Decay Time 3.00 s, Size 60.0%, Dry/Wet 40.0%.
+- **Dry drums**: [without it](<2/media/dry-drums-before.flac>), [with it](<2/media/dry-drums.flac>). Each hit now trails off into a large space. Set to: Decay Time 2.00 s, Size 45.0%, Pre-Delay 40 ms.
+
+## Good for
+
+- Putting a dry guitar in a hall
+- Long tails behind a voice or keys
+- Reverb length matched to a song's tempo
 
 ## What it offers
 
@@ -20,6 +33,18 @@ The decay value follows the audible tail length, which makes matching a reverb t
 - Built-in ducking
 - Filters and corrective EQ
 - Factory presets for every engine
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Decay Time | Makes the reverb tail ring longer. |
+| Size | Makes the reverberating space larger. |
+| Pre-Delay | Waits longer before the reverb starts. |
+| Dry/Wet | Brings in more reverb against the original. |
+| Diffusion | Smears the reflections into a smoother wash. |
+| Treble Multiply | Lets the high part of the tail ring longer. |
+| Hi Cut | Lets more of the high end through the reverb. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ The decay value follows the audible tail length, which makes matching a reverb t
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/duskverb-2`, revision 1 |
+| Package | `klang/duskverb-2`, revision 2 |
 
 ## Before it is installed
 

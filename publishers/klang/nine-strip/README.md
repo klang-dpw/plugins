@@ -4,13 +4,26 @@
 
 **A whole console channel with meters, built on Airwindows sound.**
 
-![The NineStrip window at its default settings](<1/media/editor.webp>)
+![A dark blue square window with columns for console, filters, three tone bands and dynamics. It has coloured knobs, three yellow needle meters and two large faders at the lower right.](<2/media/window.webp>)
+
+*Each column is one section of the channel, with its own bypass button.*
 
 A channel strip that chains console drive, filters, a three-band equalizer and a compressor, with VU metering and large faders.
 
 NineStrip puts a proven set of Airwindows algorithms behind a panel you can work quickly. Choose the console colour, set the filters, shape the tone and lean into the compressor, top to bottom, in one window.
 
 Each section can be bypassed on its own, so it works as a full channel or as just the part you need.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The kit gets denser and brighter. Set to: Drive 7.0, Pressure 6.0, Low Shelf 3.0, High Shelf 3.0.
+- **Plain bass**: [without it](<2/media/plain-bass-before.flac>), [with it](<2/media/plain-bass.flac>). The bass grows thicker and more even. Set to: Drive 8.0, Pressure 5.0, Low Shelf 4.0.
+
+## Good for
+
+- Giving a dry track a whole channel
+- Denser, warmer drums
+- Filtering and shaping tone in one window
 
 ## What it offers
 
@@ -20,6 +33,18 @@ Each section can be bypassed on its own, so it works as a full channel or as jus
 - Compressor with speed and character controls
 - VU meters for level and gain reduction
 - Section bypasses and presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Drive | Pushes the console stage harder. |
+| Pressure | Compresses the sound harder. |
+| Speed | Changes how quickly the compressor reacts. |
+| Low Shelf | Raises the low end. |
+| High-Mid Gain | Boosts the band around the chosen upper-middle frequency. |
+| High Shelf | Raises the treble. |
+| Hipass | Removes more of the low end. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ Each section can be bypassed on its own, so it works as a full channel or as jus
 | Newer versions are looked for at | [github.com/blablack/nine-strip](<https://github.com/blablack/nine-strip>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/nine-strip`, revision 1 |
+| Package | `klang/nine-strip`, revision 2 |
 
 ## Before it is installed
 

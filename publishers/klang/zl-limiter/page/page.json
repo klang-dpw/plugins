@@ -1,0 +1,103 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ZL Limiter",
+    "maker": "ZL Audio",
+    "tagline": "A true-peak limiter with a clear view of every peak.",
+    "summary": "An early but capable limiter with true-peak control, lookahead, adaptive recovery and a scrolling display of gain reduction and loudness.",
+    "description": "ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.\n\nThe project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.",
+    "features": [
+      "True-peak limiting",
+      "Oversampling up to 32x",
+      "Adjustable lookahead and adaptive recovery",
+      "Channel link control to preserve width",
+      "Scrolling waveform and loudness metering"
+    ],
+    "categories": [
+      "Limiter",
+      "Mastering"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads.",
+      "The project calls this plugin a work in progress."
+    ],
+    "goodFor": [
+      "Raising a master without peaks going over",
+      "Catching stray drum peaks",
+      "Seeing which peaks get limited"
+    ],
+    "controls": [
+      {
+        "name": "Input Gain",
+        "does": "Pushes the sound harder into the limiter."
+      },
+      {
+        "name": "Output Ceiling",
+        "does": "Lets the output peaks reach a higher level."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the limiter's attack stage take longer."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the limiter take longer to let go."
+      },
+      {
+        "name": "Lookahead",
+        "does": "Lets the limiter see peaks further ahead."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zllimiter/",
+    "manual": "https://zl-audio.github.io/plugins/zllimiter/manual/",
+    "source": "https://github.com/ZL-Audio/ZLLimiter"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A nearly black window with a toolbar for ceiling and oversampling, a large empty display with level lines, and a small panel of five round knobs at the lower left.",
+      "credit": "Klang",
+      "caption": "Ceiling is set at the top; lookahead, recovery, attack and release sit at the lower left."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "Peaks are held while the quieter sounds come up.",
+      "set": [
+        "Input Gain=20.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Club mix",
+      "listen": "The full mix turns denser and the hits flatten.",
+      "set": [
+        "Input Gain=18.00",
+        "Release=30.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

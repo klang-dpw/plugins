@@ -1,0 +1,329 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/duskverb-2",
+  "revision": 2,
+  "product": {
+    "name": "DuskVerb 2",
+    "maker": "Dusk Audio",
+    "tagline": "A studio reverb unit with many engines and a decay that means what it says.",
+    "summary": "An algorithmic reverb in the form of a rack unit, with engines from plates and halls to gated, reverse and shimmer, and detailed control over each.",
+    "description": "DuskVerb 2 gathers a rack of reverbs behind one display. Pick an engine and a preset, then shape size, pre-delay, damping, modulation and early reflections from a panel that keeps the main decay control large.\n\nThe decay value follows the audible tail length, which makes matching a reverb to a tempo quick. Ducking keeps long tails out of the way of a vocal.",
+    "features": [
+      "Plates, halls, chambers, rooms, spring, gated, reverse and shimmer engines",
+      "Decay that follows the real tail length",
+      "Configurable early reflections",
+      "Built-in ducking",
+      "Filters and corrective EQ",
+      "Factory presets for every engine"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Putting a dry guitar in a hall",
+      "Long tails behind a voice or keys",
+      "Reverb length matched to a song's tempo"
+    ],
+    "controls": [
+      {
+        "name": "Decay Time",
+        "does": "Makes the reverb tail ring longer."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the reverberating space larger."
+      },
+      {
+        "name": "Pre-Delay",
+        "does": "Waits longer before the reverb starts."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more reverb against the original."
+      },
+      {
+        "name": "Diffusion",
+        "does": "Smears the reflections into a smoother wash."
+      },
+      {
+        "name": "Treble Multiply",
+        "does": "Lets the high part of the tail ring longer."
+      },
+      {
+        "name": "Hi Cut",
+        "does": "Lets more of the high end through the reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/duskverb-2-v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "2f9ac970757596baf796e7978c71f60b1ab01f656bb7c4893e6231163279f201",
+      "bytes": 105678,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2100,
+      "height": 1400,
+      "alt": "A dark grey rack-style window with an amber display at the top left, a very large Decay knob beside it, rows of smaller knobs in labelled groups, and level meters down both sides.",
+      "caption": "The amber display names the engine and decay time; the large Decay knob sits beside it.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "441b24117e63763ef3593012ccceeedfa48ca385835310a9ef1c329aec2f7ad8",
+      "bytes": 434990,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean guitar",
+      "alt": "A long tail rings on after the notes.",
+      "plugin": "DuskVerb 2",
+      "version": "1.1.0",
+      "settings": "Decay Time 3.00 s, Size 60.0%, Dry/Wet 40.0%",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "6",
+            "name": "Decay Time",
+            "value": 0.3883083164691925,
+            "says": "3.00 s"
+          },
+          {
+            "id": "7",
+            "name": "Size",
+            "value": 0.5999999642372131,
+            "says": "60.0%"
+          },
+          {
+            "id": "1",
+            "name": "Dry/Wet",
+            "value": 0.3999999761581421,
+            "says": "40.0%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44734476:4475736b"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ff9b31d20b877128fc38b010733632a79549c6a48d97d0ddaa6207c6c6d84eb8",
+      "bytes": 642694,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry drums",
+      "alt": "Each hit now trails off into a large space.",
+      "plugin": "DuskVerb 2",
+      "version": "1.1.0",
+      "settings": "Decay Time 2.00 s, Size 45.0%, Pre-Delay 40 ms",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "6",
+            "name": "Decay Time",
+            "value": 0.32540369033813477,
+            "says": "2.00 s"
+          },
+          {
+            "id": "7",
+            "name": "Size",
+            "value": 0.44999998807907104,
+            "says": "45.0%"
+          },
+          {
+            "id": "4",
+            "name": "Pre-Delay",
+            "value": 0.48044976592063904,
+            "says": "40 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44734476:4475736b"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "duskverb-2-v1.1.0",
+    "publishedAt": "2026-11-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "DuskVerb 2",
+        "kind": "effect",
+        "presets": {
+          "count": 45,
+          "names": [
+            "Vocal Plate",
+            "Vintage Vocal Plate",
+            "Drum Plate",
+            "Vintage Gold Plate",
+            "Surf '63 Spring",
+            "Bright Hall",
+            "Vocal Hall",
+            "Cathedral Large Hall",
+            "Blade Runner 224",
+            "79 Vocal Chamber",
+            "Large Chamber",
+            "Small Drum Room",
+            "Medium Drum Room",
+            "Live Room",
+            "Tiled Room",
+            "Ambience",
+            "1981 Gated Snare",
+            "Reverse Taps",
+            "Black Hole",
+            "Deep Blue Day",
+            "Nonlinear Small",
+            "Nonlinear Medium",
+            "Nonlinear Large",
+            "Nonlinear Huge"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "duskverb-2.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 8514976,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:44734476:4475736b",
+            "name": "DuskVerb 2",
+            "plugin": "DuskVerb 2"
+          }
+        ]
+      },
+      {
+        "name": "duskverb-2.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 8617733,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c63764473446b737544",
+            "name": "DuskVerb 2",
+            "plugin": "DuskVerb 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14943067,
+          "sha256": "e3d60cf275e1de651571830a57567ebc47e7c5ef6a4ccad1e665c3622f7897c6",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/duskverb-2-v1.1.0/duskverb-2-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "duskverb-2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "duskverb-2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "duskverb-2-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}

@@ -4,13 +4,21 @@
 
 **A VU meter you can shrink to a corner of the screen.**
 
-![The TinyVU window: two analog-style VU meters side by side on dark dials with red upper ranges, under a thin bar with the reference level and a theme button.](<1/media/tinyvu.webp>)
+![A small grey-blue window with two dark VU dials marked L and R, each with a thin red needle, a red upper range and a red lamp.](<2/media/window.webp>)
+
+*Two needles for left and right, with the reference level in the bar above.*
 
 For keeping an eye on level while the screen is full of other things. It shows one needle on a mono track and two on stereo, and leaves the sound untouched.
 
 Set which digital level should read as zero, then drag the window as small as you like; the needles stay readable. When the window gets taller than wide, the two meters stack.
 
 The needle moves with the slow, even swing of a classic VU meter, and a red lamp remembers peaks until you click it. The dial comes light or dark.
+
+## Good for
+
+- Watching level while other windows fill the screen
+- Setting levels by a slow needle
+- Keeping a meter on every mono or stereo track
 
 ## What it offers
 
@@ -20,6 +28,13 @@ The needle moves with the slow, even swing of a classic VU meter, and a red lamp
 - Peak lamp
 - Light and dark dials
 - Passes audio through unchanged
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Reference Level | Raising it makes the needles read lower for the same signal. |
+| Theme | Switches the dials between dark and light. |
 
 ## Facts
 
@@ -39,7 +54,7 @@ The needle moves with the slow, even swing of a classic VU meter, and a red lamp
 | Newer versions are looked for at | [github.com/Jun-Murakami/TinyVU](<https://github.com/Jun-Murakami/TinyVU>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/tinyvu`, revision 1 |
+| Package | `klang/tinyvu`, revision 2 |
 
 ## Without an installer
 

@@ -4,13 +4,22 @@
 
 **A groovebox for hard, hypnotic techno, with every sound made on the spot.**
 
-![The OldSchoolBox window: eight voices with their knobs around a green step sequencer](<1/media/oldschoolbox.webp>)
+![A very dark window with eight voice strips and their knobs at left and right, a green step grid in the middle, two samplers and a master section along the bottom.](<2/media/window.webp>)
+
+*The green grid in the middle holds the steps of the voice you have selected.*
 
 For patterns that keep moving. Six drums and two basses follow your song’s tempo, and dice, fills and scenes change them while they play.
 
 Each of the eight voices has its own few knobs, its own steps and its own effects, all in view at once. Draw a pattern, or have one made and lock what you like. Four scenes hold variations to switch between on the beat.
 
 Two small samplers sit beside the voices, and a master section glues everything together. What you have made can be dragged into your song as sound or as MIDI.
+
+## Good for
+
+- Hard, hypnotic techno patterns
+- Acid bass lines under a kick
+- Live jamming with scenes and fills
+- Sketching a groove to drag into a song
 
 ## What it offers
 
@@ -20,6 +29,19 @@ Two small samplers sit beside the voices, and a master section glues everything 
 - Two samplers with four pads each
 - Twelve factory presets
 - Drag out audio, stems or MIDI
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Kick Decay | Makes each kick ring longer. |
+| Kick Drive | Drives the kick harder. |
+| Kick Rumble | Adds more low rumble to the kick. |
+| Bass1 Cutoff | Opens the first bass's filter and makes it brighter. |
+| Bass1 Reso | Sharpens the squelch of the first bass. |
+| Bass1 EnvMod | Makes each bass note sweep the filter further. |
+| Swing | Delays every other step for a looser feel. |
+| Auto Mutation | Lets automatic changes alter the patterns more. |
 
 ## Facts
 
@@ -39,7 +61,7 @@ Two small samplers sit beside the voices, and a master section glues everything 
 | Newer versions are looked for at | [github.com/fabriziosalmi/oldschoolbox](<https://github.com/fabriziosalmi/oldschoolbox>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/oldschoolbox`, revision 1 |
+| Package | `klang/oldschoolbox`, revision 2 |
 
 ## Good to know
 

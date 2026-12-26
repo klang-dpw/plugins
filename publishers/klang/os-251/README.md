@@ -2,15 +2,29 @@
 
 # OS-251
 
-**A small, friendly synthesizer with everything in view.**
+**A small synth on one page, for quick basses, pads and leads.**
 
-![The OS-251 window: four rows of round controls, for waves, filter, movement and pitch, on a dark panel](<1/media/os-251.webp>)
+![A dark brown panel with four framed rows of round controls with pale blue arcs, for waves, envelope and filter, movement, and pitch.](<2/media/window.webp>)
+
+*Waves on top, envelope and filter next, then movement and pitch: everything on one page.*
 
 For a bass, a pad or a lead in a minute, and for learning how a synthesizer works. There is one page, no menus to dig in, and little that can go wrong.
 
 Mix four waves and some noise, shape them with one filter and one envelope, and add a slow wobble. Each control does one clear thing, and its value is written inside it.
 
 A chorus makes it wide, and unison makes it thick. Sixteen presets, for bass, keys, pads and effects, are there to begin from.
+
+## Hear it
+
+- **Small round bass**: [listen](<2/media/small-round-bass.flac>), [the notes](<2/media/small-round-bass.mid>). Each low note starts bright and closes quickly. Set to: Frequency 300 Hz, Env → Filter 0.7000, Decay 0.3500, Sustain 0.3000, Saw 0.5000, Release 0.2000.
+- **Slow pad**: [listen](<2/media/slow-pad.flac>), [the notes](<2/media/slow-pad.mid>). Slow chords swell in and fade away. Set to: Chorus ON, Attack 0.3500, Release 0.6500, Frequency 2500 Hz, Square 0.0000.
+
+## Good for
+
+- A quick bass, pad or lead
+- Learning how a synthesizer works
+- Wide chords with chorus
+- Simple parts without digging through menus
 
 ## What it offers
 
@@ -20,6 +34,19 @@ A chorus makes it wide, and unison makes it thick. Sixteen presets, for bass, ke
 - LFO that follows your tempo
 - Chorus
 - Sixteen presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Saw | Adds more of the saw wave. |
+| SubSquare | Adds more of the lower sub square. |
+| Frequency | Opens the low-pass filter and makes the sound brighter. |
+| Resonance | Sharpens the peak at the filter's edge. |
+| Env → Filter | Lets the envelope move the filter further. |
+| Attack | Makes each note fade in more slowly. |
+| Release | Lets notes ring longer after the keys are released. |
+| Chorus | Switches on the chorus, which makes the sound wide. |
 
 ## Facts
 
@@ -37,7 +64,7 @@ A chorus makes it wide, and unison makes it thick. Sixteen presets, for bass, ke
 | Newer versions are looked for at | [github.com/utokusa/OS-251](<https://github.com/utokusa/OS-251>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 41 MB |
-| Package | `klang/os-251`, revision 1 |
+| Package | `klang/os-251`, revision 2 |
 
 ## Without an installer
 

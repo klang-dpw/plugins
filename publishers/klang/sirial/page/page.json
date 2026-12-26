@@ -1,0 +1,112 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Sirial",
+    "maker": "tiagolr",
+    "tagline": "A delay whose echoes you place one by one.",
+    "summary": "For echoes that play a rhythm of their own around a voice, a guitar or a drum. Drag up to 16 of them to where they should fall, and set how loud each one is.",
+    "description": "Left and right can have patterns of their own, or throw the echoes from side to side. Since each echo is made from the one before it, they darken and fade the way a real delay does, instead of sounding like copies.\n\nDamping, saturation and a little blur colour the repeats, and ducking keeps them out of the way while the music plays.",
+    "features": [
+      "Up to 16 echoes, each placed by hand",
+      "Separate patterns for left and right",
+      "Echoes that cross from side to side",
+      "Reverse",
+      "Damping, saturation, movement and blur",
+      "Ducking"
+    ],
+    "categories": [
+      "Delay",
+      "Modulation"
+    ],
+    "notes": [
+      "With much feedback and saturation the echoes can grow louder than the music. Turn the feedback down first."
+    ],
+    "goodFor": [
+      "Echoes that play their own rhythm",
+      "Call-back repeats around a voice or guitar",
+      "Patterns that jump between left and right"
+    ],
+    "controls": [
+      {
+        "name": "Num Taps",
+        "does": "Adds more echoes to the pattern."
+      },
+      {
+        "name": "Time Sync",
+        "does": "Sets the note value that the echo timing follows."
+      },
+      {
+        "name": "Mode",
+        "does": "Chooses mono, stereo or ping-pong echoes."
+      },
+      {
+        "name": "Mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "Sat Drive",
+        "does": "Adds more saturation."
+      },
+      {
+        "name": "highcut",
+        "does": "Raising it lets more high end through."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/tiagolr/sirial/blob/v1.1.1/README.md",
+    "source": "https://github.com/tiagolr/sirial"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a grid where four cyan lines stand along a time line, knobs below and at the right, and a level meter at the far right.",
+      "credit": "Klang",
+      "caption": "Each upright line on the grid is one echo, standing where it will fall."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Bouncing guitar",
+      "listen": "The echoes jump from side to side after each phrase.",
+      "set": [
+        "Mode=Ping-Pong",
+        "Num Taps=6",
+        "Time Sync=1/8",
+        "#108124=0.45"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Echo rhythm",
+      "listen": "Loud and soft echoes make a pattern around the drums.",
+      "set": [
+        "Num Taps=4",
+        "Time Sync=1/16",
+        "Tap 2 Amp Left=0.2000000",
+        "Tap 2 Amp Right=0.2000000",
+        "#108124=0.45"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

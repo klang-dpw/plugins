@@ -4,13 +4,26 @@
 
 **A three-band distortion with eight shapes and a bit crusher.**
 
-![The JCBDistortion window: a wide panel with distortion knobs on the left, a spectrum with band markers in the middle and bit crusher controls on the right.](<1/media/jcbdistortion.webp>)
+![A wide purple and teal window with distortion knobs at the left, a spectrum graph in the middle, bit crusher knobs at the right, and level meters at both ends.](<2/media/window.webp>)
+
+*Distortion knobs are on the left, the bit crusher on the right, the spectrum between.*
 
 For anything from mild grit to broken digital noise on drums, bass or synths. Split the sound into three bands and choose which one gets the treatment.
 
 Eight distortion shapes run from soft clipping to rectifying and fuzz, with drive, an asymmetry control, a tilt tone control and a resonant low-pass filter.
 
 A bit crusher and a downsampler add digital damage. A spectrum display with draggable band edges and a curve view show what is going on, and dry/wet keeps it in check.
+
+## Hear it
+
+- **Gritty synth**: [without it](<2/media/gritty-synth-before.flac>), [with it](<2/media/gritty-synth.flac>). The middle of the line turns rough. Set to: Drive 12.0.
+- **Crushed drums**: [without it](<2/media/crushed-drums-before.flac>), [with it](<2/media/crushed-drums.flac>). The drums turn grainy and digital. Set to: Bits On 1, Bits 5 bit, Downsample On 1, Downsample 20.
+
+## Good for
+
+- Mild grit on drums or bass
+- Breaking only one band of a synth
+- Turning a loop into broken digital noise
 
 ## What it offers
 
@@ -20,6 +33,18 @@ A bit crusher and a downsampler add digital damage. A spectrum display with drag
 - Bit crusher and downsampler
 - Output ceiling and safety limiter
 - Spectrum and curve displays
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band | Chooses which of the three bands gets distorted. |
+| Mode | Steps through the eight distortion shapes. |
+| Drive | Pushes the sound harder into the distortion. |
+| Tilt | Tips the tone balance of the sound. |
+| Bits | Keeps more bits, so the crushed sound gets less rough. |
+| Downsample | Makes the sound grainier by lowering its sample rate. |
+| Dry/Wet | Brings up more of the damaged sound against the clean one. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ A bit crusher and a downsampler add digital damage. A spectrum display with drag
 | Newer versions are looked for at | [github.com/cjitter/JCBDistortion](<https://github.com/cjitter/JCBDistortion>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/jcb-distortion`, revision 1 |
+| Package | `klang/jcb-distortion`, revision 2 |
 
 ## Good to know
 

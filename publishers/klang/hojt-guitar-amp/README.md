@@ -4,13 +4,28 @@
 
 **A guitar amp and a whole pedal board in one window.**
 
-![The Hojt Guitar Amp window: a studio scene with an amp head and a speaker cabinet on a wooden shelf, a red strip with meters and presets on top, and a row of colourful pedals along the bottom.](<1/media/hojt-guitar-amp.webp>)
+![A studio scene with an amp head marked ROAR and a four-speaker cabinet on a wooden shelf, a red strip with meters and presets on top, and a row of coloured pedals along the bottom joined by cables.](<2/media/window.webp>)
+
+*The amp and cabinet stand in the middle, with the pedals in a row along the bottom.*
 
 For plugging a guitar straight in and finding a sound, clean or heavy, without stacking other effects. Pick an amp, switch on the pedals you want and drag them into the order you like.
 
 There are sixteen amps of the maker’s own design, each with a cabinet, and pedals from gate, wah and fuzz to delay and reverb. Two amps can run at once, a heavy one and a clean one.
 
 The cabinets are made in the plugin, and you can load an impulse response of your own instead. A looper, a tuner and a metronome are there for practice.
+
+## Hear it
+
+- **Crunch rhythm**: [without it](<2/media/crunch-rhythm-before.flac>), [with it](<2/media/crunch-rhythm.flac>). The dry guitar comes out of an amp with crunch. Set to: Gain 7.0.
+- **Clean and spacious**: [without it](<2/media/clean-and-spacious-before.flac>), [with it](<2/media/clean-and-spacious.flac>). A clean amp with chorus and a reverb tail. Set to: Amp Clear, Chorus On, Reverb On, Reverb Mix 35  %.
+- **Fuzz lead**: [without it](<2/media/fuzz-lead-before.flac>), [with it](<2/media/fuzz-lead.flac>). The fuzz pedal turns the picking thick and distorted. Set to: Fuzz On, Fuzz Amount 7.0.
+
+## Good for
+
+- Plugging in a guitar and finding a sound
+- Heavy and clean amps played side by side
+- A pedal board in any order
+- Practising with looper, tuner and metronome
 
 ## What it offers
 
@@ -20,6 +35,18 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 - Your own cabinet impulse responses
 - Looper, tuner and metronome
 - Factory presets and your own
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Amp | Chooses which of the sixteen amps you play through. |
+| Gain | Drives the amp harder for more distortion. |
+| Master | Raises the amp's level. |
+| Drive | Switches on the drive pedal. |
+| Fuzz | Switches on the fuzz pedal. |
+| Delay Mix | Makes the echoes louder. |
+| Reverb Mix | Adds more room around the guitar. |
 
 ## Facts
 
@@ -39,7 +66,7 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 | Newer versions are looked for at | [github.com/FrankDrebin893/hojte-audio](<https://github.com/FrankDrebin893/hojte-audio>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 189 MB |
-| Package | `klang/hojt-guitar-amp`, revision 1 |
+| Package | `klang/hojt-guitar-amp`, revision 2 |
 
 ## Before it is installed
 

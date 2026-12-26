@@ -4,13 +4,26 @@
 
 **A limiter that adds no delay, for streaming, live work and masters.**
 
-![The ZeroLimit window: a threshold fader on the left, an output fader on the right, tall input, reduction and output meters between them, and multiband settings below.](<1/media/zerolimit.webp>)
+![A small dark window with a blue Threshold fader at the left, an Output fader at the right, tall blue input and output meters around a reduction meter, and multiband settings below.](<2/media/window.webp>)
+
+*Threshold on the left, output on the right, and the reduction meter between the level meters.*
 
 For holding a mix or a voice under a ceiling when any delay would be heard, as in a live stream or monitoring. You mostly set the threshold and the output.
 
 It can work on the whole sound or split it into three, four or five bands, with the crossovers already chosen. The release can set itself, and lowering the threshold raises the level to match.
 
 Meters show what goes in, what comes out and how much is held back, in peak, average or loudness. A scrolling waveform view shows the same over time.
+
+## Hear it
+
+- **Limited drums**: [without it](<2/media/limited-drums-before.flac>), [with it](<2/media/limited-drums.flac>). The body of the kit comes up while peaks are held. Set to: Threshold -15.0.
+- **Dense rock master**: [without it](<2/media/dense-rock-master-before.flac>), [with it](<2/media/dense-rock-master.flac>). The quieter parts move closer to the loud hits. Set to: Threshold -12.0, Mode Single.
+
+## Good for
+
+- Live streams that must not clip
+- Limiting while monitoring without delay
+- Raising the loudness of a master
 
 ## What it offers
 
@@ -20,6 +33,16 @@ Meters show what goes in, what comes out and how much is held back, in peak, ave
 - Automatic makeup gain
 - Peak, RMS and loudness meters
 - Waveform view
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Turning it down limits more and raises the level to match. |
+| Output Gain | Sets the output higher or lower, up to zero. |
+| Mode | Limits the whole sound at once or in separate bands. |
+| Band Count | Splits the sound into three, four or five bands. |
+| Auto Release | Lets the limiter set its own recovery time. |
 
 ## Facts
 
@@ -39,7 +62,7 @@ Meters show what goes in, what comes out and how much is held back, in peak, ave
 | Newer versions are looked for at | [github.com/Jun-Murakami/ZeroLimit](<https://github.com/Jun-Murakami/ZeroLimit>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/zerolimit`, revision 1 |
+| Package | `klang/zerolimit`, revision 2 |
 
 ## Without an installer
 

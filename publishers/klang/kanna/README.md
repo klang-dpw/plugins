@@ -4,13 +4,26 @@
 
 **An equalizer for cutting that gives back a little warmth.**
 
-![The Kanna window: a pink rack panel with three groups of dark knobs for low, mid and high, a cream needle meter for harmonics at the right and two small levers under it.](<1/media/kanna.webp>)
+![A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.](<2/media/window.webp>)
+
+*Each band has its cut knob on top; the needle shows the harmonics added.*
 
 For cleaning up a track without making it thin. Each cut takes something away and returns a trace of it as warm overtones, so a boomy bass or a boxy voice gets lighter but keeps its body.
 
 There are three bands with a few chosen frequencies each, up to 12 dB of cut and 6 dB of boost. A boost adds no overtones by itself, and one knob sets how many the cuts give back, from none to double.
 
 A lever adds the gentle colour of a tube stage to everything that passes. The needle shows how much has been added, and there is no delay, so it can be used while recording.
+
+## Hear it
+
+- **Boomy bass**: [without it](<2/media/boomy-bass-before.flac>), [with it](<2/media/boomy-bass.flac>). The boom thins out, with warm overtones given back. Set to: Low Freq 250 Hz, Low Cut Amount -12.0 dB, Harmonics 200 %.
+- **Boxy voice**: [without it](<2/media/boxy-voice-before.flac>), [with it](<2/media/boxy-voice.flac>). The boxy middle of the voice is turned down. Set to: Mid Cut Amount -10.0 dB, Harmonics 150 %.
+
+## Good for
+
+- Lightening a boomy bass without thinning it
+- Taking the box out of a voice
+- Cutting while recording, with no delay
 
 ## What it offers
 
@@ -20,6 +33,17 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 - Tube colour on a lever
 - No delay
 - Two looks and five sizes
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Low Cut Amount | Turned toward -12 dB, takes more of the lows away. |
+| Mid Cut Amount | Turned toward -12 dB, takes more of the mids away. |
+| High Cut Amount | Turned toward -12 dB, takes more of the highs away. |
+| Harmonics | Gives back more warm overtones from whatever you cut. |
+| High Boost Amount | Lifts the highs, without adding overtones. |
+| Tube | Adds gentle tube-stage colour to everything that passes. |
 
 ## Facts
 
@@ -37,7 +61,7 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 | Newer versions are looked for at | [github.com/Osamuyuu/kanna](<https://github.com/Osamuyuu/kanna>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/kanna`, revision 1 |
+| Package | `klang/kanna`, revision 2 |
 
 ## Before it is installed
 

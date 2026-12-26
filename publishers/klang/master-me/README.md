@@ -4,13 +4,25 @@
 
 **Automatic mastering for streams, podcasts and broadcasts.**
 
-![The master\_me window at its default settings](<1/media/editor.webp>)
+![A dark grey window with tall teal and purple level meters on both sides, a target slider at the left, a welcome text above an empty loudness graph, and five preset buttons along the bottom.](<2/media/window.webp>)
+
+*Pick one of the presets along the bottom; the slider at left sets the loudness target.*
 
 A complete mastering chain that levels, balances and limits a live signal by itself, with an easy mode for everyone and an expert mode for engineers.
 
 master\_me was made by a mastering engineer who wanted live streams to sound better. Choose a preset such as speech or music, set the loudness target, and it looks after the rest continuously: levelling, equalization, compression and limiting.
 
 Expert mode opens each stage. Use it on a stream output, a podcast, or a rough mix that needs to stand next to finished records.
+
+## Hear it
+
+- **Finished drum loop**: [without it](<2/media/finished-drum-loop-before.flac>), [with it](<2/media/finished-drum-loop.flac>). The hits come out denser and more even. Set to: Target -14, kneecomp strength 70, low strength 40, high strength 40, limiter strength 100.
+
+## Good for
+
+- Keeping a live stream at steady loudness
+- Finishing a podcast without much setup
+- Bringing a rough mix up beside finished records
 
 ## What it offers
 
@@ -20,6 +32,16 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 - Multiband mid/side compressor
 - Limiter and brick wall
 - Presets for speech and music platforms
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Target | Aims for a louder finished level. |
+| leveler speed | Makes the automatic levelling react faster. |
+| kneecomp strength | Makes the compression stage press harder. |
+| eq tilt gain | Tilts the tonal balance toward the highs. |
+| limiter strength | Makes the limiter hold peaks more firmly. |
 
 ## Facts
 
@@ -38,7 +60,7 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 | Newer versions are looked for at | [github.com/trummerschlunk/master\_me](<https://github.com/trummerschlunk/master_me>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/master-me`, revision 1 |
+| Package | `klang/master-me`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,26 @@
 
 **A delay whose echoes you place one by one.**
 
-![The Sirial window: four blue echoes standing on a time line, with knobs for mix, feedback and ducking below](<1/media/sirial.webp>)
+![A dark window with a grid where four cyan lines stand along a time line, knobs below and at the right, and a level meter at the far right.](<2/media/window.webp>)
+
+*Each upright line on the grid is one echo, standing where it will fall.*
 
 For echoes that play a rhythm of their own around a voice, a guitar or a drum. Drag up to 16 of them to where they should fall, and set how loud each one is.
 
 Left and right can have patterns of their own, or throw the echoes from side to side. Since each echo is made from the one before it, they darken and fade the way a real delay does, instead of sounding like copies.
 
 Damping, saturation and a little blur colour the repeats, and ducking keeps them out of the way while the music plays.
+
+## Hear it
+
+- **Bouncing guitar**: [without it](<2/media/bouncing-guitar-before.flac>), [with it](<2/media/bouncing-guitar.flac>). The echoes jump from side to side after each phrase. Set to: Mode Ping-Pong, Num Taps 6, Time Sync 1/8, Mix 0.45.
+- **Echo rhythm**: [without it](<2/media/echo-rhythm-before.flac>), [with it](<2/media/echo-rhythm.flac>). Loud and soft echoes make a pattern around the drums. Set to: Num Taps 4, Time Sync 1/16, Tap 2 Amp Left 0.2​000000, Tap 2 Amp Right 0.2​000000, Mix 0.45.
+
+## Good for
+
+- Echoes that play their own rhythm
+- Call-back repeats around a voice or guitar
+- Patterns that jump between left and right
 
 ## What it offers
 
@@ -20,6 +33,17 @@ Damping, saturation and a little blur colour the repeats, and ducking keeps them
 - Reverse
 - Damping, saturation, movement and blur
 - Ducking
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Num Taps | Adds more echoes to the pattern. |
+| Time Sync | Sets the note value that the echo timing follows. |
+| Mode | Chooses mono, stereo or ping-pong echoes. |
+| Mix | Makes the echoes louder against the dry sound. |
+| Sat Drive | Adds more saturation. |
+| highcut | Raising it lets more high end through. |
 
 ## Facts
 
@@ -37,7 +61,7 @@ Damping, saturation and a little blur colour the repeats, and ducking keeps them
 | Newer versions are looked for at | [github.com/tiagolr/sirial](<https://github.com/tiagolr/sirial>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/sirial`, revision 1 |
+| Package | `klang/sirial`, revision 2 |
 
 ## Before it is installed
 

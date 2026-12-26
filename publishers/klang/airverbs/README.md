@@ -4,13 +4,27 @@
 
 **Four reverbs at once, and a listener you can move between them.**
 
-![The Airverbs window: a dark metal panel with four groups of coloured knobs around a black screen, where four stars stand over a glowing grid with the listener as a small ring between them.](<1/media/airverbs.webp>)
+![A dark grey window with four panels of coloured knobs, one in each corner, around a black screen where four glowing stars surround a grid and a small ring. Rows of larger knobs and buttons run along the bottom.](<2/media/window.webp>)
+
+*Four reverbs sit in the corners; drag the ring on the middle screen to move between them.*
 
 For spaces that change while you listen, from a small room to something that can’t exist. Choose four from 53 reverbs, decide how they feed each other, and drag a point between them to hear more of one or another.
 
 The four can run side by side, one after another, split by pitch, or split into attacks and sustained sound. The listening point can also circle by itself, in time with the song, so the room slowly turns.
 
 Size, decay and tone move all four at once, and Freeze holds the moment. The reverb can duck under a voice or a beat, every change can be undone, and a finished space can be saved as a recording for other reverbs.
+
+## Hear it
+
+- **Dry voice**: [without it](<2/media/dry-voice-before.flac>), [with it](<2/media/dry-voice.flac>). A lone voice gains a long space around it. Set to: Mix 45%, Decay +30%.
+- **Tabla in space**: [without it](<2/media/tabla-in-space-before.flac>), [with it](<2/media/tabla-in-space.flac>). Each stroke leaves a larger, longer trail behind it. Set to: Mix 45%, Size +60%, Decay +40%, Vector X 100%, Vector Y 100%.
+
+## Good for
+
+- Spaces that change while the music plays
+- Blending a small room with something impossible
+- Keeping reverb out of a voice's way
+- Holding one moment as an endless backdrop
 
 ## What it offers
 
@@ -20,6 +34,17 @@ Size, decay and tone move all four at once, and Freeze holds the moment. The rev
 - Two LFOs and an envelope follower
 - Ducking from input, sidechain or beat
 - 41 presets and full undo
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mix | Brings up more of the reverbs against the dry sound. |
+| Size | Makes all four spaces larger at once. |
+| Decay | Lets all four reverbs ring longer. |
+| Tone | Makes the tone of all four reverbs brighter. |
+| Duck | Pulls the reverb down further while a voice or beat plays. |
+| Low Cut | Removes more of the low end from the reverb. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ Size, decay and tone move all four at once, and Freeze holds the moment. The rev
 | Newer versions are looked for at | [github.com/mtyas/airverbs](<https://github.com/mtyas/airverbs>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 92 MB |
-| Package | `klang/airverbs`, revision 1 |
+| Package | `klang/airverbs`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,26 @@
 
 **A famously transparent overdrive pedal, modelled three ways.**
 
-![The ChowCentaur window at its default settings](<1/media/editor.webp>)
+![A mustard yellow window with three large grey knobs with blue arcs, labelled Gain, Tone and Level. Three buttons stand at the right and a black rectangle at the top right.](<2/media/window.webp>)
+
+*Gain, tone and level sit in a row; the menu at right picks the model.*
 
 An overdrive modelled on a sought-after guitar pedal, with three knobs and a switch between circuit modelling and a neural network.
 
 ChowCentaur has the three knobs of the pedal it studies: gain, tone and level. At low gain it fattens without hiding the guitar, and higher up it turns into a smooth, mid-forward drive.
 
 The model began as a university project and can run as a traditional circuit simulation or as a recurrent neural network. Compare the two with one menu.
+
+## Hear it
+
+- **Fattened clean guitar**: [without it](<2/media/smooth-driven-guitar-before.flac>), [with it](<2/media/fattened-clean-guitar.flac>). The notes get thicker while the picking stays clear. Set to: Gain 0.35, Treble 0.60.
+- **Smooth driven guitar**: [without it](<2/media/smooth-driven-guitar-before.flac>), [with it](<2/media/smooth-driven-guitar.flac>). With the gain right up, the notes turn into overdrive. Set to: Gain 1.00.
+
+## Good for
+
+- Thickening a clean guitar without hiding it
+- Smooth, mid-forward drive for lead lines
+- Comparing circuit modelling with a neural network
 
 ## What it offers
 
@@ -19,6 +32,14 @@ The model began as a university project and can run as a traditional circuit sim
 - Mono and stereo operation
 - Bypass inside the plugin
 - Very low processor use
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Gain | Drives harder, from a thicker tone to a smooth overdrive. |
+| Treble | Makes the top end of the sound brighter. |
+| Level | Makes the pedal's output louder. |
 
 ## Facts
 
@@ -38,7 +59,7 @@ The model began as a university project and can run as a traditional circuit sim
 | Newer versions are looked for at | [github.com/jatinchowdhury18/KlonCentaur](<https://github.com/jatinchowdhury18/KlonCentaur>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/chow-centaur`, revision 1 |
+| Package | `klang/chow-centaur`, revision 2 |
 
 ## Without an installer
 

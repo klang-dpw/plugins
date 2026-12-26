@@ -4,13 +4,27 @@
 
 **Plays one synth three ways at once: clean, through an amp and in a room.**
 
-![The Split Mix window: a pale grey page of soft raised buttons with three tall bars in black, orange and blue at the right, amp controls at the top left and room controls below them.](<1/media/split-mix.webp>)
+![A dark window with amp, room send and room controls at the left, a waveform scope on top, three tall bars in green, orange and blue and level meters at both sides.](<2/media/window.webp>)
+
+*The three bars in the middle blend clean, amp and room; amp and room settings sit left.*
 
 For a synth or a drum machine that sounds too clean and too near. Three big bars blend the plain sound with a guitar amp and a real room, so it gains dirt and air without losing its shape.
 
 Six amps, three cabinets and six rooms are built in, and all three layers are kept in step so nothing thins out. The room can be stretched, and level matching keeps you from being fooled by loudness.
 
 Instead of the built-in ones you can load your own amp captures, room recordings or even other plugins. Two versions can be faded into each other, and every side has its own undo.
+
+## Hear it
+
+- **Synth through amp**: [without it](<2/media/synth-through-amp-before.flac>), [with it](<2/media/synth-through-amp.flac>). The line gains dirt and some air around it. Set to: Built-in amp British crunch, Amp drive +12.0 dB, Amp level 80%, Room level 45%.
+- **Drums in garage**: [without it](<2/media/drums-in-garage-before.flac>), [with it](<2/media/drums-in-garage.flac>). The dry machine moves into a room. Set to: Built-in room Garage, Room send clean 100%, Room level 60%, Amp level 30%.
+
+## Good for
+
+- Roughing up a synth that is too clean
+- Putting a drum machine in a real room
+- Adding amp dirt while keeping the shape
+- Comparing two blends by morphing between them
 
 ## What it offers
 
@@ -20,6 +34,19 @@ Instead of the built-in ones you can load your own amp captures, room recordings
 - Loads your own plugins and captures
 - Fade between A and B
 - Matched level
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Amp level | Adds more of the amp. |
+| Room level | Adds more of the room. |
+| Clean level | Adds more of the plain sound. |
+| Amp drive | Pushes the amp harder. |
+| Built-in amp | Picks one of the built-in amps. |
+| Built-in room | Picks one of the built-in rooms. |
+| Room distance | Places the sound farther away in the room. |
+| A/B morph | Fades from version A towards version B. |
 
 ## Facts
 
@@ -40,7 +67,7 @@ Instead of the built-in ones you can load your own amp captures, room recordings
 | Newer versions are looked for at | [github.com/NoiseMeldOrg/split-mix](<https://github.com/NoiseMeldOrg/split-mix>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 120 MB |
-| Package | `klang/split-mix`, revision 1 |
+| Package | `klang/split-mix`, revision 2 |
 
 ## Good to know
 

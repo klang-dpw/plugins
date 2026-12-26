@@ -4,13 +4,22 @@
 
 **Draw your own distortion curve and hear it immediately.**
 
-![The Wolf Shaper window at its default settings](<1/media/editor.webp>)
+![A dark window with a large grid marked In and Out, crossed by a straight magenta line from corner to corner, and a row of knobs and switches below.](<2/media/window.webp>)
+
+*The line in the grid is the curve; here it is still straight, so nothing is distorted.*
 
 A waveshaper with a graph editor: add points, bend the lines between them and turn any curve into a distortion.
 
 Wolf Shaper shows distortion for what it is: a line from input to output. Leave it straight and nothing happens. Bend it and harmonics appear, with the shape visible while you work.
 
 Bipolar mode shapes the positive and negative halves separately, warp controls deform the whole curve, and both can be automated for movement.
+
+## Good for
+
+- Drawing a distortion curve of your own
+- Seeing how a curve shape creates harmonics
+- Distortion that changes shape under automation
+- Treating positive and negative halves differently
 
 ## What it offers
 
@@ -19,6 +28,18 @@ Bipolar mode shapes the positive and negative halves separately, warp controls d
 - Horizontal and vertical warp
 - Oversampling and DC removal
 - Pre-gain, wet and post-gain controls
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Pre Gain | Pushes the signal further along the curve. |
+| H Warp Type | Chooses how the whole curve is bent or skewed sideways. |
+| H Warp Amount | Warps the curve more strongly sideways. |
+| V Warp Amount | Warps the curve more strongly up and down. |
+| Bipolar Mode | Chooses whether the two halves of the wave are shaped separately. |
+| Wet | Lets more of the shaped signal through. |
+| Post Gain | Raises the level after the shaping. |
 
 ## Facts
 
@@ -37,7 +58,7 @@ Bipolar mode shapes the positive and negative halves separately, warp controls d
 | Newer versions are looked for at | [github.com/wolf-plugins/wolf-shaper](<https://github.com/wolf-plugins/wolf-shaper>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 2 MB |
-| Package | `klang/wolf-shaper`, revision 1 |
+| Package | `klang/wolf-shaper`, revision 2 |
 
 ## Before it is installed
 

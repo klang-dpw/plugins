@@ -4,13 +4,21 @@
 
 **Lines up two microphones that heard the same thing at different moments.**
 
-![The ConjureAlign window: a status line with a green Capture button, two overlaid waveforms, a match graph with one marked peak below, and a row of align, polarity, trim, gate and max shift controls.](<1/media/conjurealign.webp>)
+![A dark window with a status line and green Capture button, a sand-coloured waveform in the upper graph, a lower graph with one tall peak, and controls along the bottom.](<2/media/window.webp>)
+
+*The single peak in the lower graph marks the time offset that was detected.*
 
 For a close and a room mic on an amp or a drum that sound thin together. Put it on the later track, send it the other one, press Capture while the song plays, and it moves the track into place.
 
 It listens to both for a few seconds, finds the time between them to a fraction of a sample, and flips the polarity if that fits better. It can move a track earlier as well as later.
 
 You see both waveforms overlaid and slide into line, with a graph marking the match it found. A trim control is there if your ears want it a little different.
+
+## Good for
+
+- Close and room mics that sound thin together
+- Two drum microphones that fight each other
+- An amp recorded from two distances
 
 ## What it offers
 
@@ -20,6 +28,16 @@ You see both waveforms overlaid and slide into line, with a graph marking the ma
 - Moves a track earlier or later
 - Overlaid waveforms and match graph
 - Manual trim
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Capture | Switched on, it listens to both tracks and finds the offset. |
+| Manual Trim | Nudges the track later, on top of the offset it found. |
+| Polarity | Chooses whether polarity is picked automatically, kept normal or flipped. |
+| Max Shift | Allows for tracks that lie farther apart in time. |
+| Alignment On | Switches the time correction on. |
 
 ## Facts
 
@@ -38,7 +56,7 @@ You see both waveforms overlaid and slide into line, with a graph marking the ma
 | Newer versions are looked for at | [github.com/michaeljancsy/ConjureAlign](<https://github.com/michaeljancsy/ConjureAlign>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 46 MB |
-| Package | `klang/conjurealign`, revision 1 |
+| Package | `klang/conjurealign`, revision 2 |
 
 ## Good to know
 

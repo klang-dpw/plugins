@@ -4,13 +4,27 @@
 
 **Echo and reverb as one space, with a single slider between them.**
 
-![The Halation window: a glass-walled room filled with soft points of light above a long slider from Delay to Space, round knobs and a row of effect buttons.](<1/media/halation.webp>)
+![A dark window with a drawing of a room in the upper half. Below it run a long slider from Delay to Space, a row of pale round knobs, and rows of buttons.](<2/media/window.webp>)
+
+*The long slider across the middle turns echoes into a room.*
 
 For tails that start as clear echoes on the beat and melt into a huge room. Good on voices, synths and guitars, and for frozen or rising beds in ambient music.
 
 Move Delay to Space and the separate repeats blur into a dense room while the tail keeps its length. It can run for a fraction of a second or never end.
 
 Inside the loop you can switch on shimmer, reverse, grains, a tuned resonator, stutter and ducking. Store two states and morph between them. The window shows the sound as light in a room.
+
+## Hear it
+
+- **Echoing voice**: [without it](<2/media/echoing-voice-before.flac>), [with it](<2/media/echoing-voice.flac>). Separate tape echoes follow the words. Set to: Delay / Space 0.0​000000, Mix 40.0​000000.
+- **Melting voice**: [without it](<2/media/melting-voice-before.flac>), [with it](<2/media/melting-voice.flac>). The echoes blur into one large room. Set to: Delay / Space 75.0​000000, Mix 40.0​000000, Length 65.0​000000.
+- **Rising synth**: [without it](<2/media/rising-synth-before.flac>), [with it](<2/media/rising-synth.flac>). The tail climbs above the line. Set to: On: shimmer On, Shimmer 70.0​000000, Delay / Space 70.0​000000, Mix 40.0​000000.
+
+## Good for
+
+- Echoes that melt into a huge room
+- Voice throws on the beat
+- Frozen or rising beds for ambient music
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Inside the loop you can switch on shimmer, reverse, grains, a tuned resonator, s
 - Freeze, shimmer, reverse and grains
 - Two scenes with morph
 - 30 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Delay / Space | Blurs separate echoes into one dense room. |
+| Mix | Brings in more of the echo and reverb. |
+| Length | Makes the tail last longer. |
+| Time | Spaces the echoes further apart. |
+| Size | Makes the room larger. |
+| Character | Chooses digital, tape, bucket-brigade or spring colour. |
+| Shimmer | Lifts more of the repeats by an interval, when shimmer is on. |
 
 ## Facts
 
@@ -40,7 +66,7 @@ Inside the loop you can switch on shimmer, reverse, grains, a tuned resonator, s
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/halation`, revision 1 |
+| Package | `klang/halation`, revision 2 |
 
 ## Before it is installed
 

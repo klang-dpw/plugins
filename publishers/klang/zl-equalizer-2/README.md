@@ -4,13 +4,22 @@
 
 **A fast, precise dynamic equalizer with up to 24 bands.**
 
-![The ZL Equalizer 2 window with a few bands set](<1/media/editor.webp>)
+![A dark window filled by a frequency graph with a thick yellow curve over thinner coloured ones, four coloured dots at its peaks and dip, and a slim bar of settings on top.](<2/media/window.webp>)
+
+*Each coloured dot is a band, and the yellow line is their combined curve.*
 
 A modern dynamic equalizer with up to 24 bands, six filter structures and a fluid interface built around the curve.
 
 ZL Equalizer 2 puts the curve first. Double-click to add a band, drag it into place, and make any band dynamic with its own threshold, attack, release and side-chain filter. Collision detection points out where two signals fight for the same range.
 
 Under the surface it works in 64-bit floating point with de-cramped filters, so high-frequency curves keep their shape near the top of the spectrum. Choose minimum phase for everyday work, or another structure when phase matters.
+
+## Good for
+
+- Shaping a full mix on a curve
+- Taming a range only when it gets loud
+- Finding where two tracks fight
+- Treating the middle and sides apart
 
 ## What it offers
 
@@ -20,6 +29,13 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 - Six filter structures, from minimum phase to linear phase
 - Side-chain filter per dynamic band
 - Collision detection against another track
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Freq0 | Moves the first band higher in frequency. |
+| Q0 | Makes the first band narrower. |
 
 ## Facts
 
@@ -39,7 +55,7 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLEqualizer](<https://github.com/ZL-Audio/ZLEqualizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/zl-equalizer-2`, revision 1 |
+| Package | `klang/zl-equalizer-2`, revision 2 |
 
 ## Before it is installed
 

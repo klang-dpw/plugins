@@ -1,0 +1,309 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ummph",
+  "revision": 2,
+  "product": {
+    "name": "Ummph",
+    "maker": "Joe2Pro",
+    "tagline": "Crushes a drum room mic until the room breathes.",
+    "summary": "For the drum sound where every hit is clamped hard and the room swells up behind it. Put it on the room microphone, turn Crush until the meter swings, and set how soon the room comes back.",
+    "description": "Crush sets how hard it squeezes, Breathe how fast the room returns, and Drive adds grit after that. Smash switches between an extreme, biting version and a clean, quick limiter.\n\nA low cut keeps the kick from making everything duck, and Tone tames bright cymbals. Mix blends in the untouched drums, in time, for a softer touch on the whole kit.",
+    "features": [
+      "Four large knobs for crush, drive, tone and mix",
+      "Recovery from 50 ms to 1.1 seconds",
+      "Smash switch for the extreme version",
+      "Low cut ahead of the squeeze",
+      "Meters for squeeze and output"
+    ],
+    "categories": [
+      "Effects",
+      "Compressor",
+      "Drums",
+      "Dynamics"
+    ],
+    "notes": [
+      "It needs a recording with a real room in it. It cannot add one.",
+      "The maker has used it by hand in one host only; in others it has passed the standard tests.",
+      "With Smash on, the first instant of a hit can come out louder than it went in. Watch the output meter.",
+      "The maker’s presets come only with the maker’s own installer, so they aren’t here."
+    ],
+    "goodFor": [
+      "Crushing a drum room microphone",
+      "Making the room swell behind each hit",
+      "Adding grit and weight to drums",
+      "Blending heavy squeeze under a whole kit"
+    ],
+    "controls": [
+      {
+        "name": "Crush",
+        "does": "Squeezes the sound harder."
+      },
+      {
+        "name": "Breathe",
+        "does": "Makes the room take longer to swell back."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more grit after the squeeze."
+      },
+      {
+        "name": "Tone",
+        "does": "Makes the top end brighter."
+      },
+      {
+        "name": "Low Cut",
+        "does": "Stops more of the low end from triggering the squeeze."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the squeezed sound."
+      },
+      {
+        "name": "Smash",
+        "does": "Switches from a clean limiter to the extreme, biting version."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://rafetangorra-tech.github.io/ummph/",
+    "manual": null,
+    "source": "https://github.com/rafetangorra-tech/ummph"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/rafetangorra-tech/ummph/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "97a5873a5364ecb0bcac86230453cca876419155502fcedf8c4063e356bf4af9",
+      "bytes": 260386,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 840,
+      "alt": "A black stitched leather window with a cream script nameplate, four large knobs in a row, three small knobs below, a metal toggle switch and two level bars at lower right.",
+      "caption": "Four large knobs set crush, drive, tone and mix; the bars show squeeze and output.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "eda170a12dd1c49f8b6b3793e1064b90a2092051b4e1c92785e40c3eaa03ad67",
+      "bytes": 696694,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "fdd72f555bcec519b5dfa104e20193e9a91dff5c1fc371da7b12e8a60a73747a",
+      "bytes": 772420,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Breathing room",
+      "alt": "The room swells up after every hit.",
+      "plugin": "Ummph",
+      "version": "1.0.0",
+      "settings": "Crush 8.0, Breathe 200 ms",
+      "matched": true,
+      "before": "eda170a12dd1c49f8b6b3793e1064b90a2092051b4e1c92785e40c3eaa03ad67",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "94940859",
+            "name": "Crush",
+            "value": 0.800000011920929,
+            "says": "8.0"
+          },
+          {
+            "id": "141050885",
+            "name": "Breathe",
+            "value": 0.4433482587337494,
+            "says": "200 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:556d6d70:4a325072"
+      }
+    },
+    {
+      "sha256": "21308806a339102b07c3a8b07f335ebe15687602f200ec48ee36b85034b51dd3",
+      "bytes": 526047,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "cc995043077d1f2eb3faa2b54e02bbf157a78f298aacb26eac296058f6d4bca3",
+      "bytes": 597078,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Blended squeeze",
+      "alt": "The kit gets denser while the untouched hits remain.",
+      "plugin": "Ummph",
+      "version": "1.0.0",
+      "settings": "Crush 8.0, Smash Off, Mix 60 %",
+      "matched": true,
+      "before": "21308806a339102b07c3a8b07f335ebe15687602f200ec48ee36b85034b51dd3",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "94940859",
+            "name": "Crush",
+            "value": 0.800000011920929,
+            "says": "8.0"
+          },
+          {
+            "id": "109549020",
+            "name": "Smash",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.6000000238418579,
+            "says": "60 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:556d6d70:4a325072"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Ummph",
+        "kind": "effect",
+        "presets": {
+          "count": 5,
+          "names": [
+            "Stairwell",
+            "Levee Lean",
+            "Parallel Smash",
+            "Gentle Room",
+            "Full Frudge"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Ummph.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 16640422,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:556d6d70:4a325072",
+            "name": "Ummph",
+            "plugin": "Ummph"
+          }
+        ]
+      },
+      {
+        "name": "Ummph.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 16704010,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4a325072556d6d70",
+            "name": "Ummph",
+            "plugin": "Ummph"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 23203404,
+          "sha256": "c1617504b47d609a4a6c30c0eb49311ca75168facca09b4ef52dd40cb6609d42",
+          "url": "https://github.com/rafetangorra-tech/ummph/releases/download/v1.0.0/Ummph-1.0.0-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Ummph.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "PFL8FVBB7U"
+        },
+        {
+          "bundle": "Ummph.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "PFL8FVBB7U"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/rafetangorra-tech/ummph",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/rafetangorra-tech/ummph"
+      }
+    ]
+  }
+}

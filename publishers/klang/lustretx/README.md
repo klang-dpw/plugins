@@ -4,13 +4,27 @@
 
 **Quiet saturation for a finished mix: warmth below, air above.**
 
-![The Lustre TX window: a black rack panel in three framed parts, with a red input knob at the left, blue, red and cream knobs in the middle, and level bars with two more knobs at the right.](<2/media/lustre-tx.webp>)
+![A black rack panel in three framed parts: a red input knob on the left, blue, red and cream knobs in the middle, and tall level meters with two more knobs on the right.](<3/media/window.webp>)
+
+*Blue and Red in the middle set the colour; the cream knob is Drive.*
 
 For a mix that is clean but a little thin. Red adds presence to the highs, Blue adds weight to the lows, and what they add stays small enough that you feel it more than you hear it.
 
 The music itself passes nearly untouched. Each colour works on its own part of the sound, and only the harmonics it makes are blended back. Crystal Drive is a gentle soft clip after both.
 
 Auto Gain and Match hold the level still while you turn, so you judge colour and not volume. Tolerance gives left and right the small differences of two real channels.
+
+## Hear it
+
+- **Club mix**: [without it](<3/media/club-mix-before.flac>), [with it](<3/media/club-mix.flac>). A little more edge on top and weight below. Set to: Input Trim +24.0 dB, Blue On On, Red 30, Blue 30, Crystal Drive On, Drive 30.
+- **Rock band**: [without it](<3/media/rock-band-before.flac>), [with it](<3/media/rock-band.flac>). The low end gains a little weight. Set to: Input Trim +24.0 dB, Red On Off, Blue On On, Blue 30, Crystal Drive On, Drive 30.
+
+## Good for
+
+- A clean mix that sounds a little thin
+- Adding presence to the highs
+- Adding weight to the lows
+- Comparing colour at a matched level
 
 ## What it offers
 
@@ -20,6 +34,16 @@ Auto Gain and Match hold the level still while you turn, so you judge colour and
 - 2x, 4x or 8x oversampling
 - Dry and wet blend, and a mono check
 - Level meters with calibration
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Red | Adds more harmonics to the highs. |
+| Blue | Adds more harmonics to the lows, when Blue is on. |
+| Drive | Pushes harder into the soft clip, when Crystal Drive is on. |
+| Blend | Brings in more of the processed sound against the dry. |
+| Input Trim | Raises the level going into the colour. |
 
 ## Facts
 
@@ -37,7 +61,7 @@ Auto Gain and Match hold the level still while you turn, so you judge colour and
 | Newer versions are looked for at | [github.com/Sengarion/LustreTX](<https://github.com/Sengarion/LustreTX>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 19 MB |
-| Package | `klang/lustretx`, revision 2 |
+| Package | `klang/lustretx`, revision 3 |
 
 ## Before it is installed
 

@@ -4,13 +4,26 @@
 
 **Thirty kinds of distortion, on the whole sound or band by band.**
 
-![The default\_distortion window: black and white blocks with a distortion kind on top, a grid of sliders for drive and routing, a curve showing the shaping, and a four-band strip along the bottom.](<1/media/default-distortion.webp>)
+![A black and white window of square blocks: the distortion kind at the top, a grid of small sliders at the left, level meters, a curve at the right and a bottom strip.](<2/media/window.webp>)
+
+*The curve at the right shows how the chosen distortion bends the signal.*
 
 For anything from a little warmth on a voice to drums torn to pieces. Pick one of 30 kinds, drive it, and decide which part of the sound it touches.
 
 The list goes from soft clipping, tube and tape to folding, bit crushing and feedback. You can split the sound into bands and give each its own drive, or treat only the middle or the sides, or only the hits or the sustain.
 
 Automatic gain keeps the level about where it was, so you hear the change in tone instead of the change in loudness. Oversampling is there when the edges get harsh.
+
+## Hear it
+
+- **Tube bass**: [without it](<2/media/tube-bass-before.flac>), [with it](<2/media/tube-bass.flac>). The bass notes gain a rough edge. Set to: Mode Triode Stage, Drive 18.0 dB.
+- **Folded drums**: [without it](<2/media/folded-drums-before.flac>), [with it](<2/media/folded-drums.flac>). The hits fold over themselves into a rough buzz. Set to: Mode Topology Fold, Drive 20.0 dB.
+
+## Good for
+
+- A little warmth on a thin voice
+- Tearing drums to pieces
+- Dirt on one band, leaving the rest
 
 ## What it offers
 
@@ -19,6 +32,17 @@ Automatic gain keeps the level about where it was, so you hear the change in ton
 - Mid and side or hit and sustain routing
 - Two automatic gain modes
 - Oversampling
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mode | Chooses which of the thirty kinds of distortion shapes the sound. |
+| Drive | Pushes the sound harder into the distortion. |
+| Tone | Changes the tonal balance of the distorted sound. |
+| Asymmetry | Shapes the two halves of the wave more unequally. |
+| Multiband Band Count | Sets how many bands multiband mode splits the sound into. |
+| Mix | Blends in more of the distorted sound. |
 
 ## Facts
 
@@ -37,7 +61,7 @@ Automatic gain keeps the level about where it was, so you hear the change in ton
 | Newer versions are looked for at | [github.com/lsooxlla8/default\_distortion](<https://github.com/lsooxlla8/default_distortion>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 52 MB |
-| Package | `klang/default-distortion`, revision 1 |
+| Package | `klang/default-distortion`, revision 2 |
 
 ## Before it is installed
 

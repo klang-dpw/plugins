@@ -4,13 +4,27 @@
 
 **Crushed, pumping, saturated compression that likes to be pushed.**
 
-![The Valentine window at its default settings](<1/media/editor.webp>)
+![A pink window with a pale grey bar on top. Two outlined panels hold large black knobs: Crush, Compress and Saturate above; Ratio, Attack, Release, Output and Mix below.](<2/media/window.webp>)
+
+*Crush, Compress and Saturate are on top; timing, output and mix are below.*
 
 A compressor and distortion processor for loud, dense and breathing textures, with bit crushing, saturation and a very short path from subtle to extreme.
 
 Valentine is built for over-use. Turn up Compress and the signal gets louder, denser and dirtier at the same time. Add Crush for digital grit, and Saturate for a rounder kind of distortion.
 
 It shines on material with some room in it: drums with ambience, or a synth through a reverb, where the release makes the space pump. The wet and dry mix brings it back to parallel compression when you need restraint.
+
+## Hear it
+
+- **Pumping drum room**: [without it](<2/media/pumping-drum-room-before.flac>), [with it](<2/media/pumping-drum-room.flac>). The space between hits swells up and the kit thickens. Set to: Compress 24.0, Ratio 12.0, Release 150.
+- **Crushed synth line**: [without it](<2/media/crushed-synth-line-before.flac>), [with it](<2/media/crushed-synth-line.flac>). The synth gets denser, with digital grit on it. Set to: Compress 12.0, Crush On, Crush 7.
+
+## Good for
+
+- Drum ambience that should pump and breathe
+- Dense, dirty textures from a synth
+- Digital grit on a clean sound
+- Parallel crush under a restrained track
 
 ## What it offers
 
@@ -19,6 +33,17 @@ It shines on material with some room in it: drums with ambience, or a synth thro
 - Output clipping
 - Gain-compensated saturation
 - Wet and dry mix for parallel use
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Compress | Makes the signal louder, denser and dirtier at once. |
+| Ratio | Compresses harder, up to effectively infinite. |
+| Release | Takes longer to recover after each hit. |
+| Crush | Adds more digital grit. |
+| Saturate | Adds a rounder kind of distortion. |
+| Mix | Gives more of the processed sound, less of the original. |
 
 ## Facts
 
@@ -36,7 +61,7 @@ It shines on material with some room in it: drums with ambience, or a synth thro
 | Newer versions are looked for at | [github.com/tote-bag-labs/valentine](<https://github.com/tote-bag-labs/valentine>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/valentine`, revision 1 |
+| Package | `klang/valentine`, revision 2 |
 
 ## Without an installer
 

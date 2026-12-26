@@ -1,0 +1,298 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/cloudreverb",
+  "revision": 2,
+  "product": {
+    "name": "CloudReverb",
+    "maker": "xunil-cloud",
+    "tagline": "Huge, unusual spaces, with every stage of the reverb open to you.",
+    "summary": "An algorithmic reverb for huge and unusual spaces, with every stage of its delay network open to adjustment.",
+    "description": "CloudReverb continues an admired open algorithm for lush, modulated reverb. A multitap delay and early diffusion feed up to a dozen late delay lines, each modulated and filtered, and the route between stages is yours to change.\n\nIt rewards curiosity: small moves can turn a room into a drone. Start from a preset and change one section at a time.",
+    "features": [
+      "Multitap delay and early diffusion",
+      "Adjustable late delay lines with modulation",
+      "Shelf equalization inside the feedback path",
+      "Switchable routing between stages",
+      "Mixer for dry, early and late levels"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Huge spaces behind slow keys or guitar",
+      "Turning a few notes into a drone",
+      "Building unusual reverbs stage by stage"
+    ],
+    "controls": [
+      {
+        "name": "LineDecay",
+        "does": "Makes the late tail ring longer."
+      },
+      {
+        "name": "LineDelay",
+        "does": "Lengthens the delay lines that build the late tail."
+      },
+      {
+        "name": "MainOut",
+        "does": "Raises the level of the late reverb."
+      },
+      {
+        "name": "DryOut",
+        "does": "Raises the level of the untouched sound."
+      },
+      {
+        "name": "LateDiffusionFeedback",
+        "does": "Feeds more of the late diffusion back into itself."
+      },
+      {
+        "name": "LineModAmount",
+        "does": "Adds more movement to the late delay lines."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/xunil-cloud/CloudReverb",
+    "manual": null,
+    "source": "https://github.com/xunil-cloud/CloudReverb"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/xunil-cloud/CloudReverb/blob/v0.5/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "16aa849fcff1ab5fe55b198e5ce6743cffae0b1e511746846ede1df294c9086c",
+      "bytes": 66674,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1870,
+      "height": 1032,
+      "alt": "A dark grey window divided into panels for delays, diffusion, shelf EQ, input, routing and a mixer. It has many flat blue knobs, orange routing blocks and four small faders.",
+      "caption": "Each panel is one stage; Route shows their order and Mixer sets the levels.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "bebdb705e6facf2a98c840c37aedcb0cd57ea1a1f84c850a1aa8ee09e3fd9abf",
+      "bytes": 499348,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "afa0964919448060c4cfdbb326a1f16ce58553118b76a1f42a9d851436e3cc41",
+      "bytes": 638450,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Slow variation",
+      "alt": "The notes blur into a long cloud.",
+      "plugin": "CloudReverb",
+      "version": "0.5",
+      "settings": "LineDecay 25.00 s, MainOut -6.00 dB",
+      "matched": true,
+      "before": "bebdb705e6facf2a98c840c37aedcb0cd57ea1a1f84c850a1aa8ee09e3fd9abf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "182513670",
+            "name": "LineDecay",
+            "value": 0.8732967376708984,
+            "says": "25.00 s"
+          },
+          {
+            "id": "348177077",
+            "name": "MainOut",
+            "value": 0.74125,
+            "says": "-6.00 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:506d3465:4f445554"
+      }
+    },
+    {
+      "sha256": "078952ed55aa318dd1e6c8a0a259fc1e4cb1c9eaa6b0b7abd329e1c5d9f37ca6",
+      "bytes": 477444,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Kimiko Ishizaka (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "88adfb5067df182998d84e710d52a0a4eb10c269365bf2ae6065d44c6e9fc9a5",
+      "bytes": 610208,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Quiet aria",
+      "alt": "The tail wavers as it moves.",
+      "plugin": "CloudReverb",
+      "version": "0.5",
+      "settings": "LineModAmount 2.50 , LineModRate 2.00 Hz, MainOut -6.00 dB",
+      "matched": true,
+      "before": "078952ed55aa318dd1e6c8a0a259fc1e4cb1c9eaa6b0b7abd329e1c5d9f37ca6",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "340225094",
+            "name": "LineModAmount",
+            "value": 1,
+            "says": "2.50 "
+          },
+          {
+            "id": "1133808718",
+            "name": "LineModRate",
+            "value": 0.8042629957199097,
+            "says": "2.00 Hz"
+          },
+          {
+            "id": "348177077",
+            "name": "MainOut",
+            "value": 0.74125,
+            "says": "-6.00 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:506d3465:4f445554"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.5",
+    "tag": "v0.5",
+    "publishedAt": "2026-04-14",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "CloudReverb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "CloudReverb.component",
+        "format": "AU",
+        "minimumMacos": "10.11",
+        "bytes": 9573780,
+        "reportedVersion": "0.5",
+        "components": [
+          {
+            "nativeId": "61756678:506d3465:4f445554",
+            "name": "CloudReverb",
+            "plugin": "CloudReverb"
+          }
+        ]
+      },
+      {
+        "name": "CloudReverb.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.11",
+        "bytes": 9807525,
+        "reportedVersion": "0.5",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4f445554506d3465",
+            "name": "CloudReverb",
+            "plugin": "CloudReverb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15082485,
+          "sha256": "88b60035570f680e29ccc2465711dd1ea9886d80c6c1bcca5f8bf09b2cd49b9c",
+          "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "CloudReverb.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "CloudReverb.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "CloudReverb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/xunil-cloud/CloudReverb",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/xunil-cloud/CloudReverb"
+      }
+    ]
+  }
+}

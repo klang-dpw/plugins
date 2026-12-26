@@ -4,13 +4,22 @@
 
 **Draw boxes on the spectrum, and give each its own delay.**
 
-![The Spectral Dédé window with regions on the spectrum: a list of coloured regions at the left, and the chosen one’s pitch, freeze and blur settings below](<2/media/spectraldede.webp>)
+![A dark window with a column of numbered coloured regions at the left, a large spectrum split by vertical borders with coloured dots, and pitch, freeze and blur settings for one region below.](<3/media/window.webp>)
+
+*Each coloured region on the spectrum has its own settings, shown below for the chosen one.*
 
 For echoes that only some of the sound gets. Draw a box around the highs, the melody or the noise under it, and send just that through delay, dirt and reverb.
 
 Up to eight boxes work at once. How high you draw one matters too: it can keep only the peaks that rise into it, or only what lies beneath them, so a tune and its background can go separate ways.
 
 Inside the loop of a delay each repeat can climb an octave, get dirtier or slide in pitch. A delay can follow your tempo, or be tuned by the notes you play. The dry sound stays whole, and the boxes are added on top of it.
+
+## Good for
+
+- Echoes on the highs while the rest stays dry
+- Sending a melody and its background separate ways
+- Repeats that climb an octave each time
+- Freezing or blurring one part of a sound
 
 ## What it offers
 
@@ -20,6 +29,17 @@ Inside the loop of a delay each repeat can climb an octave, get dirtier or slide
 - Pitch, freeze and blur
 - Dirt before, inside or after the delay
 - Presets for the whole and for one region
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| R2 Time L | Lengthens the left echo time of region 2. |
+| R2 Time R | Lengthens the right echo time of region 2. |
+| R2 Pitch | Raises the pitch of what region 2 catches. |
+| R2 Transpose Semitones | Sets a higher pitch step for region 2's transposing. |
+| R2 Blur Time | Smears region 2 over a longer time. |
+| R2 Freeze | Holds what region 2 is hearing. |
 
 ## Facts
 
@@ -38,7 +58,7 @@ Inside the loop of a delay each repeat can climb an octave, get dirtier or slide
 | Newer versions are looked for at | [github.com/odoare/SpectralDede](<https://github.com/odoare/SpectralDede>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/spectral-dede`, revision 2 |
+| Package | `klang/spectral-dede`, revision 3 |
 
 ## Before it is installed
 

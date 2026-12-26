@@ -1,0 +1,117 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Mottle",
+    "maker": "Taddei",
+    "tagline": "Twenty small effects for colour, movement, space and wear.",
+    "summary": "For guitars, synths and samples that need character. Pick one effect in each of four boxes, put the boxes in any order, and let the knobs move by themselves.",
+    "description": "The boxes are Shape for drive and fuzz, Move for vibrato, phaser and pitch, Space for echoes and reverb, and Wear for filters, worn cassette and broken radio. Most of them have a control that makes them unsteady.\n\nTrace remembers how you turned a knob and repeats it, every knob at its own length. Loop holds a phrase, or a short touch as a pad, while you play over it.",
+    "features": [
+      "Four boxes with five effects each",
+      "Any order, by dragging",
+      "Repeats the knob movements you make",
+      "Looper of up to 30 seconds",
+      "Three input levels, chosen for you if you like",
+      "24 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "What you record in the looper is not saved with the project."
+    ],
+    "goodFor": [
+      "Plain guitar parts that need character",
+      "Synths and samples that sound too clean",
+      "Knob moves that repeat on their own",
+      "Holding a phrase and playing over it"
+    ],
+    "controls": [
+      {
+        "name": "Shape Amount",
+        "does": "Gives more of the chosen drive or fuzz."
+      },
+      {
+        "name": "Move Depth",
+        "does": "Makes the chosen movement effect stronger."
+      },
+      {
+        "name": "Space Amount",
+        "does": "Brings up more echo or reverb."
+      },
+      {
+        "name": "Space Time",
+        "does": "Lengthens the echoes or grows the room."
+      },
+      {
+        "name": "Wear Amount",
+        "does": "Changes how far the chosen Wear effect goes."
+      },
+      {
+        "name": "Order",
+        "does": "Changes the order in which the four boxes follow each other."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://joel.io/mottle.html",
+    "manual": "https://github.com/taddeimania/mottle/blob/v0.1.1/docs/Mottle-Getting-Started.pdf",
+    "source": "https://github.com/taddeimania/mottle"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark grey window with a chain of four named boxes on top, four columns of effect buttons and large cream knobs in the middle, and Trace and Loop sections along the bottom.",
+      "credit": "Klang",
+      "caption": "The chain on top shows the order; each column below is one box and its knobs."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Worn synth",
+      "listen": "Drive, phaser, tape echo and worn cassette stack up.",
+      "set": [
+        "Shape Effect=DRIVE",
+        "Move Effect=PHASER",
+        "Space Effect=TAPE",
+        "Wear Effect=DECK",
+        "Shape Amount=55%",
+        "Space Amount=35%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Radio guitar",
+      "listen": "The guitar wavers, sounds like a broken radio, in a room.",
+      "set": [
+        "Move Effect=VIBRATO",
+        "Move Depth=60%",
+        "Wear Effect=RADIO",
+        "Space Amount=40%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

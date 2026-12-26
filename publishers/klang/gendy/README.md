@@ -4,13 +4,27 @@
 
 **A synth whose waveform wanders a little with every cycle.**
 
-![The GENDY window: rounded panels in blue, pink, green, purple and yellow, with the waveform and its green points at the top left and a field with one red dot at the right.](<1/media/gendy.webp>)
+![A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.](<2/media/window.webp>)
+
+*Watch the points of the waveform; the dot in the pink field sets how far they drift.*
 
 For drones that breathe, uneasy pads and notes that crumble into noise. You see one cycle of the wave, and its points take a small random step each time round.
 
 Keep the steps tiny and the tone only seems alive; let them grow and it breaks up. You pull a dot across a field to say how far time and height may drift, choose how the randomness behaves, and freeze the wave when you like it.
 
 A second wave can bend the first one. The modulation page moves nearly everything, five effects follow, and a drone can hold while you play over it. It is built on an idea from the early days of computer music.
+
+## Hear it
+
+- **Breathing pad**: [listen](<2/media/breathing-pad.flac>), [the notes](<2/media/breathing-pad.mid>). The tone shifts slightly while each chord is held. Set to: Attack 600 ms, Release 3.00 s, Evolution 55%.
+- **Breaking apart**: [listen](<2/media/breaking-apart.flac>), [the notes](<2/media/breaking-apart.mid>). A held fifth roughens as the wave wanders further. Set to: Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy.
+
+## Good for
+
+- Drones that keep changing by themselves
+- Uneasy pads for tense scenes
+- Notes that crumble into noise
+- Exploring chance and chaos as sound
 
 ## What it offers
 
@@ -20,6 +34,18 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 - Modulation grid, seven by fourteen
 - Drone beside eight voices
 - Five effects
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Time drift | Lets the wave's points wander further in time each cycle. |
+| Amplitude drift | Lets the wave's points wander further in height each cycle. |
+| Evolution | Makes the changing of the waveform more pronounced. |
+| Breakpoints | Adds more points to the waveform. |
+| Roundness | Curves the lines between the points more. |
+| Tone | Lets more highs through. |
+| Release | Lets notes fade longer after the keys are let go. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 | Newer versions are looked for at | [github.com/SpacekidLabs/gendy](<https://github.com/SpacekidLabs/gendy>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/gendy`, revision 1 |
+| Package | `klang/gendy`, revision 2 |
 
 ## Good to know
 

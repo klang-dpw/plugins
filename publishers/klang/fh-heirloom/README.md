@@ -4,13 +4,28 @@
 
 **Makes a clean sound feel like an old recording.**
 
-![The FH Heirloom window: a cream panel in a wooden case like an old radio, with a glowing tuning scale, a large brown dial at the right and rows of dark knobs and switches below.](<1/media/fh-heirloom.webp>)
+![A cream panel in a wooden case like an old radio, with a lit brown tuning scale, a large brown dial at the right and rows of dark knobs and switches below.](<2/media/window.webp>)
+
+*The big dial sets the sample rate on the lit scale; saturation, movement, noise and chorus sit below.*
 
 For keys, beats and samples that are too clean. Turn one big dial to lower the sample rate, then add warmth, wobble, a slow chorus and the noise of an old machine.
 
 The large dial works like tuning a radio, from full quality down to a ghostly murmur. Filters before and after it soften the edges, and bit depth and tape loss wear the sound further.
 
 Below it are saturation in two flavours, a steady or random wobble, a chorus and thirteen kinds of noise, from cassette and vinyl to hum and shortwave. All the noise is made by the plugin, so no recordings are played.
+
+## Hear it
+
+- **Worn synth line**: [without it](<2/media/worn-synth-line-before.flac>), [with it](<2/media/worn-synth-line.flac>). The line turns dull, wobbly and hissy. Set to: Resample 5.50 kHz, Movement 45 %, Noise 25 %.
+- **Piano on vinyl**: [without it](<2/media/piano-on-vinyl-before.flac>), [with it](<2/media/piano-on-vinyl.flac>). Vinyl noise and wear settle around the piano. Set to: Resample 11.0 kHz, Noise Source Vinyl 1, Noise 35 %, Tape Loss 40 %.
+- **Crushed drums**: [without it](<2/media/crushed-drums-before.flac>), [with it](<2/media/crushed-drums.flac>). The hits get rougher and grittier. Set to: Resample 8.00 kHz, Bits 8.0 bit, Saturation 60 %.
+
+## Good for
+
+- Ageing keys that sound too clean
+- Giving beats a low sample rate edge
+- Adding tape or vinyl noise to samples
+- Wobble for a pad or a loop
 
 ## What it offers
 
@@ -20,6 +35,19 @@ Below it are saturation in two flavours, a steady or random wobble, a chorus and
 - Thirteen noises, all generated
 - Slow and fast chorus
 - Automatic gain
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Resample | Raises the sample rate towards full quality; lower sounds more worn. |
+| Saturation | Adds more tube or tape saturation. |
+| Movement | Deepens the steady or random wobble. |
+| Chorus | Adds more of the chorus. |
+| Noise | Raises the level of the chosen machine noise. |
+| Tape Loss | Wears the sound further, like damaged tape. |
+| Bits | Raises the bit depth; turning it down makes the sound rougher. |
+| Mix | Brings in more of the aged sound. |
 
 ## Facts
 
@@ -36,7 +64,7 @@ Below it are saturation in two flavours, a steady or random wobble, a chorus and
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-heirloom](<https://github.com/Faderhaus-vst/fh-heirloom>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/fh-heirloom`, revision 1 |
+| Package | `klang/fh-heirloom`, revision 2 |
 
 ## Before it is installed
 

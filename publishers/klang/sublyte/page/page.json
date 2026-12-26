@@ -1,0 +1,109 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Sublyte",
+    "maker": "metavillain",
+    "tagline": "Rolls calm chord loops for you to play along with.",
+    "summary": "For an evening with a guitar or a piano and nothing prepared. Pick a mood, roll the dice and press play: strings, a low drone, slow broken chords and a floating melody go round for as long as you like.",
+    "description": "The loop changes a little on every pass. You can lock the chords or any layer and roll the rest, click a chord to change it, and read which notes fit when you want to play a solo.\n\nRecordings of strings, harp, piano, erhu, zithers and a medieval lyre are blended with synthesized sounds, and one knob moves between the two. In a host it follows the tempo, and you can play over it from a keyboard.",
+    "features": [
+      "Nine moods",
+      "Loops of two to eight chords",
+      "Four layers with their own sounds",
+      "Locks and a way back",
+      "Chord and scale notes on screen",
+      "Learns your MIDI controller"
+    ],
+    "categories": [
+      "Instrument",
+      "Ambient",
+      "Sequencer"
+    ],
+    "notes": [
+      "The maker calls the moods, sounds and controls first drafts.",
+      "The download is large, about 85 MB, because of the recordings."
+    ],
+    "goodFor": [
+      "An evening of jamming with nothing prepared",
+      "Calm backing to solo over",
+      "Finding chords to start a song",
+      "Quiet background music that slowly changes"
+    ],
+    "controls": [
+      {
+        "name": "Mood",
+        "does": "Chooses the mood that the loop is made in."
+      },
+      {
+        "name": "Roll",
+        "does": "Rolls a new loop for the unlocked parts."
+      },
+      {
+        "name": "Tempo",
+        "does": "Makes the loop go round faster."
+      },
+      {
+        "name": "Variation",
+        "does": "Lets the loop change more from pass to pass."
+      },
+      {
+        "name": "Density",
+        "does": "Fills the loop with more notes."
+      },
+      {
+        "name": "Brightness",
+        "does": "Brightens the whole sound."
+      },
+      {
+        "name": "Space",
+        "does": "Adds more room around the layers."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/metavillain/Sublyte",
+    "manual": null,
+    "source": "https://github.com/metavillain/Sublyte"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark blue window with mood buttons on top, four chord cards, a Roll button with a die, four panels for chords, drone, arpeggio and melody, and a row of knobs.",
+      "credit": "Klang",
+      "caption": "The four cards show the chords of the loop; each panel below is one layer."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Calm loop",
+      "listen": "Strings, drone, harp and violin go round by themselves.",
+      "set": [
+        "Play / stop=On",
+        "Tempo=96",
+        "Bars per chord=1 bar",
+        "Arpeggio speed=Flowing"
+      ],
+      "play": {
+        "notes": "calm-loop.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Ancient loop",
+      "listen": "A different mood with lyre and erhu in the layers.",
+      "set": [
+        "Mood=Ancient",
+        "Play / stop=On",
+        "Tempo=96",
+        "Bars per chord=1 bar",
+        "Arpeggio sound=Medieval Lyre",
+        "Melody sound=Erhu"
+      ],
+      "play": {
+        "notes": "ancient-loop.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

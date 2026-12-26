@@ -4,13 +4,22 @@
 
 **Stretches any sound into a slow, shimmering cloud.**
 
-![The PaulXStretch window: rows of purple sliders over a chain of effects and an empty space for a recording](<1/media/paulxstretch.webp>)
+![A dark window with rows of purple and blue sliders, a chain of effect boxes joined by arrows, and an empty black waveform area reading No file loaded.](<2/media/window.webp>)
+
+*Stretch amount sits near the top, and the order of effects runs above the waveform area.*
 
 For ambient music, film and sound design. Give it a few seconds of anything, and it turns them into minutes or hours that glide by without a seam.
 
 Open a recording, or catch what passes through the track, and choose how far to stretch it. Then shift its pitch, spread it, filter it or lay octaves over it, in the order you like.
 
 Freeze holds one moment for as long as you want. What you like can be recorded live or saved as a file. It is made for turning a sound into something else, and not for small corrections of tempo or pitch.
+
+## Good for
+
+- Ambient beds made from a few seconds of sound
+- Long evolving textures for film scenes
+- Holding one moment as a drone
+- Sound design that transforms a recording beyond recognition
 
 ## What it offers
 
@@ -20,6 +29,19 @@ Freeze holds one moment for as long as you want. What you like can be recorded l
 - Catches the sound of its track
 - Drawn filter curve
 - Saves the result as a file
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Capture | Switched on, records the sound passing through the track. |
+| Stretch amount | Draws the sound out longer and slower. |
+| Pitch shift | Raises the pitch of the stretched sound. |
+| Frequency spread | Smears the sound across neighbouring frequencies. |
+| 1 octave up level | Adds more of a copy an octave higher. |
+| Filter low | Removes more of the low end when the filter is enabled. |
+| Freeze | Holds the present moment for as long as it is on. |
+| Main volume | Raises the output level. |
 
 ## Facts
 
@@ -40,7 +62,7 @@ Freeze holds one moment for as long as you want. What you like can be recorded l
 | Newer versions are looked for at | [github.com/essej/paulxstretch](<https://github.com/essej/paulxstretch>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 58 MB |
-| Package | `klang/paulxstretch`, revision 1 |
+| Package | `klang/paulxstretch`, revision 2 |
 
 ## Good to know
 

@@ -4,13 +4,22 @@
 
 **An oscilloscope that lets you look closely at a waveform.**
 
-![The s(M)exoscope window: an orange oscilloscope screen with a grey waveform, and a column of small knobs and switches on the right.](<1/media/smexoscope.webp>)
+![An orange oscilloscope screen with a dense grey waveform across its middle, and a light grey column of small knobs and switches on the right.](<2/media/window.webp>)
+
+*The screen draws the waveform; time, level, trigger and freeze controls are on the right.*
 
 For seeing what a sound is really doing: the shape of a kick, a click at an edit or the effect of clipping. Put it anywhere in a chain and it draws the signal without changing it.
 
 Zoom in time and level, freeze the picture, or have it start each sweep at the same point so a steady tone stands still.
 
 It is a new version of a well loved old plugin, keeping its look and its handful of knobs. Handy while you design sounds or check an edit.
+
+## Good for
+
+- Looking closely at the shape of a kick
+- Finding a click at an edit
+- Seeing what clipping does to a waveform
+- Holding a steady tone still on screen
 
 ## What it offers
 
@@ -39,7 +48,7 @@ It is a new version of a well loved old plugin, keeping its look and its handful
 | Newer versions are looked for at | [github.com/hollance/sMexoscope](<https://github.com/hollance/sMexoscope>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/smexoscope`, revision 1 |
+| Package | `klang/smexoscope`, revision 2 |
 
 ## Good to know
 

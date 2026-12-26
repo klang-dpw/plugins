@@ -4,13 +4,26 @@
 
 **Tape echo and spring reverb, side by side in one calm window.**
 
-![The Aelapse window: a tape delay on a pale blue half, a spring reverb on a pale pink half, and a drawing of the springs at the right](<2/media/editor.webp>)
+![A dark grey frame around a pale blue delay half and a pale pink reverb half, each with a large grey knob and several smaller ones. A drawing of coiled springs sits at the top right.](<3/media/window.webp>)
+
+*Delay knobs sit on the blue side, reverb knobs on the pink, with the springs drawn at right.*
 
 A tape delay paired with a spring reverb, each with its own character controls, for anything from guitar ambience to dub-style throws.
 
 Aelapse joins two old friends. The delay half has the wow, drive and gentle filtering of tape, with sync when you want it. The reverb half models a spring tank, with length, scatter and chaos for how wild the spring gets.
 
 Use either half alone or run the echoes into the springs. Small amounts give a guitar a place to sit, and large ones turn a snare into an event.
+
+## Hear it
+
+- **Dub guitar echoes**: [without it](<3/media/spring-tank-guitar-before.flac>), [with it](<3/media/dub-guitar-echoes.flac>). Each phrase repeats behind itself, darker than the original. Set to: Delay Seconds 0.360, Delay Dry/Wet 40.0, Delay Feedback 65.0, Delay Lowpass 3000, Delay Drift 20.0, Reverb Active Off.
+- **Spring tank guitar**: [without it](<3/media/spring-tank-guitar-before.flac>), [with it](<3/media/spring-tank-guitar.flac>). The spring tail that follows the notes. Set to: Delay Dry/Wet 0.0, Reverb Dry/Wet 45.0, Reverb Decay 4.000.
+
+## Good for
+
+- Guitar ambience that needs a place to sit
+- Dub throws that run into springs
+- Turning a single snare hit into an event
 
 ## What it offers
 
@@ -19,6 +32,18 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 - Each half can be switched off
 - Tempo sync
 - Resizable interface with a live spring display
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Delay Dry/Wet | Brings the echoes forward against the sound you play. |
+| Delay Feedback | Makes the echoes repeat more times before they die away. |
+| Delay Seconds | Lengthens the time between one echo and the next. |
+| Delay Drift | Adds more tape-like wavering to the echoes. |
+| Reverb Dry/Wet | Brings the spring reverb forward against the sound you play. |
+| Reverb Decay | Makes the spring tail ring for longer. |
+| Reverb Chaos | Makes the spring behave more wildly. |
 
 ## Facts
 
@@ -36,7 +61,7 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 | Newer versions are looked for at | [github.com/smiarx/aelapse](<https://github.com/smiarx/aelapse>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/aelapse`, revision 2 |
+| Package | `klang/aelapse`, revision 3 |
 
 ## Before it is installed
 

@@ -2,15 +2,30 @@
 
 # ChowMultiTool
 
-**A pocket knife of audio tools behind one menu.**
+**Equalisers, a waveshaper and test tones, behind one menu.**
 
-![The ChowMultiTool window with its equalizer open: a white curve through eight coloured points](<2/media/editor.webp>)
+![A grey toolbar over a black grid. A white curve rises and falls between eight coloured round points, and a row of coloured band buttons runs along the bottom.](<3/media/window.webp>)
+
+*The white curve shows the equalizer; each coloured point is a band you can drag.*
 
 A set of practical tools in one plugin: equalizers, a signal generator, a waveshaper, a band splitter and several precise filters.
 
 ChowMultiTool collects the small things that rarely justify their own plugin. Select a tool from the menu and the window becomes an equalizer, a drawable waveshaper, a test-tone generator or a band splitter.
 
 It opens on its title page with no tool selected, so it does nothing until you ask. Presets are stored per tool.
+
+## Hear it
+
+- **Dry groove**: [without it](<3/media/dry-groove-before.flac>), [with it](<3/media/dry-groove.flac>). Lows and highs are both lifted. Set to: Tool EQ, EQ Band 2 On/Off On, EQ Band 2 Type Low-Shelf, EQ Band 2 Gain 7.00 dB, EQ Band 6 On/Off On, EQ Band 6 Type High-Shelf.
+- **Folded bass**: [without it](<3/media/folded-bass-before.flac>), [with it](<3/media/folded-bass.flac>). The waveshaper gives the bass a rough, buzzing edge. Set to: Tool Waveshaper, Waveshaper Shape Fold Fuzz, Waveshaper Gain 6.00 dB.
+- **Filtered synth**: [without it](<3/media/filtered-synth-before.flac>), [with it](<3/media/filtered-synth.flac>). The highs close off and the cutoff rings. Set to: Tool SVF, SVF Cutoff 700.00 Hz, SVF Q 4.00.
+
+## Good for
+
+- Quick tone shaping on a track
+- Drawing your own distortion curve
+- A test tone for checking your signal
+- Splitting a sound into separate bands
 
 ## What it offers
 
@@ -19,6 +34,18 @@ It opens on its title page with no tool selected, so it does nothing until you a
 - Signal generator
 - Band splitter
 - Brick-wall and state-variable filters
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Tool | Chooses which tool the window becomes. |
+| Waveshaper Shape | Chooses the curve that bends the sound. |
+| Waveshaper Gain | Pushes the sound harder into the waveshaper. |
+| SVF Cutoff | Moves the filter's cutoff higher up the spectrum. |
+| SVF Q | Sharpens the filter's resonance around its cutoff. |
+| Analog EQ Bass Boost | Adds more low end in the analog-style equalizer. |
+| Analog EQ Treble Boost | Adds more highs in the analog-style equalizer. |
 
 ## Facts
 
@@ -37,7 +64,7 @@ It opens on its title page with no tool selected, so it does nothing until you a
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/ChowMultiTool](<https://github.com/Chowdhury-DSP/ChowMultiTool>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 72 MB |
-| Package | `klang/chow-multitool`, revision 2 |
+| Package | `klang/chow-multitool`, revision 3 |
 
 ## Without an installer
 

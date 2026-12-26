@@ -4,13 +4,27 @@
 
 **Keeps a singer in tune, gently or as a hard effect, with little delay.**
 
-![The Plumb window: a brass plumb bob swinging on the left, a graph of sung and corrected notes, and buttons for the key with three knobs below.](<1/media/plumb.webp>)
+![A dark window in a gold frame, with a brass plumb bob at left, a note graph with sung and corrected pitch in the middle, key buttons below it and three round knobs at lower right.](<2/media/window.webp>)
+
+*The graph shows sung and corrected notes beside the swinging plumb bob.*
 
 For correcting a vocal while it is being sung as well as in the mix. Set the key and it nudges notes into place, or snaps them for the stepped robot sound.
 
 One control decides how far it goes, from moving only the centre of each note to flattening every wobble. It can find the key for you, or take the notes from MIDI.
 
 Three delay modes trade speed for care, the shortest under a millisecond. You watch the sung and corrected pitch side by side, and can shift the throat for character.
+
+## Hear it
+
+- **Stepped robot voice**: [without it](<2/media/stepped-robot-voice-before.flac>), [with it](<2/media/stepped-robot-voice.flac>). The voice jumps from note to note without sliding. Set to: Speed 0.0​000000, Style 100.0​000000, Humanize 0.0​000000, Flex 0.0​000000.
+- **Another throat**: [without it](<2/media/another-throat-before.flac>), [with it](<2/media/another-throat.flac>). The same melody comes from a different-sounding voice. Set to: Throat 5.0​000000.
+
+## Good for
+
+- The stepped robot voice on a hook
+- Gentle pitch correction while mixing a vocal
+- Correcting a singer while they record
+- Changing the character of a voice
 
 ## What it offers
 
@@ -20,6 +34,17 @@ Three delay modes trade speed for care, the shortest under a millisecond. You wa
 - Natural to hard correction
 - Formant shift
 - 25 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Key | Sets the key that notes are corrected to. |
+| Scale | Chooses which notes the voice may land on. |
+| Amount | Corrects the voice further toward the notes. |
+| Speed | Gives each note longer to reach its pitch. |
+| Throat | Shifts the throat for a different vocal character. |
+| Latency mode | Trades a shorter delay for more careful processing. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ Three delay modes trade speed for care, the shortest under a millisecond. You wa
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/plumb`, revision 1 |
+| Package | `klang/plumb`, revision 2 |
 
 ## Before it is installed
 

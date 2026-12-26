@@ -2,15 +2,24 @@
 
 # Six Sines
 
-**Six sine waves, modulating each other in every direction.**
+**A synthesizer of six sine waves that modulate one another.**
 
-![The Six Sines window at its default settings](<2/media/editor.webp>)
+![A dark grey window with six operators across the top, a triangle of knobs below them, a mixer with orange highlights beside it and an empty editing area at the right.](<3/media/window.webp>)
+
+*The triangle of knobs shows which operator modulates which.*
 
 A compact synthesizer that explores phase, frequency and amplitude modulation between six operators, laid out as a matrix you can see.
 
 Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.
 
 It is small, fast and expressive, with solid support for modern controllers. A second version sends the operators to separate outputs.
+
+## Good for
+
+- Glassy keys made by modulation
+- Metallic tones and noises
+- Learning how operators affect each other
+- Expressive playing from modern controllers
 
 ## What it offers
 
@@ -42,7 +51,7 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 | Newer versions are looked for at | [github.com/baconpaul/six-sines](<https://github.com/baconpaul/six-sines>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 128 MB |
-| Package | `klang/six-sines`, revision 2 |
+| Package | `klang/six-sines`, revision 3 |
 
 ## Good to know
 

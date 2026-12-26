@@ -2,15 +2,28 @@
 
 # CloudReverb
 
-**Endless, evolving spaces from a network of delays and diffusers.**
+**Huge, unusual spaces, with every stage of the reverb open to you.**
 
-![The CloudReverb window at its default settings](<1/media/editor.webp>)
+![A dark grey window divided into panels for delays, diffusion, shelf EQ, input, routing and a mixer. It has many flat blue knobs, orange routing blocks and four small faders.](<2/media/window.webp>)
+
+*Each panel is one stage; Route shows their order and Mixer sets the levels.*
 
 An algorithmic reverb for huge and unusual spaces, with every stage of its delay network open to adjustment.
 
 CloudReverb continues an admired open algorithm for lush, modulated reverb. A multitap delay and early diffusion feed up to a dozen late delay lines, each modulated and filtered, and the route between stages is yours to change.
 
 It rewards curiosity: small moves can turn a room into a drone. Start from a preset and change one section at a time.
+
+## Hear it
+
+- **Slow variation**: [without it](<2/media/slow-variation-before.flac>), [with it](<2/media/slow-variation.flac>). The notes blur into a long cloud. Set to: LineDecay 25.00 s, MainOut -6.00 dB.
+- **Quiet aria**: [without it](<2/media/quiet-aria-before.flac>), [with it](<2/media/quiet-aria.flac>). The tail wavers as it moves. Set to: LineModAmount 2.50 , LineModRate 2.00 Hz, MainOut -6.00 dB.
+
+## Good for
+
+- Huge spaces behind slow keys or guitar
+- Turning a few notes into a drone
+- Building unusual reverbs stage by stage
 
 ## What it offers
 
@@ -19,6 +32,17 @@ It rewards curiosity: small moves can turn a room into a drone. Start from a pre
 - Shelf equalization inside the feedback path
 - Switchable routing between stages
 - Mixer for dry, early and late levels
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| LineDecay | Makes the late tail ring longer. |
+| LineDelay | Lengthens the delay lines that build the late tail. |
+| MainOut | Raises the level of the late reverb. |
+| DryOut | Raises the level of the untouched sound. |
+| LateDiffusionFeedback | Feeds more of the late diffusion back into itself. |
+| LineModAmount | Adds more movement to the late delay lines. |
 
 ## Facts
 
@@ -37,7 +61,7 @@ It rewards curiosity: small moves can turn a room into a drone. Start from a pre
 | Newer versions are looked for at | [github.com/xunil-cloud/CloudReverb](<https://github.com/xunil-cloud/CloudReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 19 MB |
-| Package | `klang/cloudreverb`, revision 1 |
+| Package | `klang/cloudreverb`, revision 2 |
 
 ## Before it is installed
 

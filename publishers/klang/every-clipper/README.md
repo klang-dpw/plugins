@@ -4,13 +4,27 @@
 
 **Nine ways to clip a sound, side by side and at the same loudness.**
 
-![The Every Clipper window: a brushed grey faceplate with a wide row of green, yellow and red lamps, a small oscilloscope, four cream knobs, green readouts and a red jewel lamp.](<1/media/every-clipper.webp>)
+![A brushed grey metal faceplate with two rows of green, yellow and red level lamps, a small green oscilloscope at lower left, four cream knobs, green readouts at right and a red jewel lamp at top right.](<2/media/window.webp>)
+
+*The scope at lower left draws the clipping curve beside the drive knob.*
 
 For finding out which kind of clipping suits a drum bus, a bass or a finished mix. Every mode sits behind the same drive knob, and the level can stay equal so you compare the sound and not the volume.
 
 The modes run from hard and soft clipping through versions that favour the low end or one side of the wave, to folding shapes for sound design. Morph blends two of them.
 
 You can listen to only what the clipper takes away, let it match the loudness of the input, and end with a limiter that holds the true peak under zero.
+
+## Hear it
+
+- **Clipped studio drums**: [without it](<2/media/clipped-studio-drums-before.flac>), [with it](<2/media/clipped-studio-drums.flac>). The hits get flattened and the quieter details come forward. Set to: Mode Hard K, Drive +24.0 dB.
+- **Folded synth**: [without it](<2/media/folded-synth-before.flac>), [with it](<2/media/folded-synth.flac>). The synth line grows new, sharp overtones. Set to: Mode Foldback, Drive +24.0 dB.
+
+## Good for
+
+- Taming sharp peaks on a drum bus
+- Comparing clipping styles at equal level
+- Adding edge to a bass or mix
+- Folding synth lines into new shapes
 
 ## What it offers
 
@@ -20,6 +34,16 @@ You can listen to only what the clipper takes away, let it match the loudness of
 - Loudness matching
 - Loudness and clipping readouts
 - True peak limiter at the end
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Drive | Pushes the signal harder into the clipper. |
+| Mode | Picks which of the nine kinds of clipping is used. |
+| Delta | Lets you hear only what the clipper takes away. |
+| Mix | Blends more of the clipped sound with the untouched one. |
+| Output | Raises the level after the clipping. |
 
 ## Facts
 
@@ -39,7 +63,7 @@ You can listen to only what the clipper takes away, let it match the loudness of
 | Newer versions are looked for at | [github.com/Creme74/Every-Clipper](<https://github.com/Creme74/Every-Clipper>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/every-clipper`, revision 1 |
+| Package | `klang/every-clipper`, revision 2 |
 
 ## Before it is installed
 

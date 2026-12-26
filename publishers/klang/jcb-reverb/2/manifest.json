@@ -1,0 +1,341 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-reverb",
+  "revision": 2,
+  "product": {
+    "name": "JCBReverb",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "A stereo reverb with its own EQ and compressor for the tail.",
+    "summary": "For rooms and long tails on voices, instruments or a mix bus. The echo sound can be shaped with a three-band EQ and a compressor without adding other plugins.",
+    "description": "It is a classic digital reverb design with controls for size, early reflections, damping and stereo width. Freeze holds the tail as a pad that goes on.\n\nThe EQ and compressor work only on the reverb, and a pump option lets the compressor move it. A display shows the spectrum or waveform, and you can compare two settings.",
+    "features": [
+      "Size, reflections and damping",
+      "Three-band EQ on the tail",
+      "Compressor on the tail, with pump",
+      "Freeze",
+      "Factory and user presets",
+      "A/B and undo"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Needs macOS 12 or later, though the maker’s page says older."
+    ],
+    "goodFor": [
+      "Long tails on a voice without mud",
+      "Shaping the reverb without extra plugins",
+      "Rooms that pump with the drums",
+      "Holding a tail as a pad"
+    ],
+    "controls": [
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more reverb and less dry sound."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the room larger and the tail longer."
+      },
+      {
+        "name": "Damping",
+        "does": "Darkens the tail by damping it more."
+      },
+      {
+        "name": "HPF",
+        "does": "Removes more low end when the filters are on."
+      },
+      {
+        "name": "Reflections",
+        "does": "Sets how much of the early reflections you hear."
+      },
+      {
+        "name": "Ratio",
+        "does": "Makes the compressor hold the tail down harder."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the tail so it goes on as a pad."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBReverb"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBReverb/blob/v1.0.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "json-parser",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1afc65c0e78f1008724dfbac4cf00c4bb339b8ffaee8d796051140e36373603f",
+      "bytes": 68060,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2520,
+      "height": 720,
+      "alt": "A wide, low window shading from purple to teal. Reverb knobs sit left, a glowing green waveform in the middle, dimmed EQ knobs right, and level meters at both ends.",
+      "caption": "Reverb knobs are on the left, filters on top and the tail's EQ on the right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "75d092564c6c007f5c6325c418b88d1e287f45a363f816badee4ba8ebda212d1",
+      "bytes": 554543,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clear voice",
+      "alt": "A long tail with its lows cut follows the words.",
+      "plugin": "JCBReverb",
+      "version": "1.0.2",
+      "settings": "Filters On, HPF 500, Size 3.00, Dry/Wet 45%",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "415518229",
+            "name": "Filters",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "102642155",
+            "name": "HPF",
+            "value": 0.4956824481487274,
+            "says": "500"
+          },
+          {
+            "id": "834340763",
+            "name": "Size",
+            "value": 0.7435896992683411,
+            "says": "3.00"
+          },
+          {
+            "id": "1582956632",
+            "name": "Dry/Wet",
+            "value": 0.45487500000000003,
+            "says": "45%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4536:436f6556"
+      }
+    },
+    {
+      "sha256": "2fe2f5484cd0478a85bb8ccd162e512564333a0626aeb83cd34bb58b0ad5f9e1",
+      "bytes": 537766,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "e3c309c6713ac9430ce09da0c6a35e1e97915fa076b4e1386d2df1049a824e15",
+      "bytes": 617828,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Pumping room",
+      "alt": "The room swells and ducks around the hits.",
+      "plugin": "JCBReverb",
+      "version": "1.0.2",
+      "settings": "Comp On, Pump On, Threshold -36.0, Ratio 10.0, Size 2.50, Dry/Wet 45%",
+      "matched": true,
+      "before": "2fe2f5484cd0478a85bb8ccd162e512564333a0626aeb83cd34bb58b0ad5f9e1",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "726407826",
+            "name": "Comp",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1378216399",
+            "name": "Pump",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "109118084",
+            "name": "Threshold",
+            "value": 0.4000000059604645,
+            "says": "-36.0"
+          },
+          {
+            "id": "521245792",
+            "name": "Ratio",
+            "value": 0.4736842215061188,
+            "says": "10.0"
+          },
+          {
+            "id": "834340763",
+            "name": "Size",
+            "value": 0.615384578704834,
+            "says": "2.50"
+          },
+          {
+            "id": "1582956632",
+            "name": "Dry/Wet",
+            "value": 0.45487500000000003,
+            "says": "45%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4536:436f6556"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "v1.0.2",
+    "publishedAt": "2025-12-18",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBReverb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBReverb.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 25544780,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756678:436f4536:436f6556",
+            "name": "JCBReverb",
+            "plugin": "JCBReverb"
+          }
+        ]
+      },
+      {
+        "name": "JCBReverb.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 26189650,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4536",
+            "name": "JCBReverb",
+            "plugin": "JCBReverb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 34589322,
+          "sha256": "604d00333d5307a893c5dac4aab139027f62999543bba8765bd7b58b40b744cd",
+          "url": "https://github.com/cjitter/JCBReverb/releases/download/v1.0.2/JCBReverb-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBReverb.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBReverb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBReverb",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBReverb"
+      }
+    ]
+  }
+}

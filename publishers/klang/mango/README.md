@@ -4,13 +4,21 @@
 
 **A step sequencer for effects that you draw in time with the song.**
 
-![The Mango window with a pattern: six coloured lanes of effect blocks, one for each effect, and the settings of the chosen block at the right](<2/media/mango.webp>)
+![A dark window with six coloured lanes of effect blocks labelled Freeze, Gater, Grain, Delay, Dist and Filter, three round knobs at the top right, the chosen lane's settings below them and lane mixers at the bottom.](<3/media/window.webp>)
+
+*Each coloured lane is one effect; its blocks show the steps where it is on.*
 
 For turning a loop or a held chord into something that moves. Draw blocks on up to eight lanes and each one switches an effect on for exactly those steps.
 
 Gates, grains, delays, distortion, filter sweeps, freezes and more each get their own lane, and lanes can run in series or side by side on separate buses.
 
 Random choices follow a seed, so a pattern you like plays the same way every time. You can draw something simple in a minute.
+
+## Good for
+
+- Turning a loop into a moving pattern
+- Stutters and freezes on exact steps
+- Filter sweeps drawn in time with the song
 
 ## What it offers
 
@@ -20,6 +28,14 @@ Random choices follow a seed, so a pattern you like plays the same way every tim
 - Settings can be changed for single blocks
 - Repeatable randomness from a seed
 - Factory and user presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Seed | Picks a different, repeatable set of random choices. |
+| L7 Dist Drive | Drives the distortion on lane seven harder. |
+| L1 Quantizer Downsample | Makes lane one's quantizer sound rougher. |
 
 ## Facts
 
@@ -38,7 +54,7 @@ Random choices follow a seed, so a pattern you like plays the same way every tim
 | Newer versions are looked for at | [github.com/odoare/Mango](<https://github.com/odoare/Mango>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/mango`, revision 2 |
+| Package | `klang/mango`, revision 3 |
 
 ## Before it is installed
 

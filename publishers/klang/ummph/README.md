@@ -4,13 +4,27 @@
 
 **Crushes a drum room mic until the room breathes.**
 
-![The Ummph window: black stitched leather with a script nameplate, four large knobs for crush, drive, tone and mix, three small ones below, a toggle marked Smash and two level bars.](<1/media/ummph.webp>)
+![A black stitched leather window with a cream script nameplate, four large knobs in a row, three small knobs below, a metal toggle switch and two level bars at lower right.](<2/media/window.webp>)
+
+*Four large knobs set crush, drive, tone and mix; the bars show squeeze and output.*
 
 For the drum sound where every hit is clamped hard and the room swells up behind it. Put it on the room microphone, turn Crush until the meter swings, and set how soon the room comes back.
 
 Crush sets how hard it squeezes, Breathe how fast the room returns, and Drive adds grit after that. Smash switches between an extreme, biting version and a clean, quick limiter.
 
 A low cut keeps the kick from making everything duck, and Tone tames bright cymbals. Mix blends in the untouched drums, in time, for a softer touch on the whole kit.
+
+## Hear it
+
+- **Breathing room**: [without it](<2/media/breathing-room-before.flac>), [with it](<2/media/breathing-room.flac>). The room swells up after every hit. Set to: Crush 8.0, Breathe 200 ms.
+- **Blended squeeze**: [without it](<2/media/blended-squeeze-before.flac>), [with it](<2/media/blended-squeeze.flac>). The kit gets denser while the untouched hits remain. Set to: Crush 8.0, Smash Off, Mix 60 %.
+
+## Good for
+
+- Crushing a drum room microphone
+- Making the room swell behind each hit
+- Adding grit and weight to drums
+- Blending heavy squeeze under a whole kit
 
 ## What it offers
 
@@ -19,6 +33,18 @@ A low cut keeps the kick from making everything duck, and Tone tames bright cymb
 - Smash switch for the extreme version
 - Low cut ahead of the squeeze
 - Meters for squeeze and output
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Crush | Squeezes the sound harder. |
+| Breathe | Makes the room take longer to swell back. |
+| Drive | Adds more grit after the squeeze. |
+| Tone | Makes the top end brighter. |
+| Low Cut | Stops more of the low end from triggering the squeeze. |
+| Mix | Blends in more of the squeezed sound. |
+| Smash | Switches from a clean limiter to the extreme, biting version. |
 
 ## Facts
 
@@ -36,7 +62,7 @@ A low cut keeps the kick from making everything duck, and Tone tames bright cymb
 | Newer versions are looked for at | [github.com/rafetangorra-tech/ummph](<https://github.com/rafetangorra-tech/ummph>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/ummph`, revision 1 |
+| Package | `klang/ummph`, revision 2 |
 
 ## Good to know
 

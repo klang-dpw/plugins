@@ -1,0 +1,123 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "TopModel",
+    "maker": "mtyas",
+    "tagline": "A synthesizer that builds each note from a model of something struck, plucked or bowed.",
+    "summary": "For keys, plucked strings, mallets, basses and drones that answer to how hard you play. You choose what excites the sound, what vibrates and what it sits in, and every note is computed as you play it.",
+    "description": "Hit, pick, bow or shower a string, tine, bar, skin or plate with grains. Put it in a body, or load a recording of your own as one, and pick how it is picked up. Preamp, modulation and reverb finish it.\n\nEach section draws what it does, and you can drag the drawing to change it. There are 208 presets to start from.",
+    "features": [
+      "Four exciters and seven kinds of vibrating body",
+      "Morph from one resonator into another while it rings",
+      "Strings that pass vibration to each other",
+      "MPE, tuning files and shared microtuning",
+      "Right-click MIDI learn",
+      "208 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Physical modelling"
+    ],
+    "notes": [
+      "There is no Audio Unit, only VST3, CLAP and a standalone app, so some hosts will not load it."
+    ],
+    "goodFor": [
+      "Keys and mallets that answer to playing strength",
+      "Plucked strings and basses with a physical feel",
+      "Bowed drones that change while they ring",
+      "Building instruments that could not exist"
+    ],
+    "controls": [
+      {
+        "name": "Exciter Type",
+        "does": "Chooses whether the sound is struck, plucked, bowed or showered."
+      },
+      {
+        "name": "Resonator Type",
+        "does": "Chooses what vibrates, such as a string or a plate."
+      },
+      {
+        "name": "Exciter Hardness",
+        "does": "Makes the exciter harder."
+      },
+      {
+        "name": "Decay Time",
+        "does": "Lets each note ring longer."
+      },
+      {
+        "name": "Brightness",
+        "does": "Brings out more of the high partials."
+      },
+      {
+        "name": "Body Mix",
+        "does": "Lets you hear more of the body around the resonator."
+      },
+      {
+        "name": "Morph",
+        "does": "Moves the sound from one resonator towards the second."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/mtyas/TopModel/blob/v1.1.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/TopModel"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a drawn vibrating line across the top, below it panels for exciter, resonator, body, pickup, preamp, modulation and reverb with coloured knobs and graphs, and a keyboard.",
+      "credit": "Klang",
+      "caption": "The top drawing shows the vibrating body, with the hammer and pickup marked on it."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Slapped bass",
+      "listen": "A low plucked line with short, hard notes.",
+      "program": "Slap Carbon",
+      "set": [],
+      "play": {
+        "notes": "bass-growl.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Wooden bars",
+      "listen": "Struck bars over a marimba resonator, soft and hard.",
+      "set": [
+        "Exciter Type=Strike",
+        "Resonator Type=Free Bar",
+        "Body Type=Marimba Resonator",
+        "Exciter Hardness=0.55",
+        "Decay Time=2.00",
+        "Reverb Mix=0.22"
+      ],
+      "play": {
+        "notes": "pluck.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Bowed string",
+      "listen": "A bowed string draws a slow line.",
+      "set": [
+        "Exciter Type=Bow",
+        "Resonator Type=String",
+        "Body Type=Violin Body",
+        "Pickup Type=Microphone",
+        "Reverb Mix=0.25"
+      ],
+      "play": {
+        "notes": "flute.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

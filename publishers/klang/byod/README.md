@@ -4,13 +4,22 @@
 
 **Build your own distortion by wiring circuits on a board.**
 
-![The BYOD window with a chain on its board: an input, four coloured circuit modules joined by cables, and an output. An earlier version](<2/media/editor.webp>)
+![A dark board with coloured modules joined by cables, from a yellow input on the left to a blue output on the right. Each module has large grey knobs.](<3/media/window.webp>)
+
+*Follow the cables from input to output; each coloured box is one module with its own knobs.*
 
 A modular board for distortion: place drives, filters, amps and utilities, wire them in any order and save the result as your own pedal.
 
 BYOD opens with an input, an output and an empty board between them. Add modules, from modelled analog circuits to purely digital shapes, and patch them in series, in parallel or around a crossover.
 
 It is a pedalboard for people who like to take pedals apart. Presets show useful starting points, and each module has an information page that credits its source.
+
+## Good for
+
+- Building a distortion pedal of your own
+- Running two drive circuits side by side
+- Learning what each part of a pedal does
+- Trying unusual orders of drive, tone and amp
 
 ## What it offers
 
@@ -20,6 +29,12 @@ It is a pedalboard for people who like to take pedals apart. Presets show useful
 - Splitters and mixers for parallel paths
 - Oversampling
 - Presets to learn from
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Out Gain | Raises the level of everything that leaves the board. |
 
 ## Facts
 
@@ -40,7 +55,7 @@ It is a pedalboard for people who like to take pedals apart. Presets show useful
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/BYOD](<https://github.com/Chowdhury-DSP/BYOD>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 74 MB |
-| Package | `klang/byod`, revision 2 |
+| Package | `klang/byod`, revision 3 |
 
 ## Without an installer
 

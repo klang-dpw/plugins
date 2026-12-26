@@ -1,0 +1,114 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Aelapse",
+    "maker": "smiarx",
+    "tagline": "Tape echo and spring reverb, side by side in one calm window.",
+    "summary": "A tape delay paired with a spring reverb, each with its own character controls, for anything from guitar ambience to dub-style throws.",
+    "description": "Aelapse joins two old friends. The delay half has the wow, drive and gentle filtering of tape, with sync when you want it. The reverb half models a spring tank, with length, scatter and chaos for how wild the spring gets.\n\nUse either half alone or run the echoes into the springs. Small amounts give a guitar a place to sit, and large ones turn a snare into an event.",
+    "features": [
+      "Tape delay with drift, drive and filters",
+      "Spring reverb with length, damp, scatter and chaos",
+      "Each half can be switched off",
+      "Tempo sync",
+      "Resizable interface with a live spring display"
+    ],
+    "categories": [
+      "Delay",
+      "Reverb"
+    ],
+    "notes": [
+      "The bundles of release 1.0.1 report version 1.0.0."
+    ],
+    "goodFor": [
+      "Guitar ambience that needs a place to sit",
+      "Dub throws that run into springs",
+      "Turning a single snare hit into an event"
+    ],
+    "controls": [
+      {
+        "name": "Delay Dry/Wet",
+        "does": "Brings the echoes forward against the sound you play."
+      },
+      {
+        "name": "Delay Feedback",
+        "does": "Makes the echoes repeat more times before they die away."
+      },
+      {
+        "name": "Delay Seconds",
+        "does": "Lengthens the time between one echo and the next."
+      },
+      {
+        "name": "Delay Drift",
+        "does": "Adds more tape-like wavering to the echoes."
+      },
+      {
+        "name": "Reverb Dry/Wet",
+        "does": "Brings the spring reverb forward against the sound you play."
+      },
+      {
+        "name": "Reverb Decay",
+        "does": "Makes the spring tail ring for longer."
+      },
+      {
+        "name": "Reverb Chaos",
+        "does": "Makes the spring behave more wildly."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/smiarx/aelapse",
+    "manual": null,
+    "source": "https://github.com/smiarx/aelapse"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark grey frame around a pale blue delay half and a pale pink reverb half, each with a large grey knob and several smaller ones. A drawing of coiled springs sits at the top right.",
+      "credit": "smiarx (GPL-3.0)",
+      "caption": "Delay knobs sit on the blue side, reverb knobs on the pink, with the springs drawn at right."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Dub guitar echoes",
+      "listen": "Each phrase repeats behind itself, darker than the original.",
+      "set": [
+        "Delay Seconds=0.360",
+        "Delay Dry/Wet=40.0",
+        "Delay Feedback=65.0",
+        "Delay Lowpass=3000",
+        "Delay Drift=20.0",
+        "Reverb Active=Off"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Spring tank guitar",
+      "listen": "The spring tail that follows the notes.",
+      "set": [
+        "Delay Dry/Wet=0.0",
+        "Reverb Dry/Wet=45.0",
+        "Reverb Decay=4.000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

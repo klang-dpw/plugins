@@ -4,13 +4,22 @@
 
 **One held chord, four arpeggios that drift apart and meet again.**
 
-![The valence window: coloured orbits around a cluster of spheres like an atom, with shape controls, layer switches and harmony settings on the right.](<1/media/valence.webp>)
+![A dark blue window with coloured orbits around a glowing centre like an atom at the left, and shape knobs, four layer switches and harmony settings at the right.](<2/media/window.webp>)
+
+*The orbits are the layers; the count at the top tells when they line up again.*
 
 For patterns that keep changing under your hands, in techno, house, drum and bass or ambient. It plays no sound itself; it arpeggiates your chord into other instruments.
 
 Each of the four layers has its own length, speed, pattern and MIDI channel, so they slide against each other. The window counts the bars until they line up again.
 
 Step rows add accents, ties, ratchets and chance. It can fill out a chord from one or two keys, or walk through chords by itself.
+
+## Good for
+
+- Techno or house patterns from one chord
+- Slowly shifting ambient arpeggios
+- Feeding four synths with interlocking lines
+- Jamming chord changes with one or two keys
 
 ## What it offers
 
@@ -20,6 +29,18 @@ Step rows add accents, ties, ratchets and chance. It can fill out a chord from o
 - Chord completion and auto harmony
 - MIDI ports, clock and capture
 - 43 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Layer 1 Pattern | Chooses the order in which the first layer plays notes. |
+| Layer 1 Rate | Sets how fast the first layer steps. |
+| Layer 1 Length | Sets how many steps pass before the first layer repeats. |
+| Layer 1 Gate | Makes the first layer’s notes last longer. |
+| Complete | Fills out a chord from the keys you hold. |
+| Harmony | Switches between your chords and ones it walks through itself. |
+| Latch | Keeps the chord going after you let go. |
 
 ## Facts
 
@@ -39,7 +60,7 @@ Step rows add accents, ties, ratchets and chance. It can fill out a chord from o
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 25 MB |
-| Package | `klang/valence`, revision 1 |
+| Package | `klang/valence`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,27 @@
 
 **Draw the volume: gates, pumping and tremolo on a grid.**
 
-![The GATE-12 window at its default settings](<1/media/editor.webp>)
+![A black window with orange buttons, a row of numbered patterns and seven round knobs. The lower half is a large grid with a white triangular volume shape drawn on it.](<2/media/window.webp>)
+
+*The line on the grid is the volume over time; drag its points to reshape it.*
 
 A volume-shaping effect with an envelope you draw, for side-chain style pumping, rhythmic gates and custom tremolo.
 
 GATE-12 is the quickest way to put a shape on volume. Draw a dip for kick-style pumping, a staircase for a stutter or a smooth curve for tremolo, then lock it to the beat.
 
 Trigger it from the host, from MIDI or from the transients of the audio itself. Twelve patterns sit on the keyboard, ready for a change in the next section.
+
+## Hear it
+
+- **Held strings**: [without it](<2/media/held-strings-before.flac>), [with it](<2/media/held-strings.flac>). The held orchestra is cut into an even pulse. Set to: Trigger Free, Sync Rate Hz, Rate Hz 2.00000. It is not made equally loud.
+- **Guitar tremolo**: [without it](<2/media/guitar-tremolo-before.flac>), [with it](<2/media/guitar-tremolo.flac>). The volume flutters quickly under the playing. Set to: Trigger Free, Sync Rate Hz, Rate Hz 6.00000, Min 0.15. It is not made equally loud.
+
+## Good for
+
+- Side-chain style pumping without a side-chain
+- Cutting held chords into a rhythm
+- Drawing your own tremolo shape
+- Changing the pattern for a new section
 
 ## What it offers
 
@@ -20,6 +34,19 @@ Trigger it from the host, from MIDI or from the transients of the audio itself. 
 - Paint mode and step sequencer
 - Stereo offset and smoothing
 - Waveform display before and after
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Sync | Chooses how long one pass of the drawn shape lasts. |
+| Trigger | Chooses what starts the shape: tempo, MIDI, audio or free running. |
+| Pattern | Switches between the twelve drawn shapes. |
+| Min | Raises the quietest level the shape can reach. |
+| Attack | Makes the volume rise more gently. |
+| Release | Makes the volume fall more gently. |
+| Smooth | Rounds off the sharp corners of the volume changes. |
+| Mix | Applies the shape more strongly over the original. |
 
 ## Facts
 
@@ -38,7 +65,7 @@ Trigger it from the host, from MIDI or from the transients of the audio itself. 
 | Newer versions are looked for at | [github.com/tiagolr/gate12](<https://github.com/tiagolr/gate12>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/gate-12`, revision 1 |
+| Package | `klang/gate-12`, revision 2 |
 
 ## Before it is installed
 

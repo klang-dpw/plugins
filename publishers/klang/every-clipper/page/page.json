@@ -1,0 +1,108 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Every Clipper",
+    "maker": "Anotr Fuckn Plugn",
+    "tagline": "Nine ways to clip a sound, side by side and at the same loudness.",
+    "summary": "For finding out which kind of clipping suits a drum bus, a bass or a finished mix. Every mode sits behind the same drive knob, and the level can stay equal so you compare the sound and not the volume.",
+    "description": "The modes run from hard and soft clipping through versions that favour the low end or one side of the wave, to folding shapes for sound design. Morph blends two of them.\n\nYou can listen to only what the clipper takes away, let it match the loudness of the input, and end with a limiter that holds the true peak under zero.",
+    "features": [
+      "Nine modes, and a blend of two",
+      "Equal level while you turn the drive",
+      "Listen to what is removed",
+      "Loudness matching",
+      "Loudness and clipping readouts",
+      "True peak limiter at the end"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Limiter",
+      "Mastering"
+    ],
+    "notes": [
+      "Looks for a new version by itself, at most once a day when its window opens. It asks GitHub and sends nothing about you. Turn it off in the menu under ‘Check for updates automatically’.",
+      "Adds about 8.5 ms of delay."
+    ],
+    "goodFor": [
+      "Taming sharp peaks on a drum bus",
+      "Comparing clipping styles at equal level",
+      "Adding edge to a bass or mix",
+      "Folding synth lines into new shapes"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Pushes the signal harder into the clipper."
+      },
+      {
+        "name": "Mode",
+        "does": "Picks which of the nine kinds of clipping is used."
+      },
+      {
+        "name": "Delta",
+        "does": "Lets you hear only what the clipper takes away."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends more of the clipped sound with the untouched one."
+      },
+      {
+        "name": "Output",
+        "does": "Raises the level after the clipping."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Creme74/Every-Clipper",
+    "manual": "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/docs/manual/Every%20Clipper%20Manual.pdf",
+    "source": "https://github.com/Creme74/Every-Clipper"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A brushed grey metal faceplate with two rows of green, yellow and red level lamps, a small green oscilloscope at lower left, four cream knobs, green readouts at right and a red jewel lamp at top right.",
+      "credit": "Klang",
+      "caption": "The scope at lower left draws the clipping curve beside the drive knob."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Clipped studio drums",
+      "listen": "The hits get flattened and the quieter details come forward.",
+      "set": [
+        "Mode=Hard K",
+        "Drive=+24.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Folded synth",
+      "listen": "The synth line grows new, sharp overtones.",
+      "set": [
+        "Mode=Foldback",
+        "Drive=+24.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

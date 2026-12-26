@@ -4,13 +4,22 @@
 
 **Bend time with a drawn curve: scratches, stutters and half-speed.**
 
-![The TIME-12 window with a pattern: a line of steps and curves that bends the time, drawn over the sound in green. An earlier version](<2/media/editor.webp>)
+![A black and green window with pattern numbers and tools on top and a large grid below, holding a white line of steps, zigzags and curves over a green waveform.](<3/media/window.webp>)
+
+*The white line is the time curve: steps stutter, and curves bend the speed.*
 
 A delay whose time follows a pattern you draw, for tape stops, scratches, repeats and half-time effects.
 
 TIME-12 moves the playback position along a curve. A rising line repeats, a falling one speeds up, and steps stutter. It is an easy way to add fills to a loop without editing audio.
 
 Patterns follow the beat, MIDI or transients, and twelve of them can be switched from the keyboard.
+
+## Good for
+
+- Fills from a loop without editing audio
+- Tape stops and scratches on a beat
+- Half-time breakdowns
+- Switching stutter patterns from a keyboard
 
 ## What it offers
 
@@ -19,6 +28,16 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 - Host sync, free rate, MIDI and audio triggers
 - Paint mode, sequencer and randomizer
 - Factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Pattern | Switches between twelve drawn time curves. |
+| Sync | Sets how long one pass of the curve lasts. |
+| Trigger | Chooses whether the beat, MIDI or audio starts the pattern. |
+| Mix | Blends in more of the bent sound. |
+| Pattern Sync | Sets when a change of pattern takes effect, in beats. |
 
 ## Facts
 
@@ -37,7 +56,7 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 | Newer versions are looked for at | [github.com/tiagolr/time12](<https://github.com/tiagolr/time12>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/time-12`, revision 2 |
+| Package | `klang/time-12`, revision 3 |
 
 ## Before it is installed
 

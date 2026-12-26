@@ -4,13 +4,26 @@
 
 **A tube amplifier that goes from glassy clean to thick drive.**
 
-![The Swanky Amp Free window at its default settings, with a signal playing](<1/media/swanky-amp-free.webp>)
+![A dark grey window in six boxes: levels, cabinet, preamp, staging, power amp and tone, filled with silver knobs, with level meters at the top left and a few red accents.](<2/media/window.webp>)
+
+*Preamp and power amp are on the left; cabinet, staging and tone on the right.*
 
 For guitar that should answer to how hard you play. Set how many stages the preamp has, push the power amp, and let it sag.
 
 Instead of copying one amplifier it models tubes, tone stack and power stage, and gives you the controls to build your own from them. Stages, Overhead and Low Cut decide how the drive builds up, Tight and Sag how it feels.
 
 A cabinet is built in, with brightness and distance, and can be switched off if you use one of your own.
+
+## Hear it
+
+- **Glassy guitar**: [without it](<2/media/glassy-guitar-before.flac>), [with it](<2/media/glassy-guitar.flac>). The direct guitar now sounds through an amp and cabinet. Set to: Preamp Drive -0.80, Power Drive -0.60.
+- **Thick drive**: [without it](<2/media/thick-drive-before.flac>), [with it](<2/media/thick-drive.flac>). The same guitar is pushed into thick drive. Set to: Preamp Drive 0.60, Power Drive 0.40, Stages 4.00.
+
+## Good for
+
+- A direct guitar that needs an amp
+- Clean tones that answer to your playing
+- Building your own drive, stage by stage
 
 ## What it offers
 
@@ -20,6 +33,18 @@ A cabinet is built in, with brightness and distance, and can be switched off if 
 - Built-in cabinet you can switch off
 - Ten factory presets
 - Automatic or fixed oversampling
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Preamp Drive | Drives the preamp harder, for more distortion. |
+| Stages | Adds preamp stages that build up the drive. |
+| Power Drive | Pushes the power amp harder. |
+| Power Sag | Makes the power amp feel spongier. |
+| Preamp Tight | Makes the preamp's response tighter. |
+| Presence | Adds more bite in the upper range. |
+| Cabinet Distance | Moves the sound further from the cabinet. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ A cabinet is built in, with brightness and distance, and can be switched off if 
 | Newer versions are looked for at | [github.com/resonantdsp/SwankyAmp](<https://github.com/resonantdsp/SwankyAmp>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 106 MB |
-| Package | `klang/swanky-amp-free`, revision 1 |
+| Package | `klang/swanky-amp-free`, revision 2 |
 
 ## Good to know
 

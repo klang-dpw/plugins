@@ -4,13 +4,28 @@
 
 **A synth that sings, mumbles and talks in FM and formants.**
 
-![The ATFS1 window: a silver rack front with a small green screen on top, then a preset list, large green graphs of the algorithm and spectrum, a few knobs and a keyboard.](<1/media/atfs1.webp>)
+![A silver rack front with a small green screen and black knobs, above a dark editor with a preset list, two large green graphs, a column of small knobs and a keyboard.](<2/media/window.webp>)
+
+*The large green graphs show how the eight operators connect and the spectrum coming out.*
 
 For vowel choirs, talking basses and glassy keys that ordinary synths struggle to make. It recreates a Japanese rack synthesizer of 1998 that builds its sounds from FM and formants.
 
 Where the old box hid everything behind a tiny screen, here the algorithm, the envelopes and each operator’s spectrum are drawn large. A small front panel still works above the editor.
 
 Formant sequences make a held key pronounce syllables. Drop in a recording to make a new one from your own voice, or load sound files made for the original.
+
+## Hear it
+
+- **Vowel choir**: [listen](<2/media/vowel-choir.flac>), [the notes](<2/media/vowel-choir.mid>). Slow chords sung on vowels without a recording. Set to: Vowel Choir.
+- **Talking keys**: [listen](<2/media/talking-keys.flac>), [the notes](<2/media/talking-keys.mid>). Each held key runs through its own syllables. Set to: Talking Formants.
+- **Glassy keys**: [listen](<2/media/glassy-keys.flac>), [the notes](<2/media/glassy-keys.mid>). Seventh chords with a small melody on top. Set to: Tine Piano.
+
+## Good for
+
+- Vowel choirs held under a song
+- Bass lines that seem to talk
+- Glassy keys out of the ordinary
+- Words and syllables from a held key
 
 ## What it offers
 
@@ -20,6 +35,18 @@ Formant sequences make a held key pronounce syllables. Drop in a recording to ma
 - Imports and exports the original’s sysex
 - Built-in effects
 - 32 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Formant | Shifts the vowel-like peaks of the sound upward. |
+| FM | Makes the operators modulate harder, adding overtones. |
+| Fseq Speed | Makes the formant sequence pronounce its syllables faster. |
+| Cutoff | Opens the filter, letting more highs through. |
+| Resonance | Emphasises the filter's edge more sharply. |
+| Attack | Makes each note fade in more slowly. |
+| Release | Lets notes ring longer after the keys are let go. |
 
 ## Facts
 
@@ -39,7 +66,7 @@ Formant sequences make a held key pronounce syllables. Drop in a recording to ma
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 55 MB |
-| Package | `klang/atfs1`, revision 1 |
+| Package | `klang/atfs1`, revision 2 |
 
 ## Before it is installed
 

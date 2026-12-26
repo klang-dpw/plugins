@@ -2,15 +2,23 @@
 
 # TapeMachine 2
 
-**Two studio tape decks with real meters and real choices.**
+**Two studio tape decks, with real choices of tape and speed.**
 
-![The TapeMachine 2 window at its default settings](<1/media/editor.webp>)
+![A silver rack panel with two large cream VU meters, a row of drop-down menus for machine, tape speed and tape type among others, and knobs for gain, bias, noise, wow, flutter and filters.](<2/media/window.webp>)
+
+*Two VU meters on top, the deck and tape choices beneath, and the knobs below.*
 
 A studio tape machine with Swiss and American deck models, several tape formulations and speeds, and a front panel dominated by two large VU meters.
 
 TapeMachine 2 asks the questions an engineer would: which deck, which tape, what speed, which equalization standard. The Swiss deck leans precise, the American one fuller, and speeds from slow to 30 inches per second move the low-frequency bump and the top end.
 
 Link input and output to hear more drive at the same level. The advanced page opens calibration, crosstalk, head width and a four-band reproduce equalizer.
+
+## Good for
+
+- Softening drum hits by driving tape
+- Adding wow and flutter to keys
+- Choosing a tape deck sound for a mix
 
 ## What it offers
 
@@ -21,6 +29,17 @@ Link input and output to hear more drive at the same level. The advanced page op
 - Linked input and output gain
 - Four-band reproduce equalizer
 - Calibrated factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Input Gain | Drives the tape harder. |
+| Wow | Adds a slower, deeper pitch wobble. |
+| Flutter | Adds a faster pitch flutter. |
+| Noise Amount | Raises the tape noise. |
+| Highpass Freq | Cuts more of the low end. |
+| Output Gain | Raises the output level. |
 
 ## Facts
 
@@ -39,7 +58,7 @@ Link input and output to hear more drive at the same level. The advanced page op
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/tapemachine-2`, revision 1 |
+| Package | `klang/tapemachine-2`, revision 2 |
 
 ## Before it is installed
 

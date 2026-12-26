@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "ff0a55e6a141d1577421b5225f93e1971362894b977aa8f2f255286d0a48f92f",
+      "key": "1ce558dabd9f5c44d9e3a6fd783d42b2b1bf976f4e251f5e919bd3f8688c92bb",
+      "material": {
+        "name": "dusty-head-nod.mid",
+        "sha256": "0e7d873940c6974d597bf91255f7780a2601a449818ff8020ab4acb021496bcb",
+        "from": 0,
+        "seconds": 10.434782608695652
+      },
+      "format": "VST3",
+      "nativeId": "abcdef019182faeb4d7479734d746472",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 6.09
+      },
+      "madeWith": "klang-feed 0.2.0"
+    },
+    {
+      "sha256": "eaaf293d06cc078adb9ab952c4867c51af126ecea41dab3856530cfc61947996",
+      "key": "75a8d314c18f3f361f0c0a80cda4e50eff388b7443812ce2fca63564079d59bc",
+      "material": {
+        "name": "deep-dub-pulse.mid",
+        "sha256": "a7f589c357c7b0336797b52063f573866c949e2f0e9c7196e26db53f60975488",
+        "from": 0,
+        "seconds": 7.868852459016393
+      },
+      "format": "VST3",
+      "nativeId": "abcdef019182faeb4d7479734d746472",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 2.259
+      },
+      "madeWith": "klang-feed 0.2.0"
+    }
+  ]
+}

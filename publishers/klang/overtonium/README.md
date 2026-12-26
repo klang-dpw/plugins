@@ -2,15 +2,30 @@
 
 # Overtonium
 
-**Thirty-two sine waves on a mixing desk.**
+**An additive synthesizer with thirty-two sine waves on a mixing desk.**
 
-![The Overtonium window: a mixer with thirty-two coloured channels](<1/media/overtonium.webp>)
+![A dark mixer with thirty-two narrow channels in blue, red, pink and yellow, each a column of small knobs with a fader at the bottom, and effect controls along the top.](<2/media/window.webp>)
+
+*Each numbered column is one harmonic, with its own knobs and level fader at the bottom.*
 
 Build a sound one harmonic at a time, each with its own level, tuning, envelope and movement. Good for organs, glassy pads and tones that slowly come apart into chords.
 
 An additive synthesizer usually hides its many parts. This one lays them out as a mixer: a channel for each harmonic, coloured by its interval, with the same controls on every strip.
 
 Start with the tuning knobs. At one end every harmonic fits the note exactly and they melt into one tone; at the other each moves to the nearest key of the piano, and the same sound opens into a chord. Resonating strings, echo, reverb and a choice of output colours come after the mixer.
+
+## Hear it
+
+- **Drawbar walk**: [listen](<2/media/drawbar-walk.flac>), [the notes](<2/media/drawbar-walk.mid>). Full organ chords built from sine waves. Set to: Drawbar Organ.
+- **Glass singing**: [listen](<2/media/glass-singing.flac>), [the notes](<2/media/glass-singing.mid>). Slow chords with a glassy, moving tone. Set to: Glass Armonica.
+- **Little music box**: [listen](<2/media/little-music-box.flac>), [the notes](<2/media/little-music-box.mid>). High notes struck and left to ring. Set to: Music Box.
+
+## Good for
+
+- Organ tones built harmonic by harmonic
+- Glassy pads for slow music
+- Tones that slowly open into chords
+- Trying historical and unusual tunings
 
 ## What it offers
 
@@ -20,6 +35,17 @@ Start with the tuning knobs. At one end every harmonic fits the note exactly and
 - Resonator, echo, reverb and output colours
 - 54 factory presets
 - MPE
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| H3 Level | Adds more of the third harmonic to the tone. |
+| H3 Tune | Moves the third harmonic from piano tuning toward a pure fit. |
+| Character | Chooses the colour of the output, from pure to driven kinds. |
+| Resonator Mix | Adds more of the resonating strings. |
+| Echo Mix | Makes the echoes louder. |
+| Reverb Mix | Adds more reverb around the sound. |
 
 ## Facts
 
@@ -40,7 +66,7 @@ Start with the tuning knobs. At one end every harmonic fits the note exactly and
 | Newer versions are looked for at | [github.com/benjamindehli/overtonium](<https://github.com/benjamindehli/overtonium>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/overtonium`, revision 1 |
+| Package | `klang/overtonium`, revision 2 |
 
 ## Good to know
 

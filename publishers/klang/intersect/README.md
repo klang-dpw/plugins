@@ -4,13 +4,22 @@
 
 **Chop loops and songs into slices, and play them from the keys.**
 
-![The INTERSECT window with a drum loop cut into eight slices](<1/media/intersect.webp>)
+![A dark window with a light blue waveform of drum hits cut into eight numbered, coloured slices. Below it are buttons for slicing and panels for time and pitch, filter, amp and playback.](<2/media/window.webp>)
+
+*The numbered strips mark the eight slices; the panels below shape the selected one.*
 
 For beats and flips made out of recordings. Draw slices, tap them in while the sample plays, or let it find the hits, then give any slice its own pitch, filter and envelope.
 
 A sample’s settings hold for all of its slices until you lock one on a single slice, so changes stay quick. Three stretching engines keep a loop in time with your project, or play a slice up and down the keyboard.
 
 It can also split a song into stems on your own computer, and keep them together so that one key plays the same slice of all of them.
+
+## Good for
+
+- Chopping drum loops into playable slices
+- Flipping parts of a song into new beats
+- Giving single slices their own pitch and filter
+- Keeping loops in time with your project
 
 ## What it offers
 
@@ -40,7 +49,7 @@ It can also split a song into stems on your own computer, and keep them together
 | Newer versions are looked for at | [github.com/tucktuckg00se/INTERSECT](<https://github.com/tucktuckg00se/INTERSECT>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/intersect`, revision 1 |
+| Package | `klang/intersect`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,26 @@
 
 **Soft strings, a hazy choir and a vocoder on one keyboard.**
 
-![The AT330 window: a dark panel in walnut with knobs, coloured tablets for strings, choir and vocoder, a small band display and a long keyboard.](<1/media/at330.webp>)
+![A dark keyboard instrument framed in walnut, with sections for pitch shift, vibrato, strings, choir, vocoder and master. Coloured tablets and black knobs sit above a long keyboard.](<2/media/window.webp>)
+
+*The coloured tablets switch strings, choir and vocoder on; the small display shows the bands.*
 
 For wide string pads, distant voices and robot singing with an old, gently moving shimmer. It recreates a Japanese string and vocoder keyboard of 1979.
 
 Press the coloured tablets to mix strings with male and female choir, split between the two halves of the keyboard. The ensemble effect gives them their slow swirl.
 
 Send a voice into its side input and the ten-band vocoder makes the chords speak. A pitch bend that dips downward and a plate reverb add movement and space.
+
+## Hear it
+
+- **String tune**: [listen](<2/media/string-tune.flac>), [the notes](<2/media/string-tune.mid>). The strings swirl gently as the parts move. Set to: Ensemble Strings.
+- **Choir haze**: [listen](<2/media/choir-haze.flac>), [the notes](<2/media/choir-haze.mid>). Voices fill the long chords with a slow shimmer. Set to: Full Choir.
+
+## Good for
+
+- Wide string pads with a slow swirl
+- Hazy choir voices behind a song
+- Making a voice speak through chords
 
 ## What it offers
 
@@ -20,6 +33,18 @@ Send a voice into its side input and the ten-band vocoder makes the chords speak
 - Keyboard split
 - Classic or per-key envelopes
 - 45 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Strings Level | Brings the strings forward. |
+| Choir Level | Brings the choir voices forward. |
+| Strings Attack | Makes the strings swell in more slowly. |
+| Strings Tone | Makes the strings brighter. |
+| Ensemble Depth | Deepens the slow swirl of the ensemble effect. |
+| Release | Lets notes linger longer after you let go. |
+| Space | Adds more of the plate reverb around the sound. |
 
 ## Facts
 
@@ -40,7 +65,7 @@ Send a voice into its side input and the ten-band vocoder makes the chords speak
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/at330`, revision 1 |
+| Package | `klang/at330`, revision 2 |
 
 ## Before it is installed
 

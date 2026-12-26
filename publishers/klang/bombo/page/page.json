@@ -1,0 +1,107 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Bombo",
+    "maker": "Hyperfocus DSP",
+    "tagline": "A kick drum and the rumble behind it, in one unruly machine.",
+    "summary": "For kicks that carry a whole track, from a short thump to a long, dark rumble. Shape the hit and its tail together, so the two never fight.",
+    "description": "Two voices make the kick: a deep one with a falling pitch, and a second that is a synthesizer or a sample of yours. After them come drive, a filter, a delay and a reverb, which you can put in another order.\n\nThe effects can duck out of the way of each hit, which gives the rolling bass of hard techno. When there are too many knobs, the six on the nose change several things at once.",
+    "features": [
+      "Two voices, one of them a synth or your sample",
+      "Drive, filter, delay and reverb in any order",
+      "Ducking for a rolling bass",
+      "Six knobs that each change several things",
+      "Bounces the kick to a WAV or AIFF file",
+      "Ten factory presets and seven looks"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Synthesizer"
+    ],
+    "notes": [
+      "It needs macOS 14 or later.",
+      "Its labels are small. Drag the corner to make the window larger.",
+      "While its window is in front, it can take keys that you meant for your DAW."
+    ],
+    "goodFor": [
+      "Kicks that carry a whole track",
+      "Long, dark rumbles for hard techno",
+      "Layering a sample with a synth kick"
+    ],
+    "controls": [
+      {
+        "name": "Pitch Start",
+        "does": "Starts each hit at a higher pitch."
+      },
+      {
+        "name": "Pitch Decay",
+        "does": "Makes the pitch take longer to fall."
+      },
+      {
+        "name": "Amp Decay",
+        "does": "Makes each kick ring longer."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the kick harder into distortion."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb behind the hit."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Adds more echoes after the hit."
+      },
+      {
+        "name": "Duck Depth",
+        "does": "Pulls the effects down further under each hit."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hyperfocusdsp.com",
+    "manual": null,
+    "source": "https://github.com/hyperfocusdsp/bombo"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A rusty, bomb-shaped panel with a green scope on top, columns of knobs on coloured stripes in the middle and six larger knobs on the orange nose.",
+      "credit": "Klang",
+      "caption": "Each coloured column is one stage, from the two voices to ducking."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Short thump",
+      "listen": "A tight, dry hit on each beat.",
+      "set": [
+        "Delay Mix=0.00",
+        "Reverb Mix=0.00",
+        "Amp Decay=300 ms"
+      ],
+      "play": {
+        "notes": "kick.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Rolling rumble",
+      "listen": "A dark tail swells back between the kicks.",
+      "set": [
+        "Reverb Mix=0.45",
+        "Reverb Decay=0.75",
+        "Duck Routing=AB",
+        "Duck Depth=0.90",
+        "Duck Rel=180 ms"
+      ],
+      "play": {
+        "notes": "kick.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

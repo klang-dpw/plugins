@@ -4,13 +4,26 @@
 
 **Make any sound speak in vowels, then wreck its voice.**
 
-![The Transformant window at its default settings](<1/media/editor.webp>)
+![A tall black window with red lettering and a thin red frame. Round arc knobs for threshold, two vowels, oscillator speeds and depths, drive and dry/wet are joined by dashed red lines.](<2/media/window.webp>)
+
+*The two vowel knobs sit near the top, their oscillators below, then drive and mix.*
 
 A stereo formant filter that moves between vowels on each side, with oscillators for movement and a distortion stage for damage.
 
 Transformant gives a synth or guitar a mouth. Pick a vowel for the left and one for the right, let the oscillators sweep between them, and the sound starts to talk.
 
 Crush or drive the result before or after the filter. It turns one held note into a part.
+
+## Hear it
+
+- **Talking riff**: [without it](<2/media/talking-riff-before.flac>), [with it](<2/media/talking-riff.flac>). The riff opens and closes like a mouth. Set to: Vowel L LFO rate 1.50 Hz, Vowel L LFO depth 100 %, Dry/wet mix 100 %.
+- **Crushed synth**: [without it](<2/media/crushed-synth-before.flac>), [with it](<2/media/crushed-synth.flac>). Two sides talk at different speeds, with crushed edges. Set to: Vowel Sync Off, Vowel L LFO rate 0.80 Hz, Vowel R LFO rate 2.20 Hz, Distortion Type Bitcrusher, Drive 40 % 0 - 1, Dry/wet mix 100 %.
+
+## Good for
+
+- Making a synth or guitar seem to talk
+- Turning one held note into a part
+- Vowel sweeps that differ left and right
 
 ## What it offers
 
@@ -19,6 +32,18 @@ Crush or drive the result before or after the filter. It turns one held note int
 - Bit crushing or wave shaping
 - Distortion before or after the filter
 - Wet and dry mix
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Vowel L | Moves the left side's filter toward another vowel. |
+| Vowel L LFO rate | Makes the left vowel sweep faster. |
+| Vowel L LFO depth | Makes the left vowel sweep reach further. |
+| Vowel Sync | Switching it on links the left and right vowels. |
+| Drive | Adds more distortion. |
+| Distortion Type | Chooses between shaping the wave and crushing the bits. |
+| Dry/wet mix | Brings in more of the processed sound against the original. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ Crush or drive the result before or after the filter. It turns one held note int
 | Newer versions are looked for at | [github.com/igorski/transformant](<https://github.com/igorski/transformant>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/transformant`, revision 1 |
+| Package | `klang/transformant`, revision 2 |
 
 ## Good to know
 

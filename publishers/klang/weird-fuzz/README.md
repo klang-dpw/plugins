@@ -4,13 +4,28 @@
 
 **A fuzz that bends each cycle of the sound before it distorts it.**
 
-![The WEIRD FUZZ window: the words SPOT, CRUNCH, ×2, 1-BIT, ORDER and MIX in huge black and grey letters on white, with red handles on them and a red wave along the bottom.](<1/media/weird-fuzz.webp>)
+![A cream window with huge black and pale grey words SPOT, CRUNCH, ×2, 1-BIT, ORDER and MIX, red handles on them, a black top bar and a red wave along the bottom.](<2/media/window.webp>)
+
+*Drag the big words themselves; the red handles show how far each is set.*
 
 For guitars, basses and synths that should tear in an unusual way. The window is six big words, and you drag the words themselves to change the sound.
 
 First each cycle is bent in one of three ways: wound tight around one spot, restarted too early, or played forwards and then back. A light crunch with a choice of diodes comes after.
 
 Then you can run it all twice, reduce it to a single bit, or change the order of its folding and smearing. The loudness stays close to the dry sound whatever you do, so it is easy to try things.
+
+## Hear it
+
+- **Tearing synth**: [without it](<2/media/tearing-synth-before.flac>), [with it](<2/media/tearing-synth.flac>). Each note tears into a buzzing edge. Set to: Crunch 16.0 dB.
+- **Restarted bass**: [without it](<2/media/restarted-bass-before.flac>), [with it](<2/media/restarted-bass.flac>). The bass takes on a new, bent tone. Set to: Mode Restart, Restart Speed 2.40x.
+- **One-bit guitar**: [without it](<2/media/one-bit-guitar-before.flac>), [with it](<2/media/one-bit-guitar.flac>). The guitar breaks into hard, square grit. Set to: 1-Bit On, 1-Bit Rate 8.0 kHz.
+
+## Good for
+
+- Synth lines that should tear
+- Unusual fuzz on a bass
+- One-bit grit on a riff
+- Trying odd distortion at a steady loudness
 
 ## What it offers
 
@@ -20,6 +35,19 @@ Then you can run it all twice, reduce it to a single bit, or change the order of
 - One-bit stage with its own rate
 - Loudness that stays put
 - Twelve presets and a random button
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mode | Picks how each cycle is bent before distorting. |
+| Tight | Winds each cycle tighter around one spot. |
+| Crunch | Adds more distortion. |
+| Twice | Runs the whole bend and crunch a second time. |
+| 1-Bit | Reduces the sound to a single bit. |
+| Restart Speed | In Restart mode, restarts each cycle earlier. |
+| Order | Changes the order of the folding and smearing. |
+| Mix | Brings in more of the fuzz. |
 
 ## Facts
 
@@ -38,7 +66,7 @@ Then you can run it all twice, reduce it to a single bit, or change the order of
 | Newer versions are looked for at | [github.com/SpacekidLabs/weird-fuzz](<https://github.com/SpacekidLabs/weird-fuzz>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 29 MB |
-| Package | `klang/weird-fuzz`, revision 1 |
+| Package | `klang/weird-fuzz`, revision 2 |
 
 ## Good to know
 

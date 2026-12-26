@@ -4,13 +4,21 @@
 
 **Hum a melody and drag it out as notes.**
 
-![The 4EVERHUM window: a black and red header above a sheet of speckled paper with a small piano roll of red notes, a red record button, a black drag bar and knobs for detection and music.](<1/media/4everhum.webp>)
+![A window with a black header, a red record button and a sheet of speckled paper. Knobs, menus and octave buttons fill the lower part of the sheet.](<2/media/window.webp>)
+
+*Record with the red button; your notes appear on the paper, above the settings.*
 
 For the tune in your head that you can sing but not play. Record yourself humming or whistling over the beat, and drag the notes onto any instrument, in the right bar.
 
 It listens to the take, works out the notes and the key, and moves them to the scale and the grid of your song. If something came out wrong, turn a knob and it is worked out again at once, with no need to sing it twice.
 
 You can also move, stretch, add and delete notes by hand. The voice itself passes through unchanged.
+
+## Good for
+
+- A tune you can sing but not play
+- Catching a melody idea before it slips away
+- Turning a whistled hook into a synth line
 
 ## What it offers
 
@@ -20,6 +28,18 @@ You can also move, stretch, add and delete notes by hand. The voice itself passe
 - Notes can be edited by hand
 - Drag to a track, or save as MIDI
 - Five looks to choose from
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Sensibilidad | Makes the note detection more sensitive. |
+| Nota mínima | Sets a longer shortest note, so brief blips are dropped. |
+| Tonalidad | Chooses the key your notes are read in. |
+| Escala | Chooses the scale that the notes are moved to. |
+| Cuantizar | Chooses the rhythmic grid that notes are moved to. |
+| Fuerza | Pulls the notes more firmly onto the grid. |
+| Octava | Moves all the notes up by octaves. |
 
 ## Facts
 
@@ -40,7 +60,7 @@ You can also move, stretch, add and delete notes by hand. The voice itself passe
 | Newer versions are looked for at | [github.com/sosa13m/4everhum](<https://github.com/sosa13m/4everhum>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 26 MB |
-| Package | `klang/4everhum`, revision 1 |
+| Package | `klang/4everhum`, revision 2 |
 
 ## Before it is installed
 

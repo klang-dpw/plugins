@@ -4,13 +4,28 @@
 
 **A whole vocal chain, from tuning to reverb, in one small window.**
 
-![The Syrene window, shown three times with different modules: a dark narrow panel with a glowing blue and white orb inside a dial, module names below it and six small knobs at the bottom.](<1/media/syrene.webp>)
+![A narrow dark window with a large blue and white orb inside a dial showing a note, a fader on each side, a row of module names and six round knobs at the bottom.](<2/media/window.webp>)
+
+*The dial sets tuning amount; pick a module below it to change its knobs.*
 
 For getting a sung or rapped vocal finished without a row of plugins. Load a preset, set the key, or let it find the key for you, and adjust one module at a time.
 
 Seven modules follow each other: tuning, voice shaping, harmonies, dynamics, warmth, echo and reverb. The tuning can be so gentle that slides and vibrato survive, or as hard and robotic as you like.
 
 Harmonies stay in the key of the song. Echo and reverb duck under the words and come up in the gaps. A live mode keeps the delay short while recording, and a studio mode is there for mixing.
+
+## Hear it
+
+- **Hard tuning**: [without it](<2/media/hard-tuning-before.flac>), [with it](<2/media/hard-tuning.flac>). The voice jumps from note to note. Set to: Retune Speed 0 ms, Tune Amount 100%, Humanize 0%.
+- **Octave voices**: [without it](<2/media/octave-voices-before.flac>), [with it](<2/media/octave-voices.flac>). Other octaves sing along with the voice. Set to: Layers On On, Harmony Octaves, Harmony Level 80%.
+- **Echoes between**: [without it](<2/media/echoes-between-before.flac>), [with it](<2/media/echoes-between.flac>). Echoes and reverb fill the gaps between words. Set to: Echo On On, Echo Mix 45%, Reverb Mix 40%, Feedback 50%.
+
+## Good for
+
+- Finishing a sung or rapped vocal
+- Hard, robotic tuning as an effect
+- Harmonies from a single voice
+- Echo that stays out of the words
 
 ## What it offers
 
@@ -20,6 +35,19 @@ Harmonies stay in the key of the song. Echo and reverb duck under the words and 
 - Fourteen reverbs and five echoes
 - 135 presets, many for one module alone
 - Live and studio modes
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Tune Amount | Pulls the voice more strongly towards the notes. |
+| Retune Speed | Lets the voice reach each note more slowly. |
+| Compress | Evens out the voice more. |
+| De-Ess | Softens sharp s sounds more. |
+| Warmth | Adds more saturation. |
+| Reverb Mix | Adds more reverb. |
+| Harmony Level | Makes the added harmonies louder. |
+| Echo Mix | Adds more echo. |
 
 ## Facts
 
@@ -39,7 +67,7 @@ Harmonies stay in the key of the song. Echo and reverb duck under the words and 
 | Newer versions are looked for at | [github.com/xandertaylorx/syrene](<https://github.com/xandertaylorx/syrene>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 29 MB |
-| Package | `klang/syrene`, revision 1 |
+| Package | `klang/syrene`, revision 2 |
 
 ## Before it is installed
 

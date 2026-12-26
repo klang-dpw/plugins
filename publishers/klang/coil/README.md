@@ -4,13 +4,27 @@
 
 **A synth whose harmonics wind up and spring back.**
 
-![The COIL window: sixteen wavy lines across a pale panel, the top one orange, above a long row of small sliders for twist, brightness, timbre and level.](<2/media/coil.webp>)
+![A pale window with sixteen wavy lines stacked across it, the top one orange and the rest black. A long row of vertical sliders in groups runs along the bottom.](<3/media/window.webp>)
+
+*Each line is one harmonic; the Twist sliders at the lower left move them.*
 
 For plucks that snap into place, bells, and pads that shimmer as if they were turning. Instead of a filter, the main control twists the harmonics of a note against each other.
 
 Holding a twist changes little; moving it pushes the high harmonics off their place and lets them return, and that is the sound. An envelope, a slow wave, velocity and the wheel can all do the twisting, and Spin keeps it turning for as long as you hold a key.
 
 You can also choose which harmonics exist, squeeze or stretch them, and carve vowel-like peaks across them. A rack takes up to five of six effects.
+
+## Hear it
+
+- **Snapping plucks**: [listen](<3/media/snapping-plucks.flac>), [the notes](<3/media/snapping-plucks.mid>). Each note springs into place as it starts. Set to: Twist env +160, Twist decay 0.25 s, Decay 0.50 s, Sustain 0 %, Release 0.50 s.
+- **Turning pad**: [listen](<3/media/turning-pad.flac>), [the notes](<3/media/turning-pad.mid>). The shimmer keeps turning while each chord is held. Set to: Spin 0.40  Hz, Ripple 60 %, Attack 0.80 s, Release 2.00 s.
+- **Bent bells**: [listen](<3/media/bent-bells.flac>), [the notes](<3/media/bent-bells.mid>). Stretched harmonics ring out like small bells. Set to: Stretch +60, Decay 3.00 s, Sustain 0 %, Release 3.00 s.
+
+## Good for
+
+- Plucks that snap into place
+- Pads that shimmer as if turning
+- Bell tones stretched out of true
 
 ## What it offers
 
@@ -20,6 +34,18 @@ You can also choose which harmonics exist, squeeze or stretch them, and carve vo
 - Moving vowel-like peaks
 - Rack for five effects
 - 43 factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Twist | Pushes the harmonics of a note further against each other. |
+| Twist env | Makes the envelope twist each note further. |
+| Twist decay | Lets the twist take longer to spring back. |
+| Spin | Away from zero, keeps the twist turning faster while a key is held. |
+| Bright | Brings out more of the high harmonics. |
+| Stretch | Spreads the harmonics apart, towards bells. |
+| Ripple | Carves stronger vowel-like peaks across the harmonics. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ You can also choose which harmonics exist, squeeze or stretch them, and carve vo
 | Newer versions are looked for at | [github.com/SpacekidLabs/coil](<https://github.com/SpacekidLabs/coil>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/coil`, revision 2 |
+| Package | `klang/coil`, revision 3 |
 
 ## Good to know
 

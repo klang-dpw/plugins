@@ -4,13 +4,26 @@
 
 **Seven classic compressor styles and a multiband mode in one plugin.**
 
-![The Multi-Comp window at its default settings](<1/media/editor.webp>)
+![A black window titled Opto Compressor with a large cream needle meter in the middle, three brown knobs below it and level meters at both sides.](<2/media/window.webp>)
+
+*Peak Reduction, Gain and Mix sit below the needle; the style menu is at the top.*
 
 A compressor that changes its panel and behaviour with the style you choose: opto, FET, VCA, bus, studio and digital types, and a four-band multiband mode.
 
 Multi-Comp collects the compressor types engineers reach for and gives each one its own front panel. The opto style smooths a vocal with two knobs, the FET style grabs a drum hit, and the bus style pulls a mix together with stepped attack and release.
 
 Because all styles share one plugin, comparing them on the same material takes seconds. A four-band mode covers the jobs where one detector for the whole spectrum is not enough.
+
+## Hear it
+
+- **Grabbed drums**: [without it](<2/media/grabbed-drums-before.flac>), [with it](<2/media/grabbed-drums.flac>). The quiet hits come up beside the loud ones. Set to: Mode Vintage FET, Input 20.0, Attack 0.80, Release 100, Ratio All.
+
+## Good for
+
+- Smoothing a vocal with two knobs
+- Grabbing drum hits hard
+- Pulling a full mix together
+- Comparing compressor styles on one track
 
 ## What it offers
 
@@ -19,6 +32,17 @@ Because all styles share one plugin, comparing them on the same material takes s
 - Four-band multiband compression
 - Side-chain listen and filtering
 - Auto gain, mix control and oversampling
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mode | Picks the compressor style and its panel. |
+| Peak Reduction | In the opto style, compresses more. |
+| Gain | In the opto style, sets the output level higher. |
+| Mix | Blends in more of the compressed sound. |
+| SC HP Filter | Makes the detector ignore more of the low end. |
+| Auto Makeup | Makes up the lost level automatically. |
 
 ## Facts
 
@@ -37,7 +61,7 @@ Because all styles share one plugin, comparing them on the same material takes s
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 42 MB |
-| Package | `klang/multi-comp`, revision 1 |
+| Package | `klang/multi-comp`, revision 2 |
 
 ## Before it is installed
 

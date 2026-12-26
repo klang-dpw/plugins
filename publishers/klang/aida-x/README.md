@@ -4,13 +4,26 @@
 
 **A colourful amp-model player with a cabinet and tone section.**
 
-![The AIDA-X window at its default settings](<1/media/editor.webp>)
+![A purple frame around a dark amp panel with a bright green display showing a large AX logo and two loaded file names. A row of switches and white knobs runs below.](<2/media/window.webp>)
+
+*The loaded model and cabinet sit at the right of the display, the tone knobs below.*
 
 An amp-model player with built-in cabinet simulation, a full tone section and an included model, so it makes a sound as soon as it opens.
 
 AIDA-X plays neural models of amplifiers, pedals or complete chains and follows them with a cabinet impulse response. The tone section can sit before or after the model, as an amp or as a mixer would have it.
 
 It ships with a model and a cabinet, which makes it a friendly first step into captured amps.
+
+## Hear it
+
+- **Clean guitar**: [without it](<2/media/clean-guitar-before.flac>), [with it](<2/media/clean-guitar.flac>). The dry guitar takes on the sound of an amp and cabinet.
+- **Dry bass**: [without it](<2/media/dry-bass-before.flac>), [with it](<2/media/dry-bass.flac>). The bass goes into the model harder, with more low end. Set to: INPUT 9, BASS 3.
+
+## Good for
+
+- Dry guitar that needs an amp and cabinet
+- Trying captured amps for the first time
+- Running pedal or full chain captures
 
 ## What it offers
 
@@ -19,6 +32,18 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 - Bass, middle, treble, depth and presence
 - Tone section before or after the model
 - Model and cabinet included
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| INPUT | Sends a stronger signal into the loaded model. |
+| BASS | Raises the low end. |
+| MID | Raises the middle of the sound. |
+| TREBLE | Raises the high end. |
+| PRESENCE | Raises the presence range in the upper part of the sound. |
+| DEPTH | Raises the depth of the low end. |
+| OUTPUT | Makes the whole output louder. |
 
 ## Facts
 
@@ -37,7 +62,7 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 | Newer versions are looked for at | [github.com/AidaDSP/AIDA-X](<https://github.com/AidaDSP/AIDA-X>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/aida-x`, revision 1 |
+| Package | `klang/aida-x`, revision 2 |
 
 ## Before it is installed
 

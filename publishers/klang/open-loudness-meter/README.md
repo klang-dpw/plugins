@@ -4,13 +4,22 @@
 
 **A loudness meter that shows where your mix sits against a target.**
 
-![The Open Loudness Meter window: a dark panel with horizontal peak and loudness bars on the left and a history graph on the right.](<1/media/open-loudness-meter.webp>)
+![A dark window with horizontal grey and orange level bars on the left and a history graph with coloured columns and a white line on the right.](<2/media/window.webp>)
+
+*Bars on the left give the readings; the graph shows loudness over time against the integrated level.*
 
 For getting a mix or a podcast to the right level before you send it out. It reads momentary, short term and whole programme loudness, the loudness range and the true peak.
 
 Pick a target for streaming or broadcast, and the readings and history graph are drawn against it.
 
 It can also set an output gain so the programme lands on the target. The sound passes through with no added delay. It keeps measuring while its window is closed, so long programmes are counted whole.
+
+## Good for
+
+- Checking a mix before you send it out
+- Getting a podcast to the right level
+- Meeting a broadcast or streaming loudness target
+- Measuring a long programme from start to end
 
 ## What it offers
 
@@ -19,6 +28,16 @@ It can also set an output gain so the programme lands on the target. The sound p
 - History graph up to 5 minutes
 - Targets for streaming and broadcast
 - Gain to target
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Target | Sets a louder goal for the readings to be drawn against. |
+| Output gain | Raises the level of the sound that passes through. |
+| Units | Chooses relative loudness units or absolute ones. |
+| Scale | Chooses how wide a range the loudness scale covers. |
+| Reset on play | Switched on, starts the measurement afresh when playback starts. |
 
 ## Facts
 
@@ -36,7 +55,7 @@ It can also set an output gain so the programme lands on the target. The sound p
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-loudness-meter](<https://github.com/hamelatoire-plugins/open-loudness-meter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 41 MB |
-| Package | `klang/open-loudness-meter`, revision 1 |
+| Package | `klang/open-loudness-meter`, revision 2 |
 
 ## Before it is installed
 

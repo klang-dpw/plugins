@@ -1,0 +1,303 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/arsonverb",
+  "revision": 2,
+  "product": {
+    "name": "ArSonVerb",
+    "maker": "SonKuPik",
+    "tagline": "A vocal reverb in bronze and green, with four kinds of room.",
+    "summary": "For placing a singer inside the music instead of washing over the words. Pick classic, plate, chamber or hall, set how long it lasts, and let the reverb step back by itself while the voice is singing.",
+    "description": "Early reflections and the gap before the tail are set apart from its length, so words stay clear in a long space. High and low cuts and a damping control decide how dark it becomes as it fades.\n\nA slow movement inside the tail keeps it from ringing. It works on mono and stereo tracks, and 32 presets for voices, instruments and moods are there to begin from.",
+    "features": [
+      "Classic, plate, chamber and hall",
+      "Ducking while the voice sounds",
+      "Damping, high cut and low cut",
+      "Early reflections and pre-delay",
+      "32 presets"
+    ],
+    "categories": [
+      "Reverb",
+      "Vocals"
+    ],
+    "notes": [
+      "VST3 only on the Mac.",
+      "It has passed automatic tests on a Mac, but the maker still asks for reports from real music programs there."
+    ],
+    "goodFor": [
+      "Placing a singer inside the music",
+      "Long halls where words must stay clear",
+      "A reverb that waits while you sing"
+    ],
+    "controls": [
+      {
+        "name": "Algorithm",
+        "does": "Chooses the kind of room: classic, plate, chamber or hall."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings more of the reverb in beside the dry sound."
+      },
+      {
+        "name": "Decay RT60",
+        "does": "Makes the reverb ring longer."
+      },
+      {
+        "name": "Pre-delay",
+        "does": "Leaves a longer gap before the tail begins."
+      },
+      {
+        "name": "Duck amount",
+        "does": "Pulls the reverb further back while the voice sounds."
+      },
+      {
+        "name": "HF damping",
+        "does": "Sets how high the tail's treble reaches before damping takes it."
+      },
+      {
+        "name": "Wet low cut",
+        "does": "Removes more of the low end from the reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://masarray.github.io/arsonverb/",
+    "manual": null,
+    "source": "https://github.com/masarray/arsonverb"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/masarray/arsonverb/blob/v1.0.1/LICENSE",
+      "https://github.com/masarray/arsonverb/blob/v1.0.1/LICENSE-STATUS.md",
+      "https://github.com/masarray/arsonverb/blob/v1.0.1/assets/fonts/OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Inter font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9052c95766eb1889e2509590c753672d47177a3dc30200fd03a9a9c140d56493",
+      "bytes": 114852,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1684,
+      "height": 788,
+      "alt": "A brown window with a raised gold name. Framed groups hold brushed gold knobs with green arcs, one much larger than the rest, above a green readout.",
+      "caption": "The large decay knob has the reverb's length under it; tone and space controls sit right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "4abdec883d79d8fa7c004865783ecbc106816c6a71cd59760518ba403dc6c3d5",
+      "bytes": 545789,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Solo voice",
+      "alt": "The plate steps back while the voice sings, then rises.",
+      "plugin": "ArSonVerb",
+      "version": "1.0.1",
+      "settings": "Algorithm Plate, Mix 0.4000000, Decay RT60 2.8000000 s, Duck amount 0.7000000, Pre-delay 50.0000000 ms",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "225490031",
+            "name": "Algorithm",
+            "value": 0.3333333432674408,
+            "says": "Plate"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.4000000059604645,
+            "says": "0.4000000"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay RT60",
+            "value": 0.5533720850944519,
+            "says": "2.8000000 s"
+          },
+          {
+            "id": "3094713",
+            "name": "Duck amount",
+            "value": 0.699999988079071,
+            "says": "0.7000000"
+          },
+          {
+            "id": "856962240",
+            "name": "Pre-delay",
+            "value": 0.20000000298023224,
+            "says": "50.0000000 ms"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb4172737441727662"
+      }
+    },
+    {
+      "sha256": "73f49a3bd5c843c6281ead77bd64dda5f3133c9399addbc2f2f4c0feb0ba87a3",
+      "bytes": 411689,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Musopen (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "b898384444f2a8b1514016100b9b7f500160a9631aac9dd79cc888eda30e6a43",
+      "bytes": 422263,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Soft piano",
+      "alt": "A long hall hangs behind each note.",
+      "plugin": "ArSonVerb",
+      "version": "1.0.1",
+      "settings": "Algorithm Hall, Mix 0.4000000, Decay RT60 5.0000000 s, Duck amount 0.0000000",
+      "matched": true,
+      "before": "73f49a3bd5c843c6281ead77bd64dda5f3133c9399addbc2f2f4c0feb0ba87a3",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "225490031",
+            "name": "Algorithm",
+            "value": 1,
+            "says": "Hall"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.4000000059604645,
+            "says": "0.4000000"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay RT60",
+            "value": 0.7026219964027405,
+            "says": "5.0000000 s"
+          },
+          {
+            "id": "3094713",
+            "name": "Duck amount",
+            "value": 0,
+            "says": "0.0000000"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb4172737441727662"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2026-10-31",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ArSonVerb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ArSonVerb.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 22372314,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4172737441727662",
+            "name": "ArSonVerb",
+            "plugin": "ArSonVerb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8760336,
+          "sha256": "e25670537ffe1502550350181f82b1ee318fe6f41b8d9cdc6ca93b21ec27502d",
+          "url": "https://github.com/masarray/arsonverb/releases/download/v1.0.1/ArSonVerb-macOS-universal-VST3-v1.0.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ArSonVerb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/masarray/arsonverb",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/masarray/arsonverb"
+      }
+    ]
+  }
+}

@@ -4,13 +4,27 @@
 
 **Stereo width in three bands, with the low end kept in mono.**
 
-![The InstaWidth window: a dark panel with a green stereo scope on the left, width, crossover and de-esser knobs on the right and correlation bars along the bottom.](<1/media/instawidth.webp>)
+![A dark blue window with a round stereo scope drawn in green at the left, orange and blue knobs in framed sections to its right, and green and yellow correlation bars along the bottom.](<2/media/window.webp>)
+
+*The scope shows the stereo spread; the bars at the bottom show correlation per band.*
 
 For widening or narrowing a mix or a bus without losing the centre. Each of three bands gets its own width, and a scope and correlation meter show what happens in mono.
 
 It works on the difference between left and right, so the middle stays as it was. A second low cut on that difference holds kick and bass in the centre, and a de-esser tames sharp sounds at the sides.
 
 Choose minimum phase for no added delay, or linear phase with a choice of precision. A tilt control leans the sides darker or brighter, and an automatic guard can rein in width that would cancel in mono.
+
+## Hear it
+
+- **Opened club mix**: [without it](<2/media/narrowed-club-mix-before.flac>), [with it](<2/media/opened-club-mix.flac>). The sides spread out while the low end stays central. Set to: Mid Width 160%, High Width 200%.
+- **Narrowed club mix**: [without it](<2/media/narrowed-club-mix-before.flac>), [with it](<2/media/narrowed-club-mix.flac>). The mix draws in toward the centre. Set to: Low Width 0%, Mid Width 20%, High Width 20%.
+
+## Good for
+
+- Widening a mix without losing its centre
+- Narrowing a bus that spreads too far
+- Keeping kick and bass in the middle
+- Checking how width holds up in mono
 
 ## What it offers
 
@@ -20,6 +34,17 @@ Choose minimum phase for no added delay, or linear phase with a choice of precis
 - Minimum or linear phase
 - Scope and correlation meter
 - Automatic mono guard
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Low Width | Widens the low band. |
+| Mid Width | Widens the middle band. |
+| High Width | Widens the high band. |
+| Mono Below | Keeps the sides centred up to a higher frequency. |
+| Side Tilt | Leans the sides brighter. |
+| De-ess Range | Lets the de-esser cut sharp side sounds further. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ Choose minimum phase for no added delay, or linear phase with a choice of precis
 | Newer versions are looked for at | [github.com/hariel1985/InstaWidth](<https://github.com/hariel1985/InstaWidth>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/instawidth`, revision 1 |
+| Package | `klang/instawidth`, revision 2 |
 
 ## Before it is installed
 

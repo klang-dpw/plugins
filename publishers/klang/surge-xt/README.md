@@ -4,15 +4,31 @@
 
 **A deep hybrid synthesizer with thousands of sounds, and its effects too.**
 
-![The Surge XT window at its default settings](<1/media/editor.webp>)
+![A busy grey and orange window with oscillator sliders at the left, filters and envelopes in the middle, a blue modulation row and an orange LFO with a wave below.](<2/media/window.webp>)
 
-![The Surge XT Effects window at its default settings](<1/media/effects.webp>)
+*Oscillators are at the left, filters and envelopes in the middle, modulation along the bottom.*
+
+![A pale window with a black effect chooser reading Off on top, two columns of six orange knobs with empty grey labels, and an orange title bar.](<2/media/window-2.webp>)
+
+*The effects plugin: choose an effect in the box on top and its knobs fill in below.*
 
 A full-scale hybrid synthesizer with many oscillator types, filters, effects and modulators, plus a second plugin that offers its effects for any track.
 
 Surge XT is one of the most complete open instruments available. Two scenes, three oscillators each, a dozen synthesis methods, a wide choice of filters and an effects section that could be a product on its own. Modulation is assigned by dragging.
 
 It comes with a huge library of patches and wavetables and supports microtuning and expressive controllers. Surge XT Effects puts the effects into a separate plugin.
+
+## Hear it
+
+- **Wide saw pad**: [listen](<2/media/wide-saw-pad.flac>), [the notes](<2/media/wide-saw-pad.mid>). Stacked saws swell slowly into a room. Set to: A Osc 1 Unison Voices 7 voices, A Osc 1 Unison Detune 18.00 cents, A Amp EG Attack 600.0 ms, A Amp EG Release 1.50 s, FX A1 FX Type Reverb 2.
+- **Tearing sync lead**: [listen](<2/media/tearing-sync-lead.flac>), [the notes](<2/media/tearing-sync-lead.mid>). A hard-edged melody with echoes behind it. Set to: A Osc 1 Sync 19.00 semitones, FX A1 FX Type Delay.
+
+## Good for
+
+- Designing a sound in great depth
+- Wide layered pads and leads
+- Splits and layers for live playing
+- Microtuned music with expressive controllers
 
 ## What it offers
 
@@ -23,6 +39,18 @@ It comes with a huge library of patches and wavetables and supports microtuning 
 - Expressive MIDI and microtuning
 - Extensive patch and wavetable library
 - Separate effects plugin
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| A Osc 1 Unison Voices | Stacks more copies of the first oscillator. |
+| A Osc 1 Unison Detune | Spreads the stacked copies further apart in pitch. |
+| A Filter 1 Cutoff | Opens the first filter and makes the sound brighter. |
+| A Filter 1 Resonance | Sharpens the peak at the first filter's edge. |
+| A Osc 1 Sync | Raises the synced pitch, giving a harder, tearing tone. |
+| A Feedback | Feeds the filtered sound back around the filters. |
+| FX A1 FX Type | Chooses the first effect, such as delay, reverb or chorus. |
 
 ## Facts
 
@@ -45,7 +73,7 @@ It comes with a huge library of patches and wavetables and supports microtuning 
 | Newer versions are looked for at | [github.com/surge-synthesizer/releases-xt](<https://github.com/surge-synthesizer/releases-xt>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 185 MB |
-| Package | `klang/surge-xt`, revision 1 |
+| Package | `klang/surge-xt`, revision 2 |
 
 ## Without an installer
 

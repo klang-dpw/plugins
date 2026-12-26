@@ -4,13 +4,27 @@
 
 **Chorus and vibrato from the amplifiers of the 1970s.**
 
-![The WetChorus window: two knobs, a switch and three level meters](<2/media/wetchorus.webp>)
+![A black box-like window with an olive panel holding two silver knobs and a switch with a red light, and a black panel with the name and three level meters.](<3/media/window.webp>)
+
+*Speed, Depth and Mode are on the left; meters for input and output on the right.*
 
 For wide, watery guitar and electric piano with next to nothing to set. One knob goes from vibrato to chorus, and everything between is allowed.
 
 It follows the chorus circuit of a guitar combo of the 1970s, where the sound is split in two voices that waver against each other, and the width comes from the distance between them. There is no dry sound in it, and a stereo track is made mono first.
 
 The usual switch between vibrato and chorus is a knob here. Slow speeds give a gentle detune, fast ones a proper wobble.
+
+## Hear it
+
+- **Watery guitar**: [without it](<3/media/watery-guitar-before.flac>), [with it](<3/media/watery-guitar.flac>). The chords widen and sway. Set to: Depth DEEP, Speed 4.1  (0.43 Hz).
+- **Wobbling piano**: [without it](<3/media/wobbling-piano-before.flac>), [with it](<3/media/wobbling-piano.flac>). The pitch of the piano wobbles. Set to: Mode VIB, Depth DEEP, Speed 7.0  (2.07 Hz).
+
+## Good for
+
+- Wide, watery clean guitar
+- Wavering electric piano chords
+- A gentle detune at slow speeds
+- A proper vibrato wobble
 
 ## What it offers
 
@@ -19,6 +33,14 @@ The usual switch between vibrato and chorus is a knob here. Slow speeds give a g
 - Full or subtle depth
 - Input and output meters
 - Window from 50% to 125%
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Speed | Makes the wavering faster. |
+| Mode | Moves from vibrato towards chorus. |
+| Depth | Switches between a subtle and a full waver. |
 
 ## Facts
 
@@ -39,7 +61,7 @@ The usual switch between vibrato and chorus is a knob here. Slow speeds give a g
 | Newer versions are looked for at | [github.com/yonie/WetChorus](<https://github.com/yonie/WetChorus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/wetchorus`, revision 2 |
+| Package | `klang/wetchorus`, revision 3 |
 
 ## Good to know
 

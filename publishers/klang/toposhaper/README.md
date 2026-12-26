@@ -4,13 +4,27 @@
 
 **A distortion that bends the shape between a sound’s own peaks.**
 
-![The Toposhaper window: a drawn laboratory with a sleeping cat on a shelf, a green blackboard holding the curve, three coloured flasks as controls and an oscilloscope showing the wave.](<1/media/toposhaper.webp>)
+![A cartoon laboratory with a sleeping cat on a shelf, a green blackboard with a rising curve, three flasks marked Drive, Thresh and Smooth, and an oscilloscope showing a blue wave with dots.](<2/media/window.webp>)
+
+*Draw the bend on the blackboard; dots on the oscilloscope mark the peaks that stay put.*
 
 For distortion that keeps the outline of a sound while its inside changes, from a gentle roundness to full ruin. You draw the bend on a blackboard and watch the result on a small oscilloscope.
 
 It finds the high and low points of the wave, pins them where they are, and reshapes only what lies between. Threshold decides which points count, so fine detail can stay or turn into texture.
 
 Smoothing calms the parts between the points before they are bent, and folding lets the curve turn back on itself. A few presets show the range.
+
+## Hear it
+
+- **Analogue line**: [without it](<2/media/analogue-line-before.flac>), [with it](<2/media/analogue-line.flac>). The tone changes while the line keeps its outline. Set to: Threshold 0.30.
+- **Dry bass**: [without it](<2/media/dry-bass-before.flac>), [with it](<2/media/dry-bass.flac>). New edge grows on the bass notes. Set to: Threshold 0.05.
+
+## Good for
+
+- Distortion that keeps a sound's outline
+- Gentle roundness on a synth line
+- Turning fine detail into texture
+- Ruining a loop by hand-drawn curve
 
 ## What it offers
 
@@ -20,6 +34,16 @@ Smoothing calms the parts between the points before they are bent, and folding l
 - Optional folding
 - Oversampling up to 8 times
 - Oscilloscope that marks the pinned points
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Drive | Bends the wave between its peaks more strongly. |
+| Threshold | Keeps only larger peaks fixed, so less detail is preserved. |
+| Smooth Mix | Calms the parts between the peaks more before bending. |
+| Smooth Mode | Chooses between the two kinds of smoothing. |
+| Oversampling | Raises the oversampling rate, up to 8 times. |
 
 ## Facts
 
@@ -38,7 +62,7 @@ Smoothing calms the parts between the points before they are bent, and folding l
 | Newer versions are looked for at | [github.com/Ankalot/Toposhaper](<https://github.com/Ankalot/Toposhaper>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/toposhaper`, revision 1 |
+| Package | `klang/toposhaper`, revision 2 |
 
 ## Before it is installed
 

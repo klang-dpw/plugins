@@ -1,0 +1,56 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ZL Equalizer 2",
+    "maker": "ZL Audio",
+    "tagline": "A fast, precise dynamic equalizer with up to 24 bands.",
+    "summary": "A modern dynamic equalizer with up to 24 bands, six filter structures and a fluid interface built around the curve.",
+    "description": "ZL Equalizer 2 puts the curve first. Double-click to add a band, drag it into place, and make any band dynamic with its own threshold, attack, release and side-chain filter. Collision detection points out where two signals fight for the same range.\n\nUnder the surface it works in 64-bit floating point with de-cramped filters, so high-frequency curves keep their shape near the top of the spectrum. Choose minimum phase for everyday work, or another structure when phase matters.",
+    "features": [
+      "Up to 24 bands, each static or dynamic",
+      "11 filter types and seven slopes",
+      "Five stereo modes, including mid and side",
+      "Six filter structures, from minimum phase to linear phase",
+      "Side-chain filter per dynamic band",
+      "Collision detection against another track"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ],
+    "goodFor": [
+      "Shaping a full mix on a curve",
+      "Taming a range only when it gets loud",
+      "Finding where two tracks fight",
+      "Treating the middle and sides apart"
+    ],
+    "controls": [
+      {
+        "name": "Freq0",
+        "does": "Moves the first band higher in frequency."
+      },
+      {
+        "name": "Q0",
+        "does": "Makes the first band narrower."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlequalizer2/",
+    "manual": "https://zl-audio.github.io/plugins/zlequalizer2/manual/",
+    "source": "https://github.com/ZL-Audio/ZLEqualizer"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window filled by a frequency graph with a thick yellow curve over thinner coloured ones, four coloured dots at its peaks and dip, and a slim bar of settings on top.",
+      "credit": "Klang",
+      "caption": "Each coloured dot is a band, and the yellow line is their combined curve."
+    }
+  ],
+  "sounds": []
+}

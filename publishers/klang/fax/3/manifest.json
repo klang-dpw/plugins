@@ -1,0 +1,345 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fax",
+  "revision": 3,
+  "product": {
+    "name": "FAX",
+    "maker": "SpaceKidLabs",
+    "tagline": "A lo-fi effect that sends your sound down a fax line.",
+    "summary": "For drums, voices and synths that should come out as grainy, scratchy little ghosts of themselves. The sound becomes a black and white picture, travels a bad phone line, and is read back.",
+    "description": "Every few milliseconds turn into one printed line, and you watch the paper come out, one strip for each side. Dither goes from hard fuzz to fine grain, and Resolution lowers the number of dots.\n\nThen the line can go wrong: noise flips dots, dropouts make the receiver lose its place, skew shifts the lines, and a slipping motor repeats or skips them. You never hear the fax tones themselves.",
+    "features": [
+      "The sound is printed as you listen",
+      "Fax or narrow telephone sound",
+      "Noise, dropouts, skew and paper slips",
+      "Each side has its own line",
+      "Level kept close to what went in",
+      "14 presets and a random button"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Distortion",
+      "Sound design"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears.",
+      "Adds about 8 ms of delay. Your host makes up for it.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ],
+    "goodFor": [
+      "Drum loops that should turn grainy and scratchy",
+      "Voices squeezed down a narrow phone line",
+      "Synth parts that need glitches and dropouts"
+    ],
+    "controls": [
+      {
+        "name": "Line",
+        "does": "Switches between the fax sound and a narrow telephone sound."
+      },
+      {
+        "name": "Dither",
+        "does": "Moves the grit from hard fuzz towards fine grain."
+      },
+      {
+        "name": "Resolution",
+        "does": "Raises the number of dots; turn it down for a rougher copy."
+      },
+      {
+        "name": "Line noise",
+        "does": "Flips more dots, adding noise to the line."
+      },
+      {
+        "name": "Dropouts",
+        "does": "Makes the receiver lose its place more often."
+      },
+      {
+        "name": "Paper feed",
+        "does": "Makes the motor slip, repeating or skipping lines."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the faxed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/fax",
+    "manual": "https://spacekidlabs.com/tools/fax/manual",
+    "source": "https://github.com/SpacekidLabs/fax"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/fax/blob/v0.2.3/LICENSE",
+      "https://github.com/SpacekidLabs/fax/blob/v0.2.3/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "862019f7817384d4a77b852f92f402e500aaa3102281cc6182beb8ddb2c863b7",
+      "bytes": 557228,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1120,
+      "alt": "A cream window with two large panels of black and white dots marked left line and right line. Below are round white knobs grouped as scanner, line and out, with a preset name and a Fax or Phone switch on top.",
+      "caption": "The two printed strips show each side; the scanner, line and output knobs sit below.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    },
+    {
+      "sha256": "9aa254012a5a6f0f6e18ee4d6c86e4d6e442724a6cc0c25ecfcea89752cda90f",
+      "bytes": 746502,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "9dbe88986a9f63081e09da55ce70f94e8d99422c31928f59ada397b61db0ec64",
+      "bytes": 855940,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Faxed beat",
+      "alt": "The beat comes back as a grainy, scratchy copy.",
+      "plugin": "FAX",
+      "version": "0.2.3",
+      "settings": "Dither 30.0  %, Resolution 60.0  %",
+      "matched": true,
+      "before": "9aa254012a5a6f0f6e18ee4d6c86e4d6e442724a6cc0c25ecfcea89752cda90f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "815960102",
+            "name": "Dither",
+            "value": 0.30000001192092896,
+            "says": "30.0  %"
+          },
+          {
+            "id": "547453100",
+            "name": "Resolution",
+            "value": 0.6000000238418579,
+            "says": "60.0  %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "53704b4c4661784d616368696e652121"
+      }
+    },
+    {
+      "sha256": "8b9ce28aed2f913bfc515147a46f0c0a8be2a84880e8dd178c67a3c36c2c825f",
+      "bytes": 341032,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "d0f9b2274fbd9a43362f2f5e367d620e560bc8f8f219b73f4d7c879e724d15d1",
+      "bytes": 296137,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Phone voice",
+      "alt": "The voice narrows to a telephone line with noise.",
+      "plugin": "FAX",
+      "version": "0.2.3",
+      "settings": "Line Phone, Line noise 20.0  %",
+      "matched": true,
+      "before": "8b9ce28aed2f913bfc515147a46f0c0a8be2a84880e8dd178c67a3c36c2c825f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3321844",
+            "name": "Line",
+            "value": 1,
+            "says": "Phone"
+          },
+          {
+            "id": "104998682",
+            "name": "Line noise",
+            "value": 0.20000000298023224,
+            "says": "20.0  %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "53704b4c4661784d616368696e652121"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b644294a649e96e222b0e38a250187931ee47a51cc8198b2b88591d55923dff8",
+      "bytes": 920631,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Broken transmission",
+      "alt": "Lines drop out, skew and repeat as the paper slips.",
+      "plugin": "FAX",
+      "version": "0.2.3",
+      "settings": "Dropouts 45.0  %, Skew 30.0  %, Paper feed 40.0  %",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1715755604",
+            "name": "Dropouts",
+            "value": 0.44999998807907104,
+            "says": "45.0  %"
+          },
+          {
+            "id": "3532042",
+            "name": "Skew",
+            "value": 0.30000001192092896,
+            "says": "30.0  %"
+          },
+          {
+            "id": "3138974",
+            "name": "Paper feed",
+            "value": 0.4000000059604645,
+            "says": "40.0  %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "53704b4c4661784d616368696e652121"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.2.3",
+    "tag": "v0.2.3",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FAX",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FAX.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 8881158,
+        "reportedVersion": "0.2.3",
+        "components": [
+          {
+            "nativeId": "com.spacekidlabs.fax",
+            "name": "FAX",
+            "plugin": "FAX"
+          }
+        ]
+      },
+      {
+        "name": "FAX.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8881158,
+        "reportedVersion": "0.2.3",
+        "components": [
+          {
+            "nativeId": "53704b4c4661784d616368696e652121",
+            "name": "FAX",
+            "plugin": "FAX"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 13144900,
+          "sha256": "da1eb9248ee1d1d26d2d2edbf81866f9ed6251c271ed961cecbf8557f270cf7e",
+          "url": "https://github.com/SpacekidLabs/fax/releases/download/v0.2.3/FAX-0.2.3-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FAX.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "FAX.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/fax",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/fax"
+      }
+    ]
+  }
+}

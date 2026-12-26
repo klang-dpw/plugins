@@ -4,13 +4,21 @@
 
 **Seats your own instruments on a stage, like an orchestra in a hall.**
 
-![The FH Ensemble Player window: an orchestra of small figures on a wooden stage in a concert hall, a list of twelve instruments at the left, knobs for the chosen one below and a keyboard along the bottom.](<1/media/fh-ensemble-player.webp>)
+![A window with a list of twelve empty instrument slots at the left, a wooden stage in a concert hall with seven hall thumbnails, knobs for humanizing and the hall below, and a keyboard.](<2/media/window.webp>)
+
+*Pick one of seven halls below the stage, then load instruments into the slots.*
 
 For string parts, brass and choirs made from your own samples or instruments. Up to twelve of them play from one MIDI track, each in its seat, in a hall you choose.
 
 Load samples or your own VST3 instruments into the slots, and give each its volume, pan, octave and key range. The seat decides from where, how far and how the sound reaches you. You can listen on speakers, on headphones or through two kinds of microphones.
 
 Small differences in timing and strength keep the players from sounding like one machine, and the room already in a sample can be taken out first. Players on other tracks can share the same hall.
+
+## Good for
+
+- Seating your own string samples like an orchestra
+- Brass and choir parts in one shared hall
+- Making layered instruments sound less like one machine
 
 ## What it offers
 
@@ -20,6 +28,17 @@ Small differences in timing and strength keep the players from sounding like one
 - Small timing and velocity differences
 - Removes old reverb from a sample
 - Several players share one stage
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Distance | Moves the listener further from the players. |
+| Reverb | Adds more of the hall's sound. |
+| Reverb Time | Makes the hall ring longer. |
+| Size | Makes the hall larger. |
+| Timing Spread | Loosens the players' timing against each other. |
+| Velocity Spread | Varies how hard the players strike. |
 
 ## Facts
 
@@ -36,7 +55,7 @@ Small differences in timing and strength keep the players from sounding like one
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-ensemble-player](<https://github.com/Faderhaus-vst/fh-ensemble-player>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/fh-ensemble-player`, revision 1 |
+| Package | `klang/fh-ensemble-player`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,27 @@
 
 **Big, brassy, slightly unstable polysynth sound.**
 
-![The OB-Xf window at its default settings](<1/media/editor.webp>)
+![A black synthesizer with grey panels of black knobs, red digital readouts and small switches, wooden side pieces, the OB-Xf logo at the upper left and a patch display at the lower left.](<2/media/window.webp>)
+
+*Oscillators, filter and envelopes run across the top, with patch buttons along the bottom.*
 
 A polyphonic analog-style synthesizer for wide pads, brass and strings, with per-voice variation that keeps chords alive.
 
 OB-Xf continues a much-loved open instrument inspired by the great American polysynths. Two oscillators and a multimode filter sound large without effort, and small differences between voices give chords their movement.
 
 Everything is on the panel, so programming it is quick and instructive. It can import banks from its predecessor.
+
+## Hear it
+
+- **Brass fanfare**: [listen](<2/media/brass-fanfare.flac>), [the notes](<2/media/brass-fanfare.mid>). The filter opens into each chord. Set to: Osc 2 Volume 0.0 dB, Osc 2 Detune 9.0 cents, Filter Cutoff 500.0 Hz, Filter Env Amount 55.0 %, Filter Env Attack 89.99 ms, Filter Env Decay 1.20 s.
+- **Wide pad**: [listen](<2/media/wide-pad.flac>), [the notes](<2/media/wide-pad.mid>). Long chords fade in and overlap, with two detuned oscillators. Set to: Osc 2 Volume 0.0 dB, Osc 2 Detune 14.0 cents, Filter Cutoff 1500.0 Hz, Amp Env Attack 600.02 ms, Amp Env Release 1.50 s, Amp Env Decay 2.00 s.
+
+## Good for
+
+- Wide pads that fill out a chorus
+- Brass stabs and fanfares
+- String parts with chords that keep moving
+- Programming a polysynth from its front panel
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Everything is on the panel, so programming it is quick and instructive. It can i
 - Two modulation oscillators
 - Unison and expressive playing modes
 - Imports older patch banks
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Filter Cutoff | Opens the filter and lets more highs through. |
+| Filter Env Amount | Lets the filter envelope open the filter further on each note. |
+| Osc 2 Detune | Spreads the second oscillator further from the first in pitch. |
+| Filter Resonance | Makes the filter ring more around its cutoff. |
+| Amp Env Attack | Makes each note fade in more slowly. |
+| Amp Env Release | Lets notes fade longer after you let go. |
+| Unison | Stacks several voices on each note. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ Everything is on the panel, so programming it is quick and instructive. It can i
 | Newer versions are looked for at | [github.com/surge-synthesizer/OB-Xf](<https://github.com/surge-synthesizer/OB-Xf>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/ob-xf`, revision 1 |
+| Package | `klang/ob-xf`, revision 2 |
 
 ## Without an installer
 

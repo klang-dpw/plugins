@@ -4,13 +4,26 @@
 
 **A distortion with a different diode for each half of the wave.**
 
-![The ODD DIODE window: the top half lavender, the bottom half black, each with buttons for its diode and a live drawing of its half of the wave, and a band of round knobs between them.](<1/media/odd-diode.webp>)
+![A window in lavender, grey purple and black. Diode buttons sit top and bottom left beside drawings of each half of the wave, with a band of knobs and five harmonic bars across the middle.](<2/media/window.webp>)
+
+*The top and bottom drawings show how each half of the wave is cut.*
 
 For guitars, drums and basses that want a lopsided kind of dirt. Pick one part for the top of the wave and another for the bottom, and the mismatch gives the tone.
 
 Three of the diodes behave like real ones: silicon is firm, germanium early and soft, LED late and open. Three more go wrong on purpose, choking on loud hits, dulling quiet ones, or biting thinly.
 
 Beside them, five odd harmonics can be mixed in by hand. Boost pushes much harder, the loudness stays close while you turn knobs, and the window shows both halves of the wave as they are cut.
+
+## Hear it
+
+- **Dirty bass**: [without it](<2/media/dirty-bass-before.flac>), [with it](<2/media/dirty-bass.flac>). The clean bass gets a rough, uneven edge. Set to: Drive 24.0 dB.
+- **Snapping drum dirt**: [without it](<2/media/snapping-drum-dirt-before.flac>), [with it](<2/media/snapping-drum-dirt.flac>). The drum hits crunch and bite. Set to: Up diode Silicon, Down diode Snap, Drive 24.0 dB.
+
+## Good for
+
+- Lopsided grit on a clean bass
+- Dirtying up a dry drum loop
+- Giving clean guitar an uneven edge
 
 ## What it offers
 
@@ -20,6 +33,17 @@ Beside them, five odd harmonics can be mixed in by hand. Boost pushes much harde
 - Loudness evened out by itself
 - No clicks when you change presets
 - 18 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Drive | Pushes harder into the diodes for more dirt. |
+| Up diode | Picks the diode that clips the top half of the wave. |
+| Down diode | Picks the diode that clips the bottom half of the wave. |
+| Boost | Pushes much harder, by 24 dB more. |
+| Tone | Raising it lets more treble through. |
+| Mix | Blends in more of the distorted sound. |
 
 ## Facts
 
@@ -38,7 +62,7 @@ Beside them, five odd harmonics can be mixed in by hand. Boost pushes much harde
 | Newer versions are looked for at | [github.com/SpacekidLabs/odd-diode](<https://github.com/SpacekidLabs/odd-diode>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 26 MB |
-| Package | `klang/odd-diode`, revision 1 |
+| Package | `klang/odd-diode`, revision 2 |
 
 ## Good to know
 

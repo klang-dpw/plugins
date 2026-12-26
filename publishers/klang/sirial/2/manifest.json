@@ -1,0 +1,314 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/sirial",
+  "revision": 2,
+  "product": {
+    "name": "Sirial",
+    "maker": "tiagolr",
+    "tagline": "A delay whose echoes you place one by one.",
+    "summary": "For echoes that play a rhythm of their own around a voice, a guitar or a drum. Drag up to 16 of them to where they should fall, and set how loud each one is.",
+    "description": "Left and right can have patterns of their own, or throw the echoes from side to side. Since each echo is made from the one before it, they darken and fade the way a real delay does, instead of sounding like copies.\n\nDamping, saturation and a little blur colour the repeats, and ducking keeps them out of the way while the music plays.",
+    "features": [
+      "Up to 16 echoes, each placed by hand",
+      "Separate patterns for left and right",
+      "Echoes that cross from side to side",
+      "Reverse",
+      "Damping, saturation, movement and blur",
+      "Ducking"
+    ],
+    "categories": [
+      "Delay",
+      "Modulation"
+    ],
+    "notes": [
+      "With much feedback and saturation the echoes can grow louder than the music. Turn the feedback down first."
+    ],
+    "goodFor": [
+      "Echoes that play their own rhythm",
+      "Call-back repeats around a voice or guitar",
+      "Patterns that jump between left and right"
+    ],
+    "controls": [
+      {
+        "name": "Num Taps",
+        "does": "Adds more echoes to the pattern."
+      },
+      {
+        "name": "Time Sync",
+        "does": "Sets the note value that the echo timing follows."
+      },
+      {
+        "name": "Mode",
+        "does": "Chooses mono, stereo or ping-pong echoes."
+      },
+      {
+        "name": "Mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "Sat Drive",
+        "does": "Adds more saturation."
+      },
+      {
+        "name": "highcut",
+        "does": "Raising it lets more high end through."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/tiagolr/sirial/blob/v1.1.1/README.md",
+    "source": "https://github.com/tiagolr/sirial"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/sirial/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "15a430b6601237dc37008405969c47043610862ffaf16000bb8092e431071c25",
+      "bytes": 40782,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1550,
+      "height": 720,
+      "alt": "A dark window with a grid where four cyan lines stand along a time line, knobs below and at the right, and a level meter at the far right.",
+      "caption": "Each upright line on the grid is one echo, standing where it will fall.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "e5498b4f2b51dd80060e1ceafee7fc7e59bac05c7b87abd58d7eadb6b87d2447",
+      "bytes": 290649,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Bouncing guitar",
+      "alt": "The echoes jump from side to side after each phrase.",
+      "plugin": "Sirial",
+      "version": "1.1.1",
+      "settings": "Mode Ping-Pong, Num Taps 6, Time Sync 1/8, Mix 0.45",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357091",
+            "name": "Mode",
+            "value": 2,
+            "says": "Ping-Pong"
+          },
+          {
+            "id": "105139870",
+            "name": "Num Taps",
+            "value": 0.3333333432674408,
+            "says": "6"
+          },
+          {
+            "id": "36649165",
+            "name": "Time Sync",
+            "value": 3,
+            "says": "1/8"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "0.45"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:73697269:54696c72"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "bd6a32a5a1167e4f8bf657ecf9a2f5e59e87bee63c570d8be164a1e47a297f1e",
+      "bytes": 635674,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Echo rhythm",
+      "alt": "Loud and soft echoes make a pattern around the drums.",
+      "plugin": "Sirial",
+      "version": "1.1.1",
+      "settings": "Num Taps 4, Time Sync 1/16, Tap 2 Amp Left 0.2000000, Tap 2 Amp Right 0.2000000, Mix 0.45",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "105139870",
+            "name": "Num Taps",
+            "value": 0.20000000298023224,
+            "says": "4"
+          },
+          {
+            "id": "36649165",
+            "name": "Time Sync",
+            "value": 2,
+            "says": "1/16"
+          },
+          {
+            "id": "426824224",
+            "name": "Tap 2 Amp Left",
+            "value": 0.20000000298023224,
+            "says": "0.2000000"
+          },
+          {
+            "id": "426824230",
+            "name": "Tap 2 Amp Right",
+            "value": 0.20000000298023224,
+            "says": "0.2000000"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "0.45"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:73697269:54696c72"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-03-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Sirial",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Sirial.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 10725208,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:73697269:54696c72",
+            "name": "Sirial",
+            "plugin": "Sirial"
+          }
+        ]
+      },
+      {
+        "name": "Sirial.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 10753616,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7273697269",
+            "name": "Sirial",
+            "plugin": "Sirial"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 7853482,
+          "sha256": "8b824a76797d7d4310f673818c7794cf958215e435b35b4396db6beaa0a871fa",
+          "url": "https://github.com/tiagolr/sirial/releases/download/v1.1.1/sirial-macos-v1.1.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Sirial.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Sirial.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/sirial",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/sirial"
+      }
+    ]
+  }
+}

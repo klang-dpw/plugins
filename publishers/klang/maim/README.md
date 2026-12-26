@@ -4,13 +4,27 @@
 
 **Ruins sound the way a bad MP3 does, and then much further.**
 
-![The Maim window, in the grey style of an old computer: a large bitrate dial, a grid of frequencies and two small squares](<1/media/maim.webp>)
+![A grey window in the style of an old computer, with a blue and orange name plate, a large white bitrate dial, a grid of blue squares, a spectrum display, two small square pads and a column of knobs at right.](<2/media/window.webp>)
+
+*The big dial in the middle sets the bitrate; the frequency grid sits at lower left.*
 
 For a voice from an old phone, drums under water or a loop falling apart. Turn the bitrate down for the sound of an early download, or bend the encoder until it breaks.
 
 There are real encoders inside: two that make MP3s, each with a character of its own, and a newer one. They run live, so every knob can be turned and automated while the music plays.
 
 The rest of its panel does what no encoder was meant to do. Send frequencies to the wrong places, feed the spectrum back into itself, or drag two strange little squares and listen to what happens.
+
+## Hear it
+
+- **Low bitrate voice**: [without it](<2/media/low-bitrate-voice-before.flac>), [with it](<2/media/low-bitrate-voice.flac>). The voice turns watery and thin. Set to: Bitrate 16.
+- **Broken drums**: [without it](<2/media/broken-drums-before.flac>), [with it](<2/media/broken-drums.flac>). The drums smear and ring back into themselves. Set to: Bitrate 24, MDCT feedback 0.50.
+
+## Good for
+
+- A voice through an old phone
+- Drums that seem to be under water
+- A loop that falls apart over time
+- The sound of an early music download
 
 ## What it offers
 
@@ -20,6 +34,18 @@ The rest of its panel does what no encoder was meant to do. Send frequencies to 
 - Spectral shift and feedback
 - Two controls for wild damage
 - High cut, low cut and mix
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Bitrate | Higher settings keep more of the sound intact. |
+| Encoder | Switches between two MP3 encoders and Opus. |
+| MDCT feedback | Feeds more of the spectrum back into itself. |
+| drive | Pushes the signal harder into the encoder. |
+| High cut | Raising it lets more of the highs through. |
+| Low cut | Removes more of the low end. |
+| Mix | Blends in more of the damaged sound. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ The rest of its panel does what no encoder was meant to do. Send frequencies to 
 | Newer versions are looked for at | [github.com/ArdenButterfield/Maim](<https://github.com/ArdenButterfield/Maim>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/maim`, revision 1 |
+| Package | `klang/maim`, revision 2 |
 
 ## Good to know
 

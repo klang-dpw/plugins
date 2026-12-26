@@ -1,0 +1,340 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/multi-q",
+  "revision": 2,
+  "product": {
+    "name": "Multi-Q",
+    "maker": "Dusk Audio",
+    "tagline": "One equalizer, three characters: clean digital, British console and tube.",
+    "summary": "An eight-band equalizer that switches between a precise digital mode, a console mode and a warm tube mode, with a real-time analyzer and draggable bands.",
+    "description": "In its digital mode Multi-Q is a modern parametric equalizer: eight coloured bands on a large graph, each with its own routing to left, right, mid or side, and dynamics per band when a static cut is too much.\n\nSwitch the mode and the same window becomes a console equalizer with two voicings or a tube equalizer with harmonic colour. It suits anyone who would rather learn one plugin well than open three.",
+    "features": [
+      "Digital, British and Tube modes",
+      "Eight bands with per-band mid/side routing",
+      "Dynamic behaviour per band",
+      "Real-time spectrum analyzer, before or after the EQ",
+      "Per-band saturation",
+      "Oversampling for high-frequency accuracy"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Clearing mud from a crowded track",
+      "Adding sparkle to a dull recording",
+      "Shaping mid and side separately",
+      "Taming a band only when it jumps out"
+    ],
+    "controls": [
+      {
+        "name": "Band 2 Gain",
+        "does": "Boosts the low end."
+      },
+      {
+        "name": "Band 3 Gain",
+        "does": "Boosts the area around this band's frequency."
+      },
+      {
+        "name": "Band 3 Frequency",
+        "does": "Moves the band's point of action higher."
+      },
+      {
+        "name": "Band 3 Q",
+        "does": "Narrows the range the band works on."
+      },
+      {
+        "name": "Band 6 Gain",
+        "does": "Boosts the upper range around this band's frequency."
+      },
+      {
+        "name": "Band 3 Saturation",
+        "does": "Chooses the kind of harmonic colour added by the band."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://duskaudio.com/plugins/multi-q/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/multi-q-v0.10.11/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "016cc4a4e730d8d512e61e1274cd295faf7fab8996a722553119376ab499da25",
+      "bytes": 81314,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1334,
+      "alt": "A black window with a large graph of coloured curves and numbered band points under a white sum curve, level meters at both sides, a row of band frequencies and a strip of knobs at the bottom.",
+      "caption": "Drag the numbered points; the white line shows what all the bands do together.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "bytes": 284152,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "762ef85fe7cc5c8818a526f8346779f72221d6402c2f84f508a46fd825db7e16",
+      "bytes": 308497,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean guitar",
+      "alt": "Less mud low down and more sparkle on top.",
+      "plugin": "Multi-Q",
+      "version": "0.10.11",
+      "settings": "Band 3 Gain -8.0, Band 3 Frequency 300.0000000, Band 6 Gain 8.0, Band 6 Frequency 5000.0009766",
+      "matched": true,
+      "before": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "21",
+            "name": "Band 3 Gain",
+            "value": 0.3333333432674408,
+            "says": "-8.0"
+          },
+          {
+            "id": "20",
+            "name": "Band 3 Frequency",
+            "value": 0.39203041791915894,
+            "says": "300.0000000"
+          },
+          {
+            "id": "54",
+            "name": "Band 6 Gain",
+            "value": 0.6666666865348816,
+            "says": "8.0"
+          },
+          {
+            "id": "53",
+            "name": "Band 6 Frequency",
+            "value": 0.7993133664131165,
+            "says": "5000.0009766"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4d756c51:4475736b"
+      }
+    },
+    {
+      "sha256": "fdb435174e8c85f6ef0ec413c1c421124a54449f467e48aa5dc196c37d2779b6",
+      "bytes": 712288,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "17713be2230f6524e2065f0ac036c284e15746ce663ab05712634ca7b60fa508",
+      "bytes": 709741,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The low end gets bigger and the boxy middle drops back.",
+      "plugin": "Multi-Q",
+      "version": "0.10.11",
+      "settings": "Band 2 Gain 6.0, Band 4 Gain -7.0, Band 6 Gain 5.0",
+      "matched": true,
+      "before": "fdb435174e8c85f6ef0ec413c1c421124a54449f467e48aa5dc196c37d2779b6",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "10",
+            "name": "Band 2 Gain",
+            "value": 0.625,
+            "says": "6.0"
+          },
+          {
+            "id": "32",
+            "name": "Band 4 Gain",
+            "value": 0.3541666567325592,
+            "says": "-7.0"
+          },
+          {
+            "id": "54",
+            "name": "Band 6 Gain",
+            "value": 0.6041666865348816,
+            "says": "5.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4d756c51:4475736b"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.10.11",
+    "tag": "multi-q-v0.10.11",
+    "publishedAt": "2026-12-13",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Multi-Q",
+        "kind": "effect",
+        "presets": {
+          "count": 70,
+          "names": [
+            "Vocal Presence",
+            "Vocal De-Mud",
+            "Broadcast Vocal",
+            "Presence Lift",
+            "De-Mud",
+            "Podcast Voice",
+            "Punchy Kick",
+            "Snare Crack",
+            "Overhead Clarity",
+            "Kick Drum Focus",
+            "Snare Snap",
+            "Overhead Brightness",
+            "Bass Definition",
+            "Sub Enhancement",
+            "Electric Crunch",
+            "Acoustic Sparkle",
+            "Electric Guitar Scoop",
+            "Acoustic Guitar Sparkle",
+            "Bass Guitar Punch",
+            "Mix Bus Polish",
+            "Loudness Curve",
+            "Gentle Smile",
+            "Mid Forward",
+            "Low End Cleanup"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Multi-Q.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 21823448,
+        "reportedVersion": "0.10.11",
+        "components": [
+          {
+            "nativeId": "61756678:4d756c51:4475736b",
+            "name": "Multi-Q",
+            "plugin": "Multi-Q"
+          }
+        ]
+      },
+      {
+        "name": "Multi-Q.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 22584409,
+        "reportedVersion": "0.10.11",
+        "components": [
+          {
+            "nativeId": "5653544d756c516d756c74692d710000",
+            "name": "Multi-Q",
+            "plugin": "Multi-Q"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 23644035,
+          "sha256": "ef1969c7e4984c84907c9211e970b2c2d1aed2e3364949da8b831ec51f0ccfaf",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/multi-q-v0.10.11/multi-q-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Multi-Q.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Multi-Q.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Multi-Q.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "multi-q-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}

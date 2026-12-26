@@ -1,0 +1,131 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Halation",
+    "maker": "Audio Tools",
+    "tagline": "Echo and reverb as one space, with a single slider between them.",
+    "summary": "For tails that start as clear echoes on the beat and melt into a huge room. Good on voices, synths and guitars, and for frozen or rising beds in ambient music.",
+    "description": "Move Delay to Space and the separate repeats blur into a dense room while the tail keeps its length. It can run for a fraction of a second or never end.\n\nInside the loop you can switch on shimmer, reverse, grains, a tuned resonator, stutter and ducking. Store two states and morph between them. The window shows the sound as light in a room.",
+    "features": [
+      "One control from echoes to room",
+      "Tails up to 60 seconds, or endless",
+      "Digital, tape, bucket-brigade and spring colours",
+      "Freeze, shimmer, reverse and grains",
+      "Two scenes with morph",
+      "30 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Reverb",
+      "Ambient"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Echoes that melt into a huge room",
+      "Voice throws on the beat",
+      "Frozen or rising beds for ambient music"
+    ],
+    "controls": [
+      {
+        "name": "Delay / Space",
+        "does": "Blurs separate echoes into one dense room."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the echo and reverb."
+      },
+      {
+        "name": "Length",
+        "does": "Makes the tail last longer."
+      },
+      {
+        "name": "Time",
+        "does": "Spaces the echoes further apart."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the room larger."
+      },
+      {
+        "name": "Character",
+        "does": "Chooses digital, tape, bucket-brigade or spring colour."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Lifts more of the repeats by an interval, when shimmer is on."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/halation/",
+    "manual": "https://audiotools.com.ar/halation/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a drawing of a room in the upper half. Below it run a long slider from Delay to Space, a row of pale round knobs, and rows of buttons.",
+      "credit": "Klang",
+      "caption": "The long slider across the middle turns echoes into a room."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Echoing voice",
+      "listen": "Separate tape echoes follow the words.",
+      "set": [
+        "Delay / Space=0.0000000",
+        "Mix=40.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Melting voice",
+      "listen": "The echoes blur into one large room.",
+      "set": [
+        "Delay / Space=75.0000000",
+        "Mix=40.0000000",
+        "Length=65.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 7,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Rising synth",
+      "listen": "The tail climbs above the line.",
+      "set": [
+        "#682547873=On",
+        "Shimmer=70.0000000",
+        "Delay / Space=70.0000000",
+        "Mix=40.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

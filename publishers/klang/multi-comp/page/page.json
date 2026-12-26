@@ -1,0 +1,91 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Multi-Comp",
+    "maker": "Dusk Audio",
+    "tagline": "Seven classic compressor styles and a multiband mode in one plugin.",
+    "summary": "A compressor that changes its panel and behaviour with the style you choose: opto, FET, VCA, bus, studio and digital types, and a four-band multiband mode.",
+    "description": "Multi-Comp collects the compressor types engineers reach for and gives each one its own front panel. The opto style smooths a vocal with two knobs, the FET style grabs a drum hit, and the bus style pulls a mix together with stepped attack and release.\n\nBecause all styles share one plugin, comparing them on the same material takes seconds. A four-band mode covers the jobs where one detector for the whole spectrum is not enough.",
+    "features": [
+      "Opto, FET, VCA, bus, studio and digital styles",
+      "A panel designed for each style",
+      "Four-band multiband compression",
+      "Side-chain listen and filtering",
+      "Auto gain, mix control and oversampling"
+    ],
+    "categories": [
+      "Compressor",
+      "Multiband"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Smoothing a vocal with two knobs",
+      "Grabbing drum hits hard",
+      "Pulling a full mix together",
+      "Comparing compressor styles on one track"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Picks the compressor style and its panel."
+      },
+      {
+        "name": "Peak Reduction",
+        "does": "In the opto style, compresses more."
+      },
+      {
+        "name": "Gain",
+        "does": "In the opto style, sets the output level higher."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the compressed sound."
+      },
+      {
+        "name": "SC HP Filter",
+        "does": "Makes the detector ignore more of the low end."
+      },
+      {
+        "name": "Auto Makeup",
+        "does": "Makes up the lost level automatically."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black window titled Opto Compressor with a large cream needle meter in the middle, three brown knobs below it and level meters at both sides.",
+      "credit": "Klang",
+      "caption": "Peak Reduction, Gain and Mix sit below the needle; the style menu is at the top."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Grabbed drums",
+      "listen": "The quiet hits come up beside the loud ones.",
+      "set": [
+        "Mode=Vintage FET",
+        "#26=20.0",
+        "#28=0.80",
+        "#29=100",
+        "#30=All"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
+}

@@ -4,13 +4,26 @@
 
 **A delay that grows like a tree, one branch at a time.**
 
-![The ChowMatrix window: two trees of numbered purple and orange delay lines, over a table with each one’s settings](<2/media/editor.webp>)
+![A dark blue window with two trees of numbered purple and orange circles under soft coloured bands, an Insanity slider, and a table of settings for each node.](<3/media/window.webp>)
+
+*Each numbered circle is one delay line, and the table below lists its settings.*
 
 A delay made from an expandable tree of delay lines, where every node has its own time, feedback, pan, filter, distortion and pitch.
 
 ChowMatrix starts with two nodes. Give one a child and its echoes feed the next, and soon a simple tap turns into a pattern nobody would have programmed on purpose. Drag nodes to set time and position.
 
 The insanity control modulates everything by the amount the name suggests, and randomize is there for when you run out of ideas. Solo and mute make sense of it afterwards.
+
+## Hear it
+
+- **Dry groove**: [without it](<3/media/dry-groove-before.flac>), [with it](<3/media/dry-groove.flac>). Echoes follow the drum hits and fill the space between them. Set to: Wet -6.0 dB.
+- **Guitar echoes**: [without it](<3/media/guitar-echoes-before.flac>), [with it](<3/media/guitar-echoes.flac>). Each guitar phrase is repeated behind the playing. Set to: Wet -6.0 dB.
+
+## Good for
+
+- Echo patterns that branch into other echoes
+- Turning a simple tap into a rhythm
+- Experimental delay textures with pitch and distortion
 
 ## What it offers
 
@@ -19,6 +32,14 @@ The insanity control modulates everything by the amount the name suggests, and r
 - Drag nodes on a graph
 - Global insanity modulation
 - Randomize, solo and mute
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Wet | Makes the echoes louder. |
+| Sync | Switching it on ties the delay times to the song's tempo. |
+| Insanity Reset | Switching it on resets the insanity modulation. |
 
 ## Facts
 
@@ -40,7 +61,7 @@ The insanity control modulates everything by the amount the name suggests, and r
 | Looked at for what it does | A reviewer, version 1.3.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/chow-matrix`, revision 2 |
+| Package | `klang/chow-matrix`, revision 3 |
 
 ## Good to know
 

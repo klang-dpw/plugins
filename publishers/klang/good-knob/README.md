@@ -4,13 +4,26 @@
 
 **A mix finisher: denser, more even, a little wider, then louder.**
 
-![The Good Knob window: five coloured cards in a row on cream paper, orange, yellow, green, teal and blue, for input, equalizer, character, limiter and output, with white knobs and black bar meters.](<1/media/good-knob.webp>)
+![A cream window with five upright cards in orange, yellow, green, teal and blue for input, equalizer, character, limiter and output, joined by arrows, with white knobs and black bar meters.](<2/media/window.webp>)
+
+*The signal runs left to right, with the big Amount knob of Character in the middle.*
 
 For the last place on a mix or master, when it is good but does not hold together yet. One knob brings density, evenness and width, and a limiter behind it takes care of the loudness.
 
 Character works on lows, mids and highs in their own way: the bass is held steady, the middle is levelled slowly so drum hits get through, and the top only has its peaks caught. A simple equalizer sits in front of it.
 
 The limiter has a punchy mode and a clean one. Match Loudness turns the result down to the level of the input, so you compare the sound and not the volume.
+
+## Hear it
+
+- **Club mix**: [without it](<2/media/club-mix-before.flac>), [with it](<2/media/club-mix.flac>). The mix gets denser and more even. Set to: Character 1.000, Input Gain 12.000, Limiter Input Gain 12.000.
+- **Rock band**: [without it](<2/media/rock-band-before.flac>), [with it](<2/media/rock-band.flac>). Quieter parts come up closer to the hits. Set to: Character 1.000, Input Gain 12.000, Limiter Input Gain 12.000, EQ High Gain 4.000.
+
+## Good for
+
+- A mix that doesn't yet hold together
+- Making a master denser and more even
+- Adding loudness at the end of the chain
 
 ## What it offers
 
@@ -20,6 +33,17 @@ The limiter has a punchy mode and a clean one. Match Loudness turns the result d
 - Match Loudness for honest comparison
 - Two settings to switch between, undo and redo
 - Loudness and true-peak readouts
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Character | Makes the mix denser, more even and a little wider. |
+| Limiter Input Gain | Pushes harder into the limiter, for more loudness. |
+| EQ Low Gain | Raises the low end. |
+| EQ Mid Gain | Raises the middle range. |
+| EQ High Gain | Raises the top end. |
+| Match Loudness | Switching it on turns the result down to the input's level. |
 
 ## Facts
 
@@ -38,7 +62,7 @@ The limiter has a punchy mode and a clean one. Match Loudness turns the result d
 | Newer versions are looked for at | [github.com/sebastianmattar/good-knob](<https://github.com/sebastianmattar/good-knob>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 39 MB |
-| Package | `klang/good-knob`, revision 1 |
+| Package | `klang/good-knob`, revision 2 |
 
 ## Before it is installed
 

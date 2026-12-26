@@ -4,13 +4,22 @@
 
 **A grain delay, looper and sampler that stretches time and shifts pitch apart.**
 
-![The TimeWarp window: rows of round knobs for the grain and delay settings, envelope faders and dry and wet faders, a mode switch, and three foot switches along the bottom.](<1/media/dm-timewarp.webp>)
+![A wide window on a starry backdrop with two rows of round knobs, turquoise sliders for the envelope and dry and wet levels at the top right, and three round foot switches along the bottom.](<2/media/window.webp>)
+
+*Grain knobs sit on top, the mode switch below them, and record, play and erase at the bottom.*
 
 For turning a guitar, voice or loop into washes, stutters and playable layers. Capture what comes in or load a file, then change its speed and its pitch independently.
 
 Three modes share one grain engine: a delay, a looper with record, play and erase, and a sampler. Freeze holds what you have, scan and spray move through it, and feedback builds it up.
 
 Connect a MIDI keyboard and the captured sound becomes an instrument with its own envelope.
+
+## Good for
+
+- Washes and stutters from a guitar or voice
+- Layering a loop on itself
+- Playing a captured sound from a keyboard
+- Changing speed without changing pitch
 
 ## What it offers
 
@@ -20,6 +29,19 @@ Connect a MIDI keyboard and the captured sound becomes an instrument with its ow
 - Up to eight voices from MIDI
 - Loads common audio file formats
 - Tempo sync
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Sample Mode | Switches between delay, looper and sampler. |
+| Stretch | Changes how fast the captured sound moves, apart from its pitch. |
+| Pitch | Raises the pitch without changing the speed. |
+| Freeze | Holds on to the sound that is there now. |
+| Size | Makes each grain longer. |
+| Spray | Scatters where the grains are taken from. |
+| Feedback | Feeds more back, so the sound builds up. |
+| Wet | Makes the processed sound louder. |
 
 ## Facts
 
@@ -38,7 +60,7 @@ Connect a MIDI keyboard and the captured sound becomes an instrument with its ow
 | Newer versions are looked for at | [github.com/davemollen/dm-TimeWarp](<https://github.com/davemollen/dm-TimeWarp>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 52 MB |
-| Package | `klang/dm-timewarp`, revision 1 |
+| Package | `klang/dm-timewarp`, revision 2 |
 
 ## Before it is installed
 

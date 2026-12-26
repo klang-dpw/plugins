@@ -4,13 +4,28 @@
 
 **A four-track FM groovebox for slow, smoky grooves.**
 
-![The DeviceNTI V window: an orange and cream desktop box seen at an angle, with coloured blocks of knobs for four operators and a row of sixteen step keys.](<1/media/devicenti-v.webp>)
+![An orange and cream desktop instrument seen at an angle on a dark background. Yellow and orange blocks of black knobs for four operators, a blue panel on top and a row of sixteen step keys below.](<2/media/window.webp>)
+
+*Four coloured blocks hold the four operators, with sixteen step keys along the front.*
 
 For sketching a whole downtempo, trip hop or dark ambient track inside one window: bass, keys, pads and drums. Each of four tracks is an FM synth, an FM drum kit or a MIDI output.
 
 A 64-step sequencer does the arranging. Single steps can hold their own settings, play only sometimes or ratchet, and patterns chain into a song. Chord mode remembers up to eight chords you play.
 
 Tape wear, dub-style echoes, reverbs and a bus compressor give the loops their haze. Knobs can be learned to a controller.
+
+## Hear it
+
+- **Fretless walk**: [listen](<2/media/fretless-walk.flac>), [the notes](<2/media/fretless-walk.mid>). A slow bass line with space around each note. Set to: Round Fretless.
+- **Velvet keys**: [listen](<2/media/velvet-keys.flac>), [the notes](<2/media/velvet-keys.mid>). Soft and hard strikes on warm seventh chords. Set to: Velvet Tine.
+- **Sleepy drums**: [listen](<2/media/sleepy-drums.flac>), [the notes](<2/media/sleepy-drums.mid>). A lazy drum groove from one of the FM kits. Set to: Sleepwalk Kit.
+
+## Good for
+
+- Sketching a downtempo track in one window
+- Smoky bass and keys for trip hop
+- Dark ambient pads that loop
+- Slow drum grooves with tape haze
 
 ## What it offers
 
@@ -20,6 +35,18 @@ Tape wear, dub-style echoes, reverbs and a bus compressor give the loops their h
 - Chord memory, strum and arpeggiator
 - Delay and reverb sends, tape on the master
 - 82 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Tempo | Makes the sequencer run faster. |
+| Swing | Delays the off-beats further, for a lazier groove. |
+| Tape | Adds more tape wear to the whole mix. |
+| Delay feedback | Makes the echoes repeat more times. |
+| Reverb decay | Makes the reverb tail ring longer. |
+| Glue | Presses the mix together harder with the bus compressor. |
+| Duck | Makes the ducking deeper. |
 
 ## Facts
 
@@ -40,7 +67,7 @@ Tape wear, dub-style echoes, reverbs and a bus compressor give the loops their h
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/devicenti-v`, revision 1 |
+| Package | `klang/devicenti-v`, revision 2 |
 
 ## Before it is installed
 

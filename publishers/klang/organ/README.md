@@ -4,13 +4,27 @@
 
 **A tonewheel organ with drawbars, two manuals and pedals.**
 
-![The Organ window with drawbars, two manuals and pedals](<2/media/organ.webp>)
+![A black window with three keyboards, narrow drawbars between rows of switches at the top, and round knobs for character, reverb and volume below.](<3/media/window.webp>)
+
+*Drawbars sit at the top, percussion switches at the right, the speaker switch lower left.*
 
 For gospel, rock and jazz organ without setting up a whole rig. Pull the drawbars, add percussion, and speed the rotating speaker up when the chorus comes.
 
 The sound comes from an open-source model of an electromechanical organ: its tonewheels, vibrato scanner, key click, overdriven preamplifier and rotating speaker. Each manual and the pedals have drawbars of their own.
 
 Play it from one keyboard with the keys split between the parts, or from several on separate MIDI channels.
+
+## Hear it
+
+- **Gospel walk**: [listen](<3/media/gospel-walk.flac>), [the notes](<3/media/gospel-walk.mid>). Full chords walking up with the speaker turning fast. Set to: Leslie Fast, Vibrato Upper On, Vib & Chrs C3.
+- **Driven stabs**: [listen](<3/media/driven-stabs.flac>), [the notes](<3/media/driven-stabs.mid>). Short off-beat chords pushed into overdrive. Set to: Overdrive On, Character 60%, Perc Decay Fast, Leslie Slow.
+
+## Good for
+
+- Gospel chords that build into the chorus
+- Rock organ with some grit
+- Jazz comping with percussion
+- Organ parts from a single keyboard
 
 ## What it offers
 
@@ -19,6 +33,17 @@ Play it from one keyboard with the keys split between the parts, or from several
 - Rotating speaker, slow and fast
 - Overdrive and reverb
 - Split for a single keyboard
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Leslie | Sets the rotating speaker to stop, slow or fast. |
+| Vib & Chrs | Chooses the depth and kind of vibrato or chorus. |
+| Perc | Adds a short percussive tone to the start of notes. |
+| Perc Decay | Chooses how quickly the percussive tone dies away. |
+| Overdrive | Drives the preamplifier into distortion. |
+| Reverb | Adds more room around the organ. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ Play it from one keyboard with the keys split between the parts, or from several
 | Looked at for what it does | A reviewer, version 1.0.14 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 73 MB |
-| Package | `klang/organ`, revision 2 |
+| Package | `klang/organ`, revision 3 |
 
 ## Good to know
 

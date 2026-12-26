@@ -4,13 +4,27 @@
 
 **Turns what you play into small loops, clouds and glitches.**
 
-![The MoteField window: a clear plastic case with white panels and knobs, a mode dial at the left, a silver blob of fluid in a black screen in the middle and a waveform looper with buttons along the bottom.](<1/media/motefield.webp>)
+![A clear plastic case with white panels and knobs, a mode dial at the left, a green blob in a black screen in the middle and a looper with transport buttons along the bottom.](<2/media/window.webp>)
+
+*Choose a mode on the left dial, and record loops with the buttons along the bottom.*
 
 For guitar, keys or voice that should bloom into something larger than what you played. Pick one of eleven modes, raise the mix, and hold a chord to freeze it while the effect goes on.
 
 The modes fall into four families: small loops, clouds of grains, rhythmic glitches and patterned delays, each in four variations. A blob of fluid in the middle moves with the sound, and you can drag it to reach older audio or shift the pitch.
 
 A separate looper records up to a minute and layers on top, before or after the effect. Loops are saved with the project and can be dragged out as audio.
+
+## Hear it
+
+- **Blooming guitar**: [without it](<2/media/blooming-guitar-before.flac>), [with it](<2/media/blooming-guitar.flac>). The phrase spreads into repeats around the playing. Set to: Space 0.5​000000, Activity 0.6​500000.
+- **Chopped drums**: [without it](<2/media/chopped-drums-before.flac>), [with it](<2/media/chopped-drums.flac>). Pieces of the groove come back in a new pattern. Set to: Mode Chop, Activity 0.7​000000.
+
+## Good for
+
+- Guitar phrases that bloom into clouds
+- Glitched rhythms from simple playing
+- Holding a chord while you play on
+- Layering loops on top of the effect
 
 ## What it offers
 
@@ -20,6 +34,18 @@ A separate looper records up to a minute and layers on top, before or after the 
 - Hold, tap tempo and sync to the host
 - Reverb with four characters
 - Any control can be learned from MIDI
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mode | Chooses one of eleven ways of looping, scattering or echoing. |
+| Variation | Chooses one of four variations of the mode. |
+| Activity | Makes the effect busier. |
+| Repeats | Makes the repeats carry on longer. |
+| Space | Adds more reverb. |
+| Filter | Opens the filter so more high end comes through. |
+| Mix | Blends in more of the effect. |
 
 ## Facts
 
@@ -40,7 +66,7 @@ A separate looper records up to a minute and layers on top, before or after the 
 | Newer versions are looked for at | [github.com/rangoxlabs/Motefield](<https://github.com/rangoxlabs/Motefield>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 61 MB |
-| Package | `klang/motefield`, revision 1 |
+| Package | `klang/motefield`, revision 2 |
 
 ## Good to know
 

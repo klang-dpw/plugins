@@ -4,13 +4,27 @@
 
 **Two well-loved free pianos from the early 2000s, acoustic and electric, revived.**
 
-![The Lost & Found Piano window: Acoustic and Electric tabs above rows of dark knobs for tuning, envelope, effects, filter, hardness and reverb, with a keyboard below.](<1/media/lost-n-found-piano.webp>)
+![A dark grey window with Acoustic and Electric tabs on top, two rows of round dark knobs in labelled groups, and a keyboard along the bottom.](<2/media/window.webp>)
+
+*Pick Acoustic or Electric at the top; tuning, tone, hammers and reverb are all below.*
 
 An acoustic and an electric piano in one light plugin, with the plain, familiar tone of the originals. Switch between the two, shape the hammers and decay, and add a room reverb.
 
 Both instruments and the reverb come from a set of free plugins made by Paul Kellett, here given a new window and made to run on current computers.
 
 The author says it may not be the finest piano around, but it is fun to play. Tuning, touch and tone controls are all on one page.
+
+## Hear it
+
+- **Worn upright tune**: [listen](<2/media/worn-upright-tune.flac>), [the notes](<2/media/worn-upright-tune.mid>). A slow tune, its notes slightly out of tune. Set to: Random Detuning 14.0 ¢, Mix 50 %.
+- **Electric evening**: [listen](<2/media/electric-evening.flac>), [the notes](<2/media/electric-evening.mid>). Warm chords that wobble gently in level. Set to: Instrument Electric, Modulation Trem 40, Mix 40 %.
+
+## Good for
+
+- A plain, familiar piano for song sketches
+- Electric piano chords in a slow groove
+- A slightly detuned, worn piano part
+- Playing on a light, simple instrument
 
 ## What it offers
 
@@ -20,6 +34,19 @@ The author says it may not be the finest piano around, but it is fun to play. Tu
 - Overdrive and stereo width
 - Built-in room reverb
 - Factory and user presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Instrument | Switches between the acoustic and the electric piano. |
+| Hardness | Makes the hammers strike harder. |
+| Envelope Decay | Lets held notes ring longer. |
+| Envelope Release | Lets notes fade longer after the keys are released. |
+| Random Detuning | Puts the notes further out of tune with each other. |
+| Overdrive | Adds drive and grit to the tone. |
+| Stereo Width | Spreads the piano wider between left and right. |
+| Mix | Adds more of the room reverb. |
 
 ## Facts
 
@@ -38,7 +65,7 @@ The author says it may not be the finest piano around, but it is fun to play. Tu
 | Newer versions are looked for at | [github.com/hollance/lost-and-found-piano](<https://github.com/hollance/lost-and-found-piano>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/lost-and-found-piano`, revision 1 |
+| Package | `klang/lost-and-found-piano`, revision 2 |
 
 ## Good to know
 

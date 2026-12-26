@@ -4,15 +4,26 @@
 
 **Pitch correction, from a light touch to a hard, robotic snap.**
 
-![The OpenVoxTuner window at its default settings](<1/media/openvoxtuner.webp>)
+![A dark window with blue accents: a piano keyboard beside a wide pitch graph, and below it panels with Speed and Amount knobs, a key and scale picker and harmony controls.](<2/media/window.webp>)
 
-![The OpenVoxKey window at its default settings](<1/media/openvoxkey.webp>)
+*Speed and Amount are at the lower left, key and scale in the middle, under the pitch graph.*
+
+![A small dark window titled OpenVoxKey with a short instruction, a Group menu, a Send button and the words No signal in large grey letters.](<2/media/window-2.webp>)
+
+*OpenVoxKey goes on the accompaniment and shows the key it detects.*
 
 For vocals that need to land on the note, or to jump there on purpose. Choose a key and a scale, set speed and amount, and watch the voice and its correction as two lines.
 
 The curve editor lets you draw the pitch yourself where the automatic correction isn’t what you want. Humanize and Vibrato keep a singer sounding like one.
 
 It can add up to four harmony voices made from the voice itself, and has a gate, a compressor, formant control and a reverb. OpenVoxKey comes with it: put it on the accompaniment and it tells OpenVoxTuner the key.
+
+## Good for
+
+- Bringing a vocal onto the note
+- A hard, robotic snap on purpose
+- Drawing a pitch line by hand
+- Adding harmony voices from one singer
 
 ## What it offers
 
@@ -22,6 +33,12 @@ It can add up to four harmony voices made from the voice itself, and has a gate,
 - Formant control
 - Key detection, also from another track
 - Keeps vibrato if you want it
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Group | Picks the group on which OpenVoxKey shares the detected key. |
 
 ## Facts
 
@@ -41,7 +58,7 @@ It can add up to four harmony voices made from the voice itself, and has a gate,
 | Newer versions are looked for at | [github.com/EiffelBS/OpenVoxTuner](<https://github.com/EiffelBS/OpenVoxTuner>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 84 MB |
-| Package | `klang/openvoxtuner`, revision 1 |
+| Package | `klang/openvoxtuner`, revision 2 |
 
 ## Good to know
 

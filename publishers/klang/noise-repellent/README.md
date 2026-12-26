@@ -4,13 +4,21 @@
 
 **Learns a noise, then takes it out.**
 
-![The Noise Repellent window as it opens, with a chord playing and no noise learned yet](<1/media/noise-repellent.webp>)
+![A grey-blue window with a large spectrum graph in the middle, a Reduction slider at the left and a Threshold slider at the right, and Learn Noise and Adaptive buttons on top.](<2/media/window.webp>)
+
+*The graph shows what comes in, the learned noise and what is left.*
 
 For recordings with hiss, hum or a fan behind them. Play it a moment with only the noise, let it learn that, and turn the noise down.
 
 You see what comes in, the noise it has learned and what is left over, all in one graph. If there is no moment with only noise, it can follow the noise as it changes instead.
 
 You can listen to what it takes away, so you hear at once when it starts eating into the voice. A curve lets you clean one part of the spectrum harder than another, and hum can be treated apart from hiss.
+
+## Good for
+
+- Hiss behind a spoken recording
+- Hum or a fan under a vocal
+- Cleaning a take that has a quiet gap
 
 ## What it offers
 
@@ -20,6 +28,17 @@ You can listen to what it takes away, so you hear at once when it starts eating 
 - Listen to what is removed
 - A curve for how much, and where
 - A mode with little delay for playing live
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Learn Noise | Listens to a stretch of noise alone and remembers it. |
+| Master Reduction | Turns the noise down further. |
+| Adaptive Noise | Follows a noise that changes as it goes. |
+| Residual Listen | Plays only what is being taken away. |
+| Transient Protection | Guards sudden attacks from being softened. |
+| Low Latency | Shortens the delay, for playing live. |
 
 ## Facts
 
@@ -39,7 +58,7 @@ You can listen to what it takes away, so you hear at once when it starts eating 
 | Newer versions are looked for at | [github.com/lucianodato/noise-repellent](<https://github.com/lucianodato/noise-repellent>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/noise-repellent`, revision 1 |
+| Package | `klang/noise-repellent`, revision 2 |
 
 ## Before it is installed
 

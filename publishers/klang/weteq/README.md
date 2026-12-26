@@ -4,13 +4,26 @@
 
 **A four band equalizer in the spirit of a classic mixing desk.**
 
-![The WetEQ window: a tall dark panel with a level meter, gain and filter knobs on the left and four coloured pairs of band knobs on the right.](<1/media/weteq.webp>)
+![A tall dark panel with screws in its corners, green and yellow level meters at upper left, a red gain knob and two white filter knobs below, and red, green, blue and black band knobs at right.](<2/media/window.webp>)
+
+*Each colour at right is one band, with gain beside frequency.*
 
 For broad, musical tone shaping on single tracks or groups. Four bands with high and low cut filters let you clean up and lift a sound, and pushing the input adds grit.
 
 The two middle bells get narrower or wider as you change the gain, so small moves stay gentle and big ones stay focused.
 
 Saturation and a little crosstalk add to the desk feel, and it adds no delay. It is easy to read, so you can work quickly and go by ear on any track.
+
+## Hear it
+
+- **Reshaped studio drums**: [without it](<2/media/reshaped-studio-drums-before.flac>), [with it](<2/media/reshaped-studio-drums.flac>). The lows and highs rise while the boxy middle drops. Set to: LF Gain +6.1 dB, LMF Gain -7.0 dB, HF Gain +6.1 dB.
+
+## Good for
+
+- Broad tone shaping on single tracks
+- Clearing mud from a drum group
+- Lifting the top of a dull sound
+- Adding grit by pushing the input
 
 ## What it offers
 
@@ -19,6 +32,18 @@ Saturation and a little crosstalk add to the desk feel, and it adds no delay. It
 - Bandwidth that follows the gain
 - Stepped input drive up to 20 dB
 - No added latency
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Gain | Pushes the input harder, adding grit and level. |
+| HPF | Removes more of the low end. |
+| LPF | Raising it lets more of the highs through. |
+| LF Gain | Boosts the low end. |
+| LMF Gain | Boosts the lower middle. |
+| HMF Gain | Boosts the upper middle. |
+| HF Gain | Boosts the highs. |
 
 ## Facts
 
@@ -37,7 +62,7 @@ Saturation and a little crosstalk add to the desk feel, and it adds no delay. It
 | Newer versions are looked for at | [github.com/yonie/WetEQ](<https://github.com/yonie/WetEQ>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/weteq`, revision 1 |
+| Package | `klang/weteq`, revision 2 |
 
 ## Good to know
 

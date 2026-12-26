@@ -1,0 +1,117 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Vinyl 2",
+    "maker": "Faderhaus",
+    "tagline": "Puts a sound through the cutting and the playing of a record.",
+    "summary": "For music that should seem to come off a record, from a hint of crackle to a worn shellac disc. Pick a decade, a turntable and a cartridge, and the rest follows.",
+    "description": "It imitates the way from the cutting lathe to the needle: the curve used when cutting, bass kept in mono, the limits of each decade, and the difference between a lacquer and a pressed copy.\n\nNoise, crackle, clicks, scratches, wow, flutter and three kinds of warp have knobs of their own. The place and wear of the needle change the sound too. A stop button slows the record down, in seconds or in bars.",
+    "features": [
+      "Six decades, from 1930 to 2000",
+      "Studio or DJ turntable, three cartridges",
+      "33, 45 or 78 turns a minute",
+      "Separate noise, crackle, clicks and scratches",
+      "Record stop in seconds or bars",
+      "Two VU meters"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version."
+    ],
+    "goodFor": [
+      "Making a part sound sampled from a record",
+      "Adding crackle under a quiet intro",
+      "Ending a section with a record stop",
+      "Ageing a clean recording by decades"
+    ],
+    "controls": [
+      {
+        "name": "Decade",
+        "does": "Picks the era whose limits the record has."
+      },
+      {
+        "name": "Noise",
+        "does": "Raises the noise of the record."
+      },
+      {
+        "name": "Clicks",
+        "does": "Adds more clicks."
+      },
+      {
+        "name": "Wear",
+        "does": "Makes the record and needle sound more worn."
+      },
+      {
+        "name": "Wow Depth",
+        "does": "Makes the pitch waver further."
+      },
+      {
+        "name": "Warp",
+        "does": "Makes the record more warped."
+      },
+      {
+        "name": "Slow Down",
+        "does": "Slows the record to a stop."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-vinyl-2"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A light grey console with a turning record and tone arm at upper left, two cream VU meters, a red digital display for the slow down, a row of lit amber selector buttons and many black knobs below.",
+      "credit": "Klang",
+      "caption": "Buttons across the middle pick decade, turntable and speed; noise and wobble knobs sit below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Old shellac piano",
+      "listen": "Crackle and clicks surround a narrowed, worn piano.",
+      "set": [
+        "Decade=1930",
+        "RPM=78",
+        "Noise=45 %",
+        "Clicks=40 %",
+        "Wear=60 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    },
+    {
+      "title": "Warped strings",
+      "listen": "The pitch of the strings sways as the record turns.",
+      "set": [
+        "Warp=100 %",
+        "Wow Depth=100 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7.flac",
+          "sha256": "4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Czech National Symphony Orchestra / Musopen; composer Edvard Grieg (public domain)"
+      }
+    }
+  ]
+}

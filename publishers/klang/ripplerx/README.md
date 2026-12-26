@@ -4,13 +4,28 @@
 
 **Mallets, strings and bells from two physical resonators.**
 
-![The RipplerX window at its default settings](<1/media/editor.webp>)
+![A white window with round knobs and teal highlights: noise and mallet at the left, two resonators in the middle, the mix at the right and a keyboard below.](<2/media/window.webp>)
+
+*Noise and mallet strike at the left; the two resonators that ring are in the middle.*
 
 A physically modelled instrument that strikes or blows on virtual strings, bars, plates and tubes, with two resonators that can feed each other.
 
 RipplerX builds sounds the way objects do. A mallet or a burst of noise excites a resonator, and its material, tone and damping decide whether you hear a marimba, a glass bowl or something that never existed.
 
 Add a second resonator in series or parallel for body and complexity. It can also process audio, turning a drum loop into tuned metal.
+
+## Hear it
+
+- **Wooden mallets**: [listen](<2/media/wooden-mallets.flac>), [the notes](<2/media/wooden-mallets.mid>). Short struck notes with a wooden ring. Set to: Marimba.
+- **Tower bells**: [listen](<2/media/tower-bells.flac>), [the notes](<2/media/tower-bells.mid>). Each high note rings on after the strike. Set to: Bells.
+- **Calm harp**: [listen](<2/media/calm-harp.flac>), [the notes](<2/media/calm-harp.mid>). Overlapping plucked notes over wide chords. Set to: Harp.
+
+## Good for
+
+- Marimba and mallet lines
+- Bell and glass tones
+- Plucked strings that never quite existed
+- Turning a drum loop into tuned metal
 
 ## What it offers
 
@@ -20,6 +35,18 @@ Add a second resonator in series or parallel for body and complexity. It can als
 - Material, inharmonicity, ratio and tone controls
 - Up to 64 partials per resonator
 - Audio input as exciter
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| A Model | Chooses what rings: string, bar, plate, drumhead, tube and more. |
+| A Decay | Lets the struck object ring longer. |
+| A Material | Changes what the object seems to be made of. |
+| A Inharmonic | Pushes the overtones out of tune, toward metal. |
+| Mallet Stiffness | Makes the mallet harder. |
+| Noise Mix | Adds more noise to excite the resonator, as if blowing. |
+| B ON | Adds the second resonator for body and complexity. |
 
 ## Facts
 
@@ -38,7 +65,7 @@ Add a second resonator in series or parallel for body and complexity. It can als
 | Newer versions are looked for at | [github.com/tiagolr/ripplerx](<https://github.com/tiagolr/ripplerx>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/ripplerx`, revision 1 |
+| Package | `klang/ripplerx`, revision 2 |
 
 ## Before it is installed
 

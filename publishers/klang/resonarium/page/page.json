@@ -1,0 +1,103 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Resonarium",
+    "maker": "Gabriel Soule",
+    "tagline": "Strings and tubes that only exist as mathematics.",
+    "summary": "For plucked, bowed and struck sounds that respond like objects rather than recordings. At its best with a controller that senses pressure and movement.",
+    "description": "Resonarium sends short impulses, noise or a recording into groups of resonators that can feed each other. Small changes matter: the same model can be a harp, a bell or a sheet of metal in the wind.\n\nIt follows MPE controllers, so pressing or sliding a finger bends the resonance itself. Hover over a control and it tells you what it does.",
+    "features": [
+      "Four models of eight coupled resonators",
+      "Impulse, noise, sequence and sample exciters",
+      "Made for MPE",
+      "Drawable envelopes, LFOs and random sources",
+      "Chorus, phaser, distortion and delay",
+      "16 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Sound design"
+    ],
+    "notes": [
+      "Protect your ears: some settings suddenly get very loud. Start with the volume low, above all on headphones.",
+      "It makes no sound when it opens. Choose a preset first.",
+      "The preset Netherstorm can overload when several or high notes are played.",
+      "Its maker knows of problems in Logic and FL Studio, and adds no new features, only fixes."
+    ],
+    "goodFor": [
+      "Plucked and struck sounds like physical objects",
+      "Bells and metal that don't exist",
+      "Expressive playing with a pressure-sensing controller",
+      "Sound design from impulses, noise or recordings"
+    ],
+    "controls": [
+      {
+        "name": "Reverb Mix",
+        "does": "Brings more reverb into the sound."
+      },
+      {
+        "name": "Reverb Decay",
+        "does": "Makes the reverb tail last longer."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "Delay Feedback",
+        "does": "Makes the echoes repeat longer."
+      },
+      {
+        "name": "Output Gain",
+        "does": "Makes the whole instrument louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/gabrielsoule/resonarium"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with exciter knobs down the left, a grid of eight resonators in the middle, envelopes and curves below and effects down the right, with purple accents.",
+      "credit": "Klang",
+      "caption": "The middle grid sets eight resonators; the sources that strike them are on the left."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Wooden bells",
+      "listen": "High notes struck and left to ring.",
+      "program": "Wooden Bells",
+      "set": [],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Plain bass",
+      "listen": "A round bass line with room between the notes.",
+      "program": "Simple Bass",
+      "set": [],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Modal keys",
+      "listen": "Seventh chords with a small melody on resonators.",
+      "program": "Modal Keys",
+      "set": [],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

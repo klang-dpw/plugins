@@ -4,13 +4,27 @@
 
 **An acid bass synth with its sequencer in full view.**
 
-![The TEW03 window: a bright yellow panel with black knobs along the top, a dark note grid with cream steps in the middle and four coloured triangle shapes in a column at the right.](<1/media/tew03.webp>)
+![A bright yellow window with black knobs on top, a dark note grid with cream and red steps in the middle and four coloured triangle shapes stacked at the right.](<2/media/window.webp>)
+
+*Draw the pattern on the dark grid; the filter knobs sit above it.*
 
 For squelching, sliding bass lines that repeat and slowly change. Draw a pattern on the grid, mark accents and slides, and play with the filter while it runs, or trigger the patterns from a keyboard.
 
 There is one voice with a saw or a square wave, a biting filter and a control called Nasty that brings back the sharpest part of the sound, louder. Four drawn movements can be dropped on any knob.
 
 Three banks of twelve patterns are kept with the song, and they also leave as MIDI for other instruments. Nine effects can be added and put in any order, with an equalizer before and after them.
+
+## Hear it
+
+- **Pattern one**: [listen](<2/media/pattern-one.flac>), [the notes](<2/media/nasty-square.mid>). One held key runs a line with accents and slides. Set to: Resonance 65%.
+- **Nasty square**: [listen](<2/media/nasty-square.flac>), [the notes](<2/media/nasty-square.mid>). The same line, square wave and sharper bite. Set to: Square On, Resonance 70%, Nasty 55%, Drive 30%.
+
+## Good for
+
+- Squelching, sliding acid bass lines
+- Drawing a pattern and tweaking it live
+- Feeding bass patterns to other instruments
+- Repeating lines that slowly change
 
 ## What it offers
 
@@ -20,6 +34,19 @@ Three banks of twelve patterns are kept with the song, and they also leave as MI
 - Nine effects in any order
 - Patterns leave as MIDI
 - 40 patches
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Cutoff | Opens the filter and makes the bass brighter. |
+| Resonance | Makes the filter squelch more sharply. |
+| Env Mod | Makes each note sweep the filter further. |
+| Decay | Lets each note's filter sweep last longer. |
+| Accent | Makes accented steps stand out more. |
+| Nasty | Brings back the sharpest part of the sound, louder. |
+| Drive | Adds more drive and grit. |
+| Square | Switches from the saw wave to the square wave. |
 
 ## Facts
 
@@ -41,7 +68,7 @@ Three banks of twelve patterns are kept with the song, and they also leave as MI
 | Newer versions are looked for at | [github.com/iamtew/TEW03](<https://github.com/iamtew/TEW03>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/tew03`, revision 1 |
+| Package | `klang/tew03`, revision 2 |
 
 ## Before it is installed
 

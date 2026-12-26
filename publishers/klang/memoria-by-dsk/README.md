@@ -4,13 +4,28 @@
 
 **A piano wrapped in tape, rain and dust, that can also play by itself.**
 
-![The Memoria window: a dim room with an old piano by a sunlit window, a coloured map of the song beside it, and dark blue panels of knobs above a keyboard.](<1/media/memoria-by-dsk.webp>)
+![A dim painted room with an old piano and a sunlit window at top left, a coloured song map at top right, and dark blue panels of knobs above a long keyboard.](<2/media/window.webp>)
+
+*The slider under the room goes from Present to Memory; the song map sits beside it.*
 
 For lo-fi beats, sad film scenes and late evenings. One slider takes the piano from a clear studio to an old tape found in the attic, and rain, vinyl or a fireplace can join it.
 
 The piano is calculated and not sampled, and it can also be an upright, a music box, a vibraphone or an electric piano. Half pedalling works, and strings you don’t strike ring along.
 
 If you don’t play, let the hands do it. They write a whole song in one of twenty styles, and you can drag it into your music program as MIDI or as sound.
+
+## Hear it
+
+- **Clear piano**: [listen](<2/media/clear-piano.flac>), [the notes](<2/media/attic-and-rain.mid>). A slow tune on the piano without age or background. Set to: Memory 0.0​000000, Tape 0.0​000000, Vinyl 0.0​000000, Hands Off.
+- **Attic and rain**: [listen](<2/media/attic-and-rain.flac>), [the notes](<2/media/attic-and-rain.mid>). The same tune, now aged, with rain behind it. Set to: Memory 0.8​000000, Tape 0.6​000000, World Rain, World Level 0.5​000000, Hands Off.
+- **Music box**: [listen](<2/media/music-box.flac>), [the notes](<2/media/music-box.mid>). High single notes, each left to ring. Set to: Piano Music Box, Hands Off.
+
+## Good for
+
+- Lo-fi beats that need a worn piano
+- Sad or nostalgic film scenes
+- Late evenings with rain in the background
+- Song sketches when you don't play keys
 
 ## What it offers
 
@@ -20,6 +35,18 @@ If you don’t play, let the hands do it. They write a whole song in one of twen
 - Writes songs in twenty styles
 - Drag the song out as MIDI or WAV
 - 232 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Piano | Chooses which of the eleven instruments you play. |
+| Memory | Ages the piano from a clear studio toward an old tape. |
+| Tape | Adds more of the tape character. |
+| Vinyl | Adds more record noise. |
+| World | Chooses rain, wind, fire or birds behind the piano. |
+| World Level | Makes the chosen background louder. |
+| Space | Puts the piano into more space. |
 
 ## Facts
 
@@ -39,7 +66,7 @@ If you don’t play, let the hands do it. They write a whole song in one of twen
 | Newer versions are looked for at | [github.com/dskmusic/memoria-by-dsk](<https://github.com/dskmusic/memoria-by-dsk>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/memoria-by-dsk`, revision 1 |
+| Package | `klang/memoria-by-dsk`, revision 2 |
 
 ## Before it is installed
 

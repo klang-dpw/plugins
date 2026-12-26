@@ -1,0 +1,395 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tarnish",
+  "revision": 2,
+  "product": {
+    "name": "Tarnish",
+    "maker": "Audio Tools",
+    "tagline": "Run a clean track through worn tape, old vinyl or a telephone.",
+    "summary": "For warming a mix a little or wrecking a loop on purpose. Choose studio tape, cassette, video tape, vinyl, AM radio or phone, then decide how tired the machine is.",
+    "description": "At gentle settings it adds tape saturation and a soft low bump. Push further and the pitch wavers, sound drops out, records crackle and noise reduction misbehaves.\n\nThe tape can be stopped from a button or a MIDI note. Damage follows the song position, so every bounce sounds the same as playback.",
+    "features": [
+      "Six machines",
+      "Saturation, drive and bias",
+      "Wow, flutter, dropouts and crackle",
+      "Tape stop and varispeed",
+      "Bit and rate crushing",
+      "33 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Lo-fi",
+      "Saturation"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Warming a clean mix a little",
+      "Wrecking a loop on purpose",
+      "Telephone or radio voices",
+      "Tape stops at the end of phrases"
+    ],
+    "controls": [
+      {
+        "name": "Machine",
+        "does": "Chooses tape, video, vinyl, radio or phone."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the signal harder onto the machine."
+      },
+      {
+        "name": "Saturation",
+        "does": "Adds more tape saturation."
+      },
+      {
+        "name": "Wow",
+        "does": "Makes the pitch drift slowly further."
+      },
+      {
+        "name": "Flutter",
+        "does": "Makes the pitch shake faster and more."
+      },
+      {
+        "name": "Wear",
+        "does": "Makes the machine sound more worn."
+      },
+      {
+        "name": "Dropouts",
+        "does": "Makes the sound drop out more."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the processed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/tarnish/",
+    "manual": "https://audiotools.com.ar/tarnish/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/tarnish-v1.0.3/LICENSE",
+      "https://github.com/palmereta/audio_tools/blob/tarnish-v1.0.3/plugins/tarnish/assets/fonts/OFL-IBMPlexSansCondensed.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "IBM Plex Sans Condensed font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9ab8c5e82cf6e988d39829252f24c9f0378a8aa066d8c358e7961753f7338f9d",
+      "bytes": 105826,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2016,
+      "height": 1422,
+      "alt": "A brown window with two large tape reels, a needle level meter and a small scope at the right, six machine buttons, a row of cream knobs and tabs with more controls.",
+      "caption": "Pick one of six machines with the buttons under the reels.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "c6b5832fb2b6f088c523a18e8b461746066252ece950fe0ddfafc607fb227840",
+      "bytes": 464206,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "d38f0448ff97e9ad8971a9b1034872291b328325242174e8bc3b3d9c6f287f41",
+      "bytes": 364338,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Worn cassette",
+      "alt": "The piano's pitch wavers as on a tired cassette.",
+      "plugin": "Audio Tools Tarnish",
+      "version": "1.0.3",
+      "settings": "Machine Cassette, Wear 85.0000000, Wow 0.7500001, Flutter 0.4000000",
+      "matched": true,
+      "before": "c6b5832fb2b6f088c523a18e8b461746066252ece950fe0ddfafc607fb227840",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "825312327",
+            "name": "Machine",
+            "value": 1,
+            "says": "Cassette"
+          },
+          {
+            "id": "3645311",
+            "name": "Wear",
+            "value": 0.8500000238418579,
+            "says": "85.0000000"
+          },
+          {
+            "id": "117919",
+            "name": "Wow",
+            "value": 0.7094323039054871,
+            "says": "0.7500001"
+          },
+          {
+            "id": "1387149340",
+            "name": "Flutter",
+            "value": 0.7256396412849426,
+            "says": "0.4000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:54726e73:41746c73"
+      }
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "3b6ae81fb3da76398fbe87a17577878e8974df70d42b198fcf6782196910b121",
+      "bytes": 369257,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Phone call",
+      "alt": "The voice shrinks to a telephone line.",
+      "plugin": "Audio Tools Tarnish",
+      "version": "1.0.3",
+      "settings": "Machine Phone",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "825312327",
+            "name": "Machine",
+            "value": 5,
+            "says": "Phone"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:54726e73:41746c73"
+      }
+    },
+    {
+      "sha256": "52807e031fbda8606bfceb604296eb5418aaed9971fc88221d3f0f44aa6bf7fd",
+      "bytes": 533114,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7a60d3a0b867a028f33944ba3b5edddd088c9f4de07314a81ee4f9454a3fd3d0",
+      "bytes": 523830,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Old record",
+      "alt": "Crackle and scratches run over the drums.",
+      "plugin": "Audio Tools Tarnish",
+      "version": "1.0.3",
+      "settings": "Machine Vinyl, Crackle 90.0000000, Scratches 3, Wear 80.0000000",
+      "matched": true,
+      "before": "52807e031fbda8606bfceb604296eb5418aaed9971fc88221d3f0f44aa6bf7fd",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "825312327",
+            "name": "Machine",
+            "value": 3,
+            "says": "Vinyl"
+          },
+          {
+            "id": "1024911539",
+            "name": "Crackle",
+            "value": 0.8999999761581421,
+            "says": "90.0000000"
+          },
+          {
+            "id": "24111400",
+            "name": "Scratches",
+            "value": 3,
+            "says": "3"
+          },
+          {
+            "id": "3645311",
+            "name": "Wear",
+            "value": 0.800000011920929,
+            "says": "80.0000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:54726e73:41746c73"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "tarnish-v1.0.3",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Tarnish",
+        "kind": "effect",
+        "presets": {
+          "count": 33,
+          "names": [
+            "Warm Studio Tape",
+            "30 ips Master",
+            "7.5 ips Demo Reel",
+            "Hot Drum Bus",
+            "Bounced Four Times",
+            "Under-Biased Grit",
+            "Dusty Cassette",
+            "Chrome Mixtape",
+            "Pocket Player Jog",
+            "Fourth-Generation Dub",
+            "Answering Machine",
+            "Chewed Tape",
+            "Hot Ferric Saturation",
+            "Forgotten in the Car",
+            "Lo-Fi Beat Tape",
+            "Broken VHS",
+            "Rental Copy, EP Mode",
+            "Tracking Error",
+            "Worn Vinyl",
+            "Clean Pressing",
+            "Thrift Store 45",
+            "Shellac 78",
+            "Warped LP",
+            "Inner Groove Blues"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Tarnish.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 17021094,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756d66:54726e73:41746c73",
+            "name": "Audio Tools Tarnish",
+            "plugin": "Audio Tools Tarnish"
+          }
+        ]
+      },
+      {
+        "name": "Tarnish.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 17138352,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7354726e73",
+            "name": "Audio Tools Tarnish",
+            "plugin": "Audio Tools Tarnish"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 32572537,
+          "sha256": "a321184e950d02955351af1c149520321c41c047f52c3c58e6c0e5dc236838d8",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/tarnish-v1.0.3/Tarnish-1.0.3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Tarnish.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Tarnish.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "tarnish-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}

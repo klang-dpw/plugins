@@ -1,0 +1,94 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Infinitum by DSK",
+    "maker": "DSK Music",
+    "tagline": "Press play, and a landscape of sound drifts by for hours.",
+    "summary": "For ambient music, film and quiet rooms, when you want something that moves but never loops. Choose a mood, press Play, and turn four large knobs from night to day and from room to cathedral.",
+    "description": "Drone, pad, texture, shimmer, wind, bells, bass and melody come and go by themselves, over chords that can change with your song’s tempo. Hold a chord on the keyboard and everything follows it.\n\nEach journey starts from a number, and the same number always gives the same one. Six moving landscapes show what you hear, and you can save an hour of it as a sound file or a video.",
+    "features": [
+      "Eight layers that play themselves",
+      "292 presets in 14 moods",
+      "Follows the chords you hold",
+      "Same start number, same result",
+      "Export of up to three hours",
+      "A separate output for each layer"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "Video export needs the free program ffmpeg. If Homebrew is on your Mac, a button in the export page installs it."
+    ],
+    "goodFor": [
+      "Ambient beds that never loop",
+      "Film scenes that need slow movement",
+      "Calm sound for a quiet room"
+    ],
+    "controls": [
+      {
+        "name": "Evolution",
+        "does": "Makes the landscape change more."
+      },
+      {
+        "name": "Density",
+        "does": "Fills the landscape with more sound."
+      },
+      {
+        "name": "Light",
+        "does": "Turns the mood from night towards day."
+      },
+      {
+        "name": "Space",
+        "does": "Moves the sound from a room towards a cathedral."
+      },
+      {
+        "name": "Pad Level",
+        "does": "Brings up the pad layer."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.dskmusic.com/infinitum/",
+    "manual": null,
+    "source": "https://github.com/dskmusic/infinitum-by-dsk"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A window with a wide view of snowy mountains over a lake, and below it dark blue panels for harmony, a round play button, four large dials, session settings and a keyboard.",
+      "credit": "Klang",
+      "caption": "Choose a landscape under the view, then turn the four large dials."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Pale water",
+      "listen": "Layers come and go by themselves over a held chord.",
+      "program": "Pale Lagoon",
+      "set": [
+        "Fade In=0.1000000"
+      ],
+      "play": {
+        "notes": "pale-water.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Wet streets",
+      "listen": "Another mood, following a new chord halfway through.",
+      "program": "Rain-Soaked Streets",
+      "set": [
+        "Fade In=0.1000000"
+      ],
+      "play": {
+        "notes": "wet-streets.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

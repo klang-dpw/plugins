@@ -4,13 +4,27 @@
 
 **Puts a sound through the cutting and the playing of a record.**
 
-![The FH Vinyl 2 window: a light grey console with a turning record at the left, two VU meters, a red display for the slow-down and rows of lit buttons and black knobs.](<1/media/fh-vinyl-2.webp>)
+![A light grey console with a turning record and tone arm at upper left, two cream VU meters, a red digital display for the slow down, a row of lit amber selector buttons and many black knobs below.](<2/media/window.webp>)
+
+*Buttons across the middle pick decade, turntable and speed; noise and wobble knobs sit below.*
 
 For music that should seem to come off a record, from a hint of crackle to a worn shellac disc. Pick a decade, a turntable and a cartridge, and the rest follows.
 
 It imitates the way from the cutting lathe to the needle: the curve used when cutting, bass kept in mono, the limits of each decade, and the difference between a lacquer and a pressed copy.
 
 Noise, crackle, clicks, scratches, wow, flutter and three kinds of warp have knobs of their own. The place and wear of the needle change the sound too. A stop button slows the record down, in seconds or in bars.
+
+## Hear it
+
+- **Old shellac piano**: [without it](<2/media/old-shellac-piano-before.flac>), [with it](<2/media/old-shellac-piano.flac>). Crackle and clicks surround a narrowed, worn piano. Set to: Decade 1930, RPM 78, Noise 45 %, Clicks 40 %, Wear 60 %.
+- **Warped strings**: [without it](<2/media/warped-strings-before.flac>), [with it](<2/media/warped-strings.flac>). The pitch of the strings sways as the record turns. Set to: Warp 100 %, Wow Depth 100 %.
+
+## Good for
+
+- Making a part sound sampled from a record
+- Adding crackle under a quiet intro
+- Ending a section with a record stop
+- Ageing a clean recording by decades
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Noise, crackle, clicks, scratches, wow, flutter and three kinds of warp have kno
 - Separate noise, crackle, clicks and scratches
 - Record stop in seconds or bars
 - Two VU meters
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Decade | Picks the era whose limits the record has. |
+| Noise | Raises the noise of the record. |
+| Clicks | Adds more clicks. |
+| Wear | Makes the record and needle sound more worn. |
+| Wow Depth | Makes the pitch waver further. |
+| Warp | Makes the record more warped. |
+| Slow Down | Slows the record to a stop. |
 
 ## Facts
 
@@ -36,7 +62,7 @@ Noise, crackle, clicks, scratches, wow, flutter and three kinds of warp have kno
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-vinyl-2](<https://github.com/Faderhaus-vst/fh-vinyl-2>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 23 MB |
-| Package | `klang/fh-vinyl-2`, revision 1 |
+| Package | `klang/fh-vinyl-2`, revision 2 |
 
 ## Before it is installed
 

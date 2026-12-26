@@ -1,0 +1,329 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/mottle",
+  "revision": 2,
+  "product": {
+    "name": "Mottle",
+    "maker": "Taddei",
+    "tagline": "Twenty small effects for colour, movement, space and wear.",
+    "summary": "For guitars, synths and samples that need character. Pick one effect in each of four boxes, put the boxes in any order, and let the knobs move by themselves.",
+    "description": "The boxes are Shape for drive and fuzz, Move for vibrato, phaser and pitch, Space for echoes and reverb, and Wear for filters, worn cassette and broken radio. Most of them have a control that makes them unsteady.\n\nTrace remembers how you turned a knob and repeats it, every knob at its own length. Loop holds a phrase, or a short touch as a pad, while you play over it.",
+    "features": [
+      "Four boxes with five effects each",
+      "Any order, by dragging",
+      "Repeats the knob movements you make",
+      "Looper of up to 30 seconds",
+      "Three input levels, chosen for you if you like",
+      "24 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "What you record in the looper is not saved with the project."
+    ],
+    "goodFor": [
+      "Plain guitar parts that need character",
+      "Synths and samples that sound too clean",
+      "Knob moves that repeat on their own",
+      "Holding a phrase and playing over it"
+    ],
+    "controls": [
+      {
+        "name": "Shape Amount",
+        "does": "Gives more of the chosen drive or fuzz."
+      },
+      {
+        "name": "Move Depth",
+        "does": "Makes the chosen movement effect stronger."
+      },
+      {
+        "name": "Space Amount",
+        "does": "Brings up more echo or reverb."
+      },
+      {
+        "name": "Space Time",
+        "does": "Lengthens the echoes or grows the room."
+      },
+      {
+        "name": "Wear Amount",
+        "does": "Changes how far the chosen Wear effect goes."
+      },
+      {
+        "name": "Order",
+        "does": "Changes the order in which the four boxes follow each other."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://joel.io/mottle.html",
+    "manual": "https://github.com/taddeimania/mottle/blob/v0.1.1/docs/Mottle-Getting-Started.pdf",
+    "source": "https://github.com/taddeimania/mottle"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/taddeimania/mottle/blob/v0.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c91146fac5d6868364bd93402b030a13f5f6fce7305ecdf169781f6208df8aa2",
+      "bytes": 169218,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 1392,
+      "alt": "A dark grey window with a chain of four named boxes on top, four columns of effect buttons and large cream knobs in the middle, and Trace and Loop sections along the bottom.",
+      "caption": "The chain on top shows the order; each column below is one box and its knobs.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "6c8acc376b07e03eea3c4d6ae60c955fb393bcd71c9e84883d053ba2122565e6",
+      "bytes": 612570,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Worn synth",
+      "alt": "Drive, phaser, tape echo and worn cassette stack up.",
+      "plugin": "Mottle",
+      "version": "0.1.1",
+      "settings": "Shape Effect DRIVE, Move Effect PHASER, Space Effect TAPE, Wear Effect DECK, Shape Amount 55%, Space Amount 35%",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "508205691",
+            "name": "Shape Effect",
+            "value": 0.25,
+            "says": "DRIVE"
+          },
+          {
+            "id": "2043080363",
+            "name": "Move Effect",
+            "value": 0.5,
+            "says": "PHASER"
+          },
+          {
+            "id": "1193607520",
+            "name": "Space Effect",
+            "value": 0.25,
+            "says": "TAPE"
+          },
+          {
+            "id": "1417005913",
+            "name": "Wear Effect",
+            "value": 0.5,
+            "says": "DECK"
+          },
+          {
+            "id": "351833945",
+            "name": "Shape Amount",
+            "value": 0.55,
+            "says": "55%"
+          },
+          {
+            "id": "1892995326",
+            "name": "Space Amount",
+            "value": 0.35000000000000003,
+            "says": "35%"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb546164644d6f746c"
+      }
+    },
+    {
+      "sha256": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "bytes": 284152,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b0b3077d00cdf3426268459dafa63fe372526b6429d41e77a66a436d0ae29487",
+      "bytes": 726373,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Radio guitar",
+      "alt": "The guitar wavers, sounds like a broken radio, in a room.",
+      "plugin": "Mottle",
+      "version": "0.1.1",
+      "settings": "Move Effect VIBRATO, Move Depth 60%, Wear Effect RADIO, Space Amount 40%",
+      "matched": true,
+      "before": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2043080363",
+            "name": "Move Effect",
+            "value": 0.25,
+            "says": "VIBRATO"
+          },
+          {
+            "id": "1043093874",
+            "name": "Move Depth",
+            "value": 0.6,
+            "says": "60%"
+          },
+          {
+            "id": "1417005913",
+            "name": "Wear Effect",
+            "value": 1,
+            "says": "RADIO"
+          },
+          {
+            "id": "1892995326",
+            "name": "Space Amount",
+            "value": 0.4,
+            "says": "40%"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb546164644d6f746c"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-11-12",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Mottle",
+        "kind": "effect",
+        "presets": {
+          "count": 24,
+          "names": [
+            "Start Here",
+            "Warm Room",
+            "Slapback Tape",
+            "Runaway Bucket",
+            "Fuzz Phaser",
+            "Snarl Stabs",
+            "Bloom Hall",
+            "Backwards",
+            "Octave Down Grit",
+            "Octave Shimmer",
+            "Worn Cassette",
+            "Broken Machine",
+            "Radio Ghost",
+            "Chopped",
+            "Splice Loops",
+            "Double Track",
+            "Dark Dub",
+            "Fuzz Into Space",
+            "Lo-Fi Keys",
+            "Drift Chorus",
+            "Squash Drums",
+            "Reverse Cloud",
+            "Telephone",
+            "Melt"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Mottle.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8749426,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb546164644d6f746c",
+            "name": "Mottle",
+            "plugin": "Mottle"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3598162,
+          "sha256": "8943724d5dfeb8c44fdd65f64e8ce5470146eee5b7a54a9390a3f1504222db6d",
+          "url": "https://github.com/taddeimania/mottle/releases/download/v0.1.1/Mottle-0.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Mottle.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "38R2SDRD6J"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/taddeimania/mottle",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/taddeimania/mottle"
+      }
+    ]
+  }
+}

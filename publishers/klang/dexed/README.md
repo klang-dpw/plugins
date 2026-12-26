@@ -4,13 +4,27 @@
 
 **The digital sound of the 1980s, six operators at a time.**
 
-![The Dexed window at its default settings](<1/media/editor.webp>)
+![A brown panel with six identical operator blocks of knobs and teal envelope graphs, a lower strip with the logo, algorithm diagram and modulation knobs, and a keyboard underneath.](<2/media/window.webp>)
+
+*Six numbered blocks show every operator; the algorithm diagram below shows how they connect.*
 
 A faithful six-operator FM synthesizer that loads the original cartridge format, and can act as an editor for the hardware.
 
 Dexed recreates the FM synthesizer behind countless electric pianos, basses and bells. All six operators are visible on one panel, with their envelopes, levels and ratios, so you can finally see what a patch is doing.
 
 It loads the classic cartridge files, and there are tens of thousands of them. Owners of the hardware can use it to edit and store sounds.
+
+## Hear it
+
+- **Soft keys**: [listen](<2/media/soft-keys.flac>), [the notes](<2/media/soft-keys.mid>). Seventh chords and melody on a patch built from two operator pairs. Set to: Algorithm 5, OP2 Output Level 68, OP4 Output Level 58, OP5 Output Level 0, OP6 Output Level 0, OP3 Eg Rate1 80.
+- **Slow pad**: [listen](<2/media/slow-pad.flac>), [the notes](<2/media/slow-pad.mid>). Four long chords on a pad from the loaded cartridge. Set to: Slow3D Pad.
+
+## Good for
+
+- Electric piano and bell sounds
+- Playing classic cartridge files
+- Seeing what an FM patch is doing
+- Editing hardware patches from the computer
 
 ## What it offers
 
@@ -20,6 +34,17 @@ It loads the classic cartridge files, and there are tens of thousands of them. O
 - Choice of engine resolution
 - Microtuning support
 - Works as a hardware editor over MIDI
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Algorithm | Chooses how the six operators feed one another. |
+| OP2 Output Level | Raises operator 2, which changes the tone where it modulates. |
+| Feedback | Feeds an operator back into itself for a rougher edge. |
+| Cutoff | Opens the output filter, letting more highs through. |
+| Resonance | Emphasises the output filter's edge more sharply. |
+| Transpose | Moves the whole patch up in pitch. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ It loads the classic cartridge files, and there are tens of thousands of them. O
 | Newer versions are looked for at | [github.com/asb2m10/dexed](<https://github.com/asb2m10/dexed>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/dexed`, revision 1 |
+| Package | `klang/dexed`, revision 2 |
 
 ## Without an installer
 

@@ -4,13 +4,27 @@
 
 **A six-voice analog-style synthesizer from the 1980s school.**
 
-![The Ultramaster KR-106 window, a synthesizer panel above a keyboard](<1/media/kr-106.webp>)
+![A synthesizer panel with red, blue and white section headings, rows of sliders and yellow buttons, a green waveform screen at the right and a long keyboard below, between wooden sides.](<2/media/window.webp>)
+
+*The controls run left to right as the sound travels, with the waveform screen at the far right.*
 
 For wide pads, round basses and strings that move on their own. One oscillator per voice, one filter and a chorus: there is little to learn and hardly a bad sound in it.
 
 Everything is on the front, from left to right, the way the sound travels: oscillator, filters, envelope, chorus. No voice is quite like the next, so a held chord drifts a little, as it does on old instruments.
 
 It has two characters, an earlier and a later one, which differ in how the envelopes and the filter react. An arpeggiator follows the tempo of your project, and a small screen shows the wave as you play.
+
+## Hear it
+
+- **Moving strings**: [listen](<2/media/moving-strings.flac>), [the notes](<2/media/moving-strings.mid>). The held chords drift and shimmer by themselves. Set to: A15 Moving Strings.
+- **Round bass**: [listen](<2/media/round-bass.flac>), [the notes](<2/media/round-bass.mid>). A full low line with space between the notes. Set to: A48 Synth Bass I.
+
+## Good for
+
+- Wide chorus pads behind a song
+- Round synth basses
+- String parts that move on their own
+- Learning a synthesizer from a clear panel
 
 ## What it offers
 
@@ -20,6 +34,19 @@ It has two characters, an earlier and a later one, which differ in how the envel
 - Arpeggiator that follows the tempo
 - 240 factory sounds
 - A panel with every control in view
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| VCF Freq | Opens the filter and makes the sound brighter. |
+| VCF Res | Sharpens the peak at the filter's edge. |
+| VCF Env | Lets the envelope move the filter further. |
+| Attack | Makes each note fade in more slowly. |
+| Release | Lets notes ring longer after the keys are released. |
+| DCO Sub | Adds more of the lower sub tone. |
+| Chorus I | Switches on the first chorus, which widens the sound. |
+| Arpeggio | Plays held chords one note after another, in time. |
 
 ## Facts
 
@@ -40,7 +67,7 @@ It has two characters, an earlier and a later one, which differ in how the envel
 | Newer versions are looked for at | [github.com/kayrockscreenprinting/ultramaster\_kr106](<https://github.com/kayrockscreenprinting/ultramaster_kr106>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 68 MB |
-| Package | `klang/kr-106`, revision 1 |
+| Package | `klang/kr-106`, revision 2 |
 
 ## Good to know
 

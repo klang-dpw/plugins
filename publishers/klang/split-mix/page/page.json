@@ -1,0 +1,124 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Split Mix",
+    "maker": "Noise Meld",
+    "tagline": "Plays one synth three ways at once: clean, through an amp and in a room.",
+    "summary": "For a synth or a drum machine that sounds too clean and too near. Three big bars blend the plain sound with a guitar amp and a real room, so it gains dirt and air without losing its shape.",
+    "description": "Six amps, three cabinets and six rooms are built in, and all three layers are kept in step so nothing thins out. The room can be stretched, and level matching keeps you from being fooled by loudness.\n\nInstead of the built-in ones you can load your own amp captures, room recordings or even other plugins. Two versions can be faded into each other, and every side has its own undo.",
+    "features": [
+      "Three mix bars: clean, amp and room",
+      "Six amps, three cabinets, six rooms",
+      "Room size, distance and stretch",
+      "Loads your own plugins and captures",
+      "Fade between A and B",
+      "Matched level"
+    ],
+    "categories": [
+      "Amp",
+      "Reverb",
+      "Saturation",
+      "Sound design"
+    ],
+    "notes": [
+      "If you load your own plugins into it, it first checks the ones on your Mac in a small helper program.",
+      "It can be controlled by scripts or an AI assistant on the same computer. That is off until you turn it on."
+    ],
+    "goodFor": [
+      "Roughing up a synth that is too clean",
+      "Putting a drum machine in a real room",
+      "Adding amp dirt while keeping the shape",
+      "Comparing two blends by morphing between them"
+    ],
+    "controls": [
+      {
+        "name": "Amp level",
+        "does": "Adds more of the amp."
+      },
+      {
+        "name": "Room level",
+        "does": "Adds more of the room."
+      },
+      {
+        "name": "Clean level",
+        "does": "Adds more of the plain sound."
+      },
+      {
+        "name": "Amp drive",
+        "does": "Pushes the amp harder."
+      },
+      {
+        "name": "Built-in amp",
+        "does": "Picks one of the built-in amps."
+      },
+      {
+        "name": "Built-in room",
+        "does": "Picks one of the built-in rooms."
+      },
+      {
+        "name": "Room distance",
+        "does": "Places the sound farther away in the room."
+      },
+      {
+        "name": "A/B morph",
+        "does": "Fades from version A towards version B."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://noisemeld.gumroad.com/l/split-mix",
+    "manual": "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/docs/user-guide.md",
+    "source": "https://github.com/NoiseMeldOrg/split-mix"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with amp, room send and room controls at the left, a waveform scope on top, three tall bars in green, orange and blue and level meters at both sides.",
+      "credit": "Klang",
+      "caption": "The three bars in the middle blend clean, amp and room; amp and room settings sit left."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Synth through amp",
+      "listen": "The line gains dirt and some air around it.",
+      "set": [
+        "Built-in amp=British crunch",
+        "Amp drive=+12.0 dB",
+        "Amp level=80%",
+        "Room level=45%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Drums in garage",
+      "listen": "The dry machine moves into a room.",
+      "set": [
+        "Built-in room=Garage",
+        "Room send clean=100%",
+        "Room level=60%",
+        "Amp level=30%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70.flac",
+          "sha256": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

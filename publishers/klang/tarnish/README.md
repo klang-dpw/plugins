@@ -4,13 +4,28 @@
 
 **Run a clean track through worn tape, old vinyl or a telephone.**
 
-![The Tarnish window: a drawing of a cassette with a level meter and a magnetic curve beside it, buttons for the six machines and rows of cream knobs.](<1/media/tarnish.webp>)
+![A brown window with two large tape reels, a needle level meter and a small scope at the right, six machine buttons, a row of cream knobs and tabs with more controls.](<2/media/window.webp>)
+
+*Pick one of six machines with the buttons under the reels.*
 
 For warming a mix a little or wrecking a loop on purpose. Choose studio tape, cassette, video tape, vinyl, AM radio or phone, then decide how tired the machine is.
 
 At gentle settings it adds tape saturation and a soft low bump. Push further and the pitch wavers, sound drops out, records crackle and noise reduction misbehaves.
 
 The tape can be stopped from a button or a MIDI note. Damage follows the song position, so every bounce sounds the same as playback.
+
+## Hear it
+
+- **Worn cassette**: [without it](<2/media/worn-cassette-before.flac>), [with it](<2/media/worn-cassette.flac>). The piano's pitch wavers as on a tired cassette. Set to: Machine Cassette, Wear 85.0​000000, Wow 0.7​500001, Flutter 0.4​000000.
+- **Phone call**: [without it](<2/media/phone-call-before.flac>), [with it](<2/media/phone-call.flac>). The voice shrinks to a telephone line. Set to: Machine Phone.
+- **Old record**: [without it](<2/media/old-record-before.flac>), [with it](<2/media/old-record.flac>). Crackle and scratches run over the drums. Set to: Machine Vinyl, Crackle 90.0​000000, Scratches 3, Wear 80.0​000000.
+
+## Good for
+
+- Warming a clean mix a little
+- Wrecking a loop on purpose
+- Telephone or radio voices
+- Tape stops at the end of phrases
 
 ## What it offers
 
@@ -20,6 +35,19 @@ The tape can be stopped from a button or a MIDI note. Damage follows the song po
 - Tape stop and varispeed
 - Bit and rate crushing
 - 33 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Machine | Chooses tape, video, vinyl, radio or phone. |
+| Drive | Pushes the signal harder onto the machine. |
+| Saturation | Adds more tape saturation. |
+| Wow | Makes the pitch drift slowly further. |
+| Flutter | Makes the pitch shake faster and more. |
+| Wear | Makes the machine sound more worn. |
+| Dropouts | Makes the sound drop out more. |
+| Mix | Blends in more of the processed sound. |
 
 ## Facts
 
@@ -40,7 +68,7 @@ The tape can be stopped from a button or a MIDI note. Damage follows the song po
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/tarnish`, revision 1 |
+| Package | `klang/tarnish`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,26 @@
 
 **One red knob that pushes a sound into an old console and rounds its peaks.**
 
-![The Clipper 73 window: a worn blue-grey metal plate with four screws, one large red knob with a gain scale around it, two amber displays and a blue embossed label.](<1/media/clipper-73.webp>)
+![A worn blue-grey metal plate with a screw in each corner. A large red knob with a numbered scale sits at the left, two black displays with amber digits at the right, under a blue label.](<2/media/window.webp>)
+
+*Turn the red knob and watch the Clipped display at its right.*
 
 For drums, bass or a voice that should come forward without getting peaky. Turn the one knob until the display shows a few decibels shaved off, and stop there.
 
 It copies the first stage of a classic British console channel, followed by a soft clipper that treats the two sides of the wave a little differently. The level stays the same as you turn, so you hear the change and not the loudness.
 
 A little weight in the lowest notes and a small difference between left and right come with it, as they do in the original.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The sharp hits are rounded and the drums come forward. Set to: Gain +75.00.
+- **Dry bass**: [without it](<2/media/dry-bass-before.flac>), [with it](<2/media/dry-bass.flac>). The bass gets denser as its peaks are rounded. Set to: Gain +60.00.
+
+## Good for
+
+- Drums that should come forward without peaks
+- A bass that needs more body up front
+- A voice that pokes out too sharply
 
 ## What it offers
 
@@ -19,6 +32,12 @@ A little weight in the lowest notes and a small difference between left and righ
 - Oversampling up to 8 times, or off
 - Type a value by double-clicking
 - Resizable window
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Gain | Pushes the sound harder, so more of its peaks are rounded. |
 
 ## Facts
 
@@ -37,7 +56,7 @@ A little weight in the lowest notes and a small difference between left and righ
 | Newer versions are looked for at | [github.com/Creme74/Clipper-73](<https://github.com/Creme74/Clipper-73>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 29 MB |
-| Package | `klang/clipper-73`, revision 1 |
+| Package | `klang/clipper-73`, revision 2 |
 
 ## Before it is installed
 

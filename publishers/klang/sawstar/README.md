@@ -4,13 +4,27 @@
 
 **A straightforward synthesizer for trance leads, pads and plucks.**
 
-![The SAWSTAR window: a dark blue panel with columns for oscillators, mixer, filter, envelopes, effects and output meter, and a keyboard along the bottom.](<1/media/sawstar.webp>)
+![A dark blue window with columns for oscillators, mixer, filter, two envelopes, effects and an output meter, and a keyboard along the bottom.](<2/media/window.webp>)
+
+*Read it left to right, from the oscillators through filter and envelopes to effects and output.*
 
 For wide leads, soft pads and short plucks without a long study first. The signal runs left to right on one page: oscillators, mixer, filter, envelopes, effects and output.
 
 Two oscillators stack up to seven detuned layers, joined by a sub oscillator and coloured noise. There are four filter modes with drive, two LFOs and an arpeggiator.
 
 Chorus, delay, reverb and stereo width are built in. The preset browser explains how a saved sound is made, which helps when you want to learn from it.
+
+## Hear it
+
+- **Trance pluck**: [listen](<2/media/trance-pluck.flac>), [the notes](<2/media/trance-pluck.mid>). Short bright notes echo behind the line. Set to: Cutoff 900.00 Hz, Env Amount 36.000 st, F Decay 180.00 ms, Decay 220.00 ms, Sustain 0.100 ratio, Mix 60.000 %, Delay On.
+- **Soft wide pad**: [listen](<2/media/soft-wide-pad.flac>), [the notes](<2/media/soft-wide-pad.mid>). Stacked, detuned chords swell in slowly. Set to: Attack 700.00 ms, Release 1500.00 ms, Mix 70.000 %, Cutoff 3000.00 Hz, Chorus On, Reverb On.
+
+## Good for
+
+- Wide trance leads
+- Short plucked arpeggios
+- Soft pads under a breakdown
+- Learning from how presets are made
 
 ## What it offers
 
@@ -20,6 +34,19 @@ Chorus, delay, reverb and stereo width are built in. The preset browser explains
 - Arpeggiator and two LFOs
 - Chorus, delay and reverb
 - 30 factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mix | Brings in more of the detuned layers on the first oscillator. |
+| Detune | Spreads those layers further apart in pitch. |
+| Cutoff | Opens the filter and makes the sound brighter. |
+| Env Amount | Lets the filter envelope move the cutoff further. |
+| Decay | Makes each note take longer to fall to its held level. |
+| OSC2 | Adds more of the second oscillator. |
+| Delay | Switches on the echoes. |
+| Reverb | Switches on the reverb. |
 
 ## Facts
 
@@ -40,7 +67,7 @@ Chorus, delay, reverb and stereo width are built in. The preset browser explains
 | Newer versions are looked for at | [github.com/RobCZart82/SAWSTAR](<https://github.com/RobCZart82/SAWSTAR>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 5 MB |
-| Package | `klang/sawstar`, revision 1 |
+| Package | `klang/sawstar`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,27 @@
 
 **Shape the attack and the sustain of a sound separately.**
 
-![The JCBTransient window: a wide panel with attack and sustain knobs on the left, an envelope graph in the middle and timing knobs on the right.](<1/media/jcbtransient.webp>)
+![A wide, low window shading from purple to blue. Round knobs sit on both sides of a central graph with a grey waveform, filter knobs sit above it and level meters stand at the edges.](<2/media/window.webp>)
+
+*Attack and sustain controls are at the left, the graph in the middle, timing at the right.*
 
 For making drums snap harder or ring less, and for bringing plucked parts forward or back. Attack and sustain can each be raised or lowered by up to 18 dB.
 
 You set how sensitive it is and how its envelope moves, and a graph shows the input, the output and the change as it happens.
 
 A filtered or external sidechain decides what it reacts to, lookahead keeps fast peaks from slipping through, and Delta lets you hear only the attack or sustain change.
+
+## Hear it
+
+- **Snappy dry drums**: [without it](<2/media/snappy-dry-drums-before.flac>), [with it](<2/media/snappy-dry-drums.flac>). Each hit snaps harder and rings less. Set to: Attack Gain 10.0, Sustain Gain -10.0.
+- **Softened guitar**: [without it](<2/media/softened-guitar-before.flac>), [with it](<2/media/softened-guitar.flac>). The pick attacks fall back and the notes ring longer. Set to: Attack Gain -10.0, Sustain Gain 8.0.
+
+## Good for
+
+- Making drums snap harder
+- Shortening drums that ring too long
+- Pushing plucked parts back in a mix
+- Bringing out the body of soft hits
 
 ## What it offers
 
@@ -20,6 +34,17 @@ A filtered or external sidechain decides what it reacts to, lookahead keeps fast
 - Lookahead up to 10 ms
 - Delta listening
 - Soft clipper and dry/wet
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Attack Gain | Makes the start of each hit stronger. |
+| Sustain Gain | Makes the ring after each hit louder. |
+| Sensitivity | Changes how readily it reacts to hits. |
+| Lookahead | Lets it catch fast peaks before they slip through. |
+| Soft Clip | Rounds off more of the peaks. |
+| DELTA-LISTEN | Lets you hear only the change being made. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ A filtered or external sidechain decides what it reacts to, lookahead keeps fast
 | Newer versions are looked for at | [github.com/cjitter/JCBTransient](<https://github.com/cjitter/JCBTransient>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 46 MB |
-| Package | `klang/jcb-transient`, revision 1 |
+| Package | `klang/jcb-transient`, revision 2 |
 
 ## Good to know
 

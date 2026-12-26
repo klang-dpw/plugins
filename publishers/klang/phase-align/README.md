@@ -4,13 +4,21 @@
 
 **Lines up two recordings of the same source so they add instead of cancel.**
 
-![The Phase Align window: a dark hardware style panel with a Delay knob on the left, a Phase knob on the right, three round buttons and a correlation meter screen with Meter and Analyse buttons.](<1/media/phase-align.webp>)
+![A dark brushed-metal panel with a Delay knob at the top left, a Phase knob at the top right, three round switches between them, a green band meter screen, and Meter and Analyse buttons.](<2/media/window.webp>)
+
+*The screen shows how well the two tracks agree, band by band, once a sidechain arrives.*
 
 For drums with several microphones, or a bass recorded both direct and through a speaker. Feed it the other track and it helps you match timing, phase and polarity.
 
 Delay moves in tiny steps either way, and a phase control turns the signal further where timing alone is not enough. Meters show how well the two agree, band by band.
 
 An analyse button listens to both and suggests settings for you to try. Then trust your ears for the last step.
+
+## Good for
+
+- Drums recorded with several microphones
+- A bass taken direct and through a speaker
+- Two takes of one source that sound thin
 
 ## What it offers
 
@@ -19,6 +27,16 @@ An analyse button listens to both and suggests settings for you to try. Then tru
 - Polarity switch
 - Sidechain correlation meter and views
 - Analyse button that suggests settings
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Delay On | Switches the time shift on. |
+| Delay | Moves this track later or earlier in tiny steps. |
+| Polarity Invert | Flips the signal upside down. |
+| Phase | Turns the phase further where timing alone falls short. |
+| Phase Mode | Chooses how the phase is turned: high, low or constant. |
 
 ## Facts
 
@@ -37,7 +55,7 @@ An analyse button listens to both and suggests settings for you to try. Then tru
 | Newer versions are looked for at | [github.com/tehguitarist/PhaseAlign](<https://github.com/tehguitarist/PhaseAlign>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/phase-align`, revision 1 |
+| Package | `klang/phase-align`, revision 2 |
 
 ## Good to know
 

@@ -4,13 +4,27 @@
 
 **Tape colour, wow and flutter, and the damage of a badly stored reel.**
 
-![The The Kiss of Shame window: two large tape reels and a tape head above a dark, rusty panel with trim knobs, two level meters, small knobs for age, hiss and blend, and a big knob lit with a red upside-down cross.](<1/media/the-kiss-of-shame.webp>)
+![Two large tape reels and a tape head above a dark, rusty panel with red-rimmed knobs, two round level meters and a big knob lit with a red upside-down cross.](<2/media/window.webp>)
+
+*The big lit knob sets how unsteady the tape is, beneath the two reels.*
 
 For warming up a track or wearing it out, from a gentle drift in pitch to a reel that sounds rescued from a flood. One large knob sets how unsteady the tape is, under a pair of turning reels.
 
 Pick one of two tape types, push the input, and add hiss or the faint echo that tape picks up from its neighbouring layer. Blend keeps some of the clean signal beside it.
 
 Four kinds of storage, from a studio closet to a hurricane, decide how the tape has aged, and Age sets how far it has gone. Lean on a reel with the mouse for a flange, or double-click the large knob to push the wobble past its normal range.
+
+## Hear it
+
+- **Stored piano**: [without it](<2/media/stored-piano-before.flac>), [with it](<2/media/stored-piano.flac>). The piano's pitch drifts and its sound wears thin. Set to: Shame 1.000, Environment Hot Locker, Age 1.000, Input 0.700.
+- **Hissing guitar**: [without it](<2/media/hissing-guitar-before.flac>), [with it](<2/media/hissing-guitar.flac>). Tape hiss and a slight wobble join the guitar. Set to: Shame 0.200, Input 0.750, Hiss 0.400.
+
+## Good for
+
+- A gentle drift in pitch on keys
+- Warming a track with tape colour
+- Wearing a part out like a damaged reel
+- Flanging by hand on the turning reels
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Four kinds of storage, from a studio closet to a hurricane, decide how the tape 
 - Hiss, print-through and a dry blend
 - Flange by touching the reels
 - Reels can be folded away
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Shame | Makes the tape more unsteady, with more wow, flutter and drift. |
+| Input | Pushes the signal harder onto the tape. |
+| Environment | Chooses how the tape has been stored. |
+| Age | Ages the tape further, once a storage condition is chosen. |
+| Hiss | Adds more tape noise. |
+| Blend | Brings up more of the tape sound against the clean signal. |
+| Print Through | Adds a faint echo from the neighbouring layer of tape. |
 
 ## Facts
 
@@ -38,7 +64,7 @@ Four kinds of storage, from a studio closet to a hurricane, decide how the tape 
 | Newer versions are looked for at | [github.com/erosmarcello/The-Kiss-of-Shame-Rev2](<https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 243 MB |
-| Package | `klang/kiss-of-shame`, revision 1 |
+| Package | `klang/kiss-of-shame`, revision 2 |
 
 ## Before it is installed
 

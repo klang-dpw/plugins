@@ -4,13 +4,28 @@
 
 **A patchable mono synth with a bite, its two filters ready to scream.**
 
-![The AT20V window: a black synthesizer panel full of knobs on the left, a square of patch sockets with yellow, blue and red cables on the right, and a keyboard below.](<1/media/at20v.webp>)
+![A black synthesizer panel with rows of black knobs on the left and a field of patch sockets on the right, joined by a red cable. A keyboard fills the lower half.](<2/media/window.webp>)
+
+*The knobs sit on the left, the patch sockets and cable on the right, the preset bar on top.*
 
 For snarling basses, howling leads and odd noises you wire up yourself. It recreates a semi-modular Japanese synthesizer of 1978, with two oscillators and cables you drag between the sockets.
 
 Play it as it stands, then start patching: the sockets can bend pitch and filters in ways the knobs alone cannot. Both filters ring into their own tone when pushed.
 
 A signal from outside can steer it, so a voice or a guitar can drive the synth, or speak through the added vocoder. A second version works as an effect on an audio track.
+
+## Hear it
+
+- **Acid line**: [listen](<2/media/acid-line.flac>), [the notes](<2/media/acid-line.mid>). Accented notes and slides from a single bass voice. Set to: Acid Bass.
+- **Screaming lead**: [listen](<2/media/screaming-lead.flac>), [the notes](<2/media/screaming-lead.mid>). A singing melody with long notes on the lead preset. Set to: Scream Lead.
+- **Bubbling swamp**: [listen](<2/media/bubbling-swamp.flac>), [the notes](<2/media/bubbling-swamp.mid>). One held low note turns into shifting noises. Set to: Bubbling Swamp.
+
+## Good for
+
+- Snarling bass lines that need an edge
+- Howling lead melodies
+- Odd noises you wire up yourself
+- Playing a synth from a voice or guitar
 
 ## What it offers
 
@@ -20,6 +35,18 @@ A signal from outside can steer it, so a voice or a guitar can drive the synth, 
 - Up to 12 voices, with unison
 - Effect version for audio tracks
 - Delay and plate reverb
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| LPF Cutoff | Opens the low-pass filter, letting more highs through. |
+| LPF Peak | Sharpens the low-pass filter until it rings on its own. |
+| HPF Cutoff | Cuts away more of the low end. |
+| HPF Peak | Sharpens the high-pass filter until it rings on its own. |
+| Portamento | Makes the pitch slide longer from note to note. |
+| Unison Detune | Spreads stacked voices further out of tune with each other. |
+| Delay Mix | Makes the echoes louder against the dry sound. |
 
 ## Facts
 
@@ -40,7 +67,7 @@ A signal from outside can steer it, so a voice or a guitar can drive the synth, 
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 150 MB |
-| Package | `klang/at20v`, revision 1 |
+| Package | `klang/at20v`, revision 2 |
 
 ## Before it is installed
 

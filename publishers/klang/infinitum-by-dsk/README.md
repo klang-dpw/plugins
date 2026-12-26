@@ -4,13 +4,26 @@
 
 **Press play, and a landscape of sound drifts by for hours.**
 
-![The Infinitum window: a wide view of snowy mountains over a lake at sunrise, and below it dark blue panels for harmony, a round play button, four large dials and a keyboard.](<1/media/infinitum-by-dsk.webp>)
+![A window with a wide view of snowy mountains over a lake, and below it dark blue panels for harmony, a round play button, four large dials, session settings and a keyboard.](<2/media/window.webp>)
+
+*Choose a landscape under the view, then turn the four large dials.*
 
 For ambient music, film and quiet rooms, when you want something that moves but never loops. Choose a mood, press Play, and turn four large knobs from night to day and from room to cathedral.
 
 Drone, pad, texture, shimmer, wind, bells, bass and melody come and go by themselves, over chords that can change with your song’s tempo. Hold a chord on the keyboard and everything follows it.
 
 Each journey starts from a number, and the same number always gives the same one. Six moving landscapes show what you hear, and you can save an hour of it as a sound file or a video.
+
+## Hear it
+
+- **Pale water**: [listen](<2/media/pale-water.flac>), [the notes](<2/media/pale-water.mid>). Layers come and go by themselves over a held chord. Set to: Pale Lagoon, Fade In 0.1​000000.
+- **Wet streets**: [listen](<2/media/wet-streets.flac>), [the notes](<2/media/wet-streets.mid>). Another mood, following a new chord halfway through. Set to: Rain-Soaked Streets, Fade In 0.1​000000.
+
+## Good for
+
+- Ambient beds that never loop
+- Film scenes that need slow movement
+- Calm sound for a quiet room
 
 ## What it offers
 
@@ -20,6 +33,16 @@ Each journey starts from a number, and the same number always gives the same one
 - Same start number, same result
 - Export of up to three hours
 - A separate output for each layer
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Evolution | Makes the landscape change more. |
+| Density | Fills the landscape with more sound. |
+| Light | Turns the mood from night towards day. |
+| Space | Moves the sound from a room towards a cathedral. |
+| Pad Level | Brings up the pad layer. |
 
 ## Facts
 
@@ -39,7 +62,7 @@ Each journey starts from a number, and the same number always gives the same one
 | Newer versions are looked for at | [github.com/dskmusic/infinitum-by-dsk](<https://github.com/dskmusic/infinitum-by-dsk>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 35 MB |
-| Package | `klang/infinitum-by-dsk`, revision 1 |
+| Package | `klang/infinitum-by-dsk`, revision 2 |
 
 ## Before it is installed
 

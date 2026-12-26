@@ -4,13 +4,27 @@
 
 **Saturation in up to six bands, each with a character of its own.**
 
-![The Ember window: a dark panel with an orange spectrum split into six bands, a glowing drive knob for each band below it, and a strip for modulation at the bottom.](<1/media/ember.webp>)
+![A dark window with an orange spectrum split into numbered bands across the top. Below are a panel for each of three bands with drive knobs, and a narrow modulation strip.](<2/media/window.webp>)
+
+*Drag the dividers in the spectrum to set the bands; each band's controls sit below.*
 
 For warming the low end with tape, biting the mids with an amp and leaving the air alone, all in one place. Use one band for a gentle colour, or six to take a drum loop apart.
 
 Nineteen styles run from clean tubes and tape through transformer and guitar amp to folding and crushed bits. They are matched in level, so changing style changes the sound and not the volume.
 
 Each band has drive, mix, tone, width, feedback and a control that either tightens or opens the dynamics. Drag an LFO, an envelope or a follower onto almost any knob to make it move.
+
+## Hear it
+
+- **Big beat**: [without it](<2/media/big-beat-before.flac>), [with it](<2/media/big-beat.flac>). The low and middle of the beat grow thicker and rougher. Set to: Band 1 Style Broken Tube, Band 1 Drive 30.00, Band 2 Style Crunch, Band 2 Drive 36.00.
+- **Synth line**: [without it](<2/media/synth-line-before.flac>), [with it](<2/media/synth-line.flac>). The middle of the line gains bite. Set to: Band 2 Style Crunch, Band 2 Drive 38.00.
+
+## Good for
+
+- Warming the low end of a mix
+- Biting mids while the air stays clean
+- Taking a drum loop apart by bands
+- Saturation that moves with the music
 
 ## What it offers
 
@@ -20,6 +34,15 @@ Each band has drive, mix, tone, width, feedback and a control that either tighte
 - Mid and side, or stereo
 - Oversampling up to 16 times
 - 35 presets and built-in lessons
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band Count | Splits the sound into more bands, up to six. |
+| Band 1 Drive | Pushes the lowest band harder into saturation. |
+| Band 2 Drive | Pushes the second band harder into saturation. |
+| Mix | Brings in more of the saturated sound against the dry. |
 
 ## Facts
 
@@ -40,7 +63,7 @@ Each band has drive, mix, tone, width, feedback and a control that either tighte
 | Newer versions are looked for at | [github.com/DJNURK/ember](<https://github.com/DJNURK/ember>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/ember`, revision 1 |
+| Package | `klang/ember`, revision 2 |
 
 ## Before it is installed
 

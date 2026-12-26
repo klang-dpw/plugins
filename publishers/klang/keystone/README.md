@@ -4,13 +4,26 @@
 
 **Pitch correction for a voice, fast enough to sing through.**
 
-![The Keystone window: polished black metal with blue light rings, a half-round tuning meter with a red needle, two large knobs below it and a second panel with notes, tuning and harmony.](<1/media/keystone.webp>)
+![A tall black window with blue light rings: key and scale menus at the top, a half-round tuning meter with a red needle, two large knobs and rows of buttons below.](<2/media/window.webp>)
+
+*The half-round meter shows the note being sung and how far off it is.*
 
 For keeping a singer in tune, from a light touch to the hard, stepped effect. Choose the key and the scale, sing, and watch on the meter where each note lands.
 
 Retune decides how quickly a note is pulled into place, and Humanize lets slides and long notes breathe. Consonants and breaths pass almost untouched.
 
 There is a live mode with very little delay and a studio mode that follows moving notes more closely. Two harmony voices, transposing and a control for the size of the throat are in the settings at the side.
+
+## Hear it
+
+- **Hard tuning**: [without it](<2/media/hard-tuning-before.flac>), [with it](<2/media/hard-tuning.flac>). The slides between notes turn into sudden steps. Set to: Retune Speed 0 ms, Humanize 0 %.
+- **Octave below**: [without it](<2/media/octave-below-before.flac>), [with it](<2/media/octave-below.flac>). A second voice sings an octave under the lead. Set to: Harmony Voice 1 Octave down, Harmony Level 75 %.
+
+## Good for
+
+- Keeping a singer in tune while they sing
+- The hard, stepped voice effect
+- Adding harmony voices to a lead
 
 ## What it offers
 
@@ -19,6 +32,18 @@ There is a live mode with very little delay and a studio mode that follows movin
 - Choose your own notes for a scale
 - Two harmony voices
 - Share key and scale between tracks
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Key | Chooses the key that notes are pulled toward. |
+| Scale | Chooses which notes of the key are allowed. |
+| Retune Speed | Higher values pull notes into place more slowly. |
+| Humanize | Lets slides and long notes breathe more. |
+| Harmony Voice 1 | Chooses the interval of the first added harmony voice. |
+| Harmony Level | Makes the harmony voices louder. |
+| Throat | Changes the apparent size of the singer's throat. |
 
 ## Facts
 
@@ -37,7 +62,7 @@ There is a live mode with very little delay and a studio mode that follows movin
 | Newer versions are looked for at | [github.com/deadlyAman/keystone](<https://github.com/deadlyAman/keystone>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 62 MB |
-| Package | `klang/keystone`, revision 1 |
+| Package | `klang/keystone`, revision 2 |
 
 ## Before it is installed
 

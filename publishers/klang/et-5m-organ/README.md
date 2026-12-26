@@ -4,13 +4,27 @@
 
 **A home organ from 1965, with two keyboards and pedals.**
 
-![The ET-5M Organ window: a dark red-brown console with cream stop tabs in three groups, cream pointer knobs, two sustain tabs and a panel for MIDI channels and splits over a striped grille.](<1/media/et-5m-organ.webp>)
+![A dark red-brown console with three groups of tall cream tabs on top, a row of cream pointer knobs and two sustain tabs below, and a routing panel over a striped grille.](<2/media/window.webp>)
+
+*Stop tabs run along the top, volume and sustain in the middle, keyboard routing below.*
 
 For the warm, slightly reedy organ of an old living room or a small chapel. Tilt a few stop tabs, add tremolo or spring reverb, and play it with one keyboard or three.
 
 The circuits are modelled part by part, from the tone makers to the reverb spring. The upper keyboard, the lower one and the pedals have their own stops, and listen to their own MIDI channels or share one keyboard by a split.
 
 Notes can ring on after you let go, on the upper keyboard and the pedals. A knee lever and an expression pedal answer to MIDI.
+
+## Hear it
+
+- **Parlour flutes**: [listen](<2/media/parlour-flutes.flac>), [the notes](<2/media/parlour-flutes.mid>). Pedal bass, chords and a flute melody from one split keyboard. Set to: 02\. Mellow Flute & Diapason, MIDI Mode Single-Keyboard Split.
+- **Reedy vibrato**: [listen](<2/media/reedy-vibrato.flac>), [the notes](<2/media/reedy-vibrato.mid>). Strings and oboe stops waver on a slow tune. Set to: 03\. Strings & Oboe Vibrato, MIDI Mode Single-Keyboard Split.
+
+## Good for
+
+- The warm organ of an old living room
+- Hymns and ballads for a small chapel
+- Vintage keyboard parts with spring reverb
+- Playing manuals and pedals from separate keyboards
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Notes can ring on after you let go, on the upper keyboard and the pedals. A knee
 - Built-in spring reverb
 - Split for a single keyboard
 - Five presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Tremolo | Switches the tremolo on. |
+| Vibrato | Switches the vibrato on. |
+| Upper Flute | Adds the flute stop to the upper keyboard. |
+| Manual Balance | Shifts the balance between the upper and lower keyboards. |
+| Hall Tone | Changes the character of the spring reverb. |
+| Upper Sustain | Lets upper keyboard notes ring on after you let go. |
+| MIDI Mode | Chooses three MIDI channels or one keyboard split into parts. |
 
 ## Facts
 
@@ -38,7 +64,7 @@ Notes can ring on after you let go, on the upper keyboard and the pedals. A knee
 | Newer versions are looked for at | [github.com/yugen-tanaka/et-5m-organ](<https://github.com/yugen-tanaka/et-5m-organ>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 36 MB |
-| Package | `klang/et-5m-organ`, revision 1 |
+| Package | `klang/et-5m-organ`, revision 2 |
 
 ## Before it is installed
 

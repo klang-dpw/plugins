@@ -4,13 +4,26 @@
 
 **A grain synth that finds the pitches in your audio and plays them in tune.**
 
-![The gRainbow window: a rainbow between two smiling clouds above a waveform and keyboard, grain and envelope controls on the left, macros and LFOs on the right.](<1/media/grainbow.webp>)
+![A grey window with a rainbow between two sleeping clouds, a waveform and keyboard under it, grain and envelope graphs at the left, and macros and an LFO at the right.](<2/media/window.webp>)
+
+*The rainbow shows grains playing; grain shape and envelopes are at the left.*
 
 For turning any recording into a playable texture. Drop in a long, varied clip and it picks out spots that match each note, so the grains stay in tune across the keyboard.
 
 A small neural network listens to your clip and marks up to six places for every one of the twelve notes. Grains are then played from those spots, with little need for stretching.
 
 Shape the grains for the whole sound or note by note, then move things with envelopes, LFOs and macros.
+
+## Hear it
+
+- **Grain chords**: [listen](<2/media/grain-chords.flac>), [the notes](<2/media/grain-chords.mid>). Long chords made from grains of one recording.
+- **Slow grains**: [listen](<2/media/slow-grains.flac>), [the notes](<2/media/slow-grains.mid>). With fewer grains a second, the texture starts to pulse. Set to: Master Grain Rate 3.0​000000.
+
+## Good for
+
+- Turning any recording into a playable texture
+- Playing grains from a clip in tune
+- Pads grown from your own recordings
 
 ## What it offers
 
@@ -19,6 +32,15 @@ Shape the grains for the whole sound or note by note, then move things with enve
 - Settings per note and per grain source
 - Three LFOs, envelopes and four macros
 - Presets carry their audio with them
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Master Grain Rate | Changes how fast the grains are fired. |
+| Master Grain Tilt | Tilts the shape of each grain towards its end. |
+| Amp Env Decay | Makes notes take longer to fall to their sustain. |
+| Amp Env Sustain | Keeps held notes louder. |
 
 ## Facts
 
@@ -38,7 +60,7 @@ Shape the grains for the whole sound or note by note, then move things with enve
 | Newer versions are looked for at | [github.com/StrangeLoopsAudio/gRainbow](<https://github.com/StrangeLoopsAudio/gRainbow>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 52 MB |
-| Package | `klang/grainbow`, revision 1 |
+| Package | `klang/grainbow`, revision 2 |
 
 ## Good to know
 

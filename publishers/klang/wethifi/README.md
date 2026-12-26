@@ -2,9 +2,11 @@
 
 # WetHiFi
 
-**Three knobs for tighter bass, clearer mids and silkier highs.**
+**A three-knob enhancer for bass, mids and highs.**
 
-![The WetHiFi window: three coloured knobs in a column on the left, a round scope screen on the right and a small light in the top corner.](<1/media/wethifi.webp>)
+![A beige panel in a wooden frame with three brown knobs in a column, each on a pale coloured strip, a round black scope screen with a white waveform at the right and a green light in the corner.](<2/media/window.webp>)
+
+*Three knobs on the left, and a round scope showing the signal on the right.*
 
 For a quick polish on a track or a mix when you do not want to think in frequencies. Turn up what you want more of, and at zero each knob leaves the sound alone.
 
@@ -12,12 +14,31 @@ Tight Bass, Focused Mids and Silky Highs each do one job, with the top knob addi
 
 A round screen shows the signal as a scope or spectrum, and a small light warns about the output level. It is meant for moving fast and trusting what you hear.
 
+## Hear it
+
+- **Polished club mix**: [without it](<2/media/polished-club-mix-before.flac>), [with it](<2/media/polished-club-mix.flac>). The bass firms up and the top gets more shine. Set to: Tight Bass 8.00, Silky Highs 8.00.
+- **Forward vocal**: [without it](<2/media/forward-vocal-before.flac>), [with it](<2/media/forward-vocal.flac>). The voice's middle and top step forward. Set to: Focused Mids 8.00, Silky Highs 6.00.
+
+## Good for
+
+- A quick polish on a finished mix
+- Tightening the bass without picking frequencies
+- Bringing a vocal's middle into focus
+
 ## What it offers
 
 - Tight Bass, Focused Mids and Silky Highs
 - Zero leaves the sound untouched
 - Scope and spectrum on a round screen
 - Output level light
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Tight Bass | Tightens up the low end. |
+| Focused Mids | Brings the middle range into focus. |
+| Silky Highs | Adds level and a little excitement to the top. |
 
 ## Facts
 
@@ -36,7 +57,7 @@ A round screen shows the signal as a scope or spectrum, and a small light warns 
 | Newer versions are looked for at | [github.com/yonie/WetHiFi](<https://github.com/yonie/WetHiFi>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/wethifi`, revision 1 |
+| Package | `klang/wethifi`, revision 2 |
 
 ## Without an installer
 

@@ -4,13 +4,22 @@
 
 **Load up to four speaker cabinet responses and blend them by dragging one point.**
 
-![The GALLERY window with four cabinets loaded: their coloured frequency curves in one graph, a square blend pad and four rows of controls. An earlier version](<2/media/gallery.webp>)
+![A wide black window with a file library and a square blend pad on the left, a large graph of coloured and white frequency curves, and four rows of cabinet settings below.](<3/media/window.webp>)
+
+*Coloured curves show each cabinet and the white one the result; the blend pad sits lower left.*
 
 For guitar and bass players who have a folder of cabinet captures and want to hear them together. Drop in up to four and move a single point to mix between them.
 
 Run them side by side, as two chains or one after another. Each has its own low and high cut, and a waveform view lines them up so they do not thin each other out.
 
 The library searches your capture folder, and the blend you like can be saved as one new impulse response.
+
+## Good for
+
+- Blending your own speaker cabinet captures
+- Mixing close and room responses of a cabinet
+- Comparing how captured cabinets differ
+- Saving a blend as one impulse response
 
 ## What it offers
 
@@ -20,6 +29,18 @@ The library searches your capture folder, and the blend you like can be saved as
 - Alignment view
 - Cuts for each cabinet
 - Exports the blend as a WAV
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Blend X | Moves the blend point to the right, changing the balance of cabinets. |
+| Blend Y | Moves the blend point along the other axis of the pad. |
+| IR 1 Low Cut | Removes more of the low end from the first cabinet. |
+| IR 3 High Cut | Raising it lets more treble through the third cabinet. |
+| IR 1 Align | Shifts the first cabinet in time against the others. |
+| Routing | Chooses whether cabinets run in parallel, as two chains or in series. |
+| Output | Raises the overall level. |
 
 ## Facts
 
@@ -39,7 +60,7 @@ The library searches your capture folder, and the blend you like can be saved as
 | Newer versions are looked for at | [github.com/Celine-audio/GALLERY](<https://github.com/Celine-audio/GALLERY>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 61 MB |
-| Package | `klang/gallery`, revision 2 |
+| Package | `klang/gallery`, revision 3 |
 
 ## Before it is installed
 

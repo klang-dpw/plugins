@@ -4,13 +4,22 @@
 
 **Split one track into two parts you can process separately.**
 
-![The ZL Splitter window at its default settings](<1/media/editor.webp>)
+![A very dark window with an empty frequency grid and a row of small icons and view names along the top.](<2/media/window.webp>)
+
+*Choose the kind of split with the icons along the top.*
 
 A utility that separates audio into left and right, mid and side, low and high, or transient and steady parts, and sends each to its own output.
 
 ZL Splitter is the plumbing behind many mixing tricks. Split a drum loop into attacks and body, or a synth into lows and highs, then process the two outputs on separate tracks and add them back together.
 
 Frequency splits can use matched analog-style or linear-phase filters, and a spectrum view shows both halves.
+
+## Good for
+
+- Processing drum attacks apart from their body
+- Effecting highs while the lows stay put
+- Working on mid and side separately
+- Splitting left and right onto two tracks
 
 ## What it offers
 
@@ -19,6 +28,17 @@ Frequency splits can use matched analog-style or linear-phase filters, and a spe
 - Peak and steady separation
 - Matched or linear-phase crossover filters
 - Spectrum and waveform displays
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Split Type | Chooses which two parts the sound is divided into. |
+| LH Freq | Moves the low and high split upwards. |
+| LH Slope | Separates the lows and highs more sharply. |
+| TS Balance | Shifts the border between transient and steady sound. |
+| LH Filter Type | Chooses matched analog-style or linear-phase crossover filters. |
+| Swap | Trades the two parts between the outputs. |
 
 ## Facts
 
@@ -37,7 +57,7 @@ Frequency splits can use matched analog-style or linear-phase filters, and a spe
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLSplitter](<https://github.com/ZL-Audio/ZLSplitter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/zl-splitter`, revision 1 |
+| Package | `klang/zl-splitter`, revision 2 |
 
 ## Before it is installed
 

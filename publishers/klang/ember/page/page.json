@@ -1,0 +1,105 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Ember",
+    "maker": "EmberAudio",
+    "tagline": "Saturation in up to six bands, each with a character of its own.",
+    "summary": "For warming the low end with tape, biting the mids with an amp and leaving the air alone, all in one place. Use one band for a gentle colour, or six to take a drum loop apart.",
+    "description": "Nineteen styles run from clean tubes and tape through transformer and guitar amp to folding and crushed bits. They are matched in level, so changing style changes the sound and not the volume.\n\nEach band has drive, mix, tone, width, feedback and a control that either tightens or opens the dynamics. Drag an LFO, an envelope or a follower onto almost any knob to make it move.",
+    "features": [
+      "Up to six bands",
+      "19 styles of saturation",
+      "Modulation by dragging onto a knob",
+      "Mid and side, or stereo",
+      "Oversampling up to 16 times",
+      "35 presets and built-in lessons"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Distortion",
+      "Mastering"
+    ],
+    "notes": [
+      "With all six bands in use it takes more of the processor than the maker aimed for."
+    ],
+    "goodFor": [
+      "Warming the low end of a mix",
+      "Biting mids while the air stays clean",
+      "Taking a drum loop apart by bands",
+      "Saturation that moves with the music"
+    ],
+    "controls": [
+      {
+        "name": "Band Count",
+        "does": "Splits the sound into more bands, up to six."
+      },
+      {
+        "name": "Band 1 Drive",
+        "does": "Pushes the lowest band harder into saturation."
+      },
+      {
+        "name": "Band 2 Drive",
+        "does": "Pushes the second band harder into saturation."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the saturated sound against the dry."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/DJNURK/ember",
+    "manual": "https://github.com/DJNURK/ember/blob/v2.1.1/docs/MANUAL.md",
+    "source": "https://github.com/DJNURK/ember"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with an orange spectrum split into numbered bands across the top. Below are a panel for each of three bands with drive knobs, and a narrow modulation strip.",
+      "credit": "Klang",
+      "caption": "Drag the dividers in the spectrum to set the bands; each band's controls sit below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Big beat",
+      "listen": "The low and middle of the beat grow thicker and rougher.",
+      "set": [
+        "Band 1 Style=Broken Tube",
+        "Band 1 Drive=30.00",
+        "Band 2 Style=Crunch",
+        "Band 2 Drive=36.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7.flac",
+          "sha256": "1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "bpm": 128,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Synth line",
+      "listen": "The middle of the line gains bite.",
+      "set": [
+        "Band 2 Style=Crunch",
+        "Band 2 Drive=38.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

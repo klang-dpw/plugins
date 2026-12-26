@@ -4,13 +4,28 @@
 
 **Six vintage kinds of synthesizer behind one panel.**
 
-![The Sunset Circuits window: a charcoal panel with oscillators, a large filter knob, a green display and a keyboard](<1/media/sunset-circuits.webp>)
+![A charcoal panel with six mode buttons on top, red and blue section headings, a large filter cutoff knob, a green scope, effects and a keyboard below.](<2/media/window.webp>)
+
+*The six buttons along the top turn the panel into different kinds of synthesizer.*
 
 For warm pads in one song and a squelching bass line in the next. Six buttons along the top each turn it into another instrument, from an early polysynth to glassy digital FM.
 
 Each of the six has its own sound engine, its own colours and the controls that made its kind special, such as a wide chorus, a patchable filter or a bass pattern with slides. The rest of the panel stays where it is, so what you learn on one helps on the others.
 
 Below them all lie an arpeggiator, a table for routing movement from anything to anything, and drive, chorus, delay and reverb.
+
+## Hear it
+
+- **Analog string bed**: [listen](<2/media/analog-string-bed.flac>), [the notes](<2/media/analog-string-bed.mid>). Long chords swell and move by steps. Set to: Analog Strings.
+- **Squelching acid line**: [listen](<2/media/squelching-acid-line.flac>), [the notes](<2/media/squelching-acid-line.mid>). The filter chirps on accents and notes slide. Set to: Acid Squelch.
+- **Glass chimes**: [listen](<2/media/glass-chimes.flac>), [the notes](<2/media/glass-chimes.mid>). High notes ring out one after another. Set to: Glass Bells.
+
+## Good for
+
+- Warm analog-style pads
+- Squelching bass lines with slides
+- Glassy digital bells
+- Trying several kinds of synth in one
 
 ## What it offers
 
@@ -20,6 +35,19 @@ Below them all lie an arpeggiator, a table for routing movement from anything to
 - Eight free modulation routes
 - Drive, chorus, delay and reverb
 - Up to four times oversampling
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Filter Cutoff | Opens the filter and makes the sound brighter. |
+| Filter Resonance | Sharpens the peak at the filter's edge. |
+| Filter Env Amt | Lets the filter envelope move the cutoff further. |
+| Amp Attack | Makes each note fade in more slowly. |
+| Amp Release | Lets notes ring longer after the keys are released. |
+| Drive Amount | Adds more drive and grit. |
+| Delay Mix | Makes the echoes louder. |
+| Reverb Mix | Adds more reverb around the sound. |
 
 ## Facts
 
@@ -39,7 +67,7 @@ Below them all lie an arpeggiator, a table for routing movement from anything to
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/sunset-circuits`, revision 1 |
+| Package | `klang/sunset-circuits`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,26 @@
 
 **A simple equalizer with a lot of air.**
 
-![The Luftikus window: five large coloured knobs and a sixth for the high boost on a worn blue panel](<1/media/lkjb-luftikus.webp>)
+![A worn blue panel with five large knobs in blue, green, red, orange and yellow, a sixth yellow High Boost knob with a column of small lamps, and red switches along the bottom.](<2/media/window.webp>)
+
+*Five band knobs stand in a row, with High Boost and its starting points at the right.*
 
 For opening up a voice, or lifting a finished mix a little. Five broad bands sit at fixed places, and a sixth knob adds air on top.
 
 There is nothing to aim: each band is wide and gentle, so you turn a knob and listen. The high boost begins at the point you choose, and at its highest settings most of it lies above what we hear, which leaves only a soft sheen.
 
 Mastering turns the knobs in small, even steps. Keep Gain makes up for the change in loudness, so that you judge the sound and not the volume.
+
+## Hear it
+
+- **Airy voice**: [without it](<2/media/airy-voice-before.flac>), [with it](<2/media/airy-voice.flac>). The top of the voice opens up. Set to: Type High 0.6, Gain High 0.8.
+- **Rock lift**: [without it](<2/media/rock-lift-before.flac>), [with it](<2/media/rock-lift.flac>). More weight below and more sheen above. Set to: Gain 40 Hz 0.75, Gain 640 Hz 0.3, Type High 0.4, Gain High 0.7.
+
+## Good for
+
+- Opening up a dull voice
+- Lifting a finished mix a little
+- Broad tone changes without hunting for frequencies
 
 ## What it offers
 
@@ -19,6 +32,18 @@ Mastering turns the knobs in small, even steps. Keep Gain makes up for the chang
 - Fine steps for mastering
 - Keeps the loudness even
 - Optional analog colour
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Gain High | Adds more air on top. |
+| Type High | Chooses the point where the high boost begins. |
+| Gain 2.5 kHz | Raises a wide band around 2.5 kHz. |
+| Gain 640 Hz | Raises a wide band around 640 Hz. |
+| Gain 160 Hz | Raises a wide band around 160 Hz. |
+| Gain 40 Hz | Raises a wide band around 40 Hz. |
+| Keep Gain | Switching it on makes up for the change in loudness. |
 
 ## Facts
 
@@ -37,7 +62,7 @@ Mastering turns the knobs in small, even steps. Keep Gain makes up for the chang
 | Newer versions are looked for at | [github.com/apresta/luftikus](<https://github.com/apresta/luftikus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/luftikus`, revision 1 |
+| Package | `klang/luftikus`, revision 2 |
 
 ## Before it is installed
 

@@ -2,15 +2,28 @@
 
 # Open Compressor
 
-**A clear everyday compressor that draws what it is doing.**
+**Even out a track, and watch the level being turned down.**
 
-![The Open Compressor window: a dark panel with a transfer curve, a gain reduction graph and meters above a row of round knobs.](<1/media/open-compressor.webp>)
+![A dark window with a blue transfer curve at the left, an orange gain reduction graph in the middle and level meters at the right. Below are six round knobs and two on/off switches.](<2/media/window.webp>)
+
+*The curve and the orange history show how much the level is turned down.*
 
 For evening out vocals, gluing drums or blending in a squashed copy. A few knobs cover most jobs, and the curve and history show how much the level is being turned down.
 
 An advanced view adds knee, detection, stereo link, lookahead and an external sidechain with its own filter. The simple view tells you if a hidden setting is changed.
 
 It works in mono or stereo, has factory presets to start from, and lets you save your own.
+
+## Hear it
+
+- **Parallel squashed kit**: [without it](<2/media/parallel-squashed-kit-before.flac>), [with it](<2/media/parallel-squashed-kit.flac>). Quieter details of the kit rise under the hits. Set to: Threshold -40.0 dB, Ratio 20:1, Attack 1.00 ms, Release 100 ms, Mix 55%.
+- **Evened vocal**: [without it](<2/media/evened-vocal-before.flac>), [with it](<2/media/evened-vocal.flac>). Loud and soft words come closer in level. Set to: Threshold -32.0 dB, Ratio 5.0:1, Auto release On.
+
+## Good for
+
+- Evening out an uneven vocal take
+- Gluing a drum kit together
+- Blending a squashed copy under drums
 
 ## What it offers
 
@@ -20,6 +33,17 @@ It works in mono or stereo, has factory presets to start from, and lets you save
 - Sidechain input with high-pass
 - Lookahead up to 10 ms
 - Wet and dry mix
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Lets louder sounds through before compression starts. |
+| Ratio | Holds back more of whatever passes the threshold. |
+| Attack | Lets more of each hit through before the level drops. |
+| Release | Takes longer to let the level back up. |
+| Makeup | Raises the level after compression. |
+| Mix | Gives more of the compressed sound, less of the dry. |
 
 ## Facts
 
@@ -37,7 +61,7 @@ It works in mono or stereo, has factory presets to start from, and lets you save
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-compressor](<https://github.com/hamelatoire-plugins/open-compressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 64 MB |
-| Package | `klang/open-compressor`, revision 1 |
+| Package | `klang/open-compressor`, revision 2 |
 
 ## Before it is installed
 

@@ -4,15 +4,31 @@
 
 **A thick vintage-inspired phaser with feedback you can push too far.**
 
-![The ChowPhaser Stereo window: two rows of knobs for the left and right side, each with a purple ring that moves with the sound. An earlier version](<2/media/stereo.webp>)
+![A dark window titled ChowPhaser Stereo with two matching sets of nine grey knobs ringed in purple, and two small black displays with purple rings at the top right.](<3/media/window.webp>)
 
-![The ChowPhaser Mono window at its default settings](<2/media/mono.webp>)
+*Each side has its own nine knobs, and the two rings on top show the movement.*
+
+![A dark window titled ChowPhaser Mono with nine large grey knobs in three columns, a blank black display at the top right and a small 10x box below.](<3/media/window-2.webp>)
+
+*The mono version has one set of knobs: depth and frequency, feedback, stages and drive.*
 
 A phaser loosely inspired by a classic 1970s studio unit, delivered as a mono-input and a full stereo plugin.
 
 ChowPhaser takes the swirl of an early studio phaser and opens up the parts you could not reach: number of stages, skew, feedback and several kinds of drive. Moderate settings move gently, and extreme ones squelch.
 
 The mono plugin turns a mono source into a wide stereo result. The stereo plugin has independent controls for left and right.
+
+## Hear it
+
+- **Clean guitar chords**: [without it](<3/media/clean-guitar-chords-before.flac>), [with it](<3/media/clean-guitar-chords.flac>). A slow sweep moves through the notes. Set to: LFO Depth 0.90, LFO Freq 0.4​000000, Feedback 0.45.
+- **Squelching synth**: [without it](<3/media/squelching-synth-before.flac>), [with it](<3/media/squelching-synth.flac>). High feedback makes the sweep squelch. Set to: LFO Depth 0.95, LFO Freq 1.1​000000, Feedback 0.85, Stages 11.9​999990.
+
+## Good for
+
+- Slow swirl on held guitar or keys
+- Squelching synth lines with high feedback
+- Turning a mono source into wide stereo
+- Different movement for left and right
 
 ## What it offers
 
@@ -21,6 +37,16 @@ The mono plugin turns a mono source into a wide stereo result. The stereo plugin
 - Oscillator skew and fast mode
 - Feedback, drive, thrush and dirt controls
 - Modulation display
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| LFO Depth | Makes the sweep travel further. |
+| LFO Freq | Speeds up the sweep. |
+| Feedback | Sharpens the phasing until it squelches. |
+| Stages | Adds more phaser stages. |
+| Skew | Skews the sweep to stress different parts of each cycle. |
 
 ## Facts
 
@@ -41,7 +67,7 @@ The mono plugin turns a mono source into a wide stereo result. The stereo plugin
 | Newer versions are looked for at | [github.com/jatinchowdhury18/ChowPhaser](<https://github.com/jatinchowdhury18/ChowPhaser>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 66 MB |
-| Package | `klang/chow-phaser`, revision 2 |
+| Package | `klang/chow-phaser`, revision 3 |
 
 ## Without an installer
 

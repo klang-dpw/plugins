@@ -4,13 +4,27 @@
 
 **An electric guitar you play from your keyboard, strumming included.**
 
-![The Thrum window: a fretboard with lit finger positions across the top, a rendered semi-hollow guitar on the left and guitar, string and pickup controls on the right.](<1/media/thrum.webp>)
+![A dark window with a fretboard with lit orange finger positions on top, a red solid-body electric guitar at the left and guitar, string and pickup controls at the right.](<2/media/window.webp>)
+
+*The fretboard on top lights up where the virtual player puts their fingers.*
 
 For guitar parts when there is no guitarist or no guitar at hand. Hold a chord and it strums or picks it, or play single lines with bends, slides, mutes and hammered notes.
 
 No samples are used: the strings, pickups and hands are all calculated, so you can change the gauge, move a capo or age the strings. A virtual player picks sensible frets and shows them on the neck.
 
 Behind the six guitars stand thirteen pedals, four amps and a cabinet with two microphones. A clean direct output is there if you prefer your own amp.
+
+## Hear it
+
+- **Picked chords**: [listen](<2/media/picked-chords.flac>), [the notes](<2/media/picked-chords.mid>). Held keys become a picked guitar pattern. Set to: Play mode Fingerpicking.
+- **Crunchy strumming**: [listen](<2/media/crunchy-strumming.flac>), [the notes](<2/media/crunchy-strumming.mid>). Chords strummed down and up with some drive. Set to: Play mode Chords, Amp British crunch, Green overdrive On, Pickup selector Bridge.
+
+## Good for
+
+- Guitar parts when no guitarist is around
+- Strumming chords from a keyboard
+- Picked arpeggios under a song
+- Single lines with bends and slides
 
 ## What it offers
 
@@ -20,6 +34,19 @@ Behind the six guitars stand thirteen pedals, four amps and a cabinet with two m
 - 13 pedals, four amps, movable microphones
 - MIDI export and MIDI out
 - 69 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Play mode | Chooses between melody, chords, strumming and fingerpicking. |
+| Guitar | Chooses one of six guitar bodies and pickup sets. |
+| Pickup selector | Moves the pickup sound from bridge toward neck. |
+| Strum speed | Changes how quickly the pick crosses the strings. |
+| Palm mute amount | Damps muted notes more. |
+| Amp | Chooses one of four amplifiers. |
+| Overdrive drive | Pushes the overdrive pedal harder. |
+| Reverb mix | Adds more reverb around the guitar. |
 
 ## Facts
 
@@ -40,7 +67,7 @@ Behind the six guitars stand thirteen pedals, four amps and a cabinet with two m
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 61 MB |
-| Package | `klang/thrum`, revision 1 |
+| Package | `klang/thrum`, revision 2 |
 
 ## Before it is installed
 

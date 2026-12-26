@@ -4,13 +4,26 @@
 
 **A three-head tape echo with springs, sync and a big mode dial.**
 
-![The Tape Echo 2 window at its default settings](<1/media/editor.webp>)
+![A black hardware-style window with a VU meter at upper left, a large head select dial on a green panel in the middle, silver knobs on both sides and a silver strip of switches along the bottom.](<2/media/window.webp>)
+
+*The big green dial picks the playback heads; repeat rate and intensity sit to its right.*
 
 A tape delay modelled on the great multi-head echo units, with twelve head combinations, spring reverb and tempo sync.
 
 Turn the large dial to choose which of the three heads play and whether the springs join in. Repeat rate, intensity and the tone controls do what they did on the hardware, including the runaway feedback at the top of the range.
 
 Sync follows the host while staying within what a motor could do, so echoes glide when the tempo changes. Wow, flutter and saturation set the age of the tape.
+
+## Hear it
+
+- **Wavering synth echoes**: [without it](<2/media/wavering-synth-echoes-before.flac>), [with it](<2/media/wavering-synth-echoes.flac>). The echoes pile up and waver in pitch. Set to: Repeat Rate 0.5, Intensity 0.7, Wow & Flutter 0.6, Mix 0.45.
+
+## Good for
+
+- Echoes that sit behind a guitar line
+- Runaway feedback for a transition
+- Echoes that follow the song's tempo
+- A worn, wavering delay on synths
 
 ## What it offers
 
@@ -20,6 +33,18 @@ Sync follows the host while staying within what a motor could do, so echoes glid
 - Tempo sync with many note values
 - Separate panning for echo and reverb
 - Recording-level VU meter
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mode | Picks which heads play and whether the springs join in. |
+| Repeat Rate | Brings the echoes closer together. |
+| Intensity | Makes the echoes repeat more times, up to runaway. |
+| Echo Volume | Makes the echoes louder. |
+| Reverb Volume | Adds more spring reverb in modes that use it. |
+| Treble | Makes the echoes brighter. |
+| Wow & Flutter | Makes the pitch of the echoes waver more. |
 
 ## Facts
 
@@ -38,7 +63,7 @@ Sync follows the host while staying within what a motor could do, so echoes glid
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/tape-echo-2`, revision 1 |
+| Package | `klang/tape-echo-2`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,28 @@
 
 **Four wavetable oscillators that can modulate each other.**
 
-![The TetraOP window at its default settings, with four oscillators and two filters](<1/media/tetraop.webp>)
+![A dark grey window with four oscillator panels and two filters, waveform displays for the first two, a red envelope graph and a green LFO graph below.](<2/media/window.webp>)
+
+*Four oscillators fill the top; the envelope and LFO graphs sit underneath.*
 
 For basses, bells and metallic leads that move while you hold them. It joins the sweep of wavetables with the bite of FM.
 
 Each of the four oscillators plays a wavetable, has up to sixteen voices of unison, and can bend or multiply any of the others. Ten ready layouts get you going, and a matrix lets you draw your own.
 
 Modulation is dragged where you want it: envelopes, LFOs, macros, velocity and more, onto nearly any knob. Two filters and an effects page finish the sound.
+
+## Hear it
+
+- **Metal bass**: [listen](<2/media/metal-bass.flac>), [the notes](<2/media/metal-bass.mid>). Short bass notes with a clanging FM edge. Set to: FM BA 0.45, B Level 0.35, B Pitch Semis 19, Mono On.
+- **FM bells**: [listen](<2/media/fm-bells.flac>), [the notes](<2/media/fm-bells.mid>). Struck notes that ring out and fade. Set to: FM BA 0.25, B Level 0.25, B Pitch Semis 31, Env1 Decay 1.50000, Env1 Sustain 0.0​000000, Env1 Release 1.500000.
+- **Wide lead**: [listen](<2/media/wide-lead.flac>), [the notes](<2/media/wide-lead.mid>). A melody on two stacks of detuned voices. Set to: A Unison Voices 7, B Unison Voices 5, A Morph 0.6​600000, B Morph 0.6​600000, B Level 0.60.
+
+## Good for
+
+- Metallic basses that bite
+- Bell tones built with FM
+- Wide leads with stacked unison
+- Building sounds by dragging modulation onto knobs
 
 ## What it offers
 
@@ -20,6 +35,17 @@ Modulation is dragged where you want it: envelopes, LFOs, macros, velocity and m
 - Two filters
 - Drag-and-drop modulation
 - Presets and wavetables included
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| A Morph | Sweeps oscillator A further through its wavetable. |
+| FM AB | Adds frequency modulation between oscillators A and B. |
+| A Unison Voices | Stacks more detuned copies of oscillator A. |
+| Filter1 Cutoff | Opens the first filter, letting more highs through. |
+| Env1 Attack | Makes notes fade in more slowly. |
+| Env1 Release | Lets notes ring longer after the keys are let go. |
 
 ## Facts
 
@@ -38,7 +64,7 @@ Modulation is dragged where you want it: envelopes, LFOs, macros, velocity and m
 | Newer versions are looked for at | [github.com/tiagolr/tetraop](<https://github.com/tiagolr/tetraop>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/tetraop`, revision 1 |
+| Package | `klang/tetraop`, revision 2 |
 
 ## Before it is installed
 

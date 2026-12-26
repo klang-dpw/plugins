@@ -4,13 +4,26 @@
 
 **Breaks incoming sound into a cloud of tiny grains.**
 
-![The Murmur window: a dark timeline of the recorded sound with small bird shapes for grains, beside large round controls and a freeze button.](<1/media/murmur.webp>)
+![A dark window with a large timeline showing the recorded sound and a cluster of small white bird shapes. Round controls stand in a column on the right and a row below, with a Freeze button.](<2/media/window.webp>)
+
+*Each bird on the timeline is a grain; Size, Density and Mix are at the right.*
 
 For turning a held note, a voice or a piano phrase into a moving texture. It records what comes in and plays small pieces of it back, scattered in time and pitch.
 
 Press freeze to hold the last seconds and drift through them slowly, without the pitch changing. Feed the grains back with octaves added and the cloud climbs.
 
 Random pitches can be kept to a scale or chord, and grains can follow the tempo or a MIDI keyboard. Each one appears on screen as a little bird.
+
+## Hear it
+
+- **Scattered piano**: [without it](<2/media/scattered-piano-before.flac>), [with it](<2/media/scattered-piano.flac>). The phrase breaks into a cloud of small pieces. Set to: Spray 1.00 s, Density 40 /s, Mix 65 %.
+- **Climbing voice**: [without it](<2/media/climbing-voice-before.flac>), [with it](<2/media/climbing-voice.flac>). Octaves build up in a cloud behind the voice. Set to: Shimmer 60 %, Feedback 60 %, Size 400 ms, Mix 55 %.
+
+## Good for
+
+- Turning a held note into a moving texture
+- Scattering a piano phrase into grains
+- Freezing a moment of voice and drifting through
 
 ## What it offers
 
@@ -20,6 +33,18 @@ Random pitches can be kept to a scale or chord, and grains can follow the tempo 
 - Pitch kept to scales or chords
 - Two LFOs, delay and reverb
 - 30 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Size | Makes each grain longer. |
+| Density | Plays more grains every second. |
+| Spray | Scatters the grains further apart in time. |
+| Pitch Random | Scatters the grains further apart in pitch. |
+| Feedback | Feeds more of the grains back into the cloud. |
+| Freeze | Switching it on holds the last seconds and drifts through them. |
+| Mix | Brings in more of the grain cloud against the original. |
 
 ## Facts
 
@@ -39,7 +64,7 @@ Random pitches can be kept to a scale or chord, and grains can follow the tempo 
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/murmur`, revision 1 |
+| Package | `klang/murmur`, revision 2 |
 
 ## Before it is installed
 

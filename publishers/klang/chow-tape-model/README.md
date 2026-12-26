@@ -4,13 +4,27 @@
 
 **A physical model of a reel-to-reel machine, from hiss to hysteresis.**
 
-![The CHOW Tape Model window at its default settings](<2/media/editor.webp>)
+![A dark red window with four grey panels side by side: gain knobs, tape knobs, loss sliders and flutter knobs. A bar along the bottom holds oversampling, mode, mix group and preset choices.](<3/media/window.webp>)
+
+*Four panels run from gain through tape and playback losses to flutter, each with tabs above.*
 
 A research-based model of analog tape with controls for the tape, the heads and the transport, from faint colour to a machine in need of service.
 
 CHOW Tape Model grew out of published research on tape magnetization. Drive, saturation and bias set how the tape itself responds, while speed, gap, spacing and azimuth model the machine around it.
 
 Add wow, flutter, dropouts or the chewed sound of a damaged reel when clean is not the goal. A mix-group function keeps several instances in step across a session.
+
+## Hear it
+
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The hits turn rounder and the kit darker. Set to: Tape Drive 0.90, Tape Saturation 0.85, Input Gain 6.00 dB, Tape Speed 7.50.
+- **Worn piano**: [without it](<3/media/worn-piano-before.flac>), [with it](<3/media/worn-piano.flac>). The pitch of the notes drifts and wavers. Set to: Wow Depth 0.90, Flutter Depth 0.60, Tape Speed 3.75.
+
+## Good for
+
+- Drums that need rounder, softer hits
+- Giving a clean track faint tape colour
+- Wobbly pitch for an old recording feel
+- The sound of a damaged, chewed reel
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Add wow, flutter, dropouts or the chewed sound of a damaged reel when clean is n
 - Oversampling up to high quality settings
 - Mix groups that link instances
 - Factory presets for many machine types
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Tape Drive | Pushes the tape harder, so it colours the sound more. |
+| Tape Saturation | Makes the tape saturate more. |
+| Tape Speed | Runs the tape faster, which changes what playback loses. |
+| Wow Depth | Makes the slow drifting of pitch wider. |
+| Flutter Depth | Makes the fast wavering of pitch stronger. |
+| Chew Depth | Makes the damaged, chewed reel effect stronger. |
+| Dry/Wet | Brings in more of the tape sound over the original. |
 
 ## Facts
 
@@ -40,7 +66,7 @@ Add wow, flutter, dropouts or the chewed sound of a damaged reel when clean is n
 | Looked at for what it does | A reviewer, version 2.11.4 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/chow-tape-model`, revision 2 |
+| Package | `klang/chow-tape-model`, revision 3 |
 
 ## Good to know
 

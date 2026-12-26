@@ -4,13 +4,27 @@
 
 **One key plays a whole rave chord, bent, filtered and crunched.**
 
-![The TENANT RS-92 window: a hardware-style panel, shown half silver and half black, with a green display, a chord keyboard, filter knobs, envelope sliders and a small VU meter.](<1/media/tenant-rs92.webp>)
+![A synth panel split diagonally, silver on one half and black on the other, with a green display on top, a small keyboard for chords, orange-ringed knobs, sliders and a yellow VU meter.](<2/media/window.webp>)
+
+*The chord buttons and keyboard sit in the middle, under the green program display.*
 
 For the short, hard chord stabs of early 90s rave and jungle, played with one finger. Pick a chord, press a key, and pitch it down when you want it heavier.
 
 Two oscillators bend each other, three filters follow in a row, and the result is baked into a gritty 8 or 12-bit sample that is then played across the keyboard, the way it was done on old samplers. Switch that off for the clean synth.
 
 A button makes a new stab each time you press it, and you can lock the parts of the sound you want to keep.
+
+## Hear it
+
+- **One-finger stabs**: [listen](<2/media/one-finger-stabs.flac>), [the notes](<2/media/one-finger-stabs.mid>). Each single key plays a whole minor chord.
+- **Pitched down**: [listen](<2/media/pitched-down.flac>), [the notes](<2/media/pitched-down.mid>). Low ninth chords, slower and heavier. Set to: Chord Min9, Bits 8, Amp D 700 ms.
+
+## Good for
+
+- Rave and jungle chord stabs
+- Playing whole chords with one finger
+- Heavy, pitched-down stabs from old-sampler sound
+- Finding new stabs at the press of a button
 
 ## What it offers
 
@@ -20,6 +34,18 @@ A button makes a new stab each time you press it, and you can lock the parts of 
 - 64 presets in four banks
 - Random stabs, with locks for each section
 - Compressor and tape at the end
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Chord | Chooses which chord a single key plays. |
+| F1 Cutoff | Opens the first filter and lets more highs through. |
+| F1 Env | Lets the envelope move the first filter further. |
+| Bits | Chooses how coarse the sampled sound is. |
+| Amp D | Makes each stab fade more slowly. |
+| Spread | Spreads the sound of the chord further. |
+| Crush Mix | Blends in more of the crushed sound. |
 
 ## Facts
 
@@ -39,7 +65,7 @@ A button makes a new stab each time you press it, and you can lock the parts of 
 | Newer versions are looked for at | [github.com/claudehenchoz/tenant-rs92](<https://github.com/claudehenchoz/tenant-rs92>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/tenant-rs92`, revision 1 |
+| Package | `klang/tenant-rs92`, revision 2 |
 
 ## Before it is installed
 

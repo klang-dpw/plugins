@@ -2,15 +2,29 @@
 
 # FAX
 
-**Sends your sound down a phone line as a fax and plays what prints.**
+**A lo-fi effect that sends your sound down a fax line.**
 
-![The FAX window: two strips of printed fax paper full of black and white dots, one for each side, above round white knobs for the scanner, the line and the output.](<2/media/fax.webp>)
+![A cream window with two large panels of black and white dots marked left line and right line. Below are round white knobs grouped as scanner, line and out, with a preset name and a Fax or Phone switch on top.](<3/media/window.webp>)
+
+*The two printed strips show each side; the scanner, line and output knobs sit below.*
 
 For drums, voices and synths that should come out as grainy, scratchy little ghosts of themselves. The sound becomes a black and white picture, travels a bad phone line, and is read back.
 
 Every few milliseconds turn into one printed line, and you watch the paper come out, one strip for each side. Dither goes from hard fuzz to fine grain, and Resolution lowers the number of dots.
 
 Then the line can go wrong: noise flips dots, dropouts make the receiver lose its place, skew shifts the lines, and a slipping motor repeats or skips them. You never hear the fax tones themselves.
+
+## Hear it
+
+- **Faxed beat**: [without it](<3/media/faxed-beat-before.flac>), [with it](<3/media/faxed-beat.flac>). The beat comes back as a grainy, scratchy copy. Set to: Dither 30.0  %, Resolution 60.0  %.
+- **Phone voice**: [without it](<3/media/phone-voice-before.flac>), [with it](<3/media/phone-voice.flac>). The voice narrows to a telephone line with noise. Set to: Line Phone, Line noise 20.0  %.
+- **Broken transmission**: [without it](<3/media/broken-transmission-before.flac>), [with it](<3/media/broken-transmission.flac>). Lines drop out, skew and repeat as the paper slips. Set to: Dropouts 45.0  %, Skew 30.0  %, Paper feed 40.0  %.
+
+## Good for
+
+- Drum loops that should turn grainy and scratchy
+- Voices squeezed down a narrow phone line
+- Synth parts that need glitches and dropouts
 
 ## What it offers
 
@@ -20,6 +34,18 @@ Then the line can go wrong: noise flips dots, dropouts make the receiver lose it
 - Each side has its own line
 - Level kept close to what went in
 - 14 presets and a random button
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Line | Switches between the fax sound and a narrow telephone sound. |
+| Dither | Moves the grit from hard fuzz towards fine grain. |
+| Resolution | Raises the number of dots; turn it down for a rougher copy. |
+| Line noise | Flips more dots, adding noise to the line. |
+| Dropouts | Makes the receiver lose its place more often. |
+| Paper feed | Makes the motor slip, repeating or skipping lines. |
+| Mix | Blends in more of the faxed sound. |
 
 ## Facts
 
@@ -38,7 +64,7 @@ Then the line can go wrong: noise flips dots, dropouts make the receiver lose it
 | Newer versions are looked for at | [github.com/SpacekidLabs/fax](<https://github.com/SpacekidLabs/fax>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/fax`, revision 2 |
+| Package | `klang/fax`, revision 3 |
 
 ## Good to know
 

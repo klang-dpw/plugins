@@ -4,13 +4,28 @@
 
 **A synth where one sound can slowly infect another.**
 
-![The Pathogen window: a cream laboratory sheet with green wave displays, small beige knobs in labelled boxes, and a purple corner where a dish of cells shows how far the infection has gone.](<1/media/pathogen.webp>)
+![A cream panel like a lab sheet with labelled boxes, green wave and envelope displays, small beige knobs, and a purple box at the lower right with a dish of green cells and an Infect knob.](<2/media/window.webp>)
+
+*The purple Infection box holds the strain menu, the dish of cells and the Infect knob.*
 
 For basses, plucks and leads in the manner of late-90s dance music. Load a sound, choose a second one as the strain, and turn one knob to let it take over.
 
 Two oscillators glide from sine to pulse or through 32 other waves, and two filters can follow each other, run side by side or share the work. An arpeggiator and a delay follow your tempo.
 
 Mutate changes the patch at random, a little or a lot, and keeps it audible. Whatever infection does, your own settings stay as they were, so you can always turn back.
+
+## Hear it
+
+- **Healthy bass**: [listen](<2/media/healthy-bass.flac>), [the notes](<2/media/infected-bass.mid>). The bass line before any infection. Set to: Rubber Bass.
+- **Infected bass**: [listen](<2/media/infected-bass.flac>), [the notes](<2/media/infected-bass.mid>). The same line with a pad strain taking over. Set to: Rubber Bass, Infection 72.
+- **Glass bells**: [listen](<2/media/glass-bells.flac>), [the notes](<2/media/glass-bells.mid>). High notes left to ring one by one. Set to: Glass Bell.
+
+## Good for
+
+- Basses in the manner of late-90s dance music
+- Plucks and leads that change character
+- Blending one patch slowly into another
+- Finding new sounds by random mutation
 
 ## What it offers
 
@@ -20,6 +35,18 @@ Mutate changes the patch at random, a little or a lot, and keeps it audible. Wha
 - 16 voices, or unison
 - Arpeggiator in time with the song
 - 56 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Infection | Lets the second sound take over more of the first. |
+| Cutoff | Opens the filter and lets more highs through. |
+| Resonance | Makes the filter ring more around its cutoff. |
+| Filter Env Amt | Lets the envelope move the filter further on each note. |
+| Mutation Depth | Makes each mutation change the patch more. |
+| Saturation | Adds more saturation to the sound. |
+| Delay Mix | Raises the level of the echoes. |
 
 ## Facts
 
@@ -39,7 +66,7 @@ Mutate changes the patch at random, a little or a lot, and keeps it audible. Wha
 | Newer versions are looked for at | [github.com/dpskvn/pathogen](<https://github.com/dpskvn/pathogen>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/pathogen`, revision 1 |
+| Package | `klang/pathogen`, revision 2 |
 
 ## Without an installer
 

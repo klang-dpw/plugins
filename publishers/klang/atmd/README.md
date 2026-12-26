@@ -4,13 +4,26 @@
 
 **A fat three-oscillator mono synth in a wooden case.**
 
-![The ATMD window: a black control panel with silver knobs and blue and orange rocker switches, set in brown wood above a keyboard with two wheels.](<1/media/atmd.webp>)
+![A synth in a wooden case: a black panel with silver knobs and blue and orange rocker switches, above a long keyboard with two wheels at the left.](<2/media/window.webp>)
+
+*The panel reads left to right: controllers, oscillators, mixer, filter and loudness, output.*
 
 For round, heavy bass and leads that glide from note to note. It recreates a classic American mono synth of 1970, with three oscillators running into its well-loved ladder filter.
 
 The controls read from left to right, as the sound travels: oscillators, mixer, filter and loudness. Push the mixer and the filter starts to saturate; turn up its emphasis and it whistles on its own.
 
 The third oscillator can wobble the pitch or filter instead of sounding. Extra settings add more voices, unison, delay and reverb.
+
+## Hear it
+
+- **Heavy glide**: [listen](<2/media/heavy-glide.flac>), [the notes](<2/media/heavy-glide.mid>). Each bass note slides heavily into the next. Set to: Fat Bass, Glide On, Glide 3.0.
+- **Singing lead**: [listen](<2/media/singing-lead.flac>), [the notes](<2/media/singing-lead.mid>). One voice sings the melody, a note at a time. Set to: Lucky Lead.
+
+## Good for
+
+- Round, heavy bass under a track
+- Leads that glide from note to note
+- Thick mono lines from three oscillators
 
 ## What it offers
 
@@ -20,6 +33,17 @@ The third oscillator can wobble the pitch or filter instead of sounding. Extra s
 - External input and white or pink noise
 - Up to 8 voices, or unison
 - 32 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Cutoff Frequency | Opens the ladder filter and brightens the sound. |
+| Emphasis | Raises the filter's peak until it whistles on its own. |
+| Amount of Contour | Makes the filter envelope sweep further. |
+| Filter Decay | Makes the filter close more slowly after each attack. |
+| Osc 1 Volume | Pushes the first oscillator harder into the filter. |
+| Glide | Slides longer from one note to the next. |
 
 ## Facts
 
@@ -39,7 +63,7 @@ The third oscillator can wobble the pitch or filter instead of sounding. Extra s
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 55 MB |
-| Package | `klang/atmd`, revision 1 |
+| Package | `klang/atmd`, revision 2 |
 
 ## Before it is installed
 

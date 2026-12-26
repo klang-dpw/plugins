@@ -1,0 +1,282 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/multi-comp",
+  "revision": 2,
+  "product": {
+    "name": "Multi-Comp",
+    "maker": "Dusk Audio",
+    "tagline": "Seven classic compressor styles and a multiband mode in one plugin.",
+    "summary": "A compressor that changes its panel and behaviour with the style you choose: opto, FET, VCA, bus, studio and digital types, and a four-band multiband mode.",
+    "description": "Multi-Comp collects the compressor types engineers reach for and gives each one its own front panel. The opto style smooths a vocal with two knobs, the FET style grabs a drum hit, and the bus style pulls a mix together with stepped attack and release.\n\nBecause all styles share one plugin, comparing them on the same material takes seconds. A four-band mode covers the jobs where one detector for the whole spectrum is not enough.",
+    "features": [
+      "Opto, FET, VCA, bus, studio and digital styles",
+      "A panel designed for each style",
+      "Four-band multiband compression",
+      "Side-chain listen and filtering",
+      "Auto gain, mix control and oversampling"
+    ],
+    "categories": [
+      "Compressor",
+      "Multiband"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Smoothing a vocal with two knobs",
+      "Grabbing drum hits hard",
+      "Pulling a full mix together",
+      "Comparing compressor styles on one track"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Picks the compressor style and its panel."
+      },
+      {
+        "name": "Peak Reduction",
+        "does": "In the opto style, compresses more."
+      },
+      {
+        "name": "Gain",
+        "does": "In the opto style, sets the output level higher."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the compressed sound."
+      },
+      {
+        "name": "SC HP Filter",
+        "does": "Makes the detector ignore more of the low end."
+      },
+      {
+        "name": "Auto Makeup",
+        "does": "Makes up the lost level automatically."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/multi-comp-v1.3.11/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d507f424ff6e23414234d1a2f3b6743fbd28af4211c0963e0374d8a2383ae3e4",
+      "bytes": 91338,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1500,
+      "height": 1000,
+      "alt": "A black window titled Opto Compressor with a large cream needle meter in the middle, three brown knobs below it and level meters at both sides.",
+      "caption": "Peak Reduction, Gain and Mix sit below the needle; the style menu is at the top.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "33eb419ab4e3aa1de9bdbd30057dc75f0f8b75c13295d1bc8b3d9bd1171d4b91",
+      "bytes": 715569,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7c4b6510b47d7bde0daea44a244f021cdd0f898cae2904730ff123d90e1ccd3a",
+      "bytes": 790063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Grabbed drums",
+      "alt": "The quiet hits come up beside the loud ones.",
+      "plugin": "Multi-Comp",
+      "version": "1.3.11",
+      "settings": "Mode Vintage FET, Input 20.0, Attack 0.80, Release 100, Ratio All",
+      "matched": true,
+      "before": "33eb419ab4e3aa1de9bdbd30057dc75f0f8b75c13295d1bc8b3d9bd1171d4b91",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "0",
+            "name": "Mode",
+            "value": 1,
+            "says": "Vintage FET"
+          },
+          {
+            "id": "26",
+            "name": "Input",
+            "value": 0.6666666865348816,
+            "says": "20.0"
+          },
+          {
+            "id": "28",
+            "name": "Attack",
+            "value": 0.24930669367313385,
+            "says": "0.80"
+          },
+          {
+            "id": "29",
+            "name": "Release",
+            "value": 0.0476190485060215,
+            "says": "100"
+          },
+          {
+            "id": "30",
+            "name": "Ratio",
+            "value": 4,
+            "says": "All"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4d75436f:4475736b"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.3.11",
+    "tag": "multi-comp-v1.3.11",
+    "publishedAt": "2026-12-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Multi-Comp",
+        "kind": "effect",
+        "presets": {
+          "count": 14,
+          "names": [
+            "Smooth Opto Vocal",
+            "Vocal Presence",
+            "Modern Pop Control",
+            "Classic Drum Glue",
+            "Room Nuke (FET All)",
+            "Snare Snap",
+            "Rock Bass Anchor",
+            "Vintage Pinned Bass",
+            "Acoustic Strum Tamer",
+            "Funk Rhythm Guitar",
+            "Console-Style Glue",
+            "Gentle Master",
+            "EDM Pump (115-130 BPM)"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Multi-Comp.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 20723376,
+        "reportedVersion": "1.3.11",
+        "components": [
+          {
+            "nativeId": "61756678:4d75436f:4475736b",
+            "name": "Multi-Comp",
+            "plugin": "Multi-Comp"
+          }
+        ]
+      },
+      {
+        "name": "Multi-Comp.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 21484243,
+        "reportedVersion": "1.3.11",
+        "components": [
+          {
+            "nativeId": "5653544d75436f6d756c74692d636f6d",
+            "name": "Multi-Comp",
+            "plugin": "Multi-Comp"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 22870737,
+          "sha256": "fbd18860aed8a45a8e9efea7ce9cf8e615942f00460df687ca85e75dcd7dce1a",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/multi-comp-v1.3.11/multi-comp-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Multi-Comp.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Multi-Comp.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Multi-Comp.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "multi-comp-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}

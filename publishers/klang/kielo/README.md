@@ -4,13 +4,22 @@
 
 **Correct a sung line by hand, note by note, on a piano roll.**
 
-![The Kielo window: a leaf-green piano roll with white, bell-like notes that turn amber where they are off pitch, a waveform on top and sliders for the chosen note below.](<1/media/kielo.webp>)
+![A pale and dark green window with a waveform strip on top, a piano roll of white and orange note shapes with pitch lines in the middle, and sliders for the chosen note below.](<2/media/window.webp>)
+
+*Drag the notes on the piano roll; the sliders below shape the one you chose.*
 
 For a vocal take that is nearly right. Play the song once to capture the voice, then drag the notes to where they should be and hear the change in time with the music.
 
 Each sung note becomes a shape you can move, stretch, split or mute, and you can draw the pitch by hand. Vibrato, slow drift, tone colour, loudness and the hiss of s sounds have controls of their own.
 
 If you would rather not go note by note, it can pull everything towards a scale, as much as you like, and set the timing to the beat.
+
+## Good for
+
+- A vocal take that is nearly right
+- Moving a few sour notes into place
+- Taming vibrato or drift on one note
+- Tightening a sung line to the beat
 
 ## What it offers
 
@@ -38,7 +47,7 @@ If you would rather not go note by note, it can pull everything towards a scale,
 | Newer versions are looked for at | [github.com/ColemanSWE/kielo](<https://github.com/ColemanSWE/kielo>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/kielo`, revision 1 |
+| Package | `klang/kielo`, revision 2 |
 
 ## Before it is installed
 

@@ -1,0 +1,355 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/deep-field-free-reverb-vst",
+  "revision": 2,
+  "product": {
+    "name": "Deep Field",
+    "maker": "EtherLiminal",
+    "tagline": "A slow, wide space reverb with tails of up to two minutes.",
+    "summary": "For ambient guitar, pads and single notes that should hang in the air. The tail can swell in slowly, move by itself and shimmer an octave up or down, and Freeze holds it for as long as you like.",
+    "description": "Bloom decides how gently the reverb arrives after a note, and Movement lets its colour and place drift without bending the pitch. Twinkle picks small bright notes out of the tail and scatters them to the sides, with an echo and an envelope of their own.\n\nThere are few controls and each has a plain description under it. Only the reverb comes out, with none of the original sound, so it belongs on a send track or behind your host’s own mix control.",
+    "features": [
+      "Tails from 1.5 seconds to two minutes",
+      "Slow swell of up to six seconds",
+      "Octave shimmer up, down or both",
+      "Star glints in octaves, fifths, fourths or thirds",
+      "Freeze",
+      "Movement that leaves the pitch alone"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "The Mac version is new, and the maker had not yet tried it in a music program when this version came out.",
+      "It has no dry control. Use it on a send, or with your host’s mix knob."
+    ],
+    "goodFor": [
+      "Ambient guitar that should hang in the air",
+      "Pads and single notes with very long tails",
+      "Holding a chord frozen under new playing",
+      "Octave shimmer above or below the tail"
+    ],
+    "controls": [
+      {
+        "name": "Depth",
+        "does": "Makes the reverb tail last longer."
+      },
+      {
+        "name": "Bloom",
+        "does": "Makes the reverb swell in more slowly after each note."
+      },
+      {
+        "name": "Movement",
+        "does": "Lets the tail drift more in colour and place."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Adds more octave-shifted sound to the tail."
+      },
+      {
+        "name": "Twinkle",
+        "does": "Scatters more small bright notes out to the sides."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the current tail for as long as it stays on."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/etherliminal/deep-field-free-reverb-vst",
+    "manual": null,
+    "source": "https://github.com/etherliminal/deep-field-free-reverb-vst"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/etherliminal/deep-field-free-reverb-vst/blob/v1.3.1/LICENSE",
+      "https://github.com/etherliminal/deep-field-free-reverb-vst/blob/v1.3.1/release/THIRD-PARTY-NOTICES.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 EtherLiminal",
+    "thirdParty": [
+      {
+        "name": "DISTRHO Plugin Framework",
+        "licence": "ISC"
+      },
+      {
+        "name": "Montserrat font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1a85d2faaf8fd001fc0f210beaa9c16bd60247072a904e4626964101aac2ba72",
+      "bytes": 63078,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 600,
+      "alt": "A dark starry sky with small galaxies. Five large round knobs with coloured arcs stand in a row, with a snowflake button at lower left and a framed panel of smaller pink-marked knobs beside it.",
+      "caption": "The five large knobs shape the tail; the framed panel below is for the Twinkle glints.",
+      "credit": "EtherLiminal (MIT)"
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "79e9686f20d9f29832feecd383c0558ef8f3d4a477f5fc901849b5fd513179bd",
+      "bytes": 407567,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Hanging guitar notes",
+      "alt": "Reverb only, no dry guitar: the tail swells and hangs.",
+      "plugin": "Deep Field",
+      "version": "1.3.1",
+      "settings": "Depth 60, Bloom 45",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "0",
+            "name": "Depth",
+            "value": 60,
+            "says": "60"
+          },
+          {
+            "id": "4",
+            "name": "Bloom",
+            "value": 45,
+            "says": "45"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44704664:4574684c"
+      }
+    },
+    {
+      "sha256": "f4a3dae9c6cf9ce1a51b75bdd03d58d48aa1bf240d68098b4e9a851c3322f188",
+      "bytes": 679332,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Octave shimmer",
+      "alt": "Reverb only: a higher octave glows above the notes.",
+      "plugin": "Deep Field",
+      "version": "1.3.1",
+      "settings": "Bloom 25, Shimmer 75",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "4",
+            "name": "Bloom",
+            "value": 25,
+            "says": "25"
+          },
+          {
+            "id": "2",
+            "name": "Shimmer",
+            "value": 75,
+            "says": "75"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44704664:4574684c"
+      }
+    },
+    {
+      "sha256": "96198da9d1dc598c9370e9878f77f984a47996db4eac5fb5aeba2e3c3bb956ef",
+      "bytes": 651839,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Star glints",
+      "alt": "Reverb only: small bright notes scatter from the tail.",
+      "plugin": "Deep Field",
+      "version": "1.3.1",
+      "settings": "Bloom 10, Twinkle 85, Twinkle Echoes 55",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "4",
+            "name": "Bloom",
+            "value": 10,
+            "says": "10"
+          },
+          {
+            "id": "3",
+            "name": "Twinkle",
+            "value": 85,
+            "says": "85"
+          },
+          {
+            "id": "9",
+            "name": "Twinkle Echoes",
+            "value": 55,
+            "says": "55"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44704664:4574684c"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.3.1",
+    "tag": "v1.3.1",
+    "publishedAt": "2026-12-07",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Deep Field",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "DeepField.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 2552695,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "com.etherliminal.deep-field",
+            "name": "Deep Field",
+            "plugin": "Deep Field"
+          }
+        ]
+      },
+      {
+        "name": "DeepField.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 2571941,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "61756678:44704664:4574684c",
+            "name": "Deep Field",
+            "plugin": "Deep Field"
+          }
+        ]
+      },
+      {
+        "name": "DeepField.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 2634567,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "2046504473616c63644670444c687445",
+            "name": "Deep Field",
+            "plugin": "Deep Field"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3749400,
+          "sha256": "0496c6b1010efc8f7eed73aa7c2997bf680ba16ae6d3d85136cd9b3265f072a2",
+          "url": "https://github.com/etherliminal/deep-field-free-reverb-vst/releases/download/v1.3.1/Deep-Field-1.3.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "DeepField.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "DeepField.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "DeepField.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/etherliminal/deep-field-free-reverb-vst",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/etherliminal/deep-field-free-reverb-vst"
+      }
+    ]
+  }
+}

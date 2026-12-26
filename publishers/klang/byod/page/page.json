@@ -1,0 +1,51 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "BYOD",
+    "maker": "chowdsp",
+    "tagline": "Build your own distortion by wiring circuits on a board.",
+    "summary": "A modular board for distortion: place drives, filters, amps and utilities, wire them in any order and save the result as your own pedal.",
+    "description": "BYOD opens with an input, an output and an empty board between them. Add modules, from modelled analog circuits to purely digital shapes, and patch them in series, in parallel or around a crossover.\n\nIt is a pedalboard for people who like to take pedals apart. Presets show useful starting points, and each module has an information page that credits its source.",
+    "features": [
+      "Free wiring between modules",
+      "Modelled analog drives and digital distortions",
+      "Amp, tone-shaping and utility modules",
+      "Splitters and mixers for parallel paths",
+      "Oversampling",
+      "Presets to learn from"
+    ],
+    "categories": [
+      "Distortion",
+      "Guitar",
+      "Modular"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Building a distortion pedal of your own",
+      "Running two drive circuits side by side",
+      "Learning what each part of a pedal does",
+      "Trying unusual orders of drive, tone and amp"
+    ],
+    "controls": [
+      {
+        "name": "Out Gain",
+        "does": "Raises the level of everything that leaves the board."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://github.com/Chowdhury-DSP/BYOD/blob/main/manual/Manual.md",
+    "source": "https://github.com/Chowdhury-DSP/BYOD"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark board with coloured modules joined by cables, from a yellow input on the left to a blue output on the right. Each module has large grey knobs.",
+      "credit": "chowdsp (GPL-3.0)",
+      "caption": "Follow the cables from input to output; each coloured box is one module with its own knobs."
+    }
+  ],
+  "sounds": []
+}

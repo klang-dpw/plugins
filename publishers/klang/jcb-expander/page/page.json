@@ -1,0 +1,125 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "JCBExpander",
+    "maker": "Coeval",
+    "tagline": "An expander for pulling down bleed and noise between the notes.",
+    "summary": "For cleaning up drum microphones, vocals or anything with spill, more gently than a gate. You set how far the quiet parts drop, how soft the knee is and how quickly it moves.",
+    "description": "The detector can listen through high and low pass filters or to an external sidechain. Up to 10 ms of lookahead keeps transients whole.\n\nDelta lets you hear only what is being removed, and a soft clipper sits on the output. Two settings can be compared with A/B.",
+    "features": [
+      "Threshold, ratio, range and soft knee",
+      "Attack, hold and release",
+      "Filtered or external sidechain",
+      "Lookahead up to 10 ms",
+      "Delta listening",
+      "Output soft clipper"
+    ],
+    "categories": [
+      "Dynamics",
+      "Effects"
+    ],
+    "notes": [
+      "The greyed buttons for oversampling, dual mono, mid/side and MIDI are not built yet.",
+      "Needs macOS 12 or later.",
+      "Its tooltips are in Spanish or English; a button switches between them."
+    ],
+    "goodFor": [
+      "Lowering spill between drum hits",
+      "Quieting noise between sung lines",
+      "Cleanup that is gentler than a gate",
+      "Checking what gets removed from a track"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raises the level below which the sound is pulled down."
+      },
+      {
+        "name": "Ratio",
+        "does": "Pulls quiet parts down more steeply."
+      },
+      {
+        "name": "Range",
+        "does": "Toward zero, limits how far quiet parts can drop."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the expander react more slowly at the start of hits."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the expander change back more slowly."
+      },
+      {
+        "name": "Hold",
+        "does": "Holds longer after each hit before pulling down."
+      },
+      {
+        "name": "Knee",
+        "does": "Softens the bend around the threshold."
+      },
+      {
+        "name": "DELTA-LISTEN",
+        "does": "Plays only what is being removed."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBExpander"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A wide purple and teal strip with four knobs and three smaller ones at the left, a level display with a white transfer curve in the middle and five timing knobs at the right.",
+      "credit": "Klang",
+      "caption": "The white line in the middle shows how quiet parts are lowered, over the moving level."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The room drops away between the hits.",
+      "set": [
+        "Threshold=-16.0",
+        "Ratio=10 : 1",
+        "Range=-40.0 dB",
+        "Release=90 ms"
+      ],
+      "asItIs": true,
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "What gets removed",
+      "listen": "Only the sound that the expander takes away.",
+      "set": [
+        "Threshold=-16.0",
+        "Ratio=10 : 1",
+        "Range=-40.0 dB",
+        "DELTA-LISTEN=1"
+      ],
+      "asItIs": true,
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 6.79,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
+}

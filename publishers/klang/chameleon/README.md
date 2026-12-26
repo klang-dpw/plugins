@@ -4,13 +4,26 @@
 
 **One vintage-style amp head with three distinct voices.**
 
-![The Chameleon window at its default settings](<1/media/editor.webp>)
+![An amp head with tweed-like edges, a black control strip with a three-way switch marked red, gold and green, six black knobs, the name Chameleon, a red light and a crosshatched grille cloth below.](<2/media/window.webp>)
+
+*The switch at the left picks red, gold or green; the six knobs sit beside it.*
 
 A neural model of a vintage-style guitar head with three channels: clean green, crunchy gold and high-gain red.
 
 Chameleon is the opposite of a model library. It offers one amp with three voices and a conventional front panel: gain, bass, middle, treble, presence and master. Choose a colour and play.
 
 Add a cabinet after it, or load one inside the plugin, and it sits comfortably at the start of a guitar chain.
+
+## Hear it
+
+- **Crunchy strum**: [without it](<2/media/crunchy-strum-before.flac>), [with it](<2/media/crunchy-strum.flac>). The clean guitar picks up distortion from the amp. Set to: Gain 0.80.
+- **Bright picking**: [without it](<2/media/bright-picking-before.flac>), [with it](<2/media/bright-picking.flac>). Low gain with more treble and presence. Set to: Gain 0.25, Treble 5.00, Presence 4.00, Bass -3.00.
+
+## Good for
+
+- Playing a guitar DI through an amp
+- Rhythm parts that need some crunch
+- Starting a guitar chain before a cabinet
 
 ## What it offers
 
@@ -19,6 +32,17 @@ Add a cabinet after it, or load one inside the plugin, and it sits comfortably a
 - Neural network core
 - Cabinet impulse response support
 - Light on the processor
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Gain | Drives the amp harder for more distortion. |
+| Bass | Adds more low end. |
+| Mid | Brings the middle of the guitar forward. |
+| Treble | Makes the top end brighter. |
+| Presence | Adds more edge in the upper range. |
+| Master | Raises the amp's overall level. |
 
 ## Facts
 
@@ -37,7 +61,7 @@ Add a cabinet after it, or load one inside the plugin, and it sits comfortably a
 | Newer versions are looked for at | [github.com/GuitarML/Chameleon](<https://github.com/GuitarML/Chameleon>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/chameleon`, revision 1 |
+| Package | `klang/chameleon`, revision 2 |
 
 ## Without an installer
 

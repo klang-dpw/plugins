@@ -1,0 +1,187 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/proteus",
+  "revision": 2,
+  "product": {
+    "name": "Proteus",
+    "maker": "GuitarML",
+    "tagline": "Capture an amp or pedal, then play it from a blue stompbox.",
+    "summary": "A player for captured amps and pedals, including captures where the gain knob still works, with a companion workflow for making your own.",
+    "description": "Proteus goes a step beyond a snapshot. A model can be trained across the range of a drive knob, so turning the gain in the plugin behaves like turning it on the pedal.\n\nA free training workflow turns a recording of your own equipment into a model, and a community library offers plenty to start from.",
+    "features": [
+      "Models with a working gain control",
+      "Snapshot models of amps and pedals",
+      "Bass, middle and treble controls",
+      "Cabinet impulse response loader",
+      "Documented process for capturing your own gear"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Playing guitar through captured amps and pedals",
+      "Captures whose drive knob still responds",
+      "Using captures of your own equipment"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Pushes the captured amp or pedal into more gain."
+      },
+      {
+        "name": "Bass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Mid",
+        "does": "Brings the mids forward."
+      },
+      {
+        "name": "Treble",
+        "does": "Adds more top end."
+      },
+      {
+        "name": "Level",
+        "does": "Raises the output volume."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://guitarml.com/",
+    "manual": null,
+    "source": "https://github.com/GuitarML/Proteus"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/GuitarML/Proteus/blob/v1.2/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "7a0a4977399b725fddf69dcacb618a1dc7c9405c50a2cbf4268637e982f5f340",
+      "bytes": 86574,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 1300,
+      "alt": "A blue-grey pedal on a picture of dark sea waves, with a large Gain knob, four small knobs, a switch and a drawing of a bearded figure with a trident. A Load Model button is above.",
+      "caption": "Load a capture with the button at the top, then set gain and tone on the pedal.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2",
+    "tag": "v1.2",
+    "publishedAt": "2023-01-05",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Proteus",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Proteus.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 19237321,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:50727433:47744d4c",
+            "name": "Proteus",
+            "plugin": "Proteus"
+          }
+        ]
+      },
+      {
+        "name": "Proteus.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 19384500,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb47744d4c50727433",
+            "name": "Proteus",
+            "plugin": "Proteus"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 34119901,
+          "sha256": "7194c26d4b04f40811295ad4ebe1ef3d1bb033a9976f6789ebf3ec021430e7d0",
+          "url": "https://github.com/GuitarML/Proteus/releases/download/v1.2/Install-Proteus-v1.2-Mac.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Proteus.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LCGWC48238"
+        },
+        {
+          "bundle": "Proteus.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LCGWC48238"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/GuitarML/Proteus",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/GuitarML/Proteus"
+      }
+    ]
+  }
+}

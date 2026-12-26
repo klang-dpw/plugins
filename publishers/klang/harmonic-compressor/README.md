@@ -4,13 +4,28 @@
 
 **Seven analog-style circuits, harmonic colour and a large live curve.**
 
-![The Harmonic Compressor window at its default settings](<1/media/editor.webp>)
+![A dark teal window with a large graph showing a bright green transfer curve. Level meters stand at both sides, and round knobs for threshold, ratio, makeup and mix run along the bottom.](<2/media/window.webp>)
+
+*The large curve in the middle shows where compression starts and how hard it works.*
 
 A mastering-minded compressor with seven circuit models, separate even and odd harmonics, a transient designer and a large animated transfer curve.
 
 Harmonic Compressor starts with the circuit. Choose between VCA, FET, opto, diode-bridge and hybrid designs, then add even harmonics for warmth or odd harmonics for density, independently of the compression.
 
 The big transfer curve shows threshold, knee, ratio and the current level together, and a transient section restores attack that compression takes away. Whole-number steps make settings easy to recall and to repeat on the other channel.
+
+## Hear it
+
+- **Squeezed studio drums**: [without it](<2/media/squeezed-studio-drums-before.flac>), [with it](<2/media/squeezed-studio-drums.flac>). The room comes up between the hits, with some grit. Set to: Threshold -32, Ratio 8, Makeup Gain 8, 2nd Harmonic 30, 3rd Harmonic 30.
+- **Sharper dry groove**: [without it](<2/media/sharper-dry-groove-before.flac>), [with it](<2/media/sharper-dry-groove.flac>). The start of each hit stands out more. Set to: Transient Enable On, Transient Attack 70.
+- **Harmonic bass**: [without it](<2/media/harmonic-bass-before.flac>), [with it](<2/media/harmonic-bass.flac>). The bass gets denser and easier to hear. Set to: Input Gain 12, 3rd Harmonic 100, 2nd Harmonic 100.
+
+## Good for
+
+- Holding a mix together before mastering
+- Bringing up the room around drums
+- Adding harmonic colour without heavy squeezing
+- Restoring attack that compression took away
 
 ## What it offers
 
@@ -20,6 +35,19 @@ The big transfer curve shows threshold, knee, ratio and the current level togeth
 - Peak, RMS and VU metering
 - External side-chain
 - Interactive transfer curve
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Algorithm | Switches between the seven compressor circuits. |
+| Threshold | Raising it lets more of the sound pass uncompressed. |
+| Ratio | Squeezes harder above the threshold. |
+| Attack | Lets more of each hit through before squeezing. |
+| Release | Takes longer to let go after a loud moment. |
+| Makeup Gain | Raises the level after compression. |
+| 3rd Harmonic | Adds odd harmonics for a denser sound. |
+| Mix | Blends in more of the compressed sound. |
 
 ## Facts
 
@@ -40,7 +68,7 @@ The big transfer curve shows threshold, knee, ratio and the current level togeth
 | Newer versions are looked for at | [github.com/MistaMin/HarmonicCompressor](<https://github.com/MistaMin/HarmonicCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/harmonic-compressor`, revision 1 |
+| Package | `klang/harmonic-compressor`, revision 2 |
 
 ## Good to know
 

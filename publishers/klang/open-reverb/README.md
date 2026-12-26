@@ -4,13 +4,28 @@
 
 **A reverb with 29 spaces, from tight rooms to huge drifting ones.**
 
-![The Open Reverb window: a dark panel with a large decay graph and level meters above groups of knobs for space, decay, tone and mix.](<1/media/open-reverb.webp>)
+![A dark blue window with a large decay graph with purple and orange falling lines, tall level meters at the right, and grouped knobs for space, decay, tone and output along the bottom.](<2/media/window.webp>)
+
+*The graph draws the early reflections and the tail as decay and damping change.*
 
 For putting a voice or instrument in a believable room, or letting a pad hang in a very large one. Rooms, chambers, halls, plates, grainy older digital sounds and a gated mode are all here.
 
 A graph draws the early reflections and the tail, so you can see what the decay and damping knobs do. Pre-delay can follow the tempo.
 
 Freeze holds the tail for as long as you like, and ducking keeps the reverb out of the way while you play. A simple view keeps the everyday knobs in front.
+
+## Hear it
+
+- **Hall voice**: [without it](<2/media/hall-voice-before.flac>), [with it](<2/media/hall-voice.flac>). A dry voice now rings on in a hall. Set to: Mix 45%, Decay 3.50 s.
+- **Gated drums**: [without it](<2/media/gated-drums-before.flac>), [with it](<2/media/gated-drums.flac>). Each hit gets a burst of space that stops short. Set to: Mode Nonlinear, Mix 45%.
+- **Deep piano**: [without it](<2/media/deep-piano-before.flac>), [with it](<2/media/deep-piano.flac>). The notes hang on in a very large space. Set to: Mode Deep Space, Decay 9.00 s, Mix 45%.
+
+## Good for
+
+- Putting a dry voice in a believable room
+- Hanging a pad in a very large space
+- Gated reverb on drums
+- Keeping reverb out of the way while playing
 
 ## What it offers
 
@@ -20,6 +35,19 @@ Freeze holds the tail for as long as you like, and ducking keeps the reverb out 
 - Freeze and ducking
 - Low and high cut on the reverb
 - Factory and user presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Mode | Chooses the kind of space, from rooms to plates. |
+| Decay | Lets the tail ring longer. |
+| Mix | Brings up more reverb against the dry sound. |
+| Pre-delay | Waits longer before the reverb starts. |
+| Size | Makes the space larger. |
+| Damping | Makes the highs die away sooner. |
+| Duck | Pulls the reverb down further while you play. |
+| Freeze | Holds the tail for as long as it is on. |
 
 ## Facts
 
@@ -37,7 +65,7 @@ Freeze holds the tail for as long as you like, and ducking keeps the reverb out 
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-reverb](<https://github.com/hamelatoire-plugins/open-reverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 42 MB |
-| Package | `klang/open-reverb`, revision 1 |
+| Package | `klang/open-reverb`, revision 2 |
 
 ## Before it is installed
 

@@ -4,13 +4,27 @@
 
 **Wide, sweeping stereo flanging with only a few controls.**
 
-![The WSTD FLANGR window: a dark panel with a plum title bar, round coloured knobs for intensity, speed, feedback and mix, and a small range switch.](<2/media/wstd-flangr.webp>)
+![A small dark window with a plum title bar, a red, a teal and a green round knob, a blue arc control for feedback and a small range switch.](<3/media/window.webp>)
+
+*Intensity, speed, feedback and mix in one row, with the range switch beside speed.*
 
 For that swirling, jet-like sweep on guitars, keys or drums. Set how deep and how fast it moves, and turn the feedback either way for two different colours.
 
 Speed runs from standing still to 20 sweeps a second, with a switch for finer control of the slow ones. Feedback goes from negative through nothing to positive.
 
 A mix knob blends it with the dry sound, and every knob returns to its starting point on a double click.
+
+## Hear it
+
+- **Jet guitar**: [without it](<3/media/jet-guitar-before.flac>), [with it](<3/media/jet-guitar.flac>). A jet-like sweep rises and falls through the notes. Set to: Intensity 70.000000, Speed 0.300000, Feedback 70.000008.
+- **Swirling drums**: [without it](<3/media/swirling-drums-before.flac>), [with it](<3/media/swirling-drums.flac>). Negative feedback gives the sweep another colour. Set to: Intensity 60.000004, Speed 0.700000, Feedback -75.000000.
+
+## Good for
+
+- Jet sweeps on guitar chords
+- Swirl for keys that stand still
+- Sweeping a drum loop
+- Wide stereo movement with few knobs
 
 ## What it offers
 
@@ -19,6 +33,15 @@ A mix knob blends it with the dry sound, and every knob returns to its starting 
 - Slow and fast ranges
 - Positive and negative feedback
 - Dry and wet mix
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Intensity | Deepens the sweep. |
+| Speed | Makes the sweep move faster. |
+| Feedback | Away from zero either way, sharpens one of two colours. |
+| Mix | Blends in more of the flanged sound. |
 
 ## Facts
 
@@ -38,7 +61,7 @@ A mix knob blends it with the dry sound, and every knob returns to its starting 
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-flangr](<https://github.com/Wasted-Audio/wstd-flangr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-flangr`, revision 2 |
+| Package | `klang/wstd-flangr`, revision 3 |
 
 ## Good to know
 

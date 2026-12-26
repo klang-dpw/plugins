@@ -2,15 +2,28 @@
 
 # Firefly Synth 2
 
-**A large semi-modular synthesizer with its routing laid out in view.**
+**A deep semi-modular synth with all its routing in view.**
 
-![The Firefly Synth 2 window: a dense dark panel in blue and orange, with small graphs across the top and many rows of sliders and switches for oscillators, effects, modulators and the matrix.](<1/media/fireflysynth2fx.webp>)
+![A dense dark window with blue and orange accents: small graphs across the top, tabs for main, matrix and unison, and many rows of sliders and switches.](<2/media/window.webp>)
+
+*The graphs along the top show what moves; the rows below are oscillators, effects and modulators.*
 
 For sound designers who like to go deep: layered oscillators, many envelopes and LFOs, two sizes of matrix and a unison that spreads almost anything. It also comes as an effect for your own audio.
 
 Four oscillators cover classic waves, FM, additive, string and noise, sample playback and outside audio. Effects and echo run both per voice and on the whole sound, with much of the routing ready without touching the matrix.
 
 Seven multi stage envelopes, twelve LFOs and live graphs show what is moving.
+
+## Hear it
+
+- **Echo arpeggio**: [listen](<2/media/echo-arpeggio.flac>), [the notes](<2/media/echo-arpeggio.mid>). Echoes trail between the notes of the moving chords.
+- **Low line**: [listen](<2/media/low-line.flac>), [the notes](<2/media/low-line.mid>). Its opening patch playing a low bass line.
+
+## Good for
+
+- Deep sound design with much modulation
+- Layering four oscillators of different kinds
+- Wide unison sounds that move
 
 ## What it offers
 
@@ -20,6 +33,16 @@ Seven multi stage envelopes, twelve LFOs and live graphs show what is moving.
 - Global unison with many parameters
 - Shared microtuning
 - Separate instrument and effect versions
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Osc 1 Coarse | Raises the first oscillator's pitch in semitones. |
+| Osc 1 Gain | Makes the first oscillator louder. |
+| Unison Voice Fine Spread | Detunes the unison voices further apart. |
+| Unison Osc Pan Spread | Spreads the unison oscillators wider across left and right. |
+| Voice Porta Length Time | Makes the slide between notes take longer. |
 
 ## Facts
 
@@ -41,7 +64,7 @@ Seven multi stage envelopes, twelve LFOs and live graphs show what is moving.
 | Newer versions are looked for at | [github.com/sjoerdvankreel/firefly-synth-2](<https://github.com/sjoerdvankreel/firefly-synth-2>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 90 MB |
-| Package | `klang/firefly-synth-2`, revision 1 |
+| Package | `klang/firefly-synth-2`, revision 2 |
 
 ## Before it is installed
 

@@ -2,15 +2,29 @@
 
 # Fenix
 
-**Five colours for a whole mix, one by one or in a chain.**
+**Colour chain for a whole mix: five stages, together or one by one.**
 
-![The Fenix window: a wide graphite rack panel with two cream level meters either side of a dark screen showing a curve, and rows of black knobs with coloured caps for five stages below.](<1/media/fenix.webp>)
+![A wide graphite rack panel with two cream VU meters either side of a dark screen showing an orange curve. Below are five columns of black knobs, several with coloured caps.](<2/media/window.webp>)
+
+*The middle screen draws the chosen stage, here Drive, with all five stages' knobs below.*
 
 For a mix or a drum bus that needs a little weight, shine or width. Fenix Bus holds five stages in a row, and each stage also comes as a small plugin of its own when you want only that.
 
 Drive adds overtones that grow with the level, and Shelf EQ tilts the lows and highs broadly. HF Comp calms only the treble, Width opens the sides, and Iron rounds the bass the way an output transformer does.
 
 Every stage draws what it does: a curve, a spectrum, a stereo picture. Stages fade in and out without a click, and presets set the whole chain at once, from a warm master to a crushed lo-fi sound.
+
+## Hear it
+
+- **Full mix colour**: [without it](<2/media/full-mix-colour-before.flac>), [with it](<2/media/full-mix-colour.flac>). The mix gets weight, shine and wider sides. Set to: Drive Drive 12.0 dB, Shelf EQ Low 3.0 dB, Shelf EQ High 4.0 dB, Width Width 150 %, Iron Amount 75 %.
+- **Driven drum bus**: [without it](<2/media/driven-drum-bus-before.flac>), [with it](<2/media/driven-drum-bus.flac>). The drum hits pick up overtones and grit. Set to: Drive Drive 20.0 dB, Drive Density 70 %, Iron Amount 80 %.
+
+## Good for
+
+- A mix that needs a little weight
+- Adding shine or width to a whole mix
+- Colouring a drum bus with harmonics
+- Trying one colour stage on its own
 
 ## What it offers
 
@@ -20,6 +34,17 @@ Every stage draws what it does: a curve, a spectrum, a stereo picture. Stages fa
 - Level meters you can calibrate
 - Presets for the whole chain
 - Three window sizes
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Drive Drive | Adds more overtones, growing with the level. |
+| Shelf EQ Low | Boosts the lows broadly. |
+| Shelf EQ High | Boosts the highs broadly. |
+| HF Comp Threshold | Lets more treble pass before the compressor calms it. |
+| Width Width | Opens the sides for a wider stereo picture. |
+| Iron Amount | Rounds the bass more, as an output transformer does. |
 
 ## Facts
 
@@ -40,7 +65,7 @@ Every stage draws what it does: a curve, a spectrum, a stereo picture. Stages fa
 | Newer versions are looked for at | [github.com/FenrirRhogar/fenix](<https://github.com/FenrirRhogar/fenix>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 282 MB |
-| Package | `klang/fenix`, revision 1 |
+| Package | `klang/fenix`, revision 2 |
 
 ## Before it is installed
 

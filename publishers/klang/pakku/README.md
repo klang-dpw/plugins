@@ -4,13 +4,27 @@
 
 **A transient shaper for adding snap or body to drums.**
 
-![The Pakku window: a dark panel with a waveform and threshold line in the middle, input and output meters beside Transients and Length faders, and switches and knobs below.](<1/media/pakku.webp>)
+![A dark window with a white waveform and a dashed threshold line in the middle, meters and tall faders on both sides, and blue-ringed knobs and two switches along the bottom.](<2/media/window.webp>)
+
+*The Transients and Length faders flank the waveform; the dashed line is the threshold.*
 
 For making drums hit harder, or softening them and bringing out their tail. Turn the attack and length up or down, on the whole sound or on three bands separately.
 
 A threshold decides what gets shaped, and parallel mixing, presence and air help the result sit in a mix.
 
 A limiter or soft clipper at the end keeps peaks in check, with latency reported so your tracks stay in time. The factory presets cover drums and lows.
+
+## Hear it
+
+- **Dry groove**: [without it](<2/media/dry-groove-before.flac>), [with it](<2/media/dry-groove.flac>). Each hit strikes harder and stops sooner. Set to: Threshold -30.00 dB, Transient SB 0.75, Tail SB -0.60.
+- **Tabla loop**: [without it](<2/media/tabla-loop-before.flac>), [with it](<2/media/tabla-loop.flac>). The strikes soften and their ring comes forward. Set to: Threshold -30.00 dB, Transient SB -0.65, Tail SB 0.75.
+
+## Good for
+
+- Drums that need to hit harder
+- Softening sharp hits on percussion
+- Bringing out the tail of a kit
+- Shaping lows without touching the highs
 
 ## What it offers
 
@@ -20,6 +34,19 @@ A limiter or soft clipper at the end keeps peaks in check, with latency reported
 - Limiter or soft clipper with four times oversampling
 - 31 factory presets
 - Three window sizes
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Transient SB | Makes each hit's attack stronger. |
+| Tail SB | Makes each hit ring longer. |
+| Threshold | Raises the level that decides what gets shaped. |
+| Single/Multi | Chooses between shaping the whole sound or three bands. |
+| NYC | Blends in more parallel processing. |
+| Presence | Adds more presence to help drums sit forward. |
+| Air | Adds more air at the top. |
+| Mix | Brings in more of the shaped sound over the original. |
 
 ## Facts
 
@@ -39,7 +66,7 @@ A limiter or soft clipper at the end keeps peaks in check, with latency reported
 | Newer versions are looked for at | [github.com/danielalves96/pakku-vst](<https://github.com/danielalves96/pakku-vst>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/pakku`, revision 1 |
+| Package | `klang/pakku`, revision 2 |
 
 ## Before it is installed
 

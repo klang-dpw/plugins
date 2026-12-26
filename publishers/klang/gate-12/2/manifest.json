@@ -1,0 +1,340 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/gate-12",
+  "revision": 2,
+  "product": {
+    "name": "GATE-12",
+    "maker": "tiagolr",
+    "tagline": "Draw the volume: gates, pumping and tremolo on a grid.",
+    "summary": "A volume-shaping effect with an envelope you draw, for side-chain style pumping, rhythmic gates and custom tremolo.",
+    "description": "GATE-12 is the quickest way to put a shape on volume. Draw a dip for kick-style pumping, a staircase for a stutter or a smooth curve for tremolo, then lock it to the beat.\n\nTrigger it from the host, from MIDI or from the transients of the audio itself. Twelve patterns sit on the keyboard, ready for a change in the next section.",
+    "features": [
+      "Multi-segment envelope editor",
+      "Twelve patterns switched by MIDI",
+      "Host sync, free rate, MIDI and audio triggers",
+      "Paint mode and step sequencer",
+      "Stereo offset and smoothing",
+      "Waveform display before and after"
+    ],
+    "categories": [
+      "Gate",
+      "Modulation"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Side-chain style pumping without a side-chain",
+      "Cutting held chords into a rhythm",
+      "Drawing your own tremolo shape",
+      "Changing the pattern for a new section"
+    ],
+    "controls": [
+      {
+        "name": "Sync",
+        "does": "Chooses how long one pass of the drawn shape lasts."
+      },
+      {
+        "name": "Trigger",
+        "does": "Chooses what starts the shape: tempo, MIDI, audio or free running."
+      },
+      {
+        "name": "Pattern",
+        "does": "Switches between the twelve drawn shapes."
+      },
+      {
+        "name": "Min",
+        "does": "Raises the quietest level the shape can reach."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the volume rise more gently."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the volume fall more gently."
+      },
+      {
+        "name": "Smooth",
+        "does": "Rounds off the sharp corners of the volume changes."
+      },
+      {
+        "name": "Mix",
+        "does": "Applies the shape more strongly over the original."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/gate12",
+    "manual": null,
+    "source": "https://github.com/tiagolr/gate12"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/gate12/blob/v1.3.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "e2d0b94e151a209e9d473efbd2478384fc9d3660f6fe43b45376ae75dd5b480f",
+      "bytes": 45494,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 1300,
+      "alt": "A black window with orange buttons, a row of numbered patterns and seven round knobs. The lower half is a large grid with a white triangular volume shape drawn on it.",
+      "caption": "The line on the grid is the volume over time; drag its points to reshape it.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "012842807f1c4bf54d3beaa4e8986f87e5dfb9ee30e2e77c10903134183882ac",
+      "bytes": 640427,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Czech National Symphony Orchestra / Musopen; composer Edvard Grieg (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "835b18ad97405da22ff4ae6545a7c953b18c016bf51085395a7eef8ed1d9494c",
+      "bytes": 526266,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Held strings",
+      "alt": "The held orchestra is cut into an even pulse.",
+      "plugin": "GATE-12",
+      "version": "1.3.3",
+      "settings": "Trigger Free, Sync Rate Hz, Rate Hz 2.00000",
+      "matched": false,
+      "before": "012842807f1c4bf54d3beaa4e8986f87e5dfb9ee30e2e77c10903134183882ac",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1087591864",
+            "name": "Trigger",
+            "value": 3,
+            "says": "Free"
+          },
+          {
+            "id": "3545755",
+            "name": "Sync",
+            "value": 0,
+            "says": "Rate Hz"
+          },
+          {
+            "id": "3493088",
+            "name": "Rate Hz",
+            "value": 0.20891843736171722,
+            "says": "2.00000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:67743132:54696c72"
+      }
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "d214ec95705ec1f095488df07d88404feed37bb56f7391b93ca86e85c2f37a2e",
+      "bytes": 255948,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Guitar tremolo",
+      "alt": "The volume flutters quickly under the playing.",
+      "plugin": "GATE-12",
+      "version": "1.3.3",
+      "settings": "Trigger Free, Sync Rate Hz, Rate Hz 6.00000, Min 0.15",
+      "matched": false,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1087591864",
+            "name": "Trigger",
+            "value": 3,
+            "says": "Free"
+          },
+          {
+            "id": "3545755",
+            "name": "Sync",
+            "value": 0,
+            "says": "Rate Hz"
+          },
+          {
+            "id": "3493088",
+            "name": "Rate Hz",
+            "value": 0.26043030619621277,
+            "says": "6.00000"
+          },
+          {
+            "id": "108114",
+            "name": "Min",
+            "value": 0.14999999105930328,
+            "says": "0.15"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:67743132:54696c72"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.3.3",
+    "tag": "v1.3.3",
+    "publishedAt": "2026-01-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "GATE-12",
+        "kind": "effect",
+        "presets": {
+          "count": 40,
+          "names": [
+            "Load Patterns 01-12",
+            "Gate 2",
+            "Gate 4",
+            "Gate 8",
+            "Gate 12",
+            "Gate 16",
+            "Gate 24",
+            "Gate 32",
+            "Trance 1",
+            "Trance 2",
+            "Trance 3",
+            "Trance 4",
+            "Load Patterns 13-25",
+            "Saw 1",
+            "Saw 2",
+            "Step 1",
+            "Step 1 FadeIn",
+            "Step 4 Gate",
+            "Off Beat",
+            "Dynamic 1/4",
+            "Swing",
+            "Gate Out",
+            "Gate In",
+            "Speed up"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "GATE-12.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 10862718,
+        "reportedVersion": "1.3.3",
+        "components": [
+          {
+            "nativeId": "61756d66:67743132:54696c72",
+            "name": "GATE-12",
+            "plugin": "GATE-12"
+          }
+        ]
+      },
+      {
+        "name": "GATE-12.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 10963817,
+        "reportedVersion": "1.3.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7267743132",
+            "name": "GATE-12",
+            "plugin": "GATE-12"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 12505885,
+          "sha256": "2c11517bd9b59a83fa813fe9f933c4233deff5c7571b4e299c8b6fd91b2e7189",
+          "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-macos-v1.3.3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "GATE-12.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "GATE-12.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/gate12",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/gate12"
+      }
+    ]
+  }
+}

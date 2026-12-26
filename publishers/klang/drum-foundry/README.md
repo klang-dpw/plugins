@@ -4,13 +4,26 @@
 
 **Draw your own kicks and snares, layer by layer, right over the waveform.**
 
-![The Drum Foundry window: layer knobs across the top, a large waveform with a drawn level curve in the middle, and effects, EQ, spectrum and output panels below.](<1/media/drum-foundry.webp>)
+![A dark window with layer knobs in blue and pink across the top, a large waveform with a blue pitch line in the middle, and drive, spectrum, output and master panels below.](<2/media/window.webp>)
+
+*The blue line over the waveform is the drawn pitch; layers sit above it.*
 
 For making kick and snare sounds from scratch or around your own samples. You draw how pitch and loudness move over the hit, and add noise, clicks and effects until it sits right.
 
 Body, noise and click layers can each be synthesised or played from a sample, with three more layers on top. Many body styles cover soft, wooden, folded and hard clipped drums.
 
 The effects, two drives, EQ, two compressors, two clippers and a gated reverb, can be dragged into any order. A spectrum view shows what leaves the plugin.
+
+## Hear it
+
+- **Wired snare**: [listen](<2/media/wired-snare.flac>), [the notes](<2/media/wired-snare.mid>). A snare with its noisy wires, then more room. Set to: Key Track Off, Reverb Mix 20%.
+- **Built kick**: [listen](<2/media/built-kick.flac>), [the notes](<2/media/built-kick.mid>). The same window, now making a low kick. Set to: Key Track Off, Body Style Kick, Tune 52 Hz, Noise Level -inf, Length 500 ms.
+
+## Good for
+
+- Kicks and snares made from scratch
+- Layering synthesis around your own samples
+- Drawing exactly how a hit falls in pitch
 
 ## What it offers
 
@@ -20,6 +33,17 @@ The effects, two drives, EQ, two compressors, two clippers and a gated reverb, c
 - Three LFOs you drag onto knobs
 - Built-in sample browser
 - Factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Tune | Raises the pitch of the drum's body. |
+| Length | Makes the whole hit last longer. |
+| Noise Level | Brings up the noise layer. |
+| Click Level | Brings up the click at the start. |
+| Drive 2 | Pushes the second drive harder. |
+| Reverb Mix | Adds more of the gated reverb. |
 
 ## Facts
 
@@ -39,7 +63,7 @@ The effects, two drives, EQ, two compressors, two clippers and a gated reverb, c
 | Newer versions are looked for at | [github.com/donjmilligan/drum-foundary](<https://github.com/donjmilligan/drum-foundary>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 56 MB |
-| Package | `klang/drum-foundry`, revision 1 |
+| Package | `klang/drum-foundry`, revision 2 |
 
 ## Before it is installed
 

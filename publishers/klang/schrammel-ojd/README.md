@@ -4,13 +4,26 @@
 
 **A guitar overdrive pedal with three knobs and a good temper.**
 
-![The Schrammel OJD window: a cream-coloured pedal with three knobs](<1/media/schrammel-ojd.webp>)
+![A cream pedal on a pink background with three large black knobs, a small switch, a round red light and large letters reading OJD.](<2/media/window.webp>)
+
+*Volume and Drive sit on top, Tone below, and the LP switch between them.*
 
 Put it in front of an amplifier for anything from a slightly dirty clean sound to thick rhythm guitar. It is quick to set and hard to make sound bad.
 
 OJD models the circuit of an analog overdrive pedal. Drive, tone and volume are all there is, with one small switch: LP is warmer, HP has more gain and more bite.
 
 It is only the pedal, as a real one would be. Without an amplifier or a cabinet after it the top end is sharp, and that is how it should be.
+
+## Hear it
+
+- **Light grit**: [without it](<2/media/thick-rhythm-before.flac>), [with it](<2/media/light-grit.flac>). The clean guitar gets a little dirty. Set to: Drive 3.50.
+- **Thick rhythm**: [without it](<2/media/thick-rhythm-before.flac>), [with it](<2/media/thick-rhythm.flac>). More gain and bite on every strum. Set to: Drive 8.50, HP / LP HP.
+
+## Good for
+
+- Slightly dirty clean guitar tones
+- Thick rhythm guitar before an amp
+- A drive pedal that is quick to set
 
 ## What it offers
 
@@ -19,6 +32,15 @@ It is only the pedal, as a real one would be. Without an amplifier or a cabinet 
 - Two voicings on one switch
 - Presets, undo and redo
 - Window that scales
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Drive | Adds more overdrive. |
+| Tone | Makes the sound brighter. |
+| Volume | Makes the pedal's output louder. |
+| HP / LP | Switching to HP gives more gain and more bite. |
 
 ## Facts
 
@@ -37,7 +59,7 @@ It is only the pedal, as a real one would be. Without an amplifier or a cabinet 
 | Newer versions are looked for at | [github.com/JanosGit/Schrammel\_OJD](<https://github.com/JanosGit/Schrammel_OJD>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 169 MB |
-| Package | `klang/schrammel-ojd`, revision 1 |
+| Package | `klang/schrammel-ojd`, revision 2 |
 
 ## Good to know
 

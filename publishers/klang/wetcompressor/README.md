@@ -4,13 +4,26 @@
 
 **A classic FET compressor with stepped knobs and fast action.**
 
-![The WetCompressor window: a hardware style panel with input and output knobs, speed buttons and a gain reduction meter.](<1/media/wetcompressor.webp>)
+![A black hardware-style panel with green input and output meters at the sides, an orange gain reduction meter in the middle, two large grey knobs and three speed buttons.](<2/media/window.webp>)
+
+*Input is at the left, Output at the right, and the middle meter shows gain reduction.*
 
 For bringing a voice, bass or drum forward and holding it there. Drive the input harder for more compression and set the output to match.
 
 It models the circuit of the compressor type it takes after, with a fixed threshold and stepped controls, so a setting is easy to repeat.
 
 Three speeds and a gain reduction meter are all you need to work it, and it adds no delay. Leave it on a track and ride the input until it sits right.
+
+## Hear it
+
+- **Held voice**: [without it](<2/media/held-voice-before.flac>), [with it](<2/media/held-voice.flac>). Quiet and loud words come closer together. Set to: Input +18 dB.
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The hits are held down and the room between comes up. Set to: Input +20 dB, Mode FAST.
+
+## Good for
+
+- A voice that should stay up front
+- Bass notes that jump out unevenly
+- Drums that need to be held forward
 
 ## What it offers
 
@@ -19,6 +32,14 @@ Three speeds and a gain reduction meter are all you need to work it, and it adds
 - Fast, Normal and Slow speeds
 - Gain reduction meter
 - No added latency
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Input | Drives the sound harder, for more compression. |
+| Output | Makes the compressed sound louder. |
+| Mode | Chooses fast, normal or slow action. |
 
 ## Facts
 
@@ -37,7 +58,7 @@ Three speeds and a gain reduction meter are all you need to work it, and it adds
 | Newer versions are looked for at | [github.com/yonie/WetCompressor](<https://github.com/yonie/WetCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/wetcompressor`, revision 1 |
+| Package | `klang/wetcompressor`, revision 2 |
 
 ## Without an installer
 

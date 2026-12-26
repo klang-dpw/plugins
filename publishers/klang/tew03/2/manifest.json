@@ -1,0 +1,307 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tew03",
+  "revision": 2,
+  "product": {
+    "name": "TEW03",
+    "maker": "Stupid Audio",
+    "tagline": "An acid bass synth with its sequencer in full view.",
+    "summary": "For squelching, sliding bass lines that repeat and slowly change. Draw a pattern on the grid, mark accents and slides, and play with the filter while it runs, or trigger the patterns from a keyboard.",
+    "description": "There is one voice with a saw or a square wave, a biting filter and a control called Nasty that brings back the sharpest part of the sound, louder. Four drawn movements can be dropped on any knob.\n\nThree banks of twelve patterns are kept with the song, and they also leave as MIDI for other instruments. Nine effects can be added and put in any order, with an equalizer before and after them.",
+    "features": [
+      "Step sequencer with 16 or 32 steps",
+      "Accent, slide and scale lock",
+      "Four drawn movements for any knob",
+      "Nine effects in any order",
+      "Patterns leave as MIDI",
+      "40 patches"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sequencer",
+      "Bass"
+    ],
+    "notes": [
+      "In a host it starts in Pattern mode: hold a key between C1 and B3 to hear a pattern. Choose Keyboard to play notes."
+    ],
+    "goodFor": [
+      "Squelching, sliding acid bass lines",
+      "Drawing a pattern and tweaking it live",
+      "Feeding bass patterns to other instruments",
+      "Repeating lines that slowly change"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and makes the bass brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Makes the filter squelch more sharply."
+      },
+      {
+        "name": "Env Mod",
+        "does": "Makes each note sweep the filter further."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets each note's filter sweep last longer."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented steps stand out more."
+      },
+      {
+        "name": "Nasty",
+        "does": "Brings back the sharpest part of the sound, louder."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more drive and grit."
+      },
+      {
+        "name": "Square",
+        "does": "Switches from the saw wave to the square wave."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://iamtew.github.io/TEW03/",
+    "manual": "https://github.com/iamtew/TEW03/blob/0.0.9/docs/MANUAL.md",
+    "source": "https://github.com/iamtew/TEW03"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/iamtew/TEW03/blob/0.0.9/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Stupid Audio",
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "f5e69217ef309398ce7a89bbe86088f5a54a69c7fa5c8884668d430292d851a8",
+      "bytes": 149874,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2480,
+      "height": 1360,
+      "alt": "A bright yellow window with black knobs on top, a dark note grid with cream and red steps in the middle and four coloured triangle shapes stacked at the right.",
+      "caption": "Draw the pattern on the dark grid; the filter knobs sit above it.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "4a685d41ba1de7084a5fbd2da50e53172fabafe6d29c41c0e3eac327c6c87a34",
+      "bytes": 274907,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 384000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Pattern one",
+      "alt": "One held key runs a line with accents and slides.",
+      "plugin": "TEW03",
+      "version": "0.0.9",
+      "settings": "Resonance 65%",
+      "matched": true,
+      "before": null,
+      "notes": "34b0b79b6fa6a7ed96053500a04a94ec80641534df90f204bade924603dd3e1b",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "157452366",
+            "name": "Resonance",
+            "value": 0.6499999761581421,
+            "says": "65%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:54657733:53737973"
+      }
+    },
+    {
+      "sha256": "34b0b79b6fa6a7ed96053500a04a94ec80641534df90f204bade924603dd3e1b",
+      "bytes": 43,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "7ee7914673a8d11d7b878781a744c0503fc337d82191ac46a1d20fb6cd03d537",
+      "bytes": 274116,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 384000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Nasty square",
+      "alt": "The same line, square wave and sharper bite.",
+      "plugin": "TEW03",
+      "version": "0.0.9",
+      "settings": "Square On, Resonance 70%, Nasty 55%, Drive 30%",
+      "matched": true,
+      "before": null,
+      "notes": "34b0b79b6fa6a7ed96053500a04a94ec80641534df90f204bade924603dd3e1b",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "604207933",
+            "name": "Square",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "157452366",
+            "name": "Resonance",
+            "value": 0.699999988079071,
+            "says": "70%"
+          },
+          {
+            "id": "104591269",
+            "name": "Nasty",
+            "value": 0.550000011920929,
+            "says": "55%"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.30000001192092896,
+            "says": "30%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:54657733:53737973"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.0.9",
+    "tag": "0.0.9",
+    "publishedAt": "2026-11-06",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TEW03",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TEW03.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 14730736,
+        "reportedVersion": "0.0.9",
+        "components": [
+          {
+            "nativeId": "61756d75:54657733:53737973",
+            "name": "TEW03",
+            "plugin": "TEW03"
+          }
+        ]
+      },
+      {
+        "name": "TEW03.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 14775881,
+        "reportedVersion": "0.0.9",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5373797354657733",
+            "name": "TEW03",
+            "plugin": "TEW03"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6503106,
+          "sha256": "b6bcc57870978208949bd797eff815c8529d2977732917baf6b69f73cfe9321a",
+          "url": "https://github.com/iamtew/TEW03/releases/download/0.0.9/TEW03-0.0.9-mac-universal-au.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6489937,
+          "sha256": "a819da1c4a9f2f7c761497ea7d1d890d41bd8185cf25c4763f50e9e6b8e9bbe6",
+          "url": "https://github.com/iamtew/TEW03/releases/download/0.0.9/TEW03-0.0.9-mac-universal-vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TEW03.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TEW03.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/iamtew/TEW03",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/iamtew/TEW03"
+      }
+    ]
+  }
+}

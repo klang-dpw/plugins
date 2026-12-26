@@ -4,13 +4,26 @@
 
 **A tape saturation pedal for guitar with two knobs and a footswitch.**
 
-![The Decorator window: a tall brushed steel pedal with a large Saturation knob, a smaller Volume knob, the name, a red light and a round footswitch.](<1/media/decorator.webp>)
+![A tall brushed steel pedal on a black background with a large Saturation knob, a smaller Volume knob, the name Decorator, a glowing red light and a metal footswitch. An interface level box sits below.](<2/media/window.webp>)
+
+*Two knobs and a footswitch, with the interface level setting at the bottom.*
 
 For giving a guitar the thickness of driven tape, from almost clean to heavy and squashed. It is modelled from ten neural captures of one digital stompbox, so there is nothing to load.
 
 Saturation moves smoothly between the captured settings, and Volume follows the loudness curve measured on the pedal. A third setting at the bottom tells it how hot your audio interface is, so that the drive behaves as the pedal would.
 
 It is a mono effect: a stereo input is summed and the same result comes out on both sides. Only the saturation half of the pedal is modelled, without its echo or hiss.
+
+## Hear it
+
+- **Thick guitar**: [without it](<2/media/thick-guitar-before.flac>), [with it](<2/media/thick-guitar.flac>). The clean strum turns dense and squashed. Set to: Saturation 4:00.
+- **Warm bass line**: [without it](<2/media/warm-bass-line-before.flac>), [with it](<2/media/warm-bass-line.flac>). The bass notes grow thicker with tape drive. Set to: Saturation 2:00.
+
+## Good for
+
+- Thickening a clean guitar with driven tape
+- Squashing a part until it sounds heavy
+- A touch of warmth before an amp
 
 ## What it offers
 
@@ -19,6 +32,13 @@ It is a mono effect: a stereo input is summed and the same result comes out on b
 - Interface level setting for calibration
 - Footswitch bypass without clicks
 - Resizable window
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Saturation | Drives the tape harder, from almost clean to heavy and squashed. |
+| Volume | Raises the output level of the pedal. |
 
 ## Facts
 
@@ -38,7 +58,7 @@ It is a mono effect: a stereo input is summed and the same result comes out on b
 | Newer versions are looked for at | [github.com/alejandrozarco/decorator](<https://github.com/alejandrozarco/decorator>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 63 MB |
-| Package | `klang/decorator`, revision 1 |
+| Package | `klang/decorator`, revision 2 |
 
 ## Before it is installed
 

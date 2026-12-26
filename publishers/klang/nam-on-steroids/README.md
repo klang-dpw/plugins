@@ -4,13 +4,21 @@
 
 **A neural amp model player with oversampling and stereo.**
 
-![The NAM On Steroids window: a dark panel with six knobs, a row of switches and a tone stack picker, level meters at the sides and two file rows for the model and cabinet.](<1/media/nam-on-steroids.webp>)
+![A dark panel with red accents: six round knobs in a row, switches and a tone stack picker beneath, level meters at both sides and two file rows at the bottom.](<2/media/window.webp>)
+
+*Load a model and a cabinet response in the two rows at the bottom.*
 
 For playing guitar or bass through captured amps and pedals, with more control than a plain player. Load a model and a cabinet response, and run it at a higher rate to reduce harsh artefacts.
 
 Input, gate, three tone controls and output surround the model. The tone section can be one of many circuit styles, placed before or after the model, with low and high cuts to finish.
 
 In stereo you can load a different model and cabinet on each side. Oversampling goes up to 32 times and can use several processor cores. No models or cabinets are included.
+
+## Good for
+
+- Playing guitar or bass through captured amps
+- Running two different amps in stereo
+- Taming harsh highs with more oversampling
 
 ## What it offers
 
@@ -20,6 +28,19 @@ In stereo you can load a different model and cabinet on each side. Oversampling 
 - Many tone stack types, before or after the model
 - Tuner and noise gate
 - Presets with MIDI control
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Input | Drives the loaded model harder. |
+| Threshold | Raises the level a sound needs to open the noise gate. |
+| Bass | Adds more low end. |
+| Middle | Brings the mids forward. |
+| Treble | Adds more top end. |
+| Oversampling | Runs the model at a higher rate, using more processor power. |
+| Low Cut | Removes more of the low end. |
+| Output | Raises the final level. |
 
 ## Facts
 
@@ -39,7 +60,7 @@ In stereo you can load a different model and cabinet on each side. Oversampling 
 | Newer versions are looked for at | [github.com/DLC86/NAM-On-Steroids](<https://github.com/DLC86/NAM-On-Steroids>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 11 MB |
-| Package | `klang/nam-on-steroids`, revision 1 |
+| Package | `klang/nam-on-steroids`, revision 2 |
 
 ## Before it is installed
 

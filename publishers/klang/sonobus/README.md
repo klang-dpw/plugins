@@ -4,13 +4,21 @@
 
 **Play and record with people elsewhere, straight from your session.**
 
-![The SonoBus window before connecting, with its level, metronome and recording controls](<1/media/sonobus.webp>)
+![A dark window with a blue Connect button on top, a large black area asking you to press it and to use headphones with a microphone, and record, metronome, effects and level controls below.](<2/media/window.webp>)
+
+*Press Connect to join a group; recording and levels are along the bottom.*
 
 For rehearsing, recording or listening together when you aren’t in the same room. Agree on a group name, connect, and everybody hears everybody.
 
 Each person’s sound goes directly to the others, uncompressed or in a smaller stream for a slower line. You set level, pan, quality and delay for every person yourself, and can record them all on separate tracks.
 
 There is a compressor, a gate and an EQ for what you send, a shared reverb, a metronome and a chat. People can join from the plugin or from SonoBus’s own app on a computer or phone.
+
+## Good for
+
+- Rehearsing with people in other places
+- Recording a remote guest on separate tracks
+- Listening to a mix together from afar
 
 ## What it offers
 
@@ -20,6 +28,17 @@ There is a compressor, a gate and an EQ for what you send, a shared reverb, a me
 - Recording with one file per person
 - Compressor, gate, EQ and reverb
 - A version for instrument tracks
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| In Gain | Sends your own sound louder. |
+| Dry Level | Lets you hear more of your own input. |
+| Output Level | Makes everything you hear louder. |
+| Metronome Enabled | Switches on a shared click. |
+| Main Reverb Enabled | Adds the shared reverb. |
+| Send Channels | Chooses whether you send mono, stereo or all inputs. |
 
 ## Facts
 
@@ -41,7 +60,7 @@ There is a compressor, a gate and an EQ for what you send, a shared reverb, a me
 | Newer versions are looked for at | [github.com/sonosaurus/sonobus](<https://github.com/sonosaurus/sonobus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 156 MB |
-| Package | `klang/sonobus`, revision 1 |
+| Package | `klang/sonobus`, revision 2 |
 
 ## Good to know
 

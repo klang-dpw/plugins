@@ -4,13 +4,26 @@
 
 **Filters, gate, EQ, compressor and colour in one channel strip.**
 
-![The Open Channel Strip window: a dark panel with colour buttons on top, columns of knobs for filters, EQ, compressor and output, meters and a response curve.](<1/media/open-channel-strip.webp>)
+![A dark blue panel with colour buttons on top, boxes of blue-ringed knobs for filters, EQ, compressor, colour and output, level meters at the right and a response curve along the bottom.](<2/media/window.webp>)
+
+*Each box is one section of the strip; the curve below draws the filters and EQ.*
 
 For shaping a track from start to finish in one window, the way you would on a mixing desk. Each section can be switched off, and six colours range from clean to tape.
 
 The EQ has two shelves and two sweepable mids and can sit before or after the compressor. A graph draws the filters and EQ together.
 
 A simple view keeps the common knobs in front, and presets give you places to start from. You can also save presets of your own.
+
+## Hear it
+
+- **Tight kit**: [without it](<2/media/tight-kit-before.flac>), [with it](<2/media/tight-kit.flac>). The kit is gated, compressed and brighter, with less box. Set to: Gate on On, Gate threshold -32.0 dB, Threshold -30.0 dB, Makeup 6.0 dB, Low mid gain -6.0 dB, High shelf gain 5.0 dB.
+- **Tape bass**: [without it](<2/media/tape-bass-before.flac>), [with it](<2/media/tape-bass.flac>). Tape colour thickens the bass notes. Set to: Colour Tape, Colour amount 80%, Low shelf gain 3.0 dB.
+
+## Good for
+
+- Shaping a drum track in one window
+- Gating bleed, then compressing and equalising
+- Adding desk or tape colour to tracks
 
 ## What it offers
 
@@ -20,6 +33,19 @@ A simple view keeps the common knobs in front, and presets give you places to st
 - Six saturation colours
 - Swappable EQ and compressor order
 - Stereo width and balance
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Raising it lets more of the signal pass uncompressed. |
+| Ratio | Compresses the loud parts more strongly. |
+| Low shelf gain | Adds more low end. |
+| Low mid gain | Boosts the low mids. |
+| High shelf gain | Makes the top brighter. |
+| Colour | Chooses one of six saturation flavours, from clean to tape. |
+| Colour amount | Adds more of the chosen saturation. |
+| Gate threshold | Sets a higher level a sound must reach to open the gate. |
 
 ## Facts
 
@@ -37,7 +63,7 @@ A simple view keeps the common knobs in front, and presets give you places to st
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-channel-strip](<https://github.com/hamelatoire-plugins/open-channel-strip>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 64 MB |
-| Package | `klang/open-channel-strip`, revision 1 |
+| Package | `klang/open-channel-strip`, revision 2 |
 
 ## Before it is installed
 

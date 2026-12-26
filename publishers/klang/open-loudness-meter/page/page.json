@@ -1,0 +1,68 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Open Loudness Meter",
+    "maker": "Hamelatoire",
+    "tagline": "A loudness meter that shows where your mix sits against a target.",
+    "summary": "For getting a mix or a podcast to the right level before you send it out. It reads momentary, short term and whole programme loudness, the loudness range and the true peak.",
+    "description": "Pick a target for streaming or broadcast, and the readings and history graph are drawn against it.\n\nIt can also set an output gain so the programme lands on the target. The sound passes through with no added delay. It keeps measuring while its window is closed, so long programmes are counted whole.",
+    "features": [
+      "Momentary, short term and integrated loudness",
+      "Loudness range and true peak",
+      "History graph up to 5 minutes",
+      "Targets for streaming and broadcast",
+      "Gain to target"
+    ],
+    "categories": [
+      "Metering",
+      "Mastering",
+      "Utility"
+    ],
+    "notes": [
+      "It changes the level of the sound when Output or Auto-gain is used. Set Output back to 0 dB before printing if you only wanted to measure."
+    ],
+    "goodFor": [
+      "Checking a mix before you send it out",
+      "Getting a podcast to the right level",
+      "Meeting a broadcast or streaming loudness target",
+      "Measuring a long programme from start to end"
+    ],
+    "controls": [
+      {
+        "name": "Target",
+        "does": "Sets a louder goal for the readings to be drawn against."
+      },
+      {
+        "name": "Output gain",
+        "does": "Raises the level of the sound that passes through."
+      },
+      {
+        "name": "Units",
+        "does": "Chooses relative loudness units or absolute ones."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses how wide a range the loudness scale covers."
+      },
+      {
+        "name": "Reset on play",
+        "does": "Switched on, starts the measurement afresh when playback starts."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-loudness-meter/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-loudness-meter"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with horizontal grey and orange level bars on the left and a history graph with coloured columns and a white line on the right.",
+      "credit": "Hamelatoire (GPL-3.0)",
+      "caption": "Bars on the left give the readings; the graph shows loudness over time against the integrated level."
+    }
+  ],
+  "sounds": []
+}

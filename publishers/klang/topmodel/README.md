@@ -4,13 +4,28 @@
 
 **A synthesizer that builds each note from a model of something struck, plucked or bowed.**
 
-![The TopModel window: a drawing of the vibrating body across the top, rows of panels for exciter, resonator, body, pickup, preamp, modulation and reverb, and a piano keyboard below.](<1/media/topmodel.webp>)
+![A dark window with a drawn vibrating line across the top, below it panels for exciter, resonator, body, pickup, preamp, modulation and reverb with coloured knobs and graphs, and a keyboard.](<2/media/window.webp>)
+
+*The top drawing shows the vibrating body, with the hammer and pickup marked on it.*
 
 For keys, plucked strings, mallets, basses and drones that answer to how hard you play. You choose what excites the sound, what vibrates and what it sits in, and every note is computed as you play it.
 
 Hit, pick, bow or shower a string, tine, bar, skin or plate with grains. Put it in a body, or load a recording of your own as one, and pick how it is picked up. Preamp, modulation and reverb finish it.
 
 Each section draws what it does, and you can drag the drawing to change it. There are 208 presets to start from.
+
+## Hear it
+
+- **Slapped bass**: [listen](<2/media/slapped-bass.flac>), [the notes](<2/media/slapped-bass.mid>). A low plucked line with short, hard notes. Set to: Slap Carbon.
+- **Wooden bars**: [listen](<2/media/wooden-bars.flac>), [the notes](<2/media/wooden-bars.mid>). Struck bars over a marimba resonator, soft and hard. Set to: Exciter Type Strike, Resonator Type Free Bar, Body Type Marimba Resonator, Exciter Hardness 0.55, Decay Time 2.00, Reverb Mix 0.22.
+- **Bowed string**: [listen](<2/media/bowed-string.flac>), [the notes](<2/media/bowed-string.mid>). A bowed string draws a slow line. Set to: Exciter Type Bow, Resonator Type String, Body Type Violin Body, Pickup Type Microphone, Reverb Mix 0.25.
+
+## Good for
+
+- Keys and mallets that answer to playing strength
+- Plucked strings and basses with a physical feel
+- Bowed drones that change while they ring
+- Building instruments that could not exist
 
 ## What it offers
 
@@ -20,6 +35,19 @@ Each section draws what it does, and you can drag the drawing to change it. Ther
 - MPE, tuning files and shared microtuning
 - Right-click MIDI learn
 - 208 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Exciter Type | Chooses whether the sound is struck, plucked, bowed or showered. |
+| Resonator Type | Chooses what vibrates, such as a string or a plate. |
+| Exciter Hardness | Makes the exciter harder. |
+| Decay Time | Lets each note ring longer. |
+| Brightness | Brings out more of the high partials. |
+| Body Mix | Lets you hear more of the body around the resonator. |
+| Morph | Moves the sound from one resonator towards the second. |
+| Reverb Mix | Adds more reverb. |
 
 ## Facts
 
@@ -39,7 +67,7 @@ Each section draws what it does, and you can drag the drawing to change it. Ther
 | Newer versions are looked for at | [github.com/mtyas/TopModel](<https://github.com/mtyas/TopModel>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/topmodel`, revision 1 |
+| Package | `klang/topmodel`, revision 2 |
 
 ## Before it is installed
 
