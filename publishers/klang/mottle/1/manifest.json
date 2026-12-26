@@ -1,0 +1,139 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/mottle",
+  "revision": 1,
+  "product": {
+    "name": "Mottle",
+    "maker": "Taddei",
+    "tagline": "Twenty small effects for colour, movement, space and wear.",
+    "summary": "For guitars, synths and samples that need character. Pick one effect in each of four boxes, put the boxes in any order, and let the knobs move by themselves.",
+    "description": "The boxes are Shape for drive and fuzz, Move for vibrato, phaser and pitch, Space for echoes and reverb, and Wear for filters, worn cassette and broken radio. Most of them have a control that makes them unsteady.\n\nTrace remembers how you turned a knob and repeats it, every knob at its own length. Loop holds a phrase, or a short touch as a pad, while you play over it.",
+    "features": [
+      "Four boxes with five effects each",
+      "Any order, by dragging",
+      "Repeats the knob movements you make",
+      "Looper of up to 30 seconds",
+      "Three input levels, chosen for you if you like",
+      "24 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "What you record in the looper is not saved with the project."
+    ]
+  },
+  "links": {
+    "website": "https://joel.io/mottle.html",
+    "manual": "https://github.com/taddeimania/mottle/blob/v0.1.1/docs/Mottle-Getting-Started.pdf",
+    "source": "https://github.com/taddeimania/mottle"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/taddeimania/mottle/blob/v0.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "60a06ea1497b85223e4d4b110755ddb9a5ee6640a06245d7ad56eb95cb4d1fd6",
+      "bytes": 74646,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 696,
+      "alt": "The Mottle window: a dark panel with four boxes side by side, each with buttons for its effects and cream knobs, a chain display across the top and the Trace and Loop sections at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-11-12",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Mottle",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Mottle.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8749426,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb546164644d6f746c",
+            "name": "Mottle",
+            "plugin": "Mottle"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3598162,
+          "sha256": "8943724d5dfeb8c44fdd65f64e8ce5470146eee5b7a54a9390a3f1504222db6d",
+          "url": "https://github.com/taddeimania/mottle/releases/download/v0.1.1/Mottle-0.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Mottle.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "38R2SDRD6J"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/taddeimania/mottle",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/taddeimania/mottle"
+      }
+    ]
+  }
+}
