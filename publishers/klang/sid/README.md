@@ -43,6 +43,7 @@ On its own it plays one note at a time, as the chip did. Raise the voice count a
 
 ## Good to know
 
+- The maker’s presets come only with the maker’s own installer, so they aren’t here: you start from one plain sound.
 - When its window opens it asks socalabs.com for updates and news, at most once a day, and sends the plugin version, system, processor type and the name of your host. There is no switch for this.
 - The maker’s installer also adds a separate crash reporter, which the plugin starts if it finds it.
 
