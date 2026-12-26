@@ -1,0 +1,141 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-geode",
+  "revision": 1,
+  "product": {
+    "name": "FH Geode",
+    "maker": "Faderhaus",
+    "tagline": "Tunes any sound to a chord, from drums to noise.",
+    "summary": "For turning drums, noise or a voice into chords. Choose a note and a scale, or play the notes over MIDI, and whatever goes in rings at those pitches.",
+    "description": "Short decay times give plucks, long ones swell for up to ten seconds. The notes can sound together or one after the other, at random or in time with the song.\n\nThe overtones of the ringing can be squeezed, stretched, left to wander or set pulsing. A filter shapes it, and Scoop takes the same notes out of the dry sound so that the chord has room.",
+    "features": [
+      "21 chords and scales, or notes from MIDI",
+      "Arpeggio, free or in time",
+      "Overtones that stretch, drift and pulse",
+      "From short plucks to long swells",
+      "Room made for the chord in the dry sound",
+      "No latency"
+    ],
+    "categories": [
+      "Effects",
+      "Sound design",
+      "Physical modelling",
+      "Ambient"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "Following the key of the song needs the maker’s separate FH Key Finder plugin."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-geode"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-geode/blob/v0.1.0/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-geode/blob/v0.1.0/Resources/fonts/OFL-Marcellus.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "814eb32c08c5f3277ac59170342c658ec3f7d16572f6ef29f90dbfd95fbc2130",
+      "bytes": 91686,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1100,
+      "height": 700,
+      "alt": "The FH Geode window: a dark ring of purple crystals around the name of the chord, with faceted purple, green, blue and grey knobs on all sides.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Geode",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Geode.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22576325,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617947656f64",
+            "name": "FH Geode",
+            "plugin": "FH Geode"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9990502,
+          "sha256": "3b6b81c02751cf29c8ef31d38b62f1d7c27342185e8270da7d9396beb26e9447",
+          "url": "https://github.com/Faderhaus-vst/fh-geode/releases/download/v0.1.0/FHGeode-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Geode.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-geode",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-geode"
+      }
+    ]
+  }
+}
