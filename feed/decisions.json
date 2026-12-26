@@ -362,6 +362,14 @@
       "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/gayageum",
+      "check": "form.picture",
+      "about": "media 0f8ad08c2a7a",
+      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
