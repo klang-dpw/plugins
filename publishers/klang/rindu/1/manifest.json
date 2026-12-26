@@ -1,0 +1,196 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/rindu",
+  "revision": 1,
+  "product": {
+    "name": "Rindu",
+    "maker": "Clay Shentrup",
+    "tagline": "A clean guitar amp for chime and glass, with echoes and a hall behind it.",
+    "summary": "For clean, layered guitar that rings and hangs in the air, up to a crunch at the edges. One amp covers three characters, and you move between them with the knobs, not with a switch.",
+    "description": "The amp was designed as a circuit first, and the plugin follows that circuit sample by sample, down to a power supply that sags when you play hard. A pedal with overdrive and fuzz sits in front of it.\n\nBehind it come a wide chorus, a delay that ages from clear to worn tape, and a long reverb with an octave above. Swell fades each note in.",
+    "features": [
+      "One amp from clean chime to crunch",
+      "Overdrive and fuzz pedal",
+      "Chorus from wide to deep",
+      "Delay that ages into tape",
+      "Reverb with shimmer",
+      "Eight presets"
+    ],
+    "categories": [
+      "Effects",
+      "Amp",
+      "Guitar",
+      "Ambient"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://clayshentrup.github.io/rindu/",
+    "manual": null,
+    "source": "https://github.com/ClayShentrup/rindu"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ClayShentrup/rindu/blob/v2.2.1/LICENSE",
+      "https://github.com/ClayShentrup/rindu/blob/v2.2.1/resources/OFL-PoiretOne.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Poiret One font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "47d0779f7593fea5943b6eef978a65434c26ce78a847ded11450477dafda8ab2",
+      "bytes": 67058,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 980,
+      "height": 640,
+      "alt": "The Rindu window: a midnight blue panel crossed by fine golden cracks, with golden rings around rows of knobs for the pedal, the amp, and the chorus, echo and reverb.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.2.1",
+    "tag": "v2.2.1",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Rindu",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Rindu.clap",
+        "format": "CLAP",
+        "minimumMacos": "26.0",
+        "bytes": 8902593,
+        "reportedVersion": "2.2.1",
+        "components": [
+          {
+            "nativeId": "com.rindu.amp",
+            "name": "Rindu",
+            "plugin": "Rindu"
+          }
+        ]
+      },
+      {
+        "name": "Rindu.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 8844742,
+        "reportedVersion": "2.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:526e6475:526e6475",
+            "name": "Rindu",
+            "plugin": "Rindu"
+          }
+        ]
+      },
+      {
+        "name": "Rindu.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 8946759,
+        "reportedVersion": "2.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb526e6475526e6475",
+            "name": "Rindu",
+            "plugin": "Rindu"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15089902,
+          "sha256": "1abc9bfbfdeaba73cb40b644567ec59c317f61c41705e54984a5376f462ed945",
+          "url": "https://github.com/ClayShentrup/rindu/releases/download/v2.2.1/Rindu-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Rindu.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Rindu.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Rindu.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ClayShentrup/rindu",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ClayShentrup/rindu"
+      }
+    ]
+  }
+}
