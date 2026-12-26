@@ -78,20 +78,6 @@
     ],
     "bundles": [
       {
-        "name": "Relief_Compressor.component",
-        "format": "AU",
-        "minimumMacos": "10.13",
-        "bytes": 5222856,
-        "reportedVersion": null,
-        "components": [
-          {
-            "nativeId": "61756678:52464350:59673331",
-            "name": "Relief Compressor",
-            "plugin": "Relief Compressor"
-          }
-        ]
-      },
-      {
         "name": "Relief_Compressor.vst3",
         "format": "VST3",
         "minimumMacos": "10.13",
@@ -125,16 +111,6 @@
         }
       ],
       "signing": [
-        {
-          "bundle": "Relief_Compressor.component",
-          "for": [
-            "arm64",
-            "x86_64"
-          ],
-          "level": "ad-hoc",
-          "sealed": false,
-          "team": null
-        },
         {
           "bundle": "Relief_Compressor.vst3",
           "for": [

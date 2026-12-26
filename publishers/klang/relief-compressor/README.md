@@ -31,11 +31,11 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 | Parts under other terms | VST 3 SDK: GPL-3.0; VSTGUI: BSD-3-Clause |
 | Version | 1.0.0, of 2024-10-29 |
 | Source | [github.com/Kiriki-liszt/Relief\_Compressor](<https://github.com/Kiriki-liszt/Relief_Compressor>) |
-| Formats | AU, VST3 |
+| Formats | VST3 |
 | Oldest macOS | 10.13 |
 | Newer versions are looked for at | [github.com/Kiriki-liszt/Relief\_Compressor](<https://github.com/Kiriki-liszt/Relief_Compressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 10 MB |
+| Size on disk | 4 MB |
 | Package | `klang/relief-compressor`, revision 1 |
 
 ## Good to know
@@ -48,7 +48,6 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 1. Download the file, and compare the digest:
    - Apple silicon and Intel: `Relief.Compressor.macOS.v1.0.0.zip` from [github.com/Kiriki-liszt/Relief\_Compressor/releases/download/v1.0.0/Relief.Compressor.macOS.v1.0.0.zip](<https://github.com/Kiriki-liszt/Relief_Compressor/releases/download/v1.0.0/Relief.Compressor.macOS.v1.0.0.zip>), 3 MB<br>SHA-256 `d59cf67050f5c9223ae9140e435d969dee3febaeb7c334c29996d211a9c75eba`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
-   - `Relief_Compressor.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Relief_Compressor.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
 3. Start your DAW again.
 
@@ -56,7 +55,6 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Relief_Compressor.component` | Relief Compressor | `61756678:52464350:59673331` | no version | By no developer (ad-hoc), its code alone |
 | `Relief_Compressor.vst3` | Relief Compressor | `c7aa80bf71b65a2a887bcce96ce488a7` | 1.0.0.0 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
