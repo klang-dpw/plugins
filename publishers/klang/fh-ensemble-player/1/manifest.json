@@ -1,0 +1,142 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-ensemble-player",
+  "revision": 1,
+  "product": {
+    "name": "FH Ensemble Player",
+    "maker": "Faderhaus",
+    "tagline": "Seats your own instruments on a stage, like an orchestra in a hall.",
+    "summary": "For string parts, brass and choirs made from your own samples or instruments. Up to twelve of them play from one MIDI track, each in its seat, in a hall you choose.",
+    "description": "Load samples or your own VST3 instruments into the slots, and give each its volume, pan, octave and key range. The seat decides from where, how far and how the sound reaches you. You can listen on speakers, on headphones or through two kinds of microphones.\n\nSmall differences in timing and strength keep the players from sounding like one machine, and the room already in a sample can be taken out first. Players on other tracks can share the same hall.",
+    "features": [
+      "Twelve slots for samples or instruments",
+      "Seven halls and four seating plans",
+      "A 3D stage where you drag groups around",
+      "Small timing and velocity differences",
+      "Removes old reverb from a sample",
+      "Several players share one stage"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Reverb",
+      "Utility"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "Silent until you load a sample or an instrument. It comes with no sounds of its own.",
+      "It can host other VST3 instruments, and starts a small helper of its own to check them."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-ensemble-player"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-ensemble-player/blob/v1.0.0/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-ensemble-player/blob/v1.0.0/Resources/fonts/Marcellus-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "2598fbb0c20d16c4b92a6102fba6702c1a3f21ad95bf365a6cd95e381e349a23",
+      "bytes": 79166,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 750,
+      "alt": "The FH Ensemble Player window: an orchestra of small figures on a wooden stage in a concert hall, a list of twelve instruments at the left, knobs for the chosen one below and a keyboard along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Ensemble Player",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Ensemble Player.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 29897698,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb50626179456e706c",
+            "name": "FH Ensemble Player",
+            "plugin": "FH Ensemble Player"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 13012578,
+          "sha256": "283308eb5dad676f9cc6a79b71581403fa6cf57f49b4557a11eeb85522f1049c",
+          "url": "https://github.com/Faderhaus-vst/fh-ensemble-player/releases/download/v1.0.0/FHEnsemblePlayer-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Ensemble Player.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-ensemble-player",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-ensemble-player"
+      }
+    ]
+  }
+}
