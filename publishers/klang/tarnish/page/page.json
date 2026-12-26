@@ -82,9 +82,9 @@
       "listen": "The piano's pitch wavers as on a tired cassette.",
       "set": [
         "Machine=Cassette",
-        "Wear=55.0000000",
-        "Wow=0.3500000",
-        "Flutter=0.1500000"
+        "Wear=85.0000000",
+        "Wow=0.7500000",
+        "Flutter=0.4000000"
       ],
       "play": {
         "sound": {
@@ -117,8 +117,9 @@
       "listen": "Crackle and scratches run over the drums.",
       "set": [
         "Machine=Vinyl",
-        "Crackle=45.0000000",
-        "Scratches=2"
+        "Crackle=90.0000000",
+        "Scratches=3",
+        "Wear=80.0000000"
       ],
       "play": {
         "sound": {

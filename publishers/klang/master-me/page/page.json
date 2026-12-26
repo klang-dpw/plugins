@@ -68,9 +68,11 @@
       "title": "Levelled orchestra",
       "listen": "The quiet and loud passages come closer together.",
       "set": [
-        "leveler speed=80",
-        "leveler max +=30",
-        "kneecomp strength=50"
+        "leveler speed=100",
+        "leveler max +=40",
+        "leveler max -=40",
+        "kneecomp strength=100",
+        "limiter strength=100"
       ],
       "play": {
         "sound": {

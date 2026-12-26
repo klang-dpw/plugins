@@ -3,7 +3,7 @@
   "product": {
     "name": "TapeMachine 2",
     "maker": "Dusk Audio",
-    "tagline": "Two studio tape decks with real meters and real choices.",
+    "tagline": "Two studio tape decks, with real choices of tape and speed.",
     "summary": "A studio tape machine with Swiss and American deck models, several tape formulations and speeds, and a front panel dominated by two large VU meters.",
     "description": "TapeMachine 2 asks the questions an engineer would: which deck, which tape, what speed, which equalization standard. The Swiss deck leans precise, the American one fuller, and speeds from slow to 30 inches per second move the low-frequency bump and the top end.\n\nLink input and output to hear more drive at the same level. The advanced page opens calibration, crosstalk, head width and a four-band reproduce equalizer.",
     "features": [
@@ -69,9 +69,12 @@
   "sounds": [
     {
       "title": "Driven kit",
-      "listen": "The drum hits soften as the tape is pushed.",
+      "listen": "The hits soften and the top of the kit darkens.",
       "set": [
-        "Input Gain=12"
+        "Input Gain=12",
+        "Bias=15",
+        "Tape Speed=0",
+        "Repro HF=-4"
       ],
       "play": {
         "sound": {
@@ -88,10 +91,11 @@
       "title": "Wavering piano",
       "listen": "The notes waver in pitch over tape noise.",
       "set": [
-        "Wow=50",
-        "Flutter=30",
+        "Wow=100",
+        "Flutter=70",
+        "Tape Speed=0",
         "Noise Enabled=1",
-        "Noise Amount=30"
+        "Noise Amount=45"
       ],
       "play": {
         "sound": {

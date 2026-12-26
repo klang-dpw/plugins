@@ -91,8 +91,9 @@
       "title": "Driven bass",
       "listen": "Saturation adds harmonics on top of the bass notes.",
       "set": [
-        "Saturation=70",
-        "LF Gain=3",
+        "Saturation=100",
+        "Input Gain=12",
+        "LF Gain=4",
         "LF Frequency=90"
       ],
       "play": {

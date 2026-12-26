@@ -98,10 +98,10 @@
       "listen": "Expanding: the quiet ringing between hits drops back.",
       "set": [
         "Compression Direction=Expand",
-        "Threshold (dB)=-24.0",
-        "Ratio=3.00",
+        "Threshold (dB)=-34.0",
+        "Ratio=2.00",
         "Attack=1.00",
-        "Release=100.00"
+        "Release=120.00"
       ],
       "play": {
         "sound": {

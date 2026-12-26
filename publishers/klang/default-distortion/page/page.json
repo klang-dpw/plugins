@@ -87,11 +87,11 @@
       }
     },
     {
-      "title": "Crushed drums",
-      "listen": "The drum hits break up into coarse grit.",
+      "title": "Folded drums",
+      "listen": "The hits fold over themselves into a rough buzz.",
       "set": [
-        "Mode=Bit Crusher",
-        "Drive=18.0 dB"
+        "Mode=Topology Fold",
+        "Drive=20.0 dB"
       ],
       "play": {
         "sound": {

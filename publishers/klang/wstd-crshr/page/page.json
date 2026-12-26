@@ -54,8 +54,8 @@
       "title": "Grainy synth",
       "listen": "The synth line turns coarse and buzzy.",
       "set": [
-        "Crshr=10",
-        "Mix=100.000000"
+        "Crshr=24",
+        "Mix=80.000000"
       ],
       "play": {
         "sound": {
