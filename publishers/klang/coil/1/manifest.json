@@ -1,0 +1,192 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/coil",
+  "revision": 1,
+  "product": {
+    "name": "COIL",
+    "maker": "SpaceKidLabs",
+    "tagline": "A synth whose harmonics wind up and spring back.",
+    "summary": "For plucks that snap into place, bells, and pads that shimmer as if they were turning. Instead of a filter, the main control twists the harmonics of a note against each other.",
+    "description": "Holding a twist changes little; moving it pushes the high harmonics off their place and lets them return, and that is the sound. An envelope, a slow wave, velocity and the wheel can all do the twisting, and Spin keeps it turning for as long as you hold a key.\n\nYou can also choose which harmonics exist, squeeze or stretch them, and carve vowel-like peaks across them. A rack takes up to five of six effects.",
+    "features": [
+      "Twist and spin for each note",
+      "Three sets of harmonics to choose from",
+      "Stretch from dull metal to bells",
+      "Moving vowel-like peaks",
+      "Rack for five effects",
+      "43 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/coil",
+    "manual": "https://spacekidlabs.com/tools/coil/manual",
+    "source": "https://github.com/SpacekidLabs/coil"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/coil/blob/v0.1.2/LICENSE",
+      "https://github.com/SpacekidLabs/coil/blob/v0.1.2/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "MTS-ESP client",
+        "licence": "LicenseRef-MTS-ESP"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "13f51fe58b58480d3f902d25b5a5d5b5a8050e311a2b8cb275766e2885875af4",
+      "bytes": 197668,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 1477,
+      "alt": "The COIL window: sixteen wavy lines across a pale panel, the top one orange, above a long row of small sliders for twist, brightness, timbre and level.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "release": {
+    "version": "0.1.2",
+    "tag": "v0.1.2",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "COIL",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "COIL.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 8781994,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "com.spacekidlabs.coil",
+            "name": "COIL",
+            "plugin": "COIL"
+          }
+        ]
+      },
+      {
+        "name": "COIL.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 8782441,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "61756d75:436f696c:53704b4c",
+            "name": "COIL",
+            "plugin": "COIL"
+          }
+        ]
+      },
+      {
+        "name": "COIL.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8781994,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "53704b4c436f696c547769737453796e",
+            "name": "COIL",
+            "plugin": "COIL"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 13217231,
+          "sha256": "d030b31f8a9412a7a60862b8e9f80783df9ccbdaa178229853a6ea26a6ad66c3",
+          "url": "https://github.com/SpacekidLabs/coil/releases/download/v0.1.2/COIL-0.1.2-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "COIL.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "COIL.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "COIL.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/coil",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/coil"
+      }
+    ]
+  }
+}
