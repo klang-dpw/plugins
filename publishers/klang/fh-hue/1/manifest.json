@@ -1,0 +1,141 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-hue",
+  "revision": 1,
+  "product": {
+    "name": "FH Hue",
+    "maker": "Faderhaus",
+    "tagline": "Moves the notes of a finished sound into your key.",
+    "summary": "For samples, chords and loops that don’t fit the key of your song. It listens to every semitone on its own and shifts only the notes that are outside the key.",
+    "description": "Pick one of 21 scales and chords, or click the notes in the colour wheel to build your own. You choose how much is moved, in which direction, and whether each note lands exactly on pitch. Attacks can be kept crisp.\n\nColor lets the key ring along like strings, from a soft shine to noise that becomes a chord. Three quality settings trade a cleaner sound against delay.",
+    "features": [
+      "Works on chords and whole samples",
+      "Build a scale by clicking the wheel",
+      "Moves notes up, down or to the nearest",
+      "The key can ring along as colour",
+      "Limits itself to a range of frequencies",
+      "Quality settings from no delay to 85 ms"
+    ],
+    "categories": [
+      "Effects",
+      "Pitch",
+      "Spectral",
+      "Sound design"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "The two better quality settings add 43 or 85 ms of delay, too much for playing live.",
+      "Following the key of the song needs the maker’s separate FH Key Finder plugin."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-hue"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-hue/blob/v0.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "89780a9bd9a3a6873b2194be12cc118e4a807749ec1601f8fa37fe12de8dc53d",
+      "bytes": 44064,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "The FH Hue window: a large colour wheel of the twelve notes with the key C minor in the middle, two big rings for In Key and Color at the right and small round knobs below them.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Hue",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Hue.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22643281,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617948756531",
+            "name": "FH Hue",
+            "plugin": "FH Hue"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10003825,
+          "sha256": "b2cae04a6494c4f1b9e934eaafb4d98f0121cced0134ce607696197a12bd87cd",
+          "url": "https://github.com/Faderhaus-vst/fh-hue/releases/download/v0.1.0/FHHue-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Hue.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-hue",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-hue"
+      }
+    ]
+  }
+}
