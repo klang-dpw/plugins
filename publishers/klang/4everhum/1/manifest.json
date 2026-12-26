@@ -1,0 +1,176 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/4everhum",
+  "revision": 1,
+  "product": {
+    "name": "4EVERHUM",
+    "maker": "4EVERTOOLS",
+    "tagline": "Hum a melody and drag it out as notes.",
+    "summary": "For the tune in your head that you can sing but not play. Record yourself humming or whistling over the beat, and drag the notes onto any instrument, in the right bar.",
+    "description": "It listens to the take, works out the notes and the key, and moves them to the scale and the grid of your song. If something came out wrong, turn a knob and it is worked out again at once, with no need to sing it twice.\n\nYou can also move, stretch, add and delete notes by hand. The voice itself passes through unchanged.",
+    "features": [
+      "Notes and key found from your voice",
+      "Fits notes to one of seven scales, or none",
+      "Quantizing with adjustable strength",
+      "Notes can be edited by hand",
+      "Drag to a track, or save as MIDI",
+      "Five looks to choose from"
+    ],
+    "categories": [
+      "MIDI",
+      "Utility",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "The window and the manual are in Spanish only.",
+      "It does not work live: record first, then drag. It goes on the microphone’s track as an effect.",
+      "One melody line at a time, no chords."
+    ]
+  },
+  "links": {
+    "website": "https://4ever-tool.vercel.app/",
+    "manual": "https://github.com/sosa13m/4everhum#readme",
+    "source": "https://github.com/sosa13m/4everhum"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/sosa13m/4everhum/blob/v1.1.0/LICENSE",
+      "https://github.com/sosa13m/4everhum/blob/v1.1.0/TERCEROS.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Embedded Google fonts",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Special Elite and Permanent Marker fonts",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "e55bb57dcd28f1a1d9fa28514cdf2dcd8d46bf6d984a0267e0d1728600d1acda",
+      "bytes": 234146,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 740,
+      "alt": "The 4EVERHUM window: a black and red header above a sheet of speckled paper with a small piano roll of red notes, a red record button, a black drag bar and knobs for detection and music.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-10-30",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "4EVERHUM",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "4EVERHUM.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 13220754,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:4668756d:46657672",
+            "name": "4EVERHUM",
+            "plugin": "4EVERHUM"
+          }
+        ]
+      },
+      {
+        "name": "4EVERHUM.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 13264595,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb466576724668756d",
+            "name": "4EVERHUM",
+            "plugin": "4EVERHUM"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20433259,
+          "sha256": "c890e5a3de2d231b42101e091106bc31b79951a217aa9e1db9e7fd89adf3a0ef",
+          "url": "https://github.com/sosa13m/4everhum/releases/download/v1.1.0/4EVERHUM-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "4EVERHUM.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "4EVERHUM.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/sosa13m/4everhum",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/sosa13m/4everhum"
+      }
+    ]
+  }
+}

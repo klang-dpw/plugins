@@ -1,0 +1,67 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# 4EVERHUM
+
+**Hum a melody and drag it out as notes.**
+
+![The 4EVERHUM window: a black and red header above a sheet of speckled paper with a small piano roll of red notes, a red record button, a black drag bar and knobs for detection and music.](<1/media/4everhum.webp>)
+
+For the tune in your head that you can sing but not play. Record yourself humming or whistling over the beat, and drag the notes onto any instrument, in the right bar.
+
+It listens to the take, works out the notes and the key, and moves them to the scale and the grid of your song. If something came out wrong, turn a knob and it is worked out again at once, with no need to sing it twice.
+
+You can also move, stretch, add and delete notes by hand. The voice itself passes through unchanged.
+
+## What it offers
+
+- Notes and key found from your voice
+- Fits notes to one of seven scales, or none
+- Quantizing with adjustable strength
+- Notes can be edited by hand
+- Drag to a track, or save as MIDI
+- Five looks to choose from
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | 4EVERTOOLS |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Effect: MIDI, Utility, Vocals, Pitch |
+| Licence | [AGPL-3.0](<https://github.com/sosa13m/4everhum/blob/v1.1.0/LICENSE>) |
+| Parts under other terms | Embedded Google fonts: OFL-1.1; Special Elite and Permanent Marker fonts: Apache-2.0 |
+| Version | 1.1.0, of 2026-10-30 |
+| Website | [4ever-tool.vercel.app/](<https://4ever-tool.vercel.app/>) |
+| Manual | [github.com/sosa13m/4everhum#readme](<https://github.com/sosa13m/4everhum#readme>) |
+| Source | [github.com/sosa13m/4everhum](<https://github.com/sosa13m/4everhum>) |
+| Formats | AU, VST3 |
+| Its maker also has | Standalone |
+| Oldest macOS | 10.15 |
+| Newer versions are looked for at | [github.com/sosa13m/4everhum](<https://github.com/sosa13m/4everhum>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 26 MB |
+| Package | `klang/4everhum`, revision 1 |
+
+## Good to know
+
+- The window and the manual are in Spanish only.
+- It does not work live: record first, then drag. It goes on the microphone’s track as an effect.
+- One melody line at a time, no chords.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `4EVERHUM-macos.zip` from [github.com/sosa13m/4everhum/releases/download/v1.1.0/4EVERHUM-macos.zip](<https://github.com/sosa13m/4everhum/releases/download/v1.1.0/4EVERHUM-macos.zip>), 20 MB<br>SHA-256 `c890e5a3de2d231b42101e091106bc31b79951a217aa9e1db9e7fd89adf3a0ef`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `4EVERHUM.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `4EVERHUM.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `4EVERHUM.component` | 4EVERHUM | `61756678:4668756d:46657672` | 1.1.0 | By no developer (ad-hoc) |
+| `4EVERHUM.vst3` | 4EVERHUM | `abcdef019182faeb466576724668756d` | 1.1.0 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
