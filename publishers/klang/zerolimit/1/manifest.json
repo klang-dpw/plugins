@@ -1,0 +1,196 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zerolimit",
+  "revision": 1,
+  "product": {
+    "name": "ZeroLimit",
+    "maker": "Jun Murakami",
+    "tagline": "A limiter that adds no delay, for streaming, live work and masters.",
+    "summary": "For holding a mix or a voice under a ceiling when any delay would be heard, as in a live stream or monitoring. You mostly set the threshold and the output.",
+    "description": "It can work on the whole sound or split it into three, four or five bands, with the crossovers already chosen. The release can set itself, and lowering the threshold raises the level to match.\n\nMeters show what goes in, what comes out and how much is held back, in peak, average or loudness. A scrolling waveform view shows the same over time.",
+    "features": [
+      "No added latency",
+      "Single band or 3, 4 or 5 bands",
+      "Automatic release",
+      "Automatic makeup gain",
+      "Peak, RMS and loudness meters",
+      "Waveform view"
+    ],
+    "categories": [
+      "Limiter",
+      "Mastering",
+      "Dynamics"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://jun-murakami.web.app/apps/zerolimit",
+    "manual": null,
+    "source": "https://github.com/Jun-Murakami/ZeroLimit"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Jun-Murakami/ZeroLimit/blob/v1.1.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Jost and Red Hat Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "822d9def37573d6c1235ffd64be3572013e59283b695a8ee2836f8dbe6ad0ba3",
+      "bytes": 13038,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 453,
+      "height": 470,
+      "alt": "The ZeroLimit window: a threshold fader on the left, an output fader on the right, tall input, reduction and output meters between them, and multiband settings below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.7",
+    "tag": "v1.1.7",
+    "publishedAt": "2026-07-08",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "AAX",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZeroLimit",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZeroLimit.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 10720724,
+        "reportedVersion": "1.1.7",
+        "components": [
+          {
+            "nativeId": "com.junmurakami.zerolimit",
+            "name": "ZeroLimit",
+            "plugin": "ZeroLimit"
+          }
+        ]
+      },
+      {
+        "name": "ZeroLimit.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 11372614,
+        "reportedVersion": "1.1.7",
+        "components": [
+          {
+            "nativeId": "61756678:5a724c6d:4a6d6263",
+            "name": "ZeroLimit",
+            "plugin": "ZeroLimit"
+          }
+        ]
+      },
+      {
+        "name": "ZeroLimit.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 11451398,
+        "reportedVersion": "1.1.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4a6d62635a724c6d",
+            "name": "ZeroLimit",
+            "plugin": "ZeroLimit"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 27283334,
+          "sha256": "761e6be37071b931c08374325a569287d1e231a622361bffc0ab77e9fd27defc",
+          "url": "https://github.com/Jun-Murakami/ZeroLimit/releases/download/v1.1.7/ZeroLimit_1.1.7_macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZeroLimit.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "ZeroLimit.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "ZeroLimit.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Jun-Murakami/ZeroLimit",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Jun-Murakami/ZeroLimit"
+      }
+    ]
+  }
+}
