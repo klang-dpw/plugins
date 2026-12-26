@@ -1,0 +1,195 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zeroeq",
+  "revision": 1,
+  "product": {
+    "name": "ZeroEQ",
+    "maker": "Jun Murakami",
+    "tagline": "An equaliser with eleven fixed bands, a live spectrum and no added delay.",
+    "summary": "For shaping a mix, a voice or a live feed by dragging points on the spectrum. The bands are always in the same places, so your hands learn where everything is.",
+    "description": "There are two high-pass filters, a low shelf, six bells, a high shelf and a low-pass, each with its own colour. Drag a point for pitch and gain, and scroll over it for width or slope.\n\nThe spectrum before and after is drawn behind the curve, and can be switched off. An output fader and level meters sit at the side.",
+    "features": [
+      "Eleven fixed bands",
+      "No added latency",
+      "Slopes from 6 to 48 dB per octave",
+      "Spectrum before and after",
+      "Five vertical scales",
+      "Output gain and meters"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://jun-murakami.web.app/apps/zeroeq",
+    "manual": null,
+    "source": "https://github.com/Jun-Murakami/ZeroEQ"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Jun-Murakami/ZeroEQ/blob/v1.0.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Jost and Red Hat Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "38b5e90a82cd3bfbe93dd363522237dd227a2f0b3d98ef428b6c37cedca285e0",
+      "bytes": 32754,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 760,
+      "height": 540,
+      "alt": "The ZeroEQ window: a spectrum with an equaliser curve and coloured points, a row of coloured band knobs underneath, and an output meter and fader on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.7",
+    "tag": "v1.0.7",
+    "publishedAt": "2026-07-08",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "AAX",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZeroEQ",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZeroEQ.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 10739547,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "com.junmurakami.zeroeq",
+            "name": "ZeroEQ",
+            "plugin": "ZeroEQ"
+          }
+        ]
+      },
+      {
+        "name": "ZeroEQ.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 11374993,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "61756678:5a724571:4a6d6263",
+            "name": "ZeroEQ",
+            "plugin": "ZeroEQ"
+          }
+        ]
+      },
+      {
+        "name": "ZeroEQ.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 11470565,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4a6d62635a724571",
+            "name": "ZeroEQ",
+            "plugin": "ZeroEQ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 27339185,
+          "sha256": "cd01413c41ae6b8788153c2b1f19a9a22a33a697379894b726075d4bc4960f10",
+          "url": "https://github.com/Jun-Murakami/ZeroEQ/releases/download/v1.0.7/ZeroEQ_1.0.7_macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZeroEQ.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "ZeroEQ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "ZeroEQ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Jun-Murakami/ZeroEQ",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Jun-Murakami/ZeroEQ"
+      }
+    ]
+  }
+}
