@@ -1,0 +1,168 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/airy-plugin",
+  "revision": 1,
+  "product": {
+    "name": "Airy",
+    "maker": "Ewin",
+    "tagline": "Air, sparkle and width for a voice, in one window.",
+    "summary": "For a vocal that sounds dull or sits too far back. Lift the very top, add a little harmonic brightness and spread it to the sides, while a built-in de-esser keeps the sharp consonants in check.",
+    "description": "The air can stay the same all the time or follow the singing. Sparkle makes new overtones in a tube or a tape manner, and Focus decides where they begin.\n\nSpace widens only what lies above a pitch you choose, and is made so that nothing disappears in mono. Three small displays show the curve, the overtones and the width, and every control explains itself when you hold the mouse over it.",
+    "features": [
+      "High shelf, static or dynamic",
+      "Tube or tape sparkle",
+      "Built-in de-esser",
+      "Width above a chosen frequency",
+      "Mix and output controls",
+      "Window from 70 to 200 percent"
+    ],
+    "categories": [
+      "Vocals",
+      "EQ",
+      "Saturation",
+      "Stereo"
+    ],
+    "notes": [
+      "On a mono vocal the width needs a stereo track or bus to be heard."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/EwinAM/airy-plugin",
+    "manual": null,
+    "source": "https://github.com/EwinAM/airy-plugin"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/EwinAM/airy-plugin/blob/v2.2.0/LICENSE",
+      "https://github.com/EwinAM/airy-plugin/blob/v2.2.0/fonts/OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Manrope font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "8cbcd9723d281f7a5855c20ababe976bdc40c457ffdc2f47deca5d3e0f49ce10",
+      "bytes": 33360,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 690,
+      "height": 636,
+      "alt": "The Airy window: three dark displays at the top showing a curve, orange bars and a green stereo trace, with white panels of silver knobs for air, sparkle and space below them.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.2.0",
+    "tag": "v2.2.0",
+    "publishedAt": "2026-11-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Airy v2.2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Airy v2.2.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 5970620,
+        "reportedVersion": "2.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:41723232:4577696e",
+            "name": "Airy v2.2",
+            "plugin": "Airy v2.2"
+          }
+        ]
+      },
+      {
+        "name": "Airy v2.2.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 6064679,
+        "reportedVersion": "2.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4577696e41723232",
+            "name": "Airy v2.2",
+            "plugin": "Airy v2.2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 4648121,
+          "sha256": "75d7cdb2ec645da11543004c8819ae544640a4e1f61f68e136099e413fb8b3c2",
+          "url": "https://github.com/EwinAM/airy-plugin/releases/download/v2.2.0/Airy-v2.2-Mac-AU-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Airy v2.2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Airy v2.2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/EwinAM/airy-plugin",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/EwinAM/airy-plugin"
+      }
+    ]
+  }
+}
