@@ -1,0 +1,195 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zerocomp",
+  "revision": 1,
+  "product": {
+    "name": "ZeroComp",
+    "maker": "Jun Murakami",
+    "tagline": "A compressor with four characters and no added delay.",
+    "summary": "For evening out a voice or a mix while you are live, or anywhere a delay would get in the way. A curve on screen shows what the settings do and where the sound is now.",
+    "description": "Choose a clean mode, a slow optical one, a gritty transistor one or a warm, soft tube one. Threshold, ratio, knee, attack and release are all there.\n\nOne button makes up part of the lost level. Meters show input, reduction and output, and a waveform view draws the same over the last few seconds.",
+    "features": [
+      "Four compression modes",
+      "No added latency",
+      "Ratio from 1:1 to 100:1",
+      "Soft knee",
+      "Live transfer curve",
+      "Loudness meters and waveform view"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://jun-murakami.web.app/apps/zerocomp",
+    "manual": null,
+    "source": "https://github.com/Jun-Murakami/ZeroComp"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Jun-Murakami/ZeroComp/blob/v1.1.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Jost and Red Hat Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "874151c933b2a09459e0cdebeecb2444f9c230178fd7bfae9fbc2a7dca26ab81",
+      "bytes": 19320,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 720,
+      "height": 460,
+      "alt": "The ZeroComp window: threshold and ratio faders on the left, a transfer curve in the middle, input, reduction and output meters, an output fader, and mode buttons with attack and release below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.7",
+    "tag": "v1.1.7",
+    "publishedAt": "2026-07-08",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "AAX",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZeroComp",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZeroComp.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 10736881,
+        "reportedVersion": "1.1.7",
+        "components": [
+          {
+            "nativeId": "com.junmurakami.zerocomp",
+            "name": "ZeroComp",
+            "plugin": "ZeroComp"
+          }
+        ]
+      },
+      {
+        "name": "ZeroComp.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 11388895,
+        "reportedVersion": "1.1.7",
+        "components": [
+          {
+            "nativeId": "61756678:5a724370:4a6d6263",
+            "name": "ZeroComp",
+            "plugin": "ZeroComp"
+          }
+        ]
+      },
+      {
+        "name": "ZeroComp.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 11467839,
+        "reportedVersion": "1.1.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4a6d62635a724370",
+            "name": "ZeroComp",
+            "plugin": "ZeroComp"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 27323710,
+          "sha256": "019e4c6e733e36855c068361ab99a4b0eb182117b0a51933f46e66a9c985be1f",
+          "url": "https://github.com/Jun-Murakami/ZeroComp/releases/download/v1.1.7/ZeroComp_1.1.7_macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZeroComp.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "ZeroComp.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "ZeroComp.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Jun-Murakami/ZeroComp",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Jun-Murakami/ZeroComp"
+      }
+    ]
+  }
+}
