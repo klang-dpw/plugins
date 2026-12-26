@@ -78,8 +78,8 @@
       "title": "Synth line",
       "listen": "The line turns bright and busy.",
       "set": [
-        "Fldr=7.000000",
-        "Mix=60.000000"
+        "Fldr=13.000000",
+        "Mix=100.000000"
       ],
       "play": {
         "sound": {

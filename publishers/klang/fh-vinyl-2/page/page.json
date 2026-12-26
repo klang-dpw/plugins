@@ -100,8 +100,8 @@
       "title": "Warped strings",
       "listen": "The pitch of the strings sways as the record turns.",
       "set": [
-        "Warp=60 %",
-        "Wow Depth=40 %"
+        "Warp=100 %",
+        "Wow Depth=100 %"
       ],
       "play": {
         "sound": {

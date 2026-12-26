@@ -68,7 +68,7 @@
       "title": "Studio drums",
       "listen": "Peaks are held while the quieter sounds come up.",
       "set": [
-        "Input Gain=12.00"
+        "Input Gain=20.00"
       ],
       "play": {
         "sound": {
@@ -85,7 +85,8 @@
       "title": "Club mix",
       "listen": "The full mix turns denser and the hits flatten.",
       "set": [
-        "Input Gain=9.00"
+        "Input Gain=18.00",
+        "Release=30.00"
       ],
       "play": {
         "sound": {

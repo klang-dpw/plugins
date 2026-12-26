@@ -61,7 +61,7 @@
       "listen": "The chords widen and sway.",
       "set": [
         "Depth=DEEP",
-        "Speed=4.0"
+        "Speed=4.1  (0.43 Hz)"
       ],
       "play": {
         "sound": {

@@ -95,9 +95,9 @@
       "title": "Worn piano",
       "listen": "The pitch of the notes drifts and wavers.",
       "set": [
-        "Wow Depth=0.45",
-        "Flutter Depth=0.25",
-        "Tape Speed=7.50"
+        "Wow Depth=0.90",
+        "Flutter Depth=0.60",
+        "Tape Speed=3.75"
       ],
       "play": {
         "sound": {

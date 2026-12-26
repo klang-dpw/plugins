@@ -98,10 +98,10 @@
       "set": [
         "Band 1 On=On",
         "Band 1 Type=High-pass",
-        "Band 1 Freq=180 Hz",
+        "Band 1 Freq=250 Hz",
         "Band 2 On=On",
         "Band 2 Freq=3.00 kHz",
-        "Band 2 Gain=+7.0 dB"
+        "Band 2 Gain=+11.0 dB"
       ],
       "play": {
         "sound": {

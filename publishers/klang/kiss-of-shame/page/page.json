@@ -80,9 +80,10 @@
       "title": "Stored piano",
       "listen": "The piano's pitch drifts and its sound wears thin.",
       "set": [
-        "Shame=0.450",
+        "Shame=1.000",
         "Environment=Hot Locker",
-        "Age=0.600"
+        "Age=1.000",
+        "Input=0.700"
       ],
       "play": {
         "sound": {

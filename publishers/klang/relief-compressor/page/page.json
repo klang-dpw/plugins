@@ -3,7 +3,7 @@
   "product": {
     "name": "Relief Compressor",
     "maker": "yg331",
-    "tagline": "A clean compressor that shows you what it is doing.",
+    "tagline": "Clean compression with a sidechain equaliser you can shape.",
     "summary": "For everyday compression on tracks and buses. Choose how it listens, shape what it listens to with a small sidechain equaliser, and watch the curve and gain reduction as you set it.",
     "description": "The detector can follow peaks or average level, work in linear or decibel terms, and optionally use a mode that lowers distortion on bass. A short lookahead can be switched on.\n\nThreshold, ratio, knee, attack and release are all there, with makeup, mix, input and output. A second page filters the sidechain so a kick does not pull everything down.",
     "features": [

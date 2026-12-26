@@ -74,10 +74,9 @@
   "sounds": [
     {
       "title": "Club mix",
-      "listen": "The low end draws to the middle while the top spreads.",
+      "listen": "The mix opens up to both sides while the low end stays put.",
       "set": [
-        "Low Width=0.00",
-        "Mid Width=1.30",
+        "Mid Width=2.00",
         "High Width=2.00"
       ],
       "play": {

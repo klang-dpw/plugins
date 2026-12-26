@@ -75,8 +75,9 @@
       "title": "Club mix",
       "listen": "The mix gets denser and more even.",
       "set": [
-        "Character=0.900",
-        "Limiter Input Gain=8.000"
+        "Character=1.000",
+        "Input Gain=12.000",
+        "Limiter Input Gain=12.000"
       ],
       "play": {
         "sound": {
@@ -94,7 +95,9 @@
       "listen": "Quieter parts come up closer to the hits.",
       "set": [
         "Character=1.000",
-        "EQ High Gain=2.000"
+        "Input Gain=12.000",
+        "Limiter Input Gain=12.000",
+        "EQ High Gain=4.000"
       ],
       "play": {
         "sound": {

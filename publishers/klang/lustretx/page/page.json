@@ -71,11 +71,12 @@
       "title": "Club mix",
       "listen": "A little more edge on top and weight below.",
       "set": [
+        "Input Trim=+24.0 dB",
         "Blue On=On",
         "Red=30",
         "Blue=30",
         "Crystal Drive=On",
-        "Drive=20"
+        "Drive=30"
       ],
       "play": {
         "sound": {
@@ -92,11 +93,12 @@
       "title": "Rock band",
       "listen": "The low end gains a little weight.",
       "set": [
+        "Input Trim=+24.0 dB",
         "Red On=Off",
         "Blue On=On",
         "Blue=30",
         "Crystal Drive=On",
-        "Drive=15"
+        "Drive=30"
       ],
       "play": {
         "sound": {

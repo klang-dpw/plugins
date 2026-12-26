@@ -3,7 +3,7 @@
   "product": {
     "name": "Room Reverb",
     "maker": "ElephantDSP",
-    "tagline": "Natural algorithmic reverb with everything visible at once.",
+    "tagline": "A natural-sounding room, with every control on one page.",
     "summary": "A clear algorithmic reverb for mono and stereo sources, with separate early and late sections and a generous set of presets.",
     "description": "Room Reverb lays its whole signal flow on one page: output levels, early reflections and the late reverb, each with labelled sliders and a lock for settings you want to keep while you browse presets.\n\nIt is an easy recommendation for someone learning reverb, and quick enough for someone who is not. A and B slots make comparisons simple.",
     "features": [

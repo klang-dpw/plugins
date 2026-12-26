@@ -105,7 +105,7 @@
       "listen": "Notes of the key ring on behind the playing.",
       "set": [
         "Color=65 %",
-        "Decay=2.50 s"
+        "Decay=2.50 s ms"
       ],
       "play": {
         "sound": {

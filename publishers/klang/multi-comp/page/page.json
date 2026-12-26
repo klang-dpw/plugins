@@ -91,7 +91,7 @@
       "title": "Smooth voice",
       "listen": "The voice stays more even from word to word.",
       "set": [
-        "Peak Reduction=65.0"
+        "Peak Reduction=95.0"
       ],
       "play": {
         "sound": {
@@ -108,11 +108,11 @@
       "listen": "The loud hits are held into the mix.",
       "set": [
         "Mode=Vintage VCA (Bus)",
-        "#41=-15.0",
-        "#42=4:1",
+        "#41=-30.0",
+        "#42=10:1",
         "#43=10ms",
         "#44=Auto",
-        "#45=3.0"
+        "#45=9.0"
       ],
       "play": {
         "sound": {

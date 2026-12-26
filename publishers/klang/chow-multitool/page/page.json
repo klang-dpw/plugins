@@ -3,7 +3,7 @@
   "product": {
     "name": "ChowMultiTool",
     "maker": "chowdsp",
-    "tagline": "A pocket knife of audio tools behind one menu.",
+    "tagline": "Equalisers, a waveshaper and test tones, behind one menu.",
     "summary": "A set of practical tools in one plugin: equalizers, a signal generator, a waveshaper, a band splitter and several precise filters.",
     "description": "ChowMultiTool collects the small things that rarely justify their own plugin. Select a tool from the menu and the window becomes an equalizer, a drawable waveshaper, a test-tone generator or a band splitter.\n\nIt opens on its title page with no tool selected, so it does nothing until you ask. Presets are stored per tool.",
     "features": [

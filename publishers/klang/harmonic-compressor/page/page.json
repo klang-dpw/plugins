@@ -121,8 +121,9 @@
       "title": "Harmonic bass",
       "listen": "The bass gets denser and easier to hear.",
       "set": [
-        "3rd Harmonic=60",
-        "2nd Harmonic=40"
+        "Input Gain=12",
+        "3rd Harmonic=100",
+        "2nd Harmonic=100"
       ],
       "play": {
         "sound": {

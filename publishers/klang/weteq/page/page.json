@@ -76,9 +76,9 @@
       "title": "Reshaped studio drums",
       "listen": "The lows and highs rise while the boxy middle drops.",
       "set": [
-        "LF Gain=+6.0 dB",
+        "LF Gain=+6.1 dB",
         "LMF Gain=-7.0 dB",
-        "HF Gain=+6.0 dB"
+        "HF Gain=+6.1 dB"
       ],
       "play": {
         "sound": {
@@ -95,7 +95,7 @@
       "title": "Pushed bass input",
       "listen": "The bass gets a gritty edge as the input is pushed.",
       "set": [
-        "Gain=+16.0 dB"
+        "Gain=+16.2 dB"
       ],
       "play": {
         "sound": {

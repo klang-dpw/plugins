@@ -98,10 +98,10 @@
       "listen": "Tape-style overtones add brightness to the strings.",
       "set": [
         "Saturation=Tape",
-        "Sparkle=75%",
-        "Drive=50%",
+        "Sparkle=100%",
+        "Drive=100%",
         "Focus=3.0 kHz",
-        "Air=+7.0 dB"
+        "Air=+12.0 dB"
       ],
       "play": {
         "sound": {

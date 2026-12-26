@@ -73,7 +73,7 @@
       "listen": "The hits get flattened and the quieter details come forward.",
       "set": [
         "Mode=Hard K",
-        "Drive=+12.0 dB"
+        "Drive=+24.0 dB"
       ],
       "play": {
         "sound": {
@@ -91,7 +91,7 @@
       "listen": "The synth line grows new, sharp overtones.",
       "set": [
         "Mode=Foldback",
-        "Drive=+12.0 dB"
+        "Drive=+24.0 dB"
       ],
       "play": {
         "sound": {
