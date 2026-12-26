@@ -1,0 +1,163 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/krunch",
+  "revision": 1,
+  "product": {
+    "name": "Krunch",
+    "maker": "Matthijs Hollemans",
+    "tagline": "A low-pass filter that adds grit as you turn it up.",
+    "summary": "For roughing up drums, loops or a synth that sounds too clean. One large knob does the work, and a little of it is often enough.",
+    "description": "The filter underneath changes how much it filters as the signal moves, and that movement adds harmonics of its own. Turning Krunch higher filters more, but some crunch is there even at low settings.\n\nIt works well with part of the dry sound mixed back in, to keep the top end. The output slider makes up any level lost, and oversampling can be switched on for a cleaner result.",
+    "features": [
+      "One main knob",
+      "Dry and wet mix",
+      "Output level",
+      "Oversampling on or off",
+      "Bypass for comparing"
+    ],
+    "categories": [
+      "Effects",
+      "Filter",
+      "Saturation",
+      "Distortion"
+    ],
+    "notes": [
+      "Turning oversampling on can change the tone, not only how clean it is."
+    ]
+  },
+  "links": {
+    "website": "https://audiodev.blog/krunch/",
+    "manual": null,
+    "source": "https://github.com/hollance/krunch"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hollance/krunch/blob/v1.0.1/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d6070c09300403425e62e410330798d5790b8ebf83a56df972ffb4678af9014f",
+      "bytes": 5056,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 320,
+      "height": 200,
+      "alt": "The Krunch window: a dark panel with a large coloured arc knob labelled Krunch, two small sliders for mix and output above it, and two small buttons in the middle.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2026-07-04",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Krunch",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Krunch.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 7246512,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:4b726e63:4476626c",
+            "name": "Krunch",
+            "plugin": "Krunch"
+          }
+        ]
+      },
+      {
+        "name": "Krunch.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 7213944,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4476626c4b726e63",
+            "name": "Krunch",
+            "plugin": "Krunch"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15031248,
+          "sha256": "d7fb0976ae2025b3a9303e54efeb735dc1457ff177a8fd6f304a7a46e97ee4c1",
+          "url": "https://github.com/hollance/krunch/releases/download/v1.0.1/Krunch-v1.0.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Krunch.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "MGCEKGP4Y4"
+        },
+        {
+          "bundle": "Krunch.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "MGCEKGP4Y4"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hollance/krunch",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hollance/krunch"
+      }
+    ]
+  }
+}
