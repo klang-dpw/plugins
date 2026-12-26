@@ -1,0 +1,163 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/atmd",
+  "revision": 1,
+  "product": {
+    "name": "ATMD",
+    "maker": "Audio Tools",
+    "tagline": "A fat three-oscillator mono synth in a wooden case.",
+    "summary": "For round, heavy bass and leads that glide from note to note. It recreates a classic American mono synth of 1970, with three oscillators running into its well-loved ladder filter.",
+    "description": "The controls read from left to right, as the sound travels: oscillators, mixer, filter and loudness. Push the mixer and the filter starts to saturate; turn up its emphasis and it whistles on its own.\n\nThe third oscillator can wobble the pitch or filter instead of sounding. Extra settings add more voices, unison, delay and reverb.",
+    "features": [
+      "Three oscillators, six waveforms each",
+      "Four-pole ladder filter",
+      "Glide and two contour generators",
+      "External input and white or pink noise",
+      "Up to 8 voices, or unison",
+      "32 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "Bass"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/atmd/",
+    "manual": "https://audiotools.com.ar/atmd/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/atmd-v1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "a7738b6c31ef7e5e07165f96fe570b0a72e62fcf443428c742a3512212951126",
+      "bytes": 76562,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1201,
+      "height": 774,
+      "alt": "The ATMD window: a black control panel with silver knobs and blue and orange rocker switches, set in brown wood above a keyboard with two wheels.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "atmd-v1.0.3",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools ATMD",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ATMD.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 27534677,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756d75:41746d64:41746c73",
+            "name": "Audio Tools ATMD",
+            "plugin": "Audio Tools ATMD"
+          }
+        ]
+      },
+      {
+        "name": "ATMD.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 27595749,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341746d64",
+            "name": "Audio Tools ATMD",
+            "plugin": "Audio Tools ATMD"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 60965538,
+          "sha256": "b2da543a81869bf637fdacc40ad345f76ca29055713ad88748e5b378d519e353",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/atmd-v1.0.3/ATMD-1.0.3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ATMD.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ATMD.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "atmd-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# ATMD
+
+**A fat three-oscillator mono synth in a wooden case.**
+
+![The ATMD window: a black control panel with silver knobs and blue and orange rocker switches, set in brown wood above a keyboard with two wheels.](<1/media/atmd.webp>)
+
+For round, heavy bass and leads that glide from note to note. It recreates a classic American mono synth of 1970, with three oscillators running into its well-loved ladder filter.
+
+The controls read from left to right, as the sound travels: oscillators, mixer, filter and loudness. Push the mixer and the filter starts to saturate; turn up its emphasis and it whistles on its own.
+
+The third oscillator can wobble the pitch or filter instead of sounding. Extra settings add more voices, unison, delay and reverb.
+
+## What it offers
+
+- Three oscillators, six waveforms each
+- Four-pole ladder filter
+- Glide and two contour generators
+- External input and white or pink noise
+- Up to 8 voices, or unison
+- 32 presets
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Audio Tools |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Instrument: Synthesizer, Analog, Bass |
+| Licence | [AGPL-3.0](<https://github.com/palmereta/audio_tools/blob/atmd-v1.0.3/LICENSE>) |
+| Version | 1.0.3, of 2026-10-22 |
+| Website | [audiotools.com.ar/atmd/](<https://audiotools.com.ar/atmd/>) |
+| Manual | [audiotools.com.ar/atmd/manual/](<https://audiotools.com.ar/atmd/manual/>) |
+| Source | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
+| Formats | AU, VST3 |
+| Its maker also has | Standalone, LV2 |
+| Oldest macOS | 11.0 |
+| Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 55 MB |
+| Package | `klang/atmd`, revision 1 |
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `ATMD-1.0.3-macOS.zip` from [github.com/palmereta/audio\_tools/releases/download/atmd-v1.0.3/ATMD-1.0.3-macOS.zip](<https://github.com/palmereta/audio_tools/releases/download/atmd-v1.0.3/ATMD-1.0.3-macOS.zip>), 61 MB<br>SHA-256 `b2da543a81869bf637fdacc40ad345f76ca29055713ad88748e5b378d519e353`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `ATMD.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `ATMD.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `ATMD.component` | Audio Tools ATMD | `61756d75:41746d64:41746c73` | 1.0.3 | By no developer (ad-hoc) |
+| `ATMD.vst3` | Audio Tools ATMD | `abcdef019182faeb41746c7341746d64` | 1.0.3 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
