@@ -1,0 +1,169 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tarnish",
+  "revision": 1,
+  "product": {
+    "name": "Tarnish",
+    "maker": "Audio Tools",
+    "tagline": "Run a clean track through worn tape, old vinyl or a telephone.",
+    "summary": "For warming a mix a little or wrecking a loop on purpose. Choose studio tape, cassette, video tape, vinyl, AM radio or phone, then decide how tired the machine is.",
+    "description": "At gentle settings it adds tape saturation and a soft low bump. Push further and the pitch wavers, sound drops out, records crackle and noise reduction misbehaves.\n\nThe tape can be stopped from a button or a MIDI note. Damage follows the song position, so every bounce sounds the same as playback.",
+    "features": [
+      "Six machines",
+      "Saturation, drive and bias",
+      "Wow, flutter, dropouts and crackle",
+      "Tape stop and varispeed",
+      "Bit and rate crushing",
+      "33 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Lo-fi",
+      "Saturation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/tarnish/",
+    "manual": "https://audiotools.com.ar/tarnish/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/tarnish-v1.0.3/LICENSE",
+      "https://github.com/palmereta/audio_tools/blob/tarnish-v1.0.3/plugins/tarnish/assets/fonts/OFL-IBMPlexSansCondensed.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "IBM Plex Sans Condensed font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "f99bb562959fc222df211bdb21adfb08ec378810d7a3494ec9d25332a7aeaab1",
+      "bytes": 42974,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1008,
+      "height": 711,
+      "alt": "The Tarnish window: a drawing of a cassette with a level meter and a magnetic curve beside it, buttons for the six machines and rows of cream knobs.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "tarnish-v1.0.3",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Tarnish",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Tarnish.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 17021094,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756d66:54726e73:41746c73",
+            "name": "Audio Tools Tarnish",
+            "plugin": "Audio Tools Tarnish"
+          }
+        ]
+      },
+      {
+        "name": "Tarnish.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 17138352,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7354726e73",
+            "name": "Audio Tools Tarnish",
+            "plugin": "Audio Tools Tarnish"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 32572537,
+          "sha256": "a321184e950d02955351af1c149520321c41c047f52c3c58e6c0e5dc236838d8",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/tarnish-v1.0.3/Tarnish-1.0.3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Tarnish.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Tarnish.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "tarnish-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
