@@ -1,0 +1,165 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kiss-of-shame",
+  "revision": 1,
+  "product": {
+    "name": "The Kiss of Shame",
+    "maker": "Eros Marcello",
+    "tagline": "Tape colour, wow and flutter, and the damage of a badly stored reel.",
+    "summary": "For warming up a track or wearing it out, from a gentle drift in pitch to a reel that sounds rescued from a flood. One large knob sets how unsteady the tape is, under a pair of turning reels.",
+    "description": "Pick one of two tape types, push the input, and add hiss or the faint echo that tape picks up from its neighbouring layer. Blend keeps some of the clean signal beside it.\n\nFour kinds of storage, from a studio closet to a hurricane, decide how the tape has aged, and Age sets how far it has gone. Lean on a reel with the mouse for a flange, or double-click the large knob to push the wobble past its normal range.",
+    "features": [
+      "Two tape types",
+      "Wow, flutter and drift on one knob",
+      "Four storage conditions with an Age control",
+      "Hiss, print-through and a dry blend",
+      "Flange by touching the reels",
+      "Reels can be folded away"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Lo-fi",
+      "Saturation"
+    ],
+    "notes": [
+      "Age does nothing until a storage condition is chosen.",
+      "The wobble and the dropouts are random, so two bounces of the same part will not be identical."
+    ]
+  },
+  "links": {
+    "website": "https://the-kiss-of-shame.vercel.app",
+    "manual": null,
+    "source": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/blob/v2.0.1/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "cf943ad4f148cfd0eec5f70e40560b6c2649990f01e1cbd30f9996b565a7b1b8",
+      "bytes": 71288,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 703,
+      "alt": "The The Kiss of Shame window: two large tape reels and a tape head above a dark, rusty panel with trim knobs, two level meters, small knobs for age, hiss and blend, and a big knob lit with a red upside-down cross.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.0.1",
+    "tag": "v2.0.1",
+    "publishedAt": "2026-06-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "The Kiss Of Shame",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "The Kiss Of Shame.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 121004273,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:506c7567:494c6f76",
+            "name": "The Kiss Of Shame",
+            "plugin": "The Kiss Of Shame"
+          }
+        ]
+      },
+      {
+        "name": "The Kiss Of Shame.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 121577016,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb494c6f76506c7567",
+            "name": "The Kiss Of Shame",
+            "plugin": "The Kiss Of Shame"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 298956091,
+          "sha256": "83e34af3b01394c2200f5494da81149faaa13e4c0249f761c5f04c266d89246e",
+          "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/releases/download/v2.0.1/TheKissOfShame-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "The Kiss Of Shame.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "The Kiss Of Shame.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2"
+      }
+    ]
+  }
+}
