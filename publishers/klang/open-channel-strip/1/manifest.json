@@ -1,0 +1,186 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/open-channel-strip",
+  "revision": 1,
+  "product": {
+    "name": "Open Channel Strip",
+    "maker": "Hamelatoire",
+    "tagline": "Filters, gate, EQ, compressor and colour in one channel strip.",
+    "summary": "For shaping a track from start to finish in one window, the way you would on a mixing desk. Each section can be switched off, and six colours range from clean to tape.",
+    "description": "The EQ has two shelves and two sweepable mids and can sit before or after the compressor. A graph draws the filters and EQ together.\n\nA simple view keeps the common knobs in front, and presets give you places to start from. You can also save presets of your own.",
+    "features": [
+      "High and low pass filters",
+      "Gate and four band EQ",
+      "Compressor with blend",
+      "Six saturation colours",
+      "Swappable EQ and compressor order",
+      "Stereo width and balance"
+    ],
+    "categories": [
+      "Effects",
+      "EQ",
+      "Compressor",
+      "Saturation"
+    ],
+    "notes": [
+      "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-channel-strip/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-channel-strip"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hamelatoire-plugins/open-channel-strip/blob/v0.6.0/COPYING"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "8fc9d8b1fb5442c6f2222f15e7b8e6f68192f18ba572a4ffff50b88ca7494ed9",
+      "bytes": 78918,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2360,
+      "height": 1280,
+      "alt": "The Open Channel Strip window: a dark panel with colour buttons on top, columns of knobs for filters, EQ, compressor and output, meters and a response curve.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.6.0",
+    "tag": "v0.6.0",
+    "publishedAt": "2026-12-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Open Channel Strip",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ChannelStrip.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 21157483,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.hamelatoire.channel-strip",
+            "name": "Open Channel Strip",
+            "plugin": "Open Channel Strip"
+          }
+        ]
+      },
+      {
+        "name": "ChannelStrip.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22023168,
+        "reportedVersion": "0.6.0",
+        "components": [
+          {
+            "nativeId": "61756678:43687374:486d6c74",
+            "name": "Open Channel Strip",
+            "plugin": "Open Channel Strip"
+          }
+        ]
+      },
+      {
+        "name": "ChannelStrip.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 21157483,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "48616d656c61746f697265436873745f",
+            "name": "Open Channel Strip",
+            "plugin": "Open Channel Strip"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 38744466,
+          "sha256": "0ca6f06726173c3bc5cbf9774692a33371173826ede342a255db5aae8c5391b2",
+          "url": "https://github.com/hamelatoire-plugins/open-channel-strip/releases/download/v0.6.0/open-channel-strip-plugins-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ChannelStrip.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ChannelStrip.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ChannelStrip.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hamelatoire-plugins/open-channel-strip",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hamelatoire-plugins/open-channel-strip"
+      }
+    ]
+  }
+}
