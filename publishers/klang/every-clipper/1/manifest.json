@@ -1,0 +1,179 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/every-clipper",
+  "revision": 1,
+  "product": {
+    "name": "Every Clipper",
+    "maker": "Anotr Fuckn Plugn",
+    "tagline": "Nine ways to clip a sound, side by side and at the same loudness.",
+    "summary": "For finding out which kind of clipping suits a drum bus, a bass or a finished mix. Every mode sits behind the same drive knob, and the level can stay equal so you compare the sound and not the volume.",
+    "description": "The modes run from hard and soft clipping through versions that favour the low end or one side of the wave, to folding shapes for sound design. Morph blends two of them.\n\nYou can listen to only what the clipper takes away, let it match the loudness of the input, and end with a limiter that holds the true peak under zero.",
+    "features": [
+      "Nine modes, and a blend of two",
+      "Equal level while you turn the drive",
+      "Listen to what is removed",
+      "Loudness matching",
+      "Loudness and clipping readouts",
+      "True peak limiter at the end"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Limiter",
+      "Mastering"
+    ],
+    "notes": [
+      "Looks for a new version by itself, at most once a day when its window opens. It asks GitHub and sends nothing about you. Turn it off in the menu under ‘Check for updates automatically’.",
+      "Adds about 8.5 ms of delay."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Creme74/Every-Clipper",
+    "manual": "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/docs/manual/Every%20Clipper%20Manual.pdf",
+    "source": "https://github.com/Creme74/Every-Clipper"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/LICENSE",
+      "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/THIRD_PARTY_NOTICES.md",
+      "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/design/fonts/OFL-FiraSans.txt",
+      "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/design/fonts/LICENSE-DejaVu.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Fira Sans font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "DejaVu Sans Mono font",
+        "licence": "Bitstream-Vera"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "cbc6f0041f18598dcb2d4a363be4bc1c5eb23922c35d2e7d8100f8f1378aa6a6",
+      "bytes": 36520,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 897,
+      "height": 354,
+      "alt": "The Every Clipper window: a brushed grey faceplate with a wide row of green, yellow and red lamps, a small oscilloscope, four cream knobs, green readouts and a red jewel lamp.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2026-11-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Every Clipper",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Every Clipper.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 23774485,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:4576436c:416e4670",
+            "name": "Every Clipper",
+            "plugin": "Every Clipper"
+          }
+        ]
+      },
+      {
+        "name": "Every Clipper.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 23819005,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb416e46704576436c",
+            "name": "Every Clipper",
+            "plugin": "Every Clipper"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 31582840,
+          "sha256": "4243310ed3cd2f2836f461359c59f2aa2a1f9f12491c8a3b0f7a8a3f7192b5f7",
+          "url": "https://github.com/Creme74/Every-Clipper/releases/download/v1.0.1/Every-Clipper-1.0.1.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Every Clipper.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Every Clipper.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Creme74/Every-Clipper",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Creme74/Every-Clipper"
+      }
+    ]
+  }
+}
