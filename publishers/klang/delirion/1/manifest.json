@@ -1,0 +1,165 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/delirion",
+  "revision": 1,
+  "product": {
+    "name": "Delirion",
+    "maker": "Igor Zinken",
+    "tagline": "Bends pitch and space in three bands, like a sound remembered in a fever.",
+    "summary": "For turning a pad, a voice or a loop into something seasick and dreamlike. It moves the pitch of the lows, mids and highs separately, then adds grit and a long room.",
+    "description": "Each band has two slow movements that can be linked or left to drift apart. Their direction can be reversed, and they can follow your tempo.\n\nDistortion and reverb colour the result, the reverb tail can be frozen and held, and a mix knob decides how far from the original you go.",
+    "features": [
+      "Three bands moved separately",
+      "Linkable slow movements",
+      "Tempo sync",
+      "Reverb freeze",
+      "Distortion",
+      "Dry and wet mix"
+    ],
+    "categories": [
+      "Modulation",
+      "Sound design",
+      "Ambient",
+      "Reverb"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/igorski/delirion",
+    "manual": null,
+    "source": "https://github.com/igorski/delirion"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/igorski/delirion/blob/1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "8556b9c4575962748e9b4b24fb8029fdfe1a0f21172e2a8dab724f42b2bf7e20",
+      "bytes": 18540,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 720,
+      "height": 415,
+      "alt": "The Delirion window: a dark, glitchy panel with a pink hand-drawn title, three triangles of knobs for low, mid and high, and a row for bottom, freeze and mix.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "1.1.0",
+    "publishedAt": "2026-02-05",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Delirion",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Delirion.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 7981661,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:44307070:49474f52",
+            "name": "Delirion",
+            "plugin": "Delirion"
+          }
+        ]
+      },
+      {
+        "name": "Delirion.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 8023347,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb49474f5244307070",
+            "name": "Delirion",
+            "plugin": "Delirion"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6617231,
+          "sha256": "3b9f4aa3b01d3b5e55577325bf7c7b7eb30bc5709537d838dfcf659a81a93022",
+          "url": "https://github.com/igorski/delirion/releases/download/1.1.0/delirion.1.1.0_macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Delirion.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        },
+        {
+          "bundle": "Delirion.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/igorski/delirion",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/igorski/delirion"
+      }
+    ]
+  }
+}
