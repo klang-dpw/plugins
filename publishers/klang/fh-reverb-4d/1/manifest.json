@@ -1,0 +1,140 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-reverb-4d",
+  "revision": 1,
+  "product": {
+    "name": "FH Reverb 4D",
+    "maker": "Faderhaus",
+    "tagline": "A reverb you furnish and walk around in.",
+    "summary": "For placing a voice, a drum kit or an amp in a room you can see. Drag the source and the listener through a 3D picture, and the reverb follows where they stand.",
+    "description": "There are fifteen places, from a studio, a church and a stairwell to a car, a forest and a concert hall. Change the size, the walls, floor and ceiling, and how much furniture stands in it, and the reverb changes with it.\n\nThe source can point in a direction, and you can listen as with your own ears or through microphones. If the sound already has reverb in it, that can be taken out first.",
+    "features": [
+      "Fifteen rooms and outdoor places",
+      "Source and listener placed by hand",
+      "Walls, floor, ceiling and furniture",
+      "Several instances can share a room",
+      "Removes reverb that is already there",
+      "No latency while that is off"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb",
+      "Sound design",
+      "Stereo"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "Removing old reverb adds about 45 ms of delay, and shortens sounds that ring for long."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-reverb-4d"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-reverb-4d/blob/v1.6.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "7d28e5454017fa3dce79285afee4e3cd402b5d6803610446cf07fc0f67fc6e9a",
+      "bytes": 63636,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "The FH Reverb 4D window: a furnished room seen in 3D with a source and a listener joined by lines, tiles for room types and materials at the right, and sliders along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.6.0",
+    "tag": "v1.6.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Reverb 4D",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Reverb 4D.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23401424,
+        "reportedVersion": "1.6.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617952763344",
+            "name": "FH Reverb 4D",
+            "plugin": "FH Reverb 4D"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10372937,
+          "sha256": "8df310882318732f5698e15aaeb42f6f77e5217412cf15f8f291d9c94c954279",
+          "url": "https://github.com/Faderhaus-vst/fh-reverb-4d/releases/download/v1.6.0/FHReverb4D-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Reverb 4D.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-reverb-4d",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-reverb-4d"
+      }
+    ]
+  }
+}
