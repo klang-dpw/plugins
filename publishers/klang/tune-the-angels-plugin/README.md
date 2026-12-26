@@ -1,0 +1,68 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Tune the Angels
+
+**Four singing angels who sing the words you type.**
+
+![The Tune the Angels window: four simple angels in blue, green, pink and gold under a round church window, two square maps for the voice at the right and a keyboard with coloured keys below.](<1/media/tune-the-angels.webp>)
+
+For a small choir that sings your own lyrics from a keyboard. Type the words and play chords, let them hold plain vowels for a pad, or have them speak a line on every key.
+
+No recordings are used: each of the four voices is worked out from lungs, vocal folds and mouth, so breath, age, purity and vibrato can all be turned. Play a melody with one finger and the others add their parts, up to a four-part hymn.
+
+Words can be timed to the bars of your song, and eight languages are understood. The choir stands in a cathedral you can make as large as you like, and a stage shows them singing. A playful mode rewards well-tuned chords.
+
+## What it offers
+
+- Bass, tenor, alto and soprano
+- Sings, hums or speaks
+- Eight languages, church Latin among them
+- Harmony from one finger
+- Cathedral reverb in 13 sizes
+- A stage in 3D
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | mtyas |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Instrument: Vocals, Physical modelling |
+| Licence | [MIT](<https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/LICENSE>) |
+| Copyright | Copyright (c) 2026 Matthew Tyas |
+| Parts under other terms | JUCE 8: AGPL-3.0; CHIMERA vocal synth: MIT; CMU Pronouncing Dictionary: BSD-2-Clause |
+| Version | 1.1.0, of 2026-12-25 |
+| Website | [mtyas.com](<https://mtyas.com>) |
+| Manual | [github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/docs/MANUAL.md](<https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/docs/MANUAL.md>) |
+| Source | [github.com/mtyas/tune-the-angels-plugin](<https://github.com/mtyas/tune-the-angels-plugin>) |
+| Formats | CLAP, AU, VST3 |
+| Its maker also has | Standalone |
+| Oldest macOS | 11.0 |
+| Newer versions are looked for at | [github.com/mtyas/tune-the-angels-plugin](<https://github.com/mtyas/tune-the-angels-plugin>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 58 MB |
+| Package | `klang/tune-the-angels-plugin`, revision 1 |
+
+## Good to know
+
+- Four computed voices can ask a lot of the processor. The Classic quality is the lighter one.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `TuneTheAngels-macos.zip` from [github.com/mtyas/tune-the-angels-plugin/releases/download/v1.1.0/TuneTheAngels-macos.zip](<https://github.com/mtyas/tune-the-angels-plugin/releases/download/v1.1.0/TuneTheAngels-macos.zip>), 35 MB<br>SHA-256 `47309f3c728f42500b89cf1c63515b2176032125e0acbd6a77121b6616dcf5ea`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `Tune the Angels.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
+   - `Tune the Angels.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `Tune the Angels.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `Tune the Angels.clap` | Tune the Angels | `com.mtyas.tunetheangels` | 1.1.0 | By no developer (ad-hoc) |
+| `Tune the Angels.component` | Tune the Angels | `61756d75:5474416e:4d747973` | 1.1.0 | By no developer (ad-hoc) |
+| `Tune the Angels.vst3` | Tune the Angels | `abcdef019182faeb4d7479735474416e` | 1.1.0 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

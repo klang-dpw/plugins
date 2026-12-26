@@ -1,0 +1,201 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tune-the-angels-plugin",
+  "revision": 1,
+  "product": {
+    "name": "Tune the Angels",
+    "maker": "mtyas",
+    "tagline": "Four singing angels who sing the words you type.",
+    "summary": "For a small choir that sings your own lyrics from a keyboard. Type the words and play chords, let them hold plain vowels for a pad, or have them speak a line on every key.",
+    "description": "No recordings are used: each of the four voices is worked out from lungs, vocal folds and mouth, so breath, age, purity and vibrato can all be turned. Play a melody with one finger and the others add their parts, up to a four-part hymn.\n\nWords can be timed to the bars of your song, and eight languages are understood. The choir stands in a cathedral you can make as large as you like, and a stage shows them singing. A playful mode rewards well-tuned chords.",
+    "features": [
+      "Bass, tenor, alto and soprano",
+      "Sings, hums or speaks",
+      "Eight languages, church Latin among them",
+      "Harmony from one finger",
+      "Cathedral reverb in 13 sizes",
+      "A stage in 3D"
+    ],
+    "categories": [
+      "Instrument",
+      "Vocals",
+      "Physical modelling"
+    ],
+    "notes": [
+      "Four computed voices can ask a lot of the processor. The Classic quality is the lighter one."
+    ]
+  },
+  "links": {
+    "website": "https://mtyas.com",
+    "manual": "https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/tune-the-angels-plugin"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/LICENSE",
+      "https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/CREDITS.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Matthew Tyas",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "CHIMERA vocal synth",
+        "licence": "MIT"
+      },
+      {
+        "name": "CMU Pronouncing Dictionary",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "0466071bb507ea9f042ad6cd85a01bfa36755302709ee03d9a199d9dd8416aeb",
+      "bytes": 55340,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 820,
+      "alt": "The Tune the Angels window: four simple angels in blue, green, pink and gold under a round church window, two square maps for the voice at the right and a keyboard with coloured keys below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Tune the Angels",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Tune the Angels.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 19468799,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.tunetheangels",
+            "name": "Tune the Angels",
+            "plugin": "Tune the Angels"
+          }
+        ]
+      },
+      {
+        "name": "Tune the Angels.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 19409039,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:5474416e:4d747973",
+            "name": "Tune the Angels",
+            "plugin": "Tune the Angels"
+          }
+        ]
+      },
+      {
+        "name": "Tune the Angels.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 19473648,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d7479735474416e",
+            "name": "Tune the Angels",
+            "plugin": "Tune the Angels"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 34560489,
+          "sha256": "47309f3c728f42500b89cf1c63515b2176032125e0acbd6a77121b6616dcf5ea",
+          "url": "https://github.com/mtyas/tune-the-angels-plugin/releases/download/v1.1.0/TuneTheAngels-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Tune the Angels.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Tune the Angels.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Tune the Angels.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/tune-the-angels-plugin",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/tune-the-angels-plugin"
+      }
+    ]
+  }
+}
