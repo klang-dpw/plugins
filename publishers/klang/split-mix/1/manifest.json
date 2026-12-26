@@ -1,0 +1,209 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/split-mix",
+  "revision": 1,
+  "product": {
+    "name": "Split Mix",
+    "maker": "Noise Meld",
+    "tagline": "Plays one synth three ways at once: clean, through an amp and in a room.",
+    "summary": "For a synth or a drum machine that sounds too clean and too near. Three big bars blend the plain sound with a guitar amp and a real room, so it gains dirt and air without losing its shape.",
+    "description": "Six amps, three cabinets and six rooms are built in, and all three layers are kept in step so nothing thins out. The room can be stretched, and level matching keeps you from being fooled by loudness.\n\nInstead of the built-in ones you can load your own amp captures, room recordings or even other plugins. Two versions can be faded into each other, and every side has its own undo.",
+    "features": [
+      "Three mix bars: clean, amp and room",
+      "Six amps, three cabinets, six rooms",
+      "Room size, distance and stretch",
+      "Loads your own plugins and captures",
+      "Fade between A and B",
+      "Matched level"
+    ],
+    "categories": [
+      "Amp",
+      "Reverb",
+      "Saturation",
+      "Sound design"
+    ],
+    "notes": [
+      "If you load your own plugins into it, it first checks the ones on your Mac in a small helper program.",
+      "It can be controlled by scripts or an AI assistant on the same computer. That is off until you turn it on."
+    ]
+  },
+  "links": {
+    "website": "https://noisemeld.gumroad.com/l/split-mix",
+    "manual": "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/docs/user-guide.md",
+    "source": "https://github.com/NoiseMeldOrg/split-mix"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/LICENSE",
+      "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/THIRD_PARTY.md",
+      "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/design/content-permissions.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Room recordings, Ruhr University Bochum",
+        "licence": "CC-BY-SA-4.0"
+      },
+      {
+        "name": "Amp models and cabinets, ToneTinkerer",
+        "licence": "MIT"
+      },
+      {
+        "name": "4x12 cabinet, Jester Dyne Productions",
+        "licence": "CC0-1.0"
+      },
+      {
+        "name": "Outfit and Unbounded fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "664e650c8262c98682b183a4ec16e1c4120aa019dd817c1a1b09f71aff97b1c6",
+      "bytes": 63642,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 736,
+      "alt": "The Split Mix window: a pale grey page of soft raised buttons with three tall bars in black, orange and blue at the right, amp controls at the top left and room controls below them.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-07",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Split Mix",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Split Mix.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 39727367,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.noisemeld.splitmix",
+            "name": "Split Mix",
+            "plugin": "Split Mix"
+          }
+        ]
+      },
+      {
+        "name": "Split Mix.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 39908286,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d66:53706d78:4e6d6c64",
+            "name": "Split Mix",
+            "plugin": "Split Mix"
+          }
+        ]
+      },
+      {
+        "name": "Split Mix.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 39980278,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4e6d6c6453706d78",
+            "name": "Split Mix",
+            "plugin": "Split Mix"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 63805275,
+          "sha256": "4956e6f0de8456dce8613b8dbdaadc32618a8dde883515fdb7214ea44a93b681",
+          "url": "https://github.com/NoiseMeldOrg/split-mix/releases/download/v1.0.0/Split-Mix-1.0.0-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Split Mix.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "P8PLTH44DF"
+        },
+        {
+          "bundle": "Split Mix.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "P8PLTH44DF"
+        },
+        {
+          "bundle": "Split Mix.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "P8PLTH44DF"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/NoiseMeldOrg/split-mix",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/NoiseMeldOrg/split-mix"
+      }
+    ]
+  }
+}
