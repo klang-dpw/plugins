@@ -494,6 +494,14 @@
       "why": "It is GPL-3.0-or-later: the licence file was read at the release. GitHub’s own guess doesn’t recognise the file.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/diapason",
+      "check": "form.picture",
+      "about": "media fcfb313f1e8c",
+      "why": "The plugin’s window really is this small. The picture shows all of it at its own size.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
