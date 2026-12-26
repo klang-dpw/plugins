@@ -28,7 +28,7 @@ Mutate changes the patch at random, a little or a lot, and keeps it audible. Wha
 | Maker | Dino Paskvan |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer, Analog |
-| Licence | [AGPL-3.0](<https://github.com/dpskvn/pathogen/blob/v1.0.0/plugin/LICENSE>) |
+| Licence | [AGPL-3.0](<https://github.com/dpskvn/pathogen/blob/v1.0.0/plugin/LICENSE>); its source is under MIT |
 | Parts under other terms | Synth core and interface: MIT; JUCE 9: AGPL-3.0; Anton, Fira Sans and Anonymous Pro fonts: OFL-1.1 |
 | Version | 1.0.0, of 2026-12-17 |
 | Website | [github.com/dpskvn/pathogen](<https://github.com/dpskvn/pathogen>) |

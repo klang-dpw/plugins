@@ -30,7 +30,7 @@
   },
   "licence": {
     "plugin": "AGPL-3.0",
-    "source": "AGPL-3.0",
+    "source": "MIT",
     "texts": [
       "https://github.com/dpskvn/pathogen/blob/v1.0.0/plugin/LICENSE",
       "https://github.com/dpskvn/pathogen/blob/v1.0.0/LICENSE",
