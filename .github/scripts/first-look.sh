@@ -62,7 +62,7 @@ while IFS= read -r -d '' bundle; do
     [ -s "$as.play.json" ] || echo "{\"problem\":\"It ended with $code and said nothing.\"}" > "$as.play.json"
     [[ $bundle == *.vst3 ]] || continue
     mkdir -p "$work/picture"
-    if "$host" picture "$bundle" "$native" "$work/picture" < /dev/null > "$as.picture.json" 2> "$as.picture.txt"; then
+    if "$host" picture --sharp "$bundle" "$native" "$work/picture" < /dev/null > "$as.picture.json" 2> "$as.picture.txt"; then
       picture="$found/pictures/$(basename "$name" .vst3 | tr 'A-Z ' 'a-z-').png"
       mv "$work/picture/picture.png" "$picture"
       # As wide as the others in the catalog, at most.

@@ -1,0 +1,7 @@
+klang/the-calm https://github.com/wn6134/the-calm/releases/download/v1.0/TheCalm-1.0-macOS.pkg
+klang/krunch https://github.com/hollance/krunch/releases/download/v1.0.1/Krunch-v1.0.1.zip
+klang/keystone https://github.com/deadlyAman/keystone/releases/download/v1.1.0/Keystone-1.1.0-macOS.zip
+klang/decorator https://github.com/alejandrozarco/decorator/releases/download/v0.1.0/Decorator-AU-macOS.zip https://github.com/alejandrozarco/decorator/releases/download/v0.1.0/Decorator-VST3-macOS.zip
+klang/syrene https://github.com/xandertaylorx/syrene/releases/download/v1.1.0/Syrene-macOS.zip
+klang/wetreverb https://github.com/yonie/WetReverb/releases/download/v1.3.1/WetReverb-v1.3.1.zip
+klang/open-tine https://github.com/ytkimirti/open-tine/releases/download/v1.1.0/Open-Tine-macOS.zip

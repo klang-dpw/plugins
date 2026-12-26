@@ -1,0 +1,22 @@
+name: Pictures trial
+on: { push: { branches: [pictures-trial] } }
+permissions: { contents: read }
+jobs:
+  look:
+    strategy: { fail-fast: false, matrix: { mac: [macos-15-intel, macos-26] } }
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: ./.github/actions/tool
+      - run: command -v cwebp > /dev/null || brew install --quiet webp
+      - run: |
+          export KLANG_TEST_HOST="$RUNNER_TEMP/klang-feed/host/build/klang-test-host"
+          system_profiler SPDisplaysDataType || true
+          while read -r id files; do
+            bash .github/scripts/first-look.sh "$RUNNER_TEMP/look/${id#*/}" "$id" $files < /dev/null || echo "none: $id"
+          done < .github/pictures.txt
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: "pictures-${{ matrix.mac }}", path: "${{ runner.temp }}/look", if-no-files-found: ignore, retention-days: 5 }
