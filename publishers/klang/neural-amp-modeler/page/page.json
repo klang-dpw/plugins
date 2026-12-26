@@ -19,6 +19,37 @@
     ],
     "notes": [
       "The plugin arrives without models. It passes the sound through until one is loaded."
+    ],
+    "goodFor": [
+      "Playing guitar through a captured amp",
+      "Re-amping a dry take after recording",
+      "Trying amps and cabinets without the gear"
+    ],
+    "controls": [
+      {
+        "name": "Input",
+        "does": "Sends a stronger signal into the loaded model."
+      },
+      {
+        "name": "Threshold",
+        "does": "Makes the noise gate close on louder sounds."
+      },
+      {
+        "name": "Bass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Middle",
+        "does": "Brings the middle range forward."
+      },
+      {
+        "name": "Treble",
+        "does": "Adds more top end."
+      },
+      {
+        "name": "Output",
+        "does": "Makes the result louder."
+      }
     ]
   },
   "links": {
@@ -30,8 +61,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Neural Amp Modeler window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark panel with six knobs in a row for input, gate threshold, bass, middle, treble and output, blue switches for noise gate and EQ, and two file slots for model and cabinet below.",
+      "credit": "Klang",
+      "caption": "Load an amp model and a cabinet in the two slots at the bottom."
     }
   ],
   "sounds": []

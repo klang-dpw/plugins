@@ -21,6 +21,41 @@
     "notes": [
       "Linear phase adds delay.",
       "On first opening it asks whether to look for new versions online. It stays off unless you say yes."
+    ],
+    "goodFor": [
+      "A mix that should sit closer to a reference",
+      "Takes recorded on different days that don’t match",
+      "Saving a tone match as an impulse response"
+    ],
+    "controls": [
+      {
+        "name": "Amount",
+        "does": "Applies more of the learned curve to your sound."
+      },
+      {
+        "name": "Smoothing",
+        "does": "Rounds off the fine detail in the correction curve."
+      },
+      {
+        "name": "Low Freq",
+        "does": "Raises the lowest pitch that the match reaches."
+      },
+      {
+        "name": "High Freq",
+        "does": "Raises the highest pitch that the match reaches."
+      },
+      {
+        "name": "Phase",
+        "does": "Chooses no added delay, or keeping the timing of waves intact."
+      },
+      {
+        "name": "Running",
+        "does": "Keeps updating the match from the last few seconds you played."
+      },
+      {
+        "name": "Output",
+        "does": "Makes the result louder or quieter."
+      }
     ]
   },
   "links": {
@@ -32,8 +67,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The AURA window: a large spectrum graph showing the current sound, the reference and the correction curve with two band handles, and controls for phase, amount, smoothing and output.",
-      "credit": "Klang"
+      "alt": "A dark window with a large spectrum graph in blue-grey lines, a row below for learning the current and reference sounds and matching, and sliders for phase, amount, smoothing and link along the bottom.",
+      "credit": "Klang",
+      "caption": "Learn your sound and the reference in the middle row, then press Match."
     }
   ],
   "sounds": []

@@ -18,7 +18,22 @@
       "Metering",
       "Utility"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Watching level while other windows fill the screen",
+      "Setting levels by a slow needle",
+      "Keeping a meter on every mono or stereo track"
+    ],
+    "controls": [
+      {
+        "name": "Reference Level",
+        "does": "Raising it makes the needles read lower for the same signal."
+      },
+      {
+        "name": "Theme",
+        "does": "Switches the dials between dark and light."
+      }
+    ]
   },
   "links": {
     "website": "https://jun-murakami.web.app/#tinyVu",
@@ -29,8 +44,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The TinyVU window: two analog-style VU meters side by side on dark dials with red upper ranges, under a thin bar with the reference level and a theme button.",
-      "credit": "Klang"
+      "alt": "A small grey-blue window with two dark VU dials marked L and R, each with a thin red needle, a red upper range and a red lamp.",
+      "credit": "Klang",
+      "caption": "Two needles for left and right, with the reference level in the bar above."
     }
   ],
   "sounds": []

@@ -21,6 +21,29 @@
     ],
     "notes": [
       "Turning oversampling on can change the tone, not only how clean it is."
+    ],
+    "goodFor": [
+      "Roughing up a clean drum loop",
+      "Adding grit to a polite synth",
+      "Darkening a part while keeping some bite"
+    ],
+    "controls": [
+      {
+        "name": "Krunch",
+        "does": "Filters more of the top away and adds grit."
+      },
+      {
+        "name": "Mix",
+        "does": "Lets more of the filtered sound through, less of the dry."
+      },
+      {
+        "name": "Output",
+        "does": "Makes up for level lost in the filter."
+      },
+      {
+        "name": "Oversample",
+        "does": "Gives a cleaner result, and can change the tone."
+      }
     ]
   },
   "links": {
@@ -32,9 +55,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Krunch window: a dark panel with a large coloured arc knob labelled Krunch, two small sliders for mix and output above it, and two small buttons in the middle.",
-      "credit": "Klang"
+      "alt": "A small dark panel with a large arc knob labelled Krunch, coloured pink to orange, two short blue sliders for mix and output above it and two small buttons inside it.",
+      "credit": "Klang",
+      "caption": "The big arc is the one main control, with mix and output above it."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The kit turns darker and grittier.",
+      "set": [
+        "Krunch=80%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Synth bass",
+      "listen": "Grit on the bass, with dry top mixed back.",
+      "set": [
+        "Krunch=90%",
+        "Mix=70%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd.flac",
+          "sha256": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd"
+        },
+        "from": 0,
+        "seconds": 5.81,
+        "bpm": 124,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

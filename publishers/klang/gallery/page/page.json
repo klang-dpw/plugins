@@ -23,6 +23,42 @@
     "notes": [
       "Comes with no cabinet responses. Bring your own.",
       "On first opening it asks whether to look for new versions online. It stays off unless you say yes."
+    ],
+    "goodFor": [
+      "Blending your own speaker cabinet captures",
+      "Mixing close and room responses of a cabinet",
+      "Comparing how captured cabinets differ",
+      "Saving a blend as one impulse response"
+    ],
+    "controls": [
+      {
+        "name": "Blend X",
+        "does": "Moves the blend point to the right, changing the balance of cabinets."
+      },
+      {
+        "name": "Blend Y",
+        "does": "Moves the blend point along the other axis of the pad."
+      },
+      {
+        "name": "IR 1 Low Cut",
+        "does": "Removes more of the low end from the first cabinet."
+      },
+      {
+        "name": "IR 3 High Cut",
+        "does": "Raising it lets more treble through the third cabinet."
+      },
+      {
+        "name": "IR 1 Align",
+        "does": "Shifts the first cabinet in time against the others."
+      },
+      {
+        "name": "Routing",
+        "does": "Chooses whether cabinets run in parallel, as two chains or in series."
+      },
+      {
+        "name": "Output",
+        "does": "Raises the overall level."
+      }
     ]
   },
   "links": {
@@ -34,8 +70,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The GALLERY window with four cabinets loaded: their coloured frequency curves in one graph, a square blend pad and four rows of controls. An earlier version",
-      "credit": "Céline Audio (AGPL-3.0)"
+      "alt": "A wide black window with a file library and a square blend pad on the left, a large graph of coloured and white frequency curves, and four rows of cabinet settings below.",
+      "credit": "Céline Audio (AGPL-3.0)",
+      "caption": "Coloured curves show each cabinet and the white one the result; the blend pad sits lower left."
     }
   ],
   "sounds": []

@@ -21,6 +21,38 @@
     ],
     "notes": [
       "Press Learn and play the song, or its loudest half minute, before judging the result."
+    ],
+    "goodFor": [
+      "A first master without building a chain",
+      "Bringing a song to a streaming loudness",
+      "Comparing a master fairly with the mix",
+      "Seeing which processing a mix was given"
+    ],
+    "controls": [
+      {
+        "name": "Style",
+        "does": "Chooses the character the master leans toward."
+      },
+      {
+        "name": "Intensity",
+        "does": "Makes the processing act more strongly."
+      },
+      {
+        "name": "Target",
+        "does": "Chooses the loudness the master aims for."
+      },
+      {
+        "name": "Ceiling",
+        "does": "Raising it lets the limiter allow higher peaks."
+      },
+      {
+        "name": "Compare (original, same loudness)",
+        "does": "Switched on, plays your original at the same loudness."
+      },
+      {
+        "name": "Hear it as",
+        "does": "Lets you audition the master as a chosen service would play it."
+      }
     ]
   },
   "links": {
@@ -32,8 +64,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Lacquer window: a drawn record on the left, style buttons, three large knobs, loudness readings, a tone graph and a list of what was done.",
-      "credit": "Klang"
+      "alt": "A pale grey-green window with a large drawn record on the left, six style buttons and three black knobs on the right, a dark loudness panel, and two boxes along the bottom.",
+      "credit": "Klang",
+      "caption": "Pick a style and target at the top; the lower right box lists what was done."
     }
   ],
   "sounds": []

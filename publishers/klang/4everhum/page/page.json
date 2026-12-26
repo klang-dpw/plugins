@@ -24,6 +24,41 @@
       "The window and the manual are in Spanish only.",
       "It does not work live: record first, then drag. It goes on the microphone’s track as an effect.",
       "One melody line at a time, no chords."
+    ],
+    "goodFor": [
+      "A tune you can sing but not play",
+      "Catching a melody idea before it slips away",
+      "Turning a whistled hook into a synth line"
+    ],
+    "controls": [
+      {
+        "name": "Sensibilidad",
+        "does": "Makes the note detection more sensitive."
+      },
+      {
+        "name": "Nota mínima",
+        "does": "Sets a longer shortest note, so brief blips are dropped."
+      },
+      {
+        "name": "Tonalidad",
+        "does": "Chooses the key your notes are read in."
+      },
+      {
+        "name": "Escala",
+        "does": "Chooses the scale that the notes are moved to."
+      },
+      {
+        "name": "Cuantizar",
+        "does": "Chooses the rhythmic grid that notes are moved to."
+      },
+      {
+        "name": "Fuerza",
+        "does": "Pulls the notes more firmly onto the grid."
+      },
+      {
+        "name": "Octava",
+        "does": "Moves all the notes up by octaves."
+      }
     ]
   },
   "links": {
@@ -35,8 +70,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The 4EVERHUM window: a black and red header above a sheet of speckled paper with a small piano roll of red notes, a red record button, a black drag bar and knobs for detection and music.",
-      "credit": "Klang"
+      "alt": "A window with a black header, a red record button and a sheet of speckled paper. Knobs, menus and octave buttons fill the lower part of the sheet.",
+      "credit": "Klang",
+      "caption": "Record with the red button; your notes appear on the paper, above the settings."
     }
   ],
   "sounds": []

@@ -22,6 +22,33 @@
       "It delays the sound by up to 200 ms, depending on how far apart the tracks may lie. The host makes up for it.",
       "Needs the other track sent to its sidechain.",
       "On first opening it asks whether it may share usage and crash data, and whether it may check for new versions. Both are off unless you say yes, and can be changed under the gear button."
+    ],
+    "goodFor": [
+      "Close and room mics that sound thin together",
+      "Two drum microphones that fight each other",
+      "An amp recorded from two distances"
+    ],
+    "controls": [
+      {
+        "name": "Capture",
+        "does": "Switched on, it listens to both tracks and finds the offset."
+      },
+      {
+        "name": "Manual Trim",
+        "does": "Nudges the track later, on top of the offset it found."
+      },
+      {
+        "name": "Polarity",
+        "does": "Chooses whether polarity is picked automatically, kept normal or flipped."
+      },
+      {
+        "name": "Max Shift",
+        "does": "Allows for tracks that lie farther apart in time."
+      },
+      {
+        "name": "Alignment On",
+        "does": "Switches the time correction on."
+      }
     ]
   },
   "links": {
@@ -33,8 +60,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ConjureAlign window: a status line with a green Capture button, two overlaid waveforms, a match graph with one marked peak below, and a row of align, polarity, trim, gate and max shift controls.",
-      "credit": "ConjureDSP (GPL-3.0)"
+      "alt": "A dark window with a status line and green Capture button, a sand-coloured waveform in the upper graph, a lower graph with one tall peak, and controls along the bottom.",
+      "credit": "ConjureDSP (GPL-3.0)",
+      "caption": "The single peak in the lower graph marks the time offset that was detected."
     }
   ],
   "sounds": []

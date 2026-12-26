@@ -23,6 +23,46 @@
       "It is silent until you open a recording or capture some sound in its window.",
       "It has not changed since 2022.",
       "A slow Mac may need a smaller FFT size."
+    ],
+    "goodFor": [
+      "Ambient beds made from a few seconds of sound",
+      "Long evolving textures for film scenes",
+      "Holding one moment as a drone",
+      "Sound design that transforms a recording beyond recognition"
+    ],
+    "controls": [
+      {
+        "name": "Capture",
+        "does": "Switched on, records the sound passing through the track."
+      },
+      {
+        "name": "Stretch amount",
+        "does": "Draws the sound out longer and slower."
+      },
+      {
+        "name": "Pitch shift",
+        "does": "Raises the pitch of the stretched sound."
+      },
+      {
+        "name": "Frequency spread",
+        "does": "Smears the sound across neighbouring frequencies."
+      },
+      {
+        "name": "1 octave up level",
+        "does": "Adds more of a copy an octave higher."
+      },
+      {
+        "name": "Filter low",
+        "does": "Removes more of the low end when the filter is enabled."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the present moment for as long as it is on."
+      },
+      {
+        "name": "Main volume",
+        "does": "Raises the output level."
+      }
     ]
   },
   "links": {
@@ -34,8 +74,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The PaulXStretch window: rows of purple sliders over a chain of effects and an empty space for a recording",
-      "credit": "Klang"
+      "alt": "A dark window with rows of purple and blue sliders, a chain of effect boxes joined by arrows, and an empty black waveform area reading No file loaded.",
+      "credit": "Klang",
+      "caption": "Stretch amount sits near the top, and the order of effects runs above the waveform area."
     }
   ],
   "sounds": []

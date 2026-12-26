@@ -23,6 +23,42 @@
     "notes": [
       "It makes MIDI, not sound. The small preview synth is only for trying it out.",
       "Some hosts pass on no MIDI from an Audio Unit instrument. Use the VST3 there."
+    ],
+    "goodFor": [
+      "Ambient beds that go on for hours",
+      "Slow music for sleep, focus or meditation",
+      "Feeding several synths with one shared harmony",
+      "Sketching drones and capturing them as MIDI"
+    ],
+    "controls": [
+      {
+        "name": "Play",
+        "does": "Starts and stops the music."
+      },
+      {
+        "name": "Density",
+        "does": "Makes the parts play more notes."
+      },
+      {
+        "name": "Motion",
+        "does": "Makes the music move more."
+      },
+      {
+        "name": "Tension",
+        "does": "Makes the harmony tenser."
+      },
+      {
+        "name": "Scale",
+        "does": "Changes the scale that all parts share."
+      },
+      {
+        "name": "Tempo",
+        "does": "Makes everything move faster."
+      },
+      {
+        "name": "Variation",
+        "does": "Picks another set of notes that you can return to."
+      }
     ]
   },
   "links": {
@@ -34,8 +70,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The orrery window: a list of moods on the left, coloured dots circling a glowing chord name in the middle, and five shape controls on the right.",
-      "credit": "Klang"
+      "alt": "A dark blue window with a list of moods at the left, coloured dots on rings around a glowing chord name in the middle, five shape knobs at the right and eight part switches below.",
+      "credit": "Klang",
+      "caption": "Pick a mood at the left, then nudge the shape knobs at the right."
     }
   ],
   "sounds": []

@@ -22,6 +22,42 @@
     "notes": [
       "It makes MIDI, not sound. The preview synth is only for trying it out.",
       "Some hosts pass on no MIDI from an Audio Unit instrument. Use the VST3 there. The maker’s own download also has an Audio Unit MIDI effect, which isn’t installed here."
+    ],
+    "goodFor": [
+      "Techno or house patterns from one chord",
+      "Slowly shifting ambient arpeggios",
+      "Feeding four synths with interlocking lines",
+      "Jamming chord changes with one or two keys"
+    ],
+    "controls": [
+      {
+        "name": "Layer 1 Pattern",
+        "does": "Chooses the order in which the first layer plays notes."
+      },
+      {
+        "name": "Layer 1 Rate",
+        "does": "Sets how fast the first layer steps."
+      },
+      {
+        "name": "Layer 1 Length",
+        "does": "Sets how many steps pass before the first layer repeats."
+      },
+      {
+        "name": "Layer 1 Gate",
+        "does": "Makes the first layer’s notes last longer."
+      },
+      {
+        "name": "Complete",
+        "does": "Fills out a chord from the keys you hold."
+      },
+      {
+        "name": "Harmony",
+        "does": "Switches between your chords and ones it walks through itself."
+      },
+      {
+        "name": "Latch",
+        "does": "Keeps the chord going after you let go."
+      }
     ]
   },
   "links": {
@@ -33,8 +69,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The valence window: coloured orbits around a cluster of spheres like an atom, with shape controls, layer switches and harmony settings on the right.",
-      "credit": "Klang"
+      "alt": "A dark blue window with coloured orbits around a glowing centre like an atom at the left, and shape knobs, four layer switches and harmony settings at the right.",
+      "credit": "Klang",
+      "caption": "The orbits are the layers; the count at the top tells when they line up again."
     }
   ],
   "sounds": []

@@ -21,6 +21,21 @@
       "The models are under a licence for non-commercial use only (CC BY-NC 4.0). The plugin itself is free software.",
       "The two larger models want a fast graphics processor.",
       "It goes online to download models and to look for updates."
+    ],
+    "goodFor": [
+      "Working out the notes of a recording",
+      "Getting parts of a band recording as MIDI",
+      "Turning a played idea into editable notes"
+    ],
+    "controls": [
+      {
+        "name": "Mix",
+        "does": "Moves playback from the original recording toward the transcribed notes."
+      },
+      {
+        "name": "Master Gain",
+        "does": "Raises the playback level."
+      }
     ]
   },
   "links": {
@@ -32,8 +47,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The NeuralNote window with a song in it: its waveform above, and the notes it found below, in one colour for each instrument",
-      "credit": "Damien Ronssin (Apache-2.0)"
+      "alt": "A dark window listing four instruments on the left, a grey waveform across the top, and a piano roll of teal, blue, purple and grey notes beside a keyboard.",
+      "credit": "Damien Ronssin (Apache-2.0)",
+      "caption": "Each instrument has its own colour in the piano roll, under the recording's waveform."
     }
   ],
   "sounds": []

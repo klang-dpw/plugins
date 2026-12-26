@@ -19,6 +19,42 @@
     ],
     "notes": [
       "No Audio Unit is published, so Logic Pro cannot use it."
+    ],
+    "goodFor": [
+      "Drawing a distortion curve of your own",
+      "Seeing how a curve shape creates harmonics",
+      "Distortion that changes shape under automation",
+      "Treating positive and negative halves differently"
+    ],
+    "controls": [
+      {
+        "name": "Pre Gain",
+        "does": "Pushes the signal further along the curve."
+      },
+      {
+        "name": "H Warp Type",
+        "does": "Chooses how the whole curve is bent or skewed sideways."
+      },
+      {
+        "name": "H Warp Amount",
+        "does": "Warps the curve more strongly sideways."
+      },
+      {
+        "name": "V Warp Amount",
+        "does": "Warps the curve more strongly up and down."
+      },
+      {
+        "name": "Bipolar Mode",
+        "does": "Chooses whether the two halves of the wave are shaped separately."
+      },
+      {
+        "name": "Wet",
+        "does": "Lets more of the shaped signal through."
+      },
+      {
+        "name": "Post Gain",
+        "does": "Raises the level after the shaping."
+      }
     ]
   },
   "links": {
@@ -30,8 +66,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Wolf Shaper window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark window with a large grid marked In and Out, crossed by a straight magenta line from corner to corner, and a row of knobs and switches below.",
+      "credit": "Klang",
+      "caption": "The line in the grid is the curve; here it is still straight, so nothing is distorted."
     }
   ],
   "sounds": []

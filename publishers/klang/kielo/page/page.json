@@ -24,6 +24,12 @@
       "The recording is saved in your project, about 14 MB for each minute.",
       "If you move the clip or change the tempo, capture it again.",
       "No Audio Unit, so Logic Pro and GarageBand can’t load it."
+    ],
+    "goodFor": [
+      "A vocal take that is nearly right",
+      "Moving a few sour notes into place",
+      "Taming vibrato or drift on one note",
+      "Tightening a sung line to the beat"
     ]
   },
   "links": {
@@ -35,8 +41,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Kielo window: a leaf-green piano roll with white, bell-like notes that turn amber where they are off pitch, a waveform on top and sliders for the chosen note below.",
-      "credit": "Coleman (GPL-3.0)"
+      "alt": "A pale and dark green window with a waveform strip on top, a piano roll of white and orange note shapes with pitch lines in the middle, and sliders for the chosen note below.",
+      "credit": "Coleman (GPL-3.0)",
+      "caption": "Drag the notes on the piano roll; the sliders below shape the one you chose."
     }
   ],
   "sounds": []

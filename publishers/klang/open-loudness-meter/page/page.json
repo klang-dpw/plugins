@@ -20,6 +20,34 @@
     ],
     "notes": [
       "It changes the level of the sound when Output or Auto-gain is used. Set Output back to 0 dB before printing if you only wanted to measure."
+    ],
+    "goodFor": [
+      "Checking a mix before you send it out",
+      "Getting a podcast to the right level",
+      "Meeting a broadcast or streaming loudness target",
+      "Measuring a long programme from start to end"
+    ],
+    "controls": [
+      {
+        "name": "Target",
+        "does": "Sets a louder goal for the readings to be drawn against."
+      },
+      {
+        "name": "Output gain",
+        "does": "Raises the level of the sound that passes through."
+      },
+      {
+        "name": "Units",
+        "does": "Chooses relative loudness units or absolute ones."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses how wide a range the loudness scale covers."
+      },
+      {
+        "name": "Reset on play",
+        "does": "Switched on, starts the measurement afresh when playback starts."
+      }
     ]
   },
   "links": {
@@ -31,8 +59,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Open Loudness Meter window: a dark panel with horizontal peak and loudness bars on the left and a history graph on the right.",
-      "credit": "Hamelatoire (GPL-3.0)"
+      "alt": "A dark window with horizontal grey and orange level bars on the left and a history graph with coloured columns and a white line on the right.",
+      "credit": "Hamelatoire (GPL-3.0)",
+      "caption": "Bars on the left give the readings; the graph shows loudness over time against the integrated level."
     }
   ],
   "sounds": []

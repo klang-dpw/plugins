@@ -22,6 +22,46 @@
     ],
     "notes": [
       "An early version, 0.1.2."
+    ],
+    "goodFor": [
+      "Washes and stutters from a guitar or voice",
+      "Layering a loop on itself",
+      "Playing a captured sound from a keyboard",
+      "Changing speed without changing pitch"
+    ],
+    "controls": [
+      {
+        "name": "Sample Mode",
+        "does": "Switches between delay, looper and sampler."
+      },
+      {
+        "name": "Stretch",
+        "does": "Changes how fast the captured sound moves, apart from its pitch."
+      },
+      {
+        "name": "Pitch",
+        "does": "Raises the pitch without changing the speed."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds on to the sound that is there now."
+      },
+      {
+        "name": "Size",
+        "does": "Makes each grain longer."
+      },
+      {
+        "name": "Spray",
+        "does": "Scatters where the grains are taken from."
+      },
+      {
+        "name": "Feedback",
+        "does": "Feeds more back, so the sound builds up."
+      },
+      {
+        "name": "Wet",
+        "does": "Makes the processed sound louder."
+      }
     ]
   },
   "links": {
@@ -33,8 +73,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The TimeWarp window: rows of round knobs for the grain and delay settings, envelope faders and dry and wet faders, a mode switch, and three foot switches along the bottom.",
-      "credit": "Dave Mollen (GPL-3.0)"
+      "alt": "A wide window on a starry backdrop with two rows of round knobs, turquoise sliders for the envelope and dry and wet levels at the top right, and three round foot switches along the bottom.",
+      "credit": "Dave Mollen (GPL-3.0)",
+      "caption": "Grain knobs sit on top, the mode switch below them, and record, play and erase at the bottom."
     }
   ],
   "sounds": []

@@ -3,7 +3,7 @@
   "product": {
     "name": "Céline",
     "maker": "Céline Audio",
-    "tagline": "Draw a circuit, and play through it.",
+    "tagline": "Draw a preamp or pedal circuit, and play your sound through it",
     "summary": "For everyone who has wondered what another capacitor would do. Put parts on a sheet, wire them up, and hear your own preamp or distortion pedal at once.",
     "description": "Pick resistors, transistors, valves and op-amps from a list, connect them, and press Rebuild. The circuit is then worked out live for every sample that passes, and each knob you drew becomes a real one along the bottom of the window.\n\nProbes show the voltage anywhere in the drawing while you play. It is a fine way to learn how a circuit works, and a finished one can be taken to a program for circuit boards.",
     "features": [
@@ -22,6 +22,22 @@
     "notes": [
       "Turn your speakers down first. A wrong value in a circuit can make it very loud.",
       "Oversampling is off when it opens. Turned up in its settings, a distorting circuit sounds cleaner, and takes more of the processor."
+    ],
+    "goodFor": [
+      "Hearing what another capacitor or resistor does",
+      "Building your own preamp or distortion pedal",
+      "Learning how a circuit works by ear",
+      "Trying a pedal idea before building it"
+    ],
+    "controls": [
+      {
+        "name": "Input (dB)",
+        "does": "Drives your signal harder into the circuit."
+      },
+      {
+        "name": "Output (dB)",
+        "does": "Makes what leaves the circuit louder."
+      }
     ]
   },
   "links": {
@@ -33,8 +49,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Céline window with a small circuit: a resistor, two diodes and a volume knob between input and output",
-      "credit": "Klang"
+      "alt": "A dark drawing sheet with a white list of parts at the left, a small circuit of a resistor, two diodes and a volume pot in the middle, shortcut help at the right and knobs along the bottom.",
+      "credit": "Klang",
+      "caption": "Pick parts at the left, wire them on the sheet, and play your knobs along the bottom."
     }
   ],
   "sounds": []

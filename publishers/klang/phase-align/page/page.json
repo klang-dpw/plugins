@@ -20,6 +20,33 @@
     "notes": [
       "It needs the other track sent to its sidechain to measure anything.",
       "The constant phase mode adds about 43 ms of delay, and the delay control about 4 ms."
+    ],
+    "goodFor": [
+      "Drums recorded with several microphones",
+      "A bass taken direct and through a speaker",
+      "Two takes of one source that sound thin"
+    ],
+    "controls": [
+      {
+        "name": "Delay On",
+        "does": "Switches the time shift on."
+      },
+      {
+        "name": "Delay",
+        "does": "Moves this track later or earlier in tiny steps."
+      },
+      {
+        "name": "Polarity Invert",
+        "does": "Flips the signal upside down."
+      },
+      {
+        "name": "Phase",
+        "does": "Turns the phase further where timing alone falls short."
+      },
+      {
+        "name": "Phase Mode",
+        "does": "Chooses how the phase is turned: high, low or constant."
+      }
     ]
   },
   "links": {
@@ -31,8 +58,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Phase Align window: a dark hardware style panel with a Delay knob on the left, a Phase knob on the right, three round buttons and a correlation meter screen with Meter and Analyse buttons.",
-      "credit": "Klang"
+      "alt": "A dark brushed-metal panel with a Delay knob at the top left, a Phase knob at the top right, three round switches between them, a green band meter screen, and Meter and Analyse buttons.",
+      "credit": "Klang",
+      "caption": "The screen shows how well the two tracks agree, band by band, once a sidechain arrives."
     }
   ],
   "sounds": []

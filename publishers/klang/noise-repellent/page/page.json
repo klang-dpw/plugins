@@ -21,6 +21,37 @@
     "notes": [
       "It needs macOS 26. Its maker aims at older ones too, but this version was built for 26 alone.",
       "At the default settings it works about 92 ms behind, which your program makes up for in playback. Its low-latency mode is about 11 ms behind."
+    ],
+    "goodFor": [
+      "Hiss behind a spoken recording",
+      "Hum or a fan under a vocal",
+      "Cleaning a take that has a quiet gap"
+    ],
+    "controls": [
+      {
+        "name": "Learn Noise",
+        "does": "Listens to a stretch of noise alone and remembers it."
+      },
+      {
+        "name": "Master Reduction",
+        "does": "Turns the noise down further."
+      },
+      {
+        "name": "Adaptive Noise",
+        "does": "Follows a noise that changes as it goes."
+      },
+      {
+        "name": "Residual Listen",
+        "does": "Plays only what is being taken away."
+      },
+      {
+        "name": "Transient Protection",
+        "does": "Guards sudden attacks from being softened."
+      },
+      {
+        "name": "Low Latency",
+        "does": "Shortens the delay, for playing live."
+      }
     ]
   },
   "links": {
@@ -32,8 +63,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Noise Repellent window as it opens, with a chord playing and no noise learned yet",
-      "credit": "Klang"
+      "alt": "A grey-blue window with a large spectrum graph in the middle, a Reduction slider at the left and a Threshold slider at the right, and Learn Noise and Adaptive buttons on top.",
+      "credit": "Klang",
+      "caption": "The graph shows what comes in, the learned noise and what is left."
     }
   ],
   "sounds": []

@@ -21,6 +21,18 @@
     ],
     "notes": [
       "The maker had not yet tried the standalone app with a real input on a Mac, nor anything on an Intel Mac."
+    ],
+    "goodFor": [
+      "Tuning a guitar or bass closely",
+      "Tuning a piano with its stretched overtones",
+      "Finding the centre of a note with vibrato",
+      "Checking pitch with a screen reader"
+    ],
+    "controls": [
+      {
+        "name": "A4",
+        "does": "Raises the reference pitch that every note is measured against."
+      }
     ]
   },
   "links": {
@@ -32,8 +44,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The diapason window: a black textured device with a half circle of black and cream strobe rings under a dial, the note C3 in amber in the middle and tables of amber numbers below.",
-      "credit": "Klang"
+      "alt": "A black textured panel with a half circle of black and cream checkered rings under a tan dial with a red needle. An amber note name stands in the middle, with round buttons and numbers below.",
+      "credit": "Klang",
+      "caption": "Read the note and its offset in the middle, inside the strobe rings."
     }
   ],
   "sounds": []

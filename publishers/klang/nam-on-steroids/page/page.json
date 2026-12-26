@@ -24,6 +24,45 @@
       "Silent of any amp character until you load a model, which you get yourself.",
       "High oversampling takes a lot of processor power.",
       "It asks GitHub for a newer version when its window opens, and there is no switch to turn that off."
+    ],
+    "goodFor": [
+      "Playing guitar or bass through captured amps",
+      "Running two different amps in stereo",
+      "Taming harsh highs with more oversampling"
+    ],
+    "controls": [
+      {
+        "name": "Input",
+        "does": "Drives the loaded model harder."
+      },
+      {
+        "name": "Threshold",
+        "does": "Raises the level a sound needs to open the noise gate."
+      },
+      {
+        "name": "Bass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Middle",
+        "does": "Brings the mids forward."
+      },
+      {
+        "name": "Treble",
+        "does": "Adds more top end."
+      },
+      {
+        "name": "Oversampling",
+        "does": "Runs the model at a higher rate, using more processor power."
+      },
+      {
+        "name": "Low Cut",
+        "does": "Removes more of the low end."
+      },
+      {
+        "name": "Output",
+        "does": "Raises the final level."
+      }
     ]
   },
   "links": {
@@ -35,8 +74,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The NAM On Steroids window: a dark panel with six knobs, a row of switches and a tone stack picker, level meters at the sides and two file rows for the model and cabinet.",
-      "credit": "Klang"
+      "alt": "A dark panel with red accents: six round knobs in a row, switches and a tone stack picker beneath, level meters at both sides and two file rows at the bottom.",
+      "credit": "Klang",
+      "caption": "Load a model and a cabinet response in the two rows at the bottom."
     }
   ],
   "sounds": []

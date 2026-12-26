@@ -20,6 +20,41 @@
     ],
     "notes": [
       "Songs made with version 1 do not open their settings in this one."
+    ],
+    "goodFor": [
+      "The end of a verse",
+      "The breath just before a drop",
+      "Automating a tape stop in time with a song"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Switches between bypass, stopping the music and starting it again."
+      },
+      {
+        "name": "Slowdown Length",
+        "does": "Makes the stop take longer, when Sync is off."
+      },
+      {
+        "name": "Slowdown Curve",
+        "does": "Bends how the speed falls on the way down."
+      },
+      {
+        "name": "Speedup Length",
+        "does": "Makes the wind-up take longer, when Sync is off."
+      },
+      {
+        "name": "Sync",
+        "does": "Times the stop and start to your song."
+      },
+      {
+        "name": "Filter Cutoff",
+        "does": "Sets where the filter cuts; higher moves it up."
+      },
+      {
+        "name": "Auto Bypass",
+        "does": "Steps aside by itself once the move is done."
+      }
     ]
   },
   "links": {
@@ -31,8 +66,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The cStop window: narrow and dark, with Bypass, Stop and Start on top and a curve each for slowing down and speeding up",
-      "credit": "Cal Goheen (GPL-3.0)"
+      "alt": "A tall, narrow dark window with Bypass, Stop and Start on top, a square curve and a Length knob each for Slowdown and Speedup, and a filter section with an orange frame below.",
+      "credit": "Cal Goheen (GPL-3.0)",
+      "caption": "Bend the two curves to shape how the music slows down and winds up again."
     }
   ],
   "sounds": []

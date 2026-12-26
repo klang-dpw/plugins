@@ -19,6 +19,38 @@
     ],
     "notes": [
       "Apple silicon and Intel have separate downloads."
+    ],
+    "goodFor": [
+      "Processing drum attacks apart from their body",
+      "Effecting highs while the lows stay put",
+      "Working on mid and side separately",
+      "Splitting left and right onto two tracks"
+    ],
+    "controls": [
+      {
+        "name": "Split Type",
+        "does": "Chooses which two parts the sound is divided into."
+      },
+      {
+        "name": "LH Freq",
+        "does": "Moves the low and high split upwards."
+      },
+      {
+        "name": "LH Slope",
+        "does": "Separates the lows and highs more sharply."
+      },
+      {
+        "name": "TS Balance",
+        "does": "Shifts the border between transient and steady sound."
+      },
+      {
+        "name": "LH Filter Type",
+        "does": "Chooses matched analog-style or linear-phase crossover filters."
+      },
+      {
+        "name": "Swap",
+        "does": "Trades the two parts between the outputs."
+      }
     ]
   },
   "links": {
@@ -30,8 +62,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ZL Splitter window at its default settings",
-      "credit": "Klang"
+      "alt": "A very dark window with an empty frequency grid and a row of small icons and view names along the top.",
+      "credit": "Klang",
+      "caption": "Choose the kind of split with the icons along the top."
     }
   ],
   "sounds": []

@@ -20,6 +20,34 @@
     ],
     "notes": [
       "Someone has reported that its window can’t be resized on a Mac."
+    ],
+    "goodFor": [
+      "Checking how wide a mix is",
+      "Watching a bass wave stand still",
+      "Finding where in the spectrum something sits",
+      "Comparing several tracks in one view"
+    ],
+    "controls": [
+      {
+        "name": "VS.OpMode",
+        "does": "Switches the stereo scope between Lissajous and polar views."
+      },
+      {
+        "name": "VS.InputGain",
+        "does": "Draws the signal larger in the stereo scope."
+      },
+      {
+        "name": "OS.WindowSize",
+        "does": "Shows a longer stretch of time in the oscilloscope."
+      },
+      {
+        "name": "OS.TrgMode",
+        "does": "Chooses how the oscilloscope locks the wave in place."
+      },
+      {
+        "name": "SC.DispMode",
+        "does": "Switches the spectrum between a line graph and colours over time."
+      }
     ]
   },
   "links": {
@@ -31,8 +59,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Signalizer window with its stereo scope, with a signal playing",
-      "credit": "Klang"
+      "alt": "A black window with a tangle of bright green lines around the centre of two crossing axes, marked left and right at the corners, with thin meters along the right and bottom edges.",
+      "credit": "Klang",
+      "caption": "The stereo scope draws the signal: the corners mark left and right."
     }
   ],
   "sounds": []

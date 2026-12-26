@@ -19,6 +19,12 @@
     ],
     "notes": [
       "The external trigger mode is not implemented."
+    ],
+    "goodFor": [
+      "Looking closely at the shape of a kick",
+      "Finding a click at an edit",
+      "Seeing what clipping does to a waveform",
+      "Holding a steady tone still on screen"
     ]
   },
   "links": {
@@ -30,8 +36,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The s(M)exoscope window: an orange oscilloscope screen with a grey waveform, and a column of small knobs and switches on the right.",
-      "credit": "Klang"
+      "alt": "An orange oscilloscope screen with a dense grey waveform across its middle, and a light grey column of small knobs and switches on the right.",
+      "credit": "Klang",
+      "caption": "The screen draws the waveform; time, level, trigger and freeze controls are on the right."
     }
   ],
   "sounds": []

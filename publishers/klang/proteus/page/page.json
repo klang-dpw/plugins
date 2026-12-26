@@ -17,7 +17,34 @@
       "Guitar",
       "Amp"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Playing guitar through captured amps and pedals",
+      "Captures whose drive knob still responds",
+      "Using captures of your own equipment"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Pushes the captured amp or pedal into more gain."
+      },
+      {
+        "name": "Bass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Mid",
+        "does": "Brings the mids forward."
+      },
+      {
+        "name": "Treble",
+        "does": "Adds more top end."
+      },
+      {
+        "name": "Level",
+        "does": "Raises the output volume."
+      }
+    ]
   },
   "links": {
     "website": "https://guitarml.com/",
@@ -28,8 +55,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Proteus window at its default settings",
-      "credit": "Klang"
+      "alt": "A blue-grey pedal on a picture of dark sea waves, with a large Gain knob, four small knobs, a switch and a drawing of a bearded figure with a trident. A Load Model button is above.",
+      "credit": "Klang",
+      "caption": "Load a capture with the button at the top, then set gain and tone on the pedal."
     }
   ],
   "sounds": []

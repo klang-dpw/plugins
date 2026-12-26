@@ -19,7 +19,39 @@
       "Mastering",
       "Utility"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Seeing where a mix piles up energy",
+      "Checking loudness and true peak before release",
+      "Spotting stereo trouble that mono would reveal",
+      "Comparing middle and sides of a mix"
+    ],
+    "controls": [
+      {
+        "name": "Channel Mode",
+        "does": "Chooses whether you view stereo, mono, middle or sides."
+      },
+      {
+        "name": "FFT Resolution",
+        "does": "Shows finer detail in frequency."
+      },
+      {
+        "name": "Slope",
+        "does": "Tilts the drawn curve, raising the highs against the lows."
+      },
+      {
+        "name": "Smoothing",
+        "does": "Makes the curve move more calmly."
+      },
+      {
+        "name": "Peak Hold",
+        "does": "Keeps the highest peaks on screen for comparison."
+      },
+      {
+        "name": "K-System Type",
+        "does": "Chooses the meter scale that you mix against."
+      }
+    ]
   },
   "links": {
     "website": "https://dusk-audio.github.io/",
@@ -30,8 +62,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Spectrum Analyzer window: a large spectrum curve with menus above it, two tall level meters on the right, and correlation, peak and loudness readings along the bottom.",
-      "credit": "Klang"
+      "alt": "A dark window with a blue spectrum of narrow peaks in a large grid, two tall green and yellow level meters on the right, and readings along the bottom.",
+      "credit": "Klang",
+      "caption": "The blue curve shows the spectrum; correlation, true peak and loudness readings run along the bottom."
     }
   ],
   "sounds": []

@@ -22,6 +22,37 @@
       "It needs a network. A server that its maker runs helps people in a group find each other.",
       "It doesn’t remove echo: use headphones when a microphone is on.",
       "SonoBusInstrument is the same plugin, for programs that want an instrument."
+    ],
+    "goodFor": [
+      "Rehearsing with people in other places",
+      "Recording a remote guest on separate tracks",
+      "Listening to a mix together from afar"
+    ],
+    "controls": [
+      {
+        "name": "In Gain",
+        "does": "Sends your own sound louder."
+      },
+      {
+        "name": "Dry Level",
+        "does": "Lets you hear more of your own input."
+      },
+      {
+        "name": "Output Level",
+        "does": "Makes everything you hear louder."
+      },
+      {
+        "name": "Metronome Enabled",
+        "does": "Switches on a shared click."
+      },
+      {
+        "name": "Main Reverb Enabled",
+        "does": "Adds the shared reverb."
+      },
+      {
+        "name": "Send Channels",
+        "does": "Chooses whether you send mono, stereo or all inputs."
+      }
     ]
   },
   "links": {
@@ -33,8 +64,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The SonoBus window before connecting, with its level, metronome and recording controls",
-      "credit": "Klang"
+      "alt": "A dark window with a blue Connect button on top, a large black area asking you to press it and to use headphones with a microphone, and record, metronome, effects and level controls below.",
+      "credit": "Klang",
+      "caption": "Press Connect to join a group; recording and levels are along the bottom."
     }
   ],
   "sounds": []

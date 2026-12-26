@@ -19,7 +19,19 @@
       "Guitar",
       "Modular"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Building a distortion pedal of your own",
+      "Running two drive circuits side by side",
+      "Learning what each part of a pedal does",
+      "Trying unusual orders of drive, tone and amp"
+    ],
+    "controls": [
+      {
+        "name": "Out Gain",
+        "does": "Raises the level of everything that leaves the board."
+      }
+    ]
   },
   "links": {
     "website": "https://chowdsp.com/products.html",
@@ -30,8 +42,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The BYOD window with a chain on its board: an input, four coloured circuit modules joined by cables, and an output. An earlier version",
-      "credit": "chowdsp (GPL-3.0)"
+      "alt": "A dark board with coloured modules joined by cables, from a yellow input on the left to a blue output on the right. Each module has large grey knobs.",
+      "credit": "chowdsp (GPL-3.0)",
+      "caption": "Follow the cables from input to output; each coloured box is one module with its own knobs."
     }
   ],
   "sounds": []

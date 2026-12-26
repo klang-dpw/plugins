@@ -17,7 +17,35 @@
       "Delay",
       "Modulation"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Fills from a loop without editing audio",
+      "Tape stops and scratches on a beat",
+      "Half-time breakdowns",
+      "Switching stutter patterns from a keyboard"
+    ],
+    "controls": [
+      {
+        "name": "Pattern",
+        "does": "Switches between twelve drawn time curves."
+      },
+      {
+        "name": "Sync",
+        "does": "Sets how long one pass of the curve lasts."
+      },
+      {
+        "name": "Trigger",
+        "does": "Chooses whether the beat, MIDI or audio starts the pattern."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the bent sound."
+      },
+      {
+        "name": "Pattern Sync",
+        "does": "Sets when a change of pattern takes effect, in beats."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/tiagolr/time12",
@@ -28,8 +56,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The TIME-12 window with a pattern: a line of steps and curves that bends the time, drawn over the sound in green. An earlier version",
-      "credit": "tiagolr (GPL-3.0)"
+      "alt": "A black and green window with pattern numbers and tools on top and a large grid below, holding a white line of steps, zigzags and curves over a green waveform.",
+      "credit": "tiagolr (GPL-3.0)",
+      "caption": "The white line is the time curve: steps stutter, and curves bend the speed."
     }
   ],
   "sounds": []
