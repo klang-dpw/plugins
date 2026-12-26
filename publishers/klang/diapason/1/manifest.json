@@ -1,0 +1,194 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/diapason",
+  "revision": 1,
+  "product": {
+    "name": "diapason",
+    "maker": "memoriainfinita",
+    "tagline": "A strobe tuner that also tells you how sure it is.",
+    "summary": "For tuning guitars, pianos, winds or anything else that holds a note. Turning rings show the note and its first six overtones, and it calls a note in tune only when the reading is certain enough.",
+    "description": "With vibrato it finds the pitch in the middle, the one a player tunes to. On a piano or stiff strings it measures how far the overtones are stretched and shows them where they really lie.\n\nThe reference can be set from 400 to 480 Hz, and note names shown as letters, solfège or the German way. Everything can be reached from the keyboard and read by a screen reader. Your sound passes through unchanged.",
+    "features": [
+      "Strobe rings for the first six overtones",
+      "Every reading with its uncertainty",
+      "Finds the centre of a vibrato",
+      "Measures stretched overtones",
+      "Three looks, English and Spanish",
+      "Works with screen readers"
+    ],
+    "categories": [
+      "Utility",
+      "Metering",
+      "Pitch"
+    ],
+    "notes": [
+      "The maker had not yet tried the standalone app with a real input on a Mac, nor anything on an Intel Mac."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/memoriainfinita/diapason",
+    "manual": "https://github.com/memoriainfinita/diapason/blob/v0.2.0/docs/guide/README.md",
+    "source": "https://github.com/memoriainfinita/diapason"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/memoriainfinita/diapason/blob/v0.2.0/LICENSE",
+      "https://github.com/memoriainfinita/diapason/blob/v0.2.0/THIRD-PARTY-NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "B612 Mono and Barlow fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "fcfb313f1e8c98f2c7fde6f4c1663f394817b0be03cef051dcb4295631d8fda2",
+      "bytes": 45106,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 560,
+      "height": 353,
+      "alt": "The diapason window: a black textured device with a half circle of black and cream strobe rings under a dial, the note C3 in amber in the middle and tables of amber numbers below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.2.0",
+    "tag": "v0.2.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "diapason",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "diapason.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 12289532,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "org.diapason.tuner",
+            "name": "diapason",
+            "plugin": "diapason"
+          }
+        ]
+      },
+      {
+        "name": "diapason.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12886217,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:4470736e:44696170",
+            "name": "diapason",
+            "plugin": "diapason"
+          }
+        ]
+      },
+      {
+        "name": "diapason.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12989203,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb446961704470736e",
+            "name": "diapason",
+            "plugin": "diapason"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 27971890,
+          "sha256": "e1d313f7a9c7960b02da5bae2f0f73d0125e2441777a51c34c5e7eac07a45a69",
+          "url": "https://github.com/memoriainfinita/diapason/releases/download/v0.2.0/diapason-0.2.0-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "diapason.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "diapason.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "diapason.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/memoriainfinita/diapason",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/memoriainfinita/diapason"
+      }
+    ]
+  }
+}
