@@ -1,0 +1,167 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/clipper-73",
+  "revision": 1,
+  "product": {
+    "name": "Clipper 73",
+    "maker": "Anotr Fuckn Plugn",
+    "tagline": "One red knob that pushes a sound into an old console and rounds its peaks.",
+    "summary": "For drums, bass or a voice that should come forward without getting peaky. Turn the one knob until the display shows a few decibels shaved off, and stop there.",
+    "description": "It copies the first stage of a classic British console channel, followed by a soft clipper that treats the two sides of the wave a little differently. The level stays the same as you turn, so you hear the change and not the loudness.\n\nA little weight in the lowest notes and a small difference between left and right come with it, as they do in the original.",
+    "features": [
+      "One gain knob",
+      "Shows how much was clipped",
+      "Oversampling up to 8 times, or off",
+      "Type a value by double-clicking",
+      "Resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Distortion",
+      "Mastering"
+    ],
+    "notes": [
+      "It looks for a new version on GitHub only when you press the button in the about box."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Creme74/Clipper-73",
+    "manual": null,
+    "source": "https://github.com/Creme74/Clipper-73"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Creme74/Clipper-73/blob/v1.0/LICENSE",
+      "https://github.com/Creme74/Clipper-73/blob/v1.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d558a65fd231f92fd87dd17717f59eca5c73924c3e07eb90be82a6682609c8c2",
+      "bytes": 59104,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 464,
+      "height": 406,
+      "alt": "The Clipper 73 window: a worn blue-grey metal plate with four screws, one large red knob with a gain scale around it, two amber displays and a blue embossed label.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0",
+    "tag": "v1.0",
+    "publishedAt": "2026-11-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Clipper 73",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Clipper 73.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14280155,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:43373370:416e4670",
+            "name": "Clipper 73",
+            "plugin": "Clipper 73"
+          }
+        ]
+      },
+      {
+        "name": "Clipper 73.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 14364270,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb416e467043373370",
+            "name": "Clipper 73",
+            "plugin": "Clipper 73"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 15836529,
+          "sha256": "1884ac7adec5a22c2c247ac86f2ee98d8a61eebaa6069800e797cf7bc59804c1",
+          "url": "https://github.com/Creme74/Clipper-73/releases/download/v1.0/Clipper-73-1.0.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Clipper 73.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Clipper 73.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Creme74/Clipper-73",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Creme74/Clipper-73"
+      }
+    ]
+  }
+}
