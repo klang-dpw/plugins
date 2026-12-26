@@ -90,20 +90,6 @@
         ]
       },
       {
-        "name": "COIL.component",
-        "format": "AU",
-        "minimumMacos": "11.0",
-        "bytes": 8782441,
-        "reportedVersion": "0.1.2",
-        "components": [
-          {
-            "nativeId": "61756d75:436f696c:53704b4c",
-            "name": "COIL",
-            "plugin": "COIL"
-          }
-        ]
-      },
-      {
         "name": "COIL.vst3",
         "format": "VST3",
         "minimumMacos": "11.0",
@@ -139,16 +125,6 @@
       "signing": [
         {
           "bundle": "COIL.clap",
-          "for": [
-            "arm64",
-            "x86_64"
-          ],
-          "level": "notarized",
-          "sealed": true,
-          "team": "86824VTUD6"
-        },
-        {
-          "bundle": "COIL.component",
           "for": [
             "arm64",
             "x86_64"
