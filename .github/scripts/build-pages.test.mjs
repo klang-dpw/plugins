@@ -52,6 +52,12 @@ test('each page ends in a draft of its own, and one that fails costs nobody else
   assert.match(found[3].said, /Not made: Drums/);
 });
 
+test('a picture is taken of every plugin’s window, and named as its page names it', () => {
+  const { read, found } = run('klang/two', 'window', ['Gate', 'Gate Mono']);
+  assert.deepStrictEqual(found.map(({ ok }) => ok), [true]);
+  assert.match(read('asked'), /\|--window\|made\/klang-two\/window.webp\|--plugin\|Gate\|\n.*window-2.webp\|--plugin\|Gate Mono\|/);
+});
+
 test('every plugin of the newest package says what its controls are', () => {
   const { read, found } = run('klang/two', 'controls', ['Gate', 'broken']);
   assert.deepStrictEqual(found.map(({ ok }) => ok), [true]);
