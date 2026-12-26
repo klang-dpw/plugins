@@ -13,8 +13,12 @@ after(() => rmSync(work, { recursive: true, force: true }));
 const git = (cwd, ...args) => execFileSync('git', ['-C', cwd, ...args], { encoding: 'utf8', stdio: 'pipe' }).trim();
 const [HERE, REMOTE, HOME] = ['here', 'remote.git', 'home'].map((name) => join(work, name));
 const TOOL = process.env.KLANG_FEED ?? 'klang-feed';
-// One that is only described: nothing of anybody's is fetched for it.
-const ID = 'klang/amsynth';
+// The first there is, whichever that is today: any plugin may leave the list.
+const NAME = readdirSync(join(top, 'publishers/klang'), { withFileTypes: true })
+  .filter((each) => each.isDirectory())
+  .map(({ name }) => name)
+  .sort()[0];
+const ID = `klang/${NAME}`;
 const REPOSITORY = 'acme/plugins';
 const env = {
   ...process.env,
@@ -64,6 +68,14 @@ before(() => {
   git(HERE, 'config', 'user.email', 'owner@example.org');
   for (const each of readdirSync(join(HERE, 'publishers/klang'), { withFileTypes: true }))
     if (each.isDirectory() && `klang/${each.name}` !== ID) rmSync(join(HERE, 'publishers/klang', each.name), { recursive: true });
+  // Its first revision alone, and only described: nothing of anybody's is fetched for it.
+  const its = join(HERE, 'publishers', ID);
+  for (const each of readdirSync(its)) if (each !== '1') rmSync(join(its, each), { recursive: true });
+  rmSync(join(its, '1/hosted.json'), { force: true });
+  const described = JSON.parse(readFileSync(join(its, '1/manifest.json'), 'utf8'));
+  described.install = [];
+  described.contents.data = [];
+  writeFileSync(join(its, '1/manifest.json'), `${JSON.stringify(described, null, 2)}\n`);
   // A feed of its own: what the real one signed and decided stays out of it.
   for (const each of ['root', 'approvals']) rmSync(join(HERE, 'feed', each), { recursive: true, force: true });
   const change = (name, more) => {
@@ -132,7 +144,7 @@ test('a pause that is out becomes a pull request that changes nothing else', () 
   const [branch] = git(REMOTE, 'branch', '--list', 'pause/*', '--format=%(refname:short)').split('\n');
   assert.strictEqual(git(REMOTE, 'show', '--name-only', '--format=', branch), 'feed/decisions.json');
   assert.match(git(REMOTE, 'show', `${branch}:feed/decisions.json`), /\$\(id\)/);
-  assert.match(readFileSync(join(work, 'asked'), 'utf8'), /pr create .*--title Pause klang\/amsynth 1/);
+  assert.match(readFileSync(join(work, 'asked'), 'utf8'), /pr create .*--title Pause klang\/\S+ 1/);
 });
 
 test('whoever watches it hears what is wrong, and nothing where nothing is', () => {
