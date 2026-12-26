@@ -10,11 +10,12 @@ runs:
     - shell: bash
       run: |
         set -euo pipefail
-        url=$(jq -er '."klang-feed".url' tools.json)
-        sha256=$(jq -er '."klang-feed".sha256' tools.json)
+        # On this branch alone, until it is released: built from the tool's own branch, by its full hash.
         at="$RUNNER_TEMP/klang-feed"
-        mkdir -p "$at"
-        curl --fail --silent --show-error --location --proto '=https' --output "$at/tool.tar.gz" "$url"
-        echo "$sha256  $at/tool.tar.gz" | shasum -a 256 -c -
-        tar -xzf "$at/tool.tar.gz" -C "$at" --strip-components 1
+        git init -q "$at" && cd "$at"
+        git fetch -q --depth 1 https://github.com/klang-dpw/klang-feed.git 38c8bd8dddf429913fe4049ebd1ff9c629fb04bc
+        git checkout -q FETCH_HEAD
+        npm ci --ignore-scripts --no-audit --no-fund --silent
+        npm run -s build
+        make -s -C host build/klang-test-host
         echo "$at/bin" >> "$GITHUB_PATH"
