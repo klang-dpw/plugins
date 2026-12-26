@@ -1,0 +1,217 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/at20v",
+  "revision": 1,
+  "product": {
+    "name": "AT20V",
+    "maker": "Audio Tools",
+    "tagline": "A patchable mono synth with a bite, its two filters ready to scream.",
+    "summary": "For snarling basses, howling leads and odd noises you wire up yourself. It recreates a semi-modular Japanese synthesizer of 1978, with two oscillators and cables you drag between the sockets.",
+    "description": "Play it as it stands, then start patching: the sockets can bend pitch and filters in ways the knobs alone cannot. Both filters ring into their own tone when pushed.\n\nA signal from outside can steer it, so a voice or a guitar can drive the synth, or speak through the added vocoder. A second version works as an effect on an audio track.",
+    "features": [
+      "Two oscillators, high-pass and low-pass filters",
+      "35 sockets with cables you drag",
+      "Vocoder with 8 to 20 bands",
+      "Up to 12 voices, with unison",
+      "Effect version for audio tracks",
+      "Delay and plate reverb"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [
+      "With many voices at the highest quality setting it is heavy on the processor.",
+      "Presets marked Audio In stay quiet until you route a sound into its side input."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at20v/",
+    "manual": "https://audiotools.com.ar/at20v/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/at20v-v1.0.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "13c45bcf8d5e8fc0cdcdb57e05e80b4e2f1e86f0195fb4f487d053d5173e18fc",
+      "bytes": 104456,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1319,
+      "height": 751,
+      "alt": "The AT20V window: a black synthesizer panel full of knobs on the left, a square of patch sockets with yellow, blue and red cables on the right, and a keyboard below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.7",
+    "tag": "at20v-v1.0.7",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools AT20V FX",
+        "kind": "effect"
+      },
+      {
+        "name": "Audio Tools AT20V",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "AT20V FX.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 37456845,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "61756d66:41743266:41746c73",
+            "name": "Audio Tools AT20V FX",
+            "plugin": "Audio Tools AT20V FX"
+          }
+        ]
+      },
+      {
+        "name": "AT20V FX.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 37564541,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341743266",
+            "name": "Audio Tools AT20V FX",
+            "plugin": "Audio Tools AT20V FX"
+          }
+        ]
+      },
+      {
+        "name": "AT20V.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 37422633,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "61756d75:41743276:41746c73",
+            "name": "Audio Tools AT20V",
+            "plugin": "Audio Tools AT20V"
+          }
+        ]
+      },
+      {
+        "name": "AT20V.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 37546761,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341743276",
+            "name": "Audio Tools AT20V",
+            "plugin": "Audio Tools AT20V"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 182199559,
+          "sha256": "3e1428ecb4cf95e33317db0a37a03e8551e3e48eb6cb3c234dcd5785ad7eb633",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "AT20V FX.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT20V FX.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT20V.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT20V.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "at20v-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
