@@ -102,23 +102,6 @@ A plugin with presets or other files beside it also needs `contents.data`, and `
 [the format](https://github.com/klang-dpw/klang-feed/blob/main/spec/package/klang-package-1.md), and
 [a package that has them](publishers/klang/surge-xt/1/manifest.json).
 
-**Let people hear it**, if it is an effect that does something without a file of its own. A few seconds of music without
-it and with it, equally loud:
-
-```sh
-klang-feed example klang/gate --controls           # what its controls are, and what they say
-klang-feed example klang/gate \
-  --sound ~/Music/drums.flac --seconds 9 --title "Studio drums" \
-  --listen "The hiss between the hits is gone." \
-  --credit "Ann Example (CC0)" --set "Threshold=-24 dB"
-```
-
-This **runs the plugin**, sets its controls in its own words, plays the music through it, and puts both sides into the draft.
-
-- **Only music that anyone may pass on**: CC0, in the public domain, or your own that you put under CC0. `--credit` names whose it is.
-- **Listen to both** in `drafts/klang/gate/media/`, on headphones. `--listen` says what you heard, not what the plugin should do.
-- Settings that somebody would use. One good example is better than four.
-
 ## 4 · Add it and check it
 
 ```sh
@@ -153,6 +136,25 @@ draft again. The pull request does it as well.
 **To mend something**, change the draft and `klang-feed add drafts/klang/gate` again: it takes the place of the one before.
 If the draft is gone, `klang-feed new klang/gate` makes it again from what you added. Until it is approved a revision may be
 replaced, also after it was merged, by another pull request; afterwards it never changes, and the tool makes the next one.
+
+### A better page
+
+A page can say more than a first package has to: what the plugin is good for, what its main controls do, a sentence under each
+picture, and **a few seconds of how it sounds**. All of that lies in a source of its own, `publishers/klang/gate/page/page.json`, which anyone may improve at any time:
+
+```sh
+klang-feed page klang/gate             # the first time writes the source, then builds the next package from it
+```
+
+[The tool's guide](https://github.com/klang-dpw/klang-feed/blob/main/docs/run-your-own-feed.md#its-page) has all that it can hold. Here, besides:
+
+- **Building runs the plugin**, unless you say `--no-recording`. For one that isn't yours, let GitHub's Macs do it: whoever looks after this
+  repository starts *Build pages* for you, on your branch.
+- **Two or three sounds** that show different things, of 5 to 8 seconds: an effect on music that needs it, an instrument with a phrase that suits its preset. Settings that somebody would use.
+- **Only music that anyone may pass on**: CC0, in the public domain, or your own that you put under CC0. `credit` names whose it is. The music and
+  notes of every page here are, too: its source says where they lie.
+- **Listen to all of it**, on headphones. `listen` says what you heard, not what the plugin should do.
+- What the maker's page and the controls themselves say is yours to tell. What you only guess isn't.
 
 ## 5 · Send it
 

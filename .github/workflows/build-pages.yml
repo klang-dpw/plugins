@@ -1,0 +1,26 @@
+# Plugins' pages, built from their sources on a Mac that is thrown away: so whoever makes a page runs nobody's plugin on
+# their own. What runs here may be anything: there is no secret beside it and it can write nothing. It ends in files for
+# somebody to measure and listen to.
+name: Build pages
+run-name: "${{ inputs.act }}: ${{ inputs.ids }}"
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "The plugins, with a space between them", required: true, type: string }
+      act: { description: "Build their pages, or only say what their controls are", type: choice, options: [page, controls], default: page }
+      mac: { description: "Which kind of Mac", type: choice, options: [macos-15-intel, macos-26], default: macos-15-intel }
+permissions: { contents: read }
+
+jobs:
+  build:
+    runs-on: ${{ inputs.mac }}
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: ./.github/actions/tool
+      - run: node .github/scripts/build-pages.mjs "$RUNNER_TEMP/pages"
+        env: { IDS: "${{ inputs.ids }}", ACT: "${{ inputs.act }}" }
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: pages, path: "${{ runner.temp }}/pages", if-no-files-found: ignore, retention-days: 30 }
