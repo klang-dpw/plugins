@@ -1,0 +1,163 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/murmur",
+  "revision": 1,
+  "product": {
+    "name": "Murmur",
+    "maker": "Audio Tools",
+    "tagline": "Breaks incoming sound into a cloud of tiny grains.",
+    "summary": "For turning a held note, a voice or a piano phrase into a moving texture. It records what comes in and plays small pieces of it back, scattered in time and pitch.",
+    "description": "Press freeze to hold the last seconds and drift through them slowly, without the pitch changing. Feed the grains back with octaves added and the cloud climbs.\n\nRandom pitches can be kept to a scale or chord, and grains can follow the tempo or a MIDI keyboard. Each one appears on screen as a little bird.",
+    "features": [
+      "Up to 128 grains",
+      "16 seconds of memory",
+      "Freeze and slow scanning",
+      "Pitch kept to scales or chords",
+      "Two LFOs, delay and reverb",
+      "30 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Modulation",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/murmur/",
+    "manual": "https://audiotools.com.ar/murmur/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/murmur-v1.0.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "85dadd5bee5e710d5664086dbf7cea4e5a5502c1bb5a78a6fc4742d883137ffc",
+      "bytes": 23064,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1054,
+      "height": 663,
+      "alt": "The Murmur window: a dark timeline of the recorded sound with small bird shapes for grains, beside large round controls and a freeze button.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "murmur-v1.0.4",
+    "publishedAt": "2026-10-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Murmur",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Murmur.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 17173247,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756d66:4d726d72:41746c73",
+            "name": "Audio Tools Murmur",
+            "plugin": "Audio Tools Murmur"
+          }
+        ]
+      },
+      {
+        "name": "Murmur.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 17251103,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c734d726d72",
+            "name": "Audio Tools Murmur",
+            "plugin": "Audio Tools Murmur"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 23537711,
+          "sha256": "5ce7b698e1093ffd6056b9f377026837bec7ae5153a2143d929fa58d579850f7",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/murmur-v1.0.4/Murmur-1.0.4-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Murmur.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Murmur.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "murmur-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
