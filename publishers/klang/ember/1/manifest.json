@@ -1,0 +1,175 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ember",
+  "revision": 1,
+  "product": {
+    "name": "Ember",
+    "maker": "EmberAudio",
+    "tagline": "Saturation in up to six bands, each with a character of its own.",
+    "summary": "For warming the low end with tape, biting the mids with an amp and leaving the air alone, all in one place. Use one band for a gentle colour, or six to take a drum loop apart.",
+    "description": "Nineteen styles run from clean tubes and tape through transformer and guitar amp to folding and crushed bits. They are matched in level, so changing style changes the sound and not the volume.\n\nEach band has drive, mix, tone, width, feedback and a control that either tightens or opens the dynamics. Drag an LFO, an envelope or a follower onto almost any knob to make it move.",
+    "features": [
+      "Up to six bands",
+      "19 styles of saturation",
+      "Modulation by dragging onto a knob",
+      "Mid and side, or stereo",
+      "Oversampling up to 16 times",
+      "35 presets and built-in lessons"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Distortion",
+      "Mastering"
+    ],
+    "notes": [
+      "With all six bands in use it takes more of the processor than the maker aimed for."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/DJNURK/ember",
+    "manual": "https://github.com/DJNURK/ember/blob/v2.1.1/docs/MANUAL.md",
+    "source": "https://github.com/DJNURK/ember"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/DJNURK/ember/blob/v2.1.1/LICENSE",
+      "https://github.com/DJNURK/ember/blob/v2.1.1/resources/fonts/Inter-OFL.txt",
+      "https://github.com/DJNURK/ember/blob/v2.1.1/resources/fonts/BarlowCondensed-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Inter and Barlow Condensed fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "195eb538efe3ebf3e55f54b0ae62a9259ac843f2c52ae45d3c206ea310af860a",
+      "bytes": 26878,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 800,
+      "height": 480,
+      "alt": "The Ember window: a dark panel with an orange spectrum split into six bands, a glowing drive knob for each band below it, and a strip for modulation at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.1.1",
+    "tag": "v2.1.1",
+    "publishedAt": "2026-09-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Ember",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Ember.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 14100817,
+        "reportedVersion": "2.1.1",
+        "components": [
+          {
+            "nativeId": "61756d66:456d6231:456d6272",
+            "name": "Ember",
+            "plugin": "Ember"
+          }
+        ]
+      },
+      {
+        "name": "Ember.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 14153704,
+        "reportedVersion": "2.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb456d6272456d6231",
+            "name": "Ember",
+            "plugin": "Ember"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16815300,
+          "sha256": "c59dc54f0c8b7d939b75400e163e93296aff9d80aead97535c2cc9f32a99ea14",
+          "url": "https://github.com/DJNURK/ember/releases/download/v2.1.1/Ember-2.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Ember.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Ember.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/DJNURK/ember",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/DJNURK/ember"
+      }
+    ]
+  }
+}
