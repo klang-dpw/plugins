@@ -4,7 +4,7 @@
 
 **Draw boxes on the spectrum, and give each its own delay.**
 
-![The Spectral Dédé window as it opens, with a chord playing and no region drawn yet](<1/media/spectraldede.webp>)
+![The Spectral Dédé window with regions on the spectrum: a list of coloured regions at the left, and the chosen one’s pitch, freeze and blur settings below](<2/media/spectraldede.webp>)
 
 For echoes that only some of the sound gets. Draw a box around the highs, the melody or the noise under it, and send just that through delay, dirt and reverb.
 
@@ -38,7 +38,7 @@ Inside the loop of a delay each repeat can climb an octave, get dirtier or slide
 | Newer versions are looked for at | [github.com/odoare/SpectralDede](<https://github.com/odoare/SpectralDede>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/spectral-dede`, revision 1 |
+| Package | `klang/spectral-dede`, revision 2 |
 
 ## Before it is installed
 

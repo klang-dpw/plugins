@@ -4,7 +4,7 @@
 
 **A filter that folds the highs back instead of cutting them.**
 
-![The ALIAS FILTER window: a cream panel with bars in red, blue and pale grey under two blue lines for the ceilings, a large red Ceiling knob and four smaller ones below.](<1/media/alias-filter.webp>)
+![The ALIAS FILTER window: a cream panel with bars in red, blue and pale grey under two blue lines for the ceilings, a large red Ceiling knob and four smaller ones below.](<2/media/alias-filter.webp>)
 
 For drums that turn to metal, voices like a broken toy and sweeps no normal filter makes. Pull the ceiling down, and what was above it comes back below, somewhere else.
 
@@ -38,7 +38,7 @@ Reso lets the edge ring, Wide gives left and right a ceiling each, and Floor add
 | Newer versions are looked for at | [github.com/SpacekidLabs/alias-filter](<https://github.com/SpacekidLabs/alias-filter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/alias-filter`, revision 1 |
+| Package | `klang/alias-filter`, revision 2 |
 
 ## Good to know
 

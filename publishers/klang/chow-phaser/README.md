@@ -4,9 +4,9 @@
 
 **A thick vintage-inspired phaser with feedback you can push too far.**
 
-![The ChowPhaser Stereo window at its default settings](<1/media/stereo.webp>)
+![The ChowPhaser Stereo window: two rows of knobs for the left and right side, each with a purple ring that moves with the sound. An earlier version](<2/media/stereo.webp>)
 
-![The ChowPhaser Mono window at its default settings](<1/media/mono.webp>)
+![The ChowPhaser Mono window at its default settings](<2/media/mono.webp>)
 
 A phaser loosely inspired by a classic 1970s studio unit, delivered as a mono-input and a full stereo plugin.
 
@@ -41,7 +41,7 @@ The mono plugin turns a mono source into a wide stereo result. The stereo plugin
 | Newer versions are looked for at | [github.com/jatinchowdhury18/ChowPhaser](<https://github.com/jatinchowdhury18/ChowPhaser>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 66 MB |
-| Package | `klang/chow-phaser`, revision 1 |
+| Package | `klang/chow-phaser`, revision 2 |
 
 ## Without an installer
 

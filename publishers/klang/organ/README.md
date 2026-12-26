@@ -4,7 +4,7 @@
 
 **A tonewheel organ with drawbars, two manuals and pedals.**
 
-![The Organ window with drawbars, two manuals and pedals](<1/media/organ.webp>)
+![The Organ window with drawbars, two manuals and pedals](<2/media/organ.webp>)
 
 For gospel, rock and jazz organ without setting up a whole rig. Pull the drawbars, add percussion, and speed the rotating speaker up when the chorus comes.
 
@@ -36,12 +36,14 @@ Play it from one keyboard with the keys split between the parts, or from several
 | Its maker also has | VST2 |
 | Oldest macOS | 10.11 |
 | Newer versions are looked for at | [github.com/FigBug/Organ](<https://github.com/FigBug/Organ>) |
+| Looked at for what it does | A reviewer, version 1.0.14 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 73 MB |
-| Package | `klang/organ`, revision 1 |
+| Package | `klang/organ`, revision 2 |
 
 ## Good to know
 
+- Looks for a new version of itself, once a day. It can’t be turned off.
 - It comes with a single preset, so the drawbars are where you begin.
 
 ## Without an installer

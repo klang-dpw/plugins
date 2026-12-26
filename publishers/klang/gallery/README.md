@@ -4,7 +4,7 @@
 
 **Load up to four speaker cabinet responses and blend them by dragging one point.**
 
-![The GALLERY window: a list of cabinet files and a square blend pad on the left, a large frequency response graph, and four rows of controls, one per cabinet, along the bottom.](<1/media/gallery.webp>)
+![The GALLERY window with four cabinets loaded: their coloured frequency curves in one graph, a square blend pad and four rows of controls. An earlier version](<2/media/gallery.webp>)
 
 For guitar and bass players who have a folder of cabinet captures and want to hear them together. Drop in up to four and move a single point to mix between them.
 
@@ -39,7 +39,7 @@ The library searches your capture folder, and the blend you like can be saved as
 | Newer versions are looked for at | [github.com/Celine-audio/GALLERY](<https://github.com/Celine-audio/GALLERY>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 61 MB |
-| Package | `klang/gallery`, revision 1 |
+| Package | `klang/gallery`, revision 2 |
 
 ## Before it is installed
 

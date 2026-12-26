@@ -4,7 +4,7 @@
 
 **A physical model of a reel-to-reel machine, from hiss to hysteresis.**
 
-![The CHOW Tape Model window at its default settings](<1/media/editor.webp>)
+![The CHOW Tape Model window at its default settings](<2/media/editor.webp>)
 
 A research-based model of analog tape with controls for the tape, the heads and the transport, from faint colour to a machine in need of service.
 
@@ -37,9 +37,14 @@ Add wow, flutter, dropouts or the chewed sound of a damaged reel when clean is n
 | Its maker also has | CLAP, AAX, VST2, Standalone |
 | Oldest macOS | 10.9 |
 | Newer versions are looked for at | [github.com/jatinchowdhury18/AnalogTapeModel](<https://github.com/jatinchowdhury18/AnalogTapeModel>) |
+| Looked at for what it does | A reviewer, version 2.11.4 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/chow-tape-model`, revision 1 |
+| Package | `klang/chow-tape-model`, revision 2 |
+
+## Good to know
+
+- Looks for a new version of itself, each time it opens. It can’t be turned off.
 
 ## Without an installer
 

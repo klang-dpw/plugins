@@ -1,0 +1,180 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/neuralnote",
+  "revision": 2,
+  "product": {
+    "name": "NeuralNote",
+    "maker": "Damien Ronssin",
+    "tagline": "Turns recorded music into MIDI notes.",
+    "summary": "Record or drop in a piece of audio, and get its notes back in a piano roll, sorted by instrument. Drag them onto a track, or save them as a MIDI file.",
+    "description": "NeuralNote listens to a recording and writes down what is played, also when several instruments play at once. You can hear the result beside the original while it is still being worked out, with a level, mute and solo for each instrument.\n\nThe work is done on your own Mac, on its graphics processor where there is one that suits, and the audio never leaves it. How long it takes depends on the size of the model you choose and on the machine.",
+    "features": [
+      "Transcribes several instruments at once",
+      "Works on your Mac, not in a cloud",
+      "Built-in synthesizer to check the result",
+      "Drag the notes out as MIDI",
+      "Opens WAV, AIFF, FLAC, MP3 and OGG files"
+    ],
+    "categories": [
+      "Utility"
+    ],
+    "notes": [
+      "It does nothing until you download a transcription model in its window: about 210 MB, 620 MB or 2.7 GB.",
+      "The models are under a licence for non-commercial use only (CC BY-NC 4.0). The plugin itself is free software.",
+      "The two larger models want a fast graphics processor.",
+      "It goes online to download models and to look for updates."
+    ]
+  },
+  "links": {
+    "website": "https://neuralnote.co/",
+    "manual": null,
+    "source": "https://github.com/DamRsn/NeuralNote"
+  },
+  "licence": {
+    "plugin": "Apache-2.0",
+    "source": "Apache-2.0",
+    "texts": [
+      "https://github.com/DamRsn/NeuralNote/blob/v2.2.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2026 Damien Ronssin",
+    "thirdParty": [
+      {
+        "name": "Transcription models (downloaded separately)",
+        "licence": "CC-BY-NC-4.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "53c03d2781ca4a5e7fe2b20d7ef175eb2d3bb3881a5dc3765d53f1ba63846a2b",
+      "bytes": 98214,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 1500,
+      "alt": "The NeuralNote window with a song in it: its waveform above, and the notes it found below, in one colour for each instrument",
+      "credit": "Damien Ronssin (Apache-2.0)"
+    }
+  ],
+  "release": {
+    "version": "2.2.1",
+    "tag": "v2.2.1",
+    "publishedAt": "2026-11-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "NeuralNote",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "NeuralNote.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 43152499,
+        "reportedVersion": "2.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:4e524e54:44724175",
+            "name": "NeuralNote",
+            "plugin": "NeuralNote"
+          }
+        ]
+      },
+      {
+        "name": "NeuralNote.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 43136836,
+        "reportedVersion": "2.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb447241754e524e54",
+            "name": "NeuralNote",
+            "plugin": "NeuralNote"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "pkg",
+          "bytes": 65536320,
+          "sha256": "4cf639dcfcdafb926565d08a549dd349026711554bb7f8ca14b5785dede5eb4a",
+          "url": "https://github.com/DamRsn/NeuralNote/releases/download/v2.2.1/NeuralNote_Installer_Mac_arm64.pkg"
+        },
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 69910405,
+          "sha256": "90b640bb5be9829b3484db3c3d24774a3406e29513e4071bf4cc93e0f64fd340",
+          "url": "https://github.com/DamRsn/NeuralNote/releases/download/v2.2.1/NeuralNote_Installer_Mac_x64.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "NeuralNote.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "9GJU624H69"
+        },
+        {
+          "bundle": "NeuralNote.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "9GJU624H69"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/DamRsn/NeuralNote",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/DamRsn/NeuralNote"
+      },
+      {
+        "title": "Its website",
+        "url": "https://neuralnote.co/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/organ",
+  "revision": 2,
+  "product": {
+    "name": "Organ",
+    "maker": "SocaLabs",
+    "tagline": "A tonewheel organ with drawbars, two manuals and pedals.",
+    "summary": "For gospel, rock and jazz organ without setting up a whole rig. Pull the drawbars, add percussion, and speed the rotating speaker up when the chorus comes.",
+    "description": "The sound comes from an open-source model of an electromechanical organ: its tonewheels, vibrato scanner, key click, overdriven preamplifier and rotating speaker. Each manual and the pedals have drawbars of their own.\n\nPlay it from one keyboard with the keys split between the parts, or from several on separate MIDI channels.",
+    "features": [
+      "Drawbars for two manuals and pedals",
+      "Vibrato, chorus and percussion",
+      "Rotating speaker, slow and fast",
+      "Overdrive and reverb",
+      "Split for a single keyboard"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": [
+      "It comes with a single preset, so the drawbars are where you begin.",
+      "Asks its maker’s server for a newer version and for news about once a day, and says which version, system and music program you have. It can’t be turned off."
+    ]
+  },
+  "links": {
+    "website": "https://socalabs.com/",
+    "manual": null,
+    "source": "https://github.com/FigBug/Organ"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/FigBug/Organ/blob/v1.0.14/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "setBfree",
+        "licence": "GPL-2.0-or-later"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "bc53c67ebb55dd97747ea8cd0da5939084735850c8abd692d93a06c7d2c499db",
+      "bytes": 35656,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1472,
+      "height": 720,
+      "alt": "The Organ window with drawbars, two manuals and pedals",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.14",
+    "tag": "v1.0.14",
+    "publishedAt": "2026-08-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Organ",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Organ.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.11",
+        "bytes": 24166010,
+        "reportedVersion": "1.0.14",
+        "components": [
+          {
+            "nativeId": "com.socalabs.organ",
+            "name": "Organ",
+            "plugin": "Organ"
+          }
+        ]
+      },
+      {
+        "name": "Organ.component",
+        "format": "AU",
+        "minimumMacos": "10.11",
+        "bytes": 24217147,
+        "reportedVersion": "1.0.14",
+        "components": [
+          {
+            "nativeId": "61756d75:534c6f72:536f6361",
+            "name": "Organ",
+            "plugin": "Organ"
+          }
+        ]
+      },
+      {
+        "name": "Organ.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.11",
+        "bytes": 24647257,
+        "reportedVersion": "1.0.14",
+        "components": [
+          {
+            "nativeId": "565354534c6f726f7267616e00000000",
+            "name": "Organ",
+            "plugin": "Organ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 47552249,
+          "sha256": "35cb0fa7f00874d252d35252daad5762cc18a58b91f9ff23f9fa421127a7291b",
+          "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Organ.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "3FS7DJDG38"
+        },
+        {
+          "bundle": "Organ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "3FS7DJDG38"
+        },
+        {
+          "bundle": "Organ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "3FS7DJDG38"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.14",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Asks its maker’s server for a newer version and for news about once a day, and says which version, system and music program you have. It can’t be turned off.",
+          "details": {
+            "off": "never",
+            "often": "daily"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/FigBug/Organ",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/FigBug/Organ"
+      },
+      {
+        "title": "Its website",
+        "url": "https://socalabs.com/"
+      }
+    ]
+  }
+}

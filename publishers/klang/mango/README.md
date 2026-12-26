@@ -4,7 +4,7 @@
 
 **A step sequencer for effects that you draw in time with the song.**
 
-![The Mango window: a dark panel with rows of step grids, one for each effect lane, and Steps, Seed and Dry/Wet knobs on the right.](<1/media/mango.webp>)
+![The Mango window with a pattern: six coloured lanes of effect blocks, one for each effect, and the settings of the chosen block at the right](<2/media/mango.webp>)
 
 For turning a loop or a held chord into something that moves. Draw blocks on up to eight lanes and each one switches an effect on for exactly those steps.
 
@@ -38,7 +38,7 @@ Random choices follow a seed, so a pattern you like plays the same way every tim
 | Newer versions are looked for at | [github.com/odoare/Mango](<https://github.com/odoare/Mango>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/mango`, revision 1 |
+| Package | `klang/mango`, revision 2 |
 
 ## Before it is installed
 

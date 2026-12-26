@@ -4,7 +4,7 @@
 
 **Convolution reverb with a drawable envelope on the send and the tail.**
 
-![The REEV-R window at its default settings](<1/media/editor.webp>)
+![The REEV-R window with a pattern: a rising curve for the reverb over the sound, the impulse’s shape and the controls above. An earlier version](<2/media/editor.webp>)
 
 A convolution reverb with patterns you draw: gate the input, duck the tail or swell it in time with the song.
 
@@ -38,7 +38,7 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 | Newer versions are looked for at | [github.com/tiagolr/reevr](<https://github.com/tiagolr/reevr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/reev-r`, revision 1 |
+| Package | `klang/reev-r`, revision 2 |
 
 ## Before it is installed
 

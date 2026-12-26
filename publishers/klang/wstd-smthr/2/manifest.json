@@ -1,0 +1,171 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wstd-smthr",
+  "revision": 2,
+  "product": {
+    "name": "WSTD SMTHR",
+    "maker": "Wasted Audio",
+    "tagline": "Rounds a sound’s peaks into soft, warm dirt with one knob.",
+    "summary": "For rounding off and warming up a bass, a drum loop or a synth. Turn up Smthr for more dirt and blend it in with the mix knob.",
+    "description": "The drive pushes the signal into a smooth curve that bends the peaks instead of chopping them.\n\nA built-in limiter can be switched on to keep the result close to the level that went in, so more drive does not simply mean louder. There is nothing else to set.",
+    "features": [
+      "Soft clipping",
+      "One drive knob",
+      "Switchable automatic limiter",
+      "Dry and wet mix",
+      "Stereo"
+    ],
+    "categories": [
+      "Distortion",
+      "Saturation"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_smthr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-smthr"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/wasted-audio/wstd-smthr/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DISTRHO Plugin Framework",
+        "licence": "ISC"
+      },
+      {
+        "name": "hvcc and heavylib",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d5c0b93bcaea0711acd79433ca84d5e7e3acb38ccc3fd9e8eae2d54d5f3be726",
+      "bytes": 10398,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 544,
+      "height": 340,
+      "alt": "The WSTD SMTHR window: a dark panel with a plum title bar, a blue drive knob, a limiter switch and a green mix knob.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2025-12-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WSTD SMTHR",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WSTD_SMTHR.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 2798914,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "audio.wasted.wstd_smthr",
+            "name": "WSTD SMTHR",
+            "plugin": "WSTD SMTHR"
+          }
+        ]
+      },
+      {
+        "name": "WSTD_SMTHR.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 2880770,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c63ae7b307600000000",
+            "name": "WSTD SMTHR",
+            "plugin": "WSTD SMTHR"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 5727586,
+          "sha256": "f2ecc00c75cc49e4a2e367fb3c09da428f52102677d6e74e40cbac2ec79c57c3",
+          "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WSTD_SMTHR.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        },
+        {
+          "bundle": "WSTD_SMTHR.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Wasted-Audio/wstd-smthr",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wasted-audio/wstd-smthr"
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
 
 **Build your own distortion by wiring circuits on a board.**
 
-![The BYOD window at its default settings](<1/media/editor.webp>)
+![The BYOD window with a chain on its board: an input, four coloured circuit modules joined by cables, and an output. An earlier version](<2/media/editor.webp>)
 
 A modular board for distortion: place drives, filters, amps and utilities, wire them in any order and save the result as your own pedal.
 
@@ -40,7 +40,7 @@ It is a pedalboard for people who like to take pedals apart. Presets show useful
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/BYOD](<https://github.com/Chowdhury-DSP/BYOD>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 74 MB |
-| Package | `klang/byod`, revision 1 |
+| Package | `klang/byod`, revision 2 |
 
 ## Without an installer
 

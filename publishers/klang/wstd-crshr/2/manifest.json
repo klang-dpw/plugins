@@ -1,0 +1,170 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wstd-crshr",
+  "revision": 2,
+  "product": {
+    "name": "WSTD CRSHR",
+    "maker": "Wasted Audio",
+    "tagline": "The grain of an early sampler, on two knobs.",
+    "summary": "For the grainy edge of early samplers and game consoles on drums, synths or voice. One knob sets how coarse it gets and the other how much you hear.",
+    "description": "The first knob chooses how many steps the sound is allowed to use, from 512 down to 2. Fewer steps mean more grit, until only a harsh buzz is left.\n\nThe mix knob blends it with the clean sound, which keeps a beat readable while still sounding broken.",
+    "features": [
+      "From 512 steps down to 2",
+      "Dry and wet mix",
+      "Stereo",
+      "Double click to reset"
+    ],
+    "categories": [
+      "Lo-fi",
+      "Distortion"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_crshr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-crshr"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/wasted-audio/wstd-crshr/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DISTRHO Plugin Framework",
+        "licence": "ISC"
+      },
+      {
+        "name": "hvcc and heavylib",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "0a9a6a7813ff421b30b7728325ca0f04e2da1dcb829da5225d70326f756cca84",
+      "bytes": 9396,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 456,
+      "height": 340,
+      "alt": "The WSTD CRSHR window: a small dark panel with a plum title bar and two large round knobs for crush and mix.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2025-12-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WSTD CRSHR",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WSTD_CRSHR.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 2782226,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "audio.wasted.wstd_crshr",
+            "name": "WSTD CRSHR",
+            "plugin": "WSTD CRSHR"
+          }
+        ]
+      },
+      {
+        "name": "WSTD_CRSHR.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 2864194,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c634cd4ed8e00000000",
+            "name": "WSTD CRSHR",
+            "plugin": "WSTD CRSHR"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 5681350,
+          "sha256": "328947ec9dee52cdacdb95e3c0459bfc049041c6c75f8ad128839f7e16592197",
+          "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WSTD_CRSHR.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        },
+        {
+          "bundle": "WSTD_CRSHR.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Wasted-Audio/wstd-crshr",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wasted-audio/wstd-crshr"
+      }
+    ]
+  }
+}

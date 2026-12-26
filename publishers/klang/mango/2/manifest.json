@@ -1,0 +1,189 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/mango",
+  "revision": 2,
+  "product": {
+    "name": "Mango",
+    "maker": "FX-Mechanics",
+    "tagline": "A step sequencer for effects that you draw in time with the song.",
+    "summary": "For turning a loop or a held chord into something that moves. Draw blocks on up to eight lanes and each one switches an effect on for exactly those steps.",
+    "description": "Gates, grains, delays, distortion, filter sweeps, freezes and more each get their own lane, and lanes can run in series or side by side on separate buses.\n\nRandom choices follow a seed, so a pattern you like plays the same way every time. You can draw something simple in a minute.",
+    "features": [
+      "Up to eight effect lanes",
+      "Patterns of 1 to 64 steps",
+      "Parallel and serial bus routing",
+      "Settings can be changed for single blocks",
+      "Repeatable randomness from a seed",
+      "Factory and user presets"
+    ],
+    "categories": [
+      "Effects",
+      "Sequencer",
+      "Sound design"
+    ],
+    "notes": [
+      "Effects only happen on the blocks you draw, in time with your music program’s transport.",
+      "Playing notes into it needs some routing, which differs between music programs."
+    ]
+  },
+  "links": {
+    "website": "https://fx-mechanics.com",
+    "manual": null,
+    "source": "https://github.com/odoare/Mango"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/odoare/Mango/blob/v0.2.3/LICENSE",
+      "https://github.com/odoare/Mango/blob/v0.2.3/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "98e55712e629ae3ebeb3521fe41454f9e4df47ee1bfbd2e95d9c40e4a6c12f1b",
+      "bytes": 78814,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1047,
+      "height": 646,
+      "alt": "The Mango window with a pattern: six coloured lanes of effect blocks, one for each effect, and the settings of the chosen block at the right",
+      "credit": "FX-Mechanics (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.2.3",
+    "tag": "v0.2.3",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Mango",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Mango.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 17546410,
+        "reportedVersion": "0.2.3",
+        "components": [
+          {
+            "nativeId": "com.fx-mechanics.Mango",
+            "name": "Mango",
+            "plugin": "Mango"
+          }
+        ]
+      },
+      {
+        "name": "Mango.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 17543334,
+        "reportedVersion": "0.2.3",
+        "components": [
+          {
+            "nativeId": "61756d66:4d4e474f:46584d45",
+            "name": "Mango",
+            "plugin": "Mango"
+          }
+        ]
+      },
+      {
+        "name": "Mango.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 17557336,
+        "reportedVersion": "0.2.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb46584d454d4e474f",
+            "name": "Mango",
+            "plugin": "Mango"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 35579490,
+          "sha256": "504b809c53d87a3ee91bcecfe99b26a3e6b386884d2fd36bae68f1023b617a2b",
+          "url": "https://github.com/odoare/Mango/releases/download/v0.2.3/Mango-macOS-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Mango.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Mango.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Mango.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/odoare/Mango",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/odoare/Mango"
+      }
+    ]
+  }
+}

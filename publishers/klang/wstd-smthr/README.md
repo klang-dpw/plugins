@@ -2,9 +2,9 @@
 
 # WSTD SMTHR
 
-**A soft-clipping overdrive with one drive knob.**
+**Rounds a sound’s peaks into soft, warm dirt with one knob.**
 
-![The WSTD SMTHR window: a dark panel with a plum title bar, a blue drive knob, a limiter switch and a green mix knob.](<1/media/wstd-smthr.webp>)
+![The WSTD SMTHR window: a dark panel with a plum title bar, a blue drive knob, a limiter switch and a green mix knob.](<2/media/wstd-smthr.webp>)
 
 For rounding off and warming up a bass, a drum loop or a synth. Turn up Smthr for more dirt and blend it in with the mix knob.
 
@@ -38,7 +38,7 @@ A built-in limiter can be switched on to keep the result close to the level that
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-smthr](<https://github.com/Wasted-Audio/wstd-smthr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-smthr`, revision 1 |
+| Package | `klang/wstd-smthr`, revision 2 |
 
 ## Good to know
 

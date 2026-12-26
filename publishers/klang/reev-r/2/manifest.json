@@ -1,0 +1,162 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/reev-r",
+  "revision": 2,
+  "product": {
+    "name": "REEV-R",
+    "maker": "tiagolr",
+    "tagline": "Convolution reverb with a drawable envelope on the send and the tail.",
+    "summary": "A convolution reverb with patterns you draw: gate the input, duck the tail or swell it in time with the song.",
+    "description": "REEV-R loads impulse responses and lets you stretch, trim, reverse and equalize them. What sets it apart is the pattern editor. One envelope controls what reaches the reverb and another controls what comes out.\n\nDraw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. Twelve patterns can be switched by MIDI notes.",
+    "features": [
+      "Convolution with your own impulse responses",
+      "Stretch, trim, reverse, attack and decay",
+      "Equalizer for tone and for decay",
+      "Drawable envelopes before and after the reverb",
+      "Twelve patterns switched by MIDI",
+      "Audio and MIDI triggers"
+    ],
+    "categories": [
+      "Reverb",
+      "Modulation"
+    ],
+    "notes": [
+      "The Audio Unit fails Apple's validation tool on Intel (a parameter does not keep its value), so Logic Pro may refuse it. The VST3 works."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/reevr",
+    "manual": null,
+    "source": "https://github.com/tiagolr/reevr"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/reevr/blob/v1.4.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "120b42a471809f30b12144fba9bb071e6fff7981a0a1c85e9b93b33c0371b84c",
+      "bytes": 59858,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1278,
+      "height": 1298,
+      "alt": "The REEV-R window with a pattern: a rising curve for the reverb over the sound, the impulse’s shape and the controls above. An earlier version",
+      "credit": "tiagolr (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.4.0",
+    "tag": "v1.4.0",
+    "publishedAt": "2026-01-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "REEV-R",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "REEV-R.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 15741911,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "61756d66:72656576:54696c72",
+            "name": "REEV-R",
+            "plugin": "REEV-R"
+          }
+        ]
+      },
+      {
+        "name": "REEV-R.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 15859809,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7272656576",
+            "name": "REEV-R",
+            "plugin": "REEV-R"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 19300930,
+          "sha256": "92e069e942ac0f286169b32d0fd175483a10e07da6470a3582c93cc8a741c9e3",
+          "url": "https://github.com/tiagolr/reevr/releases/download/v1.4.0/reevr-macos-v1.4.0.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "REEV-R.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "REEV-R.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/reevr",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/reevr"
+      }
+    ]
+  }
+}

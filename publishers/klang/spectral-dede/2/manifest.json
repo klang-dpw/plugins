@@ -1,0 +1,189 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/spectral-dede",
+  "revision": 2,
+  "product": {
+    "name": "Spectral Dédé",
+    "maker": "FX-Mechanics",
+    "tagline": "Draw boxes on the spectrum, and give each its own delay.",
+    "summary": "For echoes that only some of the sound gets. Draw a box around the highs, the melody or the noise under it, and send just that through delay, dirt and reverb.",
+    "description": "Up to eight boxes work at once. How high you draw one matters too: it can keep only the peaks that rise into it, or only what lies beneath them, so a tune and its background can go separate ways.\n\nInside the loop of a delay each repeat can climb an octave, get dirtier or slide in pitch. A delay can follow your tempo, or be tuned by the notes you play. The dry sound stays whole, and the boxes are added on top of it.",
+    "features": [
+      "Up to eight regions, drawn by hand",
+      "A stereo delay for each",
+      "Gate, compress or limit within a region",
+      "Pitch, freeze and blur",
+      "Dirt before, inside or after the delay",
+      "Presets for the whole and for one region"
+    ],
+    "categories": [
+      "Delay",
+      "Spectral",
+      "Reverb"
+    ],
+    "notes": [
+      "It is young: this is version 0.2.",
+      "At the default settings it works about 43 ms behind, which your program makes up for in playback. Its Live engine keeps up, but does without pitch, freeze and blur.",
+      "In your plugin list it is called SpectralDede."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/odoare/SpectralDede/blob/v0.2.1/readme.md",
+    "source": "https://github.com/odoare/SpectralDede"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0-or-later",
+    "source": "AGPL-3.0-or-later",
+    "texts": [
+      "https://github.com/odoare/SpectralDede/blob/v0.2.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "163c055f4f371757ead1d797ffce5fd313101fc67d4894f4aa791bc06eaffa38",
+      "bytes": 54388,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1071,
+      "height": 657,
+      "alt": "The Spectral Dédé window with regions on the spectrum: a list of coloured regions at the left, and the chosen one’s pitch, freeze and blur settings below",
+      "credit": "FX-Mechanics (AGPL-3.0-or-later)"
+    }
+  ],
+  "release": {
+    "version": "0.2.1",
+    "tag": "v0.2.1",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SpectralDede",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "SpectralDede.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 17766671,
+        "reportedVersion": "0.2.1",
+        "components": [
+          {
+            "nativeId": "com.fx-mechanics.SpectralDede",
+            "name": "SpectralDede",
+            "plugin": "SpectralDede"
+          }
+        ]
+      },
+      {
+        "name": "SpectralDede.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 17763711,
+        "reportedVersion": "0.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:44454445:46584d45",
+            "name": "SpectralDede",
+            "plugin": "SpectralDede"
+          }
+        ]
+      },
+      {
+        "name": "SpectralDede.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 17844099,
+        "reportedVersion": "0.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb46584d4544454445",
+            "name": "SpectralDede",
+            "plugin": "SpectralDede"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 35826297,
+          "sha256": "0260f7db0f1871235e082ee51b31e278e3739f94164ed423de3b0fdf571e8a04",
+          "url": "https://github.com/odoare/SpectralDede/releases/download/v0.2.1/SpectralDede-macOS-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "SpectralDede.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "SpectralDede.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "SpectralDede.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/odoare/SpectralDede",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/odoare/SpectralDede"
+      }
+    ]
+  }
+}

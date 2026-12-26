@@ -2,9 +2,9 @@
 
 # WSTD CRSHR
 
-**A bit reducer with two knobs.**
+**The grain of an early sampler, on two knobs.**
 
-![The WSTD CRSHR window: a small dark panel with a plum title bar and two large round knobs for crush and mix.](<1/media/wstd-crshr.webp>)
+![The WSTD CRSHR window: a small dark panel with a plum title bar and two large round knobs for crush and mix.](<2/media/wstd-crshr.webp>)
 
 For the grainy edge of early samplers and game consoles on drums, synths or voice. One knob sets how coarse it gets and the other how much you hear.
 
@@ -37,7 +37,7 @@ The mix knob blends it with the clean sound, which keeps a beat readable while s
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-crshr](<https://github.com/Wasted-Audio/wstd-crshr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-crshr`, revision 1 |
+| Package | `klang/wstd-crshr`, revision 2 |
 
 ## Good to know
 

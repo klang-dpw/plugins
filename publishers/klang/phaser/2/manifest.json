@@ -1,0 +1,164 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/phaser",
+  "revision": 2,
+  "product": {
+    "name": "PHASER",
+    "maker": "SpaceKidLabs",
+    "tagline": "A phaser that drifts, keeps time or follows the drums.",
+    "summary": "For guitars, keys, pads and drum loops that should slowly turn. Let it sweep freely, lock it to the bars of your song, or have every loud hit push it up.",
+    "description": "Four, eight or twelve stages set how many notches move through the sound, and a second chain can be laid on top. Each stage wanders a little on its own, so the sweep never feels quite mechanical.\n\nThree tick boxes add an input transformer, a rounder feedback and a softer top. Space and Orbit place the phased sound behind and around the dry one, and Cross makes the two sides sweep against each other.",
+    "features": [
+      "Free, in time or following the hits",
+      "4, 8 or 12 stages, single or dual",
+      "Stages that drift on their own",
+      "Sides that sweep opposite ways",
+      "Never goes above full level",
+      "No latency"
+    ],
+    "categories": [
+      "Effects",
+      "Modulation",
+      "Stereo",
+      "Guitar"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/phaser",
+    "manual": "https://spacekidlabs.com/tools/phaser/manual",
+    "source": "https://github.com/SpacekidLabs/phaser"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/phaser/blob/v0.1.1/LICENSE",
+      "https://github.com/SpacekidLabs/phaser/blob/v0.1.1/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "68046ec36867a5c4729614f111e4c66fe3dcbfa3deece184a24ebfa9d5fca1ab",
+      "bytes": 212440,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2040,
+      "height": 1088,
+      "alt": "The PHASER window: a lime green panel with ridges like a mountain range showing the moving notches, buttons for motion and stages at the left and a row of round knobs below.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-12-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "PHASER",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "PHASER.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 9176418,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "com.spacekidlabs.phaser",
+            "name": "PHASER",
+            "plugin": "PHASER"
+          }
+        ]
+      },
+      {
+        "name": "PHASER.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9176418,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "53704b4c506861736572447269667431",
+            "name": "PHASER",
+            "plugin": "PHASER"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 13450069,
+          "sha256": "cde73d851ef37d9805095fbd124e688fd23d9064998fdef6f8c616ccc7efe53e",
+          "url": "https://github.com/SpacekidLabs/phaser/releases/download/v0.1.1/PHASER-0.1.1-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "PHASER.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "PHASER.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/phaser",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/phaser"
+      }
+    ]
+  }
+}

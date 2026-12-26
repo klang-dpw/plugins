@@ -4,7 +4,7 @@
 
 **A phaser that drifts, keeps time or follows the drums.**
 
-![The PHASER window: a lime green panel with ridges like a mountain range showing the moving notches, buttons for motion and stages at the left and a row of round knobs below.](<1/media/phaser.webp>)
+![The PHASER window: a lime green panel with ridges like a mountain range showing the moving notches, buttons for motion and stages at the left and a row of round knobs below.](<2/media/phaser.webp>)
 
 For guitars, keys, pads and drum loops that should slowly turn. Let it sweep freely, lock it to the bars of your song, or have every loud hit push it up.
 
@@ -38,7 +38,7 @@ Three tick boxes add an input transformer, a rounder feedback and a softer top. 
 | Newer versions are looked for at | [github.com/SpacekidLabs/phaser](<https://github.com/SpacekidLabs/phaser>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/phaser`, revision 1 |
+| Package | `klang/phaser`, revision 2 |
 
 ## Good to know
 

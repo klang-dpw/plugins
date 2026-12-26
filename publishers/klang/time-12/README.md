@@ -4,7 +4,7 @@
 
 **Bend time with a drawn curve: scratches, stutters and half-speed.**
 
-![The TIME-12 window at its default settings](<1/media/editor.webp>)
+![The TIME-12 window with a pattern: a line of steps and curves that bends the time, drawn over the sound in green. An earlier version](<2/media/editor.webp>)
 
 A delay whose time follows a pattern you draw, for tape stops, scratches, repeats and half-time effects.
 
@@ -37,7 +37,7 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 | Newer versions are looked for at | [github.com/tiagolr/time12](<https://github.com/tiagolr/time12>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/time-12`, revision 1 |
+| Package | `klang/time-12`, revision 2 |
 
 ## Before it is installed
 

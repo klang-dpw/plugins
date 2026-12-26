@@ -4,7 +4,7 @@
 
 **A delay that grows like a tree, one branch at a time.**
 
-![The ChowMatrix window at its default settings](<1/media/editor.webp>)
+![The ChowMatrix window: two trees of numbered purple and orange delay lines, over a table with each one’s settings](<2/media/editor.webp>)
 
 A delay made from an expandable tree of delay lines, where every node has its own time, feedback, pan, filter, distortion and pitch.
 
@@ -37,9 +37,14 @@ The insanity control modulates everything by the amount the name suggests, and r
 | Its maker also has | AAX, VST2, Standalone |
 | Oldest macOS | 10.12 |
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/chowmatrix](<https://github.com/Chowdhury-DSP/chowmatrix>) |
+| Looked at for what it does | A reviewer, version 1.3.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/chow-matrix`, revision 1 |
+| Package | `klang/chow-matrix`, revision 2 |
+
+## Good to know
+
+- Looks for a new version of itself, each time it opens. It can’t be turned off.
 
 ## Without an installer
 

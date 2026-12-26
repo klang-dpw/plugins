@@ -4,7 +4,7 @@
 
 **Sends your sound down a phone line as a fax and plays what prints.**
 
-![The FAX window: two strips of printed fax paper full of black and white dots, one for each side, above round white knobs for the scanner, the line and the output.](<1/media/fax.webp>)
+![The FAX window: two strips of printed fax paper full of black and white dots, one for each side, above round white knobs for the scanner, the line and the output.](<2/media/fax.webp>)
 
 For drums, voices and synths that should come out as grainy, scratchy little ghosts of themselves. The sound becomes a black and white picture, travels a bad phone line, and is read back.
 
@@ -38,7 +38,7 @@ Then the line can go wrong: noise flips dots, dropouts make the receiver lose it
 | Newer versions are looked for at | [github.com/SpacekidLabs/fax](<https://github.com/SpacekidLabs/fax>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/fax`, revision 1 |
+| Package | `klang/fax`, revision 2 |
 
 ## Good to know
 

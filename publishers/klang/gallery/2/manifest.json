@@ -1,0 +1,208 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/gallery",
+  "revision": 2,
+  "product": {
+    "name": "GALLERY",
+    "maker": "Céline Audio",
+    "tagline": "Load up to four speaker cabinet responses and blend them by dragging one point.",
+    "summary": "For guitar and bass players who have a folder of cabinet captures and want to hear them together. Drop in up to four and move a single point to mix between them.",
+    "description": "Run them side by side, as two chains or one after another. Each has its own low and high cut, and a waveform view lines them up so they do not thin each other out.\n\nThe library searches your capture folder, and the blend you like can be saved as one new impulse response.",
+    "features": [
+      "Four cabinet slots",
+      "Blend pad",
+      "Parallel or series routing",
+      "Alignment view",
+      "Cuts for each cabinet",
+      "Exports the blend as a WAV"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Bass",
+      "Effects"
+    ],
+    "notes": [
+      "Comes with no cabinet responses. Bring your own.",
+      "On first opening it asks whether to look for new versions online. It stays off unless you say yes."
+    ]
+  },
+  "links": {
+    "website": "https://celine-audio.github.io/CelineWebsite/",
+    "manual": null,
+    "source": "https://github.com/Celine-audio/GALLERY"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Celine-audio/GALLERY/blob/v2.0.0/LICENSE",
+      "https://github.com/Celine-audio/GALLERY/blob/v2.0.0/COPYING",
+      "https://github.com/Celine-audio/GALLERY/blob/v2.0.0/THIRD-PARTY-NOTICES"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Jura, JetBrains Mono and Nico Moji fonts",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Font Awesome Free icons",
+        "licence": "CC-BY-4.0"
+      },
+      {
+        "name": "Inter font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d7f7ded5cb41d1ed36fc48d0c71324a8968717a7b64d8f2f25344af96c98fd0e",
+      "bytes": 135926,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 1142,
+      "alt": "The GALLERY window with four cabinets loaded: their coloured frequency curves in one graph, a square blend pad and four rows of controls. An earlier version",
+      "credit": "Céline Audio (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "2.0.0",
+    "tag": "v2.0.0",
+    "publishedAt": "2026-12-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "GALLERY",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "GALLERY.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 20185631,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "com.celineaudio.gallery",
+            "name": "GALLERY",
+            "plugin": "GALLERY"
+          }
+        ]
+      },
+      {
+        "name": "GALLERY.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 20179913,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:47414c4c:43656c69",
+            "name": "GALLERY",
+            "plugin": "GALLERY"
+          }
+        ]
+      },
+      {
+        "name": "GALLERY.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 20294756,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43656c6947414c4c",
+            "name": "GALLERY",
+            "plugin": "GALLERY"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 32408129,
+          "sha256": "7085280edc4be0f2ec267eef70bcb528572d681fdec519c4f680e47c138d889a",
+          "url": "https://github.com/Celine-audio/GALLERY/releases/download/v2.0.0/GALLERY-2.0.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "GALLERY.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "GALLERY.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "GALLERY.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Celine-audio/GALLERY",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Celine-audio/GALLERY"
+      }
+    ]
+  }
+}

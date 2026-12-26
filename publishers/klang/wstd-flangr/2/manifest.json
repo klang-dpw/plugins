@@ -1,0 +1,171 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wstd-flangr",
+  "revision": 2,
+  "product": {
+    "name": "WSTD FLANGR",
+    "maker": "Wasted Audio",
+    "tagline": "Wide, sweeping stereo flanging with only a few controls.",
+    "summary": "For that swirling, jet-like sweep on guitars, keys or drums. Set how deep and how fast it moves, and turn the feedback either way for two different colours.",
+    "description": "Speed runs from standing still to 20 sweeps a second, with a switch for finer control of the slow ones. Feedback goes from negative through nothing to positive.\n\nA mix knob blends it with the dry sound, and every knob returns to its starting point on a double click.",
+    "features": [
+      "Stereo",
+      "Speed up to 20 Hz",
+      "Slow and fast ranges",
+      "Positive and negative feedback",
+      "Dry and wet mix"
+    ],
+    "categories": [
+      "Modulation",
+      "Effects"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_flangr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-flangr"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/wasted-audio/wstd-flangr/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DISTRHO Plugin Framework",
+        "licence": "ISC"
+      },
+      {
+        "name": "hvcc and heavylib",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "2aa95a9b2801f0e45e54d0b3279e06a0312942b6acb743138bee1657fafd8115",
+      "bytes": 15010,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 726,
+      "height": 270,
+      "alt": "The WSTD FLANGR window: a dark panel with a plum title bar, round coloured knobs for intensity, speed, feedback and mix, and a small range switch.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2025-12-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WSTD FLANGR",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WSTD_FLANGR.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 2815812,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "audio.wasted.wstd_flangr",
+            "name": "WSTD FLANGR",
+            "plugin": "WSTD FLANGR"
+          }
+        ]
+      },
+      {
+        "name": "WSTD_FLANGR.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 2881300,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c63f4f69ede00000000",
+            "name": "WSTD FLANGR",
+            "plugin": "WSTD FLANGR"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 5760847,
+          "sha256": "5c9f70ff07dc14d6f7b18f9a0552c962991ee430766992d4f0ad0efbfaf28bce",
+          "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-macos-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WSTD_FLANGR.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        },
+        {
+          "bundle": "WSTD_FLANGR.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Wasted-Audio/wstd-flangr",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wasted-audio/wstd-flangr"
+      }
+    ]
+  }
+}

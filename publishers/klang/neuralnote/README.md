@@ -4,7 +4,7 @@
 
 **Turns recorded music into MIDI notes.**
 
-![The NeuralNote window before a transcription model is installed](<1/media/neuralnote.webp>)
+![The NeuralNote window with a song in it: its waveform above, and the notes it found below, in one colour for each instrument](<2/media/neuralnote.webp>)
 
 Record or drop in a piece of audio, and get its notes back in a piano roll, sorted by instrument. Drag them onto a track, or save them as a MIDI file.
 
@@ -39,7 +39,7 @@ The work is done on your own Mac, on its graphics processor where there is one t
 | Newer versions are looked for at | [github.com/DamRsn/NeuralNote](<https://github.com/DamRsn/NeuralNote>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 86 MB |
-| Package | `klang/neuralnote`, revision 1 |
+| Package | `klang/neuralnote`, revision 2 |
 
 ## Good to know
 

@@ -2,9 +2,9 @@
 
 # JCBMaximizer
 
-**A simple brickwall limiter for making a track louder.**
+**Makes a track louder and keeps its peaks under a hard ceiling.**
 
-![The JCBMaximizer window: a wide panel with gain and ceiling knobs on the left, a limiting curve over a waveform in the middle and timing knobs on the right.](<1/media/jcbmaximizer.webp>)
+![The JCBMaximizer window: a wide panel with gain and ceiling knobs on the left, a limiting curve over a waveform in the middle and timing knobs on the right.](<2/media/jcbmaximizer.webp>)
 
 For the end of a mix or a loud bus, where you want more level and no peaks over a set ceiling. Raise the input gain and set the ceiling.
 
@@ -38,7 +38,7 @@ Delta lets you hear what is being limited. A low cut removes rumble and offset, 
 | Newer versions are looked for at | [github.com/cjitter/JCBMaximizer](<https://github.com/cjitter/JCBMaximizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/jcb-maximizer`, revision 1 |
+| Package | `klang/jcb-maximizer`, revision 2 |
 
 ## Good to know
 

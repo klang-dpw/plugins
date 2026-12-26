@@ -4,7 +4,7 @@
 
 **A synth whose harmonics wind up and spring back.**
 
-![The COIL window: sixteen wavy lines across a pale panel, the top one orange, above a long row of small sliders for twist, brightness, timbre and level.](<1/media/coil.webp>)
+![The COIL window: sixteen wavy lines across a pale panel, the top one orange, above a long row of small sliders for twist, brightness, timbre and level.](<2/media/coil.webp>)
 
 For plucks that snap into place, bells, and pads that shimmer as if they were turning. Instead of a filter, the main control twists the harmonics of a note against each other.
 
@@ -39,7 +39,7 @@ You can also choose which harmonics exist, squeeze or stretch them, and carve vo
 | Newer versions are looked for at | [github.com/SpacekidLabs/coil](<https://github.com/SpacekidLabs/coil>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/coil`, revision 1 |
+| Package | `klang/coil`, revision 2 |
 
 ## Good to know
 

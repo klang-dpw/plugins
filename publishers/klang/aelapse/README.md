@@ -4,7 +4,7 @@
 
 **Tape echo and spring reverb, side by side in one calm window.**
 
-![The Aelapse window at its default settings](<1/media/editor.webp>)
+![The Aelapse window: a tape delay on a pale blue half, a spring reverb on a pale pink half, and a drawing of the springs at the right](<2/media/editor.webp>)
 
 A tape delay paired with a spring reverb, each with its own character controls, for anything from guitar ambience to dub-style throws.
 
@@ -36,7 +36,7 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 | Newer versions are looked for at | [github.com/smiarx/aelapse](<https://github.com/smiarx/aelapse>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/aelapse`, revision 1 |
+| Package | `klang/aelapse`, revision 2 |
 
 ## Before it is installed
 

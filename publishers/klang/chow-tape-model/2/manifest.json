@@ -1,0 +1,180 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chow-tape-model",
+  "revision": 2,
+  "product": {
+    "name": "CHOW Tape Model",
+    "maker": "chowdsp",
+    "tagline": "A physical model of a reel-to-reel machine, from hiss to hysteresis.",
+    "summary": "A research-based model of analog tape with controls for the tape, the heads and the transport, from faint colour to a machine in need of service.",
+    "description": "CHOW Tape Model grew out of published research on tape magnetization. Drive, saturation and bias set how the tape itself responds, while speed, gap, spacing and azimuth model the machine around it.\n\nAdd wow, flutter, dropouts or the chewed sound of a damaged reel when clean is not the goal. A mix-group function keeps several instances in step across a session.",
+    "features": [
+      "Physical model of tape hysteresis",
+      "Playback losses: speed, gap, thickness, spacing and azimuth",
+      "Wow, flutter, degrade and chew",
+      "Oversampling up to high quality settings",
+      "Mix groups that link instances",
+      "Factory presets for many machine types"
+    ],
+    "categories": [
+      "Saturation",
+      "Tape"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://chowdsp.com/manuals/ChowTapeManual.pdf",
+    "source": "https://github.com/jatinchowdhury18/AnalogTapeModel"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/jatinchowdhury18/AnalogTapeModel/blob/v2.11.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d8085997b2b4eae8605d69d25a05ece8a7896deb3de28569363a7f90837ae61d",
+      "bytes": 77652,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 1240,
+      "alt": "The CHOW Tape Model window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.11.4",
+    "tag": "v2.11.4",
+    "publishedAt": "2023-11-05",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "AAX",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "CHOW Tape Model",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "CHOWTapeModel.component",
+        "format": "AU",
+        "minimumMacos": "10.9",
+        "bytes": 13514476,
+        "reportedVersion": "2.11.4",
+        "components": [
+          {
+            "nativeId": "61756678:4a646f78:43686f77",
+            "name": "CHOWTapeModel",
+            "plugin": "CHOW Tape Model"
+          }
+        ]
+      },
+      {
+        "name": "CHOWTapeModel.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.9",
+        "bytes": 13616932,
+        "reportedVersion": "2.11.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f774a646f78",
+            "name": "CHOWTapeModel",
+            "plugin": "CHOW Tape Model"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 28745196,
+          "sha256": "9b37e2b6cb6c0a839ee9c65e1a958834ca647b3edfc4bd144115c483b4d64f82",
+          "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Mac-2.11.4.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "CHOWTapeModel.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "CHOWTapeModel.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "2.11.4",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Asks GitHub for a newer version each time it is loaded. It can’t be turned off.",
+          "details": {
+            "off": "never",
+            "often": "at-start"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/jatinchowdhury18/AnalogTapeModel",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/jatinchowdhury18/AnalogTapeModel"
+      }
+    ]
+  }
+}

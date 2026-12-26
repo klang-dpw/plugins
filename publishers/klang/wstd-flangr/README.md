@@ -2,9 +2,9 @@
 
 # WSTD FLANGR
 
-**A plain stereo flanger with a wide range and few controls.**
+**Wide, sweeping stereo flanging with only a few controls.**
 
-![The WSTD FLANGR window: a dark panel with a plum title bar, round coloured knobs for intensity, speed, feedback and mix, and a small range switch.](<1/media/wstd-flangr.webp>)
+![The WSTD FLANGR window: a dark panel with a plum title bar, round coloured knobs for intensity, speed, feedback and mix, and a small range switch.](<2/media/wstd-flangr.webp>)
 
 For that swirling, jet-like sweep on guitars, keys or drums. Set how deep and how fast it moves, and turn the feedback either way for two different colours.
 
@@ -38,7 +38,7 @@ A mix knob blends it with the dry sound, and every knob returns to its starting 
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-flangr](<https://github.com/Wasted-Audio/wstd-flangr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-flangr`, revision 1 |
+| Package | `klang/wstd-flangr`, revision 2 |
 
 ## Good to know
 

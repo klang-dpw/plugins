@@ -4,7 +4,7 @@
 
 **A filter with patterns you draw for cutoff and resonance.**
 
-![The FILT-R window at its default settings](<1/media/editor.webp>)
+![The FILT-R window with a pattern: a line of rising and falling cutoff drawn over the sound in blue, with the controls above. An earlier version](<2/media/editor.webp>)
 
 An envelope-driven filter with many filter types and a paint-style editor for rhythmic cutoff and resonance movement.
 
@@ -38,7 +38,7 @@ Resonance has its own pattern, so peaks can land where you want them. A sequence
 | Newer versions are looked for at | [github.com/tiagolr/filtr](<https://github.com/tiagolr/filtr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/filt-r`, revision 1 |
+| Package | `klang/filt-r`, revision 2 |
 
 ## Before it is installed
 

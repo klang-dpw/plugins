@@ -4,7 +4,7 @@
 
 **A pocket knife of audio tools behind one menu.**
 
-![The ChowMultiTool window at its default settings](<1/media/editor.webp>)
+![The ChowMultiTool window with its equalizer open: a white curve through eight coloured points](<2/media/editor.webp>)
 
 A set of practical tools in one plugin: equalizers, a signal generator, a waveshaper, a band splitter and several precise filters.
 
@@ -37,7 +37,7 @@ It opens on its title page with no tool selected, so it does nothing until you a
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/ChowMultiTool](<https://github.com/Chowdhury-DSP/ChowMultiTool>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 72 MB |
-| Package | `klang/chow-multitool`, revision 1 |
+| Package | `klang/chow-multitool`, revision 2 |
 
 ## Without an installer
 

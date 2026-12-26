@@ -1,0 +1,165 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/alias-filter",
+  "revision": 2,
+  "product": {
+    "name": "ALIAS FILTER",
+    "maker": "SpaceKidLabs",
+    "tagline": "A filter that folds the highs back instead of cutting them.",
+    "summary": "For drums that turn to metal, voices like a broken toy and sweeps no normal filter makes. Pull the ceiling down, and what was above it comes back below, somewhere else.",
+    "description": "A bit crusher does something like it, but leaves a layer of extra sound above. Here nothing extra is left above the ceiling, so the result is odd but clean.\n\nReso lets the edge ring, Wide gives left and right a ceiling each, and Floor adds a second wall below for the lows to bounce off. The display shows in red what stayed and in blue what was folded. It never goes above full level.",
+    "features": [
+      "Ceiling from 100 Hz to 20 kHz",
+      "A ringing edge",
+      "Different ceilings left and right",
+      "A floor that folds the lows up",
+      "Shows what was folded, and from where",
+      "Twelve presets"
+    ],
+    "categories": [
+      "Effects",
+      "Filter",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
+      "Adds about 11 ms of delay. Your host makes up for it.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/alias-filter",
+    "manual": "https://spacekidlabs.com/tools/alias-filter/manual",
+    "source": "https://github.com/SpacekidLabs/alias-filter"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/alias-filter/blob/v0.1.1/LICENSE",
+      "https://github.com/SpacekidLabs/alias-filter/blob/v0.1.1/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d32107d4ea93aa18d51da61f36b056fcea2b40e15e9f606710427298d2ef64d4",
+      "bytes": 48148,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1104,
+      "height": 758,
+      "alt": "The ALIAS FILTER window: a cream panel with bars in red, blue and pale grey under two blue lines for the ceilings, a large red Ceiling knob and four smaller ones below.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-12-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ALIAS FILTER",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ALIAS FILTER.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 8207274,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "com.spacekidlabs.aliasfilter",
+            "name": "ALIAS FILTER",
+            "plugin": "ALIAS FILTER"
+          }
+        ]
+      },
+      {
+        "name": "ALIAS FILTER.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8207274,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "53704b4c416c69617346696c74657231",
+            "name": "ALIAS FILTER",
+            "plugin": "ALIAS FILTER"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 12465396,
+          "sha256": "1186d50f16b6cda3c60e9cd18b06ecd2cd8dff91c51aeb44389841c8a90f2e79",
+          "url": "https://github.com/SpacekidLabs/alias-filter/releases/download/v0.1.1/ALIAS-FILTER-0.1.1-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ALIAS FILTER.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "ALIAS FILTER.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/alias-filter",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/alias-filter"
+      }
+    ]
+  }
+}

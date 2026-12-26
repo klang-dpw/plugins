@@ -1,0 +1,222 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chow-phaser",
+  "revision": 2,
+  "product": {
+    "name": "ChowPhaser",
+    "maker": "chowdsp",
+    "tagline": "A thick vintage-inspired phaser with feedback you can push too far.",
+    "summary": "A phaser loosely inspired by a classic 1970s studio unit, delivered as a mono-input and a full stereo plugin.",
+    "description": "ChowPhaser takes the swirl of an early studio phaser and opens up the parts you could not reach: number of stages, skew, feedback and several kinds of drive. Moderate settings move gently, and extreme ones squelch.\n\nThe mono plugin turns a mono source into a wide stereo result. The stereo plugin has independent controls for left and right.",
+    "features": [
+      "Separate mono and stereo plugins",
+      "Adjustable number of stages",
+      "Oscillator skew and fast mode",
+      "Feedback, drive, thrush and dirt controls",
+      "Modulation display"
+    ],
+    "categories": [
+      "Phaser",
+      "Modulation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": null,
+    "source": "https://github.com/jatinchowdhury18/ChowPhaser"
+  },
+  "licence": {
+    "plugin": "BSD-3-Clause",
+    "source": "BSD-3-Clause",
+    "texts": [
+      "https://github.com/jatinchowdhury18/ChowPhaser/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2020, jatinchowdhury18",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "60268ec654dd31fec5a8c2066253c98212faa8a6fad976251592c44d6d614aae",
+      "bytes": 45002,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1002,
+      "height": 627,
+      "alt": "The ChowPhaser Stereo window: two rows of knobs for the left and right side, each with a purple ring that moves with the sound. An earlier version",
+      "credit": "chowdsp (BSD-3-Clause)"
+    },
+    {
+      "sha256": "af69eedcf142dd7b7171f38cb264f7575a6cd1f1fd670b97a7f6e8a70087eac8",
+      "bytes": 42136,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 900,
+      "height": 1200,
+      "alt": "The ChowPhaser Mono window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2021-04-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ChowPhaser Mono",
+        "kind": "effect"
+      },
+      {
+        "name": "ChowPhaser Stereo",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ChowPhaserMono.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 16401634,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:43706831:43686f77",
+            "name": "ChowPhaserMono",
+            "plugin": "ChowPhaser Mono"
+          }
+        ]
+      },
+      {
+        "name": "ChowPhaserMono.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 16756790,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f7743706831",
+            "name": "ChowPhaserMono",
+            "plugin": "ChowPhaser Mono"
+          }
+        ]
+      },
+      {
+        "name": "ChowPhaserStereo.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 16404484,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:43706832:43686f77",
+            "name": "ChowPhaserStereo",
+            "plugin": "ChowPhaser Stereo"
+          }
+        ]
+      },
+      {
+        "name": "ChowPhaserStereo.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 16759566,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f7743706832",
+            "name": "ChowPhaserStereo",
+            "plugin": "ChowPhaser Stereo"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 48223350,
+          "sha256": "ca3ffcacd9265da601e9005df83c3e70ba7bcfae2a94a2e78d68afbb3f728126",
+          "url": "https://github.com/jatinchowdhury18/ChowPhaser/releases/download/v1.1.1/ChowPhaser-Mac-1.1.1.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ChowPhaserMono.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "ChowPhaserMono.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "ChowPhaserStereo.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "ChowPhaserStereo.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/jatinchowdhury18/ChowPhaser",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/jatinchowdhury18/ChowPhaser"
+      }
+    ]
+  }
+}

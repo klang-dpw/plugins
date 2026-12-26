@@ -4,7 +4,7 @@
 
 **Multiband distortion with deep modulation and a library of sounds.**
 
-![The Fire window at its default settings](<1/media/editor.webp>)
+![The Fire window at its default settings](<2/media/editor.webp>)
 
 A multiband distortion that splits the spectrum, gives each band its own chain of effects, and lets envelopes, oscillators and macros move all of it.
 
@@ -37,13 +37,18 @@ A large preset library shows what it can do, and four macros keep a complex patc
 | Its maker also has | CLAP |
 | Oldest macOS | 10.13 |
 | Newer versions are looked for at | [github.com/jerryuhoo/Fire](<https://github.com/jerryuhoo/Fire>) |
+| Looked at for what it does | A reviewer, version 2.1.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 85 MB |
-| Package | `klang/fire`, revision 1 |
+| Package | `klang/fire`, revision 2 |
 
 ## Before it is installed
 
 - Not signed by anyone Apple knows, and not checked by Apple.
+
+## Good to know
+
+- Looks for a new version of itself, each time it opens. You can turn this off in its settings.
 
 ## Without an installer
 
