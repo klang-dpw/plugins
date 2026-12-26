@@ -1,0 +1,222 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/stomptuner",
+  "revision": 1,
+  "product": {
+    "name": "StompTuner",
+    "maker": "brummer",
+    "tagline": "A strobe tuner shaped like a small pedal.",
+    "summary": "For tuning a guitar or bass precisely without leaving your project. Two rings of moving lights show how far off you are, one coarse and one very fine.",
+    "description": "The outer ring reads to about one cent and the inner ring to a tenth, with the note name and frequency beside them.\n\nIt covers 24 to 998 Hz, and the reference pitch can be set anywhere from 432 to 452 Hz. It sits on a track like any other effect. No setup is needed.",
+    "features": [
+      "Strobe display",
+      "Coarse and fine rings",
+      "Note name and frequency",
+      "24 to 998 Hz range",
+      "Reference 432 to 452 Hz"
+    ],
+    "categories": [
+      "Utility",
+      "Guitar",
+      "Bass"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/brummer10/StompTuner",
+    "manual": null,
+    "source": "https://github.com/brummer10/StompTuner"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/brummer10/StompTuner/blob/v0.5/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DPF",
+        "licence": "ISC"
+      },
+      {
+        "name": "FFTW",
+        "licence": "GPL-2.0"
+      },
+      {
+        "name": "zita-resampler",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9756d9d90950f10d5f542979a7885dee86965e4983bc7e72200586bb7608af3e",
+      "bytes": 12442,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 285,
+      "height": 400,
+      "alt": "The StompTuner window: a small dark pedal with a red light, a screen with green strobe segments around the note name, a reference pitch field and the name below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.5",
+    "tag": "v0.5",
+    "publishedAt": "2024-06-08",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2",
+      "VST2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "StompTuner",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "stomptuner.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 3316958,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "com.github.brummer10.stomptuner",
+            "name": "StompTuner",
+            "plugin": "StompTuner"
+          }
+        ]
+      },
+      {
+        "name": "stomptuner.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 3369654,
+        "reportedVersion": "0.1.6",
+        "components": [
+          {
+            "nativeId": "61756678:62535475:42725477",
+            "name": "StompTuner",
+            "plugin": "StompTuner"
+          }
+        ]
+      },
+      {
+        "name": "stomptuner.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 3399550,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c636e75545300000000",
+            "name": "StompTuner",
+            "plugin": "StompTuner"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 10794314,
+          "sha256": "1559a89047bbdbda97a290ba517ae827ec7fb379adbc45ac6dacfb5497b79dd4",
+          "url": "https://github.com/brummer10/StompTuner/releases/download/v0.5/StompTuner-v0.5-macos-universal.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "stomptuner.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "stomptuner.clap",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "stomptuner.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "stomptuner.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "stomptuner.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "stomptuner.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/brummer10/StompTuner",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/brummer10/StompTuner"
+      }
+    ]
+  }
+}
