@@ -1,0 +1,195 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/the-calm",
+  "revision": 1,
+  "product": {
+    "name": "The Calm",
+    "maker": "BetaRabbit",
+    "tagline": "An octave pedal with a sleeping rabbit and a wild streak.",
+    "summary": "For guitar parts that suddenly leap an octave and come back when you let go. Hold a switch and the pitch rises, grainy and slightly broken, then make it worse with three gentle-sounding knobs.",
+    "description": "Chill adds two detuned voices, from a soft chorus to real dissonance. Order makes the pitch wander and stutter, and Sloth rings like metal, or smears into an unsteady drone when the two are used together.\n\nThe switches can go one octave up or two, held or latched, and Rise sets how long the climb takes, in seconds or in time with the song. Everything can be played from a MIDI foot controller.",
+    "features": [
+      "One or two octaves up, held or latched",
+      "Rise time, free or in tempo",
+      "Detune, wobble and metallic ringing",
+      "Noise gate and dry blend",
+      "MIDI learn for every control",
+      "Nine presets, and your own"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Pitch",
+      "Distortion"
+    ],
+    "notes": [
+      "It passes the dry sound until you hold UP or WAY UP. Right-click a switch to make it stay on.",
+      "The Audio Unit is a music effect, so some hosts list it under MIDI-controlled effects."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/wn6134/the-calm#readme",
+    "source": "https://github.com/wn6134/the-calm"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/wn6134/the-calm/blob/v1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "28173827e078d22c79076d49ed079d3f2dcf49a4b0b106b259fa6b58e952482b",
+      "bytes": 40684,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 360,
+      "height": 540,
+      "alt": "The The Calm window: a tall cream pedal painted with clouds, daisies and a sleeping rabbit, with a green, a blue and an orange knob, small knobs and meters at the top and two metal foot switches below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0",
+    "tag": "v1.0",
+    "publishedAt": "2026-10-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "The Calm",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "The Calm.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 15839356,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "com.betarabbit.thecalm",
+            "name": "The Calm",
+            "plugin": "The Calm"
+          }
+        ]
+      },
+      {
+        "name": "The Calm.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 15881613,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "61756d66:54636c6d:42747262",
+            "name": "The Calm",
+            "plugin": "The Calm"
+          }
+        ]
+      },
+      {
+        "name": "The Calm.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 15961119,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4274726254636c6d",
+            "name": "The Calm",
+            "plugin": "The Calm"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 28549658,
+          "sha256": "774363e15987f170b41dc876bd3ee82e24e809483eb9212aca599ef8080e8849",
+          "url": "https://github.com/wn6134/the-calm/releases/download/v1.0/TheCalm-1.0-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "The Calm.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "The Calm.clap",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "The Calm.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "The Calm.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/wn6134/the-calm",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wn6134/the-calm"
+      }
+    ]
+  }
+}
