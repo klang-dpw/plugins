@@ -1,0 +1,171 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kielo",
+  "revision": 1,
+  "product": {
+    "name": "Kielo",
+    "maker": "Coleman",
+    "tagline": "Correct a sung line by hand, note by note, on a piano roll.",
+    "summary": "For a vocal take that is nearly right. Play the song once to capture the voice, then drag the notes to where they should be and hear the change in time with the music.",
+    "description": "Each sung note becomes a shape you can move, stretch, split or mute, and you can draw the pitch by hand. Vibrato, slow drift, tone colour, loudness and the hiss of s sounds have controls of their own.\n\nIf you would rather not go note by note, it can pull everything towards a scale, as much as you like, and set the timing to the beat.",
+    "features": [
+      "Notes on a piano roll",
+      "Drawing pitch by hand",
+      "Separate control of vibrato and drift",
+      "Timing to the beat",
+      "Saves the notes as MIDI",
+      "No added delay"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "For one voice at a time, without reverb or backing.",
+      "The recording is saved in your project, about 14 MB for each minute.",
+      "If you move the clip or change the tempo, capture it again.",
+      "No Audio Unit, so Logic Pro and GarageBand can’t load it."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/ColemanSWE/kielo",
+    "manual": null,
+    "source": "https://github.com/ColemanSWE/kielo"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/ColemanSWE/kielo/blob/v0.1.0/LICENSE",
+      "https://github.com/ColemanSWE/kielo/blob/v0.1.0/assets/fonts/OFL.txt",
+      "https://github.com/ColemanSWE/kielo/blob/v0.1.0/assets/fonts/InstrumentSerif-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Plus Jakarta Sans and Instrument Serif fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "4c29a9a8de77a1d358325a447f33acd910ec713a7e84a4c07b9ce5802a97c634",
+      "bytes": 100418,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1770,
+      "height": 1080,
+      "alt": "The Kielo window: a leaf-green piano roll with white, bell-like notes that turn amber where they are off pitch, a waveform on top and sliders for the chosen note below.",
+      "credit": "Coleman (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Kielo",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Kielo.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 9981453,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.colemanswe.kielo",
+            "name": "Kielo",
+            "plugin": "Kielo"
+          }
+        ]
+      },
+      {
+        "name": "Kielo.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 9981453,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "4b69656c6f566f63616c456469746f72",
+            "name": "Kielo",
+            "plugin": "Kielo"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9689714,
+          "sha256": "28eb87b7aa88c1c1581f8e10e55b9e19a1071ce80d159862069080bb2b89a5f3",
+          "url": "https://github.com/ColemanSWE/kielo/releases/download/v0.1.0/Kielo-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Kielo.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kielo.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ColemanSWE/kielo",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ColemanSWE/kielo"
+      }
+    ]
+  }
+}
