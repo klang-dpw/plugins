@@ -39,6 +39,10 @@ Bipolar mode shapes the positive and negative halves separately, warp controls d
 | Size on disk | 2 MB |
 | Package | `klang/wolf-shaper`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - No Audio Unit is published, so Logic Pro cannot use it.

@@ -42,6 +42,10 @@ Loudness is shown over short and long stretches along with its range, with three
 | Size on disk | 33 MB |
 | Package | `klang/spectrum-analyzer`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

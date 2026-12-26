@@ -41,6 +41,10 @@ If you don’t play, let the hands do it. They write a whole song in one of twen
 | Size on disk | 32 MB |
 | Package | `klang/memoria-by-dsk`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The moving room is drawn by your graphics card. Choose a lower quality in Settings if the window feels slow.

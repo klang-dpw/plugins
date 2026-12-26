@@ -40,6 +40,10 @@ Add a second resonator in series or parallel for body and complexity. It can als
 | Size on disk | 28 MB |
 | Package | `klang/ripplerx`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

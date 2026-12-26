@@ -41,6 +41,10 @@ Each journey starts from a number, and the same number always gives the same one
 | Size on disk | 35 MB |
 | Package | `klang/infinitum-by-dsk`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Video export needs the free program ffmpeg. If Homebrew is on your Mac, a button in the export page installs it.

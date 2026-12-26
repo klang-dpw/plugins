@@ -39,6 +39,10 @@ Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing an
 | Size on disk | 16 MB |
 | Package | `klang/zl-spectrum-equalizer`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Apple silicon and Intel have separate downloads.

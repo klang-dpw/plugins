@@ -41,6 +41,10 @@ You can listen to what it takes away, so you hear at once when it starts eating 
 | Size on disk | 32 MB |
 | Package | `klang/noise-repellent`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It needs macOS 26. Its maker aims at older ones too, but this version was built for 26 alone.

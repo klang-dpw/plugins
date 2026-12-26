@@ -40,6 +40,10 @@ Smoothing calms the parts between the points before they are bent, and folding l
 | Size on disk | 24 MB |
 | Package | `klang/toposhaper`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - Adds a delay of 2048 samples, so it is better for mixing than for playing through live.

@@ -40,6 +40,10 @@ It covers 24 to 998 Hz, and the reference pitch can be set anywhere from 432 to 
 | Size on disk | 10 MB |
 | Package | `klang/stomptuner`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

@@ -41,6 +41,10 @@ Minimum phase adds no delay, linear phase keeps the timing of the waves intact, 
 | Size on disk | 60 MB |
 | Package | `klang/aura`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Linear phase adds delay.

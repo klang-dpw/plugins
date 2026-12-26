@@ -42,6 +42,10 @@ Every view can be zoomed, coloured and set up closely, and the settings saved as
 | Size on disk | 24 MB |
 | Package | `klang/signalizer`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Someone has reported that its window can’t be resized on a Mac.

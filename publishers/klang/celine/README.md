@@ -40,6 +40,10 @@ Probes show the voltage anywhere in the drawing while you play. It is a fine way
 | Size on disk | 62 MB |
 | Package | `klang/celine`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Turn your speakers down first. A wrong value in a circuit can make it very loud.

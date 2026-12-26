@@ -41,6 +41,10 @@ Harmonies stay in the key of the song. Echo and reverb duck under the words and 
 | Size on disk | 29 MB |
 | Package | `klang/syrene`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It delays the sound by 3 milliseconds in live mode and 12 in studio mode.

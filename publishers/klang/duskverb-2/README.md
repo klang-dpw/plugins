@@ -40,6 +40,10 @@ The decay value follows the audible tail length, which makes matching a reverb t
 | Size on disk | 17 MB |
 | Package | `klang/duskverb-2`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

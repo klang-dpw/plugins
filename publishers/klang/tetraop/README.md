@@ -40,6 +40,10 @@ Modulation is dragged where you want it: envelopes, LFOs, macros, velocity and m
 | Size on disk | 33 MB |
 | Package | `klang/tetraop`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It can load wavetables but has no editor to draw them.

@@ -42,6 +42,10 @@ You choose one of six styles, a strength and a loudness target, and compare with
 | Size on disk | 38 MB |
 | Package | `klang/lacquer`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Press Learn and play the song, or its loudest half minute, before judging the result.

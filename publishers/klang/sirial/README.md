@@ -39,6 +39,10 @@ Damping, saturation and a little blur colour the repeats, and ducking keeps them
 | Size on disk | 21 MB |
 | Package | `klang/sirial`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - With much feedback and saturation the echoes can grow louder than the music. Turn the feedback down first.

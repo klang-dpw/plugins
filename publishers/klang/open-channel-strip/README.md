@@ -39,6 +39,10 @@ A simple view keeps the common knobs in front, and presets give you places to st
 | Size on disk | 64 MB |
 | Package | `klang/open-channel-strip`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It can check for newer versions once a day. This is off unless you turn it on in the Updates menu.

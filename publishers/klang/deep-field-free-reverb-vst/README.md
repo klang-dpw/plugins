@@ -42,6 +42,10 @@ There are few controls and each has a plain description under it. Only the rever
 | Size on disk | 8 MB |
 | Package | `klang/deep-field-free-reverb-vst`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The Mac version is new, and the maker had not yet tried it in a music program when this version came out.

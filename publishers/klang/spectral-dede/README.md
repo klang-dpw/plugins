@@ -40,6 +40,10 @@ Inside the loop of a delay each repeat can climb an octave, get dirtier or slide
 | Size on disk | 53 MB |
 | Package | `klang/spectral-dede`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It is young: this is version 0.2.

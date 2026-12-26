@@ -41,6 +41,10 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 | Size on disk | 189 MB |
 | Package | `klang/hojt-guitar-amp`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Saved presets and your cabinet files live in a Hojt Audio folder inside Documents.

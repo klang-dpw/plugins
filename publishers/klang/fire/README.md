@@ -41,6 +41,10 @@ A large preset library shows what it can do, and four macros keep a complex patc
 | Size on disk | 85 MB |
 | Package | `klang/fire`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

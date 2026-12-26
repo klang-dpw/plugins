@@ -40,6 +40,10 @@ Space widens only what lies above a pitch you choose, and is made so that nothin
 | Size on disk | 12 MB |
 | Package | `klang/airy-plugin`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - On a mono vocal the width needs a stereo track or bus to be heard.

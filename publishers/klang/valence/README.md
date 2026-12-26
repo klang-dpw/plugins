@@ -41,6 +41,10 @@ Step rows add accents, ties, ratchets and chance. It can fill out a chord from o
 | Size on disk | 25 MB |
 | Package | `klang/valence`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It makes MIDI, not sound. The preview synth is only for trying it out.

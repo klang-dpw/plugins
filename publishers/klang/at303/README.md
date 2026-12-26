@@ -41,6 +41,10 @@ A page of well-known circuit changes pushes it further, with drive and a delay a
 | Size on disk | 26 MB |
 | Package | `klang/at303`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

@@ -43,6 +43,10 @@ Seven multi stage envelopes, twelve LFOs and live graphs show what is moving.
 | Size on disk | 90 MB |
 | Package | `klang/firefly-synth-2`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - There is no Audio Unit, only VST3 and CLAP.

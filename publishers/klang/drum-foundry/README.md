@@ -41,6 +41,10 @@ The effects, two drives, EQ, two compressors, two clippers and a gated reverb, c
 | Size on disk | 56 MB |
 | Package | `klang/drum-foundry`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It adds about 2 ms of latency.

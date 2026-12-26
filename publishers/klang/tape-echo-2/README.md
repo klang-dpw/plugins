@@ -40,6 +40,10 @@ Sync follows the host while staying within what a motor could do, so echoes glid
 | Size on disk | 12 MB |
 | Package | `klang/tape-echo-2`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

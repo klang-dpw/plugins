@@ -40,6 +40,10 @@ A slow movement inside the tail keeps it from ringing. It works on mono and ster
 | Size on disk | 22 MB |
 | Package | `klang/arsonverb`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - VST3 only on the Mac.

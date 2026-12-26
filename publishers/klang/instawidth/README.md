@@ -40,6 +40,10 @@ Choose minimum phase for no added delay, or linear phase with a choice of precis
 | Size on disk | 48 MB |
 | Package | `klang/instawidth`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Linear phase adds delay, from about 6 ms to over 100 ms at the higher settings.

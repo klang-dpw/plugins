@@ -40,6 +40,10 @@ It is a mono effect: a stereo input is summed and the same result comes out on b
 | Size on disk | 63 MB |
 | Package | `klang/decorator`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - A stereo signal is summed to mono.

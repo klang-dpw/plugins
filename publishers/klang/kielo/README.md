@@ -40,6 +40,10 @@ If you would rather not go note by note, it can pull everything towards a scale,
 | Size on disk | 20 MB |
 | Package | `klang/kielo`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - For one voice at a time, without reverb or backing.

@@ -41,6 +41,10 @@ Behind it come a wide chorus, a delay that ages from clear to worn tape, and a l
 | Size on disk | 27 MB |
 | Package | `klang/rindu`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

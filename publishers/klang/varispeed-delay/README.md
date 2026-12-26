@@ -40,6 +40,10 @@ A seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading s
 | Size on disk | 17 MB |
 | Package | `klang/varispeed-delay`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - With feedback and EQ boost the echoes can keep growing. Watch the loop gain reading.

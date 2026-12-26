@@ -39,6 +39,10 @@ Mastering turns the knobs in small, even steps. Keep Gain makes up for the chang
 | Size on disk | 17 MB |
 | Package | `klang/luftikus`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - This version for today’s Macs was built by Alessandro Presta, from the source that its maker gave away.

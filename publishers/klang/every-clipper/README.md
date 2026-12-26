@@ -41,6 +41,10 @@ You can listen to only what the clipper takes away, let it match the loudness of
 | Size on disk | 48 MB |
 | Package | `klang/every-clipper`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Looks for a new version by itself, at most once a day when its window opens. It asks GitHub and sends nothing about you. Turn it off in the menu under ‘Check for updates automatically’.

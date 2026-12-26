@@ -42,6 +42,10 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 | Size on disk | 155 MB |
 | Package | `klang/odin-2`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The publisher's installer creates a folder for user patches in the system Library. Saving patches there needs that folder.

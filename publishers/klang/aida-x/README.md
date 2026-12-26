@@ -39,6 +39,10 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 | Size on disk | 14 MB |
 | Package | `klang/aida-x`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

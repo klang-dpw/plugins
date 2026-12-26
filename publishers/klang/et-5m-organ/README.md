@@ -40,6 +40,10 @@ Notes can ring on after you let go, on the upper keyboard and the pedals. A knee
 | Size on disk | 36 MB |
 | Package | `klang/et-5m-organ`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - You hear the organ’s direct signal. The amplifier and cabinet of older versions were taken out, so add your own if you miss them.

@@ -42,6 +42,10 @@ Modifications go beyond the original with extra oscillator models, alternative f
 | Size on disk | 56 MB |
 | Package | `klang/jc303`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

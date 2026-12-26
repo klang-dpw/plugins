@@ -41,6 +41,10 @@ Each section can be bypassed on its own, so it works as a full channel or as jus
 | Size on disk | 53 MB |
 | Package | `klang/nine-strip`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

@@ -41,6 +41,10 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 | Size on disk | 17 MB |
 | Package | `klang/zl-compressor`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Apple silicon and Intel have separate downloads.

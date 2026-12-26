@@ -41,6 +41,10 @@ Each section draws what it does, and you can drag the drawing to change it. Ther
 | Size on disk | 49 MB |
 | Package | `klang/topmodel`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - There is no Audio Unit, only VST3, CLAP and a standalone app, so some hosts will not load it.

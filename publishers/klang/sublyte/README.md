@@ -41,6 +41,10 @@ Recordings of strings, harp, piano, erhu, zithers and a medieval lyre are blende
 | Size on disk | 67 MB |
 | Package | `klang/sublyte`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The maker calls the moods, sounds and controls first drafts.

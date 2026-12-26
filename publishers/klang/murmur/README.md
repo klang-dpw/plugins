@@ -41,6 +41,10 @@ Random pitches can be kept to a scale or chord, and grains can follow the tempo 
 | Size on disk | 34 MB |
 | Package | `klang/murmur`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

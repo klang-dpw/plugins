@@ -42,6 +42,10 @@ You can also move, stretch, add and delete notes by hand. The voice itself passe
 | Size on disk | 26 MB |
 | Package | `klang/4everhum`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The window and the manual are in Spanish only.

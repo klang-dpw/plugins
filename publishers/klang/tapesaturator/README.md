@@ -41,6 +41,10 @@ Tape speed brings its low-end lift and soft top, and a slap delay and hiss are t
 | Size on disk | 18 MB |
 | Package | `klang/tapesaturator`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the files for your Mac, and compare the digest:

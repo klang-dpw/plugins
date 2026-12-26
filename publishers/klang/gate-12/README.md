@@ -40,6 +40,10 @@ Trigger it from the host, from MIDI or from the transients of the audio itself. 
 | Size on disk | 22 MB |
 | Package | `klang/gate-12`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

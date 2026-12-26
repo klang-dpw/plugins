@@ -43,6 +43,10 @@ Three banks of twelve patterns are kept with the song, and they also leave as MI
 | Size on disk | 30 MB |
 | Package | `klang/tew03`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - In a host it starts in Pattern mode: hold a key between C1 and B3 to hear a pattern. Choose Keyboard to play notes.

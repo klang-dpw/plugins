@@ -38,6 +38,10 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 | Size on disk | 16 MB |
 | Package | `klang/aelapse`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - The bundles of release 1.0.1 report version 1.0.0.

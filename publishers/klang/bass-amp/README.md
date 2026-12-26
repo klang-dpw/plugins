@@ -41,6 +41,10 @@ For practice there is a player for backing tracks, a four-track looper, a metron
 | Size on disk | 31 MB |
 | Package | `klang/bass-amp`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - When its window opens it asks GitHub whether there is a newer version. It sends nothing about you, and there is no switch to turn it off.

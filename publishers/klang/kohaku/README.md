@@ -39,6 +39,10 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 | Size on disk | 54 MB |
 | Package | `klang/kohaku`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The help line at the bottom of the window is in Korean only. The labels are in English.

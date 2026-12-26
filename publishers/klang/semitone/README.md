@@ -39,6 +39,10 @@ Attack Lock keeps the start of each hit and note from smearing. A fine control m
 | Size on disk | 15 MB |
 | Package | `klang/semitone`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It delays the sound by 21 to 85 milliseconds, depending on the mode. The host makes up for it in playback, but it is not for playing live through.

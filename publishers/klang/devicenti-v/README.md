@@ -42,6 +42,10 @@ Tape wear, dub-style echoes, reverbs and a bus compressor give the loops their h
 | Size on disk | 44 MB |
 | Package | `klang/devicenti-v`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Version 1.0.0 was called DeVicenti. If you installed it by hand, remove it so your host does not list the plugin twice.

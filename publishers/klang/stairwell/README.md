@@ -40,6 +40,10 @@ A freeze button holds the tail as a pad, and a view of the early reflections and
 | Size on disk | 48 MB |
 | Package | `klang/stairwell`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Its maker calls it still in development and open to feedback.

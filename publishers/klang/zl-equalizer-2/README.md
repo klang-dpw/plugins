@@ -41,6 +41,10 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 | Size on disk | 20 MB |
 | Package | `klang/zl-equalizer-2`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Apple silicon and Intel have separate downloads.

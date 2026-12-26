@@ -42,6 +42,10 @@ The tape can be stopped from a button or a MIDI note. Damage follows the song po
 | Size on disk | 34 MB |
 | Package | `klang/tarnish`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

@@ -38,6 +38,10 @@ It can also set an output gain so the programme lands on the target. The sound p
 | Size on disk | 41 MB |
 | Package | `klang/open-loudness-meter`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It changes the level of the sound when Output or Auto-gain is used. Set Output back to 0 dB before printing if you only wanted to measure.

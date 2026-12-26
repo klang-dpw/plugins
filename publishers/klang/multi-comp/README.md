@@ -39,6 +39,10 @@ Because all styles share one plugin, comparing them on the same material takes s
 | Size on disk | 42 MB |
 | Package | `klang/multi-comp`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

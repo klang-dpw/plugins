@@ -39,6 +39,10 @@ What you hear in mono does not change with the width. Since louder always seems 
 | Size on disk | 53 MB |
 | Package | `klang/sensu`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The help line at the bottom of the window is in Korean only. The labels are in English.

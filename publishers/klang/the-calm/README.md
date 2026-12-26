@@ -39,6 +39,10 @@ The switches can go one octave up or two, held or latched, and Rise sets how lon
 | Size on disk | 48 MB |
 | Package | `klang/the-calm`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - It passes the dry sound until you hold UP or WAY UP. Right-click a switch to make it stay on.

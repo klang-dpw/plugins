@@ -39,6 +39,10 @@ Automatic gain keeps the level about where it was, so you hear the change in ton
 | Size on disk | 52 MB |
 | Package | `klang/default-distortion`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Looks for a new version about once a week by asking the maker’s release page. There is no switch to turn this off.

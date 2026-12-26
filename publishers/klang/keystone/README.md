@@ -39,6 +39,10 @@ There is a live mode with very little delay and a studio mode that follows movin
 | Size on disk | 62 MB |
 | Package | `klang/keystone`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The maker has not yet tried it in a music program on a real Mac.

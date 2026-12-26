@@ -23,13 +23,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
       - uses: ./.github/actions/tool
-      # Its test host takes pictures since this commit, which no release of the tools has yet.
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: { repository: klang-dpw/klang-feed, ref: 0b409625cba3b6af84ad11fdcc91e64db6d3bac5, path: tools, persist-credentials: false }
-      - run: |
-          set -euo pipefail
-          make -C tools/host build/klang-test-host ARCHS=x86_64
-          command -v cwebp > /dev/null || brew install --quiet webp
+      - run: command -v cwebp > /dev/null || brew install --quiet webp
       - run: |
           set -euo pipefail
           read -ra files <<< "$FILES"
@@ -37,7 +31,7 @@ jobs:
         env:
           ID: ${{ inputs.id || 'klang/try-of-itself' }}
           FILES: ${{ inputs.files || 'https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip' }}
-          KLANG_TEST_HOST: ${{ github.workspace }}/tools/host/build/klang-test-host
+          KLANG_TEST_HOST: ${{ runner.temp }}/klang-feed/host/build/klang-test-host
       - if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: { name: first-look, path: "${{ runner.temp }}/first-look", if-no-files-found: error, retention-days: 30 }

@@ -42,6 +42,10 @@ With all three at zero the sound comes out as it went in. Separation, focus, flo
 | Size on disk | 30 MB |
 | Package | `klang/unravel`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It asks the maker’s page once a day for a newer version when its window opens; you can turn this off in the About box.

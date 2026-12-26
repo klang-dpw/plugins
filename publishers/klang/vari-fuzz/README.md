@@ -39,6 +39,10 @@ It is a pedal and not a whole guitar rig, so put an amp and speaker plugin right
 | Size on disk | 12 MB |
 | Package | `klang/vari-fuzz`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Made to be followed by an amp and speaker plugin.

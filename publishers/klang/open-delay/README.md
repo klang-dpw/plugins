@@ -39,6 +39,10 @@ Wow, drive and a darker chip style voicing add age, and ducking clears space whi
 | Size on disk | 64 MB |
 | Package | `klang/open-delay`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It can check for newer versions once a day. This is off unless you turn it on in the Updates menu.

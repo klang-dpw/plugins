@@ -38,6 +38,10 @@ The overtones of the ringing can be squeezed, stretched, left to wander or set p
 | Size on disk | 23 MB |
 | Package | `klang/fh-geode`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.

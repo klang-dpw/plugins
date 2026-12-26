@@ -42,6 +42,10 @@ It can also split a song into stems on your own computer, and keep them together
 | Size on disk | 21 MB |
 | Package | `klang/intersect`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Apple silicon and Intel have separate downloads.

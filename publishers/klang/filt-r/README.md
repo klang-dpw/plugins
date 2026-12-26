@@ -40,6 +40,10 @@ Resonance has its own pattern, so peaks can land where you want them. A sequence
 | Size on disk | 24 MB |
 | Package | `klang/filt-r`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

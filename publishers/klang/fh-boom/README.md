@@ -38,6 +38,10 @@ The low boost has settings for two kinds of kick, for 808s and for sub. A filter
 | Size on disk | 24 MB |
 | Package | `klang/fh-boom`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.

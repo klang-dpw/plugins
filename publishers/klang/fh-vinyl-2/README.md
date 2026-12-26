@@ -38,6 +38,10 @@ Noise, crackle, clicks, scratches, wow, flutter and three kinds of warp have kno
 | Size on disk | 23 MB |
 | Package | `klang/fh-vinyl-2`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.

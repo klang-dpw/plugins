@@ -40,6 +40,10 @@ The plugin itself stays simple: input, gate, tone controls and output, and one s
 | Size on disk | 33 MB |
 | Package | `klang/neural-amp-modeler`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - The plugin arrives without models. It passes the sound through until one is loaded.

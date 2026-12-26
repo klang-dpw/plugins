@@ -39,6 +39,10 @@ Freeze holds the tail for as long as you like, and ducking keeps the reverb out 
 | Size on disk | 42 MB |
 | Package | `klang/open-reverb`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

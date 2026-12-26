@@ -42,6 +42,10 @@ Chorus, delay, reverb and stereo width are built in. The preset browser explains
 | Size on disk | 5 MB |
 | Package | `klang/sawstar`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - Only VST3: there is no Audio Unit.

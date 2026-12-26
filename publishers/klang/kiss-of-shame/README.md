@@ -40,6 +40,10 @@ Four kinds of storage, from a studio closet to a hurricane, decide how the tape 
 | Size on disk | 243 MB |
 | Package | `klang/kiss-of-shame`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Age does nothing until a storage condition is chosen.

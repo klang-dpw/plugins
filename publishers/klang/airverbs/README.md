@@ -41,6 +41,10 @@ Size, decay and tone move all four at once, and Freeze holds the moment. The rev
 | Size on disk | 92 MB |
 | Package | `klang/airverbs`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Four reverbs at a time can be heavy on the processor. Each panel shows how much its reverb uses.

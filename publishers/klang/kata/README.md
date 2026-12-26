@@ -41,6 +41,10 @@ Steps can go to two racks of effects. On a Mac it also takes the sound and pictu
 | Size on disk | 28 MB |
 | Package | `klang/kata`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It is an instrument: put it on a MIDI track. It is silent until you give it a loop.

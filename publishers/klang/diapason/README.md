@@ -42,6 +42,10 @@ The reference can be set from 400 to 480 Hz, and note names shown as letters, so
 | Size on disk | 38 MB |
 | Package | `klang/diapason`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The maker had not yet tried the standalone app with a real input on a Mac, nor anything on an Intel Mac.

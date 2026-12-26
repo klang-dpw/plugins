@@ -41,6 +41,10 @@ Sessions can fade in and out on their own. The same variation number gives the s
 | Size on disk | 31 MB |
 | Package | `klang/orrery`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It makes MIDI, not sound. The small preview synth is only for trying it out.

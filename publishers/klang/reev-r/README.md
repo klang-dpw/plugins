@@ -40,6 +40,10 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 | Size on disk | 32 MB |
 | Package | `klang/reev-r`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The Audio Unit fails Apple's validation tool on Intel (a parameter does not keep its value), so Logic Pro may refuse it. The VST3 works.

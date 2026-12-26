@@ -39,6 +39,10 @@ Frequency splits can use matched analog-style or linear-phase filters, and a spe
 | Size on disk | 14 MB |
 | Package | `klang/zl-splitter`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - Apple silicon and Intel have separate downloads.

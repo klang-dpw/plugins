@@ -42,6 +42,10 @@ Send a voice into its side input and the ten-band vocoder makes the chords speak
 | Size on disk | 32 MB |
 | Package | `klang/at330`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The vocoder presets, marked Audio In, are silent until you route a voice into the side input.

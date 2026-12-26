@@ -41,6 +41,10 @@ The view shows the whole piano, one key taken out and cut open, or the tine in f
 | Size on disk | 31 MB |
 | Package | `klang/open-tine`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The window is a live 3D scene, so it uses the graphics chip while it is open.

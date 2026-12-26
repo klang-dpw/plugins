@@ -38,6 +38,10 @@ Small differences in timing and strength keep the players from sounding like one
 | Size on disk | 30 MB |
 | Package | `klang/fh-ensemble-player`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.

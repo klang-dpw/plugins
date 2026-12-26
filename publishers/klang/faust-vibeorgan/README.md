@@ -41,6 +41,10 @@ Each MIDI channel plays one keyboard of the organ, and the pedal has its own. Th
 | Size on disk | 50 MB |
 | Package | `klang/faust-vibeorgan`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Big registrations and full chords are heavy on the processor.

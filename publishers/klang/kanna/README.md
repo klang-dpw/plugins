@@ -39,6 +39,10 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 | Size on disk | 53 MB |
 | Package | `klang/kanna`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The help line at the bottom of the window is in Korean only. The labels are in English.

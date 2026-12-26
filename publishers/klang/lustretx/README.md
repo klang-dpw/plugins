@@ -39,6 +39,10 @@ Auto Gain and Match hold the level still while you turn, so you judge colour and
 | Size on disk | 19 MB |
 | Package | `klang/lustretx`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - There is no Audio Unit, so hosts that only load that format cannot use it.

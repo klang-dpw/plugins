@@ -39,6 +39,10 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 | Size on disk | 21 MB |
 | Package | `klang/time-12`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

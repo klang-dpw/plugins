@@ -41,6 +41,10 @@ Below them all lie an arpeggiator, a table for routing movement from anything to
 | Size on disk | 18 MB |
 | Package | `klang/sunset-circuits`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - The Chord setting of its arpeggiator still plays one note at a time.

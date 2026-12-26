@@ -41,6 +41,10 @@ A button makes a new stab each time you press it, and you can lock the parts of 
 | Size on disk | 24 MB |
 | Package | `klang/tenant-rs92`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - No Audio Unit, so Logic Pro and GarageBand can’t load it.

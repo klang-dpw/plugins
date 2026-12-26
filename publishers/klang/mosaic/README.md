@@ -41,6 +41,10 @@ Three slow movements can be sent to all pads or to one. The sounds and the contr
 | Size on disk | 49 MB |
 | Package | `klang/mosaic`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It brings no sounds of its own. It is silent until you drop samples on the pads.

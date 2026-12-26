@@ -42,6 +42,10 @@ Three slow modulators can move any knob, and a sequencer of eight steps changes 
 | Size on disk | 16 MB |
 | Package | `klang/ison`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Needs macOS 14 or newer.

@@ -41,6 +41,10 @@ The sequencer has three rows of twelve steps, or one line of thirty-six. You can
 | Size on disk | 53 MB |
 | Package | `klang/at700`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Eight voices at high quality can use a third of a processor core on some computers.

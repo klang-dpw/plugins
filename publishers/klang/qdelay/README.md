@@ -38,6 +38,10 @@ What happens to the repeats is the fun of it: an equalizer inside the feedback, 
 | Size on disk | 24 MB |
 | Package | `klang/qdelay`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - With saturation in the feedback path every repeat gains energy, so turn the feedback down first.

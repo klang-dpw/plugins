@@ -42,6 +42,10 @@ Reverb and echo sit inside the loop, so they change the drone and don’t only d
 | Size on disk | 48 MB |
 | Package | `klang/drosera`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It sounds as soon as it loads, and the drone can swell. Turn your speakers down first.

@@ -41,6 +41,10 @@ The library searches your capture folder, and the blend you like can be saved as
 | Size on disk | 61 MB |
 | Package | `klang/gallery`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Comes with no cabinet responses. Bring your own.

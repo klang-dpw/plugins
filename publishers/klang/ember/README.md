@@ -42,6 +42,10 @@ Each band has drive, mix, tone, width, feedback and a control that either tighte
 | Size on disk | 28 MB |
 | Package | `klang/ember`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - With all six bands in use it takes more of the processor than the maker aimed for.

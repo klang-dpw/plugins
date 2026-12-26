@@ -42,6 +42,10 @@ A signal from outside can steer it, so a voice or a guitar can drive the synth, 
 | Size on disk | 150 MB |
 | Package | `klang/at20v`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - With many voices at the highest quality setting it is heavy on the processor.

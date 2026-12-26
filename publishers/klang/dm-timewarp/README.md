@@ -40,6 +40,10 @@ Connect a MIDI keyboard and the captured sound becomes an instrument with its ow
 | Size on disk | 52 MB |
 | Package | `klang/dm-timewarp`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - An early version, 0.1.2.

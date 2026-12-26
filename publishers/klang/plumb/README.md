@@ -41,6 +41,10 @@ Three delay modes trade speed for care, the shortest under a millisecond. You wa
 | Size on disk | 34 MB |
 | Package | `klang/plumb`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It is made for one voice. A stereo track is corrected as a single mono sum.

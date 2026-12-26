@@ -41,6 +41,10 @@ In stereo you can load a different model and cabinet on each side. Oversampling 
 | Size on disk | 11 MB |
 | Package | `klang/nam-on-steroids`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Silent of any amp character until you load a model, which you get yourself.

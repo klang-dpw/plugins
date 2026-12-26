@@ -41,6 +41,10 @@ Link input and output to hear more drive at the same level. The advanced page op
 | Size on disk | 12 MB |
 | Package | `klang/tapemachine-2`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

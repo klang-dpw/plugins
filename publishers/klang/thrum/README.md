@@ -42,6 +42,10 @@ Behind the six guitars stand thirteen pedals, four amps and a cabinet with two m
 | Size on disk | 61 MB |
 | Package | `klang/thrum`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - To send its MIDI to other tracks, some hosts need the VST3 rather than the Audio Unit.

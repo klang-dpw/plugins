@@ -39,6 +39,10 @@ Drive the saturation for harmonics, or leave it low and use it as a musical tone
 | Size on disk | 12 MB |
 | Package | `klang/4k-eq-2`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

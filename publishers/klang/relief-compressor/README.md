@@ -38,6 +38,10 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 | Size on disk | 4 MB |
 | Package | `klang/relief-compressor`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Mono and stereo only.

@@ -39,6 +39,10 @@ It rewards curiosity: small moves can turn a room into a drone. Start from a pre
 | Size on disk | 19 MB |
 | Package | `klang/cloudreverb`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

@@ -43,6 +43,10 @@ Words can be timed to the bars of your song, and eight languages are understood.
 | Size on disk | 58 MB |
 | Package | `klang/tune-the-angels-plugin`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Four computed voices can ask a lot of the processor. The Classic quality is the lighter one.

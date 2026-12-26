@@ -42,6 +42,10 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 | Size on disk | 39 MB |
 | Package | `klang/mutadrums`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - VST3 and CLAP only, no Audio Unit.

@@ -46,6 +46,10 @@ Every plugin shows how the decay spreads over frequency and opens with a list of
 | Size on disk | 18 MB |
 | Package | `klang/dragonfly-reverb`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - No Audio Unit is published, so Logic Pro cannot use it.

@@ -31,6 +31,7 @@ Take the proposal's branch, on a Mac you use for this.
 - Read what changed in the source since the version before: `https://github.com/<maker>/<repository>/compare/<old tag>...<new tag>`.
   For a new plugin, read what it does outside of sound: network, files it writes, programs it starts, scripts in its
   installer.
+- What it does outside of sound belongs in `looked` in its manifest, for whoever installs it. Does that say all of what you found, and nothing milder?
 - Was the release built on GitHub? `gh attestation verify <file> --repo <maker>/<repository>` says so where the maker
   has it. `HTTP 404` means that they don't, as most.
 - Who made the release, and when, compared with the tag? A file added to an old release long after is a question.

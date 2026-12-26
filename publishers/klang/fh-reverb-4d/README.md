@@ -38,6 +38,10 @@ The source can point in a direction, and you can listen as with your own ears or
 | Size on disk | 23 MB |
 | Package | `klang/fh-reverb-4d`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.

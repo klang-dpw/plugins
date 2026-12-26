@@ -40,6 +40,10 @@ The limiter has a punchy mode and a clean one. Match Loudness turns the result d
 | Size on disk | 39 MB |
 | Package | `klang/good-knob`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Stereo tracks only.

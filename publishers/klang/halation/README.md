@@ -42,6 +42,10 @@ Inside the loop you can switch on shimmer, reverse, grains, a tuned resonator, s
 | Size on disk | 33 MB |
 | Package | `klang/halation`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

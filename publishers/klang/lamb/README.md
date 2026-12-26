@@ -41,6 +41,10 @@ At full lookahead and an infinite ratio it works as a brickwall limiter. With th
 | Size on disk | 35 MB |
 | Package | `klang/lamb`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It is heavy on the processor.

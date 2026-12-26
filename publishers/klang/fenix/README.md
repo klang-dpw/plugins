@@ -42,6 +42,10 @@ Every stage draws what it does: a curve, a spectrum, a stereo picture. Stages fa
 | Size on disk | 282 MB |
 | Package | `klang/fenix`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It installs six plugins: the chain and its five stages.

@@ -41,6 +41,10 @@ Echoes and reverbs duck out of the way while you sing, and it adds no delay.
 | Size on disk | 10 MB |
 | Package | `klang/this-is-the-voice`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It looks online at its project page for a newer version when you open it. Turn this off under the gear button, Updates.

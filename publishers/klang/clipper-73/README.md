@@ -39,6 +39,10 @@ A little weight in the lowest notes and a small difference between left and righ
 | Size on disk | 29 MB |
 | Package | `klang/clipper-73`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It looks for a new version on GitHub only when you press the button in the about box.

@@ -42,6 +42,10 @@ Reverb, distortion, EQ and chorus can be put in any order, and you can record st
 | Size on disk | 37 MB |
 | Package | `klang/just-a-sample`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - It holds one sample at a time.

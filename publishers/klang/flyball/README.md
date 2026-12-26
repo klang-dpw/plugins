@@ -40,6 +40,10 @@ You can choose how quickly and in what manner each band follows, with oversampli
 | Size on disk | 44 MB |
 | Package | `klang/flyball`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Upward modes with high feedback can behave strongly; it warns you above 50 percent.

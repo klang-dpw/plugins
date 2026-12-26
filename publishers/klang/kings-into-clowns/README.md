@@ -43,6 +43,10 @@ It can also take a track’s own sound and let that ring the body and the cloud.
 | Size on disk | 67 MB |
 | Package | `klang/kings-into-clowns`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - The version is 0.78: the maker does not call it finished yet.

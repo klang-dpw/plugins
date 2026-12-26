@@ -41,6 +41,10 @@ Formant sequences make a held key pronounce syllables. Drop in a recording to ma
 | Size on disk | 55 MB |
 | Package | `klang/atfs1`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

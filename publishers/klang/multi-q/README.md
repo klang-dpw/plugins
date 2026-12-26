@@ -40,6 +40,10 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 | Size on disk | 44 MB |
 | Package | `klang/multi-q`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

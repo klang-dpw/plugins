@@ -40,6 +40,10 @@ Random choices follow a seed, so a pattern you like plays the same way every tim
 | Size on disk | 53 MB |
 | Package | `klang/mango`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - Effects only happen on the blocks you draw, in time with your music program’s transport.

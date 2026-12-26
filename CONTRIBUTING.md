@@ -66,6 +66,7 @@ is yours to look at. What it measured is right as it is: don't change it.
 | `product.features` | Three to six, a few words each |
 | `product.categories` | The most fitting first, since the list is sorted by it. Use words that [the list](publishers/README.md) has already: *EQ, Compressor, Limiter, Reverb, Delay, Saturation, Distortion, Guitar, Filter, Gate, Phaser, Utility, Instrument* |
 | `product.notes` | What doesn't work, or surprises. Each a whole sentence. Empty if nothing |
+| `looked` | What it does that somebody may want to know first: it looks for updates, sends reports, needs a sound library. See below |
 | `links.website`, `links.manual` | Their addresses, or `null`. `links.source` is filled in |
 | `licence.plugin`, `licence.source` | The licence of what is downloaded, and of its source, as [SPDX](https://spdx.org/licenses/) names it: `MIT`, `GPL-3.0-or-later`, `GPL-3.0-only`; `GPL-3.0` where the project doesn't say which of the two. `licence.source` is `null` for a plugin with no public source |
 | `licence.texts` | The address of the licence's text, at the release's tag: `https://github.com/acme/gate/blob/v1.0/LICENSE` |
@@ -77,6 +78,22 @@ is yours to look at. What it measured is right as it is: don't change it.
 | `updates` | Filled in: where newer releases appear. `tagPrefix` only where one repository releases several plugins, and the tag says which: `gate-v` |
 | `provenance.sources` | Where you read about it: `{ "title": "The project", "url": "https://github.com/acme/gate" }`. May be empty |
 | `provenance.origin` | `human`; `ai-assisted` if an AI wrote any of the words ([AI.md](AI.md)) |
+
+**`looked`: what somebody may want to know first.** Leave it out if you didn't look; that says nothing against the plugin. If you looked and found nothing, `found` is empty.
+
+```json
+"looked": [
+  { "by": "maker", "version": "1.0", "found": [
+    { "kind": "looks-for.updates", "tell": "page", "what": "Looks for a new version of itself once a day.",
+      "details": { "often": "daily", "off": "in-settings" } }
+  ] }
+]
+```
+
+- `by` is `maker` if the plugin is yours, else `reviewer`: whoever read its source.
+- **The kinds you can write:** `looks-for.updates`, `sends.usage`, `sends.crashes`, `brings.installer`, `needs.content` and `reads.identity`.
+  [The format](https://github.com/klang-dpw/klang-feed/blob/main/spec/package/klang-package-1.md) has what each can say.
+- **What sends something by itself is told before installing**: `"tell": "before-installing"`, with its `what` among `product.notes` too, word for word. `klang-feed check` says where that is needed.
 
 **Your own words, not the maker's**, unless you are the maker. Their page is under their copyright. And name no other company's product: a plugin
 "inspired by" a famous one is described by what it does. No machine looks for either; a person does.

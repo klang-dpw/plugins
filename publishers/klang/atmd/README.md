@@ -41,6 +41,10 @@ The third oscillator can wobble the pitch or filter instead of sounding. Extra s
 | Size on disk | 55 MB |
 | Package | `klang/atmd`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

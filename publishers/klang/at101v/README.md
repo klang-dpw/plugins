@@ -41,6 +41,10 @@ The sequencer can be loaded from the keys as on the old machine, or drawn step b
 | Size on disk | 49 MB |
 | Package | `klang/at101v`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Without an installer
 
 1. Download the file, and compare the digest:

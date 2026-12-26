@@ -41,6 +41,10 @@ A limiter or soft clipper at the end keeps peaks in check, with latency reported
 | Size on disk | 21 MB |
 | Package | `klang/pakku`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - The limiter adds 5 ms of delay, which is reported to your music program.

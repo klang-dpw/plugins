@@ -41,6 +41,10 @@ There are controls for how the speaker is driven by the amp, and the whole setup
 | Size on disk | 50 MB |
 | Package | `klang/phonics`, revision 1 |
 
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
 ## Good to know
 
 - On first opening it asks whether to look for new versions online. It stays off unless you say yes.

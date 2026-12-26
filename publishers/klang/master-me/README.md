@@ -40,6 +40,10 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 | Size on disk | 8 MB |
 | Package | `klang/master-me`, revision 1 |
 
+## Before it is installed
+
+- Not signed, and not checked by Apple.
+
 ## Good to know
 
 - The bundles of release 1.3.1 report version 1.0.0.
