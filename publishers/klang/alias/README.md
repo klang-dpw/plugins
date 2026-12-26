@@ -34,11 +34,11 @@ Tie the rate to the note and every key has the same colour; leave it fixed and e
 | Website | [spacekidlabs.com/tools/alias](<https://spacekidlabs.com/tools/alias>) |
 | Manual | [spacekidlabs.com/tools/alias/manual](<https://spacekidlabs.com/tools/alias/manual>) |
 | Source | [github.com/SpacekidLabs/alias](<https://github.com/SpacekidLabs/alias>) |
-| Formats | CLAP, AU, VST3 |
+| Formats | CLAP, VST3 |
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/SpacekidLabs/alias](<https://github.com/SpacekidLabs/alias>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 27 MB |
+| Size on disk | 18 MB |
 | Package | `klang/alias`, revision 1 |
 
 ## Good to know
@@ -51,7 +51,6 @@ Tie the rate to the note and every key has the same colour; leave it fixed and e
    - Apple silicon and Intel: `ALIAS-0.3.2-universal.pkg` from [github.com/SpacekidLabs/alias/releases/download/v0.3.2/ALIAS-0.3.2-universal.pkg](<https://github.com/SpacekidLabs/alias/releases/download/v0.3.2/ALIAS-0.3.2-universal.pkg>), 14 MB<br>SHA-256 `aa0315a25f7a0244fb32d6c6fff3d802e68d26e837676ab62aa90f5e92a80923`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ALIAS.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
-   - `ALIAS.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ALIAS.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
 3. Start your DAW again.
 
@@ -60,7 +59,6 @@ Tie the rate to the note and every key has the same colour; leave it fixed and e
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `ALIAS.clap` | ALIAS | `com.spacekidlabs.alias` | 0.3.2 | Signed and notarized, team `86824VTUD6` |
-| `ALIAS.component` | ALIAS | `61756d75:416c6973:53704b4c` | 0.3.2 | Signed and notarized, team `86824VTUD6` |
 | `ALIAS.vst3` | ALIAS | `53704b4c416c696173466f6c6453796e` | 0.3.2 | Signed and notarized, team `86824VTUD6` |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

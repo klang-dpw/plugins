@@ -89,20 +89,6 @@
         ]
       },
       {
-        "name": "ALIAS.component",
-        "format": "AU",
-        "minimumMacos": "11.0",
-        "bytes": 8995943,
-        "reportedVersion": "0.3.2",
-        "components": [
-          {
-            "nativeId": "61756d75:416c6973:53704b4c",
-            "name": "ALIAS",
-            "plugin": "ALIAS"
-          }
-        ]
-      },
-      {
         "name": "ALIAS.vst3",
         "format": "VST3",
         "minimumMacos": "11.0",
@@ -138,16 +124,6 @@
       "signing": [
         {
           "bundle": "ALIAS.clap",
-          "for": [
-            "arm64",
-            "x86_64"
-          ],
-          "level": "notarized",
-          "sealed": true,
-          "team": "86824VTUD6"
-        },
-        {
-          "bundle": "ALIAS.component",
           "for": [
             "arm64",
             "x86_64"
