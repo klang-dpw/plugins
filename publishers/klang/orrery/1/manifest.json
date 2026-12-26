@@ -1,0 +1,166 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/orrery",
+  "revision": 1,
+  "product": {
+    "name": "Orrery",
+    "maker": "Audio Tools",
+    "tagline": "Writes slow, ever-changing music and plays it on your synths.",
+    "summary": "For ambient, drone, sleep or focus music that goes on for hours without repeating itself soon. It sends notes to other instruments on eight separate parts.",
+    "description": "Pick a mood and press play, then nudge density, motion and tension. All parts share one slowly moving harmony while their loops, of different lengths, drift past one another.\n\nSessions can fade in and out on their own. The same variation number gives the same notes again, and what you hear can be captured as a MIDI file.",
+    "features": [
+      "Eight parts, each on its own MIDI channel",
+      "16 scales with shared harmony",
+      "Simple and advanced pages",
+      "Timed sessions with slow fades",
+      "MIDI ports, clock and capture",
+      "21 presets in seven moods"
+    ],
+    "categories": [
+      "Instrument",
+      "MIDI",
+      "Sequencer",
+      "Ambient"
+    ],
+    "notes": [
+      "It makes MIDI, not sound. The small preview synth is only for trying it out.",
+      "Some hosts pass on no MIDI from an Audio Unit instrument. Use the VST3 there."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/orrery/",
+    "manual": "https://audiotools.com.ar/orrery/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/orrery-v1.0.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "2ec05dfd006031685155863be5562c6bf4b0f1e857fd25c81605b50ad4e52ec5",
+      "bytes": 43518,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1122,
+      "height": 697,
+      "alt": "The orrery window: a list of moods on the left, coloured dots circling a glowing chord name in the middle, and five shape controls on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.7",
+    "tag": "orrery-v1.0.7",
+    "publishedAt": "2026-10-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Orrery",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Orrery.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 15236113,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "61756d75:4f727279:41746c73",
+            "name": "Audio Tools Orrery",
+            "plugin": "Audio Tools Orrery"
+          }
+        ]
+      },
+      {
+        "name": "Orrery.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 15296553,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c734f727279",
+            "name": "Audio Tools Orrery",
+            "plugin": "Audio Tools Orrery"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 21269282,
+          "sha256": "f67fbddc2ebdf03351b6a0ef0690dc9ef91ae8e3e9e82552a12864ad9d1af4c8",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/orrery-v1.0.7/Orrery-1.0.7-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Orrery.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Orrery.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "orrery-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
