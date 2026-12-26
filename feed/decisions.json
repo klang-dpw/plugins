@@ -472,6 +472,13 @@
       "why": "It is GPL-3.0-or-later: the licence file was read at the release. GitHub’s own guess doesn’t recognise the file.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/alias-filter",
+      "check": "rights.licence",
+      "why": "It is GPL-3.0-or-later: the licence file was read at the release. GitHub’s own guess doesn’t recognise the file.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
