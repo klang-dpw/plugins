@@ -1,0 +1,142 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-boom",
+  "revision": 1,
+  "product": {
+    "name": "FH Boom",
+    "maker": "Faderhaus",
+    "tagline": "Punch, weight and dirt for drums and 808s, on one big knob.",
+    "summary": "For kicks, snares, 808s and whole drum tracks that sound too small. Set the attack, a low boost, extra sub and some dirt, then turn one large knob for how much of it all you want.",
+    "description": "Eight blocks sit in a row: Punch for the attack, Boost and Sub for the low end, Body, Heat for distortion, Sizzle for the top, Width and Clip. Each has its own switch, so you can hear what it adds.\n\nThe low boost has settings for two kinds of kick, for 808s and for sub. A filter and a three-band equalizer follow, and automatic gain helps you compare at the same loudness. It adds no delay to the track.",
+    "features": [
+      "One knob for the amount of everything",
+      "Sub made from the sound, also an octave down",
+      "Four kinds of distortion",
+      "Bass kept in mono while the rest gets wider",
+      "Filter and three-band EQ",
+      "No latency"
+    ],
+    "categories": [
+      "Effects",
+      "Drums",
+      "Bass",
+      "Distortion"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-boom"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-boom/blob/v0.1.0/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-boom/blob/v0.1.0/Resources/fonts/OFL-BarlowCondensed.txt",
+      "https://github.com/Faderhaus-vst/fh-boom/blob/v0.1.0/Resources/fonts/OFL-RussoOne.txt",
+      "https://github.com/Faderhaus-vst/fh-boom/blob/v0.1.0/Resources/fonts/OFL-ShareTechMono.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "ec35f6c0bf48f9871f022685e3f948aa1f6305405f013ea3671aaf3d9a2b43a8",
+      "bytes": 91620,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1080,
+      "height": 640,
+      "alt": "The FH Boom window: a dark drum machine panel with a silver top, orange lettering, a large glowing Magnitude knob in the middle, smaller silver knobs around it and a row of orange, yellow and grey buttons.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-06",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Boom",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Boom.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23842882,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb50626179426f6f6d",
+            "name": "FH Boom",
+            "plugin": "FH Boom"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10958914,
+          "sha256": "eb3b74bd828ecf09101125855923d5d846db7f825365a22fd57c21ee24fc381a",
+          "url": "https://github.com/Faderhaus-vst/fh-boom/releases/download/v0.1.0/FHBoom-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Boom.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-boom",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-boom"
+      }
+    ]
+  }
+}
