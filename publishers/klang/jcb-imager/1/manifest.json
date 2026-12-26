@@ -1,0 +1,174 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-imager",
+  "revision": 1,
+  "product": {
+    "name": "JCBImager",
+    "maker": "Coeval",
+    "tagline": "A stereo width tool that works on three frequency bands.",
+    "summary": "For narrowing the low end and opening up the top of a mix or a bus. Each of the three bands has its own width and position, with solo and mute to hear what you are changing.",
+    "description": "Move the two crossover points to decide where the bands meet. A goniometer, correlation and balance meters and a spectrum show what happens to the stereo image.\n\nIt can also read and write XY or mid and side signals. A dry and wet knob blends it with the original.",
+    "features": [
+      "Three bands with adjustable crossovers",
+      "Width and position per band",
+      "Solo and mute per band",
+      "Goniometer and correlation meter",
+      "XY and mid/side conversion",
+      "A/B comparison"
+    ],
+    "categories": [
+      "Stereo",
+      "Mastering",
+      "Utility"
+    ],
+    "notes": [
+      "The greyed buttons for oversampling, dual mono, mid/side and MIDI are not built yet.",
+      "Needs macOS 12 or later.",
+      "Its tooltips are in Spanish or English; a button switches between them."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBImager"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBImager/blob/v1.0.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "45e0442ccf636fef231e509c0608e6cad8b4bd215507a4f354e88abb941cc590",
+      "bytes": 33644,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 360,
+      "alt": "The JCBImager window: a wide purple and teal strip with a spectrum on the left, large LOW, MID and HIGH knobs in the middle and a goniometer on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "v1.0.2",
+    "publishedAt": "2025-12-18",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBImager",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBImager.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 25239898,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756678:436f4537:436f6556",
+            "name": "JCBImager",
+            "plugin": "JCBImager"
+          }
+        ]
+      },
+      {
+        "name": "JCBImager.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 25868260,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4537",
+            "name": "JCBImager",
+            "plugin": "JCBImager"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 34029113,
+          "sha256": "c971a665c770e20df4bc029f2356b82924cf85f35869f8be5661eb2a169f15ec",
+          "url": "https://github.com/cjitter/JCBImager/releases/download/v1.0.2/JCBImager-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBImager.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBImager.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBImager",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBImager"
+      }
+    ]
+  }
+}
