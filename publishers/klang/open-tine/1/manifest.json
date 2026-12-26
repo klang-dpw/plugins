@@ -1,0 +1,176 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/open-tine",
+  "revision": 1,
+  "product": {
+    "name": "Open Tine",
+    "maker": "ytkimirti",
+    "tagline": "Two electric pianos you can play and look inside.",
+    "summary": "For the soft bell of a tine piano and the growl of a reed piano, both in one plugin. Play them, or open the lid and watch each hammer, tine and pickup move as you do.",
+    "description": "Nothing is sampled. The metal, the hammers and the pickups are calculated for every note, so a hard strike barks and a held pedal lets the other notes stir.\n\nThe view shows the whole piano, one key taken out and cut open, or the tine in front of its magnet, in slow motion if you like. Hammer noise, age, preamp, cabinet and room can be set to taste.",
+    "features": [
+      "Tine piano with 73 keys, reed piano with 64",
+      "Live 3D view of the moving parts",
+      "Preamp, effects, cabinet and room",
+      "Hammer and key noise, and age",
+      "Pedal that stirs the other notes"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling"
+    ],
+    "notes": [
+      "The window is a live 3D scene, so it uses the graphics chip while it is open."
+    ]
+  },
+  "links": {
+    "website": "https://open-tine.vercel.app",
+    "manual": null,
+    "source": "https://github.com/ytkimirti/open-tine"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ytkimirti/open-tine/blob/v1.1.0/LICENSE",
+      "https://github.com/ytkimirti/open-tine/blob/v1.1.0/plugin/LICENSE-PLUGIN.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 ytkimirti",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "three.js",
+        "licence": "MIT"
+      },
+      {
+        "name": "Caprasimo and Figtree fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "213dc7f7e8dd558211728017aae7bfe812acf9e336cb8509c01edd0503756423",
+      "bytes": 66436,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 630,
+      "alt": "The Open Tine window: a three-dimensional electric piano with a gold lid on chrome legs, a pedal below, standing on a rainbow stripe that curves through a dark room.",
+      "credit": "ytkimirti (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Open Tine",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Open Tine.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 15618590,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:54696e65:4f74696e",
+            "name": "Open Tine",
+            "plugin": "Open Tine"
+          }
+        ]
+      },
+      {
+        "name": "Open Tine.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 15734931,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4f74696e54696e65",
+            "name": "Open Tine",
+            "plugin": "Open Tine"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 25923874,
+          "sha256": "9c3fe8ef389008033e59dbae74618893cfea936a77fedf8095b7ffca52da5176",
+          "url": "https://github.com/ytkimirti/open-tine/releases/download/v1.1.0/Open-Tine-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Open Tine.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Open Tine.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ytkimirti/open-tine",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ytkimirti/open-tine"
+      }
+    ]
+  }
+}
