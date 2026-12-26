@@ -1,0 +1,195 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tinyvu",
+  "revision": 1,
+  "product": {
+    "name": "TinyVU",
+    "maker": "Jun Murakami",
+    "tagline": "A VU meter you can shrink to a corner of the screen.",
+    "summary": "For keeping an eye on level while the screen is full of other things. It shows one needle on a mono track and two on stereo, and leaves the sound untouched.",
+    "description": "Set which digital level should read as zero, then drag the window as small as you like; the needles stay readable. When the window gets taller than wide, the two meters stack.\n\nThe needle moves with the slow, even swing of a classic VU meter, and a red lamp remembers peaks until you click it. The dial comes light or dark.",
+    "features": [
+      "Resizes down to a very small window",
+      "Mono and stereo, side by side or stacked",
+      "Adjustable reference level",
+      "Peak lamp",
+      "Light and dark dials",
+      "Passes audio through unchanged"
+    ],
+    "categories": [
+      "Metering",
+      "Utility"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://jun-murakami.web.app/#tinyVu",
+    "manual": null,
+    "source": "https://github.com/Jun-Murakami/TinyVU"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Jun-Murakami/TinyVU/blob/v1.0.6/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Jost and Red Hat Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "ed287cd2e5d5569432f3a2c92e4b53460992474706403a7711fb9a6540d7b9dc",
+      "bytes": 8388,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 600,
+      "height": 220,
+      "alt": "The TinyVU window: two analog-style VU meters side by side on dark dials with red upper ranges, under a thin bar with the reference level and a theme button.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.6",
+    "tag": "v1.0.6",
+    "publishedAt": "2026-07-08",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "AAX",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TinyVU",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TinyVU.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 10061419,
+        "reportedVersion": "1.0.6",
+        "components": [
+          {
+            "nativeId": "com.junmurakami.tinyvu",
+            "name": "TinyVU",
+            "plugin": "TinyVU"
+          }
+        ]
+      },
+      {
+        "name": "TinyVU.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 10696961,
+        "reportedVersion": "1.0.6",
+        "components": [
+          {
+            "nativeId": "61756678:546e5675:4a6d6263",
+            "name": "TinyVU",
+            "plugin": "TinyVU"
+          }
+        ]
+      },
+      {
+        "name": "TinyVU.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 10766881,
+        "reportedVersion": "1.0.6",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4a6d6263546e5675",
+            "name": "TinyVU",
+            "plugin": "TinyVU"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 24815044,
+          "sha256": "9be1014ad9b23a5106c4a40324e139f6a65d5bcd1bba51be20099a252d387618",
+          "url": "https://github.com/Jun-Murakami/TinyVU/releases/download/v1.0.6/TinyVU_1.0.6_macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TinyVU.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "TinyVU.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        },
+        {
+          "bundle": "TinyVU.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "AQDS3A93CQ"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Jun-Murakami/TinyVU",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Jun-Murakami/TinyVU"
+      }
+    ]
+  }
+}
