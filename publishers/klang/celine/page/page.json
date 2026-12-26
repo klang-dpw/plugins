@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Céline",
+    "maker": "Céline Audio",
+    "tagline": "Draw a circuit, and play through it.",
+    "summary": "For everyone who has wondered what another capacitor would do. Put parts on a sheet, wire them up, and hear your own preamp or distortion pedal at once.",
+    "description": "Pick resistors, transistors, valves and op-amps from a list, connect them, and press Rebuild. The circuit is then worked out live for every sample that passes, and each knob you drew becomes a real one along the bottom of the window.\n\nProbes show the voltage anywhere in the drawing while you play. It is a fine way to learn how a circuit works, and a finished one can be taken to a program for circuit boards.",
+    "features": [
+      "Transistors, valves, op-amps and transformers",
+      "Your knobs and switches as live controls",
+      "Scope with up to 12 probes",
+      "Oversampling up to 16 times",
+      "Drawings saved in a library",
+      "Export to KiCad"
+    ],
+    "categories": [
+      "Distortion",
+      "Guitar",
+      "Modular"
+    ],
+    "notes": [
+      "Turn your speakers down first. A wrong value in a circuit can make it very loud.",
+      "Oversampling is off when it opens. Turned up in its settings, a distorting circuit sounds cleaner, and takes more of the processor."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Celine-audio/Celine"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Céline window with a small circuit: a resistor, two diodes and a volume knob between input and output",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

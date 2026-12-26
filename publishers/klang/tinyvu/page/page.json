@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "TinyVU",
+    "maker": "Jun Murakami",
+    "tagline": "A VU meter you can shrink to a corner of the screen.",
+    "summary": "For keeping an eye on level while the screen is full of other things. It shows one needle on a mono track and two on stereo, and leaves the sound untouched.",
+    "description": "Set which digital level should read as zero, then drag the window as small as you like; the needles stay readable. When the window gets taller than wide, the two meters stack.\n\nThe needle moves with the slow, even swing of a classic VU meter, and a red lamp remembers peaks until you click it. The dial comes light or dark.",
+    "features": [
+      "Resizes down to a very small window",
+      "Mono and stereo, side by side or stacked",
+      "Adjustable reference level",
+      "Peak lamp",
+      "Light and dark dials",
+      "Passes audio through unchanged"
+    ],
+    "categories": [
+      "Metering",
+      "Utility"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://jun-murakami.web.app/#tinyVu",
+    "manual": null,
+    "source": "https://github.com/Jun-Murakami/TinyVU"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The TinyVU window: two analog-style VU meters side by side on dark dials with red upper ranges, under a thin bar with the reference level and a theme button.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

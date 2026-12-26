@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Signalizer",
+    "maker": "Janus Lynggaard Thorborg",
+    "tagline": "See your sound as a waveform, a stereo field or a spectrum.",
+    "summary": "For finding out what you hear. An oscilloscope, a stereo scope and a spectrum analyser share one window and leave the sound alone.",
+    "description": "The oscilloscope can lock on to a note, so that a bass line stands still while you look at it. The spectrum shows a line graph or a spectrogram over time, and lets you choose how it trades detail in pitch for detail in time.\n\nEvery view can be zoomed, coloured and set up closely, and the settings saved as presets. Move the pointer to the top of its window for the views and their settings.",
+    "features": [
+      "Oscilloscope that follows the pitch",
+      "Stereo scope with balance and correlation",
+      "Spectrum and spectrogram",
+      "Several tracks compared in one view",
+      "Built-in signal generator",
+      "Presets for each view"
+    ],
+    "categories": [
+      "Utility",
+      "Analyser"
+    ],
+    "notes": [
+      "Someone has reported that its window can’t be resized on a Mac."
+    ]
+  },
+  "links": {
+    "website": "https://jthorborg.com/index.html?ipage=signalizer",
+    "manual": null,
+    "source": "https://github.com/jthorborg/signalizer"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Signalizer window with its stereo scope, with a signal playing",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

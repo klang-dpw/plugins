@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "NAM On Steroids",
+    "maker": "The Tone Scientist",
+    "tagline": "A neural amp model player with oversampling and stereo.",
+    "summary": "For playing guitar or bass through captured amps and pedals, with more control than a plain player. Load a model and a cabinet response, and run it at a higher rate to reduce harsh artefacts.",
+    "description": "Input, gate, three tone controls and output surround the model. The tone section can be one of many circuit styles, placed before or after the model, with low and high cuts to finish.\n\nIn stereo you can load a different model and cabinet on each side. Oversampling goes up to 32 times and can use several processor cores. No models or cabinets are included.",
+    "features": [
+      "Loads neural amp models and cabinet responses",
+      "Oversampling up to 32x",
+      "Two chains for stereo",
+      "Many tone stack types, before or after the model",
+      "Tuner and noise gate",
+      "Presets with MIDI control"
+    ],
+    "categories": [
+      "Amp",
+      "Guitar",
+      "Bass",
+      "Distortion"
+    ],
+    "notes": [
+      "Silent of any amp character until you load a model, which you get yourself.",
+      "High oversampling takes a lot of processor power.",
+      "It asks GitHub for a newer version when its window opens, and there is no switch to turn that off."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/DLC86/NAM-Oversampler"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The NAM On Steroids window: a dark panel with six knobs, a row of switches and a tone stack picker, level meters at the sides and two file rows for the model and cabinet.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

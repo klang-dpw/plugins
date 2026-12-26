@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "SonoBus",
+    "maker": "Sonosaurus",
+    "tagline": "Play and record with people elsewhere, straight from your session.",
+    "summary": "For rehearsing, recording or listening together when you aren’t in the same room. Agree on a group name, connect, and everybody hears everybody.",
+    "description": "Each person’s sound goes directly to the others, uncompressed or in a smaller stream for a slower line. You set level, pan, quality and delay for every person yourself, and can record them all on separate tracks.\n\nThere is a compressor, a gate and an EQ for what you send, a shared reverb, a metronome and a chat. People can join from the plugin or from SonoBus’s own app on a computer or phone.",
+    "features": [
+      "Groups with an optional password",
+      "From small streams to uncompressed sound",
+      "Level, pan and delay for each person",
+      "Recording with one file per person",
+      "Compressor, gate, EQ and reverb",
+      "A version for instrument tracks"
+    ],
+    "categories": [
+      "Utility"
+    ],
+    "notes": [
+      "What you send is not encrypted, so don’t use it for anything secret.",
+      "It needs a network. A server that its maker runs helps people in a group find each other.",
+      "It doesn’t remove echo: use headphones when a microphone is on.",
+      "SonoBusInstrument is the same plugin, for programs that want an instrument."
+    ]
+  },
+  "links": {
+    "website": "https://sonobus.net/",
+    "manual": "https://sonobus.net/sonobus_userguide.html",
+    "source": "https://github.com/sonosaurus/sonobus"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The SonoBus window before connecting, with its level, metronome and recording controls",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

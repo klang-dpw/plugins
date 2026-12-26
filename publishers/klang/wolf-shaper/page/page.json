@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Wolf Shaper",
+    "maker": "Wolf Plugins",
+    "tagline": "Draw your own distortion curve and hear it immediately.",
+    "summary": "A waveshaper with a graph editor: add points, bend the lines between them and turn any curve into a distortion.",
+    "description": "Wolf Shaper shows distortion for what it is: a line from input to output. Leave it straight and nothing happens. Bend it and harmonics appear, with the shape visible while you work.\n\nBipolar mode shapes the positive and negative halves separately, warp controls deform the whole curve, and both can be automated for movement.",
+    "features": [
+      "Editable curve with several segment types",
+      "Unipolar and bipolar modes",
+      "Horizontal and vertical warp",
+      "Oversampling and DC removal",
+      "Pre-gain, wet and post-gain controls"
+    ],
+    "categories": [
+      "Distortion",
+      "Waveshaper"
+    ],
+    "notes": [
+      "No Audio Unit is published, so Logic Pro cannot use it."
+    ]
+  },
+  "links": {
+    "website": "https://wolf-plugins.github.io/wolf-shaper/",
+    "manual": null,
+    "source": "https://github.com/wolf-plugins/wolf-shaper"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Wolf Shaper window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

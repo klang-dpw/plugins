@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "AURA",
+    "maker": "Céline Audio",
+    "tagline": "An equaliser that learns a reference sound and shapes yours toward it.",
+    "summary": "For bringing a take or a mix closer in tone to one you like. Let it listen to your track, then to the reference, and it draws the curve between them.",
+    "description": "You decide how much of that curve to use, how smooth it is and between which pitches it works. It can keep updating from the last few seconds while you play.\n\nMinimum phase adds no delay, linear phase keeps the timing of the waves intact, and the result can be saved as an impulse response.",
+    "features": [
+      "Learns from your track or a file",
+      "Adjustable amount and smoothing",
+      "Limit the match to a band",
+      "Running update",
+      "Minimum or linear phase",
+      "Exports the curve as a WAV"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "Linear phase adds delay.",
+      "On first opening it asks whether to look for new versions online. It stays off unless you say yes."
+    ]
+  },
+  "links": {
+    "website": "https://celine-audio.github.io/CelineWebsite/",
+    "manual": null,
+    "source": "https://github.com/Celine-audio/AURA"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The AURA window: a large spectrum graph showing the current sound, the reference and the correction curve with two band handles, and controls for phase, amount, smoothing and output.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

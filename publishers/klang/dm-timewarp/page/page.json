@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "TimeWarp",
+    "maker": "Dave Mollen",
+    "tagline": "A grain delay, looper and sampler that stretches time and shifts pitch apart.",
+    "summary": "For turning a guitar, voice or loop into washes, stutters and playable layers. Capture what comes in or load a file, then change its speed and its pitch independently.",
+    "description": "Three modes share one grain engine: a delay, a looper with record, play and erase, and a sampler. Freeze holds what you have, scan and spray move through it, and feedback builds it up.\n\nConnect a MIDI keyboard and the captured sound becomes an instrument with its own envelope.",
+    "features": [
+      "Delay, looper and sampler modes",
+      "Stretch and pitch set independently",
+      "Freeze, scan and spray",
+      "Up to eight voices from MIDI",
+      "Loads common audio file formats",
+      "Tempo sync"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Sampler",
+      "Sound design"
+    ],
+    "notes": [
+      "An early version, 0.1.2."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/davemollen/dm-TimeWarp",
+    "manual": null,
+    "source": "https://github.com/davemollen/dm-TimeWarp"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The TimeWarp window: rows of round knobs for the grain and delay settings, envelope faders and dry and wet faders, a mode switch, and three foot switches along the bottom.",
+      "credit": "Dave Mollen (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

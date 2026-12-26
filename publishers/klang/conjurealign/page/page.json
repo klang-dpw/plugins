@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ConjureAlign",
+    "maker": "ConjureDSP",
+    "tagline": "Lines up two microphones that heard the same thing at different moments.",
+    "summary": "For a close and a room mic on an amp or a drum that sound thin together. Put it on the later track, send it the other one, press Capture while the song plays, and it moves the track into place.",
+    "description": "It listens to both for a few seconds, finds the time between them to a fraction of a sample, and flips the polarity if that fits better. It can move a track earlier as well as later.\n\nYou see both waveforms overlaid and slide into line, with a graph marking the match it found. A trim control is there if your ears want it a little different.",
+    "features": [
+      "Finds the offset by itself",
+      "Fractions of a sample",
+      "Automatic polarity",
+      "Moves a track earlier or later",
+      "Overlaid waveforms and match graph",
+      "Manual trim"
+    ],
+    "categories": [
+      "Utility",
+      "Mastering"
+    ],
+    "notes": [
+      "It delays the sound by up to 200 ms, depending on how far apart the tracks may lie. The host makes up for it.",
+      "Needs the other track sent to its sidechain.",
+      "On first opening it asks whether it may share usage and crash data, and whether it may check for new versions. Both are off unless you say yes, and can be changed under the gear button."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/michaeljancsy/ConjureAlign",
+    "manual": null,
+    "source": "https://github.com/michaeljancsy/ConjureAlign"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ConjureAlign window: a status line with a green Capture button, two overlaid waveforms, a match graph with one marked peak below, and a row of align, polarity, trim, gate and max shift controls.",
+      "credit": "ConjureDSP (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

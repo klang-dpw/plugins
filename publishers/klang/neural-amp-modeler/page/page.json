@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Neural Amp Modeler",
+    "maker": "Steven Atkinson",
+    "tagline": "Plays neural captures of real amps with striking realism.",
+    "summary": "A player for neural models of amplifiers and pedals, with a noise gate, a simple equalizer and a slot for cabinet impulse responses.",
+    "description": "Neural Amp Modeler loads a file that someone trained from real equipment and plays it back with the feel of the original. A large community shares such models, covering everything from small combos to full rigs.\n\nThe plugin itself stays simple: input, gate, tone controls and output, and one slot for a cabinet. It arrives without models, so download or train one first.",
+    "features": [
+      "Loads community and self-trained amp models",
+      "Cabinet impulse response loader",
+      "Noise gate",
+      "Bass, middle and treble controls",
+      "Clean, focused interface"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [
+      "The plugin arrives without models. It passes the sound through until one is loaded."
+    ]
+  },
+  "links": {
+    "website": "https://www.neuralampmodeler.com/",
+    "manual": null,
+    "source": "https://github.com/sdatkinson/NeuralAmpModelerPlugin"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Neural Amp Modeler window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

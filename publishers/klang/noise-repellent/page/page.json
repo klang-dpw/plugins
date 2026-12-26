@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Noise Repellent",
+    "maker": "Luciano Dato",
+    "tagline": "Learns a noise, then takes it out.",
+    "summary": "For recordings with hiss, hum or a fan behind them. Play it a moment with only the noise, let it learn that, and turn the noise down.",
+    "description": "You see what comes in, the noise it has learned and what is left over, all in one graph. If there is no moment with only noise, it can follow the noise as it changes instead.\n\nYou can listen to what it takes away, so you hear at once when it starts eating into the voice. A curve lets you clean one part of the spectrum harder than another, and hum can be treated apart from hiss.",
+    "features": [
+      "Learns the noise from a quiet moment",
+      "Follows a noise that changes",
+      "Hum and hiss set apart",
+      "Listen to what is removed",
+      "A curve for how much, and where",
+      "A mode with little delay for playing live"
+    ],
+    "categories": [
+      "Noise reduction",
+      "Utility"
+    ],
+    "notes": [
+      "It needs macOS 26. Its maker aims at older ones too, but this version was built for 26 alone.",
+      "At the default settings it works about 92 ms behind, which your program makes up for in playback. Its low-latency mode is about 11 ms behind."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/lucianodato/noise-repellent/blob/v0.5.0/README.md",
+    "source": "https://github.com/lucianodato/noise-repellent"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Noise Repellent window as it opens, with a chord playing and no noise learned yet",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

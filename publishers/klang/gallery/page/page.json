@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "GALLERY",
+    "maker": "Céline Audio",
+    "tagline": "Load up to four speaker cabinet responses and blend them by dragging one point.",
+    "summary": "For guitar and bass players who have a folder of cabinet captures and want to hear them together. Drop in up to four and move a single point to mix between them.",
+    "description": "Run them side by side, as two chains or one after another. Each has its own low and high cut, and a waveform view lines them up so they do not thin each other out.\n\nThe library searches your capture folder, and the blend you like can be saved as one new impulse response.",
+    "features": [
+      "Four cabinet slots",
+      "Blend pad",
+      "Parallel or series routing",
+      "Alignment view",
+      "Cuts for each cabinet",
+      "Exports the blend as a WAV"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Bass",
+      "Effects"
+    ],
+    "notes": [
+      "Comes with no cabinet responses. Bring your own.",
+      "On first opening it asks whether to look for new versions online. It stays off unless you say yes."
+    ]
+  },
+  "links": {
+    "website": "https://celine-audio.github.io/CelineWebsite/",
+    "manual": null,
+    "source": "https://github.com/Celine-audio/GALLERY"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The GALLERY window with four cabinets loaded: their coloured frequency curves in one graph, a square blend pad and four rows of controls. An earlier version",
+      "credit": "Céline Audio (AGPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

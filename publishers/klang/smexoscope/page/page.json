@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "s(M)exoscope",
+    "maker": "Smartelectronix",
+    "tagline": "An oscilloscope that lets you look closely at a waveform.",
+    "summary": "For seeing what a sound is really doing: the shape of a kick, a click at an edit or the effect of clipping. Put it anywhere in a chain and it draws the signal without changing it.",
+    "description": "Zoom in time and level, freeze the picture, or have it start each sweep at the same point so a steady tone stands still.\n\nIt is a new version of a well loved old plugin, keeping its look and its handful of knobs. Handy while you design sounds or check an edit.",
+    "features": [
+      "Time and level zoom",
+      "Trigger modes that hold a steady picture",
+      "Freeze the display",
+      "Choice of channel",
+      "Optional removal of DC offset"
+    ],
+    "categories": [
+      "Metering",
+      "Utility"
+    ],
+    "notes": [
+      "The external trigger mode is not implemented."
+    ]
+  },
+  "links": {
+    "website": "https://audiodev.blog/smexoscope/",
+    "manual": "https://github.com/hollance/sMexoscope/blob/v1.0.2/Docs/Manual.md",
+    "source": "https://github.com/hollance/sMexoscope"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The s(M)exoscope window: an orange oscilloscope screen with a grey waveform, and a column of small knobs and switches on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

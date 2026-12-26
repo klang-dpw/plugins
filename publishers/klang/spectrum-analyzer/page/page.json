@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Spectrum Analyzer",
+    "maker": "Dusk Audio",
+    "tagline": "A spectrum, loudness and phase meter for checking a mix.",
+    "summary": "For seeing where the energy sits and how loud a mix is before you send it out. It shows the spectrum, loudness, true peak and stereo correlation in one window and leaves the sound untouched.",
+    "description": "You can look at the stereo signal, its mono sum, the middle or the sides, tilt the curve so a balanced mix reads flatter, and hold peaks to compare.\n\nLoudness is shown over short and long stretches along with its range, with three meter scales to mix against.",
+    "features": [
+      "Spectrum with three resolutions and peak hold",
+      "Momentary, short term and integrated loudness",
+      "Loudness range and true peak",
+      "Stereo correlation",
+      "Stereo, mono, mid and side views",
+      "K-12, K-14 and K-20 meter scales"
+    ],
+    "categories": [
+      "Metering",
+      "Mastering",
+      "Utility"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://dusk-audio.github.io/",
+    "manual": "https://github.com/dusk-audio/dusk-audio-plugins/blob/spectrum-analyzer-v1.0.2/manuals/spectrum-analyzer.md",
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Spectrum Analyzer window: a large spectrum curve with menus above it, two tall level meters on the right, and correlation, peak and loudness readings along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

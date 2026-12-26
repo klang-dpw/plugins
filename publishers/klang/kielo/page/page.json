@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Kielo",
+    "maker": "Coleman",
+    "tagline": "Correct a sung line by hand, note by note, on a piano roll.",
+    "summary": "For a vocal take that is nearly right. Play the song once to capture the voice, then drag the notes to where they should be and hear the change in time with the music.",
+    "description": "Each sung note becomes a shape you can move, stretch, split or mute, and you can draw the pitch by hand. Vibrato, slow drift, tone colour, loudness and the hiss of s sounds have controls of their own.\n\nIf you would rather not go note by note, it can pull everything towards a scale, as much as you like, and set the timing to the beat.",
+    "features": [
+      "Notes on a piano roll",
+      "Drawing pitch by hand",
+      "Separate control of vibrato and drift",
+      "Timing to the beat",
+      "Saves the notes as MIDI",
+      "No added delay"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "For one voice at a time, without reverb or backing.",
+      "The recording is saved in your project, about 14 MB for each minute.",
+      "If you move the clip or change the tempo, capture it again.",
+      "No Audio Unit, so Logic Pro and GarageBand can’t load it."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/ColemanSWE/kielo",
+    "manual": null,
+    "source": "https://github.com/ColemanSWE/kielo"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Kielo window: a leaf-green piano roll with white, bell-like notes that turn amber where they are off pitch, a waveform on top and sliders for the chosen note below.",
+      "credit": "Coleman (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

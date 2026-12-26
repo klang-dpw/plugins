@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Lacquer",
+    "maker": "Audio Tools",
+    "tagline": "Listens to your mix and sets up a mastering chain to suit it.",
+    "summary": "For getting a finished song to a sensible loudness and balance without building a chain yourself. Let it listen on the master bus, or drop a mix file on it and export the master.",
+    "description": "It measures loudness, tone, width and harshness, then applies only as much EQ, compression, saturation and limiting as it judges the mix to need, and lists each step it took.\n\nYou choose one of six styles, a strength and a loudness target, and compare with the original at matched level. It is a rule-based helper, so your ears still decide.",
+    "features": [
+      "Six styles and an intensity knob",
+      "Seven loudness targets",
+      "True-peak limiter",
+      "Loudness-matched comparison",
+      "Works live or on a file",
+      "Written report of what it changed"
+    ],
+    "categories": [
+      "Effects",
+      "Mastering",
+      "Limiter"
+    ],
+    "notes": [
+      "Press Learn and play the song, or its loudest half minute, before judging the result."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/lacquer/",
+    "manual": "https://audiotools.com.ar/lacquer/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Lacquer window: a drawn record on the left, style buttons, three large knobs, loudness readings, a tone graph and a list of what was done.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

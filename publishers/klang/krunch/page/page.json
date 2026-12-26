@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Krunch",
+    "maker": "Matthijs Hollemans",
+    "tagline": "A low-pass filter that adds grit as you turn it up.",
+    "summary": "For roughing up drums, loops or a synth that sounds too clean. One large knob does the work, and a little of it is often enough.",
+    "description": "The filter underneath changes how much it filters as the signal moves, and that movement adds harmonics of its own. Turning Krunch higher filters more, but some crunch is there even at low settings.\n\nIt works well with part of the dry sound mixed back in, to keep the top end. The output slider makes up any level lost, and oversampling can be switched on for a cleaner result.",
+    "features": [
+      "One main knob",
+      "Dry and wet mix",
+      "Output level",
+      "Oversampling on or off",
+      "Bypass for comparing"
+    ],
+    "categories": [
+      "Effects",
+      "Filter",
+      "Saturation",
+      "Distortion"
+    ],
+    "notes": [
+      "Turning oversampling on can change the tone, not only how clean it is."
+    ]
+  },
+  "links": {
+    "website": "https://audiodev.blog/krunch/",
+    "manual": null,
+    "source": "https://github.com/hollance/krunch"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Krunch window: a dark panel with a large coloured arc knob labelled Krunch, two small sliders for mix and output above it, and two small buttons in the middle.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

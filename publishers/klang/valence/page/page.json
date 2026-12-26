@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Valence",
+    "maker": "Audio Tools",
+    "tagline": "One held chord, four arpeggios that drift apart and meet again.",
+    "summary": "For patterns that keep changing under your hands, in techno, house, drum and bass or ambient. It plays no sound itself; it arpeggiates your chord into other instruments.",
+    "description": "Each of the four layers has its own length, speed, pattern and MIDI channel, so they slide against each other. The window counts the bars until they line up again.\n\nStep rows add accents, ties, ratchets and chance. It can fill out a chord from one or two keys, or walk through chords by itself.",
+    "features": [
+      "Four layers of 1 to 32 steps",
+      "12 patterns or Euclidean rhythms",
+      "Velocity, ratchet and probability per step",
+      "Chord completion and auto harmony",
+      "MIDI ports, clock and capture",
+      "43 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "MIDI",
+      "Sequencer"
+    ],
+    "notes": [
+      "It makes MIDI, not sound. The preview synth is only for trying it out.",
+      "Some hosts pass on no MIDI from an Audio Unit instrument. Use the VST3 there. The maker’s own download also has an Audio Unit MIDI effect, which isn’t installed here."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/valence/",
+    "manual": "https://audiotools.com.ar/valence/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The valence window: coloured orbits around a cluster of spheres like an atom, with shape controls, layer switches and harmony settings on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

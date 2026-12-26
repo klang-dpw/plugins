@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Phase Align",
+    "maker": "Leigh Pierce",
+    "tagline": "Lines up two recordings of the same source so they add instead of cancel.",
+    "summary": "For drums with several microphones, or a bass recorded both direct and through a speaker. Feed it the other track and it helps you match timing, phase and polarity.",
+    "description": "Delay moves in tiny steps either way, and a phase control turns the signal further where timing alone is not enough. Meters show how well the two agree, band by band.\n\nAn analyse button listens to both and suggests settings for you to try. Then trust your ears for the last step.",
+    "features": [
+      "Delay of up to 4 ms either way in fine steps",
+      "Phase rotation with three modes",
+      "Polarity switch",
+      "Sidechain correlation meter and views",
+      "Analyse button that suggests settings"
+    ],
+    "categories": [
+      "Utility",
+      "Stereo"
+    ],
+    "notes": [
+      "It needs the other track sent to its sidechain to measure anything.",
+      "The constant phase mode adds about 43 ms of delay, and the delay control about 4 ms."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tehguitarist/PhaseAlign"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Phase Align window: a dark hardware style panel with a Delay knob on the left, a Phase knob on the right, three round buttons and a correlation meter screen with Meter and Analyse buttons.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

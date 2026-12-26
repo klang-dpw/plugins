@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "NeuralNote",
+    "maker": "Damien Ronssin",
+    "tagline": "Turns recorded music into MIDI notes.",
+    "summary": "Record or drop in a piece of audio, and get its notes back in a piano roll, sorted by instrument. Drag them onto a track, or save them as a MIDI file.",
+    "description": "NeuralNote listens to a recording and writes down what is played, also when several instruments play at once. You can hear the result beside the original while it is still being worked out, with a level, mute and solo for each instrument.\n\nThe work is done on your own Mac, on its graphics processor where there is one that suits, and the audio never leaves it. How long it takes depends on the size of the model you choose and on the machine.",
+    "features": [
+      "Transcribes several instruments at once",
+      "Works on your Mac, not in a cloud",
+      "Built-in synthesizer to check the result",
+      "Drag the notes out as MIDI",
+      "Opens WAV, AIFF, FLAC, MP3 and OGG files"
+    ],
+    "categories": [
+      "Utility"
+    ],
+    "notes": [
+      "It does nothing until you download a transcription model in its window: about 210 MB, 620 MB or 2.7 GB.",
+      "The models are under a licence for non-commercial use only (CC BY-NC 4.0). The plugin itself is free software.",
+      "The two larger models want a fast graphics processor.",
+      "It goes online to download models and to look for updates."
+    ]
+  },
+  "links": {
+    "website": "https://neuralnote.co/",
+    "manual": null,
+    "source": "https://github.com/DamRsn/NeuralNote"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The NeuralNote window with a song in it: its waveform above, and the notes it found below, in one colour for each instrument",
+      "credit": "Damien Ronssin (Apache-2.0)"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Orrery",
+    "maker": "Audio Tools",
+    "tagline": "Writes slow, ever-changing music and plays it on your synths.",
+    "summary": "For ambient, drone, sleep or focus music that goes on for hours without repeating itself soon. It sends notes to other instruments on eight separate parts.",
+    "description": "Pick a mood and press play, then nudge density, motion and tension. All parts share one slowly moving harmony while their loops, of different lengths, drift past one another.\n\nSessions can fade in and out on their own. The same variation number gives the same notes again, and what you hear can be captured as a MIDI file.",
+    "features": [
+      "Eight parts, each on its own MIDI channel",
+      "16 scales with shared harmony",
+      "Simple and advanced pages",
+      "Timed sessions with slow fades",
+      "MIDI ports, clock and capture",
+      "21 presets in seven moods"
+    ],
+    "categories": [
+      "Instrument",
+      "MIDI",
+      "Sequencer",
+      "Ambient"
+    ],
+    "notes": [
+      "It makes MIDI, not sound. The small preview synth is only for trying it out.",
+      "Some hosts pass on no MIDI from an Audio Unit instrument. Use the VST3 there."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/orrery/",
+    "manual": "https://audiotools.com.ar/orrery/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The orrery window: a list of moods on the left, coloured dots circling a glowing chord name in the middle, and five shape controls on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

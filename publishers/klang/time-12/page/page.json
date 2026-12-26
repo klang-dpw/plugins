@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "TIME-12",
+    "maker": "tiagolr",
+    "tagline": "Bend time with a drawn curve: scratches, stutters and half-speed.",
+    "summary": "A delay whose time follows a pattern you draw, for tape stops, scratches, repeats and half-time effects.",
+    "description": "TIME-12 moves the playback position along a curve. A rising line repeats, a falling one speeds up, and steps stutter. It is an easy way to add fills to a loop without editing audio.\n\nPatterns follow the beat, MIDI or transients, and twelve of them can be switched from the keyboard.",
+    "features": [
+      "Drawable time envelope",
+      "Twelve patterns switched by MIDI",
+      "Host sync, free rate, MIDI and audio triggers",
+      "Paint mode, sequencer and randomizer",
+      "Factory presets"
+    ],
+    "categories": [
+      "Delay",
+      "Modulation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/time12",
+    "manual": null,
+    "source": "https://github.com/tiagolr/time12"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The TIME-12 window with a pattern: a line of steps and curves that bends the time, drawn over the sound in green. An earlier version",
+      "credit": "tiagolr (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

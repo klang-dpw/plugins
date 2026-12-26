@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "cStop",
+    "maker": "Cal Goheen",
+    "tagline": "The sound of a tape machine being stopped.",
+    "summary": "For the end of a verse, or the breath before a drop. Press Stop and the music slows and sinks until it stands still; press Start and it winds up again.",
+    "description": "Stopping and starting each have a length, free or in time with your song, and a curve that you bend to taste. A filter can go with it.\n\nIt is easiest to use with automation: let your song switch it at the right moment. With Auto Bypass it steps aside by itself once the move is done.",
+    "features": [
+      "Stop, start and bypass on three buttons",
+      "A length and a curve for each",
+      "Free or in time with your song",
+      "Low-pass, high-pass or band-pass filter",
+      "Steps aside by itself when done"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Modulation"
+    ],
+    "notes": [
+      "Songs made with version 1 do not open their settings in this one."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/calgoheen/cStop"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The cStop window: narrow and dark, with Bypass, Stop and Start on top and a curve each for slowing down and speeding up",
+      "credit": "Cal Goheen (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

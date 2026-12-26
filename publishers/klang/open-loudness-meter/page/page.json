@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Open Loudness Meter",
+    "maker": "Hamelatoire",
+    "tagline": "A loudness meter that shows where your mix sits against a target.",
+    "summary": "For getting a mix or a podcast to the right level before you send it out. It reads momentary, short term and whole programme loudness, the loudness range and the true peak.",
+    "description": "Pick a target for streaming or broadcast, and the readings and history graph are drawn against it.\n\nIt can also set an output gain so the programme lands on the target. The sound passes through with no added delay. It keeps measuring while its window is closed, so long programmes are counted whole.",
+    "features": [
+      "Momentary, short term and integrated loudness",
+      "Loudness range and true peak",
+      "History graph up to 5 minutes",
+      "Targets for streaming and broadcast",
+      "Gain to target"
+    ],
+    "categories": [
+      "Metering",
+      "Mastering",
+      "Utility"
+    ],
+    "notes": [
+      "It changes the level of the sound when Output or Auto-gain is used. Set Output back to 0 dB before printing if you only wanted to measure."
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-loudness-meter/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-loudness-meter"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Open Loudness Meter window: a dark panel with horizontal peak and loudness bars on the left and a history graph on the right.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}
