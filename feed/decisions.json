@@ -272,6 +272,13 @@
       "why": "Its window is 720 by 205 points, and the picture shows the whole of it.",
       "by": "olofd",
       "until": "2027-06-23"
+    },
+    {
+      "id": "klang/topmodel",
+      "check": "rights.licence",
+      "why": "It is GPL-3.0: the licence file was read at the release. GitHub’s own guess doesn’t recognise the file.",
+      "by": "olofd",
+      "until": "2027-06-24"
     }
   ]
 }
