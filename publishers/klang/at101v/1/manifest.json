@@ -1,0 +1,163 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/at101v",
+  "revision": 1,
+  "product": {
+    "name": "AT101V",
+    "maker": "Audio Tools",
+    "tagline": "A simple mono synth for rubbery bass lines and running sequences.",
+    "summary": "For bass that bounces, leads that whistle and patterns that keep going while you turn the filter. It recreates a small Japanese mono synth of 1982, with its arpeggiator and step sequencer.",
+    "description": "Everything is on the front as faders, so a sound takes a minute to shape. One oscillator gives saw, pulse and a sub an octave or two down, into a filter that can sing by itself.\n\nThe sequencer can be loaded from the keys as on the old machine, or drawn step by step with accents, slides and chance, then saved as a MIDI file.",
+    "features": [
+      "One oscillator with sub and noise",
+      "Resonant four-pole filter",
+      "Arpeggiator and 100-step sequencer",
+      "Up to 8 voices, or unison",
+      "Chorus, delay, reverb and drive",
+      "44 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "Sequencer"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at101v/",
+    "manual": "https://audiotools.com.ar/at101v/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/at101v-v1.0.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "abb76a5f5b0624b0eb6ace40d0441398e17292263303fa4a56e88375044c9afd",
+      "bytes": 60052,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1218,
+      "height": 734,
+      "alt": "The AT101V window: a grey synthesizer with a row of faders, a few knobs and sequencer buttons above a keyboard, and the name in dotted letters.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.7",
+    "tag": "at101v-v1.0.7",
+    "publishedAt": "2026-10-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools AT101V",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "AT101V.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 24209713,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "61756d75:41743176:41746c73",
+            "name": "Audio Tools AT101V",
+            "plugin": "Audio Tools AT101V"
+          }
+        ]
+      },
+      {
+        "name": "AT101V.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 24333857,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341743176",
+            "name": "Audio Tools AT101V",
+            "plugin": "Audio Tools AT101V"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 48263317,
+          "sha256": "54fef8f47e10177aa13518e67aaf99aea9a1496074e14ca8b5e0bd424e4fa9e0",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at101v-v1.0.7/AT101V-1.0.7-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "AT101V.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT101V.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "at101v-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
