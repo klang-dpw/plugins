@@ -84,20 +84,6 @@
     ],
     "bundles": [
       {
-        "name": "Resonant Grand.clap",
-        "format": "CLAP",
-        "minimumMacos": "13.0",
-        "bytes": 14087105,
-        "reportedVersion": "12.1.0",
-        "components": [
-          {
-            "nativeId": "com.nefoxya.resonant-grand",
-            "name": "Resonant Grand",
-            "plugin": "Resonant Grand"
-          }
-        ]
-      },
-      {
         "name": "Resonant Grand.component",
         "format": "AU",
         "minimumMacos": "13.0",
@@ -145,16 +131,6 @@
         }
       ],
       "signing": [
-        {
-          "bundle": "Resonant Grand.clap",
-          "for": [
-            "arm64",
-            "x86_64"
-          ],
-          "level": "ad-hoc",
-          "sealed": true,
-          "team": null
-        },
         {
           "bundle": "Resonant Grand.component",
           "for": [

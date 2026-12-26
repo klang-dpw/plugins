@@ -35,12 +35,12 @@ In the workshop you can fit the response to your keyboard and change the hammers
 | Website | [cyrcule.github.io/ResonantGand/](<https://cyrcule.github.io/ResonantGand/>) |
 | Manual | [github.com/cyrcule/ResonantGand/blob/v12.1.0/plugins/Workshop.txt](<https://github.com/cyrcule/ResonantGand/blob/v12.1.0/plugins/Workshop.txt>) |
 | Source | [github.com/cyrcule/ResonantGand](<https://github.com/cyrcule/ResonantGand>) |
-| Formats | CLAP, AU, VST3 |
+| Formats | AU, VST3 |
 | Its maker also has | Standalone |
 | Oldest macOS | 13.0 |
 | Newer versions are looked for at | [github.com/cyrcule/ResonantGand](<https://github.com/cyrcule/ResonantGand>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 42 MB |
+| Size on disk | 28 MB |
 | Package | `klang/resonantgand`, revision 1 |
 
 ## Good to know
@@ -53,7 +53,6 @@ In the workshop you can fit the response to your keyboard and change the hammers
 1. Download the file, and compare the digest:
    - Apple silicon and Intel: `Resonant-Grand-v12-macOS.zip` from [github.com/cyrcule/ResonantGand/releases/download/v12.1.0/Resonant-Grand-v12-macOS.zip](<https://github.com/cyrcule/ResonantGand/releases/download/v12.1.0/Resonant-Grand-v12-macOS.zip>), 45 MB<br>SHA-256 `c223ca5f8dd15c235faa97cdba5432f3f7a1a492b845ef339a86cd077bf19978`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
-   - `Resonant Grand.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `Resonant Grand.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Resonant Grand.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
 3. Start your DAW again.
@@ -62,7 +61,6 @@ In the workshop you can fit the response to your keyboard and change the hammers
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Resonant Grand.clap` | Resonant Grand | `com.nefoxya.resonant-grand` | 12.1.0 | By no developer (ad-hoc) |
 | `Resonant Grand.component` | Resonant Grand | `61756d75:52477264:4e666f78` | 12.1.0 | By no developer (ad-hoc) |
 | `Resonant Grand.vst3` | Resonant Grand | `b895ab12f8124f33bc4d7581fc9e4a01` | 12.1.0 | By no developer (ad-hoc) |
 
