@@ -20,6 +20,33 @@
     ],
     "notes": [
       "The bundles of release 1.3.1 report version 1.0.0."
+    ],
+    "goodFor": [
+      "Keeping a live stream at steady loudness",
+      "Finishing a podcast without much setup",
+      "Bringing a rough mix up beside finished records"
+    ],
+    "controls": [
+      {
+        "name": "Target",
+        "does": "Aims for a louder finished level."
+      },
+      {
+        "name": "leveler speed",
+        "does": "Makes the automatic levelling react faster."
+      },
+      {
+        "name": "kneecomp strength",
+        "does": "Makes the compression stage press harder."
+      },
+      {
+        "name": "eq tilt gain",
+        "does": "Tilts the tonal balance toward the highs."
+      },
+      {
+        "name": "limiter strength",
+        "does": "Makes the limiter hold peaks more firmly."
+      }
     ]
   },
   "links": {
@@ -31,9 +58,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The master_me window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark grey window with tall teal and purple level meters on both sides, a target slider at the left, a welcome text above an empty loudness graph, and five preset buttons along the bottom.",
+      "credit": "Klang",
+      "caption": "Pick one of the presets along the bottom; the slider at left sets the loudness target."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Levelled orchestra",
+      "listen": "The quiet and loud passages come closer together.",
+      "set": [
+        "leveler speed=80",
+        "leveler max +=30",
+        "kneecomp strength=50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/7fa6ac39da10ac73ff5f5619bd54c860986ed9551e3c2f3fa6f3a3dfe7232dc0.flac",
+          "sha256": "7fa6ac39da10ac73ff5f5619bd54c860986ed9551e3c2f3fa6f3a3dfe7232dc0"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Musopen (public domain)"
+      }
+    },
+    {
+      "title": "Finished drum loop",
+      "listen": "The hits come out denser and more even.",
+      "set": [
+        "Target=-14",
+        "kneecomp strength=70",
+        "low strength=40",
+        "high strength=40",
+        "limiter strength=100"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
 }

@@ -19,6 +19,41 @@
     ],
     "notes": [
       "The bundles of release 1.0.1 report version 1.0.0."
+    ],
+    "goodFor": [
+      "Guitar ambience that needs a place to sit",
+      "Dub throws that run into springs",
+      "Turning a single snare hit into an event"
+    ],
+    "controls": [
+      {
+        "name": "Delay Dry/Wet",
+        "does": "Brings the echoes forward against the sound you play."
+      },
+      {
+        "name": "Delay Feedback",
+        "does": "Makes the echoes repeat more times before they die away."
+      },
+      {
+        "name": "Delay Seconds",
+        "does": "Lengthens the time between one echo and the next."
+      },
+      {
+        "name": "Delay Drift",
+        "does": "Adds more tape-like wavering to the echoes."
+      },
+      {
+        "name": "Reverb Dry/Wet",
+        "does": "Brings the spring reverb forward against the sound you play."
+      },
+      {
+        "name": "Reverb Decay",
+        "does": "Makes the spring tail ring for longer."
+      },
+      {
+        "name": "Reverb Chaos",
+        "does": "Makes the spring behave more wildly."
+      }
     ]
   },
   "links": {
@@ -30,9 +65,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Aelapse window: a tape delay on a pale blue half, a spring reverb on a pale pink half, and a drawing of the springs at the right",
-      "credit": "smiarx (GPL-3.0)"
+      "alt": "A dark grey frame around a pale blue delay half and a pale pink reverb half, each with a large grey knob and several smaller ones. A drawing of coiled springs sits at the top right.",
+      "credit": "smiarx (GPL-3.0)",
+      "caption": "Delay knobs sit on the blue side, reverb knobs on the pink, with the springs drawn at right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Dub guitar echoes",
+      "listen": "Each phrase repeats behind itself, darker than the original.",
+      "set": [
+        "Delay Seconds=0.360",
+        "Delay Dry/Wet=40.0",
+        "Delay Feedback=65.0",
+        "Delay Lowpass=3000",
+        "Delay Drift=20.0",
+        "Reverb Active=Off"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Spring tank guitar",
+      "listen": "The spring tail that follows the notes.",
+      "set": [
+        "Delay Dry/Wet=0.0",
+        "Reverb Dry/Wet=45.0",
+        "Reverb Decay=4.000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

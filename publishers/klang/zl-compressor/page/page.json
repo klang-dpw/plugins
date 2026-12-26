@@ -20,6 +20,42 @@
     ],
     "notes": [
       "Apple silicon and Intel have separate downloads."
+    ],
+    "goodFor": [
+      "Controlling level without adding colour",
+      "Seeing gain changes while you set them",
+      "Expanding quiet parts away from loud ones",
+      "Keeping the detector from reacting to lows"
+    ],
+    "controls": [
+      {
+        "name": "Threshold (dB)",
+        "does": "Moves the level where processing starts higher."
+      },
+      {
+        "name": "Ratio",
+        "does": "Makes the processing above the threshold stronger."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the level change set in more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after a loud moment."
+      },
+      {
+        "name": "Compression Direction",
+        "does": "Picks compress, inflate, expand or shape."
+      },
+      {
+        "name": "Makeup Gain",
+        "does": "Raises the level after processing."
+      },
+      {
+        "name": "Wet",
+        "does": "Gives more of the processed sound, less of the original."
+      }
     ]
   },
   "links": {
@@ -31,9 +67,52 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ZL Compressor window at its default settings",
-      "credit": "Klang"
+      "alt": "A near-black window with an orange transfer curve over faint level lines. Small icons run down the left edge and a strip of dark round knobs and buttons lies along the bottom.",
+      "credit": "Klang",
+      "caption": "The orange curve shows the response; the main knobs run along the bottom."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Rising drum room",
+      "listen": "The room rises after each hit.",
+      "set": [
+        "Threshold (dB)=-42.0",
+        "Ratio=10.00",
+        "Attack=5.00",
+        "Release=120.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Tightened kit",
+      "listen": "Expanding: the quiet ringing between hits drops back.",
+      "set": [
+        "Compression Direction=Expand",
+        "Threshold (dB)=-24.0",
+        "Ratio=3.00",
+        "Attack=1.00",
+        "Release=100.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
 }

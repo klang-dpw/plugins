@@ -17,7 +17,39 @@
       "Compressor",
       "Distortion"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Drum ambience that should pump and breathe",
+      "Dense, dirty textures from a synth",
+      "Digital grit on a clean sound",
+      "Parallel crush under a restrained track"
+    ],
+    "controls": [
+      {
+        "name": "Compress",
+        "does": "Makes the signal louder, denser and dirtier at once."
+      },
+      {
+        "name": "Ratio",
+        "does": "Compresses harder, up to effectively infinite."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to recover after each hit."
+      },
+      {
+        "name": "Crush",
+        "does": "Adds more digital grit."
+      },
+      {
+        "name": "Saturate",
+        "does": "Adds a rounder kind of distortion."
+      },
+      {
+        "name": "Mix",
+        "does": "Gives more of the processed sound, less of the original."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/tote-bag-labs/valentine",
@@ -28,9 +60,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Valentine window at its default settings",
-      "credit": "Klang"
+      "alt": "A pink window with a pale grey bar on top. Two outlined panels hold large black knobs: Crush, Compress and Saturate above; Ratio, Attack, Release, Output and Mix below.",
+      "credit": "Klang",
+      "caption": "Crush, Compress and Saturate are on top; timing, output and mix are below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Pumping drum room",
+      "listen": "The space between hits swells up and the kit thickens.",
+      "set": [
+        "Compress=24.00",
+        "Ratio=12.00",
+        "Release=150"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Crushed synth line",
+      "listen": "The synth gets denser, with digital grit on it.",
+      "set": [
+        "Compress=12.00",
+        "#662646782=On",
+        "#65388187=7"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

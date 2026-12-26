@@ -18,7 +18,27 @@
       "Distortion",
       "Multiband"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Grit on one band, leaving others clean",
+      "Designing moving distortion textures",
+      "Driving a different shape into each band",
+      "Playing a complex patch from four macros"
+    ],
+    "controls": [
+      {
+        "name": "NumBands",
+        "does": "Splits the signal into more bands, each with its own effects."
+      },
+      {
+        "name": "GlobalMix",
+        "does": "Lets more of the processed sound through over the original."
+      },
+      {
+        "name": "LfoSmooth",
+        "does": "Rounds off the movement of a modulation oscillator."
+      }
+    ]
   },
   "links": {
     "website": "https://www.bluewingsmusic.com/fire.html",
@@ -29,8 +49,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Fire window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark blue window with a frequency display across the top, tabs and four macro knobs below it, and a list of effects at left beside a large Drive knob, a waveform box and two small knobs.",
+      "credit": "Klang",
+      "caption": "Frequency bands show across the top; the chosen band's effect chain and Drive knob sit below."
     }
   ],
   "sounds": []

@@ -22,6 +22,37 @@
     "notes": [
       "The help line at the bottom of the window is in Korean only. The labels are in English.",
       "The maker tests the Mac version automatically, not by hand in a music program."
+    ],
+    "goodFor": [
+      "Lightening a boomy bass without thinning it",
+      "Taking the box out of a voice",
+      "Cutting while recording, with no delay"
+    ],
+    "controls": [
+      {
+        "name": "Low Cut Amount",
+        "does": "Turned toward -12 dB, takes more of the lows away."
+      },
+      {
+        "name": "Mid Cut Amount",
+        "does": "Turned toward -12 dB, takes more of the mids away."
+      },
+      {
+        "name": "High Cut Amount",
+        "does": "Turned toward -12 dB, takes more of the highs away."
+      },
+      {
+        "name": "Harmonics",
+        "does": "Gives back more warm overtones from whatever you cut."
+      },
+      {
+        "name": "High Boost Amount",
+        "does": "Lifts the highs, without adding overtones."
+      },
+      {
+        "name": "Tube",
+        "does": "Adds gentle tube-stage colour to everything that passes."
+      }
     ]
   },
   "links": {
@@ -33,9 +64,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Kanna window: a pink rack panel with three groups of dark knobs for low, mid and high, a cream needle meter for harmonics at the right and two small levers under it.",
-      "credit": "Klang"
+      "alt": "A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.",
+      "credit": "Klang",
+      "caption": "Each band has its cut knob on top; the needle shows the harmonics added."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Boomy bass",
+      "listen": "The boom thins out, with warm overtones given back.",
+      "set": [
+        "Low Freq=250 Hz",
+        "Low Cut Amount=-12.0 dB",
+        "Harmonics=200 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Boxy voice",
+      "listen": "The boxy middle of the voice is turned down.",
+      "set": [
+        "Mid Cut Amount=-10.0 dB",
+        "Harmonics=150 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

@@ -22,6 +22,38 @@
     ],
     "notes": [
       "Linear phase adds delay, from about 6 ms to over 100 ms at the higher settings."
+    ],
+    "goodFor": [
+      "Widening a mix without losing its centre",
+      "Narrowing a bus that spreads too far",
+      "Keeping kick and bass in the middle",
+      "Checking how width holds up in mono"
+    ],
+    "controls": [
+      {
+        "name": "Low Width",
+        "does": "Widens the low band."
+      },
+      {
+        "name": "Mid Width",
+        "does": "Widens the middle band."
+      },
+      {
+        "name": "High Width",
+        "does": "Widens the high band."
+      },
+      {
+        "name": "Mono Below",
+        "does": "Keeps the sides centred up to a higher frequency."
+      },
+      {
+        "name": "Side Tilt",
+        "does": "Leans the sides brighter."
+      },
+      {
+        "name": "De-ess Range",
+        "does": "Lets the de-esser cut sharp side sounds further."
+      }
     ]
   },
   "links": {
@@ -33,9 +65,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The InstaWidth window: a dark panel with a green stereo scope on the left, width, crossover and de-esser knobs on the right and correlation bars along the bottom.",
-      "credit": "Klang"
+      "alt": "A dark blue window with a round stereo scope drawn in green at the left, orange and blue knobs in framed sections to its right, and green and yellow correlation bars along the bottom.",
+      "credit": "Klang",
+      "caption": "The scope shows the stereo spread; the bars at the bottom show correlation per band."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Opened club mix",
+      "listen": "The sides spread out while the low end stays central.",
+      "set": [
+        "Mid Width=160%",
+        "High Width=200%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Narrowed club mix",
+      "listen": "The mix draws in toward the centre.",
+      "set": [
+        "Low Width=0%",
+        "Mid Width=20%",
+        "High Width=20%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

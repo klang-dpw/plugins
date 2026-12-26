@@ -22,6 +22,38 @@
     "notes": [
       "The Mac version is new, and the maker had not yet tried it in a music program when this version came out.",
       "It has no dry control. Use it on a send, or with your host’s mix knob."
+    ],
+    "goodFor": [
+      "Ambient guitar that should hang in the air",
+      "Pads and single notes with very long tails",
+      "Holding a chord frozen under new playing",
+      "Octave shimmer above or below the tail"
+    ],
+    "controls": [
+      {
+        "name": "Depth",
+        "does": "Makes the reverb tail last longer."
+      },
+      {
+        "name": "Bloom",
+        "does": "Makes the reverb swell in more slowly after each note."
+      },
+      {
+        "name": "Movement",
+        "does": "Lets the tail drift more in colour and place."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Adds more octave-shifted sound to the tail."
+      },
+      {
+        "name": "Twinkle",
+        "does": "Scatters more small bright notes out to the sides."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the current tail for as long as it stays on."
+      }
     ]
   },
   "links": {
@@ -33,9 +65,63 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Deep Field window: a dark sky full of stars and small galaxies with five large round controls in a row, a snowflake button for freeze and a framed panel of smaller controls below.",
-      "credit": "EtherLiminal (MIT)"
+      "alt": "A dark starry sky with small galaxies. Five large round knobs with coloured arcs stand in a row, with a snowflake button at lower left and a framed panel of smaller pink-marked knobs beside it.",
+      "credit": "EtherLiminal (MIT)",
+      "caption": "The five large knobs shape the tail; the framed panel below is for the Twinkle glints."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Hanging guitar notes",
+      "listen": "Reverb only, no dry guitar: the tail swells and hangs.",
+      "set": [
+        "Depth=60",
+        "Bloom=45"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Octave shimmer",
+      "listen": "Reverb only: a higher octave glows above the notes.",
+      "set": [
+        "Bloom=25",
+        "Shimmer=75"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Star glints",
+      "listen": "Reverb only: small bright notes scatter from the tail.",
+      "set": [
+        "Bloom=10",
+        "Twinkle=85",
+        "Twinkle Echoes=55"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

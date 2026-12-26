@@ -19,6 +19,17 @@
     ],
     "notes": [
       "It puts out only the reverb, so use it on a send."
+    ],
+    "goodFor": [
+      "Drums, voices or synths that want age",
+      "A grainy old digital tail on a send",
+      "Very large, endless spaces behind a part"
+    ],
+    "controls": [
+      {
+        "name": "Reverb Mode",
+        "does": "Steps through room, plate, hall, cathedral and an endless space."
+      }
     ]
   },
   "links": {
@@ -30,9 +41,43 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WetReverb window: a hardware style panel with mode selection, a few large knobs and level meters.",
-      "credit": "Yonie (MIT)"
+      "alt": "A tan hardware-style panel with green level meters for input and output, the name WetReverb in large dark letters, and five square numbered buttons with the first one lit.",
+      "credit": "Yonie (MIT)",
+      "caption": "The five numbered buttons choose the space; the meters on top show input and output."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Grainy plate voice",
+      "listen": "Reverb only, no dry voice: a grainy plate tail.",
+      "set": [
+        "Reverb Mode=Plate"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Cathedral voice",
+      "listen": "Reverb only: a much larger space around the voice.",
+      "set": [
+        "Reverb Mode=Cathedral"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

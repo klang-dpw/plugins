@@ -20,6 +20,37 @@
     ],
     "notes": [
       "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ],
+    "goodFor": [
+      "Evening out an uneven vocal take",
+      "Gluing a drum kit together",
+      "Blending a squashed copy under drums"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Lets louder sounds through before compression starts."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds back more of whatever passes the threshold."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before the level drops."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let the level back up."
+      },
+      {
+        "name": "Makeup",
+        "does": "Raises the level after compression."
+      },
+      {
+        "name": "Mix",
+        "does": "Gives more of the compressed sound, less of the dry."
+      }
     ]
   },
   "links": {
@@ -31,9 +62,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Open Compressor window: a dark panel with a transfer curve, a gain reduction graph and meters above a row of round knobs.",
-      "credit": "Hamelatoire (GPL-3.0)"
+      "alt": "A dark window with a blue transfer curve at the left, an orange gain reduction graph in the middle and level meters at the right. Below are six round knobs and two on/off switches.",
+      "credit": "Hamelatoire (GPL-3.0)",
+      "caption": "The curve and the orange history show how much the level is turned down."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Parallel squashed kit",
+      "listen": "Quieter details of the kit rise under the hits.",
+      "set": [
+        "Threshold=-40.0 dB",
+        "Ratio=20.0:1",
+        "Attack=1.00 ms",
+        "Release=100 ms",
+        "Mix=55%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Evened vocal",
+      "listen": "Loud and soft words come closer in level.",
+      "set": [
+        "Threshold=-32.0 dB",
+        "Ratio=5.0:1",
+        "Auto release=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

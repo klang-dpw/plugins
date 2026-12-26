@@ -23,6 +23,37 @@
       "Follows one note at a time. Use a clean, dry guitar signal tuned to A440.",
       "A small buffer in your audio settings matters, or the host’s own delay hides the quick response.",
       "The sound is mono, sent to both sides."
+    ],
+    "goodFor": [
+      "Synth leads played from an ordinary guitar",
+      "Synth basses without a special pickup",
+      "Holding notes as a chord to play over"
+    ],
+    "controls": [
+      {
+        "name": "Latency",
+        "does": "Answers faster, but fewer low notes can be heard."
+      },
+      {
+        "name": "Octave",
+        "does": "Sets how far the synth voice drops, up to three octaves."
+      },
+      {
+        "name": "Wave",
+        "does": "Steps through eight wave shapes for the synth voice."
+      },
+      {
+        "name": "Sustain",
+        "does": "Makes each synth note hold longer."
+      },
+      {
+        "name": "Retune",
+        "does": "Sets how quickly the pitch moves to a new note."
+      },
+      {
+        "name": "Chord",
+        "does": "Chooses single notes, a frozen chord or harmony in a key."
+      }
     ]
   },
   "links": {
@@ -34,9 +65,59 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ShortOrder window: a pale panel with a large latency knob, a guitar neck of green and grey dots, and buttons for note shape, wave, octave and chords.",
-      "credit": "Klang"
+      "alt": "A pale cream window with a large latency dial at upper left and a guitar neck of green and grey dots beside it. Below are buttons for note shape, wave shape, octave and chord.",
+      "credit": "Klang",
+      "caption": "Green dots on the neck show which frets are heard at the set latency."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Saw guitar lead",
+      "listen": "The guitar line comes out as a synth.",
+      "set": [],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Square wave bass",
+      "listen": "The same notes, two octaves down as a synth bass.",
+      "set": [
+        "Wave=Square",
+        "Octave=−2"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Frozen chord",
+      "listen": "Recent notes hang on together as a chord.",
+      "set": [
+        "Chord=Freeze",
+        "Wave=Triangle"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

@@ -18,7 +18,42 @@
       "Saturation",
       "Tape"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Rounding off peaks on a mix bus",
+      "Giving a bass more body",
+      "Adding a slap echo with tape wobble"
+    ],
+    "controls": [
+      {
+        "name": "Input",
+        "does": "Pushes the tape harder, rounding peaks and thickening the body."
+      },
+      {
+        "name": "Saturation",
+        "does": "Adds more tape saturation."
+      },
+      {
+        "name": "Air",
+        "does": "Adds more sheen at the top."
+      },
+      {
+        "name": "Wow & Flutter",
+        "does": "Makes the pitch waver more, like an unsteady tape."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Brings in more of the slap delay."
+      },
+      {
+        "name": "Noise",
+        "does": "Adds more tape hiss."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Gives more of the tape sound, less of the original."
+      }
+    ]
   },
   "links": {
     "website": "https://notpumbaa.de/plugins/tapesaturator/",
@@ -29,9 +64,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The TapeSaturator window at its default settings",
-      "credit": "Klang"
+      "alt": "A tape machine with wooden sides: two silver reels, two amber VU meters and a brushed metal panel below with black knobs and two toggle switches.",
+      "credit": "Klang",
+      "caption": "The controls below the reels are grouped as Tape, Transport, Slap Delay and Output."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Thicker tape bass",
+      "listen": "The bass gets thicker and its peaks round off.",
+      "set": [
+        "Input=9.0 dB",
+        "Saturation=90 %",
+        "Speed=7.5 ips"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Wobbly slap guitar",
+      "listen": "A short echo, and the pitch wavers like tape.",
+      "set": [
+        "Delay Mix=40 %",
+        "Wow & Flutter=70 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "product": {
     "name": "Fenix",
     "maker": "fenrikos",
-    "tagline": "Five colours for a whole mix, one by one or in a chain.",
+    "tagline": "Colour chain for a whole mix: five stages, together or one by one",
     "summary": "For a mix or a drum bus that needs a little weight, shine or width. Fenix Bus holds five stages in a row, and each stage also comes as a small plugin of its own when you want only that.",
     "description": "Drive adds overtones that grow with the level, and Shelf EQ tilts the lows and highs broadly. HF Comp calms only the treble, Width opens the sides, and Iron rounds the bass the way an output transformer does.\n\nEvery stage draws what it does: a curve, a spectrum, a stereo picture. Stages fade in and out without a click, and presets set the whole chain at once, from a warm master to a crushed lo-fi sound.",
     "features": [
@@ -23,6 +23,38 @@
     "notes": [
       "It installs six plugins: the chain and its five stages.",
       "Asks GitHub at most once a day whether there is a newer version, when its window opens. It sends only the request itself. Click the version text in the window to turn it off."
+    ],
+    "goodFor": [
+      "A mix that needs a little weight",
+      "Adding shine or width to a whole mix",
+      "Colouring a drum bus with harmonics",
+      "Trying one colour stage on its own"
+    ],
+    "controls": [
+      {
+        "name": "Drive Drive",
+        "does": "Adds more overtones, growing with the level."
+      },
+      {
+        "name": "Shelf EQ Low",
+        "does": "Boosts the lows broadly."
+      },
+      {
+        "name": "Shelf EQ High",
+        "does": "Boosts the highs broadly."
+      },
+      {
+        "name": "HF Comp Threshold",
+        "does": "Lets more treble pass before the compressor calms it."
+      },
+      {
+        "name": "Width Width",
+        "does": "Opens the sides for a wider stereo picture."
+      },
+      {
+        "name": "Iron Amount",
+        "does": "Rounds the bass more, as an output transformer does."
+      }
     ]
   },
   "links": {
@@ -34,9 +66,53 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Fenix window: a wide graphite rack panel with two cream level meters either side of a dark screen showing a curve, and rows of black knobs with coloured caps for five stages below.",
-      "credit": "Klang"
+      "alt": "A wide graphite rack panel with two cream VU meters either side of a dark screen showing an orange curve. Below are five columns of black knobs, several with coloured caps.",
+      "credit": "Klang",
+      "caption": "The middle screen draws the chosen stage, here Drive, with all five stages' knobs below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Full mix colour",
+      "listen": "The mix gets weight, shine and wider sides.",
+      "plugin": "Fenix Bus",
+      "set": [
+        "Drive Drive=12.0 dB",
+        "Shelf EQ Low=3.0 dB",
+        "Shelf EQ High=4.0 dB",
+        "Width Width=150 %",
+        "Iron Amount=75 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Driven drum bus",
+      "listen": "The drum hits pick up overtones and grit.",
+      "plugin": "Fenix Bus",
+      "set": [
+        "Drive Drive=20.0 dB",
+        "Drive Density=70 %",
+        "Iron Amount=80 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
 }
