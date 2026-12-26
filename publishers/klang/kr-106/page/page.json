@@ -21,6 +21,46 @@
     ],
     "notes": [
       "Some sounds are loud. Turn it down before the first chord."
+    ],
+    "goodFor": [
+      "Wide chorus pads behind a song",
+      "Round synth basses",
+      "String parts that move on their own",
+      "Learning a synthesizer from a clear panel"
+    ],
+    "controls": [
+      {
+        "name": "VCF Freq",
+        "does": "Opens the filter and makes the sound brighter."
+      },
+      {
+        "name": "VCF Res",
+        "does": "Sharpens the peak at the filter's edge."
+      },
+      {
+        "name": "VCF Env",
+        "does": "Lets the envelope move the filter further."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Lets notes ring longer after the keys are released."
+      },
+      {
+        "name": "DCO Sub",
+        "does": "Adds more of the lower sub tone."
+      },
+      {
+        "name": "Chorus I",
+        "does": "Switches on the first chorus, which widens the sound."
+      },
+      {
+        "name": "Arpeggio",
+        "does": "Plays held chords one note after another, in time."
+      }
     ]
   },
   "links": {
@@ -32,9 +72,31 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Ultramaster KR-106 window, a synthesizer panel above a keyboard",
-      "credit": "Klang"
+      "alt": "A synthesizer panel with red, blue and white section headings, rows of sliders and yellow buttons, a green waveform screen at the right and a long keyboard below, between wooden sides.",
+      "credit": "Klang",
+      "caption": "The controls run left to right as the sound travels, with the waveform screen at the far right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Moving strings",
+      "listen": "The held chords drift and shimmer by themselves.",
+      "program": "A15 Moving Strings",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Round bass",
+      "listen": "A full low line with space between the notes.",
+      "program": "A48 Synth Bass I",
+      "set": [],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

@@ -25,6 +25,46 @@
       "It opens with only the kick to be heard. Turn off the S beside Kick for the rest.",
       "It is made for loud music. Turn it down before the first beat.",
       "It asks GitHub for a newer version when its window opens."
+    ],
+    "goodFor": [
+      "Hard, hypnotic techno patterns",
+      "Acid bass lines under a kick",
+      "Live jamming with scenes and fills",
+      "Sketching a groove to drag into a song"
+    ],
+    "controls": [
+      {
+        "name": "Kick Decay",
+        "does": "Makes each kick ring longer."
+      },
+      {
+        "name": "Kick Drive",
+        "does": "Drives the kick harder."
+      },
+      {
+        "name": "Kick Rumble",
+        "does": "Adds more low rumble to the kick."
+      },
+      {
+        "name": "Bass1 Cutoff",
+        "does": "Opens the first bass's filter and makes it brighter."
+      },
+      {
+        "name": "Bass1 Reso",
+        "does": "Sharpens the squelch of the first bass."
+      },
+      {
+        "name": "Bass1 EnvMod",
+        "does": "Makes each bass note sweep the filter further."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays every other step for a looser feel."
+      },
+      {
+        "name": "Auto Mutation",
+        "does": "Lets automatic changes alter the patterns more."
+      }
     ]
   },
   "links": {
@@ -36,8 +76,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The OldSchoolBox window: eight voices with their knobs around a green step sequencer",
-      "credit": "Klang"
+      "alt": "A very dark window with eight voice strips and their knobs at left and right, a green step grid in the middle, two samplers and a master section along the bottom.",
+      "credit": "Klang",
+      "caption": "The green grid in the middle holds the steps of the voice you have selected."
     }
   ],
   "sounds": []

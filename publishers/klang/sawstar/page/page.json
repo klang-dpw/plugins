@@ -21,6 +21,46 @@
     "notes": [
       "Only VST3: there is no Audio Unit.",
       "It adds a small latency of 32 samples."
+    ],
+    "goodFor": [
+      "Wide trance leads",
+      "Short plucked arpeggios",
+      "Soft pads under a breakdown",
+      "Learning from how presets are made"
+    ],
+    "controls": [
+      {
+        "name": "Mix",
+        "does": "Brings in more of the detuned layers on the first oscillator."
+      },
+      {
+        "name": "Detune",
+        "does": "Spreads those layers further apart in pitch."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and makes the sound brighter."
+      },
+      {
+        "name": "Env Amount",
+        "does": "Lets the filter envelope move the cutoff further."
+      },
+      {
+        "name": "Decay",
+        "does": "Makes each note take longer to fall to its held level."
+      },
+      {
+        "name": "OSC2",
+        "does": "Adds more of the second oscillator."
+      },
+      {
+        "name": "Delay",
+        "does": "Switches on the echoes."
+      },
+      {
+        "name": "Reverb",
+        "does": "Switches on the reverb."
+      }
     ]
   },
   "links": {
@@ -32,9 +72,44 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The SAWSTAR window: a dark blue panel with columns for oscillators, mixer, filter, envelopes, effects and output meter, and a keyboard along the bottom.",
-      "credit": "Klang"
+      "alt": "A dark blue window with columns for oscillators, mixer, filter, two envelopes, effects and an output meter, and a keyboard along the bottom.",
+      "credit": "Klang",
+      "caption": "Read it left to right, from the oscillators through filter and envelopes to effects and output."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Trance pluck",
+      "listen": "Short bright notes echo behind the line.",
+      "set": [
+        "Cutoff=900.00 Hz",
+        "Env Amount=36.000 st",
+        "F Decay=180.00 ms",
+        "Decay=220.00 ms",
+        "Sustain=0.100 ratio",
+        "Mix=60.000 %",
+        "Delay=On"
+      ],
+      "play": {
+        "notes": "arp-fast.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Soft wide pad",
+      "listen": "Stacked, detuned chords swell in slowly.",
+      "set": [
+        "Attack=700.00 ms",
+        "Release=1500.00 ms",
+        "Mix=70.000 %",
+        "Cutoff=3000.00 Hz",
+        "Chorus=On",
+        "Reverb=On"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

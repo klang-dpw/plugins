@@ -22,6 +22,46 @@
     ],
     "notes": [
       "In a host it starts in Pattern mode: hold a key between C1 and B3 to hear a pattern. Choose Keyboard to play notes."
+    ],
+    "goodFor": [
+      "Squelching, sliding acid bass lines",
+      "Drawing a pattern and tweaking it live",
+      "Feeding bass patterns to other instruments",
+      "Repeating lines that slowly change"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and makes the bass brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Makes the filter squelch more sharply."
+      },
+      {
+        "name": "Env Mod",
+        "does": "Makes each note sweep the filter further."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets each note's filter sweep last longer."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented steps stand out more."
+      },
+      {
+        "name": "Nasty",
+        "does": "Brings back the sharpest part of the sound, louder."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more drive and grit."
+      },
+      {
+        "name": "Square",
+        "does": "Switches from the saw wave to the square wave."
+      }
     ]
   },
   "links": {
@@ -33,9 +73,36 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The TEW03 window: a bright yellow panel with black knobs along the top, a dark note grid with cream steps in the middle and four coloured triangle shapes in a column at the right.",
-      "credit": "Klang"
+      "alt": "A bright yellow window with black knobs on top, a dark note grid with cream and red steps in the middle and four coloured triangle shapes stacked at the right.",
+      "credit": "Klang",
+      "caption": "Draw the pattern on the dark grid; the filter knobs sit above it."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Pattern one",
+      "listen": "One held key runs a line with accents and slides.",
+      "set": [
+        "Resonance=65%"
+      ],
+      "play": {
+        "notes": "pattern-one.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Nasty square",
+      "listen": "The same line, square wave and sharper bite.",
+      "set": [
+        "Square=On",
+        "Resonance=70%",
+        "Nasty=55%",
+        "Drive=30%"
+      ],
+      "play": {
+        "notes": "nasty-square.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

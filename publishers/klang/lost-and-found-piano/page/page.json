@@ -22,6 +22,46 @@
     "notes": [
       "Made for 44.1 kHz; other sample rates may not sound right.",
       "Knobs are not smoothed, so moving them while notes sound can crackle."
+    ],
+    "goodFor": [
+      "A plain, familiar piano for song sketches",
+      "Electric piano chords in a slow groove",
+      "A slightly detuned, worn piano part",
+      "Playing on a light, simple instrument"
+    ],
+    "controls": [
+      {
+        "name": "Instrument",
+        "does": "Switches between the acoustic and the electric piano."
+      },
+      {
+        "name": "Hardness",
+        "does": "Makes the hammers strike harder."
+      },
+      {
+        "name": "Envelope Decay",
+        "does": "Lets held notes ring longer."
+      },
+      {
+        "name": "Envelope Release",
+        "does": "Lets notes fade longer after the keys are released."
+      },
+      {
+        "name": "Random Detuning",
+        "does": "Puts the notes further out of tune with each other."
+      },
+      {
+        "name": "Overdrive",
+        "does": "Adds drive and grit to the tone."
+      },
+      {
+        "name": "Stereo Width",
+        "does": "Spreads the piano wider between left and right."
+      },
+      {
+        "name": "Mix",
+        "does": "Adds more of the room reverb."
+      }
     ]
   },
   "links": {
@@ -33,9 +73,36 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Lost & Found Piano window: Acoustic and Electric tabs above rows of dark knobs for tuning, envelope, effects, filter, hardness and reverb, with a keyboard below.",
-      "credit": "Klang"
+      "alt": "A dark grey window with Acoustic and Electric tabs on top, two rows of round dark knobs in labelled groups, and a keyboard along the bottom.",
+      "credit": "Klang",
+      "caption": "Pick Acoustic or Electric at the top; tuning, tone, hammers and reverb are all below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Worn upright tune",
+      "listen": "A slow tune, its notes slightly out of tune.",
+      "set": [
+        "Random Detuning=14.0 ¢",
+        "Mix=50 %"
+      ],
+      "play": {
+        "notes": "worn-upright-tune.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Electric evening",
+      "listen": "Warm chords that wobble gently in level.",
+      "set": [
+        "Instrument=Electric",
+        "Modulation=Trem 40",
+        "Mix=40 %"
+      ],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

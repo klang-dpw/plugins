@@ -3,7 +3,7 @@
   "product": {
     "name": "Kings into Clowns",
     "maker": "mtyas",
-    "tagline": "A breath, a ringing body and a cloud that remembers.",
+    "tagline": "Breath, ringing strings and glass that dissolve into a haze.",
     "summary": "For bowed strings, glass and bells that dissolve into a haze. One part makes a breath or a strike, the next rings like a string or a plate, and the last catches a few seconds and scatters them.",
     "description": "Nearly every dial can be moved by three slow waves, three envelopes and a small melody maker that repeats itself with changes. A large living picture shows the sound, and you can strum it or drag through time in it.\n\nIt can also take a track’s own sound and let that ring the body and the cloud. Deeper inside are your own samples, tunings and waves, and a pad that blends four patches.",
     "features": [
@@ -22,6 +22,42 @@
     ],
     "notes": [
       "The version is 0.78: the maker does not call it finished yet."
+    ],
+    "goodFor": [
+      "Bowed strings that melt into mist",
+      "Glass and bell tones for slow scenes",
+      "Evolving textures from a single held chord",
+      "Letting a track's sound ring and scatter"
+    ],
+    "controls": [
+      {
+        "name": "Voice Model",
+        "does": "Chooses what kind of breath or strike sets the sound going."
+      },
+      {
+        "name": "Resonator Model",
+        "does": "Chooses the body that rings, such as strings, a bell or a plate."
+      },
+      {
+        "name": "Rings Brightness",
+        "does": "Makes the ringing body brighter."
+      },
+      {
+        "name": "Cloud Mix",
+        "does": "Lets more of the scattered cloud into the sound."
+      },
+      {
+        "name": "Cloud Feedback",
+        "does": "Feeds the cloud back into itself so it lingers longer."
+      },
+      {
+        "name": "Cloud Freeze",
+        "does": "Holds what the cloud has caught, so it keeps sounding."
+      },
+      {
+        "name": "Space Reverb",
+        "does": "Adds more room around the sound."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,31 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Kings into Clowns window: a night-blue panel with an ember, a set of green rings and a drifting cloud drawn across the top, three groups of dials below and a strip of small waves at the bottom.",
-      "credit": "Klang"
+      "alt": "A night-blue window. A large picture shows an orange ring, a green ring and a blue waveform; below are three panels of dials and a strip of modulators.",
+      "credit": "Klang",
+      "caption": "Across the top the sound travels from breath to body to sky, with the dials for each below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Glass cathedral",
+      "listen": "Each struck note rings on and drifts into a haze.",
+      "program": "II. Cathedral of Glass & Iron",
+      "set": [],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Frozen cello",
+      "listen": "The bowed line leaves a fog behind it.",
+      "program": "IV. Bowed Cello in Subzero Fog",
+      "set": [],
+      "play": {
+        "notes": "strings-section.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

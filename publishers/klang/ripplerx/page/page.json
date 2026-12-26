@@ -18,7 +18,43 @@
       "Instrument",
       "Physical modelling"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Marimba and mallet lines",
+      "Bell and glass tones",
+      "Plucked strings that never quite existed",
+      "Turning a drum loop into tuned metal"
+    ],
+    "controls": [
+      {
+        "name": "A Model",
+        "does": "Chooses what rings: string, bar, plate, drumhead, tube and more."
+      },
+      {
+        "name": "A Decay",
+        "does": "Lets the struck object ring longer."
+      },
+      {
+        "name": "A Material",
+        "does": "Changes what the object seems to be made of."
+      },
+      {
+        "name": "A Inharmonic",
+        "does": "Pushes the overtones out of tune, toward metal."
+      },
+      {
+        "name": "Mallet Stiffness",
+        "does": "Makes the mallet harder."
+      },
+      {
+        "name": "Noise Mix",
+        "does": "Adds more noise to excite the resonator, as if blowing."
+      },
+      {
+        "name": "B ON",
+        "does": "Adds the second resonator for body and complexity."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/tiagolr/ripplerx",
@@ -29,9 +65,41 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The RipplerX window at its default settings",
-      "credit": "Klang"
+      "alt": "A white window with round knobs and teal highlights: noise and mallet at the left, two resonators in the middle, the mix at the right and a keyboard below.",
+      "credit": "Klang",
+      "caption": "Noise and mallet strike at the left; the two resonators that ring are in the middle."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Wooden mallets",
+      "listen": "Short struck notes with a wooden ring.",
+      "program": "Marimba",
+      "set": [],
+      "play": {
+        "notes": "pluck.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Tower bells",
+      "listen": "Each high note rings on after the strike.",
+      "program": "Bells",
+      "set": [],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Calm harp",
+      "listen": "Overlapping plucked notes over wide chords.",
+      "program": "Harp",
+      "set": [],
+      "play": {
+        "notes": "arp-slow.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

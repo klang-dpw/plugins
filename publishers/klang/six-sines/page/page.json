@@ -3,7 +3,7 @@
   "product": {
     "name": "Six Sines",
     "maker": "BaconPaul",
-    "tagline": "Six sine waves, modulating each other in every direction.",
+    "tagline": "A synthesizer of six sine waves that modulate one another",
     "summary": "A compact synthesizer that explores phase, frequency and amplitude modulation between six operators, laid out as a matrix you can see.",
     "description": "Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.\n\nIt is small, fast and expressive, with solid support for modern controllers. A second version sends the operators to separate outputs.",
     "features": [
@@ -21,6 +21,12 @@
     ],
     "notes": [
       "The bundles of release 1.2.1 report version 1.2.0."
+    ],
+    "goodFor": [
+      "Glassy keys made by modulation",
+      "Metallic tones and noises",
+      "Learning how operators affect each other",
+      "Expressive playing from modern controllers"
     ]
   },
   "links": {
@@ -32,8 +38,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Six Sines window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark grey window with six operators across the top, a triangle of knobs below them, a mixer with orange highlights beside it and an empty editing area at the right.",
+      "credit": "Klang",
+      "caption": "The triangle of knobs shows which operator modulates which."
     }
   ],
   "sounds": []

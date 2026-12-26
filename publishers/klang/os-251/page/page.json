@@ -3,7 +3,7 @@
   "product": {
     "name": "OS-251",
     "maker": "Onsen Audio",
-    "tagline": "A small, friendly synthesizer with everything in view.",
+    "tagline": "A small synth on one page, for quick basses, pads and leads.",
     "summary": "For a bass, a pad or a lead in a minute, and for learning how a synthesizer works. There is one page, no menus to dig in, and little that can go wrong.",
     "description": "Mix four waves and some noise, shape them with one filter and one envelope, and add a slow wobble. Each control does one clear thing, and its value is written inside it.\n\nA chorus makes it wide, and unison makes it thick. Sixteen presets, for bass, keys, pads and effects, are there to begin from.",
     "features": [
@@ -18,7 +18,47 @@
       "Instrument",
       "Synthesizer"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "A quick bass, pad or lead",
+      "Learning how a synthesizer works",
+      "Wide chords with chorus",
+      "Simple parts without digging through menus"
+    ],
+    "controls": [
+      {
+        "name": "Saw",
+        "does": "Adds more of the saw wave."
+      },
+      {
+        "name": "SubSquare",
+        "does": "Adds more of the lower sub square."
+      },
+      {
+        "name": "Frequency",
+        "does": "Opens the low-pass filter and makes the sound brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Sharpens the peak at the filter's edge."
+      },
+      {
+        "name": "Env -> Filter",
+        "does": "Lets the envelope move the filter further."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Lets notes ring longer after the keys are released."
+      },
+      {
+        "name": "Chorus",
+        "does": "Switches on the chorus, which makes the sound wide."
+      }
+    ]
   },
   "links": {
     "website": null,
@@ -29,9 +69,42 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The OS-251 window: four rows of round controls, for waves, filter, movement and pitch, on a dark panel",
-      "credit": "Klang"
+      "alt": "A dark brown panel with four framed rows of round controls with pale blue arcs, for waves, envelope and filter, movement, and pitch.",
+      "credit": "Klang",
+      "caption": "Waves on top, envelope and filter next, then movement and pitch: everything on one page."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Small round bass",
+      "listen": "Each low note starts bright and closes quickly.",
+      "set": [
+        "Frequency=300 Hz",
+        "Env -> Filter=0.7000",
+        "Decay=0.3500",
+        "Sustain=0.3000",
+        "Saw=0.5000",
+        "Release=0.2000"
+      ],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Chorus pad",
+      "listen": "Slow chords swell in and spread wide.",
+      "set": [
+        "Chorus=ON",
+        "Attack=0.3500",
+        "Release=0.6500",
+        "Frequency=2500 Hz",
+        "Square=0.0000"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

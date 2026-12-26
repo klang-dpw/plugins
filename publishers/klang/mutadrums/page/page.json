@@ -22,6 +22,46 @@
     "notes": [
       "VST3 and CLAP only, no Audio Unit.",
       "An open report says that one Linux host cannot load it. Nothing like it is known for the Mac."
+    ],
+    "goodFor": [
+      "Beats that keep changing by themselves",
+      "Finding a groove for a new track",
+      "Catching a good pattern to drag into a song",
+      "Shaping each drum of a kit separately"
+    ],
+    "controls": [
+      {
+        "name": "Topo Map X",
+        "does": "Moves across the map to other drum patterns."
+      },
+      {
+        "name": "Topo BD Density",
+        "does": "Adds more kick hits to the pattern."
+      },
+      {
+        "name": "Topo SD Density",
+        "does": "Adds more snare hits to the pattern."
+      },
+      {
+        "name": "Topo HH Density",
+        "does": "Adds more hi-hat hits to the pattern."
+      },
+      {
+        "name": "Topo Chaos",
+        "does": "Lets chance change the pattern more."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays every other step for a looser feel."
+      },
+      {
+        "name": "Morph",
+        "does": "Moves the whole kit toward its second version."
+      },
+      {
+        "name": "Master Drive",
+        "does": "Drives the whole kit harder."
+      }
     ]
   },
   "links": {
@@ -33,9 +73,38 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Mutadrums window: a dark panel with eight coloured pads along the top, a square pattern map at the left, a red drum waveform in the middle and curves for tone, drive and compressor below.",
-      "credit": "Klang"
+      "alt": "A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.",
+      "credit": "Klang",
+      "caption": "Drag the point on the map at the left to change the groove; the pads are on top."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Dusty head nod",
+      "listen": "The kit plays its own groove, with no keys to follow.",
+      "program": "Hip Hop Boom Bap 90s",
+      "set": [
+        "Sync To Host=Off",
+        "Internal BPM=92.0 BPM"
+      ],
+      "play": {
+        "notes": "dusty-head-nod.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Deep dub pulse",
+      "listen": "Another kit and groove, shifting a little by chance.",
+      "program": "Techno Dub Subspace",
+      "set": [
+        "Sync To Host=Off",
+        "Internal BPM=122.0 BPM",
+        "Topo Chaos=25%"
+      ],
+      "play": {
+        "notes": "deep-dub-pulse.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

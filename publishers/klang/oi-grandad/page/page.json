@@ -22,6 +22,18 @@
     "notes": [
       "It has no sounds of its own. It is silent until you drop a recording into a voice.",
       "Eight of its controls, Slot 1 to Slot 8, can show other values after a project is opened again."
+    ],
+    "goodFor": [
+      "Turning a voice or noise into clouds",
+      "Drones from a single recorded chord",
+      "Happy accidents when ideas run out",
+      "Textures that move under a scene"
+    ],
+    "controls": [
+      {
+        "name": "Voice1GrainSize",
+        "does": "Makes the first voice's grains larger."
+      }
     ]
   },
   "links": {
@@ -33,8 +45,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Oi, Grandad! window with an empty first voice",
-      "credit": "Klang"
+      "alt": "A blue-grey window with coloured tabs for four voices, an empty recording area, cream panels with round coloured knobs, a modulation matrix below and four modulator shapes at the right.",
+      "credit": "Klang",
+      "caption": "Drop a recording in the dark area on top; the grain knobs sit under it."
     }
   ],
   "sounds": []

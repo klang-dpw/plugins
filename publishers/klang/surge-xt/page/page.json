@@ -20,7 +20,43 @@
       "Synthesizer",
       "Effects"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Designing a sound in great depth",
+      "Wide layered pads and leads",
+      "Splits and layers for live playing",
+      "Microtuned music with expressive controllers"
+    ],
+    "controls": [
+      {
+        "name": "A Osc 1 Unison Voices",
+        "does": "Stacks more copies of the first oscillator."
+      },
+      {
+        "name": "A Osc 1 Unison Detune",
+        "does": "Spreads the stacked copies further apart in pitch."
+      },
+      {
+        "name": "A Filter 1 Cutoff",
+        "does": "Opens the first filter and makes the sound brighter."
+      },
+      {
+        "name": "A Filter 1 Resonance",
+        "does": "Sharpens the peak at the first filter's edge."
+      },
+      {
+        "name": "A Osc 1 Sync",
+        "does": "Raises the synced pitch, giving a harder, tearing tone."
+      },
+      {
+        "name": "A Feedback",
+        "does": "Feeds the filtered sound back around the filters."
+      },
+      {
+        "name": "FX A1 FX Type",
+        "does": "Chooses the first effect, such as delay, reverb or chorus."
+      }
+    ]
   },
   "links": {
     "website": "https://surge-synthesizer.github.io/",
@@ -31,15 +67,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Surge XT window at its default settings",
-      "credit": "Klang"
+      "alt": "A busy grey and orange window with oscillator sliders at the left, filters and envelopes in the middle, a blue modulation row and an orange LFO with a wave below.",
+      "credit": "Klang",
+      "caption": "Oscillators are at the left, filters and envelopes in the middle, modulation along the bottom."
     },
     {
       "file": "window-2.webp",
       "role": "interface",
-      "alt": "The Surge XT Effects window at its default settings",
-      "credit": "Klang"
+      "alt": "A pale window with a black effect chooser reading Off on top, two columns of six orange knobs with empty grey labels, and an orange title bar.",
+      "credit": "Klang",
+      "caption": "The effects plugin: choose an effect in the box on top and its knobs fill in below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Wide saw pad",
+      "listen": "Stacked saws swell slowly into a room.",
+      "plugin": "Surge XT",
+      "set": [
+        "A Osc 1 Unison Voices=7 voices",
+        "A Osc 1 Unison Detune=18.00 cents",
+        "A Amp EG Attack=600.0 ms",
+        "A Amp EG Release=1.50 s",
+        "FX A1 FX Type=Reverb 2"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Tearing sync lead",
+      "listen": "A hard-edged melody with echoes behind it.",
+      "plugin": "Surge XT",
+      "set": [
+        "A Osc 1 Sync=19.00 semitones",
+        "FX A1 FX Type=Delay"
+      ],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

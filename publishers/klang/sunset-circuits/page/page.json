@@ -23,6 +23,46 @@
     "notes": [
       "The Chord setting of its arpeggiator still plays one note at a time.",
       "Its VST3 and CLAP call themselves version 1.0."
+    ],
+    "goodFor": [
+      "Warm analog-style pads",
+      "Squelching bass lines with slides",
+      "Glassy digital bells",
+      "Trying several kinds of synth in one"
+    ],
+    "controls": [
+      {
+        "name": "Filter Cutoff",
+        "does": "Opens the filter and makes the sound brighter."
+      },
+      {
+        "name": "Filter Resonance",
+        "does": "Sharpens the peak at the filter's edge."
+      },
+      {
+        "name": "Filter Env Amt",
+        "does": "Lets the filter envelope move the cutoff further."
+      },
+      {
+        "name": "Amp Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Amp Release",
+        "does": "Lets notes ring longer after the keys are released."
+      },
+      {
+        "name": "Drive Amount",
+        "does": "Adds more drive and grit."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb around the sound."
+      }
     ]
   },
   "links": {
@@ -34,9 +74,41 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Sunset Circuits window: a charcoal panel with oscillators, a large filter knob, a green display and a keyboard",
-      "credit": "Dusk Audio (GPL-3.0)"
+      "alt": "A charcoal panel with six mode buttons on top, red and blue section headings, a large filter cutoff knob, a green scope, effects and a keyboard below.",
+      "credit": "Dusk Audio (GPL-3.0)",
+      "caption": "The six buttons along the top turn the panel into different kinds of synthesizer."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Analog string bed",
+      "listen": "Long chords swell and move by steps.",
+      "program": "Analog Strings",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Squelching acid line",
+      "listen": "The filter chirps on accents and notes slide.",
+      "program": "Acid Squelch",
+      "set": [],
+      "play": {
+        "notes": "acid.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Glass chimes",
+      "listen": "High notes ring out one after another.",
+      "program": "Glass Bells",
+      "set": [],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

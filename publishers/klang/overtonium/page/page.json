@@ -3,7 +3,7 @@
   "product": {
     "name": "Overtonium",
     "maker": "Dehli Musikk",
-    "tagline": "Thirty-two sine waves on a mixing desk.",
+    "tagline": "An additive synthesizer with thirty-two sine waves on a mixing desk",
     "summary": "Build a sound one harmonic at a time, each with its own level, tuning, envelope and movement. Good for organs, glassy pads and tones that slowly come apart into chords.",
     "description": "An additive synthesizer usually hides its many parts. This one lays them out as a mixer: a channel for each harmonic, coloured by its interval, with the same controls on every strip.\n\nStart with the tuning knobs. At one end every harmonic fits the note exactly and they melt into one tone; at the other each moves to the nearest key of the piano, and the same sound opens into a chord. Resonating strings, echo, reverb and a choice of output colours come after the mixer.",
     "features": [
@@ -22,6 +22,38 @@
     "notes": [
       "The first time its window opens it asks whether it may look for updates. It stays offline unless you say yes.",
       "It has more than 900 controls, so a host’s list of them is long."
+    ],
+    "goodFor": [
+      "Organ tones built harmonic by harmonic",
+      "Glassy pads for slow music",
+      "Tones that slowly open into chords",
+      "Trying historical and unusual tunings"
+    ],
+    "controls": [
+      {
+        "name": "H3 Level",
+        "does": "Adds more of the third harmonic to the tone."
+      },
+      {
+        "name": "H3 Tune",
+        "does": "Moves the third harmonic from piano tuning toward a pure fit."
+      },
+      {
+        "name": "Character",
+        "does": "Chooses the colour of the output, from pure to driven kinds."
+      },
+      {
+        "name": "Resonator Mix",
+        "does": "Adds more of the resonating strings."
+      },
+      {
+        "name": "Echo Mix",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb around the sound."
+      }
     ]
   },
   "links": {
@@ -33,9 +65,41 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Overtonium window: a mixer with thirty-two coloured channels",
-      "credit": "Klang"
+      "alt": "A dark mixer with thirty-two narrow channels in blue, red, pink and yellow, each a column of small knobs with a fader at the bottom, and effect controls along the top.",
+      "credit": "Klang",
+      "caption": "Each numbered column is one harmonic, with its own knobs and level fader at the bottom."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Drawbar walk",
+      "listen": "Full organ chords built from sine waves.",
+      "program": "Drawbar Organ",
+      "set": [],
+      "play": {
+        "notes": "organ-gospel.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Glass singing",
+      "listen": "Slow chords with a glassy, moving tone.",
+      "program": "Glass Armonica",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Little music box",
+      "listen": "High notes struck and left to ring.",
+      "program": "Music Box",
+      "set": [],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

@@ -22,6 +22,46 @@
     ],
     "notes": [
       "To send its MIDI to other tracks, some hosts need the VST3 rather than the Audio Unit."
+    ],
+    "goodFor": [
+      "Guitar parts when no guitarist is around",
+      "Strumming chords from a keyboard",
+      "Picked arpeggios under a song",
+      "Single lines with bends and slides"
+    ],
+    "controls": [
+      {
+        "name": "Play mode",
+        "does": "Chooses between melody, chords, strumming and fingerpicking."
+      },
+      {
+        "name": "Guitar",
+        "does": "Chooses one of six guitar bodies and pickup sets."
+      },
+      {
+        "name": "Pickup selector",
+        "does": "Moves the pickup sound from bridge toward neck."
+      },
+      {
+        "name": "Strum speed",
+        "does": "Changes how quickly the pick crosses the strings."
+      },
+      {
+        "name": "Palm mute amount",
+        "does": "Damps muted notes more."
+      },
+      {
+        "name": "Amp",
+        "does": "Chooses one of four amplifiers."
+      },
+      {
+        "name": "Overdrive drive",
+        "does": "Pushes the overdrive pedal harder."
+      },
+      {
+        "name": "Reverb mix",
+        "does": "Adds more reverb around the guitar."
+      }
     ]
   },
   "links": {
@@ -33,9 +73,36 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Thrum window: a fretboard with lit finger positions across the top, a rendered semi-hollow guitar on the left and guitar, string and pickup controls on the right.",
-      "credit": "Klang"
+      "alt": "A dark window with a fretboard with lit orange finger positions on top, a red solid-body electric guitar at the left and guitar, string and pickup controls at the right.",
+      "credit": "Klang",
+      "caption": "The fretboard on top lights up where the virtual player puts their fingers."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Picked chords",
+      "listen": "Held keys become a picked guitar pattern.",
+      "set": [
+        "Play mode=Fingerpicking"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Crunchy strumming",
+      "listen": "Chords strummed down and up with some drive.",
+      "set": [
+        "Play mode=Chords",
+        "Amp=British crunch",
+        "Green overdrive=On",
+        "Pickup selector=Bridge"
+      ],
+      "play": {
+        "notes": "strum.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }
