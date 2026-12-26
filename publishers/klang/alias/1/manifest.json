@@ -1,0 +1,191 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/alias",
+  "revision": 1,
+  "product": {
+    "name": "ALIAS",
+    "maker": "SpaceKidLabs",
+    "tagline": "A synth that makes music out of digital folding.",
+    "summary": "For metallic plucks, glassy pads and basses with a bite that ordinary filters don’t give. The part of the sound that a cheap sampler would get wrong is here the thing you play with.",
+    "description": "Each note is a stack of harmonics, heard as if through a sampler running far too slowly. What doesn’t fit folds back down, and as you move the rate the harmonics slide, bounce and cross.\n\nTie the rate to the note and every key has the same colour; leave it fixed and each one differs. An envelope, a slow wave, velocity or the wheel can move it. There are eight waves, one of which you draw, and five effects to add.",
+    "features": [
+      "Eight waves, one drawn by you",
+      "Folding fixed or following the note",
+      "A display that shows every harmonic",
+      "Modulation for any knob",
+      "Five effects to put in a chain",
+      "21 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/alias",
+    "manual": "https://spacekidlabs.com/tools/alias/manual",
+    "source": "https://github.com/SpacekidLabs/alias"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/alias/blob/v0.3.2/LICENSE",
+      "https://github.com/SpacekidLabs/alias/blob/v0.3.2/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "MTS-ESP client",
+        "licence": "LicenseRef-MTS-ESP"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "311c1c21a22175063d45427b0a39c884c86861d009f44ddd5993f91e29133859",
+      "bytes": 110362,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 800,
+      "alt": "The ALIAS window: a cream panel with red knobs ringed in blue, a strip of red and blue bars showing the harmonics, and sections for rate, tone and playing.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "release": {
+    "version": "0.3.2",
+    "tag": "v0.3.2",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ALIAS",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ALIAS.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 8995502,
+        "reportedVersion": "0.3.2",
+        "components": [
+          {
+            "nativeId": "com.spacekidlabs.alias",
+            "name": "ALIAS",
+            "plugin": "ALIAS"
+          }
+        ]
+      },
+      {
+        "name": "ALIAS.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 8995943,
+        "reportedVersion": "0.3.2",
+        "components": [
+          {
+            "nativeId": "61756d75:416c6973:53704b4c",
+            "name": "ALIAS",
+            "plugin": "ALIAS"
+          }
+        ]
+      },
+      {
+        "name": "ALIAS.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8995502,
+        "reportedVersion": "0.3.2",
+        "components": [
+          {
+            "nativeId": "53704b4c416c696173466f6c6453796e",
+            "name": "ALIAS",
+            "plugin": "ALIAS"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 13544780,
+          "sha256": "aa0315a25f7a0244fb32d6c6fff3d802e68d26e837676ab62aa90f5e92a80923",
+          "url": "https://github.com/SpacekidLabs/alias/releases/download/v0.3.2/ALIAS-0.3.2-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ALIAS.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "ALIAS.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "ALIAS.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/alias",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/alias"
+      }
+    ]
+  }
+}
