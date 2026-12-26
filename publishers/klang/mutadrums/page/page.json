@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Mutadrums",
+    "maker": "mtyas",
+    "tagline": "A drum machine that keeps finding new grooves.",
+    "summary": "For beats that never repeat themselves quite the same. Drag a point across a map of drum patterns, set how busy the kick, snare and hats are, and chance fills in the rest across eight voices.",
+    "description": "Twelve drum sounds go from round analog kicks to ringing metal, or drop your own samples on the pads. When something good goes by, the last bars can be caught, edited step by step or dragged into your song as MIDI.\n\nEach voice has its own equalizer, drive, compressor and sends, and the pictures of them can be pulled with the mouse. One knob moves the whole kit between two versions of itself.",
+    "features": [
+      "Pattern map and Euclidean rhythms",
+      "Twelve drum engines, or your own samples",
+      "Catches the last bars for editing",
+      "A channel strip for every voice",
+      "Eight stereo outputs",
+      "Tape echo and reverb"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer"
+    ],
+    "notes": [
+      "VST3 and CLAP only, no Audio Unit.",
+      "An open report says that one Linux host cannot load it. Nothing like it is known for the Mac."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/mtyas/mutadrums",
+    "manual": "https://github.com/mtyas/mutadrums/blob/v2.2.0/docs/user-guide.md",
+    "source": "https://github.com/mtyas/mutadrums"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Mutadrums window: a dark panel with eight coloured pads along the top, a square pattern map at the left, a red drum waveform in the middle and curves for tone, drive and compressor below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

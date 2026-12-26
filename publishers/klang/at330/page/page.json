@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "AT330",
+    "maker": "Audio Tools",
+    "tagline": "Soft strings, a hazy choir and a vocoder on one keyboard.",
+    "summary": "For wide string pads, distant voices and robot singing with an old, gently moving shimmer. It recreates a Japanese string and vocoder keyboard of 1979.",
+    "description": "Press the coloured tablets to mix strings with male and female choir, split between the two halves of the keyboard. The ensemble effect gives them their slow swirl.\n\nSend a voice into its side input and the ten-band vocoder makes the chords speak. A pitch bend that dips downward and a plate reverb add movement and space.",
+    "features": [
+      "Strings and three choir voices",
+      "Ten-band vocoder with freeze",
+      "Four-line ensemble effect",
+      "Keyboard split",
+      "Classic or per-key envelopes",
+      "45 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Vocals",
+      "Ambient"
+    ],
+    "notes": [
+      "The vocoder presets, marked Audio In, are silent until you route a voice into the side input."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at330/",
+    "manual": "https://audiotools.com.ar/at330/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The AT330 window: a dark panel in walnut with knobs, coloured tablets for strings, choir and vocoder, a small band display and a long keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "COIL",
+    "maker": "SpaceKidLabs",
+    "tagline": "A synth whose harmonics wind up and spring back.",
+    "summary": "For plucks that snap into place, bells, and pads that shimmer as if they were turning. Instead of a filter, the main control twists the harmonics of a note against each other.",
+    "description": "Holding a twist changes little; moving it pushes the high harmonics off their place and lets them return, and that is the sound. An envelope, a slow wave, velocity and the wheel can all do the twisting, and Spin keeps it turning for as long as you hold a key.\n\nYou can also choose which harmonics exist, squeeze or stretch them, and carve vowel-like peaks across them. A rack takes up to five of six effects.",
+    "features": [
+      "Twist and spin for each note",
+      "Three sets of harmonics to choose from",
+      "Stretch from dull metal to bells",
+      "Moving vowel-like peaks",
+      "Rack for five effects",
+      "43 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/coil",
+    "manual": "https://spacekidlabs.com/tools/coil/manual",
+    "source": "https://github.com/SpacekidLabs/coil"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The COIL window: sixteen wavy lines across a pale panel, the top one orange, above a long row of small sliders for twist, brightness, timbre and level.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "sounds": []
+}

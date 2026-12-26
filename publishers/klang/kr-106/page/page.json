@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Ultramaster KR-106",
+    "maker": "Ultramaster",
+    "tagline": "A six-voice analog-style synthesizer from the 1980s school.",
+    "summary": "For wide pads, round basses and strings that move on their own. One oscillator per voice, one filter and a chorus: there is little to learn and hardly a bad sound in it.",
+    "description": "Everything is on the front, from left to right, the way the sound travels: oscillator, filters, envelope, chorus. No voice is quite like the next, so a held chord drifts a little, as it does on old instruments.\n\nIt has two characters, an earlier and a later one, which differ in how the envelopes and the filter react. An arpeggiator follows the tempo of your project, and a small screen shows the wave as you play.",
+    "features": [
+      "Six voices, each slightly different",
+      "Two characters in one instrument",
+      "Stereo chorus with two depths",
+      "Arpeggiator that follows the tempo",
+      "240 factory sounds",
+      "A panel with every control in view"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [
+      "Some sounds are loud. Turn it down before the first chord."
+    ]
+  },
+  "links": {
+    "website": "https://kayrock.org/kr106/",
+    "manual": "https://kayrockscreenprinting.github.io/ultramaster_kr106/website/guide.html",
+    "source": "https://github.com/kayrockscreenprinting/ultramaster_kr106"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Ultramaster KR-106 window, a synthesizer panel above a keyboard",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

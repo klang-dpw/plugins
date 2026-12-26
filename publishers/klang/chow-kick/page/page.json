@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ChowKick",
+    "maker": "chowdsp",
+    "tagline": "A kick drum synthesizer built from an old drum machine circuit.",
+    "summary": "A dedicated kick drum instrument that shapes a pulse and sends it through a tuned resonant filter, the way early drum machines did.",
+    "description": "ChowKick models how the circuit makes the sound. A pulse with adjustable width, decay and noise hits a resonant filter, and the filter rings as the drum. The two displays show pulse and filter as you tune them.\n\nFollow the keyboard to play bass lines, or fix the pitch for a steady kick. Bounce, tone and tightness take it from soft to hard.",
+    "features": [
+      "Pulse shaper with noise",
+      "Resonant filter with several modes",
+      "Follows incoming notes or a fixed pitch",
+      "Portamento and polyphony",
+      "Tuning support",
+      "Factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums"
+    ],
+    "notes": [
+      "The publisher's installer also places a tuning library in the system Library. The plugin runs without them, and the catalog does not install them."
+    ]
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://chowdsp.com/manuals/ChowKickManual.pdf",
+    "source": "https://github.com/Chowdhury-DSP/ChowKick"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ChowKick window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Kings into Clowns",
+    "maker": "mtyas",
+    "tagline": "A breath, a ringing body and a cloud that remembers.",
+    "summary": "For bowed strings, glass and bells that dissolve into a haze. One part makes a breath or a strike, the next rings like a string or a plate, and the last catches a few seconds and scatters them.",
+    "description": "Nearly every dial can be moved by three slow waves, three envelopes and a small melody maker that repeats itself with changes. A large living picture shows the sound, and you can strum it or drag through time in it.\n\nIt can also take a track’s own sound and let that ring the body and the cloud. Deeper inside are your own samples, tunings and waves, and a pad that blends four patches.",
+    "features": [
+      "Twelve voices for the breath",
+      "Six ringing bodies",
+      "Four kinds of cloud, with freeze",
+      "Three LFOs, three envelopes and a melody maker",
+      "Works as an effect too",
+      "Tunings, MPE and separate outputs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Physical modelling",
+      "Ambient"
+    ],
+    "notes": [
+      "The version is 0.78: the maker does not call it finished yet."
+    ]
+  },
+  "links": {
+    "website": "https://mtyas.com",
+    "manual": "https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/Kings-into-Clowns"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Kings into Clowns window: a night-blue panel with an ember, a set of green rings and a drifting cloud drawn across the top, three groups of dials below and a strip of small waves at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "OS-251",
+    "maker": "Onsen Audio",
+    "tagline": "A small, friendly synthesizer with everything in view.",
+    "summary": "For a bass, a pad or a lead in a minute, and for learning how a synthesizer works. There is one page, no menus to dig in, and little that can go wrong.",
+    "description": "Mix four waves and some noise, shape them with one filter and one envelope, and add a slow wobble. Each control does one clear thing, and its value is written inside it.\n\nA chorus makes it wide, and unison makes it thick. Sixteen presets, for bass, keys, pads and effects, are there to begin from.",
+    "features": [
+      "Sine, square, saw and sub mixed freely",
+      "Up to eight voices, or unison",
+      "Low-pass and high-pass filters",
+      "LFO that follows your tempo",
+      "Chorus",
+      "Sixteen presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/utokusa/OS-251"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The OS-251 window: four rows of round controls, for waves, filter, movement and pitch, on a dark panel",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

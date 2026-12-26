@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Infinitum by DSK",
+    "maker": "DSK Music",
+    "tagline": "Press play, and a landscape of sound drifts by for hours.",
+    "summary": "For ambient music, film and quiet rooms, when you want something that moves but never loops. Choose a mood, press Play, and turn four large knobs from night to day and from room to cathedral.",
+    "description": "Drone, pad, texture, shimmer, wind, bells, bass and melody come and go by themselves, over chords that can change with your song’s tempo. Hold a chord on the keyboard and everything follows it.\n\nEach journey starts from a number, and the same number always gives the same one. Six moving landscapes show what you hear, and you can save an hour of it as a sound file or a video.",
+    "features": [
+      "Eight layers that play themselves",
+      "292 presets in 14 moods",
+      "Follows the chords you hold",
+      "Same start number, same result",
+      "Export of up to three hours",
+      "A separate output for each layer"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "Video export needs the free program ffmpeg. If Homebrew is on your Mac, a button in the export page installs it."
+    ]
+  },
+  "links": {
+    "website": "https://www.dskmusic.com/infinitum/",
+    "manual": null,
+    "source": "https://github.com/dskmusic/infinitum-by-dsk"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Infinitum window: a wide view of snowy mountains over a lake at sunrise, and below it dark blue panels for harmony, a round play button, four large dials and a keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

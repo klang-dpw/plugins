@@ -1,0 +1,45 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Surge XT",
+    "maker": "Surge Synth Team",
+    "tagline": "A deep hybrid synthesizer with thousands of sounds, and its effects too.",
+    "summary": "A full-scale hybrid synthesizer with many oscillator types, filters, effects and modulators, plus a second plugin that offers its effects for any track.",
+    "description": "Surge XT is one of the most complete open instruments available. Two scenes, three oscillators each, a dozen synthesis methods, a wide choice of filters and an effects section that could be a product on its own. Modulation is assigned by dragging.\n\nIt comes with a huge library of patches and wavetables and supports microtuning and expressive controllers. Surge XT Effects puts the effects into a separate plugin.",
+    "features": [
+      "Classic, wavetable, FM, string and other oscillator types",
+      "Two scenes for layers and splits",
+      "Large filter selection with feedback routing",
+      "Drag-to-assign modulation",
+      "Expressive MIDI and microtuning",
+      "Extensive patch and wavetable library",
+      "Separate effects plugin"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Effects"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://surge-synthesizer.github.io/",
+    "manual": "https://surge-synthesizer.github.io/manual-xt/",
+    "source": "https://github.com/surge-synthesizer/surge"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Surge XT window at its default settings",
+      "credit": "Klang"
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The Surge XT Effects window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

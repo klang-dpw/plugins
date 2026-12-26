@@ -1,0 +1,44 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Ensemble Player",
+    "maker": "Faderhaus",
+    "tagline": "Seats your own instruments on a stage, like an orchestra in a hall.",
+    "summary": "For string parts, brass and choirs made from your own samples or instruments. Up to twelve of them play from one MIDI track, each in its seat, in a hall you choose.",
+    "description": "Load samples or your own VST3 instruments into the slots, and give each its volume, pan, octave and key range. The seat decides from where, how far and how the sound reaches you. You can listen on speakers, on headphones or through two kinds of microphones.\n\nSmall differences in timing and strength keep the players from sounding like one machine, and the room already in a sample can be taken out first. Players on other tracks can share the same hall.",
+    "features": [
+      "Twelve slots for samples or instruments",
+      "Seven halls and four seating plans",
+      "A 3D stage where you drag groups around",
+      "Small timing and velocity differences",
+      "Removes old reverb from a sample",
+      "Several players share one stage"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Reverb",
+      "Utility"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "Silent until you load a sample or an instrument. It comes with no sounds of its own.",
+      "It can host other VST3 instruments, and starts a small helper of its own to check them."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-ensemble-player"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The FH Ensemble Player window: an orchestra of small figures on a wooden stage in a concert hall, a list of twelve instruments at the left, knobs for the chosen one below and a keyboard along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

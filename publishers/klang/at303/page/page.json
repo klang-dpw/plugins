@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "AT303",
+    "maker": "Audio Tools",
+    "tagline": "The squelching acid bass box, with its sequencer made easier to see.",
+    "summary": "For acid lines that squelch, slide and build as the accents pile up. It recreates a classic 1981 bass line synthesizer, and shows the whole pattern on screen while it plays.",
+    "description": "Write the notes and the rhythm separately as the old machine did, or let the line generator invent a pattern and mutate it until it grabs you. Then ride the five knobs.\n\nA page of well-known circuit changes pushes it further, with drive and a delay after. It can also be played from your own MIDI, where hard hits accent and overlapping notes slide.",
+    "features": [
+      "Saw or square into a diode ladder filter",
+      "Accent and slide",
+      "64 patterns with a line generator",
+      "16 circuit modifications",
+      "Drive and synced ping-pong delay",
+      "34 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sequencer",
+      "Bass"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at303/",
+    "manual": "https://audiotools.com.ar/at303/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The AT303 window: a graphite box with a tempo display, five large knobs, sixteen lit step buttons and a one-octave keyboard, with a pattern editor underneath.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Jade Dizi",
+    "maker": "lipd",
+    "tagline": "A Chinese bamboo flute, worked out from breath, bamboo and membrane.",
+    "summary": "For melodies on a dizi, with its buzzing skin and lively ornaments, without a single recording. Choose one of 25 flutes and 12 sounds, and play it from a keyboard, a wind controller or the letters on your computer.",
+    "description": "Trills, turns, flutter tonguing, slides and other ways of playing are picked with a click, a number key or silent low keys on the keyboard. Knobs set the breath, the tightness of the membrane, the tonguing and how much each phrase varies.\n\nA drawing of the flute shows which holes are closed, and you can click them to play. A small hall can be added, and one preset leaves it off so you can use your own reverb.",
+    "features": [
+      "25 flute keys",
+      "12 sounds",
+      "24 playing techniques",
+      "Computed, no samples",
+      "Key switches and controllers",
+      "English, Chinese, Japanese and Korean"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": [
+      "It plays one note at a time. Use one copy for each melody.",
+      "The language you choose in the plugin lasts only while its window is open; otherwise it follows your system.",
+      "A few extra presets come only with the maker’s own installer. The 12 sounds are all here."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/lipd/JadeDizi",
+    "manual": "https://github.com/lipd/JadeDizi/blob/v1.1.0/docs/i18n/README.en.md",
+    "source": "https://github.com/lipd/JadeDizi"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Jade Dizi window: a dark green panel with a drawing of a bamboo flute at the top, fifteen round knobs, two rows of buttons for playing techniques and a piano keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

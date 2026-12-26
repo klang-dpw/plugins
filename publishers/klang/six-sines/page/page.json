@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Six Sines",
+    "maker": "BaconPaul",
+    "tagline": "Six sine waves, modulating each other in every direction.",
+    "summary": "A compact synthesizer that explores phase, frequency and amplitude modulation between six operators, laid out as a matrix you can see.",
+    "description": "Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.\n\nIt is small, fast and expressive, with solid support for modern controllers. A second version sends the operators to separate outputs.",
+    "features": [
+      "Six operators with a full modulation matrix",
+      "Envelope and oscillator per operator and per connection",
+      "Phase, ring and amplitude modulation",
+      "Expressive MIDI support",
+      "Macros and assignable modulation",
+      "Multi-output version included"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [
+      "The bundles of release 1.2.1 report version 1.2.0."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/baconpaul/six-sines",
+    "manual": "https://github.com/baconpaul/six-sines/blob/main/doc/manual.md",
+    "source": "https://github.com/baconpaul/six-sines"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Six Sines window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

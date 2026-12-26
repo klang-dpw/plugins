@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Firefly Synth 2",
+    "maker": "Sjoerd van Kreel",
+    "tagline": "A large semi-modular synthesizer with its routing laid out in view.",
+    "summary": "For sound designers who like to go deep: layered oscillators, many envelopes and LFOs, two sizes of matrix and a unison that spreads almost anything. It also comes as an effect for your own audio.",
+    "description": "Four oscillators cover classic waves, FM, additive, string and noise, sample playback and outside audio. Effects and echo run both per voice and on the whole sound, with much of the routing ready without touching the matrix.\n\nSeven multi stage envelopes, twelve LFOs and live graphs show what is moving.",
+    "features": [
+      "Four oscillators with AM and FM between them",
+      "Per-voice and global effects and echo",
+      "Editable 16-stage envelopes",
+      "Global unison with many parameters",
+      "Shared microtuning",
+      "Separate instrument and effect versions"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Sound design"
+    ],
+    "notes": [
+      "There is no Audio Unit, only VST3 and CLAP.",
+      "Copy the whole folder when you install or update it, not only the plugin file."
+    ]
+  },
+  "links": {
+    "website": "https://firefly-synth.com/",
+    "manual": "https://github.com/sjoerdvankreel/firefly-synth-2/blob/v2.1.8/static/Manual.md",
+    "source": "https://github.com/sjoerdvankreel/firefly-synth-2"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Firefly Synth 2 window: a dense dark panel in blue and orange, with small graphs across the top and many rows of sliders and switches for oscillators, effects, modulators and the matrix.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Drum Foundry",
+    "maker": "Theres Tears Records",
+    "tagline": "Draw your own kicks and snares, layer by layer, right over the waveform.",
+    "summary": "For making kick and snare sounds from scratch or around your own samples. You draw how pitch and loudness move over the hit, and add noise, clicks and effects until it sits right.",
+    "description": "Body, noise and click layers can each be synthesised or played from a sample, with three more layers on top. Many body styles cover soft, wooden, folded and hard clipped drums.\n\nThe effects, two drives, EQ, two compressors, two clippers and a gated reverb, can be dragged into any order. A spectrum view shows what leaves the plugin.",
+    "features": [
+      "Drawn pitch and level curves",
+      "Up to six layers, synthesised or sampled",
+      "Reorderable effects chain",
+      "Three LFOs you drag onto knobs",
+      "Built-in sample browser",
+      "Factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "It adds about 2 ms of latency.",
+      "An early version, 0.1.1."
+    ]
+  },
+  "links": {
+    "website": "https://therestears.com",
+    "manual": null,
+    "source": "https://github.com/donjmilligan/drum-foundary"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Drum Foundry window: layer knobs across the top, a large waveform with a drawn level curve in the middle, and effects, EQ, spectrum and output panels below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Bombo",
+    "maker": "Hyperfocus DSP",
+    "tagline": "A kick drum and the rumble behind it, in one unruly machine.",
+    "summary": "For kicks that carry a whole track, from a short thump to a long, dark rumble. Shape the hit and its tail together, so the two never fight.",
+    "description": "Two voices make the kick: a deep one with a falling pitch, and a second that is a synthesizer or a sample of yours. After them come drive, a filter, a delay and a reverb, which you can put in another order.\n\nThe effects can duck out of the way of each hit, which gives the rolling bass of hard techno. When there are too many knobs, the six on the nose change several things at once.",
+    "features": [
+      "Two voices, one of them a synth or your sample",
+      "Drive, filter, delay and reverb in any order",
+      "Ducking for a rolling bass",
+      "Six knobs that each change several things",
+      "Bounces the kick to a WAV or AIFF file",
+      "Ten factory presets and seven looks"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Synthesizer"
+    ],
+    "notes": [
+      "It needs macOS 14 or later.",
+      "Its labels are small. Drag the corner to make the window larger.",
+      "While its window is in front, it can take keys that you meant for your DAW."
+    ]
+  },
+  "links": {
+    "website": "https://hyperfocusdsp.com",
+    "manual": null,
+    "source": "https://github.com/hyperfocusdsp/bombo"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Bombo window: a rusty bomb-shaped panel with rows of knobs on coloured stripes and a green scope on top",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

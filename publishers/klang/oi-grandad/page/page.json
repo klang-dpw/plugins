@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Oi, Grandad!",
+    "maker": "Modular Samples",
+    "tagline": "A granular synthesizer for turning any recording into something else.",
+    "summary": "Drop in a sound, a voice, a chord or a door, and play it as clouds of tiny pieces. It suits textures, drones and happy accidents more than tunes.",
+    "description": "Four voices each hold a recording of their own. For each you choose where in it to play, how large the grains are, how far they scatter and which way they run, and the voices can take turns or fade into each other.\n\nTwelve modulators can be started one by one and sent to nearly everything. When you run out of ideas, the dice will have some.",
+    "features": [
+      "Four granular voices",
+      "Twelve modulators and a matrix",
+      "A resonator for each voice",
+      "Several playheads at once",
+      "Hold a note with one button",
+      "Random settings within limits you choose"
+    ],
+    "categories": [
+      "Instrument",
+      "Sound design",
+      "Ambient"
+    ],
+    "notes": [
+      "It has no sounds of its own. It is silent until you drop a recording into a voice.",
+      "Eight of its controls, Slot 1 to Slot 8, can show other values after a project is opened again."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/publicsamples/Oi-Grandad/wiki",
+    "source": "https://github.com/publicsamples/Oi-Grandad"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Oi, Grandad! window with an empty first voice",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

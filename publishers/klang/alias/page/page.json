@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ALIAS",
+    "maker": "SpaceKidLabs",
+    "tagline": "A synth that makes music out of digital folding.",
+    "summary": "For metallic plucks, glassy pads and basses with a bite that ordinary filters don’t give. The part of the sound that a cheap sampler would get wrong is here the thing you play with.",
+    "description": "Each note is a stack of harmonics, heard as if through a sampler running far too slowly. What doesn’t fit folds back down, and as you move the rate the harmonics slide, bounce and cross.\n\nTie the rate to the note and every key has the same colour; leave it fixed and each one differs. An envelope, a slow wave, velocity or the wheel can move it. There are eight waves, one of which you draw, and five effects to add.",
+    "features": [
+      "Eight waves, one drawn by you",
+      "Folding fixed or following the note",
+      "A display that shows every harmonic",
+      "Modulation for any knob",
+      "Five effects to put in a chain",
+      "21 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/alias",
+    "manual": "https://spacekidlabs.com/tools/alias/manual",
+    "source": "https://github.com/SpacekidLabs/alias"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ALIAS window: a cream panel with red knobs ringed in blue, a strip of red and blue bars showing the harmonics, and sections for rate, tone and playing.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "sounds": []
+}

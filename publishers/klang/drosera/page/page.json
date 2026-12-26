@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Drosera",
+    "maker": "codeskine",
+    "tagline": "A drone that feeds on itself, with a plant that shows what you hear.",
+    "summary": "For slow, living drones that start on their own and change when you touch them. Steer it with the knobs, send audio into it, or play it from a keyboard, up to three notes at once.",
+    "description": "A little noise enters two tuned strings, and their sound goes back into them again and again until it settles, swells or saturates. Frequency and Body choose where it lands, and Feedback decides how long it lives.\n\nReverb and echo sit inside the loop, so they change the drone and don’t only decorate it. A second echo bounces between left and right.",
+    "features": [
+      "Sounds without a single note played",
+      "Keyboard control when you want it",
+      "Up to three strings at once",
+      "Reverb and echo inside the loop",
+      "Audio input",
+      "16 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient",
+      "Physical modelling"
+    ],
+    "notes": [
+      "It sounds as soon as it loads, and the drone can swell. Turn your speakers down first.",
+      "Very low and very high notes may stay silent, and the reverb pulls played notes slightly out of tune."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/codeskine/Drosera",
+    "manual": "https://github.com/codeskine/Drosera/blob/v1.0.0/docs/MANUAL.md",
+    "source": "https://github.com/codeskine/Drosera"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Drosera window: a nearly black panel with a crimson sundew plant in the middle whose tentacles move with the sound, a large dial at each side and a row of small dials below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

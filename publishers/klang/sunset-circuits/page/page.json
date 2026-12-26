@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Sunset Circuits",
+    "maker": "Dusk Audio",
+    "tagline": "Six vintage kinds of synthesizer behind one panel.",
+    "summary": "For warm pads in one song and a squelching bass line in the next. Six buttons along the top each turn it into another instrument, from an early polysynth to glassy digital FM.",
+    "description": "Each of the six has its own sound engine, its own colours and the controls that made its kind special, such as a wide chorus, a patchable filter or a bass pattern with slides. The rest of the panel stays where it is, so what you learn on one helps on the others.\n\nBelow them all lie an arpeggiator, a table for routing movement from anything to anything, and drive, chorus, delay and reverb.",
+    "features": [
+      "Six engines, from subtractive to four-operator FM",
+      "Factory presets for every engine",
+      "Arpeggiator, and a pattern sequencer for bass lines",
+      "Eight free modulation routes",
+      "Drive, chorus, delay and reverb",
+      "Up to four times oversampling"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "FM"
+    ],
+    "notes": [
+      "The Chord setting of its arpeggiator still plays one note at a time.",
+      "Its VST3 and CLAP call themselves version 1.0."
+    ]
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": "https://github.com/dusk-audio/dusk-audio-plugins/blob/sunset-circuits-v1.1.0/manuals/sunset-circuits.md",
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Sunset Circuits window: a charcoal panel with oscillators, a large filter knob, a green display and a keyboard",
+      "credit": "Dusk Audio (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "gRainbow",
+    "maker": "Strange Loops Audio",
+    "tagline": "A grain synth that finds the pitches in your audio and plays them in tune.",
+    "summary": "For turning any recording into a playable texture. Drop in a long, varied clip and it picks out spots that match each note, so the grains stay in tune across the keyboard.",
+    "description": "A small neural network listens to your clip and marks up to six places for every one of the twelve notes. Grains are then played from those spots, with little need for stretching.\n\nShape the grains for the whole sound or note by note, then move things with envelopes, LFOs and macros.",
+    "features": [
+      "Pitch detection picks grain positions",
+      "Up to 150 grains at once",
+      "Settings per note and per grain source",
+      "Three LFOs, envelopes and four macros",
+      "Presets carry their audio with them"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sampler",
+      "Ambient"
+    ],
+    "notes": [
+      "Silent until you load an audio file or a preset.",
+      "Some users report that notes above a certain point, or some samples, do not play."
+    ]
+  },
+  "links": {
+    "website": "https://strangeloopsaudio.gumroad.com/",
+    "manual": null,
+    "source": "https://github.com/StrangeLoopsAudio/gRainbow"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The gRainbow window: a rainbow between two smiling clouds above a waveform and keyboard, grain and envelope controls on the left, macros and LFOs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

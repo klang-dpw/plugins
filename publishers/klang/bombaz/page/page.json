@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Bombaz",
+    "maker": "audiodev.blog",
+    "tagline": "A simple bass synth with one big pad to shape the sound.",
+    "summary": "For deep, solid bass lines and for adding weight under a kick or another bass. It plays one note at a time, and you shape the tone by dragging a point around a single pad.",
+    "description": "One direction of the pad sets how wide each pulse is and the other how hard it is driven, so you go from a soft low tone to a buzzy one in a single movement.\n\nOctave, fine tune, glide and pitch bend are there for playing it, and little else gets in the way.",
+    "features": [
+      "One note at a time",
+      "XY pad for width and drive",
+      "Octave switch down to two below",
+      "Fine tune up to 100 cents",
+      "Glide and pitch bend of seven semitones"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Bass"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiodev.blog/bombaz/",
+    "manual": null,
+    "source": "https://github.com/hollance/bombaz"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Bombaz window: a grey panel with a large square pad for Drive and Width holding a pink dot, and an octave button with Tuning and Glide knobs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

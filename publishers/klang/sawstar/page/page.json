@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "SAWSTAR",
+    "maker": "RobCZart82",
+    "tagline": "A straightforward synthesizer for trance leads, pads and plucks.",
+    "summary": "For wide leads, soft pads and short plucks without a long study first. The signal runs left to right on one page: oscillators, mixer, filter, envelopes, effects and output.",
+    "description": "Two oscillators stack up to seven detuned layers, joined by a sub oscillator and coloured noise. There are four filter modes with drive, two LFOs and an arpeggiator.\n\nChorus, delay, reverb and stereo width are built in. The preset browser explains how a saved sound is made, which helps when you want to learn from it.",
+    "features": [
+      "Two oscillators with seven-layer unison",
+      "Sub oscillator and noise",
+      "Low-pass, high-pass and band-pass filters",
+      "Arpeggiator and two LFOs",
+      "Chorus, delay and reverb",
+      "30 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "Only VST3: there is no Audio Unit.",
+      "It adds a small latency of 32 samples."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/RobCZart82/SAWSTAR",
+    "manual": "https://github.com/RobCZart82/SAWSTAR/blob/v1.2.2/docs/USER_MANUAL.md",
+    "source": "https://github.com/RobCZart82/SAWSTAR"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The SAWSTAR window: a dark blue panel with columns for oscillators, mixer, filter, envelopes, effects and output meter, and a keyboard along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}
