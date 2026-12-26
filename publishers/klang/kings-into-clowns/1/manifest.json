@@ -1,0 +1,198 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kings-into-clowns",
+  "revision": 1,
+  "product": {
+    "name": "Kings into Clowns",
+    "maker": "mtyas",
+    "tagline": "A breath, a ringing body and a cloud that remembers.",
+    "summary": "For bowed strings, glass and bells that dissolve into a haze. One part makes a breath or a strike, the next rings like a string or a plate, and the last catches a few seconds and scatters them.",
+    "description": "Nearly every dial can be moved by three slow waves, three envelopes and a small melody maker that repeats itself with changes. A large living picture shows the sound, and you can strum it or drag through time in it.\n\nIt can also take a track’s own sound and let that ring the body and the cloud. Deeper inside are your own samples, tunings and waves, and a pad that blends four patches.",
+    "features": [
+      "Twelve voices for the breath",
+      "Six ringing bodies",
+      "Four kinds of cloud, with freeze",
+      "Three LFOs, three envelopes and a melody maker",
+      "Works as an effect too",
+      "Tunings, MPE and separate outputs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Physical modelling",
+      "Ambient"
+    ],
+    "notes": [
+      "The version is 0.78: the maker does not call it finished yet."
+    ]
+  },
+  "links": {
+    "website": "https://mtyas.com",
+    "manual": "https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/Kings-into-Clowns"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/LICENSE",
+      "https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Matthew Tyas (mtyas)",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Eurorack module code by Émilie Gillet",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1c2fd654142480fa507dce499d2f63ef22c01d2c51c22cd89a9138d050eb4894",
+      "bytes": 82276,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "The Kings into Clowns window: a night-blue panel with an ember, a set of green rings and a drifting cloud drawn across the top, three groups of dials below and a strip of small waves at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.78",
+    "tag": "v0.78",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Kings into Clowns",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Kings into Clowns.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 22276775,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.kingsintoclowns",
+            "name": "Kings into Clowns",
+            "plugin": "Kings into Clowns"
+          }
+        ]
+      },
+      {
+        "name": "Kings into Clowns.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22288615,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4b69436c:4d747961",
+            "name": "Kings into Clowns",
+            "plugin": "Kings into Clowns"
+          }
+        ]
+      },
+      {
+        "name": "Kings into Clowns.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22897973,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d7479614b69436c",
+            "name": "Kings into Clowns",
+            "plugin": "Kings into Clowns"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 32005230,
+          "sha256": "4f0b1f881d35cdacf679b328c068fc7ee0df4f155fae190a3aa3b89649ebfd23",
+          "url": "https://github.com/mtyas/Kings-into-Clowns/releases/download/v0.78/Kings-into-Clowns-v0.78-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Kings into Clowns.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kings into Clowns.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kings into Clowns.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/Kings-into-Clowns",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/Kings-into-Clowns"
+      }
+    ]
+  }
+}
