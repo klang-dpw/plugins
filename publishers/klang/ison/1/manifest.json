@@ -1,0 +1,197 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ison",
+  "revision": 1,
+  "product": {
+    "name": "Ison",
+    "maker": "Akashic Trance Machines",
+    "tagline": "A choir that holds one long note for you to sing or play over.",
+    "summary": "For drones under a voice, a flute or a quiet improvisation. A swarm of soft oscillators and a small choir of singers hold the note, and move slowly on their own.",
+    "description": "The choir morphs between two vowels, and each singer has a vibrato, a drift and a breath of their own. When you change the chord or the key, the voices cross to the new notes one after another, without a gap.\n\nThree slow modulators can move any knob, and a sequencer of eight steps changes the chords. A side-chain input lets you play an instrument through a reverb of its own.",
+    "features": [
+      "Two voices: a swarm and a choir",
+      "Vowels that morph, singers that breathe",
+      "Chord sequencer with eight steps",
+      "Three slow LFOs for any knob",
+      "Reverb with shimmer",
+      "A separate reverb for an instrument you play in"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient"
+    ],
+    "notes": [
+      "Needs macOS 14 or newer.",
+      "It drones by itself. A MIDI note changes the key; it does not play like a keyboard synth."
+    ]
+  },
+  "links": {
+    "website": "https://akashic-trance-machines.github.io/Ison/",
+    "manual": "https://akashic-trance-machines.github.io/Ison/manual/",
+    "source": "https://github.com/Akashic-Trance-Machines/Ison"
+  },
+  "licence": {
+    "plugin": "MPL-2.0",
+    "source": "MPL-2.0",
+    "texts": [
+      "https://github.com/Akashic-Trance-Machines/Ison/blob/v1.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "fm1-base and felucca-bsp (hardware link and installer)",
+        "licence": "MPL-2.0"
+      },
+      {
+        "name": "AudioUnitSDK",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "dcb526ec7c71fb8e7d69308253a2829733fce7513b31ae8c105580b3733b6889",
+      "bytes": 122632,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1250,
+      "height": 750,
+      "alt": "The Ison window: dark grey panels with sand-coloured decks of knobs, wave drawings in orange and teal, a vowel curve, and a row for slow modulators, key and scale below.",
+      "credit": "Akashic Trance Machines (MPL-2.0)"
+    }
+  ],
+  "release": {
+    "version": "1.2",
+    "tag": "v1.2",
+    "publishedAt": "2026-12-07",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Ison",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Ison.clap",
+        "format": "CLAP",
+        "minimumMacos": "14.0",
+        "bytes": 4647590,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "com.akashictrancemachines.ison",
+            "name": "Ison",
+            "plugin": "Ison"
+          }
+        ]
+      },
+      {
+        "name": "Ison.component",
+        "format": "AU",
+        "minimumMacos": "14.0",
+        "bytes": 5480616,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756d75:49736f6e:416b544d",
+            "name": "Ison",
+            "plugin": "Ison"
+          }
+        ]
+      },
+      {
+        "name": "Ison.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.0",
+        "bytes": 6093697,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "049dda1cf0d85bd9885f7217d1f246cb",
+            "name": "Ison",
+            "plugin": "Ison"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 7618483,
+          "sha256": "806a1ce468e123007d24997f1ca4f6d9d288f3cd7f052a556fa7e11030cdda6c",
+          "url": "https://github.com/Akashic-Trance-Machines/Ison/releases/download/v1.2/Ison-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Ison.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Ison.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Ison.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Akashic-Trance-Machines/Ison",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Akashic-Trance-Machines/Ison"
+      }
+    ]
+  }
+}
