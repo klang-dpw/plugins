@@ -1,0 +1,172 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/gayageum",
+  "revision": 1,
+  "product": {
+    "name": "GayageumSynth",
+    "maker": "Decidedly",
+    "tagline": "A modelled gayageum, the Korean zither with twelve strings and movable bridges.",
+    "summary": "For plucked lines with the colour of a gayageum, without any samples. Play the twelve strings as they are tuned on the instrument, or play freely across the keyboard.",
+    "description": "In Traditional mode an octave of keys plays the twelve strings, and a fader for each moves its bridge to set the pitch. Free Play gives every note its own pitch, up to sixteen at once, with an optional detuned second string.\n\nDamping, body resonance and the sharpness of the pluck shape the tone.",
+    "features": [
+      "Twelve strings with movable bridges",
+      "Free Play with 16 voices",
+      "Body resonance and damping",
+      "Blend from soft to bright plucks",
+      "Detuned double strings in Free Play"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": [
+      "In Traditional mode only the keys C4 to B4 make sound."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/dhilowitz/GayageumSynth"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/dhilowitz/GayageumSynth/blob/0.9.3/LICENSE",
+      "https://github.com/dhilowitz/GayageumSynth/blob/0.9.3/Resources/Fonts/BarlowCondensed-OFL.txt",
+      "https://github.com/dhilowitz/GayageumSynth/blob/0.9.3/Resources/Fonts/JetBrainsMono-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 David Hilowitz",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Barlow Condensed and JetBrains Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "0f8ad08c2a7a2b8d0c1307f7de05af7c69a525c1ec98e9a786b36017e44bfc25",
+      "bytes": 20124,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 926,
+      "height": 350,
+      "alt": "The GayageumSynth window: a title bar with a switch between two play modes, twelve upright faders, one for each string’s bridge, and knobs for damping, body and pluck.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.9.3",
+    "tag": "0.9.3",
+    "publishedAt": "2026-10-30",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "GayageumSynth",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "GayageumSynth.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 8327337,
+        "reportedVersion": "0.9.3",
+        "components": [
+          {
+            "nativeId": "61756d75:47796731:446c6479",
+            "name": "GayageumSynth",
+            "plugin": "GayageumSynth"
+          }
+        ]
+      },
+      {
+        "name": "GayageumSynth.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 8292093,
+        "reportedVersion": "0.9.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb446c647947796731",
+            "name": "GayageumSynth",
+            "plugin": "GayageumSynth"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 11885604,
+          "sha256": "4683889289cf75040b4dcbda73ebbdaae1be3ece9626c66b160918221ea77c03",
+          "url": "https://github.com/dhilowitz/GayageumSynth/releases/download/0.9.3/GayageumSynth-0.9.3-Mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "GayageumSynth.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5K8EG37W74"
+        },
+        {
+          "bundle": "GayageumSynth.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5K8EG37W74"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dhilowitz/GayageumSynth",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dhilowitz/GayageumSynth"
+      }
+    ]
+  }
+}
