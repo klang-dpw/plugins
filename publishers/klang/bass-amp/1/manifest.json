@@ -1,0 +1,174 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/bass-amp",
+  "revision": 1,
+  "product": {
+    "name": "Bass Amp",
+    "maker": "Nicolas Samier",
+    "tagline": "A whole bass rig in one window, from tuner to looper.",
+    "summary": "For practising, writing and recording bass without a real amp. Pick one of the ready sounds, or build your own from pedals, seven amps, a cabinet and an equalizer.",
+    "description": "The amps run from clean and modern to round, old and tube-driven, and you can load a neural capture or a cabinet impulse of your own. Pedals are dragged into the order you like, and each has a few settings to start from.\n\nFor practice there is a player for backing tracks, a four-track looper, a metronome and a tuner. Hover over anything for a second and it tells you what it does.",
+    "features": [
+      "Seven amps, five cabinets, and your own captures",
+      "More than a dozen pedals in any order",
+      "Graphic and parametric equalizer",
+      "Looper, player, metronome and tuner",
+      "24 presets, matched in loudness",
+      "MIDI learn for knobs, switches and pads"
+    ],
+    "categories": [
+      "Effects",
+      "Bass",
+      "Amp",
+      "Guitar"
+    ],
+    "notes": [
+      "When its window opens it asks GitHub whether there is a newer version. It sends nothing about you, and there is no switch to turn it off.",
+      "Presets, recordings and imported files go into a Bass Amp folder in your Documents."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/Weylland/bass-amp#readme",
+    "source": "https://github.com/Weylland/bass-amp"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Weylland/bass-amp/blob/v0.14.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "NeuralAmpModelerCore",
+        "licence": "MIT"
+      },
+      {
+        "name": "Eigen",
+        "licence": "MPL-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "2e202415d1e821b6c24187816eb9b732ac9ba50951ab5da9ea1bf33b6669a4ac",
+      "bytes": 72150,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 924,
+      "height": 627,
+      "alt": "The Bass Amp window: rows of coloured pedals above and below a silver amplifier head with glowing tubes, a tuner, an equalizer with faders, level bars and a strip with player, looper and metronome.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.14.0",
+    "tag": "v0.14.0",
+    "publishedAt": "2026-11-02",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Bass Amp",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Bass Amp.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 15535296,
+        "reportedVersion": "0.14.0",
+        "components": [
+          {
+            "nativeId": "61756d66:42616d70:4e73616d",
+            "name": "Bass Amp",
+            "plugin": "Bass Amp"
+          }
+        ]
+      },
+      {
+        "name": "Bass Amp.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 15630351,
+        "reportedVersion": "0.14.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4e73616d42616d70",
+            "name": "Bass Amp",
+            "plugin": "Bass Amp"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 11743668,
+          "sha256": "e6f622d62010a119b945f3335e633cef13d820eefabbf9b1fd9d2eb7f308f374",
+          "url": "https://github.com/Weylland/bass-amp/releases/download/v0.14.0/BassAmp-0.14.0-macOS-Plugins.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Bass Amp.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Bass Amp.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Weylland/bass-amp",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Weylland/bass-amp"
+      }
+    ]
+  }
+}
