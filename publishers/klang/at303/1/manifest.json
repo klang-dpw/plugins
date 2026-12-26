@@ -1,0 +1,163 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/at303",
+  "revision": 1,
+  "product": {
+    "name": "AT303",
+    "maker": "Audio Tools",
+    "tagline": "The squelching acid bass box, with its sequencer made easier to see.",
+    "summary": "For acid lines that squelch, slide and build as the accents pile up. It recreates a classic 1981 bass line synthesizer, and shows the whole pattern on screen while it plays.",
+    "description": "Write the notes and the rhythm separately as the old machine did, or let the line generator invent a pattern and mutate it until it grabs you. Then ride the five knobs.\n\nA page of well-known circuit changes pushes it further, with drive and a delay after. It can also be played from your own MIDI, where hard hits accent and overlapping notes slide.",
+    "features": [
+      "Saw or square into a diode ladder filter",
+      "Accent and slide",
+      "64 patterns with a line generator",
+      "16 circuit modifications",
+      "Drive and synced ping-pong delay",
+      "34 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sequencer",
+      "Bass"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at303/",
+    "manual": "https://audiotools.com.ar/at303/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/at303-v1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "e02cbeaafe23a0701c1b6ff0ad864f25b13d4043a574f824b6000cc8542b0893",
+      "bytes": 49282,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 932,
+      "height": 777,
+      "alt": "The AT303 window: a graphite box with a tempo display, five large knobs, sixteen lit step buttons and a one-octave keyboard, with a pattern editor underneath.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "at303-v1.0.3",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools AT303",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "AT303.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12818906,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756d75:41743333:41746c73",
+            "name": "Audio Tools AT303",
+            "plugin": "Audio Tools AT303"
+          }
+        ]
+      },
+      {
+        "name": "AT303.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12920106,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341743333",
+            "name": "Audio Tools AT303",
+            "plugin": "Audio Tools AT303"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 28735153,
+          "sha256": "cc77fab00fcefb35ce64279c98319f573f48ea97301531354ce6973bac86a47b",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at303-v1.0.3/AT303-1.0.3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "AT303.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT303.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "at303-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
