@@ -24,6 +24,42 @@
       "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
       "VST3 only. There is no Audio Unit or CLAP version.",
       "Following the key of the song needs the maker’s separate FH Key Finder plugin."
+    ],
+    "goodFor": [
+      "Drum loops that should play a chord",
+      "Turning noise into pads and plucks",
+      "Voices that ring in a chosen key",
+      "Chords played over MIDI from any sound"
+    ],
+    "controls": [
+      {
+        "name": "Root",
+        "does": "Moves the chord to another starting note."
+      },
+      {
+        "name": "Chord",
+        "does": "Chooses which chord or scale the sound rings in."
+      },
+      {
+        "name": "Decay",
+        "does": "Turns short plucks into longer swells."
+      },
+      {
+        "name": "Arp",
+        "does": "Chooses whether the notes sound together or one after another."
+      },
+      {
+        "name": "Drift",
+        "does": "Lets the overtones of the ringing wander more."
+      },
+      {
+        "name": "Scoop",
+        "does": "Clears more room in the dry sound for the chord."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings up more of the ringing against the dry sound."
+      }
     ]
   },
   "links": {
@@ -35,9 +71,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The FH Geode window: a dark ring of purple crystals around the name of the chord, with faceted purple, green, blue and grey knobs on all sides.",
-      "credit": "Klang"
+      "alt": "A pale window with a large dark opening lined with purple, green and pink crystals, the chord name C Minor in its middle. Faceted knobs in purple, pink, green, blue and grey surround it.",
+      "credit": "Klang",
+      "caption": "The chord and its notes are named in the middle of the ring of crystals."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Tuned groove",
+      "listen": "Each drum hit rings out as a chord.",
+      "set": [
+        "Chord=Minor 9",
+        "Decay=600 ms",
+        "Scoop=50 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Arpeggio voice",
+      "listen": "Notes of a chord step upwards behind the voice.",
+      "set": [
+        "Chord=Major 7",
+        "Arp=Up",
+        "Decay=500 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

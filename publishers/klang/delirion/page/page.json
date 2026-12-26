@@ -20,7 +20,39 @@
       "Ambient",
       "Reverb"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Pads that should feel seasick and dreamlike",
+      "Voices that drift away from their pitch",
+      "Loops that need grit and a long room",
+      "Freezing a reverb tail into a drone"
+    ],
+    "controls": [
+      {
+        "name": "Wet / dry mix",
+        "does": "Moves the sound further from the original."
+      },
+      {
+        "name": "Low drive",
+        "does": "Adds more grit to the low end."
+      },
+      {
+        "name": "Beat sync",
+        "does": "Makes the slow movements follow your tempo."
+      },
+      {
+        "name": "Invert",
+        "does": "Reverses the direction of the slow movements."
+      },
+      {
+        "name": "Mid LFO link",
+        "does": "Ties the two slow movements of the mids together."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the reverb tail for as long as it is on."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/igorski/delirion",
@@ -31,9 +63,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Delirion window: a dark, glitchy panel with a pink hand-drawn title, three triangles of knobs for low, mid and high, and a row for bottom, freeze and mix.",
-      "credit": "Klang"
+      "alt": "A dark, scratchy window with a pink hand-drawn title. Three chalk triangles, marked low, mid and hi, each hold three round knobs with pink marks. Sliders for bottom and mix and a freeze box sit below.",
+      "credit": "Klang",
+      "caption": "The three triangles hold the knobs for low, mid and high; freeze and mix are below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Swaying synth",
+      "listen": "The line's pitch sways in lows, mids and highs.",
+      "set": [
+        "Low LFO even=0.30",
+        "Mid LFO even=0.40",
+        "Mid LFO odd=0.30",
+        "Hi LFO even=0.40"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Drifting voice",
+      "listen": "The voice wavers and trails into a room.",
+      "set": [
+        "Mid LFO even=0.35",
+        "Mid LFO odd=0.25",
+        "Hi LFO even=0.25",
+        "Wet / dry mix=0.70"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

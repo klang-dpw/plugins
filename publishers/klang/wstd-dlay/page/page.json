@@ -18,6 +18,33 @@
     ],
     "notes": [
       "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ],
+    "goodFor": [
+      "Echoes on a voice meant to be heard",
+      "Ping-pong repeats on guitar or synth",
+      "Delays locked to the song's tempo"
+    ],
+    "controls": [
+      {
+        "name": "Time",
+        "does": "Puts more time between the echoes."
+      },
+      {
+        "name": "Sync",
+        "does": "Locks the echo time to your song's tempo."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the echoes last longer."
+      },
+      {
+        "name": "Cross",
+        "does": "Swaps more of the echoes between left and right."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings up more echo against the dry sound."
+      }
     ]
   },
   "links": {
@@ -29,9 +56,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WSTD DLAY window: a dark panel with a plum title bar, round knobs for time, feedback, cross and mix, and a sync switch.",
-      "credit": "Wasted Audio (GPL-3.0)"
+      "alt": "A small dark window with a plum title bar. In one row are a green time knob, a sync switch, a blue ringed feedback knob, a red cross knob and an olive mix knob.",
+      "credit": "Wasted Audio (GPL-3.0)",
+      "caption": "Time, sync, feedback, cross and mix stand in one row."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Bouncing piano",
+      "listen": "Echoes of the piano cross between the two sides.",
+      "set": [
+        "Cross=100.000000",
+        "Feedback=50.000000",
+        "Time=300.000000",
+        "Mix=45.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    },
+    {
+      "title": "Echoing voice",
+      "listen": "Short repeats follow each phrase.",
+      "set": [
+        "Time=220.000000",
+        "Feedback=45.000000",
+        "Mix=40.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

@@ -21,6 +21,38 @@
     ],
     "notes": [
       "Upward modes with high feedback can behave strongly; it warns you above 50 percent."
+    ],
+    "goodFor": [
+      "Taming a harsh spot only when it appears",
+      "Making room for a voice or kick",
+      "Treating the middle apart from the sides",
+      "Everyday equalizing with up to eight bands"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Freq",
+        "does": "Moves the first band higher up the spectrum."
+      },
+      {
+        "name": "Band 1 Gain",
+        "does": "Boosts the first band's part of the sound."
+      },
+      {
+        "name": "Band 1 Range",
+        "does": "Lets the band's gain move further as the level changes."
+      },
+      {
+        "name": "Band 1 Ratio",
+        "does": "Makes the band react more strongly to the level."
+      },
+      {
+        "name": "Band 1 Mode",
+        "does": "Chooses whether the band compresses, expands or works upwards."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings up more of the equalized sound against the original."
+      }
     ]
   },
   "links": {
@@ -32,9 +64,54 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Flyball window: a spectrum graph with coloured band points, input and output controls on the right, and filter, dynamics and detection settings for the selected band below.",
-      "credit": "Klang"
+      "alt": "A dark window with a large spectrum graph, a yellow flat line across it, and gain knobs and meters at the right. Below are eight coloured band tabs and red-rimmed knobs for filter, dynamics and detection.",
+      "credit": "Klang",
+      "caption": "The graph shows the spectrum; the chosen band's filter, dynamics and detection settings are below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The lows grow and a boxy middle steps back.",
+      "set": [
+        "Band 1 On=On",
+        "Band 1 Type=Low shelf",
+        "Band 1 Gain=+9.0 dB",
+        "Band 2 On=On",
+        "Band 2 Freq=450 Hz",
+        "Band 2 Gain=-8.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Clearer voice",
+      "listen": "Low rumble goes and the words come forward.",
+      "set": [
+        "Band 1 On=On",
+        "Band 1 Type=High-pass",
+        "Band 1 Freq=180 Hz",
+        "Band 2 On=On",
+        "Band 2 Freq=3.00 kHz",
+        "Band 2 Gain=+7.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

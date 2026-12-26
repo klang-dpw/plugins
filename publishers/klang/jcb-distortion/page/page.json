@@ -24,6 +24,41 @@
       "The hover help starts in Spanish. A button at the bottom switches it to English.",
       "Drive goes to 50 times gain. Turn your monitors down before trying it.",
       "Needs macOS 12 or later, though the maker’s page says older."
+    ],
+    "goodFor": [
+      "Mild grit on drums or bass",
+      "Breaking only one band of a synth",
+      "Turning a loop into broken digital noise"
+    ],
+    "controls": [
+      {
+        "name": "Band",
+        "does": "Chooses which of the three bands gets distorted."
+      },
+      {
+        "name": "Mode",
+        "does": "Steps through the eight distortion shapes."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the sound harder into the distortion."
+      },
+      {
+        "name": "Tilt",
+        "does": "Tips the tone balance of the sound."
+      },
+      {
+        "name": "Bits",
+        "does": "Keeps more bits, so the crushed sound gets less rough."
+      },
+      {
+        "name": "Downsample",
+        "does": "Makes the sound grainier by lowering its sample rate."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Brings up more of the damaged sound against the clean one."
+      }
     ]
   },
   "links": {
@@ -35,9 +70,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The JCBDistortion window: a wide panel with distortion knobs on the left, a spectrum with band markers in the middle and bit crusher controls on the right.",
-      "credit": "Klang"
+      "alt": "A wide purple and teal window with distortion knobs at the left, a spectrum graph in the middle, bit crusher knobs at the right, and level meters at both ends.",
+      "credit": "Klang",
+      "caption": "Distortion knobs are on the left, the bit crusher on the right, the spectrum between."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Gritty synth",
+      "listen": "The middle of the line turns rough.",
+      "set": [
+        "Drive=12.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Crushed drums",
+      "listen": "The drums turn grainy and digital.",
+      "set": [
+        "Bits On=1",
+        "Bits=5 bit",
+        "Downsample On=1",
+        "Downsample=20"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

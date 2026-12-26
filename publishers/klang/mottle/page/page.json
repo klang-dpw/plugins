@@ -23,6 +23,38 @@
     "notes": [
       "VST3 only. There is no Audio Unit or CLAP version.",
       "What you record in the looper is not saved with the project."
+    ],
+    "goodFor": [
+      "Plain guitar parts that need character",
+      "Synths and samples that sound too clean",
+      "Knob moves that repeat on their own",
+      "Holding a phrase and playing over it"
+    ],
+    "controls": [
+      {
+        "name": "Shape Amount",
+        "does": "Gives more of the chosen drive or fuzz."
+      },
+      {
+        "name": "Move Depth",
+        "does": "Makes the chosen movement effect stronger."
+      },
+      {
+        "name": "Space Amount",
+        "does": "Brings up more echo or reverb."
+      },
+      {
+        "name": "Space Time",
+        "does": "Lengthens the echoes or grows the room."
+      },
+      {
+        "name": "Wear Amount",
+        "does": "Changes how far the chosen Wear effect goes."
+      },
+      {
+        "name": "Order",
+        "does": "Changes the order in which the four boxes follow each other."
+      }
     ]
   },
   "links": {
@@ -34,9 +66,52 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Mottle window: a dark panel with four boxes side by side, each with buttons for its effects and cream knobs, a chain display across the top and the Trace and Loop sections at the bottom.",
-      "credit": "Klang"
+      "alt": "A dark grey window with a chain of four named boxes on top, four columns of effect buttons and large cream knobs in the middle, and Trace and Loop sections along the bottom.",
+      "credit": "Klang",
+      "caption": "The chain on top shows the order; each column below is one box and its knobs."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Worn synth",
+      "listen": "Drive, phaser, tape echo and worn cassette stack up.",
+      "set": [
+        "Shape Effect=DRIVE",
+        "Move Effect=PHASER",
+        "Space Effect=TAPE",
+        "Wear Effect=DECK",
+        "Shape Amount=55%",
+        "Space Amount=35%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Radio guitar",
+      "listen": "The guitar wavers, sounds like a broken radio, in a room.",
+      "set": [
+        "Move Effect=VIBRATO",
+        "Move Depth=60%",
+        "Wear Effect=RADIO",
+        "Space Amount=40%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

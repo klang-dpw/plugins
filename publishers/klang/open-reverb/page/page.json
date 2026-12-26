@@ -19,7 +19,47 @@
       "Effects",
       "Ambient"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Putting a dry voice in a believable room",
+      "Hanging a pad in a very large space",
+      "Gated reverb on drums",
+      "Keeping reverb out of the way while playing"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Chooses the kind of space, from rooms to plates."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets the tail ring longer."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings up more reverb against the dry sound."
+      },
+      {
+        "name": "Pre-delay",
+        "does": "Waits longer before the reverb starts."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the space larger."
+      },
+      {
+        "name": "Damping",
+        "does": "Makes the highs die away sooner."
+      },
+      {
+        "name": "Duck",
+        "does": "Pulls the reverb down further while you play."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the tail for as long as it is on."
+      }
+    ]
   },
   "links": {
     "website": "https://hamelatoire-plugins.github.io/open-reverb/",
@@ -30,9 +70,64 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Open Reverb window: a dark panel with a large decay graph and level meters above groups of knobs for space, decay, tone and mix.",
-      "credit": "Hamelatoire (GPL-3.0)"
+      "alt": "A dark blue window with a large decay graph with purple and orange falling lines, tall level meters at the right, and grouped knobs for space, decay, tone and output along the bottom.",
+      "credit": "Hamelatoire (GPL-3.0)",
+      "caption": "The graph draws the early reflections and the tail as decay and damping change."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Hall voice",
+      "listen": "A dry voice now rings on in a hall.",
+      "set": [
+        "Mix=45%",
+        "Decay=3.50 s"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Gated drums",
+      "listen": "Each hit gets a burst of space that stops short.",
+      "set": [
+        "Mode=Nonlinear",
+        "Mix=45%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Deep piano",
+      "listen": "The notes hang on in a very large space.",
+      "set": [
+        "Mode=Deep Space",
+        "Decay=9.00 s",
+        "Mix=45%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    }
+  ]
 }

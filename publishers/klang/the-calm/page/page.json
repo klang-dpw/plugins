@@ -23,6 +23,38 @@
     "notes": [
       "It passes the dry sound until you hold UP or WAY UP. Right-click a switch to make it stay on.",
       "The Audio Unit is a music effect, so some hosts list it under MIDI-controlled effects."
+    ],
+    "goodFor": [
+      "Guitar parts that suddenly leap an octave",
+      "Latched octaves with detuned, broken voices",
+      "Metallic ringing and unsteady drones",
+      "Octave jumps played from a foot controller"
+    ],
+    "controls": [
+      {
+        "name": "Way Up",
+        "does": "Lifts the pitch two octaves while on."
+      },
+      {
+        "name": "Rise",
+        "does": "Makes the climb in pitch take longer."
+      },
+      {
+        "name": "Chill",
+        "does": "Detunes two added voices further, from soft chorus to dissonance."
+      },
+      {
+        "name": "Order",
+        "does": "Makes the pitch wander and stutter more."
+      },
+      {
+        "name": "Sloth",
+        "does": "Adds more metallic ringing."
+      },
+      {
+        "name": "Gate",
+        "does": "Raises the level below which noise is cut off."
+      }
     ]
   },
   "links": {
@@ -34,9 +66,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The The Calm window: a tall cream pedal painted with clouds, daisies and a sleeping rabbit, with a green, a blue and an orange knob, small knobs and meters at the top and two metal foot switches below.",
-      "credit": "Klang"
+      "alt": "A tall cream pedal painted with clouds, daisies and a sleeping rabbit, with large green, blue and orange knobs, small knobs and meters at the top and two metal foot switches at the bottom.",
+      "credit": "Klang",
+      "caption": "The two foot switches, UP and WAY UP, make the pitch leap."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Octave guitar",
+      "listen": "The guitar jumps an octave up, grainy and unsteady.",
+      "set": [
+        "Up=On",
+        "Up Latch=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Wild guitar",
+      "listen": "Two octaves up, stuttering and ringing like metal.",
+      "set": [
+        "Way Up=On",
+        "Way Up Latch=On",
+        "Order=75%",
+        "Sloth=75%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 3,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

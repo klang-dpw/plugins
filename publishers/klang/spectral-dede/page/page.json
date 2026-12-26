@@ -23,6 +23,38 @@
       "It is young: this is version 0.2.",
       "At the default settings it works about 43 ms behind, which your program makes up for in playback. Its Live engine keeps up, but does without pitch, freeze and blur.",
       "In your plugin list it is called SpectralDede."
+    ],
+    "goodFor": [
+      "Echoes on the highs while the rest stays dry",
+      "Sending a melody and its background separate ways",
+      "Repeats that climb an octave each time",
+      "Freezing or blurring one part of a sound"
+    ],
+    "controls": [
+      {
+        "name": "R2 Time L",
+        "does": "Lengthens the left echo time of region 2."
+      },
+      {
+        "name": "R2 Time R",
+        "does": "Lengthens the right echo time of region 2."
+      },
+      {
+        "name": "R2 Pitch",
+        "does": "Raises the pitch of what region 2 catches."
+      },
+      {
+        "name": "R2 Transpose Semitones",
+        "does": "Sets a higher pitch step for region 2's transposing."
+      },
+      {
+        "name": "R2 Blur Time",
+        "does": "Smears region 2 over a longer time."
+      },
+      {
+        "name": "R2 Freeze",
+        "does": "Holds what region 2 is hearing."
+      }
     ]
   },
   "links": {
@@ -34,8 +66,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Spectral Dédé window with regions on the spectrum: a list of coloured regions at the left, and the chosen one’s pitch, freeze and blur settings below",
-      "credit": "FX-Mechanics (AGPL-3.0-or-later)"
+      "alt": "A dark window with a column of numbered coloured regions at the left, a large spectrum split by vertical borders with coloured dots, and pitch, freeze and blur settings for one region below.",
+      "credit": "FX-Mechanics (AGPL-3.0-or-later)",
+      "caption": "Each coloured region on the spectrum has its own settings, shown below for the chosen one."
     }
   ],
   "sounds": []

@@ -20,6 +20,33 @@
     "notes": [
       "Apple silicon and Intel have separate downloads.",
       "The project calls this plugin a work in progress."
+    ],
+    "goodFor": [
+      "Raising a master without peaks going over",
+      "Catching stray drum peaks",
+      "Seeing which peaks get limited"
+    ],
+    "controls": [
+      {
+        "name": "Input Gain",
+        "does": "Pushes the sound harder into the limiter."
+      },
+      {
+        "name": "Output Ceiling",
+        "does": "Lets the output peaks reach a higher level."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the limiter's attack stage take longer."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the limiter take longer to let go."
+      },
+      {
+        "name": "Lookahead",
+        "does": "Lets the limiter see peaks further ahead."
+      }
     ]
   },
   "links": {
@@ -31,9 +58,45 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ZL Limiter window at its default settings",
-      "credit": "Klang"
+      "alt": "A nearly black window with a toolbar for ceiling and oversampling, a large empty display with level lines, and a small panel of five round knobs at the lower left.",
+      "credit": "Klang",
+      "caption": "Ceiling is set at the top; lookahead, recovery, attack and release sit at the lower left."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "Peaks are held while the quieter sounds come up.",
+      "set": [
+        "Input Gain=12.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Club mix",
+      "listen": "The full mix turns denser and the hits flatten.",
+      "set": [
+        "Input Gain=9.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

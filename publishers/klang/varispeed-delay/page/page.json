@@ -23,6 +23,38 @@
     "notes": [
       "With feedback and EQ boost the echoes can keep growing. Watch the loop gain reading.",
       "The maker may still change settings in ways that break automation in older projects."
+    ],
+    "goodFor": [
+      "Echoes that climb away from a voice",
+      "Repeats that sink lower and longer",
+      "Reversed echoes behind a melody",
+      "Tempo echoes that change pitch as they repeat"
+    ],
+    "controls": [
+      {
+        "name": "Time",
+        "does": "Puts more time between the echoes."
+      },
+      {
+        "name": "Speed",
+        "does": "Plays the echoes faster, so they rise and shorten."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the echoes repeat for longer."
+      },
+      {
+        "name": "Direction",
+        "does": "Chooses whether echoes play forwards, backwards or alternately."
+      },
+      {
+        "name": "Sync",
+        "does": "Locks the delay time to your tempo."
+      },
+      {
+        "name": "Wet",
+        "does": "Makes the echoes louder."
+      }
     ]
   },
   "links": {
@@ -34,9 +66,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The VarispeedDelay window: a dark blue panel with delay, speed and feedback knobs on top, a seven-band EQ below left and output faders below right.",
-      "credit": "Klang"
+      "alt": "A dark blue window with delay, speed and feedback knobs across the top, a seven-band equalizer at the lower left, and a clip knob with dry and wet faders at the lower right.",
+      "credit": "Klang",
+      "caption": "Delay, speed and feedback are on top; the equalizer below shapes the repeats."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Climbing voice",
+      "listen": "Each echo comes back higher and shorter.",
+      "set": [
+        "Speed=1.500x",
+        "Time=350 ms",
+        "Feedback=0.65"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Sinking tabla",
+      "listen": "The echoes drop in pitch and stretch out.",
+      "set": [
+        "Speed=0.500x",
+        "Time=333 ms",
+        "Feedback=0.60"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6.flac",
+          "sha256": "91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "lezaarth (CC0)"
+      }
+    }
+  ]
 }

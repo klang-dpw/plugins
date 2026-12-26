@@ -18,7 +18,43 @@
       "EQ",
       "Filter"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Quick tone shaping on a track",
+      "Drawing your own distortion curve",
+      "A test tone for checking your signal",
+      "Splitting a sound into separate bands"
+    ],
+    "controls": [
+      {
+        "name": "Tool",
+        "does": "Chooses which tool the window becomes."
+      },
+      {
+        "name": "Waveshaper Shape",
+        "does": "Chooses the curve that bends the sound."
+      },
+      {
+        "name": "Waveshaper Gain",
+        "does": "Pushes the sound harder into the waveshaper."
+      },
+      {
+        "name": "SVF Cutoff",
+        "does": "Moves the filter's cutoff higher up the spectrum."
+      },
+      {
+        "name": "SVF Q",
+        "does": "Sharpens the filter's resonance around its cutoff."
+      },
+      {
+        "name": "Analog EQ Bass Boost",
+        "does": "Adds more low end in the analog-style equalizer."
+      },
+      {
+        "name": "Analog EQ Treble Boost",
+        "does": "Adds more highs in the analog-style equalizer."
+      }
+    ]
   },
   "links": {
     "website": "https://chowdsp.com/products.html",
@@ -29,9 +65,71 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ChowMultiTool window with its equalizer open: a white curve through eight coloured points",
-      "credit": "chowdsp (GPL-3.0)"
+      "alt": "A grey toolbar over a black grid. A white curve rises and falls between eight coloured round points, and a row of coloured band buttons runs along the bottom.",
+      "credit": "chowdsp (GPL-3.0)",
+      "caption": "The white curve shows the equalizer; each coloured point is a band you can drag."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Dry groove",
+      "listen": "Lows and highs are both lifted.",
+      "set": [
+        "Tool=EQ",
+        "EQ Band 2 On/Off=On",
+        "EQ Band 2 Type=Low-Shelf",
+        "EQ Band 2 Gain=7.00 dB",
+        "EQ Band 6 On/Off=On",
+        "EQ Band 6 Type=High-Shelf"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Folded bass",
+      "listen": "The waveshaper gives the bass a rough, buzzing edge.",
+      "set": [
+        "Tool=Waveshaper",
+        "Waveshaper Shape=Fold Fuzz",
+        "Waveshaper Gain=6.00 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Filtered synth",
+      "listen": "The highs close off and the cutoff rings.",
+      "set": [
+        "Tool=SVF",
+        "SVF Cutoff=700.00 Hz",
+        "SVF Q=4.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

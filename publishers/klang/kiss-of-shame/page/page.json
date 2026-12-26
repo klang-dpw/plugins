@@ -23,6 +23,42 @@
     "notes": [
       "Age does nothing until a storage condition is chosen.",
       "The wobble and the dropouts are random, so two bounces of the same part will not be identical."
+    ],
+    "goodFor": [
+      "A gentle drift in pitch on keys",
+      "Warming a track with tape colour",
+      "Wearing a part out like a damaged reel",
+      "Flanging by hand on the turning reels"
+    ],
+    "controls": [
+      {
+        "name": "Shame",
+        "does": "Makes the tape more unsteady, with more wow, flutter and drift."
+      },
+      {
+        "name": "Input",
+        "does": "Pushes the signal harder onto the tape."
+      },
+      {
+        "name": "Environment",
+        "does": "Chooses how the tape has been stored."
+      },
+      {
+        "name": "Age",
+        "does": "Ages the tape further, once a storage condition is chosen."
+      },
+      {
+        "name": "Hiss",
+        "does": "Adds more tape noise."
+      },
+      {
+        "name": "Blend",
+        "does": "Brings up more of the tape sound against the clean signal."
+      },
+      {
+        "name": "Print Through",
+        "does": "Adds a faint echo from the neighbouring layer of tape."
+      }
     ]
   },
   "links": {
@@ -34,9 +70,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The The Kiss of Shame window: two large tape reels and a tape head above a dark, rusty panel with trim knobs, two level meters, small knobs for age, hiss and blend, and a big knob lit with a red upside-down cross.",
-      "credit": "Klang"
+      "alt": "Two large tape reels and a tape head above a dark, rusty panel with red-rimmed knobs, two round level meters and a big knob lit with a red upside-down cross.",
+      "credit": "Klang",
+      "caption": "The big lit knob sets how unsteady the tape is, beneath the two reels."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Stored piano",
+      "listen": "The piano's pitch drifts and its sound wears thin.",
+      "set": [
+        "Shame=0.450",
+        "Environment=Hot Locker",
+        "Age=0.600"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    },
+    {
+      "title": "Hissing guitar",
+      "listen": "Tape hiss and a slight wobble join the guitar.",
+      "set": [
+        "Shame=0.200",
+        "Input=0.750",
+        "Hiss=0.400"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

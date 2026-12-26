@@ -21,6 +21,42 @@
     "notes": [
       "Mono and stereo only.",
       "It reports a very short delay for its lookahead."
+    ],
+    "goodFor": [
+      "Evening out a track without added colour",
+      "Holding a drum bus together",
+      "Stopping a kick from pulling everything down",
+      "Learning compression by watching the curve"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raises the level where compression starts, so less gets compressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds down more of what rises above the threshold."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before the compressor reacts."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after a loud moment."
+      },
+      {
+        "name": "Knee",
+        "does": "Makes compression set in more gradually around the threshold."
+      },
+      {
+        "name": "Makeup",
+        "does": "Raises the level after compression."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings up more of the compressed sound against the dry one."
+      }
     ]
   },
   "links": {
@@ -32,9 +68,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Relief Compressor window: a transfer curve and meters on the left, and on the right two tabs with yellow, green and grey knobs and detector buttons.",
-      "credit": "Klang"
+      "alt": "A pale green window with a transfer curve and level meters on the left, a gain reduction meter beside it, and yellow, green and grey knobs with detector buttons on the right.",
+      "credit": "Klang",
+      "caption": "The curve and the GR meter at the left show what the compressor is doing."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The loud hits are held closer to the quiet ones.",
+      "set": [
+        "Threshold=-30.0 dB",
+        "Ratio=8.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Even bass",
+      "listen": "The notes come out more even in level.",
+      "set": [
+        "Detector Type=RMS",
+        "Threshold=-28.0 dB",
+        "Ratio=6.0",
+        "Attack=30.0 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

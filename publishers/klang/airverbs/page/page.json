@@ -23,6 +23,38 @@
     "notes": [
       "Four reverbs at a time can be heavy on the processor. Each panel shows how much its reverb uses.",
       "The version is 0.78: the maker does not call it finished yet."
+    ],
+    "goodFor": [
+      "Spaces that change while the music plays",
+      "Blending a small room with something impossible",
+      "Keeping reverb out of a voice's way",
+      "Holding one moment as an endless backdrop"
+    ],
+    "controls": [
+      {
+        "name": "Mix",
+        "does": "Brings up more of the reverbs against the dry sound."
+      },
+      {
+        "name": "Size",
+        "does": "Makes all four spaces larger at once."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets all four reverbs ring longer."
+      },
+      {
+        "name": "Tone",
+        "does": "Makes the tone of all four reverbs brighter."
+      },
+      {
+        "name": "Duck",
+        "does": "Pulls the reverb down further while a voice or beat plays."
+      },
+      {
+        "name": "Low Cut",
+        "does": "Removes more of the low end from the reverb."
+      }
     ]
   },
   "links": {
@@ -34,9 +66,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Airverbs window: a dark metal panel with four groups of coloured knobs around a black screen, where four stars stand over a glowing grid with the listener as a small ring between them.",
-      "credit": "Klang"
+      "alt": "A dark grey window with four panels of coloured knobs, one in each corner, around a black screen where four glowing stars surround a grid and a small ring. Rows of larger knobs and buttons run along the bottom.",
+      "credit": "Klang",
+      "caption": "Four reverbs sit in the corners; drag the ring on the middle screen to move between them."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Dry voice",
+      "listen": "A lone voice gains a long space around it.",
+      "set": [
+        "Mix=45%",
+        "Decay=+30%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Tabla in space",
+      "listen": "Each stroke leaves a larger, longer trail behind it.",
+      "set": [
+        "Mix=45%",
+        "Size=+60%",
+        "Decay=+40%",
+        "Vector X=100%",
+        "Vector Y=100%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6.flac",
+          "sha256": "91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "lezaarth (CC0)"
+      }
+    }
+  ]
 }
