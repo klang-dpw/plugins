@@ -1,0 +1,142 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-vinyl-2",
+  "revision": 1,
+  "product": {
+    "name": "FH Vinyl 2",
+    "maker": "Faderhaus",
+    "tagline": "Puts a sound through the cutting and the playing of a record.",
+    "summary": "For music that should seem to come off a record, from a hint of crackle to a worn shellac disc. Pick a decade, a turntable and a cartridge, and the rest follows.",
+    "description": "It imitates the way from the cutting lathe to the needle: the curve used when cutting, bass kept in mono, the limits of each decade, and the difference between a lacquer and a pressed copy.\n\nNoise, crackle, clicks, scratches, wow, flutter and three kinds of warp have knobs of their own. The place and wear of the needle change the sound too. A stop button slows the record down, in seconds or in bars.",
+    "features": [
+      "Six decades, from 1930 to 2000",
+      "Studio or DJ turntable, three cartridges",
+      "33, 45 or 78 turns a minute",
+      "Separate noise, crackle, clicks and scratches",
+      "Record stop in seconds or bars",
+      "Two VU meters"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-vinyl-2"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-vinyl-2/blob/v0.1.1/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-vinyl-2/blob/v0.1.1/Resources/pult/OFL-Archivo.txt",
+      "https://github.com/Faderhaus-vst/fh-vinyl-2/blob/v0.1.1/Resources/pult/OFL-ArchivoNarrow.txt",
+      "https://github.com/Faderhaus-vst/fh-vinyl-2/blob/v0.1.1/Resources/pult/OFL-ShareTechMono.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "dafd728416402ae480da0d69444cdf7b17008ac430ca13dd2742232ab4872ddb",
+      "bytes": 121230,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1120,
+      "height": 700,
+      "alt": "The FH Vinyl 2 window: a light grey console with a turning record at the left, two VU meters, a red display for the slow-down and rows of lit buttons and black knobs.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-12-06",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Vinyl 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Vinyl 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23168810,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb50626179566e7932",
+            "name": "FH Vinyl 2",
+            "plugin": "FH Vinyl 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10308116,
+          "sha256": "6e23d7f21ea03d857dfc3a1d0cf9dd787c8dda2b4f135534dce1da8b923d7c39",
+          "url": "https://github.com/Faderhaus-vst/fh-vinyl-2/releases/download/v0.1.1/FHVinyl2-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Vinyl 2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-vinyl-2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-vinyl-2"
+      }
+    ]
+  }
+}
