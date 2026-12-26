@@ -1,0 +1,176 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/resonantgand",
+  "revision": 1,
+  "product": {
+    "name": "Resonant Grand",
+    "maker": "Nefoxya",
+    "tagline": "A concert grand that is calculated as you play, not recorded.",
+    "summary": "For piano parts that react to your touch, without gigabytes of samples to load. Choose one of 18 pianos and places to listen from, and play.",
+    "description": "Hammers, strings, dampers and the wooden board are worked out in real time, so a softer felt or a slower damper changes how the instrument answers. Near and distant microphones decide how close you sit.\n\nIn the workshop you can fit the response to your keyboard and change the hammers, the tuning and the decay from bass to treble. The sustain, sostenuto and una corda pedals all work.",
+    "features": [
+      "Physical model, no samples",
+      "18 presets",
+      "Microphones near and far",
+      "Curves for touch, tuning and decay",
+      "Three pedals, with half pedal",
+      "Two sounds to compare"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling"
+    ],
+    "notes": [
+      "Heavy on the processor, above all on the Mac. The maker is working on it for the next version; begin with a buffer of 256 to 512 samples.",
+      "Needs macOS 13 or newer, and on Intel a processor from about 2013 or later."
+    ]
+  },
+  "links": {
+    "website": "https://cyrcule.github.io/ResonantGand/",
+    "manual": "https://github.com/cyrcule/ResonantGand/blob/v12.1.0/plugins/Workshop.txt",
+    "source": "https://github.com/cyrcule/ResonantGand"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/cyrcule/ResonantGand/blob/v12.1.0/LICENSE",
+      "https://github.com/cyrcule/ResonantGand/blob/v12.1.0/THIRD_PARTY.md",
+      "https://github.com/cyrcule/ResonantGand/blob/v12.1.0/plugins/vendor/pluginterfaces/LICENSE.txt",
+      "https://github.com/cyrcule/ResonantGand/blob/v12.1.0/plugins/vendor/clap/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Nefoxya",
+    "thirdParty": [
+      {
+        "name": "VST3 pluginterfaces",
+        "licence": "MIT"
+      },
+      {
+        "name": "CLAP",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "71943b12ad05f036ae6fe7966cc69cc6773e159a112b6a215df5442f57d34fb4",
+      "bytes": 66128,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 620,
+      "alt": "The Resonant Grand window: a black and gold studio look with the inside of a grand piano, a large preset name, six dials for the acoustics and an 88-key keyboard along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "12.1.0",
+    "tag": "v12.1.0",
+    "publishedAt": "2026-12-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Resonant Grand",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Resonant Grand.component",
+        "format": "AU",
+        "minimumMacos": "13.0",
+        "bytes": 14121585,
+        "reportedVersion": "12.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:52477264:4e666f78",
+            "name": "Resonant Grand",
+            "plugin": "Resonant Grand"
+          }
+        ]
+      },
+      {
+        "name": "Resonant Grand.vst3",
+        "format": "VST3",
+        "minimumMacos": "13.0",
+        "bytes": 14123488,
+        "reportedVersion": "12.1.0",
+        "components": [
+          {
+            "nativeId": "b895ab12f8124f33bc4d7581fc9e4a01",
+            "name": "Resonant Grand",
+            "plugin": "Resonant Grand"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 45313443,
+          "sha256": "c223ca5f8dd15c235faa97cdba5432f3f7a1a492b845ef339a86cd077bf19978",
+          "url": "https://github.com/cyrcule/ResonantGand/releases/download/v12.1.0/Resonant-Grand-v12-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Resonant Grand.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Resonant Grand.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cyrcule/ResonantGand",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cyrcule/ResonantGand"
+      }
+    ]
+  }
+}
