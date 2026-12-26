@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "PHONICS",
+    "maker": "Céline Audio",
+    "tagline": "A guitar and bass cabinet worked out from its physics, with mics you move by hand.",
+    "summary": "For putting an amp sound in a speaker and a room without loading any recordings. Pick a cabinet or build your own, then drag microphones around it.",
+    "description": "Choose the size, wood and drivers, and whether the back is open or closed. Up to four close mics and two room mics pick it up, and moving them changes the tone.\n\nThere are controls for how the speaker is driven by the amp, and the whole setup can be saved as an impulse response.",
+    "features": [
+      "17 cabinet presets",
+      "Build your own cabinet",
+      "Twelve microphone models",
+      "Room with stereo mics",
+      "Stereo or dual mono",
+      "Exports as a WAV"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Bass",
+      "Effects"
+    ],
+    "notes": [
+      "On first opening it asks whether to look for new versions online. It stays off unless you say yes."
+    ]
+  },
+  "links": {
+    "website": "https://celine-audio.github.io/CelineWebsite/",
+    "manual": null,
+    "source": "https://github.com/Celine-audio/PHONICS"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The PHONICS window: a 3D drawing of a speaker cabinet with microphones in front, plans of the cabinet and tables of its speakers on the right, and response graphs along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

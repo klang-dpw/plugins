@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Halation",
+    "maker": "Audio Tools",
+    "tagline": "Echo and reverb as one space, with a single slider between them.",
+    "summary": "For tails that start as clear echoes on the beat and melt into a huge room. Good on voices, synths and guitars, and for frozen or rising beds in ambient music.",
+    "description": "Move Delay to Space and the separate repeats blur into a dense room while the tail keeps its length. It can run for a fraction of a second or never end.\n\nInside the loop you can switch on shimmer, reverse, grains, a tuned resonator, stutter and ducking. Store two states and morph between them. The window shows the sound as light in a room.",
+    "features": [
+      "One control from echoes to room",
+      "Tails up to 60 seconds, or endless",
+      "Digital, tape, bucket-brigade and spring colours",
+      "Freeze, shimmer, reverse and grains",
+      "Two scenes with morph",
+      "30 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Reverb",
+      "Ambient"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/halation/",
+    "manual": "https://audiotools.com.ar/halation/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Halation window: a glass-walled room filled with soft points of light above a long slider from Delay to Space, round knobs and a row of effect buttons.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

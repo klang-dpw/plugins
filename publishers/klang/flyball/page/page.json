@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Flyball",
+    "maker": "FX-Mechanics",
+    "tagline": "An eight band dynamic equalizer that reacts to what it hears.",
+    "summary": "For taming a harsh spot only when it shows up, or making room for a voice or a kick only when it plays. Each of eight bands can stay still or move with the level.",
+    "description": "Bands can cut, boost or expand, listen to the track or to a sidechain, and work on the middle, the sides or one channel.\n\nYou can choose how quickly and in what manner each band follows, with oversampling for the cleanest result. Factory presets give you common starting points.",
+    "features": [
+      "Eight bands, static or dynamic",
+      "Bell, shelf and cut filters",
+      "Compress, expand and upward modes",
+      "External sidechain",
+      "Mid, side, left or right per band",
+      "Oversampling up to four times"
+    ],
+    "categories": [
+      "Dynamic EQ",
+      "EQ",
+      "Dynamics"
+    ],
+    "notes": [
+      "Upward modes with high feedback can behave strongly; it warns you above 50 percent."
+    ]
+  },
+  "links": {
+    "website": "https://fx-mechanics.com",
+    "manual": null,
+    "source": "https://github.com/odoare/Flyball"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Flyball window: a spectrum graph with coloured band points, input and output controls on the right, and filter, dynamics and detection settings for the selected band below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

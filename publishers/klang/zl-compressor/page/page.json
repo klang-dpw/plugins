@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ZL Compressor",
+    "maker": "ZL Audio",
+    "tagline": "A transparent, visual compressor that also expands and shapes.",
+    "summary": "A precise dynamics processor with four compression styles, four processing directions and a live display of what it does to the signal.",
+    "description": "ZL Compressor shows the signal, its level and the gain change on one scrolling display, so you set it by eye as well as by ear. Compress downwards, inflate upwards, expand or shape: the same controls cover all four directions.\n\nA side-chain equalizer with eight bands decides what the detector hears, and lookahead and oversampling keep fast settings clean. It is a good first choice when you want control without colour.",
+    "features": [
+      "Compress, inflate, expand and shape",
+      "Four processor styles",
+      "Eight-band side-chain equalizer",
+      "Lookahead and up to 8x oversampling",
+      "Optional clipper after the compressor",
+      "Peak and RMS display in real time"
+    ],
+    "categories": [
+      "Compressor",
+      "Expander"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlcompressor/",
+    "manual": "https://zl-audio.github.io/plugins/zlcompressor/manual/",
+    "source": "https://github.com/ZL-Audio/ZLCompressor"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ZL Compressor window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

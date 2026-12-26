@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "JCBCompressor",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "A detailed compressor with sidechain, lookahead and a live graph.",
+    "summary": "For controlling drums, voices or a whole mix when you want to see what the compressor does. A transfer curve and waveform show how much it turns down, and when.",
+    "description": "Besides threshold, ratio, attack, release and knee it has three ways of reading the level, up to 10 ms of lookahead and parallel mixing for keeping the punch.\n\nThe sidechain can listen to the input or another track, with high and low cuts. Delta plays only what is being removed, and an optional soft clipper catches peaks at the end.",
+    "features": [
+      "Three detector modes",
+      "External sidechain with filters",
+      "Lookahead up to 10 ms",
+      "Dry, wet and parallel mix",
+      "Delta listening",
+      "Soft clipper on the output"
+    ],
+    "categories": [
+      "Effects",
+      "Compressor",
+      "Dynamics"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Needs macOS 12 or later, though the maker’s page says older."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBCompressor"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The JCBCompressor window: a wide panel with compression knobs on the left, a curve over a moving waveform in the middle and timing knobs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

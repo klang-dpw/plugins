@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Clipper 73",
+    "maker": "Anotr Fuckn Plugn",
+    "tagline": "One red knob that pushes a sound into an old console and rounds its peaks.",
+    "summary": "For drums, bass or a voice that should come forward without getting peaky. Turn the one knob until the display shows a few decibels shaved off, and stop there.",
+    "description": "It copies the first stage of a classic British console channel, followed by a soft clipper that treats the two sides of the wave a little differently. The level stays the same as you turn, so you hear the change and not the loudness.\n\nA little weight in the lowest notes and a small difference between left and right come with it, as they do in the original.",
+    "features": [
+      "One gain knob",
+      "Shows how much was clipped",
+      "Oversampling up to 8 times, or off",
+      "Type a value by double-clicking",
+      "Resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Distortion",
+      "Mastering"
+    ],
+    "notes": [
+      "It looks for a new version on GitHub only when you press the button in the about box."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Creme74/Clipper-73",
+    "manual": null,
+    "source": "https://github.com/Creme74/Clipper-73"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Clipper 73 window: a worn blue-grey metal plate with four screws, one large red knob with a gain scale around it, two amber displays and a blue embossed label.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "TapeMachine 2",
+    "maker": "Dusk Audio",
+    "tagline": "Two studio tape decks with real meters and real choices.",
+    "summary": "A studio tape machine with Swiss and American deck models, several tape formulations and speeds, and a front panel dominated by two large VU meters.",
+    "description": "TapeMachine 2 asks the questions an engineer would: which deck, which tape, what speed, which equalization standard. The Swiss deck leans precise, the American one fuller, and speeds from slow to 30 inches per second move the low-frequency bump and the top end.\n\nLink input and output to hear more drive at the same level. The advanced page opens calibration, crosstalk, head width and a four-band reproduce equalizer.",
+    "features": [
+      "Swiss and American deck models",
+      "Four tape formulations",
+      "Several speeds and two equalization standards",
+      "Wow, flutter, noise and crosstalk",
+      "Linked input and output gain",
+      "Four-band reproduce equalizer",
+      "Calibrated factory presets"
+    ],
+    "categories": [
+      "Saturation",
+      "Tape"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The TapeMachine 2 window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

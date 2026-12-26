@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ArSonVerb",
+    "maker": "SonKuPik",
+    "tagline": "A vocal reverb in bronze and green, with four kinds of room.",
+    "summary": "For placing a singer inside the music instead of washing over the words. Pick classic, plate, chamber or hall, set how long it lasts, and let the reverb step back by itself while the voice is singing.",
+    "description": "Early reflections and the gap before the tail are set apart from its length, so words stay clear in a long space. High and low cuts and a damping control decide how dark it becomes as it fades.\n\nA slow movement inside the tail keeps it from ringing. It works on mono and stereo tracks, and 32 presets for voices, instruments and moods are there to begin from.",
+    "features": [
+      "Classic, plate, chamber and hall",
+      "Ducking while the voice sounds",
+      "Damping, high cut and low cut",
+      "Early reflections and pre-delay",
+      "32 presets"
+    ],
+    "categories": [
+      "Reverb",
+      "Vocals"
+    ],
+    "notes": [
+      "VST3 only on the Mac.",
+      "It has passed automatic tests on a Mac, but the maker still asks for reports from real music programs there."
+    ]
+  },
+  "links": {
+    "website": "https://masarray.github.io/arsonverb/",
+    "manual": null,
+    "source": "https://github.com/masarray/arsonverb"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ArSonVerb window: a brown metal panel with a raised gold name, one very large and ten smaller brushed gold knobs with green arcs, and a green display with the length of the reverb.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Open Reverb",
+    "maker": "Hamelatoire",
+    "tagline": "A reverb with 29 spaces, from tight rooms to huge drifting ones.",
+    "summary": "For putting a voice or instrument in a believable room, or letting a pad hang in a very large one. Rooms, chambers, halls, plates, grainy older digital sounds and a gated mode are all here.",
+    "description": "A graph draws the early reflections and the tail, so you can see what the decay and damping knobs do. Pre-delay can follow the tempo.\n\nFreeze holds the tail for as long as you like, and ducking keeps the reverb out of the way while you play. A simple view keeps the everyday knobs in front.",
+    "features": [
+      "29 modes in six groups",
+      "Decay up to 20 seconds",
+      "Tempo synced pre-delay",
+      "Freeze and ducking",
+      "Low and high cut on the reverb",
+      "Factory and user presets"
+    ],
+    "categories": [
+      "Reverb",
+      "Effects",
+      "Ambient"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-reverb/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-reverb"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Open Reverb window: a dark panel with a large decay graph and level meters above groups of knobs for space, decay, tone and mix.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

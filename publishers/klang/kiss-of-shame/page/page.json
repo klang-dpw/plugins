@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "The Kiss of Shame",
+    "maker": "Eros Marcello",
+    "tagline": "Tape colour, wow and flutter, and the damage of a badly stored reel.",
+    "summary": "For warming up a track or wearing it out, from a gentle drift in pitch to a reel that sounds rescued from a flood. One large knob sets how unsteady the tape is, under a pair of turning reels.",
+    "description": "Pick one of two tape types, push the input, and add hiss or the faint echo that tape picks up from its neighbouring layer. Blend keeps some of the clean signal beside it.\n\nFour kinds of storage, from a studio closet to a hurricane, decide how the tape has aged, and Age sets how far it has gone. Lean on a reel with the mouse for a flange, or double-click the large knob to push the wobble past its normal range.",
+    "features": [
+      "Two tape types",
+      "Wow, flutter and drift on one knob",
+      "Four storage conditions with an Age control",
+      "Hiss, print-through and a dry blend",
+      "Flange by touching the reels",
+      "Reels can be folded away"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Lo-fi",
+      "Saturation"
+    ],
+    "notes": [
+      "Age does nothing until a storage condition is chosen.",
+      "The wobble and the dropouts are random, so two bounces of the same part will not be identical."
+    ]
+  },
+  "links": {
+    "website": "https://the-kiss-of-shame.vercel.app",
+    "manual": null,
+    "source": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The The Kiss of Shame window: two large tape reels and a tape head above a dark, rusty panel with trim knobs, two level meters, small knobs for age, hiss and blend, and a big knob lit with a red upside-down cross.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "master_me",
+    "maker": "Klaus Scheuermann",
+    "tagline": "Automatic mastering for streams, podcasts and broadcasts.",
+    "summary": "A complete mastering chain that levels, balances and limits a live signal by itself, with an easy mode for everyone and an expert mode for engineers.",
+    "description": "master_me was made by a mastering engineer who wanted live streams to sound better. Choose a preset such as speech or music, set the loudness target, and it looks after the rest continuously: levelling, equalization, compression and limiting.\n\nExpert mode opens each stage. Use it on a stream output, a podcast, or a rough mix that needs to stand next to finished records.",
+    "features": [
+      "Automatic levelling to a loudness target",
+      "Easy and expert modes",
+      "Gate, equalizer, levelling and compression stages",
+      "Multiband mid/side compressor",
+      "Limiter and brick wall",
+      "Presets for speech and music platforms"
+    ],
+    "categories": [
+      "Mastering",
+      "Loudness"
+    ],
+    "notes": [
+      "The bundles of release 1.3.1 report version 1.0.0."
+    ]
+  },
+  "links": {
+    "website": "https://master-me.com/",
+    "manual": null,
+    "source": "https://github.com/trummerschlunk/master_me"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The master_me window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Maim",
+    "maker": "Wildergarden",
+    "tagline": "Ruins sound the way a bad MP3 does, and then much further.",
+    "summary": "For a voice from an old phone, drums under water or a loop falling apart. Turn the bitrate down for the sound of an early download, or bend the encoder until it breaks.",
+    "description": "There are real encoders inside: two that make MP3s, each with a character of its own, and a newer one. They run live, so every knob can be turned and automated while the music plays.\n\nThe rest of its panel does what no encoder was meant to do. Send frequencies to the wrong places, feed the spectrum back into itself, or drag two strange little squares and listen to what happens.",
+    "features": [
+      "Two MP3 encoders and Opus",
+      "Bitrate from fine to hopeless",
+      "A grid that sends frequencies elsewhere",
+      "Spectral shift and feedback",
+      "Two controls for wild damage",
+      "High cut, low cut and mix"
+    ],
+    "categories": [
+      "Distortion",
+      "Lo-fi",
+      "Spectral"
+    ],
+    "notes": [
+      "Some settings get extremely loud. Put a limiter after it, and turn down before you explore.",
+      "It adds a delay of 60 milliseconds, which your DAW makes up for. That is too much to play through live.",
+      "A song made with version 1.0.0 may not find this one."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/ArdenButterfield/Maim/blob/v1.1.1/Docs/Manual.md",
+    "source": "https://github.com/ArdenButterfield/Maim"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Maim window, in the grey style of an old computer: a large bitrate dial, a grid of frequencies and two small squares",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

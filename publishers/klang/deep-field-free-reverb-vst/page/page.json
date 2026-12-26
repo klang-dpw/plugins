@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Deep Field",
+    "maker": "EtherLiminal",
+    "tagline": "A slow, wide space reverb with tails of up to two minutes.",
+    "summary": "For ambient guitar, pads and single notes that should hang in the air. The tail can swell in slowly, move by itself and shimmer an octave up or down, and Freeze holds it for as long as you like.",
+    "description": "Bloom decides how gently the reverb arrives after a note, and Movement lets its colour and place drift without bending the pitch. Twinkle picks small bright notes out of the tail and scatters them to the sides, with an echo and an envelope of their own.\n\nThere are few controls and each has a plain description under it. Only the reverb comes out, with none of the original sound, so it belongs on a send track or behind your host’s own mix control.",
+    "features": [
+      "Tails from 1.5 seconds to two minutes",
+      "Slow swell of up to six seconds",
+      "Octave shimmer up, down or both",
+      "Star glints in octaves, fifths, fourths or thirds",
+      "Freeze",
+      "Movement that leaves the pitch alone"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "The Mac version is new, and the maker had not yet tried it in a music program when this version came out.",
+      "It has no dry control. Use it on a send, or with your host’s mix knob."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/etherliminal/deep-field-free-reverb-vst",
+    "manual": null,
+    "source": "https://github.com/etherliminal/deep-field-free-reverb-vst"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Deep Field window: a dark sky full of stars and small galaxies with five large round controls in a row, a snowflake button for freeze and a framed panel of smaller controls below.",
+      "credit": "EtherLiminal (MIT)"
+    }
+  ],
+  "sounds": []
+}

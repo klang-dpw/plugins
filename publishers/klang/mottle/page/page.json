@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Mottle",
+    "maker": "Taddei",
+    "tagline": "Twenty small effects for colour, movement, space and wear.",
+    "summary": "For guitars, synths and samples that need character. Pick one effect in each of four boxes, put the boxes in any order, and let the knobs move by themselves.",
+    "description": "The boxes are Shape for drive and fuzz, Move for vibrato, phaser and pitch, Space for echoes and reverb, and Wear for filters, worn cassette and broken radio. Most of them have a control that makes them unsteady.\n\nTrace remembers how you turned a knob and repeats it, every knob at its own length. Loop holds a phrase, or a short touch as a pad, while you play over it.",
+    "features": [
+      "Four boxes with five effects each",
+      "Any order, by dragging",
+      "Repeats the knob movements you make",
+      "Looper of up to 30 seconds",
+      "Three input levels, chosen for you if you like",
+      "24 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "What you record in the looper is not saved with the project."
+    ]
+  },
+  "links": {
+    "website": "https://joel.io/mottle.html",
+    "manual": "https://github.com/taddeimania/mottle/blob/v0.1.1/docs/Mottle-Getting-Started.pdf",
+    "source": "https://github.com/taddeimania/mottle"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Mottle window: a dark panel with four boxes side by side, each with buttons for its effects and cream knobs, a chain display across the top and the Trace and Loop sections at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

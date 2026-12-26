@@ -1,0 +1,35 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Room Reverb",
+    "maker": "ElephantDSP",
+    "tagline": "Natural algorithmic reverb with everything visible at once.",
+    "summary": "A clear algorithmic reverb for mono and stereo sources, with separate early and late sections and a generous set of presets.",
+    "description": "Room Reverb lays its whole signal flow on one page: output levels, early reflections and the late reverb, each with labelled sliders and a lock for settings you want to keep while you browse presets.\n\nIt is an easy recommendation for someone learning reverb, and quick enough for someone who is not. A and B slots make comparisons simple.",
+    "features": [
+      "Separate early reflections and late reverb",
+      "Mono and stereo input",
+      "Many presets for rooms, halls and ambience",
+      "Lock any control while changing preset",
+      "A/B comparison"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://www.elephantdsp.com/",
+    "manual": null,
+    "source": "https://github.com/cvde/RoomReverb"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Room Reverb window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

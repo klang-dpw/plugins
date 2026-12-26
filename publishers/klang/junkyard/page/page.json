@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Junkyard",
+    "maker": "Junkyard Audio",
+    "tagline": "Turns clean sound into a bad download or a worn cassette.",
+    "summary": "For the sound of a cheap music file, a call that breaks up, or a tape copied three times. Use a little for age, or everything for a wreck.",
+    "description": "The first half squeezes the sound like a music file at a low rate, with swirls, missing treble and glitches. It can behave like an old file, a poor stream or something broken.\n\nThe second half is tape: slow and fast wobble, drive, hiss and wear. You choose which comes first, and the low end can be kept clean so the bass survives.",
+    "features": [
+      "Three kinds of digital damage",
+      "Bitrate from good to terrible",
+      "Tape wobble, hiss and wear",
+      "Either order",
+      "Keeps the lows clean if you like",
+      "18 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Tape",
+      "Sound design"
+    ],
+    "notes": [
+      "Adds a delay of roughly 30 ms, so it is better for mixing than for playing through live."
+    ]
+  },
+  "links": {
+    "website": "https://elifresco-ncny.github.io/junkyard",
+    "manual": null,
+    "source": "https://github.com/elifresco-ncny/junkyard"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Junkyard window: dark metal plates with yellow warning stripes, a large bitrate dial beside a green display, a blue picture of the damaged sound with red marks, and a row of tape knobs.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

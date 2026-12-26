@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Keystone",
+    "maker": "deadlyAman",
+    "tagline": "Pitch correction for a voice, fast enough to sing through.",
+    "summary": "For keeping a singer in tune, from a light touch to the hard, stepped effect. Choose the key and the scale, sing, and watch on the meter where each note lands.",
+    "description": "Retune decides how quickly a note is pulled into place, and Humanize lets slides and long notes breathe. Consonants and breaths pass almost untouched.\n\nThere is a live mode with very little delay and a studio mode that follows moving notes more closely. Two harmony voices, transposing and a control for the size of the throat are in the settings at the side.",
+    "features": [
+      "Live and studio modes",
+      "Keeps the voice’s character when shifted",
+      "Choose your own notes for a scale",
+      "Two harmony voices",
+      "Share key and scale between tracks"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "The maker has not yet tried it in a music program on a real Mac.",
+      "Choosing notes from a keyboard does not work in Logic Pro, only in hosts that load the VST3."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/deadlyAman/keystone",
+    "manual": null,
+    "source": "https://github.com/deadlyAman/keystone"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Keystone window: polished black metal with blue light rings, a half-round tuning meter with a red needle, two large knobs below it and a second panel with notes, tuning and harmony.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

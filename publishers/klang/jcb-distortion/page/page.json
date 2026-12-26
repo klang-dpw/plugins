@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "JCBDistortion",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "A three-band distortion with eight shapes and a bit crusher.",
+    "summary": "For anything from mild grit to broken digital noise on drums, bass or synths. Split the sound into three bands and choose which one gets the treatment.",
+    "description": "Eight distortion shapes run from soft clipping to rectifying and fuzz, with drive, an asymmetry control, a tilt tone control and a resonant low-pass filter.\n\nA bit crusher and a downsampler add digital damage. A spectrum display with draggable band edges and a curve view show what is going on, and dry/wet keeps it in check.",
+    "features": [
+      "Eight distortion shapes",
+      "Three bands with solo",
+      "Tilt and resonant low-pass",
+      "Bit crusher and downsampler",
+      "Output ceiling and safety limiter",
+      "Spectrum and curve displays"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Saturation",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Drive goes to 50 times gain. Turn your monitors down before trying it.",
+      "Needs macOS 12 or later, though the maker’s page says older."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBDistortion"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The JCBDistortion window: a wide panel with distortion knobs on the left, a spectrum with band markers in the middle and bit crusher controls on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

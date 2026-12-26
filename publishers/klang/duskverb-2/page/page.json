@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "DuskVerb 2",
+    "maker": "Dusk Audio",
+    "tagline": "A studio reverb unit with many engines and a decay that means what it says.",
+    "summary": "An algorithmic reverb in the form of a rack unit, with engines from plates and halls to gated, reverse and shimmer, and detailed control over each.",
+    "description": "DuskVerb 2 gathers a rack of reverbs behind one display. Pick an engine and a preset, then shape size, pre-delay, damping, modulation and early reflections from a panel that keeps the main decay control large.\n\nThe decay value follows the audible tail length, which makes matching a reverb to a tempo quick. Ducking keeps long tails out of the way of a vocal.",
+    "features": [
+      "Plates, halls, chambers, rooms, spring, gated, reverse and shimmer engines",
+      "Decay that follows the real tail length",
+      "Configurable early reflections",
+      "Built-in ducking",
+      "Filters and corrective EQ",
+      "Factory presets for every engine"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The DuskVerb 2 window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

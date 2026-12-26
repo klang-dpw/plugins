@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Sensu",
+    "maker": "Osamuyuu",
+    "tagline": "Wider sides and livelier hits in the middle.",
+    "summary": "For a mix that feels narrow or a little sleepy. It opens the sides and sharpens only the hits in the centre, and a paper fan in the window opens as wide as your sound has become.",
+    "description": "The low part of the sides can be widened by itself, and the deepest bass kept in the middle. Attack can be aimed at the kick or at the snare and consonants, and softened as well as raised.\n\nWhat you hear in mono does not change with the width. Since louder always seems better, a display shows how much louder it became, and a button takes that away for a fair comparison.",
+    "features": [
+      "Width for all or only the low sides",
+      "Bass kept in the middle",
+      "Sharper or softer hits in the centre",
+      "Loudness match",
+      "Mono and side listening",
+      "Compare A and B, with undo"
+    ],
+    "categories": [
+      "Stereo",
+      "Dynamics",
+      "Mastering"
+    ],
+    "notes": [
+      "The help line at the bottom of the window is in Korean only. The labels are in English.",
+      "It cannot widen a mono recording; there is nothing to widen.",
+      "It delays the sound by about 13 ms, so don’t sing or play through it.",
+      "Raising the attack raises peaks. Leave room, or put a limiter after it."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Osamuyuu/sensu",
+    "manual": null,
+    "source": "https://github.com/Osamuyuu/sensu"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Sensu window: a pale pink rack panel with a half-open paper fan on a white screen in the middle, a large white width knob at the left, an attack knob at the right and small knobs below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

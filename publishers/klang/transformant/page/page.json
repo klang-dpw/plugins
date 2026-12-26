@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Transformant",
+    "maker": "igorski.nl",
+    "tagline": "Make any sound speak in vowels, then wreck its voice.",
+    "summary": "A stereo formant filter that moves between vowels on each side, with oscillators for movement and a distortion stage for damage.",
+    "description": "Transformant gives a synth or guitar a mouth. Pick a vowel for the left and one for the right, let the oscillators sweep between them, and the sound starts to talk.\n\nCrush or drive the result before or after the filter. It turns one held note into a part.",
+    "features": [
+      "Independent vowel control for left and right",
+      "One oscillator per side, with sync",
+      "Bit crushing or wave shaping",
+      "Distortion before or after the filter",
+      "Wet and dry mix"
+    ],
+    "categories": [
+      "Filter",
+      "Formant",
+      "Distortion"
+    ],
+    "notes": [
+      "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/plugins/transformant",
+    "manual": null,
+    "source": "https://github.com/igorski/transformant"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Transformant window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

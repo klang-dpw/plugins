@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Fenix",
+    "maker": "fenrikos",
+    "tagline": "Five colours for a whole mix, one by one or in a chain.",
+    "summary": "For a mix or a drum bus that needs a little weight, shine or width. Fenix Bus holds five stages in a row, and each stage also comes as a small plugin of its own when you want only that.",
+    "description": "Drive adds overtones that grow with the level, and Shelf EQ tilts the lows and highs broadly. HF Comp calms only the treble, Width opens the sides, and Iron rounds the bass the way an output transformer does.\n\nEvery stage draws what it does: a curve, a spectrum, a stereo picture. Stages fade in and out without a click, and presets set the whole chain at once, from a warm master to a crushed lo-fi sound.",
+    "features": [
+      "Five stages in one chain, or six separate plugins",
+      "Saturation, shelves, treble compressor, width, transformer",
+      "A live display for each stage",
+      "Level meters you can calibrate",
+      "Presets for the whole chain",
+      "Three window sizes"
+    ],
+    "categories": [
+      "Saturation",
+      "EQ",
+      "Stereo",
+      "Mastering"
+    ],
+    "notes": [
+      "It installs six plugins: the chain and its five stages.",
+      "Asks GitHub at most once a day whether there is a newer version, when its window opens. It sends only the request itself. Click the version text in the window to turn it off."
+    ]
+  },
+  "links": {
+    "website": "https://fenrikos.gumroad.com/l/fenix",
+    "manual": null,
+    "source": "https://github.com/FenrirRhogar/fenix"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Fenix window: a wide graphite rack panel with two cream level meters either side of a dark screen showing a curve, and rows of black knobs with coloured caps for five stages below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

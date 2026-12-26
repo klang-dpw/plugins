@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Flayr Tune",
+    "maker": "Flayr Labs",
+    "tagline": "Pitch correction with a note-by-note drawing mode.",
+    "summary": "For tuning a vocal on the fly, subtly or as a hard effect, and for fixing single notes by hand. Choose the key and how quickly it pulls toward it.",
+    "description": "Humanize and expression controls keep slides and long notes natural. Vibrato can be kept, scaled or added, and formants can be shifted on purpose.\n\nGraph mode records the pitch along your song so you can draw, slide or drag notes. Live mode keeps the delay small enough for singing through it.",
+    "features": [
+      "Key learning",
+      "Graph mode editing",
+      "Live mode with low delay",
+      "Formant shift",
+      "Vibrato controls",
+      "MIDI note control"
+    ],
+    "categories": [
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "It is new, first published in late 2026."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/FlayrLabs/flayr-tune",
+    "manual": null,
+    "source": "https://github.com/FlayrLabs/flayr-tune"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Flayr Tune window: a dark panel with a pitch graph above a one-octave keyboard, a large retune speed knob at right and rows of voice, vibrato and output knobs below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

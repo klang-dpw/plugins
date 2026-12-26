@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Two Filters",
+    "maker": "BaconPaul",
+    "tagline": "Two filters that move to a pattern.",
+    "summary": "For a pad that pulses, a loop that talks, or a plain sound that needs a life of its own. Choose two filters, draw two patterns, and let them move together.",
+    "description": "The filters come in dozens of kinds, from smooth to unruly, and run one after the other or side by side, with feedback around them if you dare. Each has a curve that shows what it does.\n\nTwo step patterns, in time with your song, push the cutoff, the resonance, the mix and more. Smooth them for a slow swell, or leave them sharp for a stutter.",
+    "features": [
+      "Two filters, each with dozens of kinds",
+      "Four ways to connect them, with feedback",
+      "Two step patterns of up to 16 steps",
+      "Noise that can be mixed in",
+      "Factory presets",
+      "Optional oversampling"
+    ],
+    "categories": [
+      "Filter",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "Resonance and feedback can make it very loud at once. Keep the volume low while you explore.",
+      "There is an Audio Unit too, which isn’t offered here: it crashed in our test. The VST3 and CLAP did not.",
+      "It calls itself version 0.6.185."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/baconpaul/two-filters/blob/v1.0.0/doc/manual.md",
+    "source": "https://github.com/baconpaul/two-filters"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Two Filters window: two orange filter curves side by side, each with a 16-step pattern below",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

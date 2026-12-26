@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Boom",
+    "maker": "Faderhaus",
+    "tagline": "Punch, weight and dirt for drums and 808s, on one big knob.",
+    "summary": "For kicks, snares, 808s and whole drum tracks that sound too small. Set the attack, a low boost, extra sub and some dirt, then turn one large knob for how much of it all you want.",
+    "description": "Eight blocks sit in a row: Punch for the attack, Boost and Sub for the low end, Body, Heat for distortion, Sizzle for the top, Width and Clip. Each has its own switch, so you can hear what it adds.\n\nThe low boost has settings for two kinds of kick, for 808s and for sub. A filter and a three-band equalizer follow, and automatic gain helps you compare at the same loudness. It adds no delay to the track.",
+    "features": [
+      "One knob for the amount of everything",
+      "Sub made from the sound, also an octave down",
+      "Four kinds of distortion",
+      "Bass kept in mono while the rest gets wider",
+      "Filter and three-band EQ",
+      "No latency"
+    ],
+    "categories": [
+      "Effects",
+      "Drums",
+      "Bass",
+      "Distortion"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-boom"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The FH Boom window: a dark drum machine panel with a silver top, orange lettering, a large glowing Magnitude knob in the middle, smaller silver knobs around it and a row of orange, yellow and grey buttons.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

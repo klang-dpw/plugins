@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "CloudReverb",
+    "maker": "xunil-cloud",
+    "tagline": "Endless, evolving spaces from a network of delays and diffusers.",
+    "summary": "An algorithmic reverb for huge and unusual spaces, with every stage of its delay network open to adjustment.",
+    "description": "CloudReverb continues an admired open algorithm for lush, modulated reverb. A multitap delay and early diffusion feed up to a dozen late delay lines, each modulated and filtered, and the route between stages is yours to change.\n\nIt rewards curiosity: small moves can turn a room into a drone. Start from a preset and change one section at a time.",
+    "features": [
+      "Multitap delay and early diffusion",
+      "Adjustable late delay lines with modulation",
+      "Shelf equalization inside the feedback path",
+      "Switchable routing between stages",
+      "Mixer for dry, early and late levels"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/xunil-cloud/CloudReverb",
+    "manual": null,
+    "source": "https://github.com/xunil-cloud/CloudReverb"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The CloudReverb window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

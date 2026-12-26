@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Mango",
+    "maker": "FX-Mechanics",
+    "tagline": "A step sequencer for effects that you draw in time with the song.",
+    "summary": "For turning a loop or a held chord into something that moves. Draw blocks on up to eight lanes and each one switches an effect on for exactly those steps.",
+    "description": "Gates, grains, delays, distortion, filter sweeps, freezes and more each get their own lane, and lanes can run in series or side by side on separate buses.\n\nRandom choices follow a seed, so a pattern you like plays the same way every time. You can draw something simple in a minute.",
+    "features": [
+      "Up to eight effect lanes",
+      "Patterns of 1 to 64 steps",
+      "Parallel and serial bus routing",
+      "Settings can be changed for single blocks",
+      "Repeatable randomness from a seed",
+      "Factory and user presets"
+    ],
+    "categories": [
+      "Effects",
+      "Sequencer",
+      "Sound design"
+    ],
+    "notes": [
+      "Effects only happen on the blocks you draw, in time with your music program’s transport.",
+      "Playing notes into it needs some routing, which differs between music programs."
+    ]
+  },
+  "links": {
+    "website": "https://fx-mechanics.com",
+    "manual": null,
+    "source": "https://github.com/odoare/Mango"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Mango window with a pattern: six coloured lanes of effect blocks, one for each effect, and the settings of the chosen block at the right",
+      "credit": "FX-Mechanics (AGPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

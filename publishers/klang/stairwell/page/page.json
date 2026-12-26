@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Stairwell to Heaven",
+    "maker": "FX-Mechanics",
+    "tagline": "A reverb that climbs from a small room to an endless shimmer.",
+    "summary": "For space around voices, guitars and synths, from a tight room to a long wash. Five floors take you from a room through a stairwell, a plate and a hall up to a shimmering top.",
+    "description": "Decay is set in seconds, with separate control of how fast highs and lows die away, and pre-delay can follow the tempo.\n\nA freeze button holds the tail as a pad, and a view of the early reflections and decay shows what the knobs are doing. Factory presets help you begin.",
+    "features": [
+      "Five kinds of space",
+      "Decay set in seconds",
+      "Damping and bass multiplier",
+      "Pre-delay in milliseconds or note values",
+      "Freeze",
+      "Twelve factory presets"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient"
+    ],
+    "notes": [
+      "Its maker calls it still in development and open to feedback."
+    ]
+  },
+  "links": {
+    "website": "https://fx-mechanics.com",
+    "manual": null,
+    "source": "https://github.com/odoare/StairwellToHeaven"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Stairwell to Heaven window: graphs of early reflections and decay, a floor selector with a freeze button, rows of knobs for space, tone and motion, and faders with meters.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

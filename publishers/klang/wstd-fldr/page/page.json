@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WSTD FLDR",
+    "maker": "Wasted Audio",
+    "tagline": "A wave folder that turns simple sounds into bright, buzzing ones.",
+    "summary": "For making a sine bass or a soft lead grow new overtones, or for wrecking a loop on purpose. Push one knob and listen to the tone change.",
+    "description": "Instead of clipping, the peaks fold back on themselves, so the sound gets busier the harder you drive it.\n\nA limiter can be switched on to hold the level near what went in, and a mix knob keeps some of the original underneath. It runs as a stereo effect in your DAW.",
+    "features": [
+      "Wave folding",
+      "One fold knob",
+      "Switchable automatic limiter",
+      "Dry and wet mix",
+      "Stereo"
+    ],
+    "categories": [
+      "Distortion",
+      "Sound design"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_fldr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-fldr"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The WSTD FLDR window: a dark panel with a plum title bar, a red fold knob, a limiter switch and a green mix knob.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

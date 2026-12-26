@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Luftikus",
+    "maker": "lkjb",
+    "tagline": "A simple equalizer with a lot of air.",
+    "summary": "For opening up a voice, or lifting a finished mix a little. Five broad bands sit at fixed places, and a sixth knob adds air on top.",
+    "description": "There is nothing to aim: each band is wide and gentle, so you turn a knob and listen. The high boost begins at the point you choose, and at its highest settings most of it lies above what we hear, which leaves only a soft sheen.\n\nMastering turns the knobs in small, even steps. Keep Gain makes up for the change in loudness, so that you judge the sound and not the volume.",
+    "features": [
+      "Five wide bands at fixed places",
+      "High boost at one of five points",
+      "Fine steps for mastering",
+      "Keeps the loudness even",
+      "Optional analog colour"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "This version for today’s Macs was built by Alessandro Presta, from the source that its maker gave away.",
+      "It calls itself version 1.3.0."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/apresta/luftikus"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Luftikus window: five large coloured knobs and a sixth for the high boost on a worn blue panel",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

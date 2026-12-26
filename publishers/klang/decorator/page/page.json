@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Decorator",
+    "maker": "Alex Zarco",
+    "tagline": "A tape saturation pedal for guitar with two knobs and a footswitch.",
+    "summary": "For giving a guitar the thickness of driven tape, from almost clean to heavy and squashed. It is modelled from ten neural captures of one digital stompbox, so there is nothing to load.",
+    "description": "Saturation moves smoothly between the captured settings, and Volume follows the loudness curve measured on the pedal. A third setting at the bottom tells it how hot your audio interface is, so that the drive behaves as the pedal would.\n\nIt is a mono effect: a stereo input is summed and the same result comes out on both sides. Only the saturation half of the pedal is modelled, without its echo or hiss.",
+    "features": [
+      "Saturation and Volume, as on the pedal",
+      "Ten built-in captures blended as you turn",
+      "Interface level setting for calibration",
+      "Footswitch bypass without clicks",
+      "Resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Guitar",
+      "Tape"
+    ],
+    "notes": [
+      "A stereo signal is summed to mono.",
+      "Set the interface level to your own input’s rating, or it will drive too much or too little."
+    ]
+  },
+  "links": {
+    "website": "https://alejandrozarco.github.io/decorator/",
+    "manual": null,
+    "source": "https://github.com/alejandrozarco/decorator"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Decorator window: a tall brushed steel pedal with a large Saturation knob, a smaller Volume knob, the name, a red light and a round footswitch.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Geode",
+    "maker": "Faderhaus",
+    "tagline": "Tunes any sound to a chord, from drums to noise.",
+    "summary": "For turning drums, noise or a voice into chords. Choose a note and a scale, or play the notes over MIDI, and whatever goes in rings at those pitches.",
+    "description": "Short decay times give plucks, long ones swell for up to ten seconds. The notes can sound together or one after the other, at random or in time with the song.\n\nThe overtones of the ringing can be squeezed, stretched, left to wander or set pulsing. A filter shapes it, and Scoop takes the same notes out of the dry sound so that the chord has room.",
+    "features": [
+      "21 chords and scales, or notes from MIDI",
+      "Arpeggio, free or in time",
+      "Overtones that stretch, drift and pulse",
+      "From short plucks to long swells",
+      "Room made for the chord in the dry sound",
+      "No latency"
+    ],
+    "categories": [
+      "Effects",
+      "Sound design",
+      "Physical modelling",
+      "Ambient"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "Following the key of the song needs the maker’s separate FH Key Finder plugin."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-geode"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The FH Geode window: a dark ring of purple crystals around the name of the chord, with faceted purple, green, blue and grey knobs on all sides.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

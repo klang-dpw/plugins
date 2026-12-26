@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Crimson",
+    "maker": "Pyfessional",
+    "tagline": "A warm, metallic stereo chorus made with vocals in mind.",
+    "summary": "For widening a voice and giving it a shimmer, above all a tightly tuned one. Four knobs cover it, and the starting settings are meant to be usable as they are.",
+    "description": "A moving delay makes the chorus, with a filter that opens as the delay gets longer, so the effect brightens as it swings. A fixed high-pass keeps the low end tidy.\n\nRate, depth, feedback and mix are joined by four wave shapes for the movement. High feedback gets resonant and odd. It adds no latency.",
+    "features": [
+      "Rate, depth, feedback and mix",
+      "Sine, triangle, square and saw",
+      "Filter that moves with the delay",
+      "Stereo movement",
+      "No added latency"
+    ],
+    "categories": [
+      "Effects",
+      "Chorus",
+      "Modulation",
+      "Vocals"
+    ],
+    "notes": [
+      "There is no Audio Unit, so hosts that only load that format cannot use it."
+    ]
+  },
+  "links": {
+    "website": "https://pyfessional.tech",
+    "manual": null,
+    "source": "https://github.com/MichaelAngulo3232/crimson-chorus"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Crimson window: a near black panel with four round knobs for rate, depth, feedback and mix, and four buttons for the wave shape.",
+      "credit": "Pyfessional (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

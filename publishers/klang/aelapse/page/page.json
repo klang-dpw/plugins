@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Aelapse",
+    "maker": "smiarx",
+    "tagline": "Tape echo and spring reverb, side by side in one calm window.",
+    "summary": "A tape delay paired with a spring reverb, each with its own character controls, for anything from guitar ambience to dub-style throws.",
+    "description": "Aelapse joins two old friends. The delay half has the wow, drive and gentle filtering of tape, with sync when you want it. The reverb half models a spring tank, with length, scatter and chaos for how wild the spring gets.\n\nUse either half alone or run the echoes into the springs. Small amounts give a guitar a place to sit, and large ones turn a snare into an event.",
+    "features": [
+      "Tape delay with drift, drive and filters",
+      "Spring reverb with length, damp, scatter and chaos",
+      "Each half can be switched off",
+      "Tempo sync",
+      "Resizable interface with a live spring display"
+    ],
+    "categories": [
+      "Delay",
+      "Reverb"
+    ],
+    "notes": [
+      "The bundles of release 1.0.1 report version 1.0.0."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/smiarx/aelapse",
+    "manual": null,
+    "source": "https://github.com/smiarx/aelapse"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Aelapse window: a tape delay on a pale blue half, a spring reverb on a pale pink half, and a drawing of the springs at the right",
+      "credit": "smiarx (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

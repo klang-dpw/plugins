@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Heirloom",
+    "maker": "Faderhaus",
+    "tagline": "Makes a clean sound feel like an old recording.",
+    "summary": "For keys, beats and samples that are too clean. Turn one big dial to lower the sample rate, then add warmth, wobble, a slow chorus and the noise of an old machine.",
+    "description": "The large dial works like tuning a radio, from full quality down to a ghostly murmur. Filters before and after it soften the edges, and bit depth and tape loss wear the sound further.\n\nBelow it are saturation in two flavours, a steady or random wobble, a chorus and thirteen kinds of noise, from cassette and vinyl to hum and shortwave. All the noise is made by the plugin, so no recordings are played.",
+    "features": [
+      "Sample rate from full down to a murmur",
+      "Tape or tube saturation",
+      "Steady or random wobble",
+      "Thirteen noises, all generated",
+      "Slow and fast chorus",
+      "Automatic gain"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Tape",
+      "Saturation"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-heirloom"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The FH Heirloom window: a cream panel in a wooden case like an old radio, with a glowing tuning scale, a large brown dial at the right and rows of dark knobs and switches below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

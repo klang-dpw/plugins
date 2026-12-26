@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Bass Amp",
+    "maker": "Nicolas Samier",
+    "tagline": "A whole bass rig in one window, from tuner to looper.",
+    "summary": "For practising, writing and recording bass without a real amp. Pick one of the ready sounds, or build your own from pedals, seven amps, a cabinet and an equalizer.",
+    "description": "The amps run from clean and modern to round, old and tube-driven, and you can load a neural capture or a cabinet impulse of your own. Pedals are dragged into the order you like, and each has a few settings to start from.\n\nFor practice there is a player for backing tracks, a four-track looper, a metronome and a tuner. Hover over anything for a second and it tells you what it does.",
+    "features": [
+      "Seven amps, five cabinets, and your own captures",
+      "More than a dozen pedals in any order",
+      "Graphic and parametric equalizer",
+      "Looper, player, metronome and tuner",
+      "24 presets, matched in loudness",
+      "MIDI learn for knobs, switches and pads"
+    ],
+    "categories": [
+      "Effects",
+      "Bass",
+      "Amp",
+      "Guitar"
+    ],
+    "notes": [
+      "When its window opens it asks GitHub whether there is a newer version. It sends nothing about you, and there is no switch to turn it off.",
+      "Presets, recordings and imported files go into a Bass Amp folder in your Documents."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/Weylland/bass-amp#readme",
+    "source": "https://github.com/Weylland/bass-amp"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Bass Amp window: rows of coloured pedals above and below a silver amplifier head with glowing tubes, a tuner, an equalizer with faders, level bars and a strip with player, looper and metronome.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

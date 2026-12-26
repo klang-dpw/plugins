@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Open Delay",
+    "maker": "Hamelatoire",
+    "tagline": "A tempo delay with ping-pong, tape wear and ducking.",
+    "summary": "For slapbacks, dotted eighths and long dubby trails that stay in time with the song. The echoes are drawn on screen, so you can see where each one will land.",
+    "description": "Echoes can run in stereo, bounce from side to side or keep separate left and right times. Filters in the feedback path make every repeat thinner and darker.\n\nWow, drive and a darker chip style voicing add age, and ducking clears space while you play.",
+    "features": [
+      "Stereo, ping-pong and dual modes",
+      "Tempo sync or free time up to 4 s",
+      "Filters in the feedback",
+      "Wow, drive and modulation",
+      "Ducking and width",
+      "Factory and user presets"
+    ],
+    "categories": [
+      "Delay",
+      "Effects",
+      "Lo-fi"
+    ],
+    "notes": [
+      "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-delay/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-delay"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Open Delay window: a dark panel with a large drawing of the left and right echoes and meters above knobs for time, feedback and mix.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

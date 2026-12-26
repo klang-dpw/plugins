@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Murmur",
+    "maker": "Audio Tools",
+    "tagline": "Breaks incoming sound into a cloud of tiny grains.",
+    "summary": "For turning a held note, a voice or a piano phrase into a moving texture. It records what comes in and plays small pieces of it back, scattered in time and pitch.",
+    "description": "Press freeze to hold the last seconds and drift through them slowly, without the pitch changing. Feed the grains back with octaves added and the cloud climbs.\n\nRandom pitches can be kept to a scale or chord, and grains can follow the tempo or a MIDI keyboard. Each one appears on screen as a little bird.",
+    "features": [
+      "Up to 128 grains",
+      "16 seconds of memory",
+      "Freeze and slow scanning",
+      "Pitch kept to scales or chords",
+      "Two LFOs, delay and reverb",
+      "30 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Modulation",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/murmur/",
+    "manual": "https://audiotools.com.ar/murmur/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Murmur window: a dark timeline of the recorded sound with small bird shapes for grains, beside large round controls and a freeze button.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

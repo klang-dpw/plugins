@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WSTD CRSHR",
+    "maker": "Wasted Audio",
+    "tagline": "The grain of an early sampler, on two knobs.",
+    "summary": "For the grainy edge of early samplers and game consoles on drums, synths or voice. One knob sets how coarse it gets and the other how much you hear.",
+    "description": "The first knob chooses how many steps the sound is allowed to use, from 512 down to 2. Fewer steps mean more grit, until only a harsh buzz is left.\n\nThe mix knob blends it with the clean sound, which keeps a beat readable while still sounding broken.",
+    "features": [
+      "From 512 steps down to 2",
+      "Dry and wet mix",
+      "Stereo",
+      "Double click to reset"
+    ],
+    "categories": [
+      "Lo-fi",
+      "Distortion"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_crshr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-crshr"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The WSTD CRSHR window: a small dark panel with a plum title bar and two large round knobs for crush and mix.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

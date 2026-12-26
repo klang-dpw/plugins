@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Vinyl 2",
+    "maker": "Faderhaus",
+    "tagline": "Puts a sound through the cutting and the playing of a record.",
+    "summary": "For music that should seem to come off a record, from a hint of crackle to a worn shellac disc. Pick a decade, a turntable and a cartridge, and the rest follows.",
+    "description": "It imitates the way from the cutting lathe to the needle: the curve used when cutting, bass kept in mono, the limits of each decade, and the difference between a lacquer and a pressed copy.\n\nNoise, crackle, clicks, scratches, wow, flutter and three kinds of warp have knobs of their own. The place and wear of the needle change the sound too. A stop button slows the record down, in seconds or in bars.",
+    "features": [
+      "Six decades, from 1930 to 2000",
+      "Studio or DJ turntable, three cartridges",
+      "33, 45 or 78 turns a minute",
+      "Separate noise, crackle, clicks and scratches",
+      "Record stop in seconds or bars",
+      "Two VU meters"
+    ],
+    "categories": [
+      "Effects",
+      "Lo-fi",
+      "Modulation",
+      "Sound design"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-vinyl-2"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The FH Vinyl 2 window: a light grey console with a turning record at the left, two VU meters, a red display for the slow-down and rows of lit buttons and black knobs.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

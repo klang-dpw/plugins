@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "4K EQ 2",
+    "maker": "Dusk Audio",
+    "tagline": "British console EQ with the weight and bite of a large-format desk.",
+    "summary": "A four-band console equalizer with high-pass and low-pass filters, two desk voicings and modelled analog saturation, drawn as a clean hardware panel with a live response curve.",
+    "description": "4K EQ 2 brings the familiar layout of a British mixing desk to a single window: low, low-mid, high-mid and high bands with colour-coded knobs, and filters at both ends. Two voicings, Brown and Black, change how the bands interact and how broad the curves feel.\n\nDrive the saturation for harmonics, or leave it low and use it as a musical tone shaper. The graph above the panel shows the resulting curve while you turn the knobs.",
+    "features": [
+      "Four bands with colour-coded controls",
+      "High-pass and low-pass filters",
+      "Brown and Black console voicings",
+      "Modelled analog saturation",
+      "2x and 4x oversampling"
+    ],
+    "categories": [
+      "EQ",
+      "Channel strip"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The 4K EQ 2 window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

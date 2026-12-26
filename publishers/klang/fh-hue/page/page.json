@@ -1,0 +1,44 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Hue",
+    "maker": "Faderhaus",
+    "tagline": "Moves the notes of a finished sound into your key.",
+    "summary": "For samples, chords and loops that don’t fit the key of your song. It listens to every semitone on its own and shifts only the notes that are outside the key.",
+    "description": "Pick one of 21 scales and chords, or click the notes in the colour wheel to build your own. You choose how much is moved, in which direction, and whether each note lands exactly on pitch. Attacks can be kept crisp.\n\nColor lets the key ring along like strings, from a soft shine to noise that becomes a chord. Three quality settings trade a cleaner sound against delay.",
+    "features": [
+      "Works on chords and whole samples",
+      "Build a scale by clicking the wheel",
+      "Moves notes up, down or to the nearest",
+      "The key can ring along as colour",
+      "Limits itself to a range of frequencies",
+      "Quality settings from no delay to 85 ms"
+    ],
+    "categories": [
+      "Effects",
+      "Pitch",
+      "Spectral",
+      "Sound design"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "The two better quality settings add 43 or 85 ms of delay, too much for playing live.",
+      "Following the key of the song needs the maker’s separate FH Key Finder plugin."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-hue"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The FH Hue window: a large colour wheel of the twelve notes with the key C minor in the middle, two big rings for In Key and Color at the right and small round knobs below them.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

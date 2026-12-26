@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ChowCentaur",
+    "maker": "chowdsp",
+    "tagline": "A famously transparent overdrive pedal, modelled three ways.",
+    "summary": "An overdrive modelled on a sought-after guitar pedal, with three knobs and a switch between circuit modelling and a neural network.",
+    "description": "ChowCentaur has the three knobs of the pedal it studies: gain, tone and level. At low gain it fattens without hiding the guitar, and higher up it turns into a smooth, mid-forward drive.\n\nThe model began as a university project and can run as a traditional circuit simulation or as a recurrent neural network. Compare the two with one menu.",
+    "features": [
+      "Three-knob pedal layout",
+      "Traditional circuit model or neural network",
+      "Mono and stereo operation",
+      "Bypass inside the plugin",
+      "Very low processor use"
+    ],
+    "categories": [
+      "Overdrive",
+      "Guitar"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": null,
+    "source": "https://github.com/jatinchowdhury18/KlonCentaur"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ChowCentaur window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "default_distortion",
+    "maker": "icanseesounds",
+    "tagline": "Thirty kinds of distortion, on the whole sound or band by band.",
+    "summary": "For anything from a little warmth on a voice to drums torn to pieces. Pick one of 30 kinds, drive it, and decide which part of the sound it touches.",
+    "description": "The list goes from soft clipping, tube and tape to folding, bit crushing and feedback. You can split the sound into bands and give each its own drive, or treat only the middle or the sides, or only the hits or the sustain.\n\nAutomatic gain keeps the level about where it was, so you hear the change in tone instead of the change in loudness. Oversampling is there when the edges get harsh.",
+    "features": [
+      "30 distortion kinds",
+      "Multiband mode",
+      "Mid and side or hit and sustain routing",
+      "Two automatic gain modes",
+      "Oversampling"
+    ],
+    "categories": [
+      "Distortion",
+      "Saturation",
+      "Lo-fi"
+    ],
+    "notes": [
+      "Looks for a new version about once a week by asking the maker’s release page. There is no switch to turn this off."
+    ]
+  },
+  "links": {
+    "website": "https://default-audio.github.io/",
+    "manual": null,
+    "source": "https://github.com/lsooxlla8/default_distortion"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The default_distortion window: black and white blocks with a distortion kind on top, a grid of sliders for drive and routing, a curve showing the shaping, and a four-band strip along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

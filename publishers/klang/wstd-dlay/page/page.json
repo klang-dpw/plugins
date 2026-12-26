@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WSTD DLAY",
+    "maker": "Wasted Audio",
+    "tagline": "A rough little delay that can bounce from side to side.",
+    "summary": "For echoes on voices, guitars or synths that are meant to be heard. Set the time by hand or lock it to your song, and cross the sides for a ping-pong.",
+    "description": "Time runs from 50 milliseconds to 5 seconds. With sync on, you choose a multiple or a fraction of your DAW’s tempo instead.\n\nFeedback sets how long the echoes last, and Cross moves them from plain stereo toward a full swap between left and right. A mix knob sets the echoes against the dry sound.",
+    "features": [
+      "50 ms to 5 seconds",
+      "Tempo sync",
+      "Feedback",
+      "Cross control for ping-pong",
+      "Dry and wet mix"
+    ],
+    "categories": [
+      "Delay"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_dlay",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-dlay"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The WSTD DLAY window: a dark panel with a plum title bar, round knobs for time, feedback, cross and mix, and a sync switch.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

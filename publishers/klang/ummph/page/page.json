@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Ummph",
+    "maker": "Joe2Pro",
+    "tagline": "Crushes a drum room mic until the room breathes.",
+    "summary": "For the drum sound where every hit is clamped hard and the room swells up behind it. Put it on the room microphone, turn Crush until the meter swings, and set how soon the room comes back.",
+    "description": "Crush sets how hard it squeezes, Breathe how fast the room returns, and Drive adds grit after that. Smash switches between an extreme, biting version and a clean, quick limiter.\n\nA low cut keeps the kick from making everything duck, and Tone tames bright cymbals. Mix blends in the untouched drums, in time, for a softer touch on the whole kit.",
+    "features": [
+      "Four large knobs for crush, drive, tone and mix",
+      "Recovery from 50 ms to 1.1 seconds",
+      "Smash switch for the extreme version",
+      "Low cut ahead of the squeeze",
+      "Meters for squeeze and output"
+    ],
+    "categories": [
+      "Effects",
+      "Compressor",
+      "Drums",
+      "Dynamics"
+    ],
+    "notes": [
+      "It needs a recording with a real room in it. It cannot add one.",
+      "The maker has used it by hand in one host only; in others it has passed the standard tests.",
+      "With Smash on, the first instant of a hit can come out louder than it went in. Watch the output meter.",
+      "The maker’s presets come only with the maker’s own installer, so they aren’t here."
+    ]
+  },
+  "links": {
+    "website": "https://rafetangorra-tech.github.io/ummph/",
+    "manual": null,
+    "source": "https://github.com/rafetangorra-tech/ummph"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Ummph window: black stitched leather with a script nameplate, four large knobs for crush, drive, tone and mix, three small ones below, a toggle marked Smash and two level bars.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

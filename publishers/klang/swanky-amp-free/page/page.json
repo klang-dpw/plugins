@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Swanky Amp Free",
+    "maker": "Resonant DSP",
+    "tagline": "A tube amplifier that goes from glassy clean to thick drive.",
+    "summary": "For guitar that should answer to how hard you play. Set how many stages the preamp has, push the power amp, and let it sag.",
+    "description": "Instead of copying one amplifier it models tubes, tone stack and power stage, and gives you the controls to build your own from them. Stages, Overhead and Low Cut decide how the drive builds up, Tight and Sag how it feels.\n\nA cabinet is built in, with brightness and distance, and can be switched off if you use one of your own.",
+    "features": [
+      "One to five preamp stages",
+      "Separate preamp and power amp drive",
+      "Sag, from stiff to spongy",
+      "Built-in cabinet you can switch off",
+      "Ten factory presets",
+      "Automatic or fixed oversampling"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Distortion"
+    ],
+    "notes": [
+      "In your plugin list it is called Swanky Amp Free 2.",
+      "Up to once a day it looks on its maker’s website for a newer version when its window opens. That also lets the maker count installations."
+    ]
+  },
+  "links": {
+    "website": "https://resonantdsp.com/products/swanky-amp-free/",
+    "manual": "https://resonantdsp.com/manuals/swanky-amp-free/",
+    "source": "https://github.com/resonantdsp/SwankyAmp"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Swanky Amp Free window at its default settings, with a signal playing",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

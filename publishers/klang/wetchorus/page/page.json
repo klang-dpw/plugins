@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WetChorus",
+    "maker": "Ronald Klarenbeek",
+    "tagline": "Chorus and vibrato from the amplifiers of the 1970s.",
+    "summary": "For wide, watery guitar and electric piano with next to nothing to set. One knob goes from vibrato to chorus, and everything between is allowed.",
+    "description": "It follows the chorus circuit of a guitar combo of the 1970s, where the sound is split in two voices that waver against each other, and the width comes from the distance between them. There is no dry sound in it, and a stereo track is made mono first.\n\nThe usual switch between vibrato and chorus is a knob here. Slow speeds give a gentle detune, fast ones a proper wobble.",
+    "features": [
+      "Blends from vibrato to chorus",
+      "Speed from drift to wobble",
+      "Full or subtle depth",
+      "Input and output meters",
+      "Window from 50% to 125%"
+    ],
+    "categories": [
+      "Modulation",
+      "Guitar"
+    ],
+    "notes": [
+      "Its depth switch has two positions and nothing between."
+    ]
+  },
+  "links": {
+    "website": "https://wetvst.com/wetchorus/",
+    "manual": null,
+    "source": "https://github.com/yonie/WetChorus"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The WetChorus window: two knobs, a switch and three level meters",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

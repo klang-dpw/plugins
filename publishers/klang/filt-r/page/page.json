@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FILT-R",
+    "maker": "tiagolr",
+    "tagline": "A filter with patterns you draw for cutoff and resonance.",
+    "summary": "An envelope-driven filter with many filter types and a paint-style editor for rhythmic cutoff and resonance movement.",
+    "description": "FILT-R turns a static sound into a rhythm. Draw the cutoff movement on a grid, choose a filter with the right attitude and let it run in sync with the host, or retrigger it from audio or MIDI.\n\nResonance has its own pattern, so peaks can land where you want them. A sequencer and a randomizer help when the grid is empty.",
+    "features": [
+      "Many filter types and slopes",
+      "Separate patterns for cutoff and resonance",
+      "Twelve patterns switched by MIDI",
+      "Paint mode with your own shapes",
+      "Envelope followers",
+      "Sequencer and randomizer"
+    ],
+    "categories": [
+      "Filter",
+      "Modulation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/filtr",
+    "manual": null,
+    "source": "https://github.com/tiagolr/filtr"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The FILT-R window with a pattern: a line of rising and falling cutoff drawn over the sound in blue, with the controls above. An earlier version",
+      "credit": "tiagolr (AGPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

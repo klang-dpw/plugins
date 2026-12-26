@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Tarnish",
+    "maker": "Audio Tools",
+    "tagline": "Run a clean track through worn tape, old vinyl or a telephone.",
+    "summary": "For warming a mix a little or wrecking a loop on purpose. Choose studio tape, cassette, video tape, vinyl, AM radio or phone, then decide how tired the machine is.",
+    "description": "At gentle settings it adds tape saturation and a soft low bump. Push further and the pitch wavers, sound drops out, records crackle and noise reduction misbehaves.\n\nThe tape can be stopped from a button or a MIDI note. Damage follows the song position, so every bounce sounds the same as playback.",
+    "features": [
+      "Six machines",
+      "Saturation, drive and bias",
+      "Wow, flutter, dropouts and crackle",
+      "Tape stop and varispeed",
+      "Bit and rate crushing",
+      "33 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Lo-fi",
+      "Saturation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/tarnish/",
+    "manual": "https://audiotools.com.ar/tarnish/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Tarnish window: a drawing of a cassette with a level meter and a magnetic curve beside it, buttons for the six machines and rows of cream knobs.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

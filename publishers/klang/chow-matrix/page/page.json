@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ChowMatrix",
+    "maker": "chowdsp",
+    "tagline": "A delay that grows like a tree, one branch at a time.",
+    "summary": "A delay made from an expandable tree of delay lines, where every node has its own time, feedback, pan, filter, distortion and pitch.",
+    "description": "ChowMatrix starts with two nodes. Give one a child and its echoes feed the next, and soon a simple tap turns into a pattern nobody would have programmed on purpose. Drag nodes to set time and position.\n\nThe insanity control modulates everything by the amount the name suggests, and randomize is there for when you run out of ideas. Solo and mute make sense of it afterwards.",
+    "features": [
+      "Unlimited tree of delay nodes",
+      "Time, feedback, pan, filter, distortion and pitch per node",
+      "Drag nodes on a graph",
+      "Global insanity modulation",
+      "Randomize, solo and mute"
+    ],
+    "categories": [
+      "Delay",
+      "Sound design"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://chowdsp.com/manuals/ChowMatrixManual.pdf",
+    "source": "https://github.com/Chowdhury-DSP/chowmatrix"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ChowMatrix window: two trees of numbered purple and orange delay lines, over a table with each one’s settings",
+      "credit": "chowdsp (BSD-3-Clause)"
+    }
+  ],
+  "sounds": []
+}

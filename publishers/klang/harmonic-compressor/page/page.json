@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Harmonic Compressor",
+    "maker": "MistaMin",
+    "tagline": "Seven analog-style circuits, harmonic colour and a large live curve.",
+    "summary": "A mastering-minded compressor with seven circuit models, separate even and odd harmonics, a transient designer and a large animated transfer curve.",
+    "description": "Harmonic Compressor starts with the circuit. Choose between VCA, FET, opto, diode-bridge and hybrid designs, then add even harmonics for warmth or odd harmonics for density, independently of the compression.\n\nThe big transfer curve shows threshold, knee, ratio and the current level together, and a transient section restores attack that compression takes away. Whole-number steps make settings easy to recall and to repeat on the other channel.",
+    "features": [
+      "Seven modelled compression circuits",
+      "Independent even and odd harmonics",
+      "Integrated transient designer",
+      "Peak, RMS and VU metering",
+      "External side-chain",
+      "Interactive transfer curve"
+    ],
+    "categories": [
+      "Compressor",
+      "Saturation",
+      "Mastering"
+    ],
+    "notes": [
+      "Its source is under the MIT licence. The plugin its maker offers for download has terms of its own: it is free to use and to pass on as it is, and may not be sold."
+    ]
+  },
+  "links": {
+    "website": "https://opengrid.studio/",
+    "manual": "https://github.com/MistaMin/HarmonicCompressor/releases/download/v1.6.0/HarmonicCompressor-1.6.0-User-Manual.pdf",
+    "source": "https://github.com/MistaMin/HarmonicCompressor"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Harmonic Compressor window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

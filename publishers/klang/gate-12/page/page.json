@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "GATE-12",
+    "maker": "tiagolr",
+    "tagline": "Draw the volume: gates, pumping and tremolo on a grid.",
+    "summary": "A volume-shaping effect with an envelope you draw, for side-chain style pumping, rhythmic gates and custom tremolo.",
+    "description": "GATE-12 is the quickest way to put a shape on volume. Draw a dip for kick-style pumping, a staircase for a stutter or a smooth curve for tremolo, then lock it to the beat.\n\nTrigger it from the host, from MIDI or from the transients of the audio itself. Twelve patterns sit on the keyboard, ready for a change in the next section.",
+    "features": [
+      "Multi-segment envelope editor",
+      "Twelve patterns switched by MIDI",
+      "Host sync, free rate, MIDI and audio triggers",
+      "Paint mode and step sequencer",
+      "Stereo offset and smoothing",
+      "Waveform display before and after"
+    ],
+    "categories": [
+      "Gate",
+      "Modulation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/gate12",
+    "manual": null,
+    "source": "https://github.com/tiagolr/gate12"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The GATE-12 window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

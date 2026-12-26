@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Disflux",
+    "maker": "Dimethoxy",
+    "tagline": "Smears the attack of a sound into a zap, a chirp or a thicker punch.",
+    "summary": "For kicks, basses and synth stabs that need a new kind of snap. It delays some frequencies more than others, which changes the shape of each hit without changing its tone much.",
+    "description": "A chain of all pass filters does the work. Amount and spread set how strong it is, while frequency and pinch say where in the range it happens.\n\nA built in scope shows the change to the waveform, and there are presets and colour themes. Small amounts add punch, large ones turn a kick into a laser.",
+    "features": [
+      "Amount, spread, frequency and pinch controls",
+      "Mix control",
+      "Built in oscilloscope",
+      "Presets",
+      "Colour themes"
+    ],
+    "categories": [
+      "Effects",
+      "Filter",
+      "Sound design"
+    ],
+    "notes": [
+      "When loaded it asks api.dimethoxy.com whether there is a newer version and shows a notice if so. We found no setting to turn this off."
+    ]
+  },
+  "links": {
+    "website": "https://dimethoxy.com",
+    "manual": null,
+    "source": "https://github.com/Dimethoxy/Disflux"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Disflux window: a dark panel with an oscilloscope and large knobs for the dispersion controls.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

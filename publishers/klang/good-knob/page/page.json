@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Good Knob",
+    "maker": "Sebastian Mattar",
+    "tagline": "A mix finisher: denser, more even, a little wider, then louder.",
+    "summary": "For the last place on a mix or master, when it is good but does not hold together yet. One knob brings density, evenness and width, and a limiter behind it takes care of the loudness.",
+    "description": "Character works on lows, mids and highs in their own way: the bass is held steady, the middle is levelled slowly so drum hits get through, and the top only has its peaks caught. A simple equalizer sits in front of it.\n\nThe limiter has a punchy mode and a clean one. Match Loudness turns the result down to the level of the input, so you compare the sound and not the volume.",
+    "features": [
+      "One Character knob from 0 to 200 percent",
+      "Three-band equalizer in front",
+      "Limiter with two modes and a true-peak ceiling",
+      "Match Loudness for honest comparison",
+      "Two settings to switch between, undo and redo",
+      "Loudness and true-peak readouts"
+    ],
+    "categories": [
+      "Effects",
+      "Mastering",
+      "Limiter",
+      "Compressor"
+    ],
+    "notes": [
+      "Stereo tracks only.",
+      "Quiet passages come up by several decibels, so compare with Match Loudness on, and switch it off for the final render."
+    ]
+  },
+  "links": {
+    "website": "https://sebastianmattar.github.io/good-knob/",
+    "manual": null,
+    "source": "https://github.com/sebastianmattar/good-knob"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Good Knob window: five coloured cards in a row on cream paper, orange, yellow, green, teal and blue, for input, equalizer, character, limiter and output, with white knobs and black bar meters.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

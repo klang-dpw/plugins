@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "AIDA-X",
+    "maker": "Aida DSP",
+    "tagline": "A colourful amp-model player with a cabinet and tone section.",
+    "summary": "An amp-model player with built-in cabinet simulation, a full tone section and an included model, so it makes a sound as soon as it opens.",
+    "description": "AIDA-X plays neural models of amplifiers, pedals or complete chains and follows them with a cabinet impulse response. The tone section can sit before or after the model, as an amp or as a mixer would have it.\n\nIt ships with a model and a cabinet, which makes it a friendly first step into captured amps.",
+    "features": [
+      "Loads trained amp, pedal and chain models",
+      "Cabinet simulation with impulse responses",
+      "Bass, middle, treble, depth and presence",
+      "Tone section before or after the model",
+      "Model and cabinet included"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://aida-x.cc/",
+    "manual": null,
+    "source": "https://github.com/AidaDSP/AIDA-X"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The AIDA-X window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

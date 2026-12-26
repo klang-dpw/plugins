@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Schrammel OJD",
+    "maker": "Schrammel",
+    "tagline": "A guitar overdrive pedal with three knobs and a good temper.",
+    "summary": "Put it in front of an amplifier for anything from a slightly dirty clean sound to thick rhythm guitar. It is quick to set and hard to make sound bad.",
+    "description": "OJD models the circuit of an analog overdrive pedal. Drive, tone and volume are all there is, with one small switch: LP is warmer, HP has more gain and more bite.\n\nIt is only the pedal, as a real one would be. Without an amplifier or a cabinet after it the top end is sharp, and that is how it should be.",
+    "features": [
+      "Modeled on an analog circuit",
+      "Drive, tone and volume",
+      "Two voicings on one switch",
+      "Presets, undo and redo",
+      "Window that scales"
+    ],
+    "categories": [
+      "Guitar",
+      "Overdrive",
+      "Distortion"
+    ],
+    "notes": [
+      "Its window shows a welcome text the first time. Press OK to see the pedal.",
+      "It looks on its maker’s website for news and updates when its window opens."
+    ]
+  },
+  "links": {
+    "website": "https://schrammel.io/",
+    "manual": null,
+    "source": "https://github.com/JanosGit/Schrammel_OJD"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Schrammel OJD window: a cream-coloured pedal with three knobs",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

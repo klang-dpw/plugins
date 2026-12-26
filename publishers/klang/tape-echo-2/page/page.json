@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Tape Echo 2",
+    "maker": "Dusk Audio",
+    "tagline": "A three-head tape echo with springs, sync and a big mode dial.",
+    "summary": "A tape delay modelled on the great multi-head echo units, with twelve head combinations, spring reverb and tempo sync.",
+    "description": "Turn the large dial to choose which of the three heads play and whether the springs join in. Repeat rate, intensity and the tone controls do what they did on the hardware, including the runaway feedback at the top of the range.\n\nSync follows the host while staying within what a motor could do, so echoes glide when the tempo changes. Wow, flutter and saturation set the age of the tape.",
+    "features": [
+      "Three playback heads and twelve modes",
+      "Modelled spring reverb",
+      "Tape saturation, wow and flutter",
+      "Tempo sync with many note values",
+      "Separate panning for echo and reverb",
+      "Recording-level VU meter"
+    ],
+    "categories": [
+      "Delay",
+      "Tape",
+      "Reverb"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Tape Echo 2 window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

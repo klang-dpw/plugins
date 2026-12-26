@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Open Channel Strip",
+    "maker": "Hamelatoire",
+    "tagline": "Filters, gate, EQ, compressor and colour in one channel strip.",
+    "summary": "For shaping a track from start to finish in one window, the way you would on a mixing desk. Each section can be switched off, and six colours range from clean to tape.",
+    "description": "The EQ has two shelves and two sweepable mids and can sit before or after the compressor. A graph draws the filters and EQ together.\n\nA simple view keeps the common knobs in front, and presets give you places to start from. You can also save presets of your own.",
+    "features": [
+      "High and low pass filters",
+      "Gate and four band EQ",
+      "Compressor with blend",
+      "Six saturation colours",
+      "Swappable EQ and compressor order",
+      "Stereo width and balance"
+    ],
+    "categories": [
+      "Effects",
+      "EQ",
+      "Compressor",
+      "Saturation"
+    ],
+    "notes": [
+      "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-channel-strip/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-channel-strip"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Open Channel Strip window: a dark panel with colour buttons on top, columns of knobs for filters, EQ, compressor and output, meters and a response curve.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "VarispeedDelay",
+    "maker": "Valentine Silvansky",
+    "tagline": "A delay where every echo plays back at another tape speed.",
+    "summary": "For echoes that climb, sink or smear away from the note that made them. Each repeat is replayed faster or slower, so its pitch and length change together.",
+    "description": "Set the time freely or to your tempo, and the speed from a quarter to four times, with shortcuts for octaves, fourths and fifths. Speed can build up with each repeat or happen only once.\n\nA seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading shows when the echoes will stop dying away, and every control explains itself when you hover over it.",
+    "features": [
+      "Speed from 1/4x to 4x",
+      "Free or tempo-synced time, tap tempo",
+      "Feedback up to 2",
+      "Seven-band EQ on the repeats",
+      "Soft clip with loop gain reading",
+      "Resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Tape",
+      "Sound design"
+    ],
+    "notes": [
+      "With feedback and EQ boost the echoes can keep growing. Watch the loop gain reading.",
+      "The maker may still change settings in ways that break automation in older projects."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/USAGE.md",
+    "source": "https://github.com/silvansky/VarispeedDelay"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The VarispeedDelay window: a dark blue panel with delay, speed and feedback knobs on top, a seven-band EQ below left and output faders below right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

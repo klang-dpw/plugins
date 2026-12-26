@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "TapeSaturator",
+    "maker": "notpumbaa",
+    "tagline": "A wooden-sided tape machine with turning reels, made for the mix bus.",
+    "summary": "A tape emulation for buses and masters with magnetic hysteresis, head bump, wow and flutter, slap delay and an air control, in a detailed animated deck.",
+    "description": "TapeSaturator looks like a tape machine and behaves like one. Push the input and peaks round off while the body thickens, with the VU meters telling you how hard the tape is working. The reels turn, and tape moves from one to the other.\n\nTape speed brings its low-end lift and soft top, and a slap delay and hiss are there when you want the full picture. Auto gain keeps the comparison honest.",
+    "features": [
+      "Magnetic hysteresis with oversampling",
+      "Speed-dependent head bump and roll-off",
+      "Wow, flutter, hiss and slap delay",
+      "Air control for added sheen",
+      "Auto gain and latency-compensated mix",
+      "Animated reels and VU meters"
+    ],
+    "categories": [
+      "Saturation",
+      "Tape"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://notpumbaa.de/plugins/tapesaturator/",
+    "manual": null,
+    "source": "https://github.com/notpumbaa/TapeSaturator"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The TapeSaturator window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

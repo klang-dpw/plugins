@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "The Calm",
+    "maker": "BetaRabbit",
+    "tagline": "An octave pedal with a sleeping rabbit and a wild streak.",
+    "summary": "For guitar parts that suddenly leap an octave and come back when you let go. Hold a switch and the pitch rises, grainy and slightly broken, then make it worse with three gentle-sounding knobs.",
+    "description": "Chill adds two detuned voices, from a soft chorus to real dissonance. Order makes the pitch wander and stutter, and Sloth rings like metal, or smears into an unsteady drone when the two are used together.\n\nThe switches can go one octave up or two, held or latched, and Rise sets how long the climb takes, in seconds or in time with the song. Everything can be played from a MIDI foot controller.",
+    "features": [
+      "One or two octaves up, held or latched",
+      "Rise time, free or in tempo",
+      "Detune, wobble and metallic ringing",
+      "Noise gate and dry blend",
+      "MIDI learn for every control",
+      "Nine presets, and your own"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Pitch",
+      "Distortion"
+    ],
+    "notes": [
+      "It passes the dry sound until you hold UP or WAY UP. Right-click a switch to make it stay on.",
+      "The Audio Unit is a music effect, so some hosts list it under MIDI-controlled effects."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/wn6134/the-calm#readme",
+    "source": "https://github.com/wn6134/the-calm"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The The Calm window: a tall cream pedal painted with clouds, daisies and a sleeping rabbit, with a green, a blue and an orange knob, small knobs and meters at the top and two metal foot switches below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

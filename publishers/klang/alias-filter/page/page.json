@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ALIAS FILTER",
+    "maker": "SpaceKidLabs",
+    "tagline": "A filter that folds the highs back instead of cutting them.",
+    "summary": "For drums that turn to metal, voices like a broken toy and sweeps no normal filter makes. Pull the ceiling down, and what was above it comes back below, somewhere else.",
+    "description": "A bit crusher does something like it, but leaves a layer of extra sound above. Here nothing extra is left above the ceiling, so the result is odd but clean.\n\nReso lets the edge ring, Wide gives left and right a ceiling each, and Floor adds a second wall below for the lows to bounce off. The display shows in red what stayed and in blue what was folded. It never goes above full level.",
+    "features": [
+      "Ceiling from 100 Hz to 20 kHz",
+      "A ringing edge",
+      "Different ceilings left and right",
+      "A floor that folds the lows up",
+      "Shows what was folded, and from where",
+      "Twelve presets"
+    ],
+    "categories": [
+      "Effects",
+      "Filter",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
+      "Adds about 11 ms of delay. Your host makes up for it.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/alias-filter",
+    "manual": "https://spacekidlabs.com/tools/alias-filter/manual",
+    "source": "https://github.com/SpacekidLabs/alias-filter"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ALIAS FILTER window: a cream panel with bars in red, blue and pale grey under two blue lines for the ceilings, a large red Ceiling knob and four smaller ones below.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Plumb",
+    "maker": "Audio Tools",
+    "tagline": "Keeps a singer in tune, gently or as a hard effect, with little delay.",
+    "summary": "For correcting a vocal while it is being sung as well as in the mix. Set the key and it nudges notes into place, or snaps them for the stepped robot sound.",
+    "description": "One control decides how far it goes, from moving only the centre of each note to flattening every wobble. It can find the key for you, or take the notes from MIDI.\n\nThree delay modes trade speed for care, the shortest under a millisecond. You watch the sung and corrected pitch side by side, and can shift the throat for character.",
+    "features": [
+      "Delay from under 1 ms to 21 ms",
+      "14 scales and a custom one",
+      "Key detection and MIDI notes",
+      "Natural to hard correction",
+      "Formant shift",
+      "25 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "It is made for one voice. A stereo track is corrected as a single mono sum."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/plumb/",
+    "manual": "https://audiotools.com.ar/plumb/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Plumb window: a brass plumb bob swinging on the left, a graph of sung and corrected notes, and buttons for the key with three knobs below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

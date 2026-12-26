@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "REV-246",
+    "maker": "tehguitarist",
+    "tagline": "Dense, grainy digital reverb from the age of levers and red LEDs.",
+    "summary": "A reverb inspired by a rare studio unit of the 1980s, with five programmes, six levers, switchable 16-bit character and modern width and ducking.",
+    "description": "REV-246 is a reverb you play with your hands. Six levers set filtering, reflections and how decay behaves at low and high frequencies, while glowing readouts show the values. The tails are smooth and thick, with a little grit.\n\nSwitch the 16-bit stage or the transformer on and off to choose how much period character you want. A non-linear programme covers gated and reversed drums, and width, ducking and presets bring it up to date.",
+    "features": [
+      "Five programmes from tight rooms to long cathedrals",
+      "Six levers with stepped values",
+      "Switchable 16-bit and transformer stages",
+      "Non-linear programme for gated sounds",
+      "Input-keyed ducker and width control",
+      "65 factory presets"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tehguitarist/REV-246",
+    "manual": null,
+    "source": "https://github.com/tehguitarist/REV-246"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The REV-246 window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

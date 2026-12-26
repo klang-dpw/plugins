@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ODD DIODE",
+    "maker": "SpaceKidLabs",
+    "tagline": "A distortion with a different diode for each half of the wave.",
+    "summary": "For guitars, drums and basses that want a lopsided kind of dirt. Pick one part for the top of the wave and another for the bottom, and the mismatch gives the tone.",
+    "description": "Three of the diodes behave like real ones: silicon is firm, germanium early and soft, LED late and open. Three more go wrong on purpose, choking on loud hits, dulling quiet ones, or biting thinly.\n\nBeside them, five odd harmonics can be mixed in by hand. Boost pushes much harder, the loudness stays close while you turn knobs, and the window shows both halves of the wave as they are cut.",
+    "features": [
+      "Six diodes for each side",
+      "Five odd harmonics, set one by one",
+      "Boost for 24 dB more",
+      "Loudness evened out by itself",
+      "No clicks when you change presets",
+      "18 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Guitar",
+      "Saturation"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
+      "If you automated the choice of diode in version 0.1, set that automation again."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/odd-diode",
+    "manual": "https://spacekidlabs.com/tools/odd-diode/manual",
+    "source": "https://github.com/SpacekidLabs/odd-diode"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ODD DIODE window: the top half lavender, the bottom half black, each with buttons for its diode and a live drawing of its half of the wave, and a band of round knobs between them.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "sounds": []
+}

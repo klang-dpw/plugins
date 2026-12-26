@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ChowPhaser",
+    "maker": "chowdsp",
+    "tagline": "A thick vintage-inspired phaser with feedback you can push too far.",
+    "summary": "A phaser loosely inspired by a classic 1970s studio unit, delivered as a mono-input and a full stereo plugin.",
+    "description": "ChowPhaser takes the swirl of an early studio phaser and opens up the parts you could not reach: number of stages, skew, feedback and several kinds of drive. Moderate settings move gently, and extreme ones squelch.\n\nThe mono plugin turns a mono source into a wide stereo result. The stereo plugin has independent controls for left and right.",
+    "features": [
+      "Separate mono and stereo plugins",
+      "Adjustable number of stages",
+      "Oscillator skew and fast mode",
+      "Feedback, drive, thrush and dirt controls",
+      "Modulation display"
+    ],
+    "categories": [
+      "Phaser",
+      "Modulation"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": null,
+    "source": "https://github.com/jatinchowdhury18/ChowPhaser"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ChowPhaser Stereo window: two rows of knobs for the left and right side, each with a purple ring that moves with the sound. An earlier version",
+      "credit": "chowdsp (BSD-3-Clause)"
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The ChowPhaser Mono window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "JCBReverb",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "A stereo reverb with its own EQ and compressor for the tail.",
+    "summary": "For rooms and long tails on voices, instruments or a mix bus. The echo sound can be shaped with a three-band EQ and a compressor without adding other plugins.",
+    "description": "It is a classic digital reverb design with controls for size, early reflections, damping and stereo width. Freeze holds the tail as a pad that goes on.\n\nThe EQ and compressor work only on the reverb, and a pump option lets the compressor move it. A display shows the spectrum or waveform, and you can compare two settings.",
+    "features": [
+      "Size, reflections and damping",
+      "Three-band EQ on the tail",
+      "Compressor on the tail, with pump",
+      "Freeze",
+      "Factory and user presets",
+      "A/B and undo"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Needs macOS 12 or later, though the maker’s page says older."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBReverb"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The JCBReverb window: a wide, low panel with purple and teal halves, reverb knobs on the left, a glowing waveform in the middle and compressor knobs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "PHASER",
+    "maker": "SpaceKidLabs",
+    "tagline": "A phaser that drifts, keeps time or follows the drums.",
+    "summary": "For guitars, keys, pads and drum loops that should slowly turn. Let it sweep freely, lock it to the bars of your song, or have every loud hit push it up.",
+    "description": "Four, eight or twelve stages set how many notches move through the sound, and a second chain can be laid on top. Each stage wanders a little on its own, so the sweep never feels quite mechanical.\n\nThree tick boxes add an input transformer, a rounder feedback and a softer top. Space and Orbit place the phased sound behind and around the dry one, and Cross makes the two sides sweep against each other.",
+    "features": [
+      "Free, in time or following the hits",
+      "4, 8 or 12 stages, single or dual",
+      "Stages that drift on their own",
+      "Sides that sweep opposite ways",
+      "Never goes above full level",
+      "No latency"
+    ],
+    "categories": [
+      "Effects",
+      "Modulation",
+      "Stereo",
+      "Guitar"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/phaser",
+    "manual": "https://spacekidlabs.com/tools/phaser/manual",
+    "source": "https://github.com/SpacekidLabs/phaser"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The PHASER window: a lime green panel with ridges like a mountain range showing the moving notches, buttons for motion and stages at the left and a row of round knobs below.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Reverb 4D",
+    "maker": "Faderhaus",
+    "tagline": "A reverb you furnish and walk around in.",
+    "summary": "For placing a voice, a drum kit or an amp in a room you can see. Drag the source and the listener through a 3D picture, and the reverb follows where they stand.",
+    "description": "There are fifteen places, from a studio, a church and a stairwell to a car, a forest and a concert hall. Change the size, the walls, floor and ceiling, and how much furniture stands in it, and the reverb changes with it.\n\nThe source can point in a direction, and you can listen as with your own ears or through microphones. If the sound already has reverb in it, that can be taken out first.",
+    "features": [
+      "Fifteen rooms and outdoor places",
+      "Source and listener placed by hand",
+      "Walls, floor, ceiling and furniture",
+      "Several instances can share a room",
+      "Removes reverb that is already there",
+      "No latency while that is off"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb",
+      "Sound design",
+      "Stereo"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "Removing old reverb adds about 45 ms of delay, and shortens sounds that ring for long."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-reverb-4d"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The FH Reverb 4D window: a furnished room seen in 3D with a source and a listener joined by lines, tiles for room types and materials at the right, and sliders along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

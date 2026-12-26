@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Ember",
+    "maker": "EmberAudio",
+    "tagline": "Saturation in up to six bands, each with a character of its own.",
+    "summary": "For warming the low end with tape, biting the mids with an amp and leaving the air alone, all in one place. Use one band for a gentle colour, or six to take a drum loop apart.",
+    "description": "Nineteen styles run from clean tubes and tape through transformer and guitar amp to folding and crushed bits. They are matched in level, so changing style changes the sound and not the volume.\n\nEach band has drive, mix, tone, width, feedback and a control that either tightens or opens the dynamics. Drag an LFO, an envelope or a follower onto almost any knob to make it move.",
+    "features": [
+      "Up to six bands",
+      "19 styles of saturation",
+      "Modulation by dragging onto a knob",
+      "Mid and side, or stereo",
+      "Oversampling up to 16 times",
+      "35 presets and built-in lessons"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Distortion",
+      "Mastering"
+    ],
+    "notes": [
+      "With all six bands in use it takes more of the processor than the maker aimed for."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/DJNURK/ember",
+    "manual": "https://github.com/DJNURK/ember/blob/v2.1.1/docs/MANUAL.md",
+    "source": "https://github.com/DJNURK/ember"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Ember window: a dark panel with an orange spectrum split into six bands, a glowing drive knob for each band below it, and a strip for modulation at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

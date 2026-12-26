@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Multi-Q",
+    "maker": "Dusk Audio",
+    "tagline": "One equalizer, three characters: clean digital, British console and tube.",
+    "summary": "An eight-band equalizer that switches between a precise digital mode, a console mode and a warm tube mode, with a real-time analyzer and draggable bands.",
+    "description": "In its digital mode Multi-Q is a modern parametric equalizer: eight coloured bands on a large graph, each with its own routing to left, right, mid or side, and dynamics per band when a static cut is too much.\n\nSwitch the mode and the same window becomes a console equalizer with two voicings or a tube equalizer with harmonic colour. It suits anyone who would rather learn one plugin well than open three.",
+    "features": [
+      "Digital, British and Tube modes",
+      "Eight bands with per-band mid/side routing",
+      "Dynamic behaviour per band",
+      "Real-time spectrum analyzer, before or after the EQ",
+      "Per-band saturation",
+      "Oversampling for high-frequency accuracy"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://duskaudio.com/plugins/multi-q/",
+    "manual": null,
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Multi-Q window with a few bands set",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

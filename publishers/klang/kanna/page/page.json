@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Kanna",
+    "maker": "Osamuyuu",
+    "tagline": "An equalizer for cutting that gives back a little warmth.",
+    "summary": "For cleaning up a track without making it thin. Each cut takes something away and returns a trace of it as warm overtones, so a boomy bass or a boxy voice gets lighter but keeps its body.",
+    "description": "There are three bands with a few chosen frequencies each, up to 12 dB of cut and 6 dB of boost. A boost adds no overtones by itself, and one knob sets how many the cuts give back, from none to double.\n\nA lever adds the gentle colour of a tube stage to everything that passes. The needle shows how much has been added, and there is no delay, so it can be used while recording.",
+    "features": [
+      "Three bands with fixed frequencies",
+      "Cuts that return overtones",
+      "Boost up to 6 dB",
+      "Tube colour on a lever",
+      "No delay",
+      "Two looks and five sizes"
+    ],
+    "categories": [
+      "EQ",
+      "Saturation",
+      "Analog"
+    ],
+    "notes": [
+      "The help line at the bottom of the window is in Korean only. The labels are in English.",
+      "The maker tests the Mac version automatically, not by hand in a music program."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Osamuyuu/kanna",
+    "manual": null,
+    "source": "https://github.com/Osamuyuu/kanna"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Kanna window: a pink rack panel with three groups of dark knobs for low, mid and high, a cream needle meter for harmonics at the right and two small levers under it.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

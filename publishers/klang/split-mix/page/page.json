@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Split Mix",
+    "maker": "Noise Meld",
+    "tagline": "Plays one synth three ways at once: clean, through an amp and in a room.",
+    "summary": "For a synth or a drum machine that sounds too clean and too near. Three big bars blend the plain sound with a guitar amp and a real room, so it gains dirt and air without losing its shape.",
+    "description": "Six amps, three cabinets and six rooms are built in, and all three layers are kept in step so nothing thins out. The room can be stretched, and level matching keeps you from being fooled by loudness.\n\nInstead of the built-in ones you can load your own amp captures, room recordings or even other plugins. Two versions can be faded into each other, and every side has its own undo.",
+    "features": [
+      "Three mix bars: clean, amp and room",
+      "Six amps, three cabinets, six rooms",
+      "Room size, distance and stretch",
+      "Loads your own plugins and captures",
+      "Fade between A and B",
+      "Matched level"
+    ],
+    "categories": [
+      "Amp",
+      "Reverb",
+      "Saturation",
+      "Sound design"
+    ],
+    "notes": [
+      "If you load your own plugins into it, it first checks the ones on your Mac in a small helper program.",
+      "It can be controlled by scripts or an AI assistant on the same computer. That is off until you turn it on."
+    ]
+  },
+  "links": {
+    "website": "https://noisemeld.gumroad.com/l/split-mix",
+    "manual": "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/docs/user-guide.md",
+    "source": "https://github.com/NoiseMeldOrg/split-mix"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Split Mix window: a pale grey page of soft raised buttons with three tall bars in black, orange and blue at the right, amp controls at the top left and room controls below them.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

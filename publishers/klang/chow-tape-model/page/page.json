@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "CHOW Tape Model",
+    "maker": "chowdsp",
+    "tagline": "A physical model of a reel-to-reel machine, from hiss to hysteresis.",
+    "summary": "A research-based model of analog tape with controls for the tape, the heads and the transport, from faint colour to a machine in need of service.",
+    "description": "CHOW Tape Model grew out of published research on tape magnetization. Drive, saturation and bias set how the tape itself responds, while speed, gap, spacing and azimuth model the machine around it.\n\nAdd wow, flutter, dropouts or the chewed sound of a damaged reel when clean is not the goal. A mix-group function keeps several instances in step across a session.",
+    "features": [
+      "Physical model of tape hysteresis",
+      "Playback losses: speed, gap, thickness, spacing and azimuth",
+      "Wow, flutter, degrade and chew",
+      "Oversampling up to high quality settings",
+      "Mix groups that link instances",
+      "Factory presets for many machine types"
+    ],
+    "categories": [
+      "Saturation",
+      "Tape"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://chowdsp.com/manuals/ChowTapeManual.pdf",
+    "source": "https://github.com/jatinchowdhury18/AnalogTapeModel"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The CHOW Tape Model window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WetDelay",
+    "maker": "Yonie",
+    "tagline": "A short, grainy delay for slapback and thickening.",
+    "summary": "For slapback on voices and guitars, or for doubling a part so it sounds bigger. Pick one of six short times and blend it in on a send.",
+    "description": "It runs at 24 kHz with 12 bit resolution and some crosstalk, so the repeats sit behind the dry sound and do not compete with it.\n\nThere is also a hidden tap tempo: tap the logo to set the time by hand. Few controls mean you set it in seconds and get back to playing.",
+    "features": [
+      "Six times from 20 to 400 ms",
+      "12 bit character",
+      "Stereo crosstalk",
+      "Tap tempo on the logo"
+    ],
+    "categories": [
+      "Delay",
+      "Lo-fi"
+    ],
+    "notes": [
+      "It puts out only the echoes, so use it on a send."
+    ]
+  },
+  "links": {
+    "website": "https://wetvst.com/wetdelay/",
+    "manual": null,
+    "source": "https://github.com/yonie/wetdelay"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The WetDelay window: a hardware style panel with a delay time selector, a few knobs and level meters.",
+      "credit": "Yonie (MIT)"
+    }
+  ],
+  "sounds": []
+}

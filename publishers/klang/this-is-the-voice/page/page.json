@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "This Is The Voice",
+    "maker": "Pierre-Alain David",
+    "tagline": "A whole vocal chain in one strip, with a few friendly controls.",
+    "summary": "For getting a sung or spoken voice to sit well without building a chain of plugins. Pick a voice type, turn up the compression and tone to taste, then add echo and room.",
+    "description": "One knob handles compression, and four more shape body, middle, presence and air, with de-essing and warmth alongside. A radio effect, doubling and chorus are there for colour.\n\nEchoes and reverbs duck out of the way while you sing, and it adds no delay.",
+    "features": [
+      "Voice type switch",
+      "One knob compression",
+      "De-esser, saturation and tone controls",
+      "Radio, double and chorus",
+      "Tempo echo and four reverbs that duck",
+      "Seven factory presets"
+    ],
+    "categories": [
+      "Vocals",
+      "Effects",
+      "Dynamics"
+    ],
+    "notes": [
+      "It looks online at its project page for a newer version when you open it. Turn this off under the gear button, Updates."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/pehadavid/ThisIsTheVoice"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The This Is The Voice window: a dark single row strip with sections for input, compression, tone, colour, echo, space and output.",
+      "credit": "Pierre-Alain David (MIT)"
+    }
+  ],
+  "sounds": []
+}

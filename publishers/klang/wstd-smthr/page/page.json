@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WSTD SMTHR",
+    "maker": "Wasted Audio",
+    "tagline": "Rounds a sound’s peaks into soft, warm dirt with one knob.",
+    "summary": "For rounding off and warming up a bass, a drum loop or a synth. Turn up Smthr for more dirt and blend it in with the mix knob.",
+    "description": "The drive pushes the signal into a smooth curve that bends the peaks instead of chopping them.\n\nA built-in limiter can be switched on to keep the result close to the level that went in, so more drive does not simply mean louder. There is nothing else to set.",
+    "features": [
+      "Soft clipping",
+      "One drive knob",
+      "Switchable automatic limiter",
+      "Dry and wet mix",
+      "Stereo"
+    ],
+    "categories": [
+      "Distortion",
+      "Saturation"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_smthr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-smthr"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The WSTD SMTHR window: a dark panel with a plum title bar, a blue drive knob, a limiter switch and a green mix knob.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

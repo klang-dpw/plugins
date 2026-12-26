@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "JCBExpander",
+    "maker": "Coeval",
+    "tagline": "An expander for pulling down bleed and noise between the notes.",
+    "summary": "For cleaning up drum microphones, vocals or anything with spill, more gently than a gate. You set how far the quiet parts drop, how soft the knee is and how quickly it moves.",
+    "description": "The detector can listen through high and low pass filters or to an external sidechain. Up to 10 ms of lookahead keeps transients whole.\n\nDelta lets you hear only what is being removed, and a soft clipper sits on the output. Two settings can be compared with A/B.",
+    "features": [
+      "Threshold, ratio, range and soft knee",
+      "Attack, hold and release",
+      "Filtered or external sidechain",
+      "Lookahead up to 10 ms",
+      "Delta listening",
+      "Output soft clipper"
+    ],
+    "categories": [
+      "Dynamics",
+      "Effects"
+    ],
+    "notes": [
+      "The greyed buttons for oversampling, dual mono, mid/side and MIDI are not built yet.",
+      "Needs macOS 12 or later.",
+      "Its tooltips are in Spanish or English; a button switches between them."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBExpander"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The JCBExpander window: a wide purple and teal strip with dynamics knobs on the left, a transfer curve and level display in the middle and timing knobs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

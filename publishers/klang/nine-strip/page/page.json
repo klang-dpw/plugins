@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "NineStrip",
+    "maker": "blablack",
+    "tagline": "A whole console channel with meters, built on Airwindows sound.",
+    "summary": "A channel strip that chains console drive, filters, a three-band equalizer and a compressor, with VU metering and large faders.",
+    "description": "NineStrip puts a proven set of Airwindows algorithms behind a panel you can work quickly. Choose the console colour, set the filters, shape the tone and lean into the compressor, top to bottom, in one window.\n\nEach section can be bypassed on its own, so it works as a full channel or as just the part you need.",
+    "features": [
+      "Console modelling with selectable colour and drive",
+      "High-pass and low-pass filters",
+      "Three-band equalizer",
+      "Compressor with speed and character controls",
+      "VU meters for level and gain reduction",
+      "Section bypasses and presets"
+    ],
+    "categories": [
+      "Channel strip",
+      "Compressor",
+      "EQ"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/blablack/nine-strip",
+    "manual": null,
+    "source": "https://github.com/blablack/nine-strip"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The NineStrip window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

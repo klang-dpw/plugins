@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Fire",
+    "maker": "jerryuhoo (Bluewings)",
+    "tagline": "Multiband distortion with deep modulation and a library of sounds.",
+    "summary": "A multiband distortion that splits the spectrum, gives each band its own chain of effects, and lets envelopes, oscillators and macros move all of it.",
+    "description": "Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the parameters.\n\nA large preset library shows what it can do, and four macros keep a complex patch playable. Choose between several skins, from a warm wooden cabinet to plain line art.",
+    "features": [
+      "Up to four bands with independent effect chains",
+      "Many distortion shapes with oversampling",
+      "Envelope followers, oscillators and macros",
+      "External side-chain",
+      "Loudness-matched A/B comparison",
+      "Several interface skins"
+    ],
+    "categories": [
+      "Distortion",
+      "Multiband"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://www.bluewingsmusic.com/fire.html",
+    "manual": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.1/Fire-2.1-User-Manual.pdf",
+    "source": "https://github.com/jerryuhoo/Fire"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Fire window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

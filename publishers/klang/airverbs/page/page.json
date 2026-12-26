@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Airverbs",
+    "maker": "mtyas",
+    "tagline": "Four reverbs at once, and a listener you can move between them.",
+    "summary": "For spaces that change while you listen, from a small room to something that can’t exist. Choose four from 53 reverbs, decide how they feed each other, and drag a point between them to hear more of one or another.",
+    "description": "The four can run side by side, one after another, split by pitch, or split into attacks and sustained sound. The listening point can also circle by itself, in time with the song, so the room slowly turns.\n\nSize, decay and tone move all four at once, and Freeze holds the moment. The reverb can duck under a voice or a beat, every change can be undone, and a finished space can be saved as a recording for other reverbs.",
+    "features": [
+      "53 reverbs to choose from",
+      "Seven ways to connect four of them",
+      "A listener that moves by itself",
+      "Two LFOs and an envelope follower",
+      "Ducking from input, sidechain or beat",
+      "41 presets and full undo"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Sound design",
+      "Modulation"
+    ],
+    "notes": [
+      "Four reverbs at a time can be heavy on the processor. Each panel shows how much its reverb uses.",
+      "The version is 0.78: the maker does not call it finished yet."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/mtyas/airverbs",
+    "manual": null,
+    "source": "https://github.com/mtyas/airverbs"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Airverbs window: a dark metal panel with four groups of coloured knobs around a black screen, where four stars stand over a glowing grid with the listener as a small ring between them.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

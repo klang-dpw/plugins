@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Syrene",
+    "maker": "Xander Taylor",
+    "tagline": "A whole vocal chain, from tuning to reverb, in one small window.",
+    "summary": "For getting a sung or rapped vocal finished without a row of plugins. Load a preset, set the key, or let it find the key for you, and adjust one module at a time.",
+    "description": "Seven modules follow each other: tuning, voice shaping, harmonies, dynamics, warmth, echo and reverb. The tuning can be so gentle that slides and vibrato survive, or as hard and robotic as you like.\n\nHarmonies stay in the key of the song. Echo and reverb duck under the words and come up in the gaps. A live mode keeps the delay short while recording, and a studio mode is there for mixing.",
+    "features": [
+      "Tuning with 11 scales and a key finder",
+      "Harmonies that follow the key",
+      "Compressor, de-esser, gate and a level rider",
+      "Fourteen reverbs and five echoes",
+      "135 presets, many for one module alone",
+      "Live and studio modes"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch",
+      "Reverb"
+    ],
+    "notes": [
+      "It delays the sound by 3 milliseconds in live mode and 12 in studio mode."
+    ]
+  },
+  "links": {
+    "website": "https://xandertaylorx.github.io/syrene/",
+    "manual": null,
+    "source": "https://github.com/xandertaylorx/syrene"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Syrene window, shown three times with different modules: a dark narrow panel with a glowing blue and white orb inside a dial, module names below it and six small knobs at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "REEV-R",
+    "maker": "tiagolr",
+    "tagline": "Convolution reverb with a drawable envelope on the send and the tail.",
+    "summary": "A convolution reverb with patterns you draw: gate the input, duck the tail or swell it in time with the song.",
+    "description": "REEV-R loads impulse responses and lets you stretch, trim, reverse and equalize them. What sets it apart is the pattern editor. One envelope controls what reaches the reverb and another controls what comes out.\n\nDraw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. Twelve patterns can be switched by MIDI notes.",
+    "features": [
+      "Convolution with your own impulse responses",
+      "Stretch, trim, reverse, attack and decay",
+      "Equalizer for tone and for decay",
+      "Drawable envelopes before and after the reverb",
+      "Twelve patterns switched by MIDI",
+      "Audio and MIDI triggers"
+    ],
+    "categories": [
+      "Reverb",
+      "Modulation"
+    ],
+    "notes": [
+      "The Audio Unit fails Apple's validation tool on Intel (a parameter does not keep its value), so Logic Pro may refuse it. The VST3 works."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/reevr",
+    "manual": null,
+    "source": "https://github.com/tiagolr/reevr"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The REEV-R window with a pattern: a rising curve for the reverb over the sound, the impulse’s shape and the controls above. An earlier version",
+      "credit": "tiagolr (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

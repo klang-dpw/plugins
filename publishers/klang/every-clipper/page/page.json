@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Every Clipper",
+    "maker": "Anotr Fuckn Plugn",
+    "tagline": "Nine ways to clip a sound, side by side and at the same loudness.",
+    "summary": "For finding out which kind of clipping suits a drum bus, a bass or a finished mix. Every mode sits behind the same drive knob, and the level can stay equal so you compare the sound and not the volume.",
+    "description": "The modes run from hard and soft clipping through versions that favour the low end or one side of the wave, to folding shapes for sound design. Morph blends two of them.\n\nYou can listen to only what the clipper takes away, let it match the loudness of the input, and end with a limiter that holds the true peak under zero.",
+    "features": [
+      "Nine modes, and a blend of two",
+      "Equal level while you turn the drive",
+      "Listen to what is removed",
+      "Loudness matching",
+      "Loudness and clipping readouts",
+      "True peak limiter at the end"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Limiter",
+      "Mastering"
+    ],
+    "notes": [
+      "Looks for a new version by itself, at most once a day when its window opens. It asks GitHub and sends nothing about you. Turn it off in the menu under ‘Check for updates automatically’.",
+      "Adds about 8.5 ms of delay."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Creme74/Every-Clipper",
+    "manual": "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/docs/manual/Every%20Clipper%20Manual.pdf",
+    "source": "https://github.com/Creme74/Every-Clipper"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Every Clipper window: a brushed grey faceplate with a wide row of green, yellow and red lamps, a small oscilloscope, four cream knobs, green readouts and a red jewel lamp.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

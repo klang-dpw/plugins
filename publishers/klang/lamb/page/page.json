@@ -1,0 +1,43 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "lamb",
+    "maker": "magnetophon",
+    "tagline": "A smooth lookahead limiter and compressor with a moving gain graph.",
+    "summary": "For holding peaks down or levelling a mix or a track while staying clean, or getting dirty on purpose. It looks ahead, so it can ease into each peak.",
+    "description": "Set ratio and threshold, then shape how the gain falls and recovers. Release hold and adaptive release help against distortion and pumping.\n\nAt full lookahead and an infinite ratio it works as a brickwall limiter. With the shortest times it behaves as a clipper. A graph shows the gain as it moves.",
+    "features": [
+      "Limiter, compressor or clipper",
+      "Shaped attack and release",
+      "Release hold",
+      "Adaptive release",
+      "Adjustable stereo link",
+      "Fixed or minimum latency"
+    ],
+    "categories": [
+      "Limiter",
+      "Compressor",
+      "Mastering",
+      "Dynamics"
+    ],
+    "notes": [
+      "It is heavy on the processor.",
+      "In fixed latency mode it delays by 100 ms, so use the minimum mode for playing live.",
+      "It does not limit peaks between samples."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/magnetophon/lamb-rs",
+    "manual": "https://github.com/magnetophon/lamb-rs#readme",
+    "source": "https://github.com/magnetophon/lamb-rs"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The lamb window: a light panel with a large gain reduction graph and level meters on top, and horizontal sliders for gain, attack, release and latency below, beside a curve view.",
+      "credit": "magnetophon (AGPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

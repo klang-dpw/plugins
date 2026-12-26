@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Valentine",
+    "maker": "Tote Bag Labs",
+    "tagline": "Crushed, pumping, saturated compression that likes to be pushed.",
+    "summary": "A compressor and distortion processor for loud, dense and breathing textures, with bit crushing, saturation and a very short path from subtle to extreme.",
+    "description": "Valentine is built for over-use. Turn up Compress and the signal gets louder, denser and dirtier at the same time. Add Crush for digital grit, and Saturate for a rounder kind of distortion.\n\nIt shines on material with some room in it: drums with ambience, or a synth through a reverb, where the release makes the space pump. The wet and dry mix brings it back to parallel compression when you need restraint.",
+    "features": [
+      "Compression, saturation and bit crushing in one path",
+      "Ratio from gentle to effectively infinite",
+      "Output clipping",
+      "Gain-compensated saturation",
+      "Wet and dry mix for parallel use"
+    ],
+    "categories": [
+      "Compressor",
+      "Distortion"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/tote-bag-labs/valentine",
+    "manual": null,
+    "source": "https://github.com/tote-bag-labs/valentine"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Valentine window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WSTD FLANGR",
+    "maker": "Wasted Audio",
+    "tagline": "Wide, sweeping stereo flanging with only a few controls.",
+    "summary": "For that swirling, jet-like sweep on guitars, keys or drums. Set how deep and how fast it moves, and turn the feedback either way for two different colours.",
+    "description": "Speed runs from standing still to 20 sweeps a second, with a switch for finer control of the slow ones. Feedback goes from negative through nothing to positive.\n\nA mix knob blends it with the dry sound, and every knob returns to its starting point on a double click.",
+    "features": [
+      "Stereo",
+      "Speed up to 20 Hz",
+      "Slow and fast ranges",
+      "Positive and negative feedback",
+      "Dry and wet mix"
+    ],
+    "categories": [
+      "Modulation",
+      "Effects"
+    ],
+    "notes": [
+      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_flangr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-flangr"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The WSTD FLANGR window: a dark panel with a plum title bar, round coloured knobs for intensity, speed, feedback and mix, and a small range switch.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

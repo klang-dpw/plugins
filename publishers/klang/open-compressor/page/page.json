@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Open Compressor",
+    "maker": "Hamelatoire",
+    "tagline": "A clear everyday compressor that draws what it is doing.",
+    "summary": "For evening out vocals, gluing drums or blending in a squashed copy. A few knobs cover most jobs, and the curve and history show how much the level is being turned down.",
+    "description": "An advanced view adds knee, detection, stereo link, lookahead and an external sidechain with its own filter. The simple view tells you if a hidden setting is changed.\n\nIt works in mono or stereo, has factory presets to start from, and lets you save your own.",
+    "features": [
+      "Simple and advanced views",
+      "Soft knee and ratios up to infinity",
+      "Auto release and auto makeup",
+      "Sidechain input with high-pass",
+      "Lookahead up to 10 ms",
+      "Wet and dry mix"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics"
+    ],
+    "notes": [
+      "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-compressor/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-compressor"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Open Compressor window: a dark panel with a transfer curve, a gain reduction graph and meters above a row of round knobs.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

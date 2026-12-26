@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Vari-Fuzz",
+    "maker": "CVA Labs",
+    "tagline": "Three old fuzz characters behind one switch.",
+    "summary": "For a guitar or bass that should buzz and sing, from warm and uneven to tight and sharp. Two knobs and a switch are all there is, so you find a sound in seconds.",
+    "description": "The switch chooses the kind of fuzz: the soft, lopsided one of early germanium pedals, the harder silicon one, or one feeding the other.\n\nIt is a pedal and not a whole guitar rig, so put an amp and speaker plugin right after it. Straight into the monitors it sounds bright and harsh, which can also be what you want on a synth or a drum loop.",
+    "features": [
+      "Three fuzz characters",
+      "Fuzz and volume",
+      "Bypass switch",
+      "Works in stereo"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Guitar"
+    ],
+    "notes": [
+      "Made to be followed by an amp and speaker plugin.",
+      "The lamp lights when the pedal is bypassed, not when it is on.",
+      "Only VST3, so Logic Pro and GarageBand can’t load it."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/cva-labs/vari-fuzz",
+    "manual": "https://github.com/cva-labs/vari-fuzz/blob/v1.0.0/docs/USER_GUIDE.md",
+    "source": "https://github.com/cva-labs/vari-fuzz"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Vari-Fuzz window: a dark blue pedal on a white ground with two black knobs, a small metal switch with three positions, a round footswitch and its name in turquoise.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

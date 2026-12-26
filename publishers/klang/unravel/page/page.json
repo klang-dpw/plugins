@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Unravel",
+    "maker": "ZQ SFX",
+    "tagline": "Pulls a sound apart into tones, hits and noise, then lets you remix them.",
+    "summary": "For softening drum attacks, turning down hiss or keeping only the breath and texture of a recording. It splits the sound into three streams as it plays.",
+    "description": "Drag one point on a pad to balance the sustained tones against the noise, and use a fader for the hits. Each stream can be soloed or muted.\n\nWith all three at zero the sound comes out as it went in. Separation, focus, floor and brightness tune the split, and you can save your own presets.",
+    "features": [
+      "Tonal, transient and noise streams",
+      "Balance pad with zoom",
+      "Solo and mute for each",
+      "Eight factory presets",
+      "A and B comparison",
+      "Exact rebuild at unity"
+    ],
+    "categories": [
+      "Spectral",
+      "Sound design",
+      "Utility"
+    ],
+    "notes": [
+      "It asks the maker’s page once a day for a newer version when its window opens; you can turn this off in the About box.",
+      "An open report says the HQ button does not work on Mac."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/themightyzq/unravel-vst",
+    "manual": "https://github.com/themightyzq/unravel-vst/blob/v1.7.0/docs/USER_GUIDE.md",
+    "source": "https://github.com/themightyzq/unravel-vst"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Unravel window: a preset menu and spectrum display on top, a large square pad for tones against noise with a transient fader beside it, four knobs and solo and mute buttons below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

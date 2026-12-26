@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "JCBImager",
+    "maker": "Coeval",
+    "tagline": "A stereo width tool that works on three frequency bands.",
+    "summary": "For narrowing the low end and opening up the top of a mix or a bus. Each of the three bands has its own width and position, with solo and mute to hear what you are changing.",
+    "description": "Move the two crossover points to decide where the bands meet. A goniometer, correlation and balance meters and a spectrum show what happens to the stereo image.\n\nIt can also read and write XY or mid and side signals. A dry and wet knob blends it with the original.",
+    "features": [
+      "Three bands with adjustable crossovers",
+      "Width and position per band",
+      "Solo and mute per band",
+      "Goniometer and correlation meter",
+      "XY and mid/side conversion",
+      "A/B comparison"
+    ],
+    "categories": [
+      "Stereo",
+      "Mastering",
+      "Utility"
+    ],
+    "notes": [
+      "The greyed buttons for oversampling, dual mono, mid/side and MIDI are not built yet.",
+      "Needs macOS 12 or later.",
+      "Its tooltips are in Spanish or English; a button switches between them."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBImager"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The JCBImager window: a wide purple and teal strip with a spectrum on the left, large LOW, MID and HIGH knobs in the middle and a goniometer on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

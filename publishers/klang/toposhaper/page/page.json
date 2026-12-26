@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Toposhaper",
+    "maker": "Ankalot",
+    "tagline": "A distortion that bends the shape between a sound’s own peaks.",
+    "summary": "For distortion that keeps the outline of a sound while its inside changes, from a gentle roundness to full ruin. You draw the bend on a blackboard and watch the result on a small oscilloscope.",
+    "description": "It finds the high and low points of the wave, pins them where they are, and reshapes only what lies between. Threshold decides which points count, so fine detail can stay or turn into texture.\n\nSmoothing calms the parts between the points before they are bent, and folding lets the curve turn back on itself. A few presets show the range.",
+    "features": [
+      "Curve you draw by hand",
+      "Threshold for which peaks are kept",
+      "Two kinds of smoothing",
+      "Optional folding",
+      "Oversampling up to 8 times",
+      "Oscilloscope that marks the pinned points"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Sound design"
+    ],
+    "notes": [
+      "Adds a delay of 2048 samples, so it is better for mixing than for playing through live."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Ankalot/Toposhaper",
+    "manual": null,
+    "source": "https://github.com/Ankalot/Toposhaper"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Toposhaper window: a drawn laboratory with a sleeping cat on a shelf, a green blackboard holding the curve, three coloured flasks as controls and an oscilloscope showing the wave.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

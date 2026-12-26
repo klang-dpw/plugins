@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ZL Spectrum Equalizer",
+    "maker": "ZL Audio",
+    "tagline": "A dynamic equalizer that reacts frequency by frequency.",
+    "summary": "A linear-phase equalizer whose dynamic bands work inside the spectrum, taming resonances where they appear instead of turning down the whole band.",
+    "description": "ZL Spectrum Equalizer looks like its sibling, but its dynamics run in the frequency domain. A dynamic band follows each part of the spectrum on its own, so a harsh note can be controlled while its neighbours stay untouched.\n\nUse it on bright vocals, ringing drums and dense mixes. Resolution, smoothing and tilt decide how surgical it is and how much latency it adds.",
+    "features": [
+      "Up to 24 linear-phase bands",
+      "Per-frequency dynamics with threshold, attack and release",
+      "Ten filter types and five stereo modes",
+      "Selectable spectral resolution",
+      "Side-chain smoothing and tilt"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Spectral"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlspeceq/",
+    "manual": "https://zl-audio.github.io/plugins/zlspeceq/manual/",
+    "source": "https://github.com/ZL-Audio/ZLSpectrumEqualizer"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ZL Spectrum Equalizer window with a few bands set",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

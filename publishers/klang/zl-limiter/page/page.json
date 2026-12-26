@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ZL Limiter",
+    "maker": "ZL Audio",
+    "tagline": "A true-peak limiter with a clear view of every peak.",
+    "summary": "An early but capable limiter with true-peak control, lookahead, adaptive recovery and a scrolling display of gain reduction and loudness.",
+    "description": "ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.\n\nThe project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.",
+    "features": [
+      "True-peak limiting",
+      "Oversampling up to 32x",
+      "Adjustable lookahead and adaptive recovery",
+      "Channel link control to preserve width",
+      "Scrolling waveform and loudness metering"
+    ],
+    "categories": [
+      "Limiter",
+      "Mastering"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads.",
+      "The project calls this plugin a work in progress."
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zllimiter/",
+    "manual": "https://zl-audio.github.io/plugins/zllimiter/manual/",
+    "source": "https://github.com/ZL-Audio/ZLLimiter"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ZL Limiter window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

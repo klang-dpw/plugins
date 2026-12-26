@@ -1,0 +1,36 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Chameleon",
+    "maker": "GuitarML",
+    "tagline": "One vintage-style amp head with three distinct voices.",
+    "summary": "A neural model of a vintage-style guitar head with three channels: clean green, crunchy gold and high-gain red.",
+    "description": "Chameleon is the opposite of a model library. It offers one amp with three voices and a conventional front panel: gain, bass, middle, treble, presence and master. Choose a colour and play.\n\nAdd a cabinet after it, or load one inside the plugin, and it sits comfortably at the start of a guitar chain.",
+    "features": [
+      "Red, gold and green channels",
+      "Gain, three-band tone, presence and master",
+      "Neural network core",
+      "Cabinet impulse response support",
+      "Light on the processor"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://guitarml.com/",
+    "manual": null,
+    "source": "https://github.com/GuitarML/Chameleon"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Chameleon window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

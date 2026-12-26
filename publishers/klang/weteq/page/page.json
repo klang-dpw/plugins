@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "WetEQ",
+    "maker": "Yonie",
+    "tagline": "A four band equalizer in the spirit of a classic mixing desk.",
+    "summary": "For broad, musical tone shaping on single tracks or groups. Four bands with high and low cut filters let you clean up and lift a sound, and pushing the input adds grit.",
+    "description": "The two middle bells get narrower or wider as you change the gain, so small moves stay gentle and big ones stay focused.\n\nSaturation and a little crosstalk add to the desk feel, and it adds no delay. It is easy to read, so you can work quickly and go by ear on any track.",
+    "features": [
+      "Low shelf, two mid bells and high shelf",
+      "High pass and low pass filters",
+      "Bandwidth that follows the gain",
+      "Stepped input drive up to 20 dB",
+      "No added latency"
+    ],
+    "categories": [
+      "EQ",
+      "Saturation"
+    ],
+    "notes": [
+      "The input drive is not level compensated, so turning it up also gets louder."
+    ]
+  },
+  "links": {
+    "website": "https://wetvst.com/weteq/",
+    "manual": null,
+    "source": "https://github.com/yonie/weteq"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The WetEQ window: a tall dark panel with a level meter, gain and filter knobs on the left and four coloured pairs of band knobs on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

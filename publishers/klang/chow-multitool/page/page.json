@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ChowMultiTool",
+    "maker": "chowdsp",
+    "tagline": "A pocket knife of audio tools behind one menu.",
+    "summary": "A set of practical tools in one plugin: equalizers, a signal generator, a waveshaper, a band splitter and several precise filters.",
+    "description": "ChowMultiTool collects the small things that rarely justify their own plugin. Select a tool from the menu and the window becomes an equalizer, a drawable waveshaper, a test-tone generator or a band splitter.\n\nIt opens on its title page with no tool selected, so it does nothing until you ask. Presets are stored per tool.",
+    "features": [
+      "Digital and analog-style equalizers",
+      "Drawable waveshaper",
+      "Signal generator",
+      "Band splitter",
+      "Brick-wall and state-variable filters"
+    ],
+    "categories": [
+      "Utility",
+      "EQ",
+      "Filter"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": null,
+    "source": "https://github.com/Chowdhury-DSP/ChowMultiTool"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ChowMultiTool window with its equalizer open: a white curve through eight coloured points",
+      "credit": "chowdsp (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

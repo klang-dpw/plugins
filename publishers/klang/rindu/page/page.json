@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Rindu",
+    "maker": "Clay Shentrup",
+    "tagline": "A clean guitar amp for chime and glass, with echoes and a hall behind it.",
+    "summary": "For clean, layered guitar that rings and hangs in the air, up to a crunch at the edges. One amp covers three characters, and you move between them with the knobs, not with a switch.",
+    "description": "The amp was designed as a circuit first, and the plugin follows that circuit sample by sample, down to a power supply that sags when you play hard. A pedal with overdrive and fuzz sits in front of it.\n\nBehind it come a wide chorus, a delay that ages from clear to worn tape, and a long reverb with an octave above. Swell fades each note in.",
+    "features": [
+      "One amp from clean chime to crunch",
+      "Overdrive and fuzz pedal",
+      "Chorus from wide to deep",
+      "Delay that ages into tape",
+      "Reverb with shimmer",
+      "Eight presets"
+    ],
+    "categories": [
+      "Effects",
+      "Amp",
+      "Guitar",
+      "Ambient"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://clayshentrup.github.io/rindu/",
+    "manual": null,
+    "source": "https://github.com/ClayShentrup/rindu"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Rindu window: a midnight blue panel crossed by fine golden cracks, with golden rings around rows of knobs for the pedal, the amp, and the chorus, echo and reverb.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

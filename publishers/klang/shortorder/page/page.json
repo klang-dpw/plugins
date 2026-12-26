@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ShortOrder",
+    "maker": "Yacht Pockets",
+    "tagline": "Turns a guitar into a one note synth that answers within a few milliseconds.",
+    "summary": "For playing synth leads and basses straight from a guitar without a special pickup. Each note snaps to the nearest semitone, and you can trade low range for a quicker response.",
+    "description": "A large knob sets the delay, and a picture of the neck shows which frets can be heard at that setting. Lower notes come back by dropping the voice by up to three octaves.\n\nThere are eight wave shapes, controls for how notes glide and fade, a freeze that holds recent notes into a chord, and harmony in a key you choose.",
+    "features": [
+      "Latency you set, shown in milliseconds",
+      "Fretboard view of the playable range",
+      "Eight wave shapes",
+      "Down to three octaves below",
+      "Chord freeze",
+      "Harmony in a chosen key"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Pitch"
+    ],
+    "notes": [
+      "Follows one note at a time. Use a clean, dry guitar signal tuned to A440.",
+      "A small buffer in your audio settings matters, or the host’s own delay hides the quick response.",
+      "The sound is mono, sent to both sides."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/duncanwold/ShortOrder"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ShortOrder window: a pale panel with a large latency knob, a guitar neck of green and grey dots, and buttons for note shape, wave, octave and chords.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

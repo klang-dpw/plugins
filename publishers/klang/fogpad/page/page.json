@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Fogpad",
+    "maker": "igorski.nl",
+    "tagline": "A reverb you can freeze, pitch, filter and wear down to dust.",
+    "summary": "An ambient reverb whose reflections can be frozen, filtered, pitch-shifted and slowly disintegrated.",
+    "description": "Fogpad is a reverb for texture rather than rooms. Hold a chord in the freeze, detune it, then let the bit crusher and filter eat away at what remains.\n\nThe hand-drawn panel has few labels you will recognise and no wrong settings. Try it as a send on something plain.",
+    "features": [
+      "Freeze for endless reflections",
+      "Pitch shifting of the reverb",
+      "Filter with modulation",
+      "Bit crushing before or after the reverb",
+      "Separate dry and wet levels"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/download/fogpad",
+    "manual": null,
+    "source": "https://github.com/igorski/fogpad"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Fogpad window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

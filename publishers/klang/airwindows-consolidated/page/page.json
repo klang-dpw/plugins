@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Airwindows Consolidated",
+    "maker": "Airwindows and baconpaul",
+    "tagline": "Hundreds of characterful effects from one developer, in a single plugin.",
+    "summary": "A browser for the whole Airwindows collection: consoles, tapes, reverbs, compressors, dithers and oddities, each with its own notes from the author.",
+    "description": "Airwindows is known for small effects that each do one thing with conviction. This plugin gathers all of them behind one interface with search, favourites, collections and the author's own explanation beside the controls.\n\nThere are no meters and no graphs to steer by, which is the point. Pick one, read what it is for, and listen.",
+    "features": [
+      "The complete Airwindows collection in one plugin",
+      "Browse by category or search by name",
+      "Author's notes shown beside each effect",
+      "Favourites and curated collections",
+      "Resizable interface with light and dark modes"
+    ],
+    "categories": [
+      "Collection",
+      "Saturation",
+      "EQ",
+      "Compressor",
+      "Reverb"
+    ],
+    "notes": [
+      "Its maker replaces the download every few days and keeps no older one. Klang keeps this one, with its source."
+    ]
+  },
+  "links": {
+    "website": "https://www.airwindows.com/",
+    "manual": "https://github.com/baconpaul/airwin2rack/blob/main/doc/manualdaw.md",
+    "source": "https://github.com/baconpaul/airwin2rack"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Airwindows Consolidated window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,37 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ZeroEQ",
+    "maker": "Jun Murakami",
+    "tagline": "An equaliser with eleven fixed bands, a live spectrum and no added delay.",
+    "summary": "For shaping a mix, a voice or a live feed by dragging points on the spectrum. The bands are always in the same places, so your hands learn where everything is.",
+    "description": "There are two high-pass filters, a low shelf, six bells, a high shelf and a low-pass, each with its own colour. Drag a point for pitch and gain, and scroll over it for width or slope.\n\nThe spectrum before and after is drawn behind the curve, and can be switched off. An output fader and level meters sit at the side.",
+    "features": [
+      "Eleven fixed bands",
+      "No added latency",
+      "Slopes from 6 to 48 dB per octave",
+      "Spectrum before and after",
+      "Five vertical scales",
+      "Output gain and meters"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://jun-murakami.web.app/apps/zeroeq",
+    "manual": null,
+    "source": "https://github.com/Jun-Murakami/ZeroEQ"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ZeroEQ window: a spectrum with an equaliser curve and coloured points, a row of coloured band knobs underneath, and an output meter and fader on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

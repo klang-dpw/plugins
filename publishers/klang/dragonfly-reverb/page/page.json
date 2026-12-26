@@ -1,0 +1,55 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Dragonfly Reverb",
+    "maker": "Michael Willis",
+    "tagline": "Four focused reverbs: hall, room, plate and early reflections.",
+    "summary": "A suite of four reverb plugins, each tuned for one kind of space, with presets, a decay display and straightforward controls.",
+    "description": "Dragonfly Reverb splits reverb into four plugins instead of hiding modes in a menu. Hall is wide and long, Room places a source in a believable space, Plate is bright and dense, and Early Reflections adds placement without a tail.\n\nEvery plugin shows how the decay spreads over frequency and opens with a list of well-named presets. They are light enough to use several in one session.",
+    "features": [
+      "Hall, Room, Plate and Early Reflections as separate plugins",
+      "Frequency-dependent decay display",
+      "Presets grouped by size and character",
+      "Separate dry, early and late levels",
+      "High and low damping with crossover"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": [
+      "No Audio Unit is published, so Logic Pro cannot use it."
+    ]
+  },
+  "links": {
+    "website": "https://michaelwillis.github.io/dragonfly-reverb/",
+    "manual": null,
+    "source": "https://github.com/michaelwillis/dragonfly-reverb"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Dragonfly Hall Reverb window at its default settings",
+      "credit": "Klang"
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The Dragonfly Room Reverb window at its default settings",
+      "credit": "Klang"
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The Dragonfly Plate Reverb window at its default settings",
+      "credit": "Klang"
+    },
+    {
+      "file": "window-4.webp",
+      "role": "interface",
+      "alt": "The Dragonfly Early Reflections window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

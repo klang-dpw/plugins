@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "InstaWidth",
+    "maker": "Ariel Hartung",
+    "tagline": "Stereo width in three bands, with the low end kept in mono.",
+    "summary": "For widening or narrowing a mix or a bus without losing the centre. Each of three bands gets its own width, and a scope and correlation meter show what happens in mono.",
+    "description": "It works on the difference between left and right, so the middle stays as it was. A second low cut on that difference holds kick and bass in the centre, and a de-esser tames sharp sounds at the sides.\n\nChoose minimum phase for no added delay, or linear phase with a choice of precision. A tilt control leans the sides darker or brighter, and an automatic guard can rein in width that would cancel in mono.",
+    "features": [
+      "Width in three bands",
+      "Mono low end",
+      "Side de-esser and tilt",
+      "Minimum or linear phase",
+      "Scope and correlation meter",
+      "Automatic mono guard"
+    ],
+    "categories": [
+      "Effects",
+      "Stereo",
+      "Mastering",
+      "Metering"
+    ],
+    "notes": [
+      "Linear phase adds delay, from about 6 ms to over 100 ms at the higher settings."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/hariel1985/InstaWidth"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The InstaWidth window: a dark panel with a green stereo scope on the left, width, crossover and de-esser knobs on the right and correlation bars along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

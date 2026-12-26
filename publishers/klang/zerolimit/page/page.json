@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ZeroLimit",
+    "maker": "Jun Murakami",
+    "tagline": "A limiter that adds no delay, for streaming, live work and masters.",
+    "summary": "For holding a mix or a voice under a ceiling when any delay would be heard, as in a live stream or monitoring. You mostly set the threshold and the output.",
+    "description": "It can work on the whole sound or split it into three, four or five bands, with the crossovers already chosen. The release can set itself, and lowering the threshold raises the level to match.\n\nMeters show what goes in, what comes out and how much is held back, in peak, average or loudness. A scrolling waveform view shows the same over time.",
+    "features": [
+      "No added latency",
+      "Single band or 3, 4 or 5 bands",
+      "Automatic release",
+      "Automatic makeup gain",
+      "Peak, RMS and loudness meters",
+      "Waveform view"
+    ],
+    "categories": [
+      "Limiter",
+      "Mastering",
+      "Dynamics"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://jun-murakami.web.app/apps/zerolimit",
+    "manual": null,
+    "source": "https://github.com/Jun-Murakami/ZeroLimit"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ZeroLimit window: a threshold fader on the left, an output fader on the right, tall input, reduction and output meters between them, and multiband settings below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}
