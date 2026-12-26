@@ -1,0 +1,169 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kata",
+  "revision": 1,
+  "product": {
+    "name": "KATA",
+    "maker": "Kimina",
+    "tagline": "Cuts a loop into pieces and shuffles them into new patterns.",
+    "summary": "For getting a fresh beat out of a loop you already like. Drop it in, press Shuffle until something hits, lock the steps you want to keep and shuffle the rest, always in time with your song.",
+    "description": "Up to four loops can be mixed, matched to your tempo and key. A map at the side shows every piece as a star, bright ones high and heavy ones low, and you can drag them into the pattern or play them from the keyboard.\n\nSteps can go to two racks of effects. On a Mac it also takes the sound and pictures of a video, cuts both to the pattern and saves the result. Patterns can be dragged straight into your song as audio or MIDI.",
+    "features": [
+      "Up to four loops at once",
+      "Shuffle by style, with locked steps",
+      "Cuts at the hits, by loudness or on a grid",
+      "Two effect racks",
+      "Video cut to the pattern",
+      "Drag out as WAV, MIDI or MP4"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Sequencer",
+      "Drums"
+    ],
+    "notes": [
+      "It is an instrument: put it on a MIDI track. It is silent until you give it a loop.",
+      "Videos are linked, not copied into the song. If you move one, its sound still plays but the pictures must be loaded again.",
+      "VST3 and CLAP only, for macOS 13 or later."
+    ]
+  },
+  "links": {
+    "website": "https://kimina.co.ke/kata.html",
+    "manual": "https://kimina.co.ke/manuals/kata.html",
+    "source": "https://github.com/Kimina-Santuri/kata"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Kimina-Santuri/kata/blob/v2.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JetBrains Mono and Space Grotesk fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "3fb469c4cc3792f80a57f073f99746fe8b686dec06fb12db0dfe3393f605c5e2",
+      "bytes": 78342,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 909,
+      "alt": "The KATA window: a white page with a sliced waveform at the top, a row of pattern steps below, a large orange Shuffle button and a side panel where the slices are joined like stars.",
+      "credit": "Kimina (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "2.3.0",
+    "tag": "v2.3.0",
+    "publishedAt": "2026-12-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "KATA",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "KATA.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 13868370,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "org.kimina.kata",
+            "name": "KATA",
+            "plugin": "KATA"
+          }
+        ]
+      },
+      {
+        "name": "KATA.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 13868370,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "4b696d696e614b617461536c69636572",
+            "name": "KATA",
+            "plugin": "KATA"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 13042200,
+          "sha256": "6840a431e9b1a7a6cad2f9cc6f5a3cfe9f3c5910ac0c9d751eddf357c801d8c3",
+          "url": "https://github.com/Kimina-Santuri/kata/releases/download/v2.3.0/KATA-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "KATA.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "KATA.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Kimina-Santuri/kata",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Kimina-Santuri/kata"
+      }
+    ]
+  }
+}
