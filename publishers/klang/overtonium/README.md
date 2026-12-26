@@ -2,24 +2,24 @@
 
 # Overtonium
 
-**Thirty-two sine waves on a mixing desk.**
+**An additive synth laid out as a mixing desk with one channel per harmonic.**
 
-![The Overtonium window: a mixer with thirty-two coloured channels](<1/media/overtonium.webp>)
+![The Overtonium window: a dark mixer with 32 narrow colourful channel strips of small knobs and faders, a noise channel at the right and effect controls along the top.](<2/media/overtonium.webp>)
 
-Build a sound one harmonic at a time, each with its own level, tuning, envelope and movement. Good for organs, glassy pads and tones that slowly come apart into chords.
+For organs, bells, glassy pads and slowly moving drones built harmonic by harmonic. There are 32 channels, each a single sine with its own tuning, envelope and movement, set out like a mixer.
 
-An additive synthesizer usually hides its many parts. This one lays them out as a mixer: a channel for each harmonic, coloured by its interval, with the same controls on every strip.
+A tune control on each channel slides it between the keyboard’s notes and the pure harmonic, so one stack can be a single rich tone or a chord. A noise channel sits beside them.
 
-Start with the tuning knobs. At one end every harmonic fits the note exactly and they melt into one tone; at the other each moves to the nearest key of the piano, and the same sound opens into a chord. Resonating strings, echo, reverb and a choice of output colours come after the mixer.
+A resonator, echo, reverb and output colouring finish the sound. It follows expressive controllers, reads scale files, and ships with a set of factory presets.
 
 ## What it offers
 
-- 32 harmonics, each a full channel
-- From pure to piano tuning on one knob
-- Historical, adaptive and Scala tunings
-- Resonator, echo, reverb and output colours
+- 32 sine partials, each with its own channel
+- Envelope, pitch and level modulation per channel
+- Continuous tuning from tempered to pure
+- Resonator, echo and reverb
+- MPE and custom scales
 - 54 factory presets
-- MPE
 
 ## Facts
 
@@ -27,12 +27,12 @@ Start with the tuning knobs. At one end every harmonic fits the note exactly and
 | --- | --- |
 | Maker | Dehli Musikk |
 | Offered by | Klang, which has other people’s plugins |
-| Type | Instrument: Synthesizer, Sound design |
+| Type | Instrument: Synthesizer, Ambient, Sound design |
 | Licence | [AGPL-3.0](<https://github.com/benjamindehli/overtonium/blob/v1.20.0/LICENSE>) |
-| Parts under other terms | JUCE: AGPL-3.0 |
+| Parts under other terms | JUCE 9: AGPL-3.0; MTS-ESP client: 0BSD; clap-juce-extensions: MIT |
 | Version | 1.20.0, of 2026-12-17 |
 | Website | [benjamindehli.github.io/overtonium/](<https://benjamindehli.github.io/overtonium/>) |
-| Manual | [benjamindehli.github.io/overtonium/controls/](<https://benjamindehli.github.io/overtonium/controls/>) |
+| Manual | [benjamindehli.github.io/overtonium/playing/](<https://benjamindehli.github.io/overtonium/playing/>) |
 | Source | [github.com/benjamindehli/overtonium](<https://github.com/benjamindehli/overtonium>) |
 | Formats | CLAP, AU, VST3 |
 | Its maker also has | Standalone |
@@ -40,12 +40,11 @@ Start with the tuning knobs. At one end every harmonic fits the note exactly and
 | Newer versions are looked for at | [github.com/benjamindehli/overtonium](<https://github.com/benjamindehli/overtonium>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/overtonium`, revision 1 |
+| Package | `klang/overtonium`, revision 2 |
 
 ## Good to know
 
-- The first time its window opens it asks whether it may look for updates. It stays offline unless you say yes.
-- It has more than 900 controls, so a host’s list of them is long.
+- The window holds a great many small controls and suits a large screen.
 
 ## Without an installer
 

@@ -1,61 +1,70 @@
 {
   "format": "klang-package/1",
   "id": "klang/overtonium",
-  "revision": 1,
+  "revision": 2,
   "product": {
     "name": "Overtonium",
     "maker": "Dehli Musikk",
-    "tagline": "Thirty-two sine waves on a mixing desk.",
-    "summary": "Build a sound one harmonic at a time, each with its own level, tuning, envelope and movement. Good for organs, glassy pads and tones that slowly come apart into chords.",
-    "description": "An additive synthesizer usually hides its many parts. This one lays them out as a mixer: a channel for each harmonic, coloured by its interval, with the same controls on every strip.\n\nStart with the tuning knobs. At one end every harmonic fits the note exactly and they melt into one tone; at the other each moves to the nearest key of the piano, and the same sound opens into a chord. Resonating strings, echo, reverb and a choice of output colours come after the mixer.",
+    "tagline": "An additive synth laid out as a mixing desk with one channel per harmonic.",
+    "summary": "For organs, bells, glassy pads and slowly moving drones built harmonic by harmonic. There are 32 channels, each a single sine with its own tuning, envelope and movement, set out like a mixer.",
+    "description": "A tune control on each channel slides it between the keyboard’s notes and the pure harmonic, so one stack can be a single rich tone or a chord. A noise channel sits beside them.\n\nA resonator, echo, reverb and output colouring finish the sound. It follows expressive controllers, reads scale files, and ships with a set of factory presets.",
     "features": [
-      "32 harmonics, each a full channel",
-      "From pure to piano tuning on one knob",
-      "Historical, adaptive and Scala tunings",
-      "Resonator, echo, reverb and output colours",
-      "54 factory presets",
-      "MPE"
+      "32 sine partials, each with its own channel",
+      "Envelope, pitch and level modulation per channel",
+      "Continuous tuning from tempered to pure",
+      "Resonator, echo and reverb",
+      "MPE and custom scales",
+      "54 factory presets"
     ],
     "categories": [
       "Instrument",
       "Synthesizer",
+      "Ambient",
       "Sound design"
     ],
     "notes": [
-      "The first time its window opens it asks whether it may look for updates. It stays offline unless you say yes.",
-      "It has more than 900 controls, so a host’s list of them is long."
+      "The window holds a great many small controls and suits a large screen."
     ]
   },
   "links": {
     "website": "https://benjamindehli.github.io/overtonium/",
-    "manual": "https://benjamindehli.github.io/overtonium/controls/",
+    "manual": "https://benjamindehli.github.io/overtonium/playing/",
     "source": "https://github.com/benjamindehli/overtonium"
   },
   "licence": {
     "plugin": "AGPL-3.0",
     "source": "AGPL-3.0",
     "texts": [
-      "https://github.com/benjamindehli/overtonium/blob/v1.20.0/LICENSE"
+      "https://github.com/benjamindehli/overtonium/blob/v1.20.0/LICENSE",
+      "https://github.com/benjamindehli/overtonium/blob/v1.20.0/ThirdParty/MTS-ESP/LICENSE"
     ],
     "mustAccept": false,
     "copyright": null,
     "thirdParty": [
       {
-        "name": "JUCE",
+        "name": "JUCE 9",
         "licence": "AGPL-3.0"
+      },
+      {
+        "name": "MTS-ESP client",
+        "licence": "0BSD"
+      },
+      {
+        "name": "clap-juce-extensions",
+        "licence": "MIT"
       }
     ]
   },
   "media": [
     {
-      "sha256": "13346f2ffce9bd6a27e745b7df7afbfebba881c1121014d5d428e4f23cdea210",
-      "bytes": 265306,
+      "sha256": "b34d0ef5a7537a1a7932f49d7d77e7a9bb109b615c29fb133c8053ded38bc7a8",
+      "bytes": 289846,
       "type": "image/webp",
       "role": "interface",
       "width": 1350,
-      "height": 943,
-      "alt": "The Overtonium window: a mixer with thirty-two coloured channels",
-      "credit": "Klang"
+      "height": 1010,
+      "alt": "The Overtonium window: a dark mixer with 32 narrow colourful channel strips of small knobs and faders, a noise channel at the right and effect controls along the top.",
+      "credit": "Dehli Musikk (AGPL-3.0)"
     }
   ],
   "release": {
@@ -187,10 +196,6 @@
       {
         "title": "The project",
         "url": "https://github.com/benjamindehli/overtonium"
-      },
-      {
-        "title": "Its website",
-        "url": "https://benjamindehli.github.io/overtonium/"
       }
     ]
   }
