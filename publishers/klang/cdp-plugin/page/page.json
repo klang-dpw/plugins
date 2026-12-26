@@ -1,0 +1,45 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Composer's Desktop Plug-in",
+    "maker": "Oliver Larkin",
+    "tagline": "Wire hundreds of strange sound transformations together, and play the result.",
+    "summary": "For sounds nobody has a preset for. Load a recording or generate a tone, send it through a chain of small windows, and play what comes out from the keyboard.",
+    "description": "It puts a well-known collection of experimental sound programs, decades in the making, into one friendly window. Each program is a box with its own settings; draw a cable from one to the next, press Run, and see and hear the outcome.\n\nIt works on sound files rather than live, so there is no hurry: a transformation may take a moment, and the result is then ready under your fingers. Ready-made recipes show where to begin, and every program has its help beside it.",
+    "features": [
+      "Hundreds of transformations as boxes you connect",
+      "Your own processors, written in Faust",
+      "Curves drawn over time for most settings",
+      "Results played from the keyboard",
+      "Ready-made recipes and built-in help",
+      "Finished sounds dragged out as files"
+    ],
+    "categories": [
+      "Instrument",
+      "Sound design",
+      "Sampler"
+    ],
+    "notes": [
+      "It needs macOS 15 or later.",
+      "It makes no sound when it opens. Load or generate a sound, then press Run.",
+      "It works on recordings, not on the sound passing through a track.",
+      "Your DAW lists it as cdp-plugin.",
+      "Save your patch as a file as well: an earlier version lost it when its window was closed.",
+      "It goes online only if you give it the web address of a sound."
+    ]
+  },
+  "links": {
+    "website": "https://cdp-wasm-suite.github.io/",
+    "manual": null,
+    "source": "https://github.com/cdp-wasm-suite/cdp-plugin"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Composer's Desktop Plug-in window: a menu bar over a green desktop with a Source box and an Output box",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

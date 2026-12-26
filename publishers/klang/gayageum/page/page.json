@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "GayageumSynth",
+    "maker": "Decidedly",
+    "tagline": "A modelled gayageum, the Korean zither with twelve strings and movable bridges.",
+    "summary": "For plucked lines with the colour of a gayageum, without any samples. Play the twelve strings as they are tuned on the instrument, or play freely across the keyboard.",
+    "description": "In Traditional mode an octave of keys plays the twelve strings, and a fader for each moves its bridge to set the pitch. Free Play gives every note its own pitch, up to sixteen at once, with an optional detuned second string.\n\nDamping, body resonance and the sharpness of the pluck shape the tone.",
+    "features": [
+      "Twelve strings with movable bridges",
+      "Free Play with 16 voices",
+      "Body resonance and damping",
+      "Blend from soft to bright plucks",
+      "Detuned double strings in Free Play"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": [
+      "In Traditional mode only the keys C4 to B4 make sound."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/dhilowitz/GayageumSynth"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The GayageumSynth window: a title bar with a switch between two play modes, twelve upright faders, one for each string’s bridge, and knobs for damping, body and pluck.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

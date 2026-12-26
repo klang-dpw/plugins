@@ -1,0 +1,42 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "INTERSECT",
+    "maker": "tucktuckg00se",
+    "tagline": "Chop loops and songs into slices, and play them from the keys.",
+    "summary": "For beats and flips made out of recordings. Draw slices, tap them in while the sample plays, or let it find the hits, then give any slice its own pitch, filter and envelope.",
+    "description": "A sample’s settings hold for all of its slices until you lock one on a single slice, so changes stay quick. Three stretching engines keep a loop in time with your project, or play a slice up and down the keyboard.\n\nIt can also split a song into stems on your own computer, and keep them together so that one key plays the same slice of all of them.",
+    "features": [
+      "Slicing by hand, by ear or by transient",
+      "Three time and pitch engines",
+      "Pitch, filter and envelope for each slice",
+      "Stem separation on your own Mac",
+      "Up to 64 samples and 16 stereo outputs",
+      "Slice patterns dragged out as MIDI"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads.",
+      "Stem separation downloads a model and a program the first time you use it.",
+      "Importing from a web address downloads and runs other programs, yt-dlp among them. macOS does not check those programs. Only import what you may use.",
+      "It asks GitHub for a newer version when you open its settings."
+    ]
+  },
+  "links": {
+    "website": "https://tucktuckg00se.github.io/INTERSECT/",
+    "manual": "https://tucktuckg00se.github.io/INTERSECT/interface/",
+    "source": "https://github.com/tucktuckg00se/INTERSECT"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The INTERSECT window with a drum loop cut into eight slices",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

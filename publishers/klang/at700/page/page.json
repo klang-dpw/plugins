@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "AT700",
+    "maker": "Audio Tools",
+    "tagline": "A wall of a modular synth with its own three-row sequencer.",
+    "summary": "For patching your own voice from the ground up and letting a sequencer play it for minutes on end. It recreates the main console and sequencer of a large Japanese modular system of 1976.",
+    "description": "Cables run between oscillators, filters, amplifiers, a spring reverb and a phaser, much of it already connected inside so a sound comes without patching. The keyboard can play two notes at once.\n\nThe sequencer has three rows of twelve steps, or one line of thirty-six. You can zoom to one cabinet or see them all.",
+    "features": [
+      "Three oscillators, two filters, two amplifiers",
+      "137 sockets with cables",
+      "Sequencer of 3 x 12 or 36 steps",
+      "Spring reverb and eight-stage phaser",
+      "Up to 8 voices",
+      "31 presets and a blank start"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "Sequencer"
+    ],
+    "notes": [
+      "Eight voices at high quality can use a third of a processor core on some computers."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at700/",
+    "manual": "https://audiotools.com.ar/at700/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The AT700 window: a tall black modular panel with rows of sockets, sliders, knobs and two meters, crossed by red, blue and yellow cables.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

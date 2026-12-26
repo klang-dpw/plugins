@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "OB-Xf",
+    "maker": "Surge Synth Team",
+    "tagline": "Big, brassy, slightly unstable polysynth sound.",
+    "summary": "A polyphonic analog-style synthesizer for wide pads, brass and strings, with per-voice variation that keeps chords alive.",
+    "description": "OB-Xf continues a much-loved open instrument inspired by the great American polysynths. Two oscillators and a multimode filter sound large without effort, and small differences between voices give chords their movement.\n\nEverything is on the panel, so programming it is quick and instructive. It can import banks from its predecessor.",
+    "features": [
+      "Two oscillators per voice with sync and cross modulation",
+      "Two-pole and four-pole filters",
+      "Per-voice variation and panning",
+      "Two modulation oscillators",
+      "Unison and expressive playing modes",
+      "Imports older patch banks"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://surge-synth-team.org/ob-xf/",
+    "manual": null,
+    "source": "https://github.com/surge-synthesizer/OB-Xf"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The OB-Xf window at its default settings",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

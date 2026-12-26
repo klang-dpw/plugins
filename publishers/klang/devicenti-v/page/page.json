@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "DeviceNTI V",
+    "maker": "Audio Tools",
+    "tagline": "A four-track FM groovebox for slow, smoky grooves.",
+    "summary": "For sketching a whole downtempo, trip hop or dark ambient track inside one window: bass, keys, pads and drums. Each of four tracks is an FM synth, an FM drum kit or a MIDI output.",
+    "description": "A 64-step sequencer does the arranging. Single steps can hold their own settings, play only sometimes or ratchet, and patterns chain into a song. Chord mode remembers up to eight chords you play.\n\nTape wear, dub-style echoes, reverbs and a bus compressor give the loops their haze. Knobs can be learned to a controller.",
+    "features": [
+      "Four tracks of four-operator FM",
+      "Eight-lane FM drum machine per track",
+      "64 steps with locks and conditions",
+      "Chord memory, strum and arpeggiator",
+      "Delay and reverb sends, tape on the master",
+      "82 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Drums"
+    ],
+    "notes": [
+      "Version 1.0.0 was called DeVicenti. If you installed it by hand, remove it so your host does not list the plugin twice."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/devicenti/",
+    "manual": "https://audiotools.com.ar/devicenti/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The DeviceNTI V window: an orange and cream desktop box seen at an angle, with coloured blocks of knobs for four operators and a row of sixteen step keys.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

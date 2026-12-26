@@ -1,0 +1,39 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "AT101V",
+    "maker": "Audio Tools",
+    "tagline": "Rubbery bass lines and running sequences from one lively voice.",
+    "summary": "For bass that bounces, leads that whistle and patterns that keep going while you turn the filter. It recreates a small Japanese mono synth of 1982, with its arpeggiator and step sequencer.",
+    "description": "Everything is on the front as faders, so a sound takes a minute to shape. One oscillator gives saw, pulse and a sub an octave or two down, into a filter that can sing by itself.\n\nThe sequencer can be loaded from the keys as on the old machine, or drawn step by step with accents, slides and chance, then saved as a MIDI file.",
+    "features": [
+      "One oscillator with sub and noise",
+      "Resonant four-pole filter",
+      "Arpeggiator and 100-step sequencer",
+      "Up to 8 voices, or unison",
+      "Chorus, delay, reverb and drive",
+      "44 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "Sequencer"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at101v/",
+    "manual": "https://audiotools.com.ar/at101v/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The AT101V window: a grey synthesizer with a row of faders, a few knobs and sequencer buttons above a keyboard, and the name in dotted letters.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

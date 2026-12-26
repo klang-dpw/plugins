@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "TopModel",
+    "maker": "mtyas",
+    "tagline": "A synthesizer that builds each note from a model of something struck, plucked or bowed.",
+    "summary": "For keys, plucked strings, mallets, basses and drones that answer to how hard you play. You choose what excites the sound, what vibrates and what it sits in, and every note is computed as you play it.",
+    "description": "Hit, pick, bow or shower a string, tine, bar, skin or plate with grains. Put it in a body, or load a recording of your own as one, and pick how it is picked up. Preamp, modulation and reverb finish it.\n\nEach section draws what it does, and you can drag the drawing to change it. There are 208 presets to start from.",
+    "features": [
+      "Four exciters and seven kinds of vibrating body",
+      "Morph from one resonator into another while it rings",
+      "Strings that pass vibration to each other",
+      "MPE, tuning files and shared microtuning",
+      "Right-click MIDI learn",
+      "208 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Physical modelling"
+    ],
+    "notes": [
+      "There is no Audio Unit, only VST3, CLAP and a standalone app, so some hosts will not load it."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/mtyas/TopModel/blob/v1.1.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/TopModel"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The TopModel window: a drawing of the vibrating body across the top, rows of panels for exciter, resonator, body, pickup, preamp, modulation and reverb, and a piano keyboard below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

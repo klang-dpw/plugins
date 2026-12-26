@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Just a Sample",
+    "maker": "Binyamin Friedman",
+    "tagline": "Drop in one sound and play it, with nothing in the way.",
+    "summary": "For turning any recording into an instrument in seconds. Zoom in as far as you like, set where it starts, ends and loops, and play.",
+    "description": "Pitch can follow the speed as on a tape, or Bungee can keep the two apart, down to a hundredth of the speed. Make the selection very short and the sample becomes a waveform you can play like a synthesizer.\n\nReverb, distortion, EQ and chorus can be put in any order, and you can record straight into it. The sample is saved inside your project unless you ask it to refer to the file.",
+    "features": [
+      "One sample across the whole keyboard",
+      "Time and pitch apart from each other",
+      "Looping with its own start and release",
+      "Very short selections become a waveform",
+      "Four effects in any order",
+      "Light and dark window"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler"
+    ],
+    "notes": [
+      "It holds one sample at a time.",
+      "Keeping time and pitch apart takes a lot of processing power."
+    ]
+  },
+  "links": {
+    "website": "https://bobona.github.io/just-a-sample/",
+    "manual": "https://github.com/BOBONA/Just-a-Sample/blob/v1.3-latest/FEATURES.md",
+    "source": "https://github.com/BOBONA/Just-a-Sample"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Just a Sample window with a drum loop loaded",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

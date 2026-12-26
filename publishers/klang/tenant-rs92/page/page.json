@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "TENANT RS-92",
+    "maker": "claudehenchoz",
+    "tagline": "One key plays a whole rave chord, bent, filtered and crunched.",
+    "summary": "For the short, hard chord stabs of early 90s rave and jungle, played with one finger. Pick a chord, press a key, and pitch it down when you want it heavier.",
+    "description": "Two oscillators bend each other, three filters follow in a row, and the result is baked into a gritty 8 or 12-bit sample that is then played across the keyboard, the way it was done on old samplers. Switch that off for the clean synth.\n\nA button makes a new stab each time you press it, and you can lock the parts of the sound you want to keep.",
+    "features": [
+      "Six chords, or one you teach it",
+      "Old sampler sound in 8, 12 or 16 bits",
+      "Three filters in a row",
+      "64 presets in four banks",
+      "Random stabs, with locks for each section",
+      "Compressor and tape at the end"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Lo-fi",
+      "FM"
+    ],
+    "notes": [
+      "No Audio Unit, so Logic Pro and GarageBand can’t load it."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/claudehenchoz/tenant-rs92",
+    "manual": null,
+    "source": "https://github.com/claudehenchoz/tenant-rs92"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The TENANT RS-92 window: a hardware-style panel, shown half silver and half black, with a green display, a chord keyboard, filter knobs, envelope sliders and a small VU meter.",
+      "credit": "claudehenchoz (GPL-3.0)"
+    }
+  ],
+  "sounds": []
+}

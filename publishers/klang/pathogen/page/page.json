@@ -1,0 +1,38 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Pathogen",
+    "maker": "Dino Paskvan",
+    "tagline": "A synth where one sound can slowly infect another.",
+    "summary": "For basses, plucks and leads in the manner of late-90s dance music. Load a sound, choose a second one as the strain, and turn one knob to let it take over.",
+    "description": "Two oscillators glide from sine to pulse or through 32 other waves, and two filters can follow each other, run side by side or share the work. An arpeggiator and a delay follow your tempo.\n\nMutate changes the patch at random, a little or a lot, and keeps it audible. Whatever infection does, your own settings stay as they were, so you can always turn back.",
+    "features": [
+      "Blend any sound into another",
+      "Random mutation",
+      "Two filters, connected in several ways",
+      "16 voices, or unison",
+      "Arpeggiator in time with the song",
+      "56 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": []
+  },
+  "links": {
+    "website": "https://github.com/dpskvn/pathogen",
+    "manual": null,
+    "source": "https://github.com/dpskvn/pathogen"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Pathogen window: a cream laboratory sheet with green wave displays, small beige knobs in labelled boxes, and a purple corner where a dish of cells shows how far the infection has gone.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

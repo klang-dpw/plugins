@@ -1,0 +1,40 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "LazyWheel",
+    "maker": "Stephan Schmitt",
+    "tagline": "A tonewheel organ with a motor you can switch off mid-chord.",
+    "summary": "For jazz, gospel and rock organ with drawbars, percussion and a turning speaker. Switch the motor off and the whole organ sinks in pitch and fades, then climbs back when you start it again.",
+    "description": "Three sets of drawbars, a chorus, a drive and a spring reverb come before the rotary speaker and its tube amp. Kick the spring and it crashes, as if you had bumped the organ.\n\nThe lowest octave can hold your registrations, so you change them with a key while you play. The rotary speaker is also there as an effect of its own, for a guitar or a voice.",
+    "features": [
+      "Drawbars for upper, lower and pedal",
+      "Rotary speaker with its own amp",
+      "Motor that runs down and back up",
+      "Spring reverb you can kick",
+      "Registrations on the lowest keys",
+      "The rotary speaker as a separate effect"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Analog"
+    ],
+    "notes": [
+      "Two plugins come together: the organ, and the rotary speaker as an effect."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/easysteve-coder/LazyWheel",
+    "manual": null,
+    "source": "https://github.com/easysteve-coder/LazyWheel"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The LazyWheel window: a wooden organ top with white, brown and black drawbars, cream rocker switches, a half-moon switch for the rotor speed and a keyboard with dark preset keys.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

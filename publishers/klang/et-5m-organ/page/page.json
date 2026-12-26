@@ -1,0 +1,41 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ET-5M Organ",
+    "maker": "Yuguen Organ (ゆうげんオルガン)",
+    "tagline": "A home organ from 1965, with two keyboards and pedals.",
+    "summary": "For the warm, slightly reedy organ of an old living room or a small chapel. Tilt a few stop tabs, add tremolo or spring reverb, and play it with one keyboard or three.",
+    "description": "The circuits are modelled part by part, from the tone makers to the reverb spring. The upper keyboard, the lower one and the pedals have their own stops, and listen to their own MIDI channels or share one keyboard by a split.\n\nNotes can ring on after you let go, on the upper keyboard and the pedals. A knee lever and an expression pedal answer to MIDI.",
+    "features": [
+      "44 upper keys, 44 lower keys and 13 pedals",
+      "Ten stops in all",
+      "Tremolo and vibrato",
+      "Built-in spring reverb",
+      "Split for a single keyboard",
+      "Five presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Analog"
+    ],
+    "notes": [
+      "You hear the organ’s direct signal. The amplifier and cabinet of older versions were taken out, so add your own if you miss them.",
+      "The three keyboards can each listen to their own MIDI channel. With one keyboard, switch to Split."
+    ]
+  },
+  "links": {
+    "website": "https://organ.yuguen.net/plugins/et-5m-organ",
+    "manual": null,
+    "source": "https://github.com/yugen-tanaka/et-5m-organ"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ET-5M Organ window: a dark red-brown console with cream stop tabs in three groups, cream pointer knobs, two sustain tabs and a panel for MIDI channels and splits over a striped grille.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}
