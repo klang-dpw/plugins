@@ -1,0 +1,185 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/memoria-by-dsk",
+  "revision": 1,
+  "product": {
+    "name": "Memoria by DSK",
+    "maker": "DSK Music",
+    "tagline": "A piano wrapped in tape, rain and dust, that can also play by itself.",
+    "summary": "For lo-fi beats, sad film scenes and late evenings. One slider takes the piano from a clear studio to an old tape found in the attic, and rain, vinyl or a fireplace can join it.",
+    "description": "The piano is calculated and not sampled, and it can also be an upright, a music box, a vibraphone or an electric piano. Half pedalling works, and strings you don’t strike ring along.\n\nIf you don’t play, let the hands do it. They write a whole song in one of twenty styles, and you can drag it into your music program as MIDI or as sound.",
+    "features": [
+      "Eleven modelled instruments",
+      "One slider for age and memory",
+      "Tape, vinyl, rain, wind and fire",
+      "Writes songs in twenty styles",
+      "Drag the song out as MIDI or WAV",
+      "232 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The moving room is drawn by your graphics card. Choose a lower quality in Settings if the window feels slow.",
+      "The self-playing hands keep their own time and do not follow your song."
+    ]
+  },
+  "links": {
+    "website": "https://www.dskmusic.com/memoria/",
+    "manual": null,
+    "source": "https://github.com/dskmusic/memoria-by-dsk"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dskmusic/memoria-by-dsk/blob/v1.1.1/LICENSE",
+      "https://github.com/dskmusic/memoria-by-dsk/blob/v1.1.1/licenses/Orbitron-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Orbitron font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "50b82d1313c3b9f4d6489cde0a53176b63d69fa0312e94623cd81af1fa46f263",
+      "bytes": 103724,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "The Memoria window: a dim room with an old piano by a sunlit window, a coloured map of the song beside it, and dark blue panels of knobs above a keyboard.",
+      "credit": "DSK Music (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Memoria by DSK",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Memoria by DSK.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 16045709,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756d75:4d6d7261:44736b6d",
+            "name": "Memoria by DSK",
+            "plugin": "Memoria by DSK"
+          }
+        ]
+      },
+      {
+        "name": "Memoria by DSK.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 16099045,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb44736b6d4d6d7261",
+            "name": "Memoria by DSK",
+            "plugin": "Memoria by DSK"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5797933,
+          "sha256": "b5355e0607dc9c0da0bc4e883ec5014ea22c21f49d93aa71dc065e1bd913b499",
+          "url": "https://github.com/dskmusic/memoria-by-dsk/releases/download/v1.1.1/Memoria-by-DSK-macos-universal-au.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5785981,
+          "sha256": "ad73a86136f8684af23c21289e2a93ffde81c93266f2a11646aa72743f066e11",
+          "url": "https://github.com/dskmusic/memoria-by-dsk/releases/download/v1.1.1/Memoria-by-DSK-macos-universal-vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Memoria by DSK.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Memoria by DSK.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dskmusic/memoria-by-dsk",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dskmusic/memoria-by-dsk"
+      }
+    ]
+  }
+}
