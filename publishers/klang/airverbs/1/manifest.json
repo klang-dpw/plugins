@@ -1,0 +1,200 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/airverbs",
+  "revision": 1,
+  "product": {
+    "name": "Airverbs",
+    "maker": "mtyas",
+    "tagline": "Four reverbs at once, and a listener you can move between them.",
+    "summary": "For spaces that change while you listen, from a small room to something that can’t exist. Choose four from 53 reverbs, decide how they feed each other, and drag a point between them to hear more of one or another.",
+    "description": "The four can run side by side, one after another, split by pitch, or split into attacks and sustained sound. The listening point can also circle by itself, in time with the song, so the room slowly turns.\n\nSize, decay and tone move all four at once, and Freeze holds the moment. The reverb can duck under a voice or a beat, every change can be undone, and a finished space can be saved as a recording for other reverbs.",
+    "features": [
+      "53 reverbs to choose from",
+      "Seven ways to connect four of them",
+      "A listener that moves by itself",
+      "Two LFOs and an envelope follower",
+      "Ducking from input, sidechain or beat",
+      "41 presets and full undo"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Sound design",
+      "Modulation"
+    ],
+    "notes": [
+      "Four reverbs at a time can be heavy on the processor. Each panel shows how much its reverb uses.",
+      "The version is 0.78: the maker does not call it finished yet."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/mtyas/airverbs",
+    "manual": null,
+    "source": "https://github.com/mtyas/airverbs"
+  },
+  "licence": {
+    "plugin": "Unlicense",
+    "source": "Unlicense",
+    "texts": [
+      "https://github.com/mtyas/airverbs/blob/v0.78/LICENSE",
+      "https://github.com/mtyas/airverbs/blob/v0.78/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Airwindows reverbs",
+        "licence": "MIT"
+      },
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "2d57386b0bddc731a660408ea2bb40c5b1af0b65c90d9df00f8e15e17de61ccd",
+      "bytes": 86942,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 780,
+      "alt": "The Airverbs window: a dark metal panel with four groups of coloured knobs around a black screen, where four stars stand over a glowing grid with the listener as a small ring between them.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.78",
+    "tag": "v0.78",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Airverbs",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Airverbs.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 30548398,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.airverbs",
+            "name": "Airverbs",
+            "plugin": "Airverbs"
+          }
+        ]
+      },
+      {
+        "name": "Airverbs.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 30529871,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "61756d66:41766231:4d747973",
+            "name": "Airverbs",
+            "plugin": "Airverbs"
+          }
+        ]
+      },
+      {
+        "name": "Airverbs.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 30607811,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d74797341766231",
+            "name": "Airverbs",
+            "plugin": "Airverbs"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 71611735,
+          "sha256": "9ee37c0dd7a69ff2f633361f2cc91903518944d21767d492fa37a22f73306afb",
+          "url": "https://github.com/mtyas/airverbs/releases/download/v0.78/Airverbs-0.78-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Airverbs.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Airverbs.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Airverbs.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/airverbs",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/airverbs"
+      }
+    ]
+  }
+}
