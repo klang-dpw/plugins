@@ -1,0 +1,171 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tenant-rs92",
+  "revision": 1,
+  "product": {
+    "name": "TENANT RS-92",
+    "maker": "claudehenchoz",
+    "tagline": "One key plays a whole rave chord, bent, filtered and crunched.",
+    "summary": "For the short, hard chord stabs of early 90s rave and jungle, played with one finger. Pick a chord, press a key, and pitch it down when you want it heavier.",
+    "description": "Two oscillators bend each other, three filters follow in a row, and the result is baked into a gritty 8 or 12-bit sample that is then played across the keyboard, the way it was done on old samplers. Switch that off for the clean synth.\n\nA button makes a new stab each time you press it, and you can lock the parts of the sound you want to keep.",
+    "features": [
+      "Six chords, or one you teach it",
+      "Old sampler sound in 8, 12 or 16 bits",
+      "Three filters in a row",
+      "64 presets in four banks",
+      "Random stabs, with locks for each section",
+      "Compressor and tape at the end"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Lo-fi",
+      "FM"
+    ],
+    "notes": [
+      "No Audio Unit, so Logic Pro and GarageBand can’t load it."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/claudehenchoz/tenant-rs92",
+    "manual": null,
+    "source": "https://github.com/claudehenchoz/tenant-rs92"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/claudehenchoz/tenant-rs92/blob/v0.2.1/LICENSE",
+      "https://github.com/claudehenchoz/tenant-rs92/blob/v0.2.1/assets/fonts/Archivo-OFL.txt",
+      "https://github.com/claudehenchoz/tenant-rs92/blob/v0.2.1/assets/fonts/Doto-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Archivo and Doto fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "0aba6a8e5b8b5c9e908f5db165c61e4cbe0b62764fa078925b32fd64f131446b",
+      "bytes": 138842,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1416,
+      "height": 810,
+      "alt": "The TENANT RS-92 window: a hardware-style panel, shown half silver and half black, with a green display, a chord keyboard, filter knobs, envelope sliders and a small VU meter.",
+      "credit": "claudehenchoz (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.2.1",
+    "tag": "v0.2.1",
+    "publishedAt": "2026-10-06",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TENANT RS-92",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TENANT RS-92.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 12081825,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "ch.henchoz.rs92",
+            "name": "TENANT RS-92",
+            "plugin": "TENANT RS-92"
+          }
+        ]
+      },
+      {
+        "name": "TENANT RS-92.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 12081825,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "e76fa8024122d37cf0ebebea069c7a55",
+            "name": "TENANT RS-92",
+            "plugin": "TENANT RS-92"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 18323976,
+          "sha256": "12d4079592b9dd7712b1dd508edac73dfc86e5f55bb27302760ec873b7a45d68",
+          "url": "https://github.com/claudehenchoz/tenant-rs92/releases/download/v0.2.1/TENANT-RS-92-0.2.1-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TENANT RS-92.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TENANT RS-92.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/claudehenchoz/tenant-rs92",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/claudehenchoz/tenant-rs92"
+      }
+    ]
+  }
+}
