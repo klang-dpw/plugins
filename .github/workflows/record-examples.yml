@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       ids: { description: "The plugins, with a space between them", required: true, type: string }
-      act: { description: "What to do", type: choice, options: [page, controls], default: page }
+      act: { description: "What to do", type: choice, options: [page, controls, window], default: page }
       mac: { description: "Which kind of Mac", type: choice, options: [macos-15-intel, macos-26], default: macos-15-intel }
       parts: { description: "On how many Macs, as a list", type: string, default: "[0, 1, 2]" }
 permissions: { contents: read }

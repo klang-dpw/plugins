@@ -13,7 +13,7 @@ runs:
         # On this branch alone, until it is released: built from the tool's own branch, by its full hash.
         at="$RUNNER_TEMP/klang-feed"
         git init -q "$at" && cd "$at"
-        git fetch -q --depth 1 https://github.com/klang-dpw/klang-feed.git 38c8bd8dddf429913fe4049ebd1ff9c629fb04bc
+        git fetch -q --depth 1 https://github.com/klang-dpw/klang-feed.git 7fc062a510203186c4e06352c20aeca47f03714e
         git checkout -q FETCH_HEAD
         npm ci --ignore-scripts --no-audit --no-fund --silent
         npm run -s build
