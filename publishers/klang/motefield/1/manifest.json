@@ -1,0 +1,174 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/motefield",
+  "revision": 1,
+  "product": {
+    "name": "MoteField",
+    "maker": "Rango Labs",
+    "tagline": "Turns what you play into small loops, clouds and glitches.",
+    "summary": "For guitar, keys or voice that should bloom into something larger than what you played. Pick one of eleven modes, raise the mix, and hold a chord to freeze it while the effect goes on.",
+    "description": "The modes fall into four families: small loops, clouds of grains, rhythmic glitches and patterned delays, each in four variations. A blob of fluid in the middle moves with the sound, and you can drag it to reach older audio or shift the pitch.\n\nA separate looper records up to a minute and layers on top, before or after the effect. Loops are saved with the project and can be dragged out as audio.",
+    "features": [
+      "Eleven modes, each in four variations",
+      "Looper of 60 seconds with overdub, undo and reverse",
+      "43 presets, and a button for random ones",
+      "Hold, tap tempo and sync to the host",
+      "Reverb with four characters",
+      "Any control can be learned from MIDI"
+    ],
+    "categories": [
+      "Effects",
+      "Sound design",
+      "Delay",
+      "Ambient"
+    ],
+    "notes": [
+      "Recorded loops are stored inside the project, so projects can grow."
+    ]
+  },
+  "links": {
+    "website": "https://rangolabs.co/",
+    "manual": null,
+    "source": "https://github.com/rangoxlabs/Motefield"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/rangoxlabs/Motefield/blob/v0.3.14/LICENSE",
+      "https://github.com/rangoxlabs/Motefield/blob/v0.3.14/Assets/OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Rango Labs LLC",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Open Sauce Sans",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "2d27fb8690013a6faab3ec4d462f7c37ba98ca3306939d70a6aedd8922b85bc8",
+      "bytes": 85242,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 600,
+      "alt": "The MoteField window: a clear plastic case with white panels and knobs, a mode dial at the left, a silver blob of fluid in a black screen in the middle and a waveform looper with buttons along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.3.14",
+    "tag": "v0.3.14",
+    "publishedAt": "2026-11-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "MoteField",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "MoteField.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 30382177,
+        "reportedVersion": "0.3.14",
+        "components": [
+          {
+            "nativeId": "61756678:4d744664:526e676f",
+            "name": "MoteField",
+            "plugin": "MoteField"
+          }
+        ]
+      },
+      {
+        "name": "MoteField.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 30973046,
+        "reportedVersion": "0.3.14",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb526e676f4d744664",
+            "name": "MoteField",
+            "plugin": "MoteField"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 50346780,
+          "sha256": "5e2b1e92fedee11d43d0027d316ac5a0f64bcc8a0eefe0bcfd946101574ef0e4",
+          "url": "https://github.com/rangoxlabs/Motefield/releases/download/v0.3.14/MoteField-0.3.14-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "MoteField.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "NC8HLZY37A"
+        },
+        {
+          "bundle": "MoteField.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "NC8HLZY37A"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/rangoxlabs/Motefield",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/rangoxlabs/Motefield"
+      }
+    ]
+  }
+}
