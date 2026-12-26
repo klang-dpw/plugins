@@ -1,0 +1,173 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/lamb",
+  "revision": 1,
+  "product": {
+    "name": "lamb",
+    "maker": "magnetophon",
+    "tagline": "A smooth lookahead limiter and compressor with a moving gain graph.",
+    "summary": "For holding peaks down or levelling a mix or a track while staying clean, or getting dirty on purpose. It looks ahead, so it can ease into each peak.",
+    "description": "Set ratio and threshold, then shape how the gain falls and recovers. Release hold and adaptive release help against distortion and pumping.\n\nAt full lookahead and an infinite ratio it works as a brickwall limiter. With the shortest times it behaves as a clipper. A graph shows the gain as it moves.",
+    "features": [
+      "Limiter, compressor or clipper",
+      "Shaped attack and release",
+      "Release hold",
+      "Adaptive release",
+      "Adjustable stereo link",
+      "Fixed or minimum latency"
+    ],
+    "categories": [
+      "Limiter",
+      "Compressor",
+      "Mastering",
+      "Dynamics"
+    ],
+    "notes": [
+      "It is heavy on the processor.",
+      "In fixed latency mode it delays by 100 ms, so use the minimum mode for playing live.",
+      "It does not limit peaks between samples."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/magnetophon/lamb-rs",
+    "manual": "https://github.com/magnetophon/lamb-rs#readme",
+    "source": "https://github.com/magnetophon/lamb-rs"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/magnetophon/lamb-rs/blob/v2.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "nih-plug",
+        "licence": "ISC"
+      },
+      {
+        "name": "VST3 bindings",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d2ad59672cf0d2d5e64add87ec5dcc8104525e7da50a72abc96c282bbc84e74e",
+      "bytes": 69204,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1430,
+      "height": 804,
+      "alt": "The lamb window: a light panel with a large gain reduction graph and level meters on top, and horizontal sliders for gain, attack, release and latency below, beside a curve view.",
+      "credit": "magnetophon (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "2.1.0",
+    "tag": "v2.1.0",
+    "publishedAt": "2024-09-18",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "lamb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "lamb.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 17646297,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "magnetophon.nl lamb",
+            "name": "lamb",
+            "plugin": "lamb"
+          }
+        ]
+      },
+      {
+        "name": "lamb.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 17646297,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "6d61676e65746f70686f6e206c616d62",
+            "name": "lamb",
+            "plugin": "lamb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 23920420,
+          "sha256": "aa9e1b5187a4547408aade1da0dcf875c048d8c52357769ffec829e93a56f966",
+          "url": "https://github.com/magnetophon/lamb-rs/releases/download/v2.1.0/lamb-v2.1.0-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "lamb.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "lamb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/magnetophon/lamb-rs",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/magnetophon/lamb-rs"
+      }
+    ]
+  }
+}
