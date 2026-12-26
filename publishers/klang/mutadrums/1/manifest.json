@@ -1,0 +1,174 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/mutadrums",
+  "revision": 1,
+  "product": {
+    "name": "Mutadrums",
+    "maker": "mtyas",
+    "tagline": "A drum machine that keeps finding new grooves.",
+    "summary": "For beats that never repeat themselves quite the same. Drag a point across a map of drum patterns, set how busy the kick, snare and hats are, and chance fills in the rest across eight voices.",
+    "description": "Twelve drum sounds go from round analog kicks to ringing metal, or drop your own samples on the pads. When something good goes by, the last bars can be caught, edited step by step or dragged into your song as MIDI.\n\nEach voice has its own equalizer, drive, compressor and sends, and the pictures of them can be pulled with the mouse. One knob moves the whole kit between two versions of itself.",
+    "features": [
+      "Pattern map and Euclidean rhythms",
+      "Twelve drum engines, or your own samples",
+      "Catches the last bars for editing",
+      "A channel strip for every voice",
+      "Eight stereo outputs",
+      "Tape echo and reverb"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer"
+    ],
+    "notes": [
+      "VST3 and CLAP only, no Audio Unit.",
+      "An open report says that one Linux host cannot load it. Nothing like it is known for the Mac."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/mtyas/mutadrums",
+    "manual": "https://github.com/mtyas/mutadrums/blob/v2.2.0/docs/user-guide.md",
+    "source": "https://github.com/mtyas/mutadrums"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/mtyas/mutadrums/blob/v2.2.0/LICENSE",
+      "https://github.com/mtyas/mutadrums/blob/v2.2.0/docs/credits.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Eurorack module code by Émilie Gillet",
+        "licence": "MIT"
+      },
+      {
+        "name": "Inter font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "ef06364d1d752b696c54672de1f6f3207aa09891a1222ddfb9160d178d6f5686",
+      "bytes": 87522,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 800,
+      "alt": "The Mutadrums window: a dark panel with eight coloured pads along the top, a square pattern map at the left, a red drum waveform in the middle and curves for tone, drive and compressor below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.2.0",
+    "tag": "v2.2.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Mutadrums",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Mutadrums.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 19404111,
+        "reportedVersion": "2.2.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.mutadrums",
+            "name": "Mutadrums",
+            "plugin": "Mutadrums"
+          }
+        ]
+      },
+      {
+        "name": "Mutadrums.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 19963134,
+        "reportedVersion": "2.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d7479734d746472",
+            "name": "Mutadrums",
+            "plugin": "Mutadrums"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 21284737,
+          "sha256": "da60c88314469aea996476a787442288d16295c9f0171589c711acf2c64176d7",
+          "url": "https://github.com/mtyas/mutadrums/releases/download/v2.2.0/Mutadrums-v2.2.0-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Mutadrums.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Mutadrums.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/mutadrums",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/mutadrums"
+      }
+    ]
+  }
+}

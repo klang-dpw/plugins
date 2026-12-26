@@ -1,0 +1,66 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# Mutadrums
+
+**A drum machine that keeps finding new grooves.**
+
+![The Mutadrums window: a dark panel with eight coloured pads along the top, a square pattern map at the left, a red drum waveform in the middle and curves for tone, drive and compressor below.](<1/media/mutadrums.webp>)
+
+For beats that never repeat themselves quite the same. Drag a point across a map of drum patterns, set how busy the kick, snare and hats are, and chance fills in the rest across eight voices.
+
+Twelve drum sounds go from round analog kicks to ringing metal, or drop your own samples on the pads. When something good goes by, the last bars can be caught, edited step by step or dragged into your song as MIDI.
+
+Each voice has its own equalizer, drive, compressor and sends, and the pictures of them can be pulled with the mouse. One knob moves the whole kit between two versions of itself.
+
+## What it offers
+
+- Pattern map and Euclidean rhythms
+- Twelve drum engines, or your own samples
+- Catches the last bars for editing
+- A channel strip for every voice
+- Eight stereo outputs
+- Tape echo and reverb
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | mtyas |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Instrument: Drums, Sequencer |
+| Licence | [GPL-3.0](<https://github.com/mtyas/mutadrums/blob/v2.2.0/LICENSE>) |
+| Parts under other terms | Eurorack module code by Émilie Gillet: MIT; Inter font: OFL-1.1 |
+| Version | 2.2.0, of 2026-12-25 |
+| Website | [github.com/mtyas/mutadrums](<https://github.com/mtyas/mutadrums>) |
+| Manual | [github.com/mtyas/mutadrums/blob/v2.2.0/docs/user-guide.md](<https://github.com/mtyas/mutadrums/blob/v2.2.0/docs/user-guide.md>) |
+| Source | [github.com/mtyas/mutadrums](<https://github.com/mtyas/mutadrums>) |
+| Formats | CLAP, VST3 |
+| Its maker also has | Standalone |
+| Oldest macOS | 11.0 |
+| Newer versions are looked for at | [github.com/mtyas/mutadrums](<https://github.com/mtyas/mutadrums>) |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 39 MB |
+| Package | `klang/mutadrums`, revision 1 |
+
+## Good to know
+
+- VST3 and CLAP only, no Audio Unit.
+- An open report says that one Linux host cannot load it. Nothing like it is known for the Mac.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `Mutadrums-v2.2.0-macos.zip` from [github.com/mtyas/mutadrums/releases/download/v2.2.0/Mutadrums-v2.2.0-macos.zip](<https://github.com/mtyas/mutadrums/releases/download/v2.2.0/Mutadrums-v2.2.0-macos.zip>), 21 MB<br>SHA-256 `da60c88314469aea996476a787442288d16295c9f0171589c711acf2c64176d7`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `Mutadrums.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
+   - `Mutadrums.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `Mutadrums.clap` | Mutadrums | `com.mtyas.mutadrums` | 2.2.0 | By no developer (ad-hoc) |
+| `Mutadrums.vst3` | Mutadrums | `abcdef019182faeb4d7479734d746472` | 2.2.0 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
