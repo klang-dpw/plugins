@@ -95,7 +95,7 @@
       "set": [
         "Spin=0.40  Hz",
         "Ripple=60 %",
-        "Attack=800 ms",
+        "Attack=0.80 s",
         "Release=2.00 s"
       ],
       "play": {

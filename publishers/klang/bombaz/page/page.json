@@ -76,13 +76,12 @@
       }
     },
     {
-      "title": "Buzzing slide",
-      "listen": "A harder, buzzier bass that slides between notes.",
+      "title": "Buzzing bass",
+      "listen": "The same bass, harder and with a buzz on every note.",
       "set": [
         "Octave=0",
         "Drive=85.00",
-        "Width=18.00",
-        "Glide=0.20 s"
+        "Width=18.00"
       ],
       "play": {
         "notes": "bass-glide.mid",
