@@ -4,7 +4,7 @@
 
 **Quiet saturation for a finished mix: warmth below, air above.**
 
-![The Lustre TX window: a black rack panel in three framed parts, with a red input knob at the left, blue, red and cream knobs in the middle, and level bars with two more knobs at the right.](<1/media/lustre-tx.webp>)
+![The Lustre TX window: a black rack panel in three framed parts, with a red input knob at the left, blue, red and cream knobs in the middle, and level bars with two more knobs at the right.](<2/media/lustre-tx.webp>)
 
 For a mix that is clean but a little thin. Red adds presence to the highs, Blue adds weight to the lows, and what they add stays small enough that you feel it more than you hear it.
 
@@ -37,7 +37,7 @@ Auto Gain and Match hold the level still while you turn, so you judge colour and
 | Newer versions are looked for at | [github.com/Sengarion/LustreTX](<https://github.com/Sengarion/LustreTX>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 19 MB |
-| Package | `klang/lustretx`, revision 1 |
+| Package | `klang/lustretx`, revision 2 |
 
 ## Before it is installed
 
@@ -50,7 +50,8 @@ Auto Gain and Match hold the level still while you turn, so you judge colour and
 
 ## Without an installer
 
-1. Download the file, and compare the digest:
+1. Download the files for your Mac, and compare the digest:
+   - Apple silicon: `Lustre-TX-3.3.0-macOS-Apple-silicon.zip` from [github.com/Sengarion/LustreTX/releases/download/v3.3.0/Lustre-TX-3.3.0-macOS-Apple-silicon.zip](<https://github.com/Sengarion/LustreTX/releases/download/v3.3.0/Lustre-TX-3.3.0-macOS-Apple-silicon.zip>), 10 MB<br>SHA-256 `887d76679d6d925bcb6a021cb1decab69a15a6a12857c98d882261f1a231fcfa`
    - Intel: `Lustre-TX-3.3.0-macOS-Intel.zip` from [github.com/Sengarion/LustreTX/releases/download/v3.3.0/Lustre-TX-3.3.0-macOS-Intel.zip](<https://github.com/Sengarion/LustreTX/releases/download/v3.3.0/Lustre-TX-3.3.0-macOS-Intel.zip>), 11 MB<br>SHA-256 `f4179382851e7ed6ceadafe6202a493b27b2fd2ed7ae6f4584961cb6182a1ff1`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Lustre TX.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
