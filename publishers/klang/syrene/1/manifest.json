@@ -1,0 +1,170 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/syrene",
+  "revision": 1,
+  "product": {
+    "name": "Syrene",
+    "maker": "Xander Taylor",
+    "tagline": "A whole vocal chain, from tuning to reverb, in one small window.",
+    "summary": "For getting a sung or rapped vocal finished without a row of plugins. Load a preset, set the key, or let it find the key for you, and adjust one module at a time.",
+    "description": "Seven modules follow each other: tuning, voice shaping, harmonies, dynamics, warmth, echo and reverb. The tuning can be so gentle that slides and vibrato survive, or as hard and robotic as you like.\n\nHarmonies stay in the key of the song. Echo and reverb duck under the words and come up in the gaps. A live mode keeps the delay short while recording, and a studio mode is there for mixing.",
+    "features": [
+      "Tuning with 11 scales and a key finder",
+      "Harmonies that follow the key",
+      "Compressor, de-esser, gate and a level rider",
+      "Fourteen reverbs and five echoes",
+      "135 presets, many for one module alone",
+      "Live and studio modes"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch",
+      "Reverb"
+    ],
+    "notes": [
+      "It delays the sound by 3 milliseconds in live mode and 12 in studio mode."
+    ]
+  },
+  "links": {
+    "website": "https://xandertaylorx.github.io/syrene/",
+    "manual": null,
+    "source": "https://github.com/xandertaylorx/syrene"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/xandertaylorx/syrene/blob/v1.1.0/LICENSE",
+      "https://github.com/xandertaylorx/syrene/blob/v1.1.0/Assets/Geist-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Geist font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d5b0ce2786e63c789d2d952062bae2195c7fe2ed2f9c15aad6d0b8e023a305b5",
+      "bytes": 22500,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 440,
+      "height": 764,
+      "alt": "The Syrene window, shown three times with different modules: a dark narrow panel with a glowing blue and white orb inside a dial, module names below it and six small knobs at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Syrene",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Syrene.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 14251078,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:53797231:5379726e",
+            "name": "Syrene",
+            "plugin": "Syrene"
+          }
+        ]
+      },
+      {
+        "name": "Syrene.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 14314013,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5379726e53797231",
+            "name": "Syrene",
+            "plugin": "Syrene"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 17837678,
+          "sha256": "13b03ffe8dbe27c4352243976364af28a861476bfcb4c9e4c0476f2c6f154770",
+          "url": "https://github.com/xandertaylorx/syrene/releases/download/v1.1.0/Syrene-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Syrene.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Syrene.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/xandertaylorx/syrene",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/xandertaylorx/syrene"
+      }
+    ]
+  }
+}
