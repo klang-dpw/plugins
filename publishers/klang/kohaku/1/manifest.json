@@ -1,0 +1,164 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kohaku",
+  "revision": 1,
+  "product": {
+    "name": "Kohaku",
+    "maker": "Osamuyuu",
+    "tagline": "A console-style compressor and limiter with an amber glow.",
+    "summary": "For holding a mix, a drum bus or a voice together with some weight. The harder it works, the more colour it adds, and Drive pushes the transformers behind it without changing the level.",
+    "description": "Compressor and limiter each have their own release, with automatic settings that let go quickly after a peak and slowly after a long loud part. A lever takes all the added colour out and leaves only the control.\n\nMix blends in the uncompressed sound, and the two channels can be tied together or left free. Two sets of settings can be compared, and every step can be undone.",
+    "features": [
+      "Compressor and limiter in one",
+      "Automatic release",
+      "Transformer and amplifier colour, or none",
+      "Parallel mix",
+      "Needles for reduction and level",
+      "Compare A and B, with undo"
+    ],
+    "categories": [
+      "Compressor",
+      "Limiter",
+      "Saturation",
+      "Analog"
+    ],
+    "notes": [
+      "The help line at the bottom of the window is in Korean only. The labels are in English.",
+      "The limiter lets the first moments of a sudden loud sound through. Don’t use it as a last safety stop.",
+      "With Mix at zero the sound is still coloured. Use the IN lever to hear the original."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Osamuyuu/kohaku",
+    "manual": null,
+    "source": "https://github.com/Osamuyuu/kohaku"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Osamuyuu/kohaku/blob/v1.0.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "8bdd81dc2b4f348f01788b95c578025e6b8c9e8c9c345ebbe2fc81a1ece8a97b",
+      "bytes": 56678,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 600,
+      "alt": "The Kohaku window: a pink rack panel with two cream needle meters at the top, amber knobs for compressor and limiter in two groups below, and small levers beside round lamps.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "v1.0.2",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Kohaku",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Kohaku.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 26492416,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756678:4b686b31:52706c79",
+            "name": "Kohaku",
+            "plugin": "Kohaku"
+          }
+        ]
+      },
+      {
+        "name": "Kohaku.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 27066199,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb52706c794b686b31",
+            "name": "Kohaku",
+            "plugin": "Kohaku"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20259014,
+          "sha256": "9d6ce0dd7e52d95a4210c23d420618ccba98bb9fc8ddc5192e86927b261c7c77",
+          "url": "https://github.com/Osamuyuu/kohaku/releases/download/v1.0.2/Kohaku-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Kohaku.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kohaku.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Osamuyuu/kohaku",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Osamuyuu/kohaku"
+      }
+    ]
+  }
+}
