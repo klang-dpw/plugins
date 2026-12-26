@@ -3,7 +3,7 @@
   "product": {
     "name": "CloudReverb",
     "maker": "xunil-cloud",
-    "tagline": "Endless, evolving spaces from a network of delays and diffusers.",
+    "tagline": "An algorithmic reverb for huge and unusual spaces",
     "summary": "An algorithmic reverb for huge and unusual spaces, with every stage of its delay network open to adjustment.",
     "description": "CloudReverb continues an admired open algorithm for lush, modulated reverb. A multitap delay and early diffusion feed up to a dozen late delay lines, each modulated and filtered, and the route between stages is yours to change.\n\nIt rewards curiosity: small moves can turn a room into a drone. Start from a preset and change one section at a time.",
     "features": [
@@ -17,7 +17,38 @@
       "Reverb",
       "Ambient"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Huge spaces behind slow keys or guitar",
+      "Turning a few notes into a drone",
+      "Building unusual reverbs stage by stage"
+    ],
+    "controls": [
+      {
+        "name": "LineDecay",
+        "does": "Makes the late tail ring longer."
+      },
+      {
+        "name": "LineDelay",
+        "does": "Lengthens the delay lines that build the late tail."
+      },
+      {
+        "name": "MainOut",
+        "does": "Raises the level of the late reverb."
+      },
+      {
+        "name": "DryOut",
+        "does": "Raises the level of the untouched sound."
+      },
+      {
+        "name": "LateDiffusionFeedback",
+        "does": "Feeds more of the late diffusion back into itself."
+      },
+      {
+        "name": "LineModAmount",
+        "does": "Adds more movement to the late delay lines."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/xunil-cloud/CloudReverb",
@@ -28,9 +59,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The CloudReverb window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark grey window divided into panels for delays, diffusion, shelf EQ, input, routing and a mixer. It has many flat blue knobs, orange routing blocks and four small faders.",
+      "credit": "Klang",
+      "caption": "Each panel is one stage; Route shows their order and Mixer sets the levels."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Slow variation",
+      "listen": "The notes blur into a long cloud.",
+      "set": [
+        "LineDecay=25.00 s",
+        "MainOut=-6.00 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    },
+    {
+      "title": "Quiet aria",
+      "listen": "The tail wavers as it moves.",
+      "set": [
+        "LineModAmount=2.50 ",
+        "LineModRate=2.00 Hz",
+        "MainOut=-6.00 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
+          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Kimiko Ishizaka (CC0)"
+      }
+    }
+  ]
 }

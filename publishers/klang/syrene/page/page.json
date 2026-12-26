@@ -22,6 +22,46 @@
     ],
     "notes": [
       "It delays the sound by 3 milliseconds in live mode and 12 in studio mode."
+    ],
+    "goodFor": [
+      "Finishing a sung or rapped vocal",
+      "Hard, robotic tuning as an effect",
+      "Harmonies from a single voice",
+      "Echo that stays out of the words"
+    ],
+    "controls": [
+      {
+        "name": "Tune Amount",
+        "does": "Pulls the voice more strongly towards the notes."
+      },
+      {
+        "name": "Retune Speed",
+        "does": "Lets the voice reach each note more slowly."
+      },
+      {
+        "name": "Compress",
+        "does": "Evens out the voice more."
+      },
+      {
+        "name": "De-Ess",
+        "does": "Softens sharp s sounds more."
+      },
+      {
+        "name": "Warmth",
+        "does": "Adds more saturation."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb."
+      },
+      {
+        "name": "Harmony Level",
+        "does": "Makes the added harmonies louder."
+      },
+      {
+        "name": "Echo Mix",
+        "does": "Adds more echo."
+      }
     ]
   },
   "links": {
@@ -33,9 +73,66 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Syrene window, shown three times with different modules: a dark narrow panel with a glowing blue and white orb inside a dial, module names below it and six small knobs at the bottom.",
-      "credit": "Klang"
+      "alt": "A narrow dark window with a large blue and white orb inside a dial showing a note, a fader on each side, a row of module names and six round knobs at the bottom.",
+      "credit": "Klang",
+      "caption": "The dial sets tuning amount; pick a module below it to change its knobs."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Hard tuning",
+      "listen": "The voice jumps from note to note.",
+      "set": [
+        "Retune Speed=0 ms",
+        "Tune Amount=100%",
+        "Humanize=0%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Octave voices",
+      "listen": "Other octaves sing along with the voice.",
+      "set": [
+        "Layers On=On",
+        "Harmony=Octaves",
+        "Harmony Level=80%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 7,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Echoes between",
+      "listen": "Echoes and reverb fill the gaps between words.",
+      "set": [
+        "Echo On=On",
+        "Echo Mix=45%",
+        "Reverb Mix=40%",
+        "Feedback=50%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

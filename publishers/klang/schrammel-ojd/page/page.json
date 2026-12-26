@@ -21,6 +21,29 @@
     "notes": [
       "Its window shows a welcome text the first time. Press OK to see the pedal.",
       "It looks on its maker’s website for news and updates when its window opens."
+    ],
+    "goodFor": [
+      "Slightly dirty clean guitar tones",
+      "Thick rhythm guitar before an amp",
+      "A drive pedal that is quick to set"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Adds more overdrive."
+      },
+      {
+        "name": "Tone",
+        "does": "Makes the sound brighter."
+      },
+      {
+        "name": "Volume",
+        "does": "Makes the pedal's output louder."
+      },
+      {
+        "name": "HP / LP",
+        "does": "Switching to HP gives more gain and more bite."
+      }
     ]
   },
   "links": {
@@ -32,9 +55,44 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Schrammel OJD window: a cream-coloured pedal with three knobs",
-      "credit": "Klang"
+      "alt": "A cream pedal on a pink background with three large black knobs, a small switch, a round red light and large letters reading OJD.",
+      "credit": "Klang",
+      "caption": "Volume and Drive sit on top, Tone below, and the LP switch between them."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Light grit",
+      "listen": "The clean guitar gets a little dirty.",
+      "set": [
+        "Drive=3.50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Thick rhythm",
+      "listen": "More gain and bite on every strum.",
+      "set": [
+        "Drive=8.50",
+        "HP / LP=HP"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

@@ -19,7 +19,42 @@
       "Compressor",
       "EQ"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Giving a dry track a whole channel",
+      "Denser, warmer drums",
+      "Filtering and shaping tone in one window"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Pushes the console stage harder."
+      },
+      {
+        "name": "Pressure",
+        "does": "Compresses the sound harder."
+      },
+      {
+        "name": "Speed",
+        "does": "Changes how quickly the compressor reacts."
+      },
+      {
+        "name": "Low Shelf",
+        "does": "Raises the low end."
+      },
+      {
+        "name": "High-Mid Gain",
+        "does": "Boosts the band around the chosen upper-middle frequency."
+      },
+      {
+        "name": "High Shelf",
+        "does": "Raises the treble."
+      },
+      {
+        "name": "Hipass",
+        "does": "Removes more of the low end."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/blablack/nine-strip",
@@ -30,9 +65,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The NineStrip window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark blue square window with columns for console, filters, three tone bands and dynamics. It has coloured knobs, three yellow needle meters and two large faders at the lower right.",
+      "credit": "Klang",
+      "caption": "Each column is one section of the channel, with its own bypass button."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The kit gets denser and brighter.",
+      "set": [
+        "Drive=7.0",
+        "Pressure=6.0",
+        "Low Shelf=3.0",
+        "High Shelf=3.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Plain bass",
+      "listen": "The bass grows thicker and more even.",
+      "set": [
+        "Drive=8.0",
+        "Pressure=5.0",
+        "Low Shelf=4.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

@@ -18,6 +18,17 @@
     ],
     "notes": [
       "It puts out only the echoes, so use it on a send."
+    ],
+    "goodFor": [
+      "Slapback on voices and guitars",
+      "Doubling a part to sound bigger",
+      "A quick grainy echo on a send"
+    ],
+    "controls": [
+      {
+        "name": "Delay Time",
+        "does": "Spaces the echo further from the original sound."
+      }
     ]
   },
   "links": {
@@ -29,9 +40,43 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WetDelay window: a hardware style panel with a delay time selector, a few knobs and level meters.",
-      "credit": "Yonie (MIT)"
+      "alt": "A dark brushed metal panel with green level meters for input and output, large pale lettering reading WET DELAY, and a row of six time buttons with one lit red.",
+      "credit": "Yonie (MIT)",
+      "caption": "Six buttons pick the echo time; meters above show what goes in and out."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Late voice",
+      "listen": "Echoes only: the voice comes back grainy, without the dry sound.",
+      "set": [
+        "Delay Time=120 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Late guitar",
+      "listen": "Echoes only: the guitar arrives late and rougher.",
+      "set": [
+        "Delay Time=400 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

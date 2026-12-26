@@ -22,6 +22,34 @@
     "notes": [
       "There is no Audio Unit, so hosts that only load that format cannot use it.",
       "It delays the sound by 78 milliseconds. The host makes up for it, but it is not for playing live through."
+    ],
+    "goodFor": [
+      "A clean mix that sounds a little thin",
+      "Adding presence to the highs",
+      "Adding weight to the lows",
+      "Comparing colour at a matched level"
+    ],
+    "controls": [
+      {
+        "name": "Red",
+        "does": "Adds more harmonics to the highs."
+      },
+      {
+        "name": "Blue",
+        "does": "Adds more harmonics to the lows, when Blue is on."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes harder into the soft clip, when Crystal Drive is on."
+      },
+      {
+        "name": "Blend",
+        "does": "Brings in more of the processed sound against the dry."
+      },
+      {
+        "name": "Input Trim",
+        "does": "Raises the level going into the colour."
+      }
     ]
   },
   "links": {
@@ -33,9 +61,53 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Lustre TX window: a black rack panel in three framed parts, with a red input knob at the left, blue, red and cream knobs in the middle, and level bars with two more knobs at the right.",
-      "credit": "Klang"
+      "alt": "A black rack panel in three framed parts: a red input knob on the left, blue, red and cream knobs in the middle, and tall level meters with two more knobs on the right.",
+      "credit": "Klang",
+      "caption": "Blue and Red in the middle set the colour; the cream knob is Drive."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Club mix",
+      "listen": "A little more edge on top and weight below.",
+      "set": [
+        "Blue On=On",
+        "Red=30",
+        "Blue=30",
+        "Crystal Drive=On",
+        "Drive=20"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Rock band",
+      "listen": "The low end gains a little weight.",
+      "set": [
+        "Red On=Off",
+        "Blue On=On",
+        "Blue=30",
+        "Crystal Drive=On",
+        "Drive=15"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 7,
+        "seconds": 7,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
+    }
+  ]
 }

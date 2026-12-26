@@ -20,7 +20,42 @@
       "Reverb",
       "Ambient"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Echoes that melt into a huge room",
+      "Voice throws on the beat",
+      "Frozen or rising beds for ambient music"
+    ],
+    "controls": [
+      {
+        "name": "Delay / Space",
+        "does": "Blurs separate echoes into one dense room."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the echo and reverb."
+      },
+      {
+        "name": "Length",
+        "does": "Makes the tail last longer."
+      },
+      {
+        "name": "Time",
+        "does": "Spaces the echoes further apart."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the room larger."
+      },
+      {
+        "name": "Character",
+        "does": "Chooses digital, tape, bucket-brigade or spring colour."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Lifts more of the repeats by an interval, when shimmer is on."
+      }
+    ]
   },
   "links": {
     "website": "https://audiotools.com.ar/halation/",
@@ -31,9 +66,66 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Halation window: a glass-walled room filled with soft points of light above a long slider from Delay to Space, round knobs and a row of effect buttons.",
-      "credit": "Klang"
+      "alt": "A dark window with a drawing of a room in the upper half. Below it run a long slider from Delay to Space, a row of pale round knobs, and rows of buttons.",
+      "credit": "Klang",
+      "caption": "The long slider across the middle turns echoes into a room."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Echoing voice",
+      "listen": "Separate tape echoes follow the words.",
+      "set": [
+        "Delay / Space=0.0000000",
+        "Mix=40.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Melting voice",
+      "listen": "The echoes blur into one large room.",
+      "set": [
+        "Delay / Space=75.0000000",
+        "Mix=40.0000000",
+        "Length=65.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 7,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Rising synth",
+      "listen": "The tail climbs above the line.",
+      "set": [
+        "#682547873=On",
+        "Shimmer=70.0000000",
+        "Delay / Space=70.0000000",
+        "Mix=40.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

@@ -20,6 +20,41 @@
     "notes": [
       "VST3 only on the Mac.",
       "It has passed automatic tests on a Mac, but the maker still asks for reports from real music programs there."
+    ],
+    "goodFor": [
+      "Placing a singer inside the music",
+      "Long halls where words must stay clear",
+      "A reverb that waits while you sing"
+    ],
+    "controls": [
+      {
+        "name": "Algorithm",
+        "does": "Chooses the kind of room: classic, plate, chamber or hall."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings more of the reverb in beside the dry sound."
+      },
+      {
+        "name": "Decay RT60",
+        "does": "Makes the reverb ring longer."
+      },
+      {
+        "name": "Pre-delay",
+        "does": "Leaves a longer gap before the tail begins."
+      },
+      {
+        "name": "Duck amount",
+        "does": "Pulls the reverb further back while the voice sounds."
+      },
+      {
+        "name": "HF damping",
+        "does": "Sets how high the tail's treble reaches before damping takes it."
+      },
+      {
+        "name": "Wet low cut",
+        "does": "Removes more of the low end from the reverb."
+      }
     ]
   },
   "links": {
@@ -31,9 +66,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ArSonVerb window: a brown metal panel with a raised gold name, one very large and ten smaller brushed gold knobs with green arcs, and a green display with the length of the reverb.",
-      "credit": "Klang"
+      "alt": "A brown window with a raised gold name. Framed groups hold brushed gold knobs with green arcs, one much larger than the rest, above a green readout.",
+      "credit": "Klang",
+      "caption": "The large decay knob has the reverb's length under it; tone and space controls sit right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Solo voice",
+      "listen": "The plate steps back while the voice sings, then rises.",
+      "set": [
+        "Algorithm=Plate",
+        "Mix=0.4000000",
+        "Decay RT60=2.8000000 s",
+        "Duck amount=0.7000000",
+        "Pre-delay=50.0000000 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Soft piano",
+      "listen": "A long hall hangs behind each note.",
+      "set": [
+        "Algorithm=Hall",
+        "Mix=0.4000000",
+        "Decay RT60=5.0000000 s",
+        "Duck amount=0.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/3e83c08aafa683f37ec922fa9e1b6e578e7d47a090b566b3bab2c40dd20546ff.flac",
+          "sha256": "3e83c08aafa683f37ec922fa9e1b6e578e7d47a090b566b3bab2c40dd20546ff"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Musopen (public domain)"
+      }
+    }
+  ]
 }

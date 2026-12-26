@@ -21,6 +21,42 @@
     "notes": [
       "The hover help starts in Spanish. A button at the bottom switches it to English.",
       "Needs macOS 12 or later, though the maker’s page says older."
+    ],
+    "goodFor": [
+      "Long tails on a voice without mud",
+      "Shaping the reverb without extra plugins",
+      "Rooms that pump with the drums",
+      "Holding a tail as a pad"
+    ],
+    "controls": [
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more reverb and less dry sound."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the room larger and the tail longer."
+      },
+      {
+        "name": "Damping",
+        "does": "Darkens the tail by damping it more."
+      },
+      {
+        "name": "HPF",
+        "does": "Removes more low end when the filters are on."
+      },
+      {
+        "name": "Reflections",
+        "does": "Sets how much of the early reflections you hear."
+      },
+      {
+        "name": "Ratio",
+        "does": "Makes the compressor hold the tail down harder."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the tail so it goes on as a pad."
+      }
     ]
   },
   "links": {
@@ -32,9 +68,52 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The JCBReverb window: a wide, low panel with purple and teal halves, reverb knobs on the left, a glowing waveform in the middle and compressor knobs on the right.",
-      "credit": "Klang"
+      "alt": "A wide, low window shading from purple to teal. Reverb knobs sit left, a glowing green waveform in the middle, dimmed EQ knobs right, and level meters at both ends.",
+      "credit": "Klang",
+      "caption": "Reverb knobs are on the left, filters on top and the tail's EQ on the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Clear voice",
+      "listen": "A long tail with its lows cut follows the words.",
+      "set": [
+        "Filters=On",
+        "HPF=500",
+        "Size=3.00",
+        "Dry/Wet=45%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Pumping room",
+      "listen": "The room swells and ducks around the hits.",
+      "set": [
+        "Comp=On",
+        "Pump=On",
+        "Threshold=-36.0",
+        "Ratio=10.0",
+        "Size=2.50",
+        "Dry/Wet=45%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

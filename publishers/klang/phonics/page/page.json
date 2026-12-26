@@ -22,6 +22,42 @@
     ],
     "notes": [
       "On first opening it asks whether to look for new versions online. It stays off unless you say yes."
+    ],
+    "goodFor": [
+      "Giving a direct guitar a speaker",
+      "Building a cabinet of your own",
+      "Trying mic positions without real mics",
+      "Saving a setup as an impulse response"
+    ],
+    "controls": [
+      {
+        "name": "Cabinet",
+        "does": "Chooses one of the ready-made cabinets."
+      },
+      {
+        "name": "Mic Distance",
+        "does": "Moves the first mic further from the speaker."
+      },
+      {
+        "name": "Mic X",
+        "does": "Moves the first mic sideways across the cabinet."
+      },
+      {
+        "name": "Room",
+        "does": "Adds more of the room around the cabinet."
+      },
+      {
+        "name": "Room Size",
+        "does": "Makes the room larger."
+      },
+      {
+        "name": "Open Back",
+        "does": "Opens the back of the cabinet."
+      },
+      {
+        "name": "Speaker Drive",
+        "does": "Drives the speaker harder."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,45 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The PHONICS window: a 3D drawing of a speaker cabinet with microphones in front, plans of the cabinet and tables of its speakers on the right, and response graphs along the bottom.",
-      "credit": "Klang"
+      "alt": "A dark window with a 3D speaker cabinet and a microphone at upper left, front and side plans in the middle, tables of settings on the right and two response graphs along the bottom.",
+      "credit": "Klang",
+      "caption": "Drag the mic at the left; the graphs below show the response and impedance."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Closed cabinet",
+      "listen": "The riff now comes out of a speaker.",
+      "set": [
+        "Room=15%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144.flac",
+          "sha256": "c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144"
+        },
+        "from": 0,
+        "seconds": 6.8,
+        "credit": "davidkyoku (CC0)"
+      }
+    },
+    {
+      "title": "Open back",
+      "listen": "An open cabinet in a large room.",
+      "set": [
+        "Open Back=On",
+        "Room=75%",
+        "Room Size=85%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144.flac",
+          "sha256": "c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144"
+        },
+        "from": 0,
+        "seconds": 6.8,
+        "credit": "davidkyoku (CC0)"
+      }
+    }
+  ]
 }

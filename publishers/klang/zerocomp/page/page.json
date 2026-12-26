@@ -18,7 +18,42 @@
       "Compressor",
       "Dynamics"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Evening out a voice while live",
+      "Compressing without added delay",
+      "Seeing what the compressor is doing"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raising it lets more of the signal pass uncompressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds loud parts down harder."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before compressing."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after a loud part."
+      },
+      {
+        "name": "Mode",
+        "does": "Chooses the clean, optical, transistor or tube character."
+      },
+      {
+        "name": "Knee",
+        "does": "Makes the start of compression more gradual."
+      },
+      {
+        "name": "Output Gain",
+        "does": "Makes the output louder."
+      }
+    ]
   },
   "links": {
     "website": "https://jun-murakami.web.app/apps/zerocomp",
@@ -29,9 +64,51 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ZeroComp window: threshold and ratio faders on the left, a transfer curve in the middle, input, reduction and output meters, an output fader, and mode buttons with attack and release below.",
-      "credit": "Klang"
+      "alt": "A dark window with blue threshold and ratio faders on the left, a curve graph in the middle, level meters and an output fader on the right, and mode buttons and sliders below.",
+      "credit": "Klang",
+      "caption": "The curve shows the settings; meters beside it show input, reduction and output."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Even voice",
+      "listen": "Quiet and loud words come closer in level.",
+      "set": [
+        "Threshold=-32.0",
+        "Ratio=6.0000000",
+        "Auto Makeup=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Squashed drums",
+      "listen": "The hits flatten and the tails come forward.",
+      "set": [
+        "Mode=FET",
+        "Threshold=-34.0",
+        "Ratio=12.0000000",
+        "Attack=1.0000000",
+        "Release=80.0000000",
+        "Auto Makeup=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }
