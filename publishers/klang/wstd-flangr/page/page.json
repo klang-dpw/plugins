@@ -19,6 +19,30 @@
     ],
     "notes": [
       "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+    ],
+    "goodFor": [
+      "Jet sweeps on guitar chords",
+      "Swirl for keys that stand still",
+      "Sweeping a drum loop",
+      "Wide stereo movement with few knobs"
+    ],
+    "controls": [
+      {
+        "name": "Intensity",
+        "does": "Deepens the sweep."
+      },
+      {
+        "name": "Speed",
+        "does": "Makes the sweep move faster."
+      },
+      {
+        "name": "Feedback",
+        "does": "Away from zero either way, sharpens one of two colours."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the flanged sound."
+      }
     ]
   },
   "links": {
@@ -30,9 +54,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WSTD FLANGR window: a dark panel with a plum title bar, round coloured knobs for intensity, speed, feedback and mix, and a small range switch.",
-      "credit": "Wasted Audio (GPL-3.0)"
+      "alt": "A small dark window with a plum title bar, a red, a teal and a green round knob, a blue arc control for feedback and a small range switch.",
+      "credit": "Wasted Audio (GPL-3.0)",
+      "caption": "Intensity, speed, feedback and mix in one row, with the range switch beside speed."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Jet guitar",
+      "listen": "A jet-like sweep rises and falls through the notes.",
+      "set": [
+        "Intensity=70.000000",
+        "Speed=0.300000",
+        "Feedback=70.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Swirling drums",
+      "listen": "Negative feedback gives the sweep another colour.",
+      "set": [
+        "Intensity=60.000000",
+        "Speed=0.700000",
+        "Feedback=-75.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

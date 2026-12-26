@@ -17,7 +17,35 @@
       "Phaser",
       "Modulation"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Slow swirl on held guitar or keys",
+      "Squelching synth lines with high feedback",
+      "Turning a mono source into wide stereo",
+      "Different movement for left and right"
+    ],
+    "controls": [
+      {
+        "name": "LFO Depth",
+        "does": "Makes the sweep travel further."
+      },
+      {
+        "name": "LFO Freq",
+        "does": "Speeds up the sweep."
+      },
+      {
+        "name": "Feedback",
+        "does": "Sharpens the phasing until it squelches."
+      },
+      {
+        "name": "Stages",
+        "does": "Adds more phaser stages."
+      },
+      {
+        "name": "Skew",
+        "does": "Skews the sweep to stress different parts of each cycle."
+      }
+    ]
   },
   "links": {
     "website": "https://chowdsp.com/products.html",
@@ -28,15 +56,58 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ChowPhaser Stereo window: two rows of knobs for the left and right side, each with a purple ring that moves with the sound. An earlier version",
-      "credit": "chowdsp (BSD-3-Clause)"
+      "alt": "A dark window titled ChowPhaser Stereo with two matching sets of nine grey knobs ringed in purple, and two small black displays with purple rings at the top right.",
+      "credit": "chowdsp (BSD-3-Clause)",
+      "caption": "Each side has its own nine knobs, and the two rings on top show the movement."
     },
     {
       "file": "window-2.webp",
       "role": "interface",
-      "alt": "The ChowPhaser Mono window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark window titled ChowPhaser Mono with nine large grey knobs in three columns, a blank black display at the top right and a small 10x box below.",
+      "credit": "Klang",
+      "caption": "The mono version has one set of knobs: depth and frequency, feedback, stages and drive."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Clean guitar chords",
+      "listen": "A slow sweep moves through the notes.",
+      "plugin": "ChowPhaser Mono",
+      "set": [
+        "LFO Depth=0.90",
+        "LFO Freq=0.4000000",
+        "Feedback=0.45"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Squelching synth",
+      "listen": "High feedback makes the sweep squelch.",
+      "plugin": "ChowPhaser Mono",
+      "set": [
+        "LFO Depth=0.95",
+        "LFO Freq=1.1000000",
+        "Feedback=0.85",
+        "Stages=12.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

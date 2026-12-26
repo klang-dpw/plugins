@@ -17,7 +17,39 @@
       "Compressor",
       "Multiband"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Smoothing a vocal with two knobs",
+      "Grabbing drum hits hard",
+      "Pulling a full mix together",
+      "Comparing compressor styles on one track"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Picks the compressor style and its panel."
+      },
+      {
+        "name": "Peak Reduction",
+        "does": "In the opto style, compresses more."
+      },
+      {
+        "name": "Gain",
+        "does": "In the opto style, sets the output level higher."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the compressed sound."
+      },
+      {
+        "name": "SC HP Filter",
+        "does": "Makes the detector ignore more of the low end."
+      },
+      {
+        "name": "Auto Makeup",
+        "does": "Makes up the lost level automatically."
+      }
+    ]
   },
   "links": {
     "website": "https://duskaudio.com/",
@@ -28,9 +60,70 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Multi-Comp window at its default settings",
-      "credit": "Klang"
+      "alt": "A black window titled Opto Compressor with a large cream needle meter in the middle, three brown knobs below it and level meters at both sides.",
+      "credit": "Klang",
+      "caption": "Peak Reduction, Gain and Mix sit below the needle; the style menu is at the top."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Grabbed drums",
+      "listen": "The quiet hits come up beside the loud ones.",
+      "set": [
+        "Mode=Vintage FET",
+        "#26=20.0",
+        "#28=0.80",
+        "#29=100",
+        "#30=All"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Smooth voice",
+      "listen": "The voice stays more even from word to word.",
+      "set": [
+        "Peak Reduction=65.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Pulled together mix",
+      "listen": "The loud hits are held into the mix.",
+      "set": [
+        "Mode=Vintage VCA (Bus)",
+        "#41=-15.0",
+        "#42=4:1",
+        "#43=10ms",
+        "#44=Auto",
+        "#45=3.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 6,
+        "seconds": 7.38,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
+    }
+  ]
 }

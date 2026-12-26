@@ -20,6 +20,42 @@
     ],
     "notes": [
       "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+    ],
+    "goodFor": [
+      "Ambient washes behind a plain part",
+      "Freezing a chord into an endless bed",
+      "Reverb tails that wobble and decay to grit",
+      "Texture as a send, rather than rooms"
+    ],
+    "controls": [
+      {
+        "name": "Size",
+        "does": "Makes the reverb larger."
+      },
+      {
+        "name": "Wet mix",
+        "does": "Adds more reverb."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the reflections endlessly."
+      },
+      {
+        "name": "Wobble",
+        "does": "Makes the reverb's pitch waver more."
+      },
+      {
+        "name": "Filter cutoff",
+        "does": "Raises the filter, letting more highs through."
+      },
+      {
+        "name": "Bother bits",
+        "does": "Crushes the sound into rougher bits."
+      },
+      {
+        "name": "Bother pre/post",
+        "does": "Puts the crushing before or after the reverb."
+      }
     ]
   },
   "links": {
@@ -31,9 +67,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Fogpad window at its default settings",
-      "credit": "Klang"
+      "alt": "A black window with hand-drawn lettering, light blue section banners, white ring knobs in two rows and rough blue brush strokes like clouds at the lower right.",
+      "credit": "Klang",
+      "caption": "The sections Mist, Hue, Murk, Bother and Commingle group the knobs, with dry and wet in Commingle."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Washed voice",
+      "listen": "The reverb tail wavers behind the voice.",
+      "set": [
+        "Size=0.85 0 - 1",
+        "Wobble=0.85 0 - 1",
+        "Wet mix=0.45 0 - 1",
+        "Dry mix=0.75 0 - 1"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Crumbling keys",
+      "listen": "The reverb turns grainy and worn.",
+      "set": [
+        "Size=0.75 0 - 1",
+        "Wet mix=0.45 0 - 1",
+        "Bother bits=0.65 0 - 1",
+        "Bother pre/post=Post-reverb mix"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
+          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Kimiko Ishizaka (CC0)"
+      }
+    }
+  ]
 }

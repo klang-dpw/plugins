@@ -22,6 +22,46 @@
       "The greyed buttons for oversampling, dual mono, mid/side and MIDI are not built yet.",
       "Needs macOS 12 or later.",
       "Its tooltips are in Spanish or English; a button switches between them."
+    ],
+    "goodFor": [
+      "Lowering spill between drum hits",
+      "Quieting noise between sung lines",
+      "Cleanup that is gentler than a gate",
+      "Checking what gets removed from a track"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raises the level below which the sound is pulled down."
+      },
+      {
+        "name": "Ratio",
+        "does": "Pulls quiet parts down more steeply."
+      },
+      {
+        "name": "Range",
+        "does": "Toward zero, limits how far quiet parts can drop."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the expander react more slowly at the start of hits."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the expander change back more slowly."
+      },
+      {
+        "name": "Hold",
+        "does": "Holds longer after each hit before pulling down."
+      },
+      {
+        "name": "Knee",
+        "does": "Softens the bend around the threshold."
+      },
+      {
+        "name": "DELTA-LISTEN",
+        "does": "Plays only what is being removed."
+      }
     ]
   },
   "links": {
@@ -33,9 +73,53 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The JCBExpander window: a wide purple and teal strip with dynamics knobs on the left, a transfer curve and level display in the middle and timing knobs on the right.",
-      "credit": "Klang"
+      "alt": "A wide purple and teal strip with four knobs and three smaller ones at the left, a level display with a white transfer curve in the middle and five timing knobs at the right.",
+      "credit": "Klang",
+      "caption": "The white line in the middle shows how quiet parts are lowered, over the moving level."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The room drops away between the hits.",
+      "set": [
+        "Threshold=-16.0",
+        "Ratio=10 : 1",
+        "Range=-40.0 dB",
+        "Release=90 ms"
+      ],
+      "asItIs": true,
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "What gets removed",
+      "listen": "Only the sound that the expander takes away.",
+      "set": [
+        "Threshold=-16.0",
+        "Ratio=10 : 1",
+        "Range=-40.0 dB",
+        "DELTA-LISTEN=1"
+      ],
+      "asItIs": true,
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 6.79,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
 }

@@ -20,6 +20,26 @@
     ],
     "notes": [
       "Apple silicon and Intel have separate downloads."
+    ],
+    "goodFor": [
+      "Taming harsh notes on bright vocals",
+      "Controlling ringing on drums",
+      "Calming resonances in a dense mix",
+      "Precise linear-phase tone shaping"
+    ],
+    "controls": [
+      {
+        "name": "Freq0",
+        "does": "Moves the first band higher in frequency."
+      },
+      {
+        "name": "Gain0",
+        "does": "Raises the level of the first band."
+      },
+      {
+        "name": "Q0",
+        "does": "Makes the first band narrower."
+      }
     ]
   },
   "links": {
@@ -31,8 +51,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ZL Spectrum Equalizer window with a few bands set",
-      "credit": "Klang"
+      "alt": "A nearly black graph with a thick orange curve over thin coloured band curves and four coloured dots, a frequency scale below and a small toolbar on top.",
+      "credit": "Klang",
+      "caption": "Each coloured dot is a band, and the orange line is their combined curve."
     }
   ],
   "sounds": []

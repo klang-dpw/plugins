@@ -23,6 +23,18 @@
       "It looks for a newer version on GitHub when its window opens.",
       "Some of its code was written with AI, which its maker says people review.",
       "Its correction delays the sound by 12 ms at the default settings, which your program makes up for in playback."
+    ],
+    "goodFor": [
+      "Bringing a vocal onto the note",
+      "A hard, robotic snap on purpose",
+      "Drawing a pitch line by hand",
+      "Adding harmony voices from one singer"
+    ],
+    "controls": [
+      {
+        "name": "Group",
+        "does": "Picks the group on which OpenVoxKey shares the detected key."
+      }
     ]
   },
   "links": {
@@ -34,14 +46,16 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The OpenVoxTuner window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark window with blue accents: a piano keyboard beside a wide pitch graph, and below it panels with Speed and Amount knobs, a key and scale picker and harmony controls.",
+      "credit": "Klang",
+      "caption": "Speed and Amount are at the lower left, key and scale in the middle, under the pitch graph."
     },
     {
       "file": "window-2.webp",
       "role": "interface",
-      "alt": "The OpenVoxKey window at its default settings",
-      "credit": "Klang"
+      "alt": "A small dark window titled OpenVoxKey with a short instruction, a Group menu, a Send button and the words No signal in large grey letters.",
+      "credit": "Klang",
+      "caption": "OpenVoxKey goes on the accompaniment and shows the key it detects."
     }
   ],
   "sounds": []

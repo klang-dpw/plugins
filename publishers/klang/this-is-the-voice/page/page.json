@@ -21,6 +21,46 @@
     ],
     "notes": [
       "It looks online at its project page for a newer version when you open it. Turn this off under the gear button, Updates."
+    ],
+    "goodFor": [
+      "Getting a sung voice to sit well",
+      "Spoken word without building a plugin chain",
+      "Echo and reverb that duck while you sing",
+      "A radio voice for one section"
+    ],
+    "controls": [
+      {
+        "name": "Compress",
+        "does": "Compresses the voice more."
+      },
+      {
+        "name": "Tone Presence",
+        "does": "Brings the voice further forward."
+      },
+      {
+        "name": "Tone Air",
+        "does": "Adds more of the airy top end."
+      },
+      {
+        "name": "De-Ess",
+        "does": "Tames sharp s sounds more."
+      },
+      {
+        "name": "Saturate",
+        "does": "Adds more warmth and saturation."
+      },
+      {
+        "name": "Echo Send",
+        "does": "Sends more of the voice into the echo."
+      },
+      {
+        "name": "Plate",
+        "does": "Adds more plate reverb."
+      },
+      {
+        "name": "Radio",
+        "does": "Makes the voice sound more like a radio."
+      }
     ]
   },
   "links": {
@@ -32,9 +72,65 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The This Is The Voice window: a dark single row strip with sections for input, compression, tone, colour, echo, space and output.",
-      "credit": "Pierre-Alain David (MIT)"
+      "alt": "A dark single row strip with sections for input, a large compress knob, tone, colour, echo, space and output, with orange headings and knob rings.",
+      "credit": "Pierre-Alain David (MIT)",
+      "caption": "Read it from left to right: compression, tone, colour, echo and space."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Finished vocal",
+      "listen": "The voice gets brighter, steadier and set in a space.",
+      "set": [
+        "Compress=85",
+        "Tone Presence=4",
+        "Tone Air=5",
+        "Echo Send=22",
+        "Plate=30"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Radio voice",
+      "listen": "The voice sounds as if it comes over a radio.",
+      "set": [
+        "Radio=80"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 7,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Doubled beatbox",
+      "listen": "Doubling and chorus thicken and widen the voices.",
+      "set": [
+        "Double=70",
+        "Chorus=45"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/68f280db6ef4c1dad97d427f52c5588e6a1f3463671844c28ef6e7fd3b7ac561.flac",
+          "sha256": "68f280db6ef4c1dad97d427f52c5588e6a1f3463671844c28ef6e7fd3b7ac561"
+        },
+        "from": 0,
+        "seconds": 7.2,
+        "bpm": 100,
+        "credit": "Mattc90 (CC0)"
+      }
+    }
+  ]
 }

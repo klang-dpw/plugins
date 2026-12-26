@@ -20,6 +20,34 @@
     ],
     "notes": [
       "When loaded it asks api.dimethoxy.com whether there is a newer version and shows a notice if so. We found no setting to turn this off."
+    ],
+    "goodFor": [
+      "Turning a kick into a laser zap",
+      "Adding punch to a soft bass",
+      "New snap for synth stabs",
+      "Changing a hit's shape, not much its tone"
+    ],
+    "controls": [
+      {
+        "name": "Amount",
+        "does": "Strengthens the smear, from added punch to a laser zap."
+      },
+      {
+        "name": "Frequency",
+        "does": "Moves the effect higher up in the range."
+      },
+      {
+        "name": "Spread",
+        "does": "Spreads the effect wider, changing how strong the chirp is."
+      },
+      {
+        "name": "Pinch",
+        "does": "Tightens the effect around its place in the range."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the processed sound."
+      }
     ]
   },
   "links": {
@@ -31,9 +59,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Disflux window: a dark panel with an oscilloscope and large knobs for the dispersion controls.",
-      "credit": "Klang"
+      "alt": "A small slate-grey window with a black oscilloscope showing two white waveforms in the middle, round knobs with green arcs at both sides and a frequency slider below.",
+      "credit": "Klang",
+      "caption": "The scope in the middle shows the waveform, with Amount and Spread left, Mix and Pinch right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Zapping kick",
+      "listen": "Each kick turns into a falling zap.",
+      "set": [
+        "Amount=48",
+        "Frequency=100"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70.flac",
+          "sha256": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Punchy synth bass",
+      "listen": "The start of each note gets a new snap.",
+      "set": [
+        "Amount=10",
+        "Frequency=150"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd.flac",
+          "sha256": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd"
+        },
+        "from": 0,
+        "seconds": 5.81,
+        "bpm": 124,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

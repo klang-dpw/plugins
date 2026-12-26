@@ -24,6 +24,42 @@
       "The help line at the bottom of the window is in Korean only. The labels are in English.",
       "The limiter lets the first moments of a sudden loud sound through. Don’t use it as a last safety stop.",
       "With Mix at zero the sound is still coloured. Use the IN lever to hear the original."
+    ],
+    "goodFor": [
+      "Holding a drum bus together with weight",
+      "Keeping a voice steady and forward",
+      "Gluing a whole mix gently",
+      "Parallel compression with the dry sound"
+    ],
+    "controls": [
+      {
+        "name": "Comp Threshold",
+        "does": "Raising it leaves more of the sound uncompressed."
+      },
+      {
+        "name": "Comp Ratio",
+        "does": "Holds loud parts down more firmly."
+      },
+      {
+        "name": "Comp Recovery",
+        "does": "Sets how long the compressor takes to let go."
+      },
+      {
+        "name": "Comp Gain",
+        "does": "Makes the compressed sound louder."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the transformers harder without changing the level."
+      },
+      {
+        "name": "Limit Level",
+        "does": "Raises the ceiling, so the limiter acts less."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the compressed sound."
+      }
     ]
   },
   "links": {
@@ -35,9 +71,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Kohaku window: a pink rack panel with two cream needle meters at the top, amber knobs for compressor and limiter in two groups below, and small levers beside round lamps.",
-      "credit": "Klang"
+      "alt": "A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.",
+      "credit": "Klang",
+      "caption": "The left needle shows gain reduction; compressor knobs sit lower left and limiter knobs beside them."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The kit sits closer together and gains colour.",
+      "set": [
+        "Comp Threshold=-30 dBFS",
+        "Comp Ratio=4:1",
+        "Comp Gain=+8 dB",
+        "Drive=+6.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Steady voice",
+      "listen": "Quiet and loud words come closer in level.",
+      "set": [
+        "Comp Threshold=-34 dBFS",
+        "Comp Ratio=3:1",
+        "Comp Gain=+8 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

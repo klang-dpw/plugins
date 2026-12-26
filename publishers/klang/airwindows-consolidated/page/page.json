@@ -22,6 +22,34 @@
     ],
     "notes": [
       "Its maker replaces the download every few days and keeps no older one. Klang keeps this one, with its source."
+    ],
+    "goodFor": [
+      "Trying many kinds of effect from one slot",
+      "Choosing by ear, without meters or graphs",
+      "Reading what an effect is for while using it",
+      "Deep ambient spaces around pads"
+    ],
+    "controls": [
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more of the effect and less of the plain sound."
+      },
+      {
+        "name": "Replace",
+        "does": "Lets new sound replace more of the reverb space already there."
+      },
+      {
+        "name": "Brightness",
+        "does": "Makes the reverb brighter, both going in and coming out."
+      },
+      {
+        "name": "Detune",
+        "does": "Shifts the pitch of both channels further, widening the sound."
+      },
+      {
+        "name": "Bigness",
+        "does": "Enlarges the reverb space."
+      }
     ]
   },
   "links": {
@@ -33,9 +61,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Airwindows Consolidated window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark window with the effect name Galactic in a black bar on top, five round knobs with value boxes at the left and a long text from the author at the right.",
+      "credit": "Klang",
+      "caption": "The chosen effect is named on top, with its knobs at the left and the author's notes beside them."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Voice in Galactic",
+      "listen": "A wide, long space opens behind the voice.",
+      "set": [
+        "Dry/Wet=0.4000",
+        "Replace=0.4000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Synth in Galactic",
+      "listen": "The line leaves a drifting, detuned space behind it.",
+      "set": [
+        "Dry/Wet=0.4500",
+        "Detune=0.8000",
+        "Brightness=0.7000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

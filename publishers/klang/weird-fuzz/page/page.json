@@ -23,6 +23,46 @@
     "notes": [
       "It delays the sound by about 55 ms, so don’t play through it. The host makes up for it.",
       "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears."
+    ],
+    "goodFor": [
+      "Synth lines that should tear",
+      "Unusual fuzz on a bass",
+      "One-bit grit on a riff",
+      "Trying odd distortion at a steady loudness"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Picks how each cycle is bent before distorting."
+      },
+      {
+        "name": "Tight",
+        "does": "Winds each cycle tighter around one spot."
+      },
+      {
+        "name": "Crunch",
+        "does": "Adds more distortion."
+      },
+      {
+        "name": "Twice",
+        "does": "Runs the whole bend and crunch a second time."
+      },
+      {
+        "name": "1-Bit",
+        "does": "Reduces the sound to a single bit."
+      },
+      {
+        "name": "Restart Speed",
+        "does": "In Restart mode, restarts each cycle earlier."
+      },
+      {
+        "name": "Order",
+        "does": "Changes the order of the folding and smearing."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the fuzz."
+      }
     ]
   },
   "links": {
@@ -34,9 +74,63 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WEIRD FUZZ window: the words SPOT, CRUNCH, ×2, 1-BIT, ORDER and MIX in huge black and grey letters on white, with red handles on them and a red wave along the bottom.",
-      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+      "alt": "A cream window with huge black and pale grey words SPOT, CRUNCH, ×2, 1-BIT, ORDER and MIX, red handles on them, a black top bar and a red wave along the bottom.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "Drag the big words themselves; the red handles show how far each is set."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Tearing synth",
+      "listen": "Each note tears into a buzzing edge.",
+      "set": [
+        "Crunch=16.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Restarted bass",
+      "listen": "The bass takes on a new, bent tone.",
+      "set": [
+        "Mode=Restart",
+        "Restart Speed=2.40x"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "One-bit guitar",
+      "listen": "The guitar breaks into hard, square grit.",
+      "set": [
+        "1-Bit=On",
+        "1-Bit Rate=8.0 kHz"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

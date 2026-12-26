@@ -17,7 +17,47 @@
     "categories": [
       "Reverb"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Thick, grainy tails behind a voice",
+      "Gated and reversed drum sounds",
+      "Anything from tight rooms to long cathedrals",
+      "Reverb that ducks while the music plays"
+    ],
+    "controls": [
+      {
+        "name": "Program",
+        "does": "Picks short, medium, long, 250 or non-linear reverb."
+      },
+      {
+        "name": "Decay RT",
+        "does": "Makes the reverb ring longer."
+      },
+      {
+        "name": "Mix",
+        "does": "Adds more reverb against the plain sound."
+      },
+      {
+        "name": "Lowpass",
+        "does": "Raising it lets more highs through."
+      },
+      {
+        "name": "Decay HF",
+        "does": "Lets the high end ring longer."
+      },
+      {
+        "name": "Decay LF",
+        "does": "Lets the low end ring longer."
+      },
+      {
+        "name": "Reflections delay",
+        "does": "Puts more time before the early reflections."
+      },
+      {
+        "name": "Stereo width",
+        "does": "Widens the reverb."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/tehguitarist/REV-246",
@@ -28,9 +68,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The REV-246 window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark blue-green hardware panel with red LED readouts on top, six tapered red levers with black buttons below, programme buttons at the left and three faders at the right.",
+      "credit": "Klang",
+      "caption": "The red readouts show what the six levers set; the programme buttons are at the left."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Voice in a hall",
+      "listen": "A thick, grainy tail follows each line.",
+      "set": [
+        "Program=L: long reverb",
+        "Decay RT=2.2 s",
+        "Mix=40.00 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Gated drums",
+      "listen": "Each hit gets a burst of reverb that stops short.",
+      "set": [
+        "Program=N: non-linear",
+        "Mix=45.00 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

@@ -23,6 +23,46 @@
     "notes": [
       "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
       "VST3 only. There is no Audio Unit or CLAP version."
+    ],
+    "goodFor": [
+      "Ageing keys that sound too clean",
+      "Giving beats a low sample rate edge",
+      "Adding tape or vinyl noise to samples",
+      "Wobble for a pad or a loop"
+    ],
+    "controls": [
+      {
+        "name": "Resample",
+        "does": "Raises the sample rate towards full quality; lower sounds more worn."
+      },
+      {
+        "name": "Saturation",
+        "does": "Adds more tube or tape saturation."
+      },
+      {
+        "name": "Movement",
+        "does": "Deepens the steady or random wobble."
+      },
+      {
+        "name": "Chorus",
+        "does": "Adds more of the chorus."
+      },
+      {
+        "name": "Noise",
+        "does": "Raises the level of the chosen machine noise."
+      },
+      {
+        "name": "Tape Loss",
+        "does": "Wears the sound further, like damaged tape."
+      },
+      {
+        "name": "Bits",
+        "does": "Raises the bit depth; turning it down makes the sound rougher."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the aged sound."
+      }
     ]
   },
   "links": {
@@ -34,9 +74,68 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The FH Heirloom window: a cream panel in a wooden case like an old radio, with a glowing tuning scale, a large brown dial at the right and rows of dark knobs and switches below.",
-      "credit": "Klang"
+      "alt": "A cream panel in a wooden case like an old radio, with a lit brown tuning scale, a large brown dial at the right and rows of dark knobs and switches below.",
+      "credit": "Klang",
+      "caption": "The big dial sets the sample rate on the lit scale; saturation, movement, noise and chorus sit below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Worn synth line",
+      "listen": "The line turns dull, wobbly and hissy.",
+      "set": [
+        "Resample=5.5 kHz",
+        "Movement=45 %",
+        "Noise=25 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Piano on vinyl",
+      "listen": "Vinyl noise and wear settle around the piano.",
+      "set": [
+        "Resample=11.0 kHz",
+        "Noise Source=Vinyl 1",
+        "Noise=35 %",
+        "Tape Loss=40 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
+          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Kimiko Ishizaka (CC0)"
+      }
+    },
+    {
+      "title": "Crushed drums",
+      "listen": "The hits get rougher and grittier.",
+      "set": [
+        "Resample=8.0 kHz",
+        "Bits=8.0 bit",
+        "Saturation=60 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }
