@@ -1,0 +1,164 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/plumb",
+  "revision": 1,
+  "product": {
+    "name": "Plumb",
+    "maker": "Audio Tools",
+    "tagline": "Keeps a singer in tune, gently or as a hard effect, with little delay.",
+    "summary": "For correcting a vocal while it is being sung as well as in the mix. Set the key and it nudges notes into place, or snaps them for the stepped robot sound.",
+    "description": "One control decides how far it goes, from moving only the centre of each note to flattening every wobble. It can find the key for you, or take the notes from MIDI.\n\nThree delay modes trade speed for care, the shortest under a millisecond. You watch the sung and corrected pitch side by side, and can shift the throat for character.",
+    "features": [
+      "Delay from under 1 ms to 21 ms",
+      "14 scales and a custom one",
+      "Key detection and MIDI notes",
+      "Natural to hard correction",
+      "Formant shift",
+      "25 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "It is made for one voice. A stereo track is corrected as a single mono sum."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/plumb/",
+    "manual": "https://audiotools.com.ar/plumb/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/plumb-v1.0.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "657370b1cd6cbce7918a2878b3fcf4ec4c511229cf6385fc7ff5c32e7a4479d4",
+      "bytes": 28524,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 614,
+      "alt": "The Plumb window: a brass plumb bob swinging on the left, a graph of sung and corrected notes, and buttons for the key with three knobs below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "plumb-v1.0.2",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Plumb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Plumb.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 17004946,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756d66:506c6d62:41746c73",
+            "name": "Audio Tools Plumb",
+            "plugin": "Audio Tools Plumb"
+          }
+        ]
+      },
+      {
+        "name": "Plumb.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 17122862,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c73506c6d62",
+            "name": "Audio Tools Plumb",
+            "plugin": "Audio Tools Plumb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 33881798,
+          "sha256": "2eea70823583daf04fdc32cbb1002505f84b938c79fe02e6c14b32baa4290c87",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/plumb-v1.0.2/Plumb-1.0.2-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Plumb.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Plumb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "plumb-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
