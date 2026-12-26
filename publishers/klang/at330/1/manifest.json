@@ -1,0 +1,171 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/at330",
+  "revision": 1,
+  "product": {
+    "name": "AT330",
+    "maker": "Audio Tools",
+    "tagline": "Soft strings, a hazy choir and a vocoder on one keyboard.",
+    "summary": "For wide string pads, distant voices and robot singing with an old, gently moving shimmer. It recreates a Japanese string and vocoder keyboard of 1979.",
+    "description": "Press the coloured tablets to mix strings with male and female choir, split between the two halves of the keyboard. The ensemble effect gives them their slow swirl.\n\nSend a voice into its side input and the ten-band vocoder makes the chords speak. A pitch bend that dips downward and a plate reverb add movement and space.",
+    "features": [
+      "Strings and three choir voices",
+      "Ten-band vocoder with freeze",
+      "Four-line ensemble effect",
+      "Keyboard split",
+      "Classic or per-key envelopes",
+      "45 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Vocals",
+      "Ambient"
+    ],
+    "notes": [
+      "The vocoder presets, marked Audio In, are silent until you route a voice into the side input."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at330/",
+    "manual": "https://audiotools.com.ar/at330/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/at330-v1.0.0/LICENSE",
+      "https://github.com/palmereta/audio_tools/blob/at330-v1.0.0/plugins/lacquer/assets/fonts/OFL-BarlowCondensed.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Barlow Condensed font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "8576a2b498013a342dfdf19fb690db1148bd0073668d0e146e26f27000ff266f",
+      "bytes": 64594,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 768,
+      "alt": "The AT330 window: a dark panel in walnut with knobs, coloured tablets for strings, choir and vocoder, a small band display and a long keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "at330-v1.0.0",
+    "publishedAt": "2026-10-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools AT330",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "AT330.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 15770243,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d75:41743376:41746c73",
+            "name": "Audio Tools AT330",
+            "plugin": "Audio Tools AT330"
+          }
+        ]
+      },
+      {
+        "name": "AT330.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 15838899,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341743376",
+            "name": "Audio Tools AT330",
+            "plugin": "Audio Tools AT330"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 38784122,
+          "sha256": "f5b38e2979306c1c1378ae5f369191d7c0a8f4bcd639bb07c61af8c530e6c2db",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at330-v1.0.0/AT330-1.0.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "AT330.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT330.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "at330-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
