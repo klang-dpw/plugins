@@ -1,0 +1,146 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-shufflefx",
+  "revision": 1,
+  "product": {
+    "name": "FH ShuffleFX",
+    "maker": "Faderhaus",
+    "tagline": "Pull the lever and get a new chain of effects.",
+    "summary": "For when you are out of ideas. Each pull sets up to eight effects in a row, tries them on a short loop by itself and throws away what sounds broken, so you can keep pulling until something fits.",
+    "description": "Four styles, from subtle to chaos, decide how far it goes. Hold the reels you like and shuffle the rest, or add, move and edit each effect by hand: time tricks, gate, filter, drive, grain, lo-fi, delay, reverb and more.\n\nEvery result has a code that brings it back, and favourites can be named and saved. The loudness is kept level, so louder doesn’t pass for better.",
+    "features": [
+      "One to eight effects in a chain",
+      "Four styles from subtle to chaos",
+      "Hold what you like, shuffle the rest",
+      "Each shuffle is checked before you hear it",
+      "Codes to recall any result",
+      "Everything can be edited by hand"
+    ],
+    "categories": [
+      "Effects",
+      "Sound design",
+      "Filter",
+      "Delay"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "Codes and projects from older versions sound different in this one.",
+      "The Mac version is made with extra scripts, which are public in the maker’s mac-build repository."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-shufflefx"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-shufflefx/blob/v0.5.0/LICENSE",
+      "https://github.com/Faderhaus-vst/fh-shufflefx/blob/v0.5.0/assets/fonts/BarlowCondensed-OFL.txt",
+      "https://github.com/Faderhaus-vst/fh-shufflefx/blob/v0.5.0/assets/fonts/DSEG-LICENSE.txt",
+      "https://github.com/Faderhaus-vst/fh-shufflefx/blob/v0.5.0/assets/fonts/JetBrainsMono-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "bc44e8bba00a3bdad20aa027007130d128130d9453ae0146ffd30423c98556a0",
+      "bytes": 166218,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1405,
+      "height": 815,
+      "alt": "The FH ShuffleFX window: a red slot machine with six reels showing effect symbols, a lever at the right, knobs under each reel and a large Instant Shuffle button.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.5.0",
+    "tag": "v0.5.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH ShuffleFX",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH ShuffleFX.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 28779377,
+        "reportedVersion": "0.5.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d69706553686678",
+            "name": "FH ShuffleFX",
+            "plugin": "FH ShuffleFX"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 18020728,
+          "sha256": "a7ebeafb095644e763c7a0365560da6acb63bdee0dcb7a2781b5f98f741a96f4",
+          "url": "https://github.com/Faderhaus-vst/fh-shufflefx/releases/download/v0.5.0/FHShuffleFX-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH ShuffleFX.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-shufflefx",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-shufflefx"
+      }
+    ]
+  }
+}
