@@ -10,6 +10,8 @@
 - **A copy here, for when that is gone.** The feed's owner may keep the very same file, where the plugin's licence lets anyone
   pass it on, with all the source it was built from beside it, whatever the licence; or where its maker agreed. Macs take it only
   while its maker's own can't be had. A maker who would rather not says so, and it goes.
+- **Its maker's own work, also where it is modelled on a commercial plugin**, as long as its licence is in order. Its maker
+  answers for what they made.
 - **Made for macOS**, as an Audio Unit, VST3 or CLAP, for Apple silicon, Intel or both.
 - **It works**: it loads, plays, shows its window and keeps its settings. What doesn't work is said in its notes.
 - **Its page is honest**, in our own words, with a real picture of its window, and nothing else in the picture's file.
@@ -24,7 +26,7 @@ good, not long.
 
 - **Anything harmful**, or that hides what it does.
 - **Cracked, patched or leaked plugins**, and the files of a paid one, whoever sends them.
-- **A copy of somebody's commercial plugin**: a model of it, its artwork, or its name used to sell another.
+- **Somebody else's code, sounds or artwork without their leave**, or a name that passes for another's plugin.
 - **What must be installed by running something.** The plugin has to be placed by copying its bundles and its own folder of
   data. An installer package is fine where that is all it does; one whose scripts matter is not. A plugin that needs a
   file placed for every user of the Mac may be described here, with no way to install it.
