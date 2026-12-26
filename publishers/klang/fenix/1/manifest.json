@@ -1,0 +1,432 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fenix",
+  "revision": 1,
+  "product": {
+    "name": "Fenix",
+    "maker": "fenrikos",
+    "tagline": "Five colours for a whole mix, one by one or in a chain.",
+    "summary": "For a mix or a drum bus that needs a little weight, shine or width. Fenix Bus holds five stages in a row, and each stage also comes as a small plugin of its own when you want only that.",
+    "description": "Drive adds overtones that grow with the level, and Shelf EQ tilts the lows and highs broadly. HF Comp calms only the treble, Width opens the sides, and Iron rounds the bass the way an output transformer does.\n\nEvery stage draws what it does: a curve, a spectrum, a stereo picture. Stages fade in and out without a click, and presets set the whole chain at once, from a warm master to a crushed lo-fi sound.",
+    "features": [
+      "Five stages in one chain, or six separate plugins",
+      "Saturation, shelves, treble compressor, width, transformer",
+      "A live display for each stage",
+      "Level meters you can calibrate",
+      "Presets for the whole chain",
+      "Three window sizes"
+    ],
+    "categories": [
+      "Saturation",
+      "EQ",
+      "Stereo",
+      "Mastering"
+    ],
+    "notes": [
+      "It installs six plugins: the chain and its five stages.",
+      "Asks GitHub at most once a day whether there is a newer version, when its window opens. It sends only the request itself. Click the version text in the window to turn it off."
+    ]
+  },
+  "links": {
+    "website": "https://fenrikos.gumroad.com/l/fenix",
+    "manual": null,
+    "source": "https://github.com/FenrirRhogar/fenix"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/FenrirRhogar/fenix/blob/v2.0.0/LICENSE",
+      "https://github.com/FenrirRhogar/fenix/blob/v2.0.0/common/fonts/OFL-barlow.txt",
+      "https://github.com/FenrirRhogar/fenix/blob/v2.0.0/common/fonts/OFL-jetbrains.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Barlow and JetBrains Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "c77f69b16d495523c7a891c9630e1bed17fb1630c18dba579193226704de5228",
+      "bytes": 49182,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1418,
+      "height": 570,
+      "alt": "The Fenix window: a wide graphite rack panel with two cream level meters either side of a dark screen showing a curve, and rows of black knobs with coloured caps for five stages below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.0.0",
+    "tag": "v2.0.0",
+    "publishedAt": "2026-11-11",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Fenix Bus",
+        "kind": "effect"
+      },
+      {
+        "name": "Fenix Drive",
+        "kind": "effect"
+      },
+      {
+        "name": "Fenix HF Comp",
+        "kind": "effect"
+      },
+      {
+        "name": "Fenix Iron",
+        "kind": "effect"
+      },
+      {
+        "name": "Fenix Shelf EQ",
+        "kind": "effect"
+      },
+      {
+        "name": "Fenix Width",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Fenix Bus.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 23361766,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:46784273:466e726b",
+            "name": "Fenix Bus",
+            "plugin": "Fenix Bus"
+          }
+        ]
+      },
+      {
+        "name": "Fenix Bus.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 23988661,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb466e726b46784273",
+            "name": "Fenix Bus",
+            "plugin": "Fenix Bus"
+          }
+        ]
+      },
+      {
+        "name": "Fenix Drive.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 23183524,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:46784472:466e726b",
+            "name": "Fenix Drive",
+            "plugin": "Fenix Drive"
+          }
+        ]
+      },
+      {
+        "name": "Fenix Drive.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 23760995,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb466e726b46784472",
+            "name": "Fenix Drive",
+            "plugin": "Fenix Drive"
+          }
+        ]
+      },
+      {
+        "name": "Fenix HF Comp.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 23186049,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:46784863:466e726b",
+            "name": "Fenix HF Comp",
+            "plugin": "Fenix HF Comp"
+          }
+        ]
+      },
+      {
+        "name": "Fenix HF Comp.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 23779920,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb466e726b46784863",
+            "name": "Fenix HF Comp",
+            "plugin": "Fenix HF Comp"
+          }
+        ]
+      },
+      {
+        "name": "Fenix Iron.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 23183485,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:46784972:466e726b",
+            "name": "Fenix Iron",
+            "plugin": "Fenix Iron"
+          }
+        ]
+      },
+      {
+        "name": "Fenix Iron.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 23760956,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb466e726b46784972",
+            "name": "Fenix Iron",
+            "plugin": "Fenix Iron"
+          }
+        ]
+      },
+      {
+        "name": "Fenix Shelf EQ.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 23183046,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:46785368:466e726b",
+            "name": "Fenix Shelf EQ",
+            "plugin": "Fenix Shelf EQ"
+          }
+        ]
+      },
+      {
+        "name": "Fenix Shelf EQ.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 23793397,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb466e726b46785368",
+            "name": "Fenix Shelf EQ",
+            "plugin": "Fenix Shelf EQ"
+          }
+        ]
+      },
+      {
+        "name": "Fenix Width.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 23183972,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:46785764:466e726b",
+            "name": "Fenix Width",
+            "plugin": "Fenix Width"
+          }
+        ]
+      },
+      {
+        "name": "Fenix Width.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 23777827,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb466e726b46785764",
+            "name": "Fenix Width",
+            "plugin": "Fenix Width"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 103737875,
+          "sha256": "47f612368e699bbc14de5084c27829ce89e88b1891ec7d178e697e1a7c5c1475",
+          "url": "https://github.com/FenrirRhogar/fenix/releases/download/v2.0.0/Fenix-2.0.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Fenix Bus.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix Bus.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix Drive.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix Drive.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix HF Comp.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix HF Comp.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix Iron.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix Iron.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix Shelf EQ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix Shelf EQ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix Width.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fenix Width.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/FenrirRhogar/fenix",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/FenrirRhogar/fenix"
+      }
+    ]
+  }
+}
