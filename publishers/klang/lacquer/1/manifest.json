@@ -1,0 +1,170 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/lacquer",
+  "revision": 1,
+  "product": {
+    "name": "Lacquer",
+    "maker": "Audio Tools",
+    "tagline": "Listens to your mix and sets up a mastering chain to suit it.",
+    "summary": "For getting a finished song to a sensible loudness and balance without building a chain yourself. Let it listen on the master bus, or drop a mix file on it and export the master.",
+    "description": "It measures loudness, tone, width and harshness, then applies only as much EQ, compression, saturation and limiting as it judges the mix to need, and lists each step it took.\n\nYou choose one of six styles, a strength and a loudness target, and compare with the original at matched level. It is a rule-based helper, so your ears still decide.",
+    "features": [
+      "Six styles and an intensity knob",
+      "Seven loudness targets",
+      "True-peak limiter",
+      "Loudness-matched comparison",
+      "Works live or on a file",
+      "Written report of what it changed"
+    ],
+    "categories": [
+      "Effects",
+      "Mastering",
+      "Limiter"
+    ],
+    "notes": [
+      "Press Learn and play the song, or its loudest half minute, before judging the result."
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/lacquer/",
+    "manual": "https://audiotools.com.ar/lacquer/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/lacquer-v1.0.4/LICENSE",
+      "https://github.com/palmereta/audio_tools/blob/lacquer-v1.0.4/plugins/lacquer/assets/fonts/OFL-BarlowCondensed.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Barlow Condensed font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d83a05bcec9afc2e45b746df757e03b09d0a6c848a83dad1343db56d7fab2be6",
+      "bytes": 40300,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1062,
+      "height": 792,
+      "alt": "The Lacquer window: a drawn record on the left, style buttons, three large knobs, loudness readings, a tone graph and a list of what was done.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "lacquer-v1.0.4",
+    "publishedAt": "2026-11-03",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Lacquer",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Lacquer.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 18932564,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756678:4c616371:41746c73",
+            "name": "Audio Tools Lacquer",
+            "plugin": "Audio Tools Lacquer"
+          }
+        ]
+      },
+      {
+        "name": "Lacquer.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 19051172,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c734c616371",
+            "name": "Audio Tools Lacquer",
+            "plugin": "Audio Tools Lacquer"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 25823114,
+          "sha256": "01856b37230d9104c33d41c8052d212cbbc4fe9cf0d4d83c72c3a58c16af5e95",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/lacquer-v1.0.4/Lacquer-1.0.4-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Lacquer.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Lacquer.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "lacquer-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}
