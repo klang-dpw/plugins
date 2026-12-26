@@ -87,20 +87,6 @@
         ]
       },
       {
-        "name": "ALIAS FILTER.component",
-        "format": "AU",
-        "minimumMacos": "11.0",
-        "bytes": 8207743,
-        "reportedVersion": "0.1.1",
-        "components": [
-          {
-            "nativeId": "61756678:416c4674:53704b4c",
-            "name": "ALIAS FILTER",
-            "plugin": "ALIAS FILTER"
-          }
-        ]
-      },
-      {
         "name": "ALIAS FILTER.vst3",
         "format": "VST3",
         "minimumMacos": "11.0",
@@ -136,16 +122,6 @@
       "signing": [
         {
           "bundle": "ALIAS FILTER.clap",
-          "for": [
-            "arm64",
-            "x86_64"
-          ],
-          "level": "notarized",
-          "sealed": true,
-          "team": "86824VTUD6"
-        },
-        {
-          "bundle": "ALIAS FILTER.component",
           "for": [
             "arm64",
             "x86_64"

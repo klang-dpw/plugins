@@ -33,11 +33,11 @@ Reso lets the edge ring, Wide gives left and right a ceiling each, and Floor add
 | Website | [spacekidlabs.com/tools/alias-filter](<https://spacekidlabs.com/tools/alias-filter>) |
 | Manual | [spacekidlabs.com/tools/alias-filter/manual](<https://spacekidlabs.com/tools/alias-filter/manual>) |
 | Source | [github.com/SpacekidLabs/alias-filter](<https://github.com/SpacekidLabs/alias-filter>) |
-| Formats | CLAP, AU, VST3 |
+| Formats | CLAP, VST3 |
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/SpacekidLabs/alias-filter](<https://github.com/SpacekidLabs/alias-filter>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 25 MB |
+| Size on disk | 16 MB |
 | Package | `klang/alias-filter`, revision 1 |
 
 ## Good to know
@@ -52,7 +52,6 @@ Reso lets the edge ring, Wide gives left and right a ceiling each, and Floor add
    - Apple silicon and Intel: `ALIAS-FILTER-0.1.1-universal.pkg` from [github.com/SpacekidLabs/alias-filter/releases/download/v0.1.1/ALIAS-FILTER-0.1.1-universal.pkg](<https://github.com/SpacekidLabs/alias-filter/releases/download/v0.1.1/ALIAS-FILTER-0.1.1-universal.pkg>), 12 MB<br>SHA-256 `1186d50f16b6cda3c60e9cd18b06ecd2cd8dff91c51aeb44389841c8a90f2e79`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ALIAS FILTER.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
-   - `ALIAS FILTER.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ALIAS FILTER.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
 3. Start your DAW again.
 
@@ -61,7 +60,6 @@ Reso lets the edge ring, Wide gives left and right a ceiling each, and Floor add
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
 | `ALIAS FILTER.clap` | ALIAS FILTER | `com.spacekidlabs.aliasfilter` | 0.1.1 | Signed and notarized, team `86824VTUD6` |
-| `ALIAS FILTER.component` | ALIAS FILTER | `61756678:416c4674:53704b4c` | 0.1.1 | Signed and notarized, team `86824VTUD6` |
 | `ALIAS FILTER.vst3` | ALIAS FILTER | `53704b4c416c69617346696c74657231` | 0.1.1 | Signed and notarized, team `86824VTUD6` |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
