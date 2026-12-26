@@ -1,0 +1,185 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/open-delay",
+  "revision": 1,
+  "product": {
+    "name": "Open Delay",
+    "maker": "Hamelatoire",
+    "tagline": "A tempo delay with ping-pong, tape wear and ducking.",
+    "summary": "For slapbacks, dotted eighths and long dubby trails that stay in time with the song. The echoes are drawn on screen, so you can see where each one will land.",
+    "description": "Echoes can run in stereo, bounce from side to side or keep separate left and right times. Filters in the feedback path make every repeat thinner and darker.\n\nWow, drive and a darker chip style voicing add age, and ducking clears space while you play.",
+    "features": [
+      "Stereo, ping-pong and dual modes",
+      "Tempo sync or free time up to 4 s",
+      "Filters in the feedback",
+      "Wow, drive and modulation",
+      "Ducking and width",
+      "Factory and user presets"
+    ],
+    "categories": [
+      "Delay",
+      "Effects",
+      "Lo-fi"
+    ],
+    "notes": [
+      "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-delay/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-delay"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hamelatoire-plugins/open-delay/blob/v0.7.0/COPYING"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "f2e0fe861a1561100df6bc07ae429b82ac9a6bdbbbc7e2f2f7bf9819000689d5",
+      "bytes": 41176,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1242,
+      "alt": "The Open Delay window: a dark panel with a large drawing of the left and right echoes and meters above knobs for time, feedback and mix.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.7.0",
+    "tag": "v0.7.0",
+    "publishedAt": "2026-12-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Open Delay",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OpenDelay.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 21140890,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.hamelatoire.delay",
+            "name": "Open Delay",
+            "plugin": "Open Delay"
+          }
+        ]
+      },
+      {
+        "name": "OpenDelay.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22006127,
+        "reportedVersion": "0.7.0",
+        "components": [
+          {
+            "nativeId": "61756678:446c6179:486d6c74",
+            "name": "Open Delay",
+            "plugin": "Open Delay"
+          }
+        ]
+      },
+      {
+        "name": "OpenDelay.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 21140890,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "48616d656c61746f697265446c61795f",
+            "name": "Open Delay",
+            "plugin": "Open Delay"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 38671754,
+          "sha256": "2d3f6b6e65ceb221829e22e592120e672a2ec06f4aed709ecdfd4589ab118e0e",
+          "url": "https://github.com/hamelatoire-plugins/open-delay/releases/download/v0.7.0/open-delay-plugins-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OpenDelay.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenDelay.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenDelay.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hamelatoire-plugins/open-delay",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hamelatoire-plugins/open-delay"
+      }
+    ]
+  }
+}
