@@ -22,6 +22,34 @@
     "notes": [
       "It delays the sound by 21 to 85 milliseconds, depending on the mode. The host makes up for it in playback, but it is not for playing live through.",
       "Keep bass and chords out of Tight mode, which cannot separate low notes that lie close together."
+    ],
+    "goodFor": [
+      "Moving a drum loop down in pitch",
+      "Trying a song in another key",
+      "Adding a harmony line to a voice",
+      "Small detuning in cents"
+    ],
+    "controls": [
+      {
+        "name": "Semitones",
+        "does": "Raises the pitch in semitone steps."
+      },
+      {
+        "name": "Fine",
+        "does": "Raises the pitch by cents."
+      },
+      {
+        "name": "Mode",
+        "does": "Trades smoothness for a shorter delay."
+      },
+      {
+        "name": "Attack Lock",
+        "does": "Keeps the start of hits and notes from smearing."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the shifted sound."
+      }
     ]
   },
   "links": {
@@ -33,9 +61,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Semitone window: a cream panel with a tall pitch fader at the left, a green display showing plus seven semitones and a perfect fifth, three mode buttons and small sliders for fine pitch, mix and output.",
-      "credit": "Klang"
+      "alt": "A cream window with a tall black pitch fader at left, a green digital display across the top, three mode buttons, an attack lock button and three small sliders at right.",
+      "credit": "Klang",
+      "caption": "The tall fader sets the interval and the green display names it."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Lowered big beat",
+      "listen": "The loop drops in pitch while the hits stay tight.",
+      "set": [
+        "Semitones=-5",
+        "Mode=Tight"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7.flac",
+          "sha256": "1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7"
+        },
+        "from": 0,
+        "seconds": 5.63,
+        "bpm": 128,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Voice in fifths",
+      "listen": "A second voice sings a fifth above.",
+      "set": [
+        "Semitones=+7",
+        "Mix=50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

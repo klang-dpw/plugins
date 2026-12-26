@@ -24,6 +24,42 @@
       "The maker has used it by hand in one host only; in others it has passed the standard tests.",
       "With Smash on, the first instant of a hit can come out louder than it went in. Watch the output meter.",
       "The maker’s presets come only with the maker’s own installer, so they aren’t here."
+    ],
+    "goodFor": [
+      "Crushing a drum room microphone",
+      "Making the room swell behind each hit",
+      "Adding grit and weight to drums",
+      "Blending heavy squeeze under a whole kit"
+    ],
+    "controls": [
+      {
+        "name": "Crush",
+        "does": "Squeezes the sound harder."
+      },
+      {
+        "name": "Breathe",
+        "does": "Makes the room take longer to swell back."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more grit after the squeeze."
+      },
+      {
+        "name": "Tone",
+        "does": "Makes the top end brighter."
+      },
+      {
+        "name": "Low Cut",
+        "does": "Stops more of the low end from triggering the squeeze."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the squeezed sound."
+      },
+      {
+        "name": "Smash",
+        "does": "Switches from a clean limiter to the extreme, biting version."
+      }
     ]
   },
   "links": {
@@ -35,9 +71,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Ummph window: black stitched leather with a script nameplate, four large knobs for crush, drive, tone and mix, three small ones below, a toggle marked Smash and two level bars.",
-      "credit": "Klang"
+      "alt": "A black stitched leather window with a cream script nameplate, four large knobs in a row, three small knobs below, a metal toggle switch and two level bars at lower right.",
+      "credit": "Klang",
+      "caption": "Four large knobs set crush, drive, tone and mix; the bars show squeeze and output."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Breathing room",
+      "listen": "The room swells up after every hit.",
+      "set": [
+        "Crush=8.0",
+        "Breathe=200 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Blended squeeze",
+      "listen": "The kit gets denser while the untouched hits remain.",
+      "set": [
+        "Crush=8.0",
+        "Smash=Off",
+        "Mix=60 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

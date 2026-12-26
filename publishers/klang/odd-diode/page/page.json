@@ -23,6 +23,37 @@
     "notes": [
       "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears.",
       "If you automated the choice of diode in version 0.1, set that automation again."
+    ],
+    "goodFor": [
+      "Lopsided grit on a clean bass",
+      "Dirtying up a dry drum loop",
+      "Giving clean guitar an uneven edge"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Pushes harder into the diodes for more dirt."
+      },
+      {
+        "name": "Up diode",
+        "does": "Picks the diode that clips the top half of the wave."
+      },
+      {
+        "name": "Down diode",
+        "does": "Picks the diode that clips the bottom half of the wave."
+      },
+      {
+        "name": "Boost",
+        "does": "Pushes much harder, by 24 dB more."
+      },
+      {
+        "name": "Tone",
+        "does": "Raising it lets more treble through."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the distorted sound."
+      }
     ]
   },
   "links": {
@@ -34,9 +65,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ODD DIODE window: the top half lavender, the bottom half black, each with buttons for its diode and a live drawing of its half of the wave, and a band of round knobs between them.",
-      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+      "alt": "A window in lavender, grey purple and black. Diode buttons sit top and bottom left beside drawings of each half of the wave, with a band of knobs and five harmonic bars across the middle.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "The top and bottom drawings show how each half of the wave is cut."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Dirty bass",
+      "listen": "The clean bass gets a rough, uneven edge.",
+      "set": [
+        "Drive=24.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Snapping drum dirt",
+      "listen": "The drum hits crunch and bite.",
+      "set": [
+        "Up diode=Silicon",
+        "Down diode=Snap",
+        "Drive=24.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

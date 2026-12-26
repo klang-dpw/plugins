@@ -19,7 +19,43 @@
       "Tape",
       "Reverb"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Echoes that sit behind a guitar line",
+      "Runaway feedback for a transition",
+      "Echoes that follow the song's tempo",
+      "A worn, wavering delay on synths"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Picks which heads play and whether the springs join in."
+      },
+      {
+        "name": "Repeat Rate",
+        "does": "Brings the echoes closer together."
+      },
+      {
+        "name": "Intensity",
+        "does": "Makes the echoes repeat more times, up to runaway."
+      },
+      {
+        "name": "Echo Volume",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Reverb Volume",
+        "does": "Adds more spring reverb in modes that use it."
+      },
+      {
+        "name": "Treble",
+        "does": "Makes the echoes brighter."
+      },
+      {
+        "name": "Wow & Flutter",
+        "does": "Makes the pitch of the echoes waver more."
+      }
+    ]
   },
   "links": {
     "website": "https://duskaudio.com/",
@@ -30,9 +66,50 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Tape Echo 2 window at its default settings",
-      "credit": "Klang"
+      "alt": "A black hardware-style window with a VU meter at upper left, a large head select dial on a green panel in the middle, silver knobs on both sides and a silver strip of switches along the bottom.",
+      "credit": "Klang",
+      "caption": "The big green dial picks the playback heads; repeat rate and intensity sit to its right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Darkening guitar echoes",
+      "listen": "Each repeat comes back duller behind the guitar.",
+      "set": [
+        "Intensity=0.55",
+        "Treble=-0.6",
+        "Tape Age=0.8",
+        "Mix=0.4"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Wavering synth echoes",
+      "listen": "The echoes pile up and waver in pitch.",
+      "set": [
+        "Repeat Rate=0.5",
+        "Intensity=0.7",
+        "Wow & Flutter=0.6",
+        "Mix=0.45"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

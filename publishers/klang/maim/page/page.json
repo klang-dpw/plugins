@@ -23,6 +23,42 @@
       "Some settings get extremely loud. Put a limiter after it, and turn down before you explore.",
       "It adds a delay of 60 milliseconds, which your DAW makes up for. That is too much to play through live.",
       "A song made with version 1.0.0 may not find this one."
+    ],
+    "goodFor": [
+      "A voice through an old phone",
+      "Drums that seem to be under water",
+      "A loop that falls apart over time",
+      "The sound of an early music download"
+    ],
+    "controls": [
+      {
+        "name": "Bitrate",
+        "does": "Higher settings keep more of the sound intact."
+      },
+      {
+        "name": "Encoder",
+        "does": "Switches between two MP3 encoders and Opus."
+      },
+      {
+        "name": "MDCT feedback",
+        "does": "Feeds more of the spectrum back into itself."
+      },
+      {
+        "name": "drive",
+        "does": "Pushes the signal harder into the encoder."
+      },
+      {
+        "name": "High cut",
+        "does": "Raising it lets more of the highs through."
+      },
+      {
+        "name": "Low cut",
+        "does": "Removes more of the low end."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the damaged sound."
+      }
     ]
   },
   "links": {
@@ -34,9 +70,45 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Maim window, in the grey style of an old computer: a large bitrate dial, a grid of frequencies and two small squares",
-      "credit": "Klang"
+      "alt": "A grey window in the style of an old computer, with a blue and orange name plate, a large white bitrate dial, a grid of blue squares, a spectrum display, two small square pads and a column of knobs at right.",
+      "credit": "Klang",
+      "caption": "The big dial in the middle sets the bitrate; the frequency grid sits at lower left."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Low bitrate voice",
+      "listen": "The voice turns watery and thin.",
+      "set": [
+        "Bitrate=16"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Broken drums",
+      "listen": "The drums smear and ring back into themselves.",
+      "set": [
+        "Bitrate=24",
+        "MDCT feedback=0.50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
 }

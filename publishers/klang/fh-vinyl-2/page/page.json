@@ -23,6 +23,42 @@
     "notes": [
       "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
       "VST3 only. There is no Audio Unit or CLAP version."
+    ],
+    "goodFor": [
+      "Making a part sound sampled from a record",
+      "Adding crackle under a quiet intro",
+      "Ending a section with a record stop",
+      "Ageing a clean recording by decades"
+    ],
+    "controls": [
+      {
+        "name": "Decade",
+        "does": "Picks the era whose limits the record has."
+      },
+      {
+        "name": "Noise",
+        "does": "Raises the noise of the record."
+      },
+      {
+        "name": "Clicks",
+        "does": "Adds more clicks."
+      },
+      {
+        "name": "Wear",
+        "does": "Makes the record and needle sound more worn."
+      },
+      {
+        "name": "Wow Depth",
+        "does": "Makes the pitch waver further."
+      },
+      {
+        "name": "Warp",
+        "does": "Makes the record more warped."
+      },
+      {
+        "name": "Slow Down",
+        "does": "Slows the record to a stop."
+      }
     ]
   },
   "links": {
@@ -34,9 +70,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The FH Vinyl 2 window: a light grey console with a turning record at the left, two VU meters, a red display for the slow-down and rows of lit buttons and black knobs.",
-      "credit": "Klang"
+      "alt": "A light grey console with a turning record and tone arm at upper left, two cream VU meters, a red digital display for the slow down, a row of lit amber selector buttons and many black knobs below.",
+      "credit": "Klang",
+      "caption": "Buttons across the middle pick decade, turntable and speed; noise and wobble knobs sit below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Old shellac piano",
+      "listen": "Crackle and clicks surround a narrowed, worn piano.",
+      "set": [
+        "Decade=1930",
+        "RPM=78",
+        "Noise=45 %",
+        "Clicks=40 %",
+        "Wear=60 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    },
+    {
+      "title": "Warped strings",
+      "listen": "The pitch of the strings sways as the record turns.",
+      "set": [
+        "Warp=60 %",
+        "Wow Depth=40 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7.flac",
+          "sha256": "4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Czech National Symphony Orchestra / Musopen; composer Edvard Grieg (public domain)"
+      }
+    }
+  ]
 }

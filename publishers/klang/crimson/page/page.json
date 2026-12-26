@@ -21,6 +21,33 @@
     ],
     "notes": [
       "There is no Audio Unit, so hosts that only load that format cannot use it."
+    ],
+    "goodFor": [
+      "Widening a single vocal line",
+      "Adding shimmer to a tightly tuned voice",
+      "Giving a clean part some movement"
+    ],
+    "controls": [
+      {
+        "name": "Rate",
+        "does": "Makes the chorus swing faster."
+      },
+      {
+        "name": "Depth",
+        "does": "Makes the delay swing further."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the effect more resonant and odd."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the chorus beside the dry sound."
+      },
+      {
+        "name": "Wave",
+        "does": "Changes the shape of the movement."
+      }
     ]
   },
   "links": {
@@ -32,9 +59,48 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Crimson window: a near black panel with four round knobs for rate, depth, feedback and mix, and four buttons for the wave shape.",
-      "credit": "Pyfessional (GPL-3.0)"
+      "alt": "A near black window with the name in spaced white letters over a dark red line. Four round knobs with red arcs and readouts sit in a row, above four wave shape buttons.",
+      "credit": "Pyfessional (GPL-3.0)",
+      "caption": "Four knobs for rate, depth, feedback and mix, with the wave shape buttons below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Shimmering voice",
+      "listen": "A metallic shimmer swirls around the voice.",
+      "set": [
+        "Depth=5.0  ms",
+        "Feedback=60 %",
+        "Mix=50 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Slow clean guitar",
+      "listen": "The chords sway slowly and spread out.",
+      "set": [
+        "Rate=0.40  Hz",
+        "Depth=5.5  ms",
+        "Mix=50 %",
+        "Wave=Triangle"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

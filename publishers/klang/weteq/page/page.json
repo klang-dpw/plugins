@@ -19,6 +19,42 @@
     ],
     "notes": [
       "The input drive is not level compensated, so turning it up also gets louder."
+    ],
+    "goodFor": [
+      "Broad tone shaping on single tracks",
+      "Clearing mud from a drum group",
+      "Lifting the top of a dull sound",
+      "Adding grit by pushing the input"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Pushes the input harder, adding grit and level."
+      },
+      {
+        "name": "HPF",
+        "does": "Removes more of the low end."
+      },
+      {
+        "name": "LPF",
+        "does": "Raising it lets more of the highs through."
+      },
+      {
+        "name": "LF Gain",
+        "does": "Boosts the low end."
+      },
+      {
+        "name": "LMF Gain",
+        "does": "Boosts the lower middle."
+      },
+      {
+        "name": "HMF Gain",
+        "does": "Boosts the upper middle."
+      },
+      {
+        "name": "HF Gain",
+        "does": "Boosts the highs."
+      }
     ]
   },
   "links": {
@@ -30,9 +66,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The WetEQ window: a tall dark panel with a level meter, gain and filter knobs on the left and four coloured pairs of band knobs on the right.",
-      "credit": "Klang"
+      "alt": "A tall dark panel with screws in its corners, green and yellow level meters at upper left, a red gain knob and two white filter knobs below, and red, green, blue and black band knobs at right.",
+      "credit": "Klang",
+      "caption": "Each colour at right is one band, with gain beside frequency."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Reshaped studio drums",
+      "listen": "The lows and highs rise while the boxy middle drops.",
+      "set": [
+        "LF Gain=+6.0 dB",
+        "LMF Gain=-7.0 dB",
+        "HF Gain=+6.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Pushed bass input",
+      "listen": "The bass gets a gritty edge as the input is pushed.",
+      "set": [
+        "Gain=+16.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

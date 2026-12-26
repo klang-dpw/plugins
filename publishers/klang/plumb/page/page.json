@@ -21,6 +21,38 @@
     ],
     "notes": [
       "It is made for one voice. A stereo track is corrected as a single mono sum."
+    ],
+    "goodFor": [
+      "The stepped robot voice on a hook",
+      "Gentle pitch correction while mixing a vocal",
+      "Correcting a singer while they record",
+      "Changing the character of a voice"
+    ],
+    "controls": [
+      {
+        "name": "Key",
+        "does": "Sets the key that notes are corrected to."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses which notes the voice may land on."
+      },
+      {
+        "name": "Amount",
+        "does": "Corrects the voice further toward the notes."
+      },
+      {
+        "name": "Speed",
+        "does": "Gives each note longer to reach its pitch."
+      },
+      {
+        "name": "Throat",
+        "does": "Shifts the throat for a different vocal character."
+      },
+      {
+        "name": "Latency mode",
+        "does": "Trades a shorter delay for more careful processing."
+      }
     ]
   },
   "links": {
@@ -32,9 +64,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Plumb window: a brass plumb bob swinging on the left, a graph of sung and corrected notes, and buttons for the key with three knobs below.",
-      "credit": "Klang"
+      "alt": "A dark window in a gold frame, with a brass plumb bob at left, a note graph with sung and corrected pitch in the middle, key buttons below it and three round knobs at lower right.",
+      "credit": "Klang",
+      "caption": "The graph shows sung and corrected notes beside the swinging plumb bob."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Stepped robot voice",
+      "listen": "The voice jumps from note to note without sliding.",
+      "set": [
+        "Speed=0.0000000",
+        "Style=100.0000000",
+        "Humanize=0.0000000",
+        "Flex=0.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Another throat",
+      "listen": "The same melody comes from a different-sounding voice.",
+      "set": [
+        "Throat=5.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 7,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

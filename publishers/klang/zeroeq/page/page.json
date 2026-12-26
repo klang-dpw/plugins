@@ -18,7 +18,34 @@
       "EQ",
       "Mastering"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Shaping a whole mix by dragging points",
+      "Clearing up a voice for a live feed",
+      "Cutting rumble and hiss with filters"
+    ],
+    "controls": [
+      {
+        "name": "Band 3 Gain",
+        "does": "Boosts the low shelf."
+      },
+      {
+        "name": "Band 5 Gain",
+        "does": "Boosts a bell in the lower middle."
+      },
+      {
+        "name": "Band 9 Gain",
+        "does": "Boosts a bell in the highs."
+      },
+      {
+        "name": "Band 1 Freq",
+        "does": "Moves the first high-pass higher, when that band is on."
+      },
+      {
+        "name": "Band 11 Freq",
+        "does": "Moves the low-pass higher, when that band is on."
+      }
+    ]
   },
   "links": {
     "website": "https://jun-murakami.web.app/apps/zeroeq",
@@ -29,9 +56,49 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ZeroEQ window: a spectrum with an equaliser curve and coloured points, a row of coloured band knobs underneath, and an output meter and fader on the right.",
-      "credit": "Klang"
+      "alt": "A blue grey window with a dark spectrum display crossed by a white curve with coloured points. Columns of coloured knobs for each band sit below, with level meters and an output fader at right.",
+      "credit": "Klang",
+      "caption": "Drag the coloured points on the spectrum, or turn the matching knobs below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Curved rock mix",
+      "listen": "The bottom and top rise while the low middle clears.",
+      "set": [
+        "Band 3 Gain=5.0",
+        "Band 5 Gain=-6.0",
+        "Band 9 Gain=5.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 0,
+        "seconds": 7.38,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
+    },
+    {
+      "title": "Narrow voice",
+      "listen": "The voice loses its lows and highs, as through a phone.",
+      "set": [
+        "Band 1 On=On",
+        "Band 1 Freq=400.0000000",
+        "Band 11 On=On",
+        "Band 11 Freq=3000.0000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
 }

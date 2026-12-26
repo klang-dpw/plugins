@@ -21,6 +21,46 @@
     ],
     "notes": [
       "Its source is under the MIT licence. The plugin its maker offers for download has terms of its own: it is free to use and to pass on as it is, and may not be sold."
+    ],
+    "goodFor": [
+      "Holding a mix together before mastering",
+      "Bringing up the room around drums",
+      "Adding harmonic colour without heavy squeezing",
+      "Restoring attack that compression took away"
+    ],
+    "controls": [
+      {
+        "name": "Algorithm",
+        "does": "Switches between the seven compressor circuits."
+      },
+      {
+        "name": "Threshold",
+        "does": "Raising it lets more of the sound pass uncompressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Squeezes harder above the threshold."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before squeezing."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after a loud moment."
+      },
+      {
+        "name": "Makeup Gain",
+        "does": "Raises the level after compression."
+      },
+      {
+        "name": "3rd Harmonic",
+        "does": "Adds odd harmonics for a denser sound."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the compressed sound."
+      }
     ]
   },
   "links": {
@@ -32,9 +72,68 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Harmonic Compressor window at its default settings",
-      "credit": "Klang"
+      "alt": "A dark teal window with a large graph showing a bright green transfer curve. Level meters stand at both sides, and round knobs for threshold, ratio, makeup and mix run along the bottom.",
+      "credit": "Klang",
+      "caption": "The large curve in the middle shows where compression starts and how hard it works."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Squeezed studio drums",
+      "listen": "The room comes up between the hits, with some grit.",
+      "set": [
+        "Threshold=-32",
+        "Ratio=8",
+        "Makeup Gain=8",
+        "2nd Harmonic=30",
+        "3rd Harmonic=30"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Sharper dry groove",
+      "listen": "The start of each hit stands out more.",
+      "set": [
+        "Transient Enable=On",
+        "Transient Attack=70"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Harmonic bass",
+      "listen": "The bass gets denser and easier to hear.",
+      "set": [
+        "3rd Harmonic=60",
+        "2nd Harmonic=40"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

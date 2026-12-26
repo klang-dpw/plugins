@@ -23,6 +23,34 @@
     "notes": [
       "Looks for a new version by itself, at most once a day when its window opens. It asks GitHub and sends nothing about you. Turn it off in the menu under ‘Check for updates automatically’.",
       "Adds about 8.5 ms of delay."
+    ],
+    "goodFor": [
+      "Taming sharp peaks on a drum bus",
+      "Comparing clipping styles at equal level",
+      "Adding edge to a bass or mix",
+      "Folding synth lines into new shapes"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Pushes the signal harder into the clipper."
+      },
+      {
+        "name": "Mode",
+        "does": "Picks which of the nine kinds of clipping is used."
+      },
+      {
+        "name": "Delta",
+        "does": "Lets you hear only what the clipper takes away."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends more of the clipped sound with the untouched one."
+      },
+      {
+        "name": "Output",
+        "does": "Raises the level after the clipping."
+      }
     ]
   },
   "links": {
@@ -34,9 +62,47 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Every Clipper window: a brushed grey faceplate with a wide row of green, yellow and red lamps, a small oscilloscope, four cream knobs, green readouts and a red jewel lamp.",
-      "credit": "Klang"
+      "alt": "A brushed grey metal faceplate with two rows of green, yellow and red level lamps, a small green oscilloscope at lower left, four cream knobs, green readouts at right and a red jewel lamp at top right.",
+      "credit": "Klang",
+      "caption": "The scope at lower left draws the clipping curve beside the drive knob."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Clipped studio drums",
+      "listen": "The hits get flattened and the quieter details come forward.",
+      "set": [
+        "Mode=Hard K",
+        "Drive=+12.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Folded synth",
+      "listen": "The synth line grows new, sharp overtones.",
+      "set": [
+        "Mode=Foldback",
+        "Drive=+12.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

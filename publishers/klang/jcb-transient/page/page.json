@@ -23,6 +23,38 @@
       "The hover help starts in Spanish. A button at the bottom switches it to English.",
       "Made for stereo, with both sides always linked.",
       "Needs macOS 12 or later, though the maker’s page says older."
+    ],
+    "goodFor": [
+      "Making drums snap harder",
+      "Shortening drums that ring too long",
+      "Pushing plucked parts back in a mix",
+      "Bringing out the body of soft hits"
+    ],
+    "controls": [
+      {
+        "name": "Attack Gain",
+        "does": "Makes the start of each hit stronger."
+      },
+      {
+        "name": "Sustain Gain",
+        "does": "Makes the ring after each hit louder."
+      },
+      {
+        "name": "Sensitivity",
+        "does": "Changes how readily it reacts to hits."
+      },
+      {
+        "name": "Lookahead",
+        "does": "Lets it catch fast peaks before they slip through."
+      },
+      {
+        "name": "Soft Clip",
+        "does": "Rounds off more of the peaks."
+      },
+      {
+        "name": "DELTA-LISTEN",
+        "does": "Lets you hear only the change being made."
+      }
     ]
   },
   "links": {
@@ -34,9 +66,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The JCBTransient window: a wide panel with attack and sustain knobs on the left, an envelope graph in the middle and timing knobs on the right.",
-      "credit": "Klang"
+      "alt": "A wide, low window shading from purple to blue. Round knobs sit on both sides of a central graph with a grey waveform, filter knobs sit above it and level meters stand at the edges.",
+      "credit": "Klang",
+      "caption": "Attack and sustain controls are at the left, the graph in the middle, timing at the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Snappy dry drums",
+      "listen": "Each hit snaps harder and rings less.",
+      "set": [
+        "Attack Gain=10.0",
+        "Sustain Gain=-10.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Softened guitar",
+      "listen": "The pick attacks fall back and the notes ring longer.",
+      "set": [
+        "Attack Gain=-10.0",
+        "Sustain Gain=8.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }

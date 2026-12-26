@@ -23,6 +23,46 @@
     "notes": [
       "When its window opens it asks GitHub whether there is a newer version. It sends nothing about you, and there is no switch to turn it off.",
       "Presets, recordings and imported files go into a Bass Amp folder in your Documents."
+    ],
+    "goodFor": [
+      "Recording bass at home without an amp",
+      "Trying pedal orders while writing a line",
+      "Practising along with a backing track",
+      "Looping an idea and playing over it"
+    ],
+    "controls": [
+      {
+        "name": "Amp Model",
+        "does": "Switches between the amps, or loads your own capture."
+      },
+      {
+        "name": "Gain",
+        "does": "Drives the amp harder."
+      },
+      {
+        "name": "Bass",
+        "does": "Adds weight to the low end."
+      },
+      {
+        "name": "Mid",
+        "does": "Brings the middle of the bass forward."
+      },
+      {
+        "name": "Treble",
+        "does": "Adds brightness and string detail."
+      },
+      {
+        "name": "Cabinet",
+        "does": "Chooses the speaker cabinet, or takes it away."
+      },
+      {
+        "name": "DI Blend",
+        "does": "Mixes more of the direct bass in beside the amp."
+      },
+      {
+        "name": "Master",
+        "does": "Makes the whole output louder."
+      }
     ]
   },
   "links": {
@@ -34,9 +74,64 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Bass Amp window: rows of coloured pedals above and below a silver amplifier head with glowing tubes, a tuner, an equalizer with faders, level bars and a strip with player, looper and metronome.",
-      "credit": "Klang"
+      "alt": "A gold-brown window of dark panels. Coloured pedals run along the top and lower right, a silver amp head with glowing tubes sits in the middle, with a green tuner, level meters, an equalizer and a bottom strip for player, looper and metronome.",
+      "credit": "Klang",
+      "caption": "The amp head sits in the middle, with pedals above and below and the tuner at left."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Amp and cabinet",
+      "listen": "The clean direct bass turns into an amp in a room.",
+      "set": [
+        "Gain=6.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Fuzz bass",
+      "listen": "The notes turn thick and buzzing.",
+      "set": [
+        "Fuzz On=On",
+        "Fuzz=75 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 5.33,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Octave below",
+      "listen": "A lower voice follows each note.",
+      "set": [
+        "Octaver On=On",
+        "Octaver Sub=90 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }
