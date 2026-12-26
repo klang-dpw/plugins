@@ -1,0 +1,237 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/lazywheel",
+  "revision": 1,
+  "product": {
+    "name": "LazyWheel",
+    "maker": "Stephan Schmitt",
+    "tagline": "A tonewheel organ with a motor you can switch off mid-chord.",
+    "summary": "For jazz, gospel and rock organ with drawbars, percussion and a turning speaker. Switch the motor off and the whole organ sinks in pitch and fades, then climbs back when you start it again.",
+    "description": "Three sets of drawbars, a chorus, a drive and a spring reverb come before the rotary speaker and its tube amp. Kick the spring and it crashes, as if you had bumped the organ.\n\nThe lowest octave can hold your registrations, so you change them with a key while you play. The rotary speaker is also there as an effect of its own, for a guitar or a voice.",
+    "features": [
+      "Drawbars for upper, lower and pedal",
+      "Rotary speaker with its own amp",
+      "Motor that runs down and back up",
+      "Spring reverb you can kick",
+      "Registrations on the lowest keys",
+      "The rotary speaker as a separate effect"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Analog"
+    ],
+    "notes": [
+      "Two plugins come together: the organ, and the rotary speaker as an effect."
+    ]
+  },
+  "links": {
+    "website": "https://github.com/easysteve-coder/LazyWheel",
+    "manual": null,
+    "source": "https://github.com/easysteve-coder/LazyWheel"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/easysteve-coder/LazyWheel/blob/v0.1.0/LICENSE",
+      "https://github.com/easysteve-coder/LazyWheel/blob/v0.1.0/OpenB3JUCE/Resources/render/Saira-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "setBfree (Beatrix engine)",
+        "licence": "GPL-2.0-or-later"
+      },
+      {
+        "name": "Open B3",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "fxChap Spring model",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "Saira font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "c04e632e3c2e49f0be136c51968969444593521c66d456186bdd5d636b43b5fb",
+      "bytes": 159852,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 760,
+      "alt": "The LazyWheel window: a wooden organ top with white, brown and black drawbars, cream rocker switches, a half-moon switch for the rotor speed and a keyboard with dark preset keys.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "LazyWheel Rotary",
+        "kind": "effect"
+      },
+      {
+        "name": "LazyWheel",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "LazyWheel Rotary.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 8697462,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:4f767274:5363686d",
+            "name": "LazyWheel Rotary",
+            "plugin": "LazyWheel Rotary"
+          }
+        ]
+      },
+      {
+        "name": "LazyWheel Rotary.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8777190,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5363686d4f767274",
+            "name": "LazyWheel Rotary",
+            "plugin": "LazyWheel Rotary"
+          }
+        ]
+      },
+      {
+        "name": "LazyWheel.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12236549,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4f766c72:5363686d",
+            "name": "LazyWheel",
+            "plugin": "LazyWheel"
+          }
+        ]
+      },
+      {
+        "name": "LazyWheel.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12269767,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5363686d4f766c72",
+            "name": "LazyWheel",
+            "plugin": "LazyWheel"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26576855,
+          "sha256": "b09c2d0262728c6548c5d8544d97ec4dca3b6e018e69023bce30e34d7874d078",
+          "url": "https://github.com/easysteve-coder/LazyWheel/releases/download/v0.1.0/LazyWheel-0.1.0-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "LazyWheel Rotary.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5FGSTNX7S3"
+        },
+        {
+          "bundle": "LazyWheel Rotary.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5FGSTNX7S3"
+        },
+        {
+          "bundle": "LazyWheel.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5FGSTNX7S3"
+        },
+        {
+          "bundle": "LazyWheel.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5FGSTNX7S3"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/easysteve-coder/LazyWheel",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/easysteve-coder/LazyWheel"
+      }
+    ]
+  }
+}
