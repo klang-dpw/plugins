@@ -26,6 +26,34 @@
       "Your DAW lists it as cdp-plugin.",
       "Save your patch as a file as well: an earlier version lost it when its window was closed.",
       "It goes online only if you give it the web address of a sound."
+    ],
+    "goodFor": [
+      "Making sounds that no preset holds",
+      "Twisting a recording into something new",
+      "Sketching textures for film or ambient pieces",
+      "Playing a processed sound from the keyboard"
+    ],
+    "controls": [
+      {
+        "name": "Attack",
+        "does": "Makes each played note fade in more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Lets a note fade longer after you let go of the key."
+      },
+      {
+        "name": "Decay",
+        "does": "Lengthens the fall from the start of a note to its held level."
+      },
+      {
+        "name": "Sustain",
+        "does": "Raises the level of a note while the key is held."
+      },
+      {
+        "name": "Gain",
+        "does": "Makes the played result louder."
+      }
     ]
   },
   "links": {
@@ -37,8 +65,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Composer's Desktop Plug-in window: a menu bar over a green desktop with a Source box and an Output box",
-      "credit": "Klang"
+      "alt": "A bright green desktop with a white menu bar in black pixel letters. Two white windows sit on it, Source at the left and Output at the right with a Run button.",
+      "credit": "Klang",
+      "caption": "Load or generate a sound in the Source box, then press Run in the Output box."
     }
   ],
   "sounds": []

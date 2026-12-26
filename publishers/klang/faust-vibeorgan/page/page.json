@@ -21,6 +21,42 @@
     "notes": [
       "Big registrations and full chords are heavy on the processor.",
       "Each keyboard of the organ listens to its own MIDI channel, the first one to channel 1."
+    ],
+    "goodFor": [
+      "Organ parts that need a church around them",
+      "Hymns and slow preludes",
+      "Comparing organs from different centuries",
+      "Trying old tunings on real stops"
+    ],
+    "controls": [
+      {
+        "name": "Organ",
+        "does": "Chooses which of the ten organs you play."
+      },
+      {
+        "name": "Church",
+        "does": "Raises the level of the building's sound."
+      },
+      {
+        "name": "Direct",
+        "does": "Raises the sound that reaches you straight from the pipes."
+      },
+      {
+        "name": "Late",
+        "does": "Raises the long tail of the church."
+      },
+      {
+        "name": "Temperament",
+        "does": "Chooses the tuning the organ is set to."
+      },
+      {
+        "name": "Trem. depth",
+        "does": "Makes the tremulant's wavering stronger."
+      },
+      {
+        "name": "Width",
+        "does": "Spreads the organ wider between left and right."
+      }
     ]
   },
   "links": {
@@ -32,9 +68,34 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Faust VibeOrgan window: a brown console with three groups of cream and brown stop buttons, coupler bars, three keyboards and a row of ten small knobs.",
-      "credit": "Klang"
+      "alt": "A dark brown console with three boxes of cream and brown stop buttons, coupler bars, two manuals and a pedalboard, and a row of round knobs along the bottom.",
+      "credit": "Klang",
+      "caption": "Click the stops in the three boxes; the knobs below set the church and tremulant."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Baroque voices",
+      "listen": "Three voices answering each other in a North German organ.",
+      "set": [
+        "Organ=North German Baroque 1690"
+      ],
+      "play": {
+        "notes": "organ-hall.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Symphonic chords",
+      "listen": "Long chords and the church around them on a French organ.",
+      "set": [
+        "Organ=French Symphonic 1880",
+        "Church=3.0"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

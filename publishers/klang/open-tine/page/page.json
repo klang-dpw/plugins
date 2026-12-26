@@ -20,6 +20,42 @@
     ],
     "notes": [
       "The window is a live 3D scene, so it uses the graphics chip while it is open."
+    ],
+    "goodFor": [
+      "Soft bell-like electric piano chords",
+      "Reed piano parts with a growl",
+      "Seeing how hammer, tine and pickup move",
+      "Ballads that lean on the pedal"
+    ],
+    "controls": [
+      {
+        "name": "Piano",
+        "does": "Chooses between the tine piano and the reed piano."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more drive to the piano."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Deepens the vibrato."
+      },
+      {
+        "name": "Chorus",
+        "does": "Adds more chorus to the sound."
+      },
+      {
+        "name": "Hammer tips",
+        "does": "Changes the hammer tips, and with them the attack."
+      },
+      {
+        "name": "Room",
+        "does": "Adds more of the room around the piano."
+      },
+      {
+        "name": "Age",
+        "does": "Makes the piano behave like an older one."
+      }
     ]
   },
   "links": {
@@ -31,9 +67,35 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Open Tine window: a three-dimensional electric piano with a gold lid on chrome legs, a pedal below, standing on a rainbow stripe that curves through a dark room.",
-      "credit": "ytkimirti (AGPL-3.0)"
+      "alt": "A three-dimensional electric piano with a gold lid and black case on thin chrome legs, a pedal below, standing on a curving rainbow stripe in a dark room.",
+      "credit": "ytkimirti (AGPL-3.0)",
+      "caption": "The whole piano in the live view, with its keys, legs and pedal."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Tine ballad",
+      "listen": "Soft chords, then hard strikes that bark.",
+      "set": [
+        "Piano=Tine"
+      ],
+      "play": {
+        "notes": "tine-ballad.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Reed groove",
+      "listen": "Short chords and hard accents on the reed piano.",
+      "set": [
+        "Piano=Reed",
+        "Drive=0.4500000",
+        "Vibrato=0.3500000"
+      ],
+      "play": {
+        "notes": "reed-groove.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

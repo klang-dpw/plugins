@@ -20,7 +20,43 @@
       "FM",
       "Vocals"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Vowel choirs held under a song",
+      "Bass lines that seem to talk",
+      "Glassy keys out of the ordinary",
+      "Words and syllables from a held key"
+    ],
+    "controls": [
+      {
+        "name": "Formant",
+        "does": "Shifts the vowel-like peaks of the sound upward."
+      },
+      {
+        "name": "FM",
+        "does": "Makes the operators modulate harder, adding overtones."
+      },
+      {
+        "name": "Fseq Speed",
+        "does": "Makes the formant sequence pronounce its syllables faster."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter, letting more highs through."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the filter's edge more sharply."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Lets notes ring longer after the keys are let go."
+      }
+    ]
   },
   "links": {
     "website": "https://audiotools.com.ar/atfs1/",
@@ -31,9 +67,41 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ATFS1 window: a silver rack front with a small green screen on top, then a preset list, large green graphs of the algorithm and spectrum, a few knobs and a keyboard.",
-      "credit": "Klang"
+      "alt": "A silver rack front with a small green screen and black knobs, above a dark editor with a preset list, two large green graphs, a column of small knobs and a keyboard.",
+      "credit": "Klang",
+      "caption": "The large green graphs show how the eight operators connect and the spectrum coming out."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Vowel choir",
+      "listen": "Slow chords sung on vowels without a recording.",
+      "program": "Vowel Choir",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Talking keys",
+      "listen": "Each held key runs through its own syllables.",
+      "program": "Talking Formants",
+      "set": [],
+      "play": {
+        "notes": "talking-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Glassy keys",
+      "listen": "Seventh chords with a small melody on top.",
+      "program": "Tine Piano",
+      "set": [],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

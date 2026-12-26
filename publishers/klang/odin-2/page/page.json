@@ -21,6 +21,42 @@
     ],
     "notes": [
       "The publisher's installer creates a folder for user patches in the system Library. Saving patches there needs that folder."
+    ],
+    "goodFor": [
+      "Moving arpeggios from held chords",
+      "Filtered synth basses",
+      "Wide pads with effects",
+      "Designing sounds with deep modulation routing"
+    ],
+    "controls": [
+      {
+        "name": "Filter1 Frequency",
+        "does": "Opens the first filter, letting more highs through."
+      },
+      {
+        "name": "Filter1 Resonance",
+        "does": "Emphasises the first filter's edge more sharply."
+      },
+      {
+        "name": "AmpEnv Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "AmpEnv Release",
+        "does": "Lets notes ring longer after the keys are let go."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Spreads stacked voices further out of tune."
+      },
+      {
+        "name": "Delay Feedback",
+        "does": "Makes the echoes repeat longer."
+      },
+      {
+        "name": "Reverb DryWet",
+        "does": "Brings more reverb into the sound."
+      }
     ]
   },
   "links": {
@@ -32,9 +68,55 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Odin 2 window at its default settings",
-      "credit": "Klang"
+      "alt": "A grey synthesizer window with wooden sides: blue oscillator and filter panels, empty slots for more, envelope sliders at left, an effect panel and a modulation table at lower right.",
+      "credit": "Klang",
+      "caption": "Oscillators and filters are on top, envelopes and LFOs left, the modulation table lower right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Moving arpeggio",
+      "listen": "Held chords break into a running pattern with echoes.",
+      "set": [
+        "Arpeggiator On=1",
+        "Delay On=1",
+        "Filter1 Frequency=3500.0000000",
+        "Filter1 Resonance=0.3000000",
+        "AmpEnv Release=0.2000000"
+      ],
+      "play": {
+        "notes": "moving-arpeggio.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Filter bass",
+      "listen": "Short notes with the filter snapping shut after each.",
+      "set": [
+        "Filter1 Frequency=300.0000000",
+        "Filter1 Resonance=0.5000000",
+        "Filter1 Envelope Amount=0.6000000",
+        "FilterEnv Decay=0.3000000"
+      ],
+      "play": {
+        "notes": "bass-growl.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Slow pad",
+      "listen": "Chords swell in and trail off in reverb.",
+      "set": [
+        "AmpEnv Attack=0.6000000",
+        "AmpEnv Release=1.5000000",
+        "Filter1 Frequency=2500.0000000",
+        "Chorus On=1",
+        "Reverb On=1"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

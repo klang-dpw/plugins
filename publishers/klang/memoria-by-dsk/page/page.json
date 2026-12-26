@@ -23,6 +23,42 @@
     "notes": [
       "The moving room is drawn by your graphics card. Choose a lower quality in Settings if the window feels slow.",
       "The self-playing hands keep their own time and do not follow your song."
+    ],
+    "goodFor": [
+      "Lo-fi beats that need a worn piano",
+      "Sad or nostalgic film scenes",
+      "Late evenings with rain in the background",
+      "Song sketches when you don't play keys"
+    ],
+    "controls": [
+      {
+        "name": "Piano",
+        "does": "Chooses which of the eleven instruments you play."
+      },
+      {
+        "name": "Memory",
+        "does": "Ages the piano from a clear studio toward an old tape."
+      },
+      {
+        "name": "Tape",
+        "does": "Adds more of the tape character."
+      },
+      {
+        "name": "Vinyl",
+        "does": "Adds more record noise."
+      },
+      {
+        "name": "World",
+        "does": "Chooses rain, wind, fire or birds behind the piano."
+      },
+      {
+        "name": "World Level",
+        "does": "Makes the chosen background louder."
+      },
+      {
+        "name": "Space",
+        "does": "Puts the piano into more space."
+      }
     ]
   },
   "links": {
@@ -34,9 +70,52 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Memoria window: a dim room with an old piano by a sunlit window, a coloured map of the song beside it, and dark blue panels of knobs above a keyboard.",
-      "credit": "DSK Music (GPL-3.0)"
+      "alt": "A dim painted room with an old piano and a sunlit window at top left, a coloured song map at top right, and dark blue panels of knobs above a long keyboard.",
+      "credit": "DSK Music (GPL-3.0)",
+      "caption": "The slider under the room goes from Present to Memory; the song map sits beside it."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Clear piano",
+      "listen": "A slow tune on the piano without age or background.",
+      "set": [
+        "Memory=0.0000000",
+        "Tape=0.0000000",
+        "Vinyl=0.0000000",
+        "Hands=Off"
+      ],
+      "play": {
+        "notes": "clear-piano.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Attic and rain",
+      "listen": "The same tune, now aged, with rain behind it.",
+      "set": [
+        "Memory=0.8000000",
+        "Tape=0.6000000",
+        "World=Rain",
+        "World Level=0.5000000",
+        "Hands=Off"
+      ],
+      "play": {
+        "notes": "attic-and-rain.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Music box",
+      "listen": "High single notes, each left to ring.",
+      "set": [
+        "Piano=Music Box",
+        "Hands=Off"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

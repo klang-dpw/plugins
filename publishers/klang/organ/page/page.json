@@ -20,6 +20,38 @@
     "notes": [
       "It comes with a single preset, so the drawbars are where you begin.",
       "Asks its maker’s server for a newer version and for news about once a day, and says which version, system and music program you have. It can’t be turned off."
+    ],
+    "goodFor": [
+      "Gospel chords that build into the chorus",
+      "Rock organ with some grit",
+      "Jazz comping with percussion",
+      "Organ parts from a single keyboard"
+    ],
+    "controls": [
+      {
+        "name": "Leslie",
+        "does": "Sets the rotating speaker to stop, slow or fast."
+      },
+      {
+        "name": "Vib & Chrs",
+        "does": "Chooses the depth and kind of vibrato or chorus."
+      },
+      {
+        "name": "Perc",
+        "does": "Adds a short percussive tone to the start of notes."
+      },
+      {
+        "name": "Perc Decay",
+        "does": "Chooses how quickly the percussive tone dies away."
+      },
+      {
+        "name": "Overdrive",
+        "does": "Drives the preamplifier into distortion."
+      },
+      {
+        "name": "Reverb",
+        "does": "Adds more room around the organ."
+      }
     ]
   },
   "links": {
@@ -31,9 +63,38 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Organ window with drawbars, two manuals and pedals",
-      "credit": "Klang"
+      "alt": "A black window with three keyboards, narrow drawbars between rows of switches at the top, and round knobs for character, reverb and volume below.",
+      "credit": "Klang",
+      "caption": "Drawbars sit at the top, percussion switches at the right, the speaker switch lower left."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Gospel walk",
+      "listen": "Full chords walking up with the speaker turning fast.",
+      "set": [
+        "Leslie=Fast",
+        "Vibrato Upper=On",
+        "Vib & Chrs=C3"
+      ],
+      "play": {
+        "notes": "organ-gospel.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Driven stabs",
+      "listen": "Short off-beat chords pushed into overdrive.",
+      "set": [
+        "Overdrive=On",
+        "Character=60%",
+        "Perc Decay=Fast",
+        "Leslie=Slow"
+      ],
+      "play": {
+        "notes": "stabs.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

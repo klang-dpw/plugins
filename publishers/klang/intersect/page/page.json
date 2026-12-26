@@ -23,6 +23,12 @@
       "Stem separation downloads a model and a program the first time you use it.",
       "Importing from a web address downloads and runs other programs, yt-dlp among them. macOS does not check those programs. Only import what you may use.",
       "It asks GitHub for a newer version when you open its settings."
+    ],
+    "goodFor": [
+      "Chopping drum loops into playable slices",
+      "Flipping parts of a song into new beats",
+      "Giving single slices their own pitch and filter",
+      "Keeping loops in time with your project"
     ]
   },
   "links": {
@@ -34,8 +40,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The INTERSECT window with a drum loop cut into eight slices",
-      "credit": "Klang"
+      "alt": "A dark window with a light blue waveform of drum hits cut into eight numbered, coloured slices. Below it are buttons for slicing and panels for time and pitch, filter, amp and playback.",
+      "credit": "Klang",
+      "caption": "The numbered strips mark the eight slices; the panels below shape the selected one."
     }
   ],
   "sounds": []

@@ -22,6 +22,42 @@
     "notes": [
       "Needs macOS 14 or newer.",
       "It drones by itself. A MIDI note changes the key; it does not play like a keyboard synth."
+    ],
+    "goodFor": [
+      "A drone under a singer or flute",
+      "Quiet improvisation over one held note",
+      "Slow meditative backgrounds",
+      "Playing an instrument through its own reverb"
+    ],
+    "controls": [
+      {
+        "name": "B · Vowel mix",
+        "does": "Morphs the choir from one vowel toward the other."
+      },
+      {
+        "name": "Breathe",
+        "does": "Makes the singers' breathing more noticeable."
+      },
+      {
+        "name": "Motion",
+        "does": "Increases the slow movement of the sound."
+      },
+      {
+        "name": "Glide",
+        "does": "Makes voices take longer to cross to new notes."
+      },
+      {
+        "name": "Reverb",
+        "does": "Puts the voices further into the reverb."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Adds more shimmer to the reverb."
+      },
+      {
+        "name": "Size",
+        "does": "Makes the reverb's space larger."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,33 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Ison window: dark grey panels with sand-coloured decks of knobs, wave drawings in orange and teal, a vowel curve, and a row for slow modulators, key and scale below.",
-      "credit": "Akashic Trance Machines (MPL-2.0)"
+      "alt": "A grid of fifteen small dark screens with round knobs under each, showing wave drawings, spectra, breathing bars, a sequencer and a piano keyboard in orange, teal, purple, green and yellow.",
+      "credit": "Akashic Trance Machines (MPL-2.0)",
+      "caption": "Each small screen is one page, from the two voices to the sequencer, effects and scale."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Held drone",
+      "listen": "The voices cross over when the held note changes.",
+      "set": [],
+      "play": {
+        "notes": "held-drone.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Stepping chords",
+      "listen": "The sequencer moves the choir from chord to chord.",
+      "set": [
+        "Seq on=1",
+        "Seq BPM=100.0",
+        "Glide=1.00"
+      ],
+      "play": {
+        "notes": "stepping-chords.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

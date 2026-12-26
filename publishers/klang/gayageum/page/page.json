@@ -19,6 +19,38 @@
     ],
     "notes": [
       "In Traditional mode only the keys C4 to B4 make sound."
+    ],
+    "goodFor": [
+      "Plucked melodies with a Korean zither colour",
+      "Quiet parts for film and game scenes",
+      "Sparse lines that let single strings ring",
+      "Retuning strings by moving their bridges"
+    ],
+    "controls": [
+      {
+        "name": "Excitation Type",
+        "does": "Blends the pluck between soft and bright."
+      },
+      {
+        "name": "Damping",
+        "does": "Changes how long the plucked strings ring."
+      },
+      {
+        "name": "Body Resonance",
+        "does": "Brings out more of the instrument's body."
+      },
+      {
+        "name": "Free Play Mode",
+        "does": "Gives every key its own pitch instead of twelve strings."
+      },
+      {
+        "name": "Double Strings",
+        "does": "Adds a second string to each note in Free Play."
+      },
+      {
+        "name": "Double Detune",
+        "does": "Sets the second string further from the first in pitch."
+      }
     ]
   },
   "links": {
@@ -30,9 +62,32 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The GayageumSynth window: a title bar with a switch between two play modes, twelve upright faders, one for each string’s bridge, and knobs for damping, body and pluck.",
-      "credit": "Klang"
+      "alt": "A dark window with blue accents: twelve upright faders in a row, numbered and named with notes, three round knobs under Tone at the right and two dimmed knobs under Doubling.",
+      "credit": "Klang",
+      "caption": "Each of the twelve faders is one string's bridge, with its note named above."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Twelve strings",
+      "listen": "Single plucks ring out across the traditional tuning.",
+      "set": [],
+      "play": {
+        "notes": "twelve-strings.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Doubled strings",
+      "listen": "Two slightly detuned strings sound on every note.",
+      "set": [
+        "Free Play Mode=On",
+        "Double Strings=On"
+      ],
+      "play": {
+        "notes": "doubled-strings.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

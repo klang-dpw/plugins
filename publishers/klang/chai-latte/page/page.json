@@ -22,6 +22,38 @@
     ],
     "notes": [
       "A large download, about 670 MB, because the samples are built into each format."
+    ],
+    "goodFor": [
+      "Warm string pads with a 1970s manner",
+      "A choir underneath slow chords",
+      "Plucked string patterns",
+      "Splitting strings and synth across the keyboard"
+    ],
+    "controls": [
+      {
+        "name": "Texture Variation",
+        "does": "Morphs the string machine from one registration toward the next."
+      },
+      {
+        "name": "Ensemble Amount",
+        "does": "Deepens the ensemble effect on the string machine."
+      },
+      {
+        "name": "Texture Env Attack",
+        "does": "Makes the string machine swell in more slowly."
+      },
+      {
+        "name": "Texture Env Release",
+        "does": "Lets the string machine fade longer after the keys."
+      },
+      {
+        "name": "FX 2 Mix",
+        "does": "Brings more of the second effect into the sound."
+      },
+      {
+        "name": "FX 2 Shimmer",
+        "does": "Adds more shimmer to the second effect."
+      }
     ]
   },
   "links": {
@@ -33,9 +65,41 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Chai Latte window: a brown panel with a cream preset display at the top, rows of orange knobs for the string section, an envelope graph and a keyboard below.",
-      "credit": "Klang"
+      "alt": "A brown panel with a cream preset display at the top, rows of orange knobs for the string machine, an envelope graph and help text at the right, and a keyboard below.",
+      "credit": "Klang",
+      "caption": "Each row is one stage of the string machine; the buttons on top open the other parts."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "String machine",
+      "listen": "A slow tune moving over held string voices.",
+      "program": "Chai Strings",
+      "set": [],
+      "play": {
+        "notes": "strings-section.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Choir and celli",
+      "listen": "Voices and low strings on four long chords.",
+      "program": "Choir + Celli",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Plucked strings",
+      "listen": "A light broken pattern with air around each note.",
+      "program": "Pizzicato",
+      "set": [],
+      "play": {
+        "notes": "pluck.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

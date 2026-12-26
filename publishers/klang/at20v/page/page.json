@@ -22,6 +22,42 @@
     "notes": [
       "With many voices at the highest quality setting it is heavy on the processor.",
       "Presets marked Audio In stay quiet until you route a sound into its side input."
+    ],
+    "goodFor": [
+      "Snarling bass lines that need an edge",
+      "Howling lead melodies",
+      "Odd noises you wire up yourself",
+      "Playing a synth from a voice or guitar"
+    ],
+    "controls": [
+      {
+        "name": "LPF Cutoff",
+        "does": "Opens the low-pass filter, letting more highs through."
+      },
+      {
+        "name": "LPF Peak",
+        "does": "Sharpens the low-pass filter until it rings on its own."
+      },
+      {
+        "name": "HPF Cutoff",
+        "does": "Cuts away more of the low end."
+      },
+      {
+        "name": "HPF Peak",
+        "does": "Sharpens the high-pass filter until it rings on its own."
+      },
+      {
+        "name": "Portamento",
+        "does": "Makes the pitch slide longer from note to note."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Spreads stacked voices further out of tune with each other."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder against the dry sound."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,44 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The AT20V window: a black synthesizer panel full of knobs on the left, a square of patch sockets with yellow, blue and red cables on the right, and a keyboard below.",
-      "credit": "Klang"
+      "alt": "A black synthesizer panel with rows of black knobs on the left and a field of patch sockets on the right, joined by a red cable. A keyboard fills the lower half.",
+      "credit": "Klang",
+      "caption": "The knobs sit on the left, the patch sockets and cable on the right, the preset bar on top."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Acid line",
+      "listen": "Accented notes and slides from a single bass voice.",
+      "plugin": "Audio Tools AT20V",
+      "program": "Acid Bass",
+      "set": [],
+      "play": {
+        "notes": "acid.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Screaming lead",
+      "listen": "A singing melody with long notes on the lead preset.",
+      "plugin": "Audio Tools AT20V",
+      "program": "Scream Lead",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Bubbling swamp",
+      "listen": "One held low note turns into shifting noises.",
+      "plugin": "Audio Tools AT20V",
+      "program": "Bubbling Swamp",
+      "set": [],
+      "play": {
+        "notes": "bubbling-swamp.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

@@ -21,6 +21,38 @@
     "notes": [
       "It holds one sample at a time.",
       "Keeping time and pitch apart takes a lot of processing power."
+    ],
+    "goodFor": [
+      "Turning a recording into a playable instrument",
+      "Looping one sound across the keyboard",
+      "Making synth tones from tiny slices of audio",
+      "Stretching a sound without changing its pitch"
+    ],
+    "controls": [
+      {
+        "name": "Attack Time",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Release Time",
+        "does": "Lets each note fade longer after you let go."
+      },
+      {
+        "name": "Playback Speed",
+        "does": "Plays through the sample faster."
+      },
+      {
+        "name": "Semitone Tuning",
+        "does": "Raises the pitch in semitone steps."
+      },
+      {
+        "name": "Loop",
+        "does": "Switches looping of the selected part on."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Raises the level of the reverb against the dry sound."
+      }
     ]
   },
   "links": {
@@ -32,8 +64,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Just a Sample window with a drum loop loaded",
-      "credit": "Klang"
+      "alt": "A light window with a large black waveform of drum hits on pale yellow, a small overview strip under it, and a top row with tuning, attack, release, playback, loop and volume controls.",
+      "credit": "Klang",
+      "caption": "The large waveform shows the loaded sound, with tuning, envelope and loop controls above it."
     }
   ],
   "sounds": []

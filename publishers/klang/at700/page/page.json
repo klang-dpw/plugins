@@ -22,6 +22,42 @@
     ],
     "notes": [
       "Eight voices at high quality can use a third of a processor core on some computers."
+    ],
+    "goodFor": [
+      "Patching your own voice from the ground up",
+      "Sequences that run on for minutes",
+      "Big leads, basses and slow phased pads",
+      "Sound effects such as wind and thunder"
+    ],
+    "controls": [
+      {
+        "name": "VCF1 Cutoff",
+        "does": "Opens the first filter and lets more highs through."
+      },
+      {
+        "name": "VCF1 Resonance",
+        "does": "Makes the first filter ring more around its cutoff."
+      },
+      {
+        "name": "ADSR1 Attack",
+        "does": "Makes the first envelope rise more slowly."
+      },
+      {
+        "name": "ADSR1 Release",
+        "does": "Lets the first envelope fall more slowly after a key is released."
+      },
+      {
+        "name": "Phaser Intensity",
+        "does": "Deepens the sweep of the phaser."
+      },
+      {
+        "name": "Reverb In VCA1",
+        "does": "Sends more of the first amplifier into the spring reverb."
+      },
+      {
+        "name": "Clock Rate",
+        "does": "Speeds up the sequencer's own clock."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,43 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The AT700 window: a tall black modular panel with rows of sockets, sliders, knobs and two meters, crossed by red, blue and yellow cables.",
-      "credit": "Klang"
+      "alt": "A wide black modular panel in two rows of cabinets, full of round sockets, small knobs and upright sliders, with two cream meters at the upper right. A dark frame surrounds it.",
+      "credit": "Klang",
+      "caption": "The console view: oscillators on the left, filters and amplifiers in the middle, two meters on the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Saw lead",
+      "listen": "A thick single voice plays a singing melody.",
+      "program": "Fat Saw Lead",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Phased pad",
+      "listen": "The phaser moves slowly through long chords.",
+      "program": "Phaser Pad",
+      "set": [
+        "Keyboard Voices=Poly 6"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Modular bass",
+      "listen": "A round bass line with room between the notes.",
+      "program": "700 Bass",
+      "set": [],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

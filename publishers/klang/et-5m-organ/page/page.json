@@ -22,6 +22,42 @@
     "notes": [
       "You hear the organ’s direct signal. The amplifier and cabinet of older versions were taken out, so add your own if you miss them.",
       "The three keyboards can each listen to their own MIDI channel. With one keyboard, switch to Split."
+    ],
+    "goodFor": [
+      "The warm organ of an old living room",
+      "Hymns and ballads for a small chapel",
+      "Vintage keyboard parts with spring reverb",
+      "Playing manuals and pedals from separate keyboards"
+    ],
+    "controls": [
+      {
+        "name": "Tremolo",
+        "does": "Switches the tremolo on."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Switches the vibrato on."
+      },
+      {
+        "name": "Upper Flute",
+        "does": "Adds the flute stop to the upper keyboard."
+      },
+      {
+        "name": "Manual Balance",
+        "does": "Shifts the balance between the upper and lower keyboards."
+      },
+      {
+        "name": "Hall Tone",
+        "does": "Changes the character of the spring reverb."
+      },
+      {
+        "name": "Upper Sustain",
+        "does": "Lets upper keyboard notes ring on after you let go."
+      },
+      {
+        "name": "MIDI Mode",
+        "does": "Chooses three MIDI channels or one keyboard split into parts."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,35 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The ET-5M Organ window: a dark red-brown console with cream stop tabs in three groups, cream pointer knobs, two sustain tabs and a panel for MIDI channels and splits over a striped grille.",
-      "credit": "Klang"
+      "alt": "A dark red-brown console with three groups of tall cream tabs on top, a row of cream pointer knobs and two sustain tabs below, and a routing panel over a striped grille.",
+      "credit": "Klang",
+      "caption": "Stop tabs run along the top, volume and sustain in the middle, keyboard routing below."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Parlour flutes",
+      "listen": "Pedal bass, chords and a flute melody from one split keyboard.",
+      "program": "02. Mellow Flute & Diapason",
+      "set": [
+        "MIDI Mode=Single-Keyboard Split"
+      ],
+      "play": {
+        "notes": "parlour-flutes.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Reedy vibrato",
+      "listen": "Strings and oboe stops waver on a slow tune.",
+      "program": "03. Strings & Oboe Vibrato",
+      "set": [
+        "MIDI Mode=Single-Keyboard Split"
+      ],
+      "play": {
+        "notes": "reedy-vibrato.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

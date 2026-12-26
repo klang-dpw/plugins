@@ -19,7 +19,43 @@
       "Synthesizer",
       "Analog"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Wide pads that fill out a chorus",
+      "Brass stabs and fanfares",
+      "String parts with chords that keep moving",
+      "Programming a polysynth from its front panel"
+    ],
+    "controls": [
+      {
+        "name": "Filter Cutoff",
+        "does": "Opens the filter and lets more highs through."
+      },
+      {
+        "name": "Filter Env Amount",
+        "does": "Lets the filter envelope open the filter further on each note."
+      },
+      {
+        "name": "Osc 2 Detune",
+        "does": "Spreads the second oscillator further from the first in pitch."
+      },
+      {
+        "name": "Filter Resonance",
+        "does": "Makes the filter ring more around its cutoff."
+      },
+      {
+        "name": "Amp Env Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Amp Env Release",
+        "does": "Lets notes fade longer after you let go."
+      },
+      {
+        "name": "Unison",
+        "does": "Stacks several voices on each note."
+      }
+    ]
   },
   "links": {
     "website": "https://surge-synth-team.org/ob-xf/",
@@ -30,9 +66,43 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The OB-Xf window at its default settings",
-      "credit": "Klang"
+      "alt": "A black synthesizer with grey panels of black knobs, red digital readouts and small switches, wooden side pieces, the OB-Xf logo at the upper left and a patch display at the lower left.",
+      "credit": "Klang",
+      "caption": "Oscillators, filter and envelopes run across the top, with patch buttons along the bottom."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Brass fanfare",
+      "listen": "The filter opens into each chord.",
+      "set": [
+        "Osc 2 Volume=0.0 dB",
+        "Osc 2 Detune=9.0 cents",
+        "Filter Cutoff=500.0 Hz",
+        "Filter Env Amount=55.0 %",
+        "Filter Env Attack=90.00 ms",
+        "Filter Env Decay=1.20 s"
+      ],
+      "play": {
+        "notes": "brass.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Wide pad",
+      "listen": "Long chords fade in and overlap, with two detuned oscillators.",
+      "set": [
+        "Osc 2 Volume=0.0 dB",
+        "Osc 2 Detune=14.0 cents",
+        "Filter Cutoff=1500.0 Hz",
+        "Amp Env Attack=600.00 ms",
+        "Amp Env Release=1.50 s",
+        "Amp Env Decay=2.00 s"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

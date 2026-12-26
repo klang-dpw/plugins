@@ -20,7 +20,42 @@
       "Analog",
       "Sequencer"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Bass lines that bounce under a track",
+      "Whistling leads over a slow tune",
+      "Running patterns you shape while they play"
+    ],
+    "controls": [
+      {
+        "name": "VCF Freq",
+        "does": "Opens the filter and lets more highs through."
+      },
+      {
+        "name": "VCF Res",
+        "does": "Makes the filter ring more strongly around its cutoff."
+      },
+      {
+        "name": "VCF Env",
+        "does": "Lets the envelope move the filter further on each note."
+      },
+      {
+        "name": "Env Decay",
+        "does": "Lengthens the fall of the envelope after each note starts."
+      },
+      {
+        "name": "Mixer Sub Osc",
+        "does": "Adds more of the sub oscillator below the note."
+      },
+      {
+        "name": "Portamento",
+        "does": "Slows the slide in pitch from one note to the next."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more drive to the sound."
+      }
+    ]
   },
   "links": {
     "website": "https://audiotools.com.ar/at101v/",
@@ -31,9 +66,41 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The AT101V window: a grey synthesizer with a row of faders, a few knobs and sequencer buttons above a keyboard, and the name in dotted letters.",
-      "credit": "Klang"
+      "alt": "A grey synthesizer panel with rows of black faders with coloured marks, a few round knobs and small buttons above a large keyboard. The name stands in dotted letters on the right.",
+      "credit": "Klang",
+      "caption": "The faders run from modulator and oscillator on the left to filter and envelope on the right."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Rubber bass",
+      "listen": "A short, springy bass with gaps between the notes.",
+      "program": "Rubber Bass",
+      "set": [],
+      "play": {
+        "notes": "bass-growl.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Whistle tune",
+      "listen": "One high voice carries a slow melody.",
+      "program": "Whistle",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Running keys",
+      "listen": "The arpeggiator turns held chords into a running line.",
+      "program": "Arp Up",
+      "set": [],
+      "play": {
+        "notes": "running-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

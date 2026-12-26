@@ -24,6 +24,42 @@
       "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears.",
       "In some hosts that lock plugins in, the presets you save there may not show up in other programs.",
       "An open window keeps drawing even when nothing plays, and costs some processor."
+    ],
+    "goodFor": [
+      "Drones that keep changing by themselves",
+      "Uneasy pads for tense scenes",
+      "Notes that crumble into noise",
+      "Exploring chance and chaos as sound"
+    ],
+    "controls": [
+      {
+        "name": "Time drift",
+        "does": "Lets the wave's points wander further in time each cycle."
+      },
+      {
+        "name": "Amplitude drift",
+        "does": "Lets the wave's points wander further in height each cycle."
+      },
+      {
+        "name": "Evolution",
+        "does": "Makes the changing of the waveform more pronounced."
+      },
+      {
+        "name": "Breakpoints",
+        "does": "Adds more points to the waveform."
+      },
+      {
+        "name": "Roundness",
+        "does": "Curves the lines between the points more."
+      },
+      {
+        "name": "Tone",
+        "does": "Lets more highs through."
+      },
+      {
+        "name": "Release",
+        "does": "Lets notes fade longer after the keys are let go."
+      }
     ]
   },
   "links": {
@@ -35,9 +71,38 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The GENDY window: rounded panels in blue, pink, green, purple and yellow, with the waveform and its green points at the top left and a field with one red dot at the right.",
-      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+      "alt": "A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "Watch the points of the waveform; the dot in the pink field sets how far they drift."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Breathing pad",
+      "listen": "The tone shifts slightly while each chord is held.",
+      "set": [
+        "Attack=600 ms",
+        "Release=3.00 s",
+        "Evolution=55%"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Breaking apart",
+      "listen": "A held fifth roughens as the wave wanders further.",
+      "set": [
+        "Time drift=70%",
+        "Amplitude drift=70%",
+        "Evolution=80%",
+        "Probability=Cauchy"
+      ],
+      "play": {
+        "notes": "drone.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

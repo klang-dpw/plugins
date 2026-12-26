@@ -21,6 +21,42 @@
     ],
     "notes": [
       "Two plugins come together: the organ, and the rotary speaker as an effect."
+    ],
+    "goodFor": [
+      "Jazz, gospel and rock organ parts",
+      "Stopping the organ motor for a pitch dive",
+      "Changing registrations by key while you play",
+      "Putting a turning speaker on guitar or voice"
+    ],
+    "controls": [
+      {
+        "name": "Rotor Speed",
+        "does": "Chooses whether the turning speaker spins slowly, stops or spins fast."
+      },
+      {
+        "name": "Motor Run",
+        "does": "Switched off, the organ sinks in pitch and fades."
+      },
+      {
+        "name": "Drawbar Upper 0",
+        "does": "Adds more of the lowest drawbar tone to the upper keyboard."
+      },
+      {
+        "name": "Percussion On/Off",
+        "does": "Adds a percussive attack to the notes."
+      },
+      {
+        "name": "Overdrive",
+        "does": "Switches the drive on."
+      },
+      {
+        "name": "Reverb",
+        "does": "Adds more reverb behind the organ."
+      },
+      {
+        "name": "Key Click",
+        "does": "Makes the click at each key press louder."
+      }
     ]
   },
   "links": {
@@ -32,9 +68,46 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The LazyWheel window: a wooden organ top with white, brown and black drawbars, cream rocker switches, a half-moon switch for the rotor speed and a keyboard with dark preset keys.",
-      "credit": "Klang"
+      "alt": "A wooden organ top with white, brown and black drawbars over a dark panel, cream rocker switches and black knobs below, a half-moon speed switch and a keyboard with dark preset keys.",
+      "credit": "Klang",
+      "caption": "Drawbars sit on top, effects in the middle, and the speed switch at lower left."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Gospel walk",
+      "listen": "Full chords climb while the speaker spins fast.",
+      "plugin": "LazyWheel",
+      "program": "Gospel",
+      "set": [
+        "Rotor Speed=Fast"
+      ],
+      "play": {
+        "notes": "organ-gospel.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Soft flutes",
+      "listen": "Gentle voices answer each other with the speaker turning slowly.",
+      "plugin": "LazyWheel",
+      "program": "Soft Flutes",
+      "set": [],
+      "play": {
+        "notes": "organ-hall.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Percussive stabs",
+      "listen": "Short off-beat chords with a percussive attack on them.",
+      "plugin": "LazyWheel",
+      "program": "Percussive Pop",
+      "set": [],
+      "play": {
+        "notes": "stabs.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

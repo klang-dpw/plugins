@@ -19,7 +19,43 @@
       "Synthesizer",
       "Analog"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Basses in the manner of late-90s dance music",
+      "Plucks and leads that change character",
+      "Blending one patch slowly into another",
+      "Finding new sounds by random mutation"
+    ],
+    "controls": [
+      {
+        "name": "Infection",
+        "does": "Lets the second sound take over more of the first."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and lets more highs through."
+      },
+      {
+        "name": "Resonance",
+        "does": "Makes the filter ring more around its cutoff."
+      },
+      {
+        "name": "Filter Env Amt",
+        "does": "Lets the envelope move the filter further on each note."
+      },
+      {
+        "name": "Mutation Depth",
+        "does": "Makes each mutation change the patch more."
+      },
+      {
+        "name": "Saturation",
+        "does": "Adds more saturation to the sound."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Raises the level of the echoes."
+      }
+    ]
   },
   "links": {
     "website": "https://github.com/dpskvn/pathogen",
@@ -30,9 +66,43 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Pathogen window: a cream laboratory sheet with green wave displays, small beige knobs in labelled boxes, and a purple corner where a dish of cells shows how far the infection has gone.",
-      "credit": "Klang"
+      "alt": "A cream panel like a lab sheet with labelled boxes, green wave and envelope displays, small beige knobs, and a purple box at the lower right with a dish of green cells and an Infect knob.",
+      "credit": "Klang",
+      "caption": "The purple Infection box holds the strain menu, the dish of cells and the Infect knob."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Healthy bass",
+      "listen": "The bass line before any infection.",
+      "program": "Rubber Bass",
+      "set": [],
+      "play": {
+        "notes": "bass-growl.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Infected bass",
+      "listen": "The same line with a pad strain taking over.",
+      "program": "Rubber Bass",
+      "set": [
+        "Infection=72"
+      ],
+      "play": {
+        "notes": "bass-growl.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Glass bells",
+      "listen": "High notes left to ring one by one.",
+      "program": "Glass Bell",
+      "set": [],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

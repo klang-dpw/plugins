@@ -21,6 +21,42 @@
     ],
     "notes": [
       "Four computed voices can ask a lot of the processor. The Classic quality is the lighter one."
+    ],
+    "goodFor": [
+      "A small choir singing your own lyrics",
+      "Vowel pads under a song",
+      "Hymns from a one-finger melody",
+      "Spoken lines triggered from the keys"
+    ],
+    "controls": [
+      {
+        "name": "Voice mode",
+        "does": "Switches between held vowels, sung lyrics and speech."
+      },
+      {
+        "name": "Auto harmony",
+        "does": "Chooses the parts the others add to your melody."
+      },
+      {
+        "name": "Sung vibrato",
+        "does": "Makes the voices waver more."
+      },
+      {
+        "name": "Glide time",
+        "does": "Makes voices slide longer between notes."
+      },
+      {
+        "name": "Reverb amount",
+        "does": "Puts the choir further into the cathedral."
+      },
+      {
+        "name": "Cathedral",
+        "does": "Chooses the size of the space the choir stands in."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Adds more shimmer to the reverb."
+      }
     ]
   },
   "links": {
@@ -32,9 +68,41 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Tune the Angels window: four simple angels in blue, green, pink and gold under a round church window, two square maps for the voice at the right and a keyboard with coloured keys below.",
-      "credit": "Klang"
+      "alt": "A dark window showing four simple angel figures in blue, green, pink and gold under a round window, two square pads for the voice at the right and a keyboard below.",
+      "credit": "Klang",
+      "caption": "The four angels show who sings; the two pads at the right shape the chosen voice."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Held vowels",
+      "listen": "Four voices move by step on slow chords.",
+      "program": "Ahh Pad",
+      "set": [],
+      "play": {
+        "notes": "held-vowels.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Low monks",
+      "listen": "A slow low line under a held note.",
+      "program": "Monks",
+      "set": [],
+      "play": {
+        "notes": "low-monks.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Spoken herald",
+      "listen": "Each key speaks its part of a line.",
+      "program": "Herald Speaks",
+      "set": [],
+      "play": {
+        "notes": "spoken-herald.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

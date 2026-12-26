@@ -22,6 +22,42 @@
     ],
     "notes": [
       "Version 1.0.0 was called DeVicenti. If you installed it by hand, remove it so your host does not list the plugin twice."
+    ],
+    "goodFor": [
+      "Sketching a downtempo track in one window",
+      "Smoky bass and keys for trip hop",
+      "Dark ambient pads that loop",
+      "Slow drum grooves with tape haze"
+    ],
+    "controls": [
+      {
+        "name": "Tempo",
+        "does": "Makes the sequencer run faster."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays the off-beats further, for a lazier groove."
+      },
+      {
+        "name": "Tape",
+        "does": "Adds more tape wear to the whole mix."
+      },
+      {
+        "name": "Delay feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Reverb decay",
+        "does": "Makes the reverb tail ring longer."
+      },
+      {
+        "name": "Glue",
+        "does": "Presses the mix together harder with the bus compressor."
+      },
+      {
+        "name": "Duck",
+        "does": "Makes the ducking deeper."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,41 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The DeviceNTI V window: an orange and cream desktop box seen at an angle, with coloured blocks of knobs for four operators and a row of sixteen step keys.",
-      "credit": "Klang"
+      "alt": "An orange and cream desktop instrument seen at an angle on a dark background. Yellow and orange blocks of black knobs for four operators, a blue panel on top and a row of sixteen step keys below.",
+      "credit": "Klang",
+      "caption": "Four coloured blocks hold the four operators, with sixteen step keys along the front."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Fretless walk",
+      "listen": "A slow bass line with space around each note.",
+      "program": "Round Fretless",
+      "set": [],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Velvet keys",
+      "listen": "Soft and hard strikes on warm seventh chords.",
+      "program": "Velvet Tine",
+      "set": [],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Sleepy drums",
+      "listen": "A lazy drum groove from one of the FM kits.",
+      "program": "Sleepwalk Kit",
+      "set": [],
+      "play": {
+        "notes": "sleepy-drums.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

@@ -22,6 +22,42 @@
     "notes": [
       "The maker calls the moods, sounds and controls first drafts.",
       "The download is large, about 85 MB, because of the recordings."
+    ],
+    "goodFor": [
+      "An evening of jamming with nothing prepared",
+      "Calm backing to solo over",
+      "Finding chords to start a song",
+      "Quiet background music that slowly changes"
+    ],
+    "controls": [
+      {
+        "name": "Mood",
+        "does": "Chooses the mood that the loop is made in."
+      },
+      {
+        "name": "Roll",
+        "does": "Rolls a new loop for the unlocked parts."
+      },
+      {
+        "name": "Tempo",
+        "does": "Makes the loop go round faster."
+      },
+      {
+        "name": "Variation",
+        "does": "Lets the loop change more from pass to pass."
+      },
+      {
+        "name": "Density",
+        "does": "Fills the loop with more notes."
+      },
+      {
+        "name": "Brightness",
+        "does": "Brightens the whole sound."
+      },
+      {
+        "name": "Space",
+        "does": "Adds more room around the layers."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,41 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Sublyte window: a dark blue page with nine mood buttons, four chord cards with the second one glowing, a Roll button with a die and four panels for chords, drone, arpeggio and melody.",
-      "credit": "Klang"
+      "alt": "A dark blue window with mood buttons on top, four chord cards, a Roll button with a die, four panels for chords, drone, arpeggio and melody, and a row of knobs.",
+      "credit": "Klang",
+      "caption": "The four cards show the chords of the loop; each panel below is one layer."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Calm loop",
+      "listen": "Strings, drone, harp and violin go round by themselves.",
+      "set": [
+        "Play / stop=On",
+        "Tempo=96",
+        "Bars per chord=1 bar",
+        "Arpeggio speed=Flowing"
+      ],
+      "play": {
+        "notes": "calm-loop.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Ancient loop",
+      "listen": "A different mood with lyre and erhu in the layers.",
+      "set": [
+        "Mood=Ancient",
+        "Play / stop=On",
+        "Tempo=96",
+        "Bars per chord=1 bar",
+        "Arpeggio sound=Medieval Lyre",
+        "Melody sound=Erhu"
+      ],
+      "play": {
+        "notes": "ancient-loop.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

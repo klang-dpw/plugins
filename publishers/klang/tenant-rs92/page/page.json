@@ -22,6 +22,42 @@
     ],
     "notes": [
       "No Audio Unit, so Logic Pro and GarageBand can’t load it."
+    ],
+    "goodFor": [
+      "Rave and jungle chord stabs",
+      "Playing whole chords with one finger",
+      "Heavy, pitched-down stabs from old-sampler sound",
+      "Finding new stabs at the press of a button"
+    ],
+    "controls": [
+      {
+        "name": "Chord",
+        "does": "Chooses which chord a single key plays."
+      },
+      {
+        "name": "F1 Cutoff",
+        "does": "Opens the first filter and lets more highs through."
+      },
+      {
+        "name": "F1 Env",
+        "does": "Lets the envelope move the first filter further."
+      },
+      {
+        "name": "Bits",
+        "does": "Chooses how coarse the sampled sound is."
+      },
+      {
+        "name": "Amp D",
+        "does": "Makes each stab fade more slowly."
+      },
+      {
+        "name": "Spread",
+        "does": "Spreads the sound of the chord further."
+      },
+      {
+        "name": "Crush Mix",
+        "does": "Blends in more of the crushed sound."
+      }
     ]
   },
   "links": {
@@ -33,9 +69,33 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The TENANT RS-92 window: a hardware-style panel, shown half silver and half black, with a green display, a chord keyboard, filter knobs, envelope sliders and a small VU meter.",
-      "credit": "claudehenchoz (GPL-3.0)"
+      "alt": "A synth panel split diagonally, silver on one half and black on the other, with a green display on top, a small keyboard for chords, orange-ringed knobs, sliders and a yellow VU meter.",
+      "credit": "claudehenchoz (GPL-3.0)",
+      "caption": "The chord buttons and keyboard sit in the middle, under the green program display."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "One-finger stabs",
+      "listen": "Each single key plays a whole minor chord.",
+      "set": [],
+      "play": {
+        "notes": "one-finger-stabs.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Pitched down",
+      "listen": "Low ninth chords, slower and heavier.",
+      "set": [
+        "Chord=Min9",
+        "Bits=8",
+        "Amp D=700 ms"
+      ],
+      "play": {
+        "notes": "pitched-down.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

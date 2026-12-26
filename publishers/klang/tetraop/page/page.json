@@ -21,6 +21,38 @@
     ],
     "notes": [
       "It can load wavetables but has no editor to draw them."
+    ],
+    "goodFor": [
+      "Metallic basses that bite",
+      "Bell tones built with FM",
+      "Wide leads with stacked unison",
+      "Building sounds by dragging modulation onto knobs"
+    ],
+    "controls": [
+      {
+        "name": "A Morph",
+        "does": "Sweeps oscillator A further through its wavetable."
+      },
+      {
+        "name": "FM AB",
+        "does": "Adds frequency modulation between oscillators A and B."
+      },
+      {
+        "name": "A Unison Voices",
+        "does": "Stacks more detuned copies of oscillator A."
+      },
+      {
+        "name": "Filter1 Cutoff",
+        "does": "Opens the first filter, letting more highs through."
+      },
+      {
+        "name": "Env1 Attack",
+        "does": "Makes notes fade in more slowly."
+      },
+      {
+        "name": "Env1 Release",
+        "does": "Lets notes ring longer after the keys are let go."
+      }
     ]
   },
   "links": {
@@ -32,9 +64,56 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The TetraOP window at its default settings, with four oscillators and two filters",
-      "credit": "Klang"
+      "alt": "A dark grey window with four oscillator panels and two filters, waveform displays for the first two, a red envelope graph and a green LFO graph below.",
+      "credit": "Klang",
+      "caption": "Four oscillators fill the top; the envelope and LFO graphs sit underneath."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Metal bass",
+      "listen": "Short bass notes with a clanging FM edge.",
+      "set": [
+        "FM BA=0.45",
+        "B Level=0.35",
+        "B Pitch Semis=19",
+        "Mono=On"
+      ],
+      "play": {
+        "notes": "bass-growl.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "FM bells",
+      "listen": "Struck notes that ring out and fade.",
+      "set": [
+        "FM BA=0.25",
+        "B Level=0.25",
+        "B Pitch Semis=31",
+        "Env1 Decay=1.50000",
+        "Env1 Sustain=0.0000000",
+        "Env1 Release=1.500000"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Wide lead",
+      "listen": "A melody on two stacks of detuned voices.",
+      "set": [
+        "A Unison Voices=7",
+        "B Unison Voices=5",
+        "A Morph=0.6600000",
+        "B Morph=0.6600000",
+        "B Level=0.60"
+      ],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

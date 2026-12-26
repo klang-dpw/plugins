@@ -19,7 +19,39 @@
       "Synthesizer",
       "FM"
     ],
-    "notes": []
+    "notes": [],
+    "goodFor": [
+      "Electric piano and bell sounds",
+      "Playing classic cartridge files",
+      "Seeing what an FM patch is doing",
+      "Editing hardware patches from the computer"
+    ],
+    "controls": [
+      {
+        "name": "Algorithm",
+        "does": "Chooses how the six operators feed one another."
+      },
+      {
+        "name": "OP2 Output Level",
+        "does": "Raises operator 2, which changes the tone where it modulates."
+      },
+      {
+        "name": "Feedback",
+        "does": "Feeds an operator back into itself for a rougher edge."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the output filter, letting more highs through."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the output filter's edge more sharply."
+      },
+      {
+        "name": "Transpose",
+        "does": "Moves the whole patch up in pitch."
+      }
+    ]
   },
   "links": {
     "website": "https://asb2m10.github.io/dexed/",
@@ -30,9 +62,37 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The Dexed window at its default settings",
-      "credit": "Klang"
+      "alt": "A brown panel with six identical operator blocks of knobs and teal envelope graphs, a lower strip with the logo, algorithm diagram and modulation knobs, and a keyboard underneath.",
+      "credit": "Klang",
+      "caption": "Six numbered blocks show every operator; the algorithm diagram below shows how they connect."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Soft keys",
+      "listen": "Seventh chords and melody on a patch built from two operator pairs.",
+      "set": [
+        "Algorithm=5",
+        "OP2 Output Level=68",
+        "OP4 Output Level=58",
+        "OP5 Output Level=0",
+        "OP6 Output Level=0",
+        "OP3 Eg Rate1=80"
+      ],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Slow pad",
+      "listen": "Four long chords on a pad from the loaded cartridge.",
+      "program": "Slow3D Pad",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

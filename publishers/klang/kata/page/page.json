@@ -24,6 +24,38 @@
       "It is an instrument: put it on a MIDI track. It is silent until you give it a loop.",
       "Videos are linked, not copied into the song. If you move one, its sound still plays but the pictures must be loaded again.",
       "VST3 and CLAP only, for macOS 13 or later."
+    ],
+    "goodFor": [
+      "Fresh beats from a loop you like",
+      "Trying new patterns in your song's tempo",
+      "Mixing pieces of up to four loops",
+      "Cutting video to a new drum pattern"
+    ],
+    "controls": [
+      {
+        "name": "Style",
+        "does": "Chooses the kind of groove that Shuffle aims for."
+      },
+      {
+        "name": "Sensitivity",
+        "does": "Changes how readily the loop is cut at its hits."
+      },
+      {
+        "name": "Steps",
+        "does": "Makes the pattern longer."
+      },
+      {
+        "name": "Busy",
+        "does": "Makes shuffled patterns busier."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays the off-beats for a looser feel."
+      },
+      {
+        "name": "Skip",
+        "does": "Raises the chance that steps are left out."
+      }
     ]
   },
   "links": {
@@ -35,8 +67,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "The KATA window: a white page with a sliced waveform at the top, a row of pattern steps below, a large orange Shuffle button and a side panel where the slices are joined like stars.",
-      "credit": "Kimina (GPL-3.0)"
+      "alt": "A white window with a sliced waveform on top, rows of numbered pattern steps, a large orange Shuffle button and pads below, and a side panel of dots joined by lines.",
+      "credit": "Kimina (GPL-3.0)",
+      "caption": "Press the orange Shuffle button; the steps above show which slice plays where."
     }
   ],
   "sounds": []
