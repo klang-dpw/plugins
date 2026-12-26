@@ -1,0 +1,177 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/shortorder",
+  "revision": 1,
+  "product": {
+    "name": "ShortOrder",
+    "maker": "Yacht Pockets",
+    "tagline": "Turns a guitar into a one note synth that answers within a few milliseconds.",
+    "summary": "For playing synth leads and basses straight from a guitar without a special pickup. Each note snaps to the nearest semitone, and you can trade low range for a quicker response.",
+    "description": "A large knob sets the delay, and a picture of the neck shows which frets can be heard at that setting. Lower notes come back by dropping the voice by up to three octaves.\n\nThere are eight wave shapes, controls for how notes glide and fade, a freeze that holds recent notes into a chord, and harmony in a key you choose.",
+    "features": [
+      "Latency you set, shown in milliseconds",
+      "Fretboard view of the playable range",
+      "Eight wave shapes",
+      "Down to three octaves below",
+      "Chord freeze",
+      "Harmony in a chosen key"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Pitch"
+    ],
+    "notes": [
+      "Follows one note at a time. Use a clean, dry guitar signal tuned to A440.",
+      "A small buffer in your audio settings matters, or the host’s own delay hides the quick response.",
+      "The sound is mono, sent to both sides."
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/duncanwold/ShortOrder"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/duncanwold/ShortOrder/blob/v1.1.1/LICENSE",
+      "https://github.com/duncanwold/ShortOrder/blob/v1.1.1/NOTICE",
+      "https://github.com/duncanwold/ShortOrder/blob/v1.1.1/THIRD-PARTY-NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Duncan Wold / Yacht Pockets",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Didact Gothic font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "0a56f0a2b66499467bb2dba476b44c18a5994d213069e79372eda2443063343b",
+      "bytes": 41176,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 640,
+      "alt": "The ShortOrder window: a pale panel with a large latency knob, a guitar neck of green and grey dots, and buttons for note shape, wave, octave and chords.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-11-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ShortOrder",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ShortOrder.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 8943175,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:53684f72:59706b74",
+            "name": "ShortOrder",
+            "plugin": "ShortOrder"
+          }
+        ]
+      },
+      {
+        "name": "ShortOrder.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9020461,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb59706b7453684f72",
+            "name": "ShortOrder",
+            "plugin": "ShortOrder"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 14984516,
+          "sha256": "63dfaa167e752bfd7aef4298c8bc2a9f6cc516d9ae70bd958ebddf748bbb92dd",
+          "url": "https://github.com/duncanwold/ShortOrder/releases/download/v1.1.1/ShortOrder-1.1.1-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ShortOrder.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "HK2765M45G"
+        },
+        {
+          "bundle": "ShortOrder.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "HK2765M45G"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/duncanwold/ShortOrder",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/duncanwold/ShortOrder"
+      }
+    ]
+  }
+}
