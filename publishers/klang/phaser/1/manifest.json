@@ -86,20 +86,6 @@
         ]
       },
       {
-        "name": "PHASER.component",
-        "format": "AU",
-        "minimumMacos": "11.0",
-        "bytes": 9176919,
-        "reportedVersion": "0.1.1",
-        "components": [
-          {
-            "nativeId": "61756678:50687372:53704b4c",
-            "name": "PHASER",
-            "plugin": "PHASER"
-          }
-        ]
-      },
-      {
         "name": "PHASER.vst3",
         "format": "VST3",
         "minimumMacos": "11.0",
@@ -135,16 +121,6 @@
       "signing": [
         {
           "bundle": "PHASER.clap",
-          "for": [
-            "arm64",
-            "x86_64"
-          ],
-          "level": "notarized",
-          "sealed": true,
-          "team": "86824VTUD6"
-        },
-        {
-          "bundle": "PHASER.component",
           "for": [
             "arm64",
             "x86_64"
