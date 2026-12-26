@@ -1,0 +1,192 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/decorator",
+  "revision": 1,
+  "product": {
+    "name": "Decorator",
+    "maker": "Alex Zarco",
+    "tagline": "A tape saturation pedal for guitar with two knobs and a footswitch.",
+    "summary": "For giving a guitar the thickness of driven tape, from almost clean to heavy and squashed. It is modelled from ten neural captures of one digital stompbox, so there is nothing to load.",
+    "description": "Saturation moves smoothly between the captured settings, and Volume follows the loudness curve measured on the pedal. A third setting at the bottom tells it how hot your audio interface is, so that the drive behaves as the pedal would.\n\nIt is a mono effect: a stereo input is summed and the same result comes out on both sides. Only the saturation half of the pedal is modelled, without its echo or hiss.",
+    "features": [
+      "Saturation and Volume, as on the pedal",
+      "Ten built-in captures blended as you turn",
+      "Interface level setting for calibration",
+      "Footswitch bypass without clicks",
+      "Resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Guitar",
+      "Tape"
+    ],
+    "notes": [
+      "A stereo signal is summed to mono.",
+      "Set the interface level to your own input’s rating, or it will drive too much or too little."
+    ]
+  },
+  "links": {
+    "website": "https://alejandrozarco.github.io/decorator/",
+    "manual": null,
+    "source": "https://github.com/alejandrozarco/decorator"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/alejandrozarco/decorator/blob/v0.1.0/LICENSE",
+      "https://github.com/alejandrozarco/decorator/blob/v0.1.0/LICENSE-MIT-NeuralAmpModeler.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Neural Amp Modeler core",
+        "licence": "MIT"
+      },
+      {
+        "name": "iPlug2",
+        "licence": "Zlib"
+      },
+      {
+        "name": "Eigen",
+        "licence": "MPL-2.0"
+      },
+      {
+        "name": "Montserrat, Archivo Black and Michroma fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "f7f4c760fb4bcf7fb1b897ebc10ac4d673170dfba54161cb3d4fb5f4ee609bd8",
+      "bytes": 32618,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 300,
+      "height": 780,
+      "alt": "The Decorator window: a tall brushed steel pedal with a large Saturation knob, a smaller Volume knob, the name, a red light and a round footswitch.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-11-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Decorator",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Decorator.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 31433242,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:44637274:44637270",
+            "name": "Decorator",
+            "plugin": "Decorator"
+          }
+        ]
+      },
+      {
+        "name": "Decorator.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 31852161,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "f2aee70d00de4f4e4463727044637274",
+            "name": "Decorator",
+            "plugin": "Decorator"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 18488193,
+          "sha256": "59bec3eda0fcea4dcc5fe90d74009ae16e735b76a56b0b906e78becd4d6c3c10",
+          "url": "https://github.com/alejandrozarco/decorator/releases/download/v0.1.0/Decorator-AU-macOS.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 18594184,
+          "sha256": "4df03684cead3856d76c4d0fcb8c9f3b65cd23434e5ea6992e53921b9beb04cd",
+          "url": "https://github.com/alejandrozarco/decorator/releases/download/v0.1.0/Decorator-VST3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Decorator.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Decorator.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/alejandrozarco/decorator",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/alejandrozarco/decorator"
+      }
+    ]
+  }
+}
