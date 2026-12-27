@@ -73,26 +73,6 @@
   ],
   "sounds": [
     {
-      "title": "Beat to a stop",
-      "listen": "The loop sinks lower and slower until it stands still.",
-      "set": [
-        "Mode=Stop",
-        "Sync=Off",
-        "Slowdown Length=5.00 s"
-      ],
-      "asItIs": true,
-      "play": {
-        "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
-          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
-        },
-        "from": 0,
-        "seconds": 5.66,
-        "bpm": 106,
-        "credit": "esares (drummer Pedro Galindo) (CC0)"
-      }
-    },
-    {
       "title": "Synth winding up",
       "listen": "The line starts from nothing and climbs to its speed.",
       "set": [
