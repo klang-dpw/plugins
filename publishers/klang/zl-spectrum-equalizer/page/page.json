@@ -45,7 +45,21 @@
   "links": {
     "website": "https://zl-audio.github.io/plugins/zlspeceq/",
     "manual": "https://zl-audio.github.io/plugins/zlspeceq/manual/",
-    "source": "https://github.com/ZL-Audio/ZLSpectrumEqualizer"
+    "source": "https://github.com/ZL-Audio/ZLSpectrumEqualizer",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=qp_mmVIGBcc",
+        "title": "A quick tour of the dynamic bands and spectrum settings",
+        "by": "Luyu Liu",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=IS0d4aVv0Q4",
+        "title": "A talk through the bands and their dynamics as the spectrum moves",
+        "by": "unfa🇺🇦",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

@@ -53,7 +53,15 @@
   "links": {
     "website": "https://dimethoxy.com",
     "manual": null,
-    "source": "https://github.com/Dimethoxy/Disflux"
+    "source": "https://github.com/Dimethoxy/Disflux",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=kTaHSNKJ-_I",
+        "title": "Knobs turned and bypass switched, with the waveform in view",
+        "by": "DTMer_info",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

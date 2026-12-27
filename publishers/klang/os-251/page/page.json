@@ -63,7 +63,15 @@
   "links": {
     "website": null,
     "manual": null,
-    "source": "https://github.com/utokusa/OS-251"
+    "source": "https://github.com/utokusa/OS-251",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=tlVj-rSUN0w",
+        "title": "Sound examples in a row, with the knobs set anew for each",
+        "by": "Onsen Audio",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

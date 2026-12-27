@@ -4,7 +4,7 @@
 
 **See your sound as a waveform, a stereo field or a spectrum.**
 
-![A black window with a tangle of bright green lines around the centre of two crossing axes, marked left and right at the corners, with thin meters along the right and bottom edges.](<2/media/window.webp>)
+![A black window with a tangle of bright green lines around the centre of two crossing axes, marked left and right at the corners, with thin meters along the right and bottom edges.](<3/media/window.webp>)
 
 *The stereo scope draws the signal: the corners mark left and right.*
 
@@ -13,6 +13,11 @@ For finding out what you hear. An oscilloscope, a stereo scope and a spectrum an
 The oscilloscope can lock on to a note, so that a bass line stands still while you look at it. The spectrum shows a line graph or a spectrogram over time, and lets you choose how it trades detail in pitch for detail in time.
 
 Every view can be zoomed, coloured and set up closely, and the settings saved as presets. Move the pointer to the top of its window for the views and their settings.
+
+## See it
+
+- [The scope's time and trigger modes shown on kicks and other sounds](<https://www.youtube.com/watch?v=dHWDmufiohc>), by Janus Lynggaard Thorborg
+- [A spoken tour of the stereo field, waveform and spectrum views](<https://www.youtube.com/watch?v=pxbiqOSjx_4>), by Missing Lynx teaches music
 
 ## Good for
 
@@ -59,7 +64,7 @@ Every view can be zoomed, coloured and set up closely, and the settings saved as
 | Newer versions are looked for at | [github.com/jthorborg/signalizer](<https://github.com/jthorborg/signalizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/signalizer`, revision 2 |
+| Package | `klang/signalizer`, revision 3 |
 
 ## Before it is installed
 

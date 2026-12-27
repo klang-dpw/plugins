@@ -1,0 +1,343 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kr-106",
+  "revision": 3,
+  "product": {
+    "name": "Ultramaster KR-106",
+    "maker": "Ultramaster",
+    "tagline": "A six-voice analog-style synthesizer from the 1980s school.",
+    "summary": "For wide pads, round basses and strings that move on their own. One oscillator per voice, one filter and a chorus: there is little to learn and hardly a bad sound in it.",
+    "description": "Everything is on the front, from left to right, the way the sound travels: oscillator, filters, envelope, chorus. No voice is quite like the next, so a held chord drifts a little, as it does on old instruments.\n\nIt has two characters, an earlier and a later one, which differ in how the envelopes and the filter react. An arpeggiator follows the tempo of your project, and a small screen shows the wave as you play.",
+    "features": [
+      "Six voices, each slightly different",
+      "Two characters in one instrument",
+      "Stereo chorus with two depths",
+      "Arpeggiator that follows the tempo",
+      "240 factory sounds",
+      "A panel with every control in view"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [
+      "Some sounds are loud. Turn it down before the first chord."
+    ],
+    "goodFor": [
+      "Wide chorus pads behind a song",
+      "Round synth basses",
+      "String parts that move on their own",
+      "Learning a synthesizer from a clear panel"
+    ],
+    "controls": [
+      {
+        "name": "VCF Freq",
+        "does": "Opens the filter and makes the sound brighter."
+      },
+      {
+        "name": "VCF Res",
+        "does": "Sharpens the peak at the filter's edge."
+      },
+      {
+        "name": "VCF Env",
+        "does": "Lets the envelope move the filter further."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Lets notes ring longer after the keys are released."
+      },
+      {
+        "name": "DCO Sub",
+        "does": "Adds more of the lower sub tone."
+      },
+      {
+        "name": "Chorus I",
+        "does": "Switches on the first chorus, which widens the sound."
+      },
+      {
+        "name": "Arpeggio",
+        "does": "Plays held chords one note after another, in time."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://kayrock.org/kr106/",
+    "manual": "https://kayrockscreenprinting.github.io/ultramaster_kr106/website/guide.html",
+    "source": "https://github.com/kayrockscreenprinting/ultramaster_kr106",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=zMb5XoBLMAo",
+        "title": "The synthesizer played, its sliders and switches moving",
+        "by": "ADL-MusicLab",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gzYHRycutWU",
+        "title": "Presets tried from a computer keyboard, with comments",
+        "by": "Art1fact",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/kayrockscreenprinting/ultramaster_kr106/blob/v2.5.13/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "21148362e463d220999fe532bc3aff7c693f16d241832a555618fcac0b6b3235",
+      "bytes": 124882,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 3760,
+      "height": 896,
+      "alt": "A synthesizer panel with red, blue and white section headings, rows of sliders and yellow buttons, a green waveform screen at the right and a long keyboard below, between wooden sides.",
+      "caption": "The controls run left to right as the sound travels, with the waveform screen at the far right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "34dceefea8a0cbb941d9baa664b35e054213fdb2dc63c2f19c2e239dd13553d5",
+      "bytes": 759052,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Moving strings",
+      "alt": "The held chords drift and shimmer by themselves.",
+      "plugin": "Ultramaster KR-106",
+      "version": "2.5.13",
+      "settings": "A15 Moving Strings",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "A15 Moving Strings",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:4b723136:4b726f6b"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "1f1ae6e080c5cbf924181ace61525e55474a37a2587646307c3829d84b861ff2",
+      "bytes": 283126,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 470204,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Round bass",
+      "alt": "A full low line with space between the notes.",
+      "plugin": "Ultramaster KR-106",
+      "version": "2.5.13",
+      "settings": "A48 Synth Bass I",
+      "matched": true,
+      "before": null,
+      "notes": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "start": {
+        "program": "A48 Synth Bass I",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:4b723136:4b726f6b"
+      }
+    },
+    {
+      "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "bytes": 240,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "2.5.13",
+    "tag": "v2.5.13",
+    "publishedAt": "2026-05-07",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Ultramaster KR-106",
+        "kind": "instrument",
+        "presets": {
+          "count": 128,
+          "names": [
+            "A11 Brass",
+            "A12 Brass Swell",
+            "A13 Trumpet",
+            "A14 Flutes",
+            "A15 Moving Strings",
+            "A16 Brass & Strings",
+            "A17 Choir",
+            "A18 Piano I",
+            "A21 Organ I",
+            "A22 Organ II",
+            "A23 Combo Organ",
+            "A24 Calliope",
+            "A25 Donald Pluck",
+            "A26 Celeste",
+            "A27 E Piano I",
+            "A28 E Piano II",
+            "A31 Clock Chimes",
+            "A32 Steel Drums",
+            "A33 Xylophone",
+            "A34 Brass III",
+            "A35 Fanfare",
+            "A36 Strings III",
+            "A37 Pizzicato",
+            "A38 High Strings"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Ultramaster KR-106.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 22419307,
+        "reportedVersion": "2.5.13",
+        "components": [
+          {
+            "nativeId": "org.kayrock.kr106",
+            "name": "Ultramaster KR-106",
+            "plugin": "Ultramaster KR-106"
+          }
+        ]
+      },
+      {
+        "name": "Ultramaster KR-106.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 22488446,
+        "reportedVersion": "2.5.13",
+        "components": [
+          {
+            "nativeId": "61756d75:4b723136:4b726f6b",
+            "name": "Ultramaster KR-106",
+            "plugin": "Ultramaster KR-106"
+          }
+        ]
+      },
+      {
+        "name": "Ultramaster KR-106.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 23078377,
+        "reportedVersion": "2.5.13",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4b726f6b4b723136",
+            "name": "Ultramaster KR-106",
+            "plugin": "Ultramaster KR-106"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 41146701,
+          "sha256": "e34e6ec4eca6d9ab07c5ef9ef20368267c02119e5cf41f73595be51dd80edcbe",
+          "url": "https://github.com/kayrockscreenprinting/ultramaster_kr106/releases/download/v2.5.13/KR106-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Ultramaster KR-106.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "D39XBP2326"
+        },
+        {
+          "bundle": "Ultramaster KR-106.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "D39XBP2326"
+        },
+        {
+          "bundle": "Ultramaster KR-106.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "D39XBP2326"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/kayrockscreenprinting/ultramaster_kr106",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/kayrockscreenprinting/ultramaster_kr106"
+      },
+      {
+        "title": "Its website",
+        "url": "https://kayrock.org/kr106/"
+      }
+    ]
+  }
+}

@@ -56,7 +56,22 @@
   "links": {
     "website": null,
     "manual": "https://github.com/tiagolr/sirial/blob/v1.1.1/README.md",
-    "source": "https://github.com/tiagolr/sirial"
+    "source": "https://github.com/tiagolr/sirial",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=_yPAOnDiC9M",
+        "title": "Presets tried in turn as the echoes move on the grid",
+        "by": "Mack Beats Studio",
+        "language": null,
+        "start": 10
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7NhGSpOFqK4",
+        "title": "A walk through the controls and presets on a track",
+        "by": "Amner Hunter",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

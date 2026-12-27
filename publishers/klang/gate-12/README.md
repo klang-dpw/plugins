@@ -4,7 +4,7 @@
 
 **Draw the volume: gates, pumping and tremolo on a grid.**
 
-![A black window with orange buttons, a row of numbered patterns and seven round knobs. The lower half is a large grid with a white triangular volume shape drawn on it.](<3/media/window.webp>)
+![A black window with orange buttons, a row of numbered patterns and seven round knobs. The lower half is a large grid with a white triangular volume shape drawn on it.](<4/media/window.webp>)
 
 *The line on the grid is the volume over time; drag its points to reshape it.*
 
@@ -16,8 +16,12 @@ Trigger it from the host, from MIDI or from the transients of the audio itself. 
 
 ## Hear it
 
-- **Held strings**: [without it](<3/media/held-strings-before.flac>), [with it](<3/media/held-strings.flac>). The held orchestra is cut into an even pulse. Set to: Trigger Free, Sync Rate Hz, Rate Hz 2. It is not made equally loud.
-- **Guitar tremolo**: [without it](<3/media/guitar-tremolo-before.flac>), [with it](<3/media/guitar-tremolo.flac>). The volume flutters quickly under the playing. Set to: Trigger Free, Sync Rate Hz, Rate Hz 6, Min 0.15. It is not made equally loud.
+- **Held strings**: [without it](<4/media/held-strings-before.flac>), [with it](<4/media/held-strings.flac>). The held orchestra is cut into an even pulse. Set to: Trigger Free, Sync Rate Hz, Rate Hz 2. It is not made equally loud.
+- **Guitar tremolo**: [without it](<4/media/guitar-tremolo-before.flac>), [with it](<4/media/guitar-tremolo.flac>). The volume flutters quickly under the playing. Set to: Trigger Free, Sync Rate Hz, Rate Hz 6, Min 0.15. It is not made equally loud.
+
+## See it
+
+- [Gate shapes drawn and switched over a playing part](<https://www.youtube.com/watch?v=b92FEotHuxM>), by DTMer\_info
 
 ## Good for
 
@@ -65,7 +69,7 @@ Trigger it from the host, from MIDI or from the transients of the audio itself. 
 | Newer versions are looked for at | [github.com/tiagolr/gate12](<https://github.com/tiagolr/gate12>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/gate-12`, revision 3 |
+| Package | `klang/gate-12`, revision 4 |
 
 ## Before it is installed
 

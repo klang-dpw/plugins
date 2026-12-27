@@ -4,7 +4,7 @@
 
 **One equalizer, three characters: clean digital, British console and tube.**
 
-![A black window with a large graph of coloured curves and numbered band points under a white sum curve, level meters at both sides, a row of band frequencies and a strip of knobs at the bottom.](<3/media/window.webp>)
+![A black window with a large graph of coloured curves and numbered band points under a white sum curve, level meters at both sides, a row of band frequencies and a strip of knobs at the bottom.](<4/media/window.webp>)
 
 *Drag the numbered points; the white line shows what all the bands do together.*
 
@@ -16,8 +16,13 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 
 ## Hear it
 
-- **Clean guitar**: [without it](<3/media/clean-guitar-before.flac>), [with it](<3/media/clean-guitar.flac>). Less mud low down and more sparkle on top. Set to: Band 3 Gain -8, Band 3 Frequency 300, Band 6 Gain 8, Band 6 Frequency 5000.
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The low end gets bigger and the boxy middle drops back. Set to: Band 2 Gain 6, Band 4 Gain -7, Band 6 Gain 5.
+- **Clean guitar**: [without it](<4/media/clean-guitar-before.flac>), [with it](<4/media/clean-guitar.flac>). Less mud low down and more sparkle on top. Set to: Band 3 Gain -8, Band 3 Frequency 300, Band 6 Gain 8, Band 6 Frequency 5000.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The low end gets bigger and the boxy middle drops back. Set to: Band 2 Gain 6, Band 4 Gain -7, Band 6 Gain 5.
+
+## See it
+
+- [Bands dragged on the curve, then the console and tube modes](<https://www.youtube.com/watch?v=KBwzgW-odwI>), by Elektronick Musick
+- [A tour of the three equalizer modes, presets and bands](<https://www.youtube.com/watch?v=qlbJnKkMr68>), by satyatunes
 
 ## Good for
 
@@ -63,7 +68,7 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/multi-q`, revision 3 |
+| Package | `klang/multi-q`, revision 4 |
 
 ## Before it is installed
 

@@ -61,7 +61,22 @@
   "links": {
     "website": "https://surge-synthesizer.github.io/",
     "manual": "https://surge-synthesizer.github.io/manual-xt/",
-    "source": "https://github.com/surge-synthesizer/surge"
+    "source": "https://github.com/surge-synthesizer/surge",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=OCH0m-lCrVI",
+        "title": "Patches played in a music program, the whole window in view",
+        "by": "Jean Marc Vignolo",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vDaQ1Dw9kgM",
+        "title": "Finding your way through the patch menu and the sounds",
+        "by": "Hip Hop Makers",
+        "language": "en",
+        "start": 42
+      }
+    ]
   },
   "pictures": [
     {

@@ -57,7 +57,22 @@
   "links": {
     "website": null,
     "manual": null,
-    "source": "https://github.com/gabrielsoule/resonarium"
+    "source": "https://github.com/gabrielsoule/resonarium",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=WBmI4-WkFrU",
+        "title": "Presets played while the whole window is in view",
+        "by": "Elektronick Musick",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=RZFAHyCgO2w",
+        "title": "A walk through the resonators and a sound built from them",
+        "by": "Polarity Music",
+        "language": "en",
+        "start": 55
+      }
+    ]
   },
   "pictures": [
     {

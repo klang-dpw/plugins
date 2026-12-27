@@ -34,7 +34,15 @@
   "links": {
     "website": "https://tucktuckg00se.github.io/INTERSECT/",
     "manual": "https://tucktuckg00se.github.io/INTERSECT/interface/",
-    "source": "https://github.com/tucktuckg00se/INTERSECT"
+    "source": "https://github.com/tucktuckg00se/INTERSECT",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=zsdtyIff2PQ",
+        "title": "Loading a sample, cutting it into slices and setting the tempo",
+        "by": "tucker",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

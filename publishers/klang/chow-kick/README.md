@@ -4,7 +4,7 @@
 
 **A kick drum synthesizer built from an old drum machine circuit.**
 
-![A blue-grey window with a pulse display on the left and a filter curve on the right, rows of grey knobs with orange rings, a level slider and a keyboard below.](<3/media/window.webp>)
+![A blue-grey window with a pulse display on the left and a filter curve on the right, rows of grey knobs with orange rings, a level slider and a keyboard below.](<4/media/window.webp>)
 
 *Watch the two displays: the pulse on the left strikes the filter on the right.*
 
@@ -16,8 +16,13 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 
 ## Hear it
 
-- **Ringing kick**: [listen](<3/media/ringing-kick.flac>), [the notes](<3/media/bouncing-kick.mid>). A round, pitched kick on each beat. Set to: Frequency 60 Hz, Q 0.7.
-- **Bouncing kick**: [listen](<3/media/bouncing-kick.flac>), [the notes](<3/media/bouncing-kick.mid>). The same drum, with a bounce in each hit. Set to: Bouncy.
+- **Ringing kick**: [listen](<4/media/ringing-kick.flac>), [the notes](<4/media/bouncing-kick.mid>). A round, pitched kick on each beat. Set to: Frequency 60 Hz, Q 0.7.
+- **Bouncing kick**: [listen](<4/media/bouncing-kick.flac>), [the notes](<4/media/bouncing-kick.mid>). The same drum, with a bounce in each hit. Set to: Bouncy.
+
+## See it
+
+- [The kick's knobs are turned one by one while a beat plays](<https://www.youtube.com/watch?v=iPB6sp5XcW0>), by Chowdhury DSP
+- [Keys, noise and resonance settings are tried on the kick](<https://www.youtube.com/watch?v=bmp7s7iNPyQ>), by Soundgeek
 
 ## Good for
 
@@ -66,7 +71,7 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/ChowKick](<https://github.com/Chowdhury-DSP/ChowKick>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/chow-kick`, revision 3 |
+| Package | `klang/chow-kick`, revision 4 |
 
 ## Good to know
 

@@ -62,7 +62,15 @@
   "links": {
     "website": "https://resonantdsp.com/products/swanky-amp-free/",
     "manual": "https://resonantdsp.com/manuals/swanky-amp-free/",
-    "source": "https://github.com/resonantdsp/SwankyAmp"
+    "source": "https://github.com/resonantdsp/SwankyAmp",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=FQc4CTPVrQw",
+        "title": "A walk through the amp while a guitar track plays through it",
+        "by": "Amner Hunter",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

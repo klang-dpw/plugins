@@ -50,7 +50,21 @@
   "links": {
     "website": "https://chowdsp.com/products.html",
     "manual": null,
-    "source": "https://github.com/jatinchowdhury18/ChowPhaser"
+    "source": "https://github.com/jatinchowdhury18/ChowPhaser",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QuDWKLaUi_Q",
+        "title": "The mono phaser's knobs are turned while a loop plays",
+        "by": "Chowdhury DSP",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=yENLNhKQ1ss",
+        "title": "The knobs of both sides of the stereo phaser are set one after another",
+        "by": "Soundgeek",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

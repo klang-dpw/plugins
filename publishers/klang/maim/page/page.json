@@ -64,7 +64,15 @@
   "links": {
     "website": null,
     "manual": "https://github.com/ArdenButterfield/Maim/blob/v1.1.1/Docs/Manual.md",
-    "source": "https://github.com/ArdenButterfield/Maim"
+    "source": "https://github.com/ArdenButterfield/Maim",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=ALmvEnr0XPo",
+        "title": "The controls moved one by one, filling the screen",
+        "by": "DATABROTH",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

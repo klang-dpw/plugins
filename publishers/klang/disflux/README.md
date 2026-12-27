@@ -4,7 +4,7 @@
 
 **Smears the attack of a sound into a zap, a chirp or a thicker punch.**
 
-![A small slate-grey window with a black oscilloscope showing two white waveforms in the middle, round knobs with green arcs at both sides and a frequency slider below.](<2/media/window.webp>)
+![A small slate-grey window with a black oscilloscope showing two white waveforms in the middle, round knobs with green arcs at both sides and a frequency slider below.](<3/media/window.webp>)
 
 *The scope in the middle shows the waveform, with Amount and Spread left, Mix and Pinch right.*
 
@@ -16,8 +16,12 @@ A built in scope shows the change to the waveform, and there are presets and col
 
 ## Hear it
 
-- **Zapping kick**: [without it](<2/media/zapping-kick-before.flac>), [with it](<2/media/zapping-kick.flac>). Each kick turns into a falling zap. Set to: Amount 48, Frequency 100.
-- **Punchy synth bass**: [without it](<2/media/punchy-synth-bass-before.flac>), [with it](<2/media/punchy-synth-bass.flac>). The start of each note gets a new snap. Set to: Amount 10, Frequency 150.
+- **Zapping kick**: [without it](<3/media/zapping-kick-before.flac>), [with it](<3/media/zapping-kick.flac>). Each kick turns into a falling zap. Set to: Amount 48, Frequency 100.
+- **Punchy synth bass**: [without it](<3/media/punchy-synth-bass-before.flac>), [with it](<3/media/punchy-synth-bass.flac>). The start of each note gets a new snap. Set to: Amount 10, Frequency 150.
+
+## See it
+
+- [Knobs turned and bypass switched, with the waveform in view](<https://www.youtube.com/watch?v=kTaHSNKJ-_I>), by DTMer\_info
 
 ## Good for
 
@@ -62,7 +66,7 @@ A built in scope shows the change to the waveform, and there are presets and col
 | Newer versions are looked for at | [github.com/Dimethoxy/Disflux](<https://github.com/Dimethoxy/Disflux>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/disflux`, revision 2 |
+| Package | `klang/disflux`, revision 3 |
 
 ## Good to know
 

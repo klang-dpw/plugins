@@ -59,7 +59,15 @@
   "links": {
     "website": "https://github.com/tiagolr/ripplerx",
     "manual": null,
-    "source": "https://github.com/tiagolr/ripplerx"
+    "source": "https://github.com/tiagolr/ripplerx",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=1CDofyplHVY",
+        "title": "Presets played one after another on the two resonators",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

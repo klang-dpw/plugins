@@ -54,7 +54,15 @@
   "links": {
     "website": "https://github.com/tiagolr/filtr",
     "manual": null,
-    "source": "https://github.com/tiagolr/filtr"
+    "source": "https://github.com/tiagolr/filtr",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=tUARh3lLYLA",
+        "title": "Patterns picked and redrawn while the filter runs on a track",
+        "by": "Free VST Plugins",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

@@ -4,7 +4,7 @@
 
 **Two studio tape decks, with real choices of tape and speed.**
 
-![A silver rack panel with two large cream VU meters, a row of drop-down menus for machine, tape speed and tape type among others, and knobs for gain, bias, noise, wow, flutter and filters.](<3/media/window.webp>)
+![A silver rack panel with two large cream VU meters, a row of drop-down menus for machine, tape speed and tape type among others, and knobs for gain, bias, noise, wow, flutter and filters.](<4/media/window.webp>)
 
 *Two VU meters on top, the deck and tape choices beneath, and the knobs below.*
 
@@ -16,8 +16,12 @@ Link input and output to hear more drive at the same level. The advanced page op
 
 ## Hear it
 
-- **Studio kit**: [without it](<3/media/studio-kit-before.flac>), [with it](<3/media/studio-kit.flac>). The hits round off and the kit sits closer together. Set to: Input Gain 12, Bias 75, Repro LF 4, Repro HF -4.
-- **Driven bass**: [without it](<3/media/driven-bass-before.flac>), [with it](<3/media/driven-bass.flac>). The bass thickens and its plucks get softer. Set to: Input Gain 12, Bias 15, Calibration 0, Transformer 1.
+- **Studio kit**: [without it](<4/media/studio-kit-before.flac>), [with it](<4/media/studio-kit.flac>). The hits round off and the kit sits closer together. Set to: Input Gain 12, Bias 75, Repro LF 4, Repro HF -4.
+- **Driven bass**: [without it](<4/media/driven-bass-before.flac>), [with it](<4/media/driven-bass.flac>). The bass thickens and its plucks get softer. Set to: Input Gain 12, Bias 15, Calibration 0, Transformer 1.
+
+## See it
+
+- [Machines, tape speeds and knobs changed while the meters move](<https://www.youtube.com/watch?v=qruLGqxpBnk>), by astroboy
 
 ## Good for
 
@@ -63,7 +67,7 @@ Link input and output to hear more drive at the same level. The advanced page op
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/tapemachine-2`, revision 3 |
+| Package | `klang/tapemachine-2`, revision 4 |
 
 ## Before it is installed
 

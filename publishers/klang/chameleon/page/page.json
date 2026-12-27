@@ -53,7 +53,16 @@
   "links": {
     "website": "https://guitarml.com/",
     "manual": null,
-    "source": "https://github.com/GuitarML/Chameleon"
+    "source": "https://github.com/GuitarML/Chameleon",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=SIOZlmnDSAw",
+        "title": "A walk through the three voices, then playing through them",
+        "by": "Amner Hunter",
+        "language": "en",
+        "start": 95
+      }
+    ]
   },
   "pictures": [
     {

@@ -4,7 +4,7 @@
 
 **Play and record with people elsewhere, straight from your session.**
 
-![A dark window with a blue Connect button on top, a large black area asking you to press it and to use headphones with a microphone, and record, metronome, effects and level controls below.](<2/media/window.webp>)
+![A dark window with a blue Connect button on top, a large black area asking you to press it and to use headphones with a microphone, and record, metronome, effects and level controls below.](<3/media/window.webp>)
 
 *Press Connect to join a group; recording and levels are along the bottom.*
 
@@ -13,6 +13,10 @@ For rehearsing, recording or listening together when you aren’t in the same ro
 Each person’s sound goes directly to the others, uncompressed or in a smaller stream for a slower line. You set level, pan, quality and delay for every person yourself, and can record them all on separate tracks.
 
 There is a compressor, a gate and an EQ for what you send, a shared reverb, a metronome and a chat. People can join from the plugin or from SonoBus’s own app on a computer or phone.
+
+## See it
+
+- [Adding it to a track and setting up to play together online](<https://www.youtube.com/watch?v=8q4b2qxdy2M>), by Thomas Powell
 
 ## Good for
 
@@ -60,7 +64,7 @@ There is a compressor, a gate and an EQ for what you send, a shared reverb, a me
 | Newer versions are looked for at | [github.com/sonosaurus/sonobus](<https://github.com/sonosaurus/sonobus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 156 MB |
-| Package | `klang/sonobus`, revision 2 |
+| Package | `klang/sonobus`, revision 3 |
 
 ## Good to know
 

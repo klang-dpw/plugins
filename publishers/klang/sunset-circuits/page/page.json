@@ -68,7 +68,15 @@
   "links": {
     "website": "https://duskaudio.com/",
     "manual": "https://github.com/dusk-audio/dusk-audio-plugins/blob/sunset-circuits-v1.1.0/manuals/sunset-circuits.md",
-    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=067UfWx2mUE",
+        "title": "Keys played while the synthesizer types and presets change",
+        "by": "astroboy",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

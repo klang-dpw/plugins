@@ -50,7 +50,21 @@
   "links": {
     "website": "https://github.com/tiagolr/time12",
     "manual": null,
-    "source": "https://github.com/tiagolr/time12"
+    "source": "https://github.com/tiagolr/time12",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=vGnkJfgysA8",
+        "title": "The presets loaded in turn, each drawing a new curve over the sound",
+        "by": "Plugin Librarian",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=U6ZchPCm_80",
+        "title": "Stutter and step curves drawn over a melody, explained",
+        "by": "Mr Cru2 (Mr_Cru2)",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

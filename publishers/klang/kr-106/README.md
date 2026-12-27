@@ -4,7 +4,7 @@
 
 **A six-voice analog-style synthesizer from the 1980s school.**
 
-![A synthesizer panel with red, blue and white section headings, rows of sliders and yellow buttons, a green waveform screen at the right and a long keyboard below, between wooden sides.](<2/media/window.webp>)
+![A synthesizer panel with red, blue and white section headings, rows of sliders and yellow buttons, a green waveform screen at the right and a long keyboard below, between wooden sides.](<3/media/window.webp>)
 
 *The controls run left to right as the sound travels, with the waveform screen at the far right.*
 
@@ -16,8 +16,13 @@ It has two characters, an earlier and a later one, which differ in how the envel
 
 ## Hear it
 
-- **Moving strings**: [listen](<2/media/moving-strings.flac>), [the notes](<2/media/moving-strings.mid>). The held chords drift and shimmer by themselves. Set to: A15 Moving Strings.
-- **Round bass**: [listen](<2/media/round-bass.flac>), [the notes](<2/media/round-bass.mid>). A full low line with space between the notes. Set to: A48 Synth Bass I.
+- **Moving strings**: [listen](<3/media/moving-strings.flac>), [the notes](<3/media/moving-strings.mid>). The held chords drift and shimmer by themselves. Set to: A15 Moving Strings.
+- **Round bass**: [listen](<3/media/round-bass.flac>), [the notes](<3/media/round-bass.mid>). A full low line with space between the notes. Set to: A48 Synth Bass I.
+
+## See it
+
+- [The synthesizer played, its sliders and switches moving](<https://www.youtube.com/watch?v=zMb5XoBLMAo>), by ADL-MusicLab
+- [Presets tried from a computer keyboard, with comments](<https://www.youtube.com/watch?v=gzYHRycutWU>), by Art1fact
 
 ## Good for
 
@@ -67,7 +72,7 @@ It has two characters, an earlier and a later one, which differ in how the envel
 | Newer versions are looked for at | [github.com/kayrockscreenprinting/ultramaster\_kr106](<https://github.com/kayrockscreenprinting/ultramaster_kr106>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 68 MB |
-| Package | `klang/kr-106`, revision 2 |
+| Package | `klang/kr-106`, revision 3 |
 
 ## Good to know
 

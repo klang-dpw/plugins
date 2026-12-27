@@ -4,7 +4,7 @@
 
 **Huge, unusual spaces, with every stage of the reverb open to you.**
 
-![A dark grey window divided into panels for delays, diffusion, shelf EQ, input, routing and a mixer. It has many flat blue knobs, orange routing blocks and four small faders.](<3/media/window.webp>)
+![A dark grey window divided into panels for delays, diffusion, shelf EQ, input, routing and a mixer. It has many flat blue knobs, orange routing blocks and four small faders.](<4/media/window.webp>)
 
 *Each panel is one stage; Route shows their order and Mixer sets the levels.*
 
@@ -16,8 +16,13 @@ It rewards curiosity: small moves can turn a room into a drone. Start from a pre
 
 ## Hear it
 
-- **Slow variation**: [without it](<3/media/slow-variation-before.flac>), [with it](<3/media/slow-variation.flac>). The notes blur into a long cloud. Set to: LineDecay 25 s, MainOut -6 dB.
-- **Quiet aria**: [without it](<3/media/quiet-aria-before.flac>), [with it](<3/media/quiet-aria.flac>). The tail wavers as it moves. Set to: LineModAmount 2.5, LineModRate 2 Hz, MainOut -6 dB.
+- **Slow variation**: [without it](<4/media/slow-variation-before.flac>), [with it](<4/media/slow-variation.flac>). The notes blur into a long cloud. Set to: LineDecay 25 s, MainOut -6 dB.
+- **Quiet aria**: [without it](<4/media/quiet-aria-before.flac>), [with it](<4/media/quiet-aria.flac>). The tail wavers as it moves. Set to: LineModAmount 2.5, LineModRate 2 Hz, MainOut -6 dB.
+
+## See it
+
+- [Factory presets one after another on the same short piano line](<https://www.youtube.com/watch?v=8aGVY8x_MpA>), by satyatunes
+- [Knobs and the routing switch are moved one at a time](<https://www.youtube.com/watch?v=IIA9FMUZV7s>), by FREE PLUGINS FREE
 
 ## Good for
 
@@ -61,7 +66,7 @@ It rewards curiosity: small moves can turn a room into a drone. Start from a pre
 | Newer versions are looked for at | [github.com/xunil-cloud/CloudReverb](<https://github.com/xunil-cloud/CloudReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 19 MB |
-| Package | `klang/cloudreverb`, revision 3 |
+| Package | `klang/cloudreverb`, revision 4 |
 
 ## Before it is installed
 

@@ -60,7 +60,15 @@
   "links": {
     "website": null,
     "manual": "https://github.com/baconpaul/two-filters/blob/v1.0.0/doc/manual.md",
-    "source": "https://github.com/baconpaul/two-filters"
+    "source": "https://github.com/baconpaul/two-filters",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=AkpUouqkvRo",
+        "title": "Presets tried one after another while the step patterns move",
+        "by": "Free VST Plugins",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

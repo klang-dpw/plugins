@@ -4,7 +4,7 @@
 
 **A delay that grows like a tree, one branch at a time.**
 
-![A dark blue window with two trees of numbered purple and orange circles under soft coloured bands, an Insanity slider, and a table of settings for each node.](<3/media/window.webp>)
+![A dark blue window with two trees of numbered purple and orange circles under soft coloured bands, an Insanity slider, and a table of settings for each node.](<4/media/window.webp>)
 
 *Each numbered circle is one delay line, and the table below lists its settings.*
 
@@ -16,8 +16,13 @@ The insanity control modulates everything by the amount the name suggests, and r
 
 ## Hear it
 
-- **Dry groove**: [without it](<3/media/dry-groove-before.flac>), [with it](<3/media/dry-groove.flac>). Echoes follow the drum hits and fill the space between them. Set to: Wet -6.0 dB.
-- **Guitar echoes**: [without it](<3/media/guitar-echoes-before.flac>), [with it](<3/media/guitar-echoes.flac>). Each guitar phrase is repeated behind the playing. Set to: Wet -6.0 dB.
+- **Dry groove**: [without it](<4/media/dry-groove-before.flac>), [with it](<4/media/dry-groove.flac>). Echoes follow the drum hits and fill the space between them. Set to: Wet -6 dB.
+- **Guitar echoes**: [without it](<4/media/guitar-echoes-before.flac>), [with it](<4/media/guitar-echoes.flac>). Each guitar phrase is repeated behind the playing. Set to: Wet -6 dB.
+
+## See it
+
+- [Delay nodes are added, branched and shaped in the tree](<https://www.youtube.com/watch?v=1mt5DaT_akE>), by Chowdhury DSP
+- [A walk through the delay tree, its nodes and each node's settings](<https://www.youtube.com/watch?v=0w-NwVvWE9c>), by Mirko ClangLab
 
 ## Good for
 
@@ -61,7 +66,7 @@ The insanity control modulates everything by the amount the name suggests, and r
 | Looked at for what it does | A reviewer, version 1.3.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/chow-matrix`, revision 3 |
+| Package | `klang/chow-matrix`, revision 4 |
 
 ## Good to know
 

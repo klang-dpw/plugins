@@ -61,7 +61,21 @@
   "links": {
     "website": "https://zl-audio.github.io/plugins/zlcompressor/",
     "manual": "https://zl-audio.github.io/plugins/zlcompressor/manual/",
-    "source": "https://github.com/ZL-Audio/ZLCompressor"
+    "source": "https://github.com/ZL-Audio/ZLCompressor",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=WDxXEAfy4rg",
+        "title": "A short tour: the curve, the meters and the side-chain equalizer",
+        "by": "Luyu Liu",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=IGMPTfiJfdw",
+        "title": "The controls changed one by one on drums and other tracks",
+        "by": "【RMC】ryo-hey's music channel",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

@@ -4,7 +4,7 @@
 
 **Bend time with a drawn curve: scratches, stutters and half-speed.**
 
-![A black and green window with pattern numbers and tools on top and a large grid below, holding a white line of steps, zigzags and curves over a green waveform.](<4/media/window.webp>)
+![A black and green window with pattern numbers and tools on top and a large grid below, holding a white line of steps, zigzags and curves over a green waveform.](<5/media/window.webp>)
 
 *The white line is the time curve: steps stutter, and curves bend the speed.*
 
@@ -16,8 +16,13 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 
 ## Hear it
 
-- **Shuffled drums**: [without it](<4/media/shuffled-drums-before.flac>), [with it](<4/media/shuffled-drums.flac>). The same loop comes back with its hits in another order. Set to: Shuffle 2.
-- **Scratched line**: [without it](<4/media/scratched-line-before.flac>), [with it](<4/media/scratched-line.flac>). The line runs forward and back like a turned record. Set to: Complex 4.
+- **Shuffled drums**: [without it](<5/media/shuffled-drums-before.flac>), [with it](<5/media/shuffled-drums.flac>). The same loop comes back with its hits in another order. Set to: Shuffle 2.
+- **Scratched line**: [without it](<5/media/scratched-line-before.flac>), [with it](<5/media/scratched-line.flac>). The line runs forward and back like a turned record. Set to: Complex 4.
+
+## See it
+
+- [The presets loaded in turn, each drawing a new curve over the sound](<https://www.youtube.com/watch?v=vGnkJfgysA8>), by Plugin Librarian
+- [Stutter and step curves drawn over a melody, explained](<https://www.youtube.com/watch?v=U6ZchPCm_80>), by Mr Cru2 (Mr\_Cru2)
 
 ## Good for
 
@@ -61,7 +66,7 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 | Newer versions are looked for at | [github.com/tiagolr/time12](<https://github.com/tiagolr/time12>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/time-12`, revision 4 |
+| Package | `klang/time-12`, revision 5 |
 
 ## Before it is installed
 

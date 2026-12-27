@@ -4,7 +4,7 @@
 
 **A grain synth that finds the pitches in your audio and plays them in tune.**
 
-![A grey window with a rainbow between two sleeping clouds, a waveform and keyboard under it, grain and envelope graphs at the left, and macros and an LFO at the right.](<3/media/window.webp>)
+![A grey window with a rainbow between two sleeping clouds, a waveform and keyboard under it, grain and envelope graphs at the left, and macros and an LFO at the right.](<4/media/window.webp>)
 
 *The rainbow shows grains playing; grain shape and envelopes are at the left.*
 
@@ -16,8 +16,13 @@ Shape the grains for the whole sound or note by note, then move things with enve
 
 ## Hear it
 
-- **Grain chords**: [listen](<3/media/grain-chords.flac>), [the notes](<3/media/grain-chords.mid>). Long chords made from grains of one recording.
-- **Slow grains**: [listen](<3/media/slow-grains.flac>), [the notes](<3/media/slow-grains.mid>). With fewer grains a second, the texture starts to pulse. Set to: Master Grain Rate 3.
+- **Grain chords**: [listen](<4/media/grain-chords.flac>), [the notes](<4/media/grain-chords.mid>). Long chords made from grains of one recording.
+- **Slow grains**: [listen](<4/media/slow-grains.flac>), [the notes](<4/media/slow-grains.mid>). With fewer grains a second, the texture starts to pulse. Set to: Master Grain Rate 3.
+
+## See it
+
+- [From loading a clip to playing its grains across the keys](<https://www.youtube.com/watch?v=F_Pc66i5C-k>), by Strange Loops Audio
+- [Sounds loaded and grain settings changed while notes play](<https://www.youtube.com/watch?v=LqM1NuIxsLY>), by Elektronick Musick
 
 ## Good for
 
@@ -60,7 +65,7 @@ Shape the grains for the whole sound or note by note, then move things with enve
 | Newer versions are looked for at | [github.com/StrangeLoopsAudio/gRainbow](<https://github.com/StrangeLoopsAudio/gRainbow>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 52 MB |
-| Package | `klang/grainbow`, revision 3 |
+| Package | `klang/grainbow`, revision 4 |
 
 ## Good to know
 

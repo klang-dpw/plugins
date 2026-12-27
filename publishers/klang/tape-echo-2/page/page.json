@@ -60,7 +60,21 @@
   "links": {
     "website": "https://duskaudio.com/",
     "manual": null,
-    "source": "https://github.com/dusk-audio/dusk-audio-plugins"
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=jeVsSj3MrYU",
+        "title": "Presets and the head dial tried on a playing track",
+        "by": "astroboy",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1X3Hn5koFDk",
+        "title": "Every control explained, from the head dial to the tape's age",
+        "by": "Creative Sauce",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

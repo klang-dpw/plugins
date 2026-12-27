@@ -4,7 +4,7 @@
 
 **A natural-sounding room, with every control on one page.**
 
-![A dark grey window with three panels, Output, Early Reflections and Late Reverb, filled with horizontal red sliders, each with a value box and a small padlock.](<3/media/window.webp>)
+![A dark grey window with three panels, Output, Early Reflections and Late Reverb, filled with horizontal red sliders, each with a value box and a small padlock.](<4/media/window.webp>)
 
 *Output and early reflections are on the left, the late reverb on the right.*
 
@@ -16,8 +16,12 @@ It is an easy recommendation for someone learning reverb, and quick enough for s
 
 ## Hear it
 
-- **Close kit**: [without it](<3/media/close-kit-before.flac>), [with it](<3/media/close-kit.flac>). A room now surrounds the dry drums. Set to: Decay 1.4, Late Reverb Level 55, Early Reflections Level 30.
-- **Soft piano**: [without it](<3/media/soft-piano-before.flac>), [with it](<3/media/soft-piano.flac>). A long tail carries on behind the piano. Set to: Decay 4, Late Reverb Level 50, Predelay 30.
+- **Close kit**: [without it](<4/media/close-kit-before.flac>), [with it](<4/media/close-kit.flac>). A room now surrounds the dry drums. Set to: Decay 1.4, Late Reverb Level 55, Early Reflections Level 30.
+- **Soft piano**: [without it](<4/media/soft-piano-before.flac>), [with it](<4/media/soft-piano.flac>). A long tail carries on behind the piano. Set to: Decay 4, Late Reverb Level 50, Predelay 30.
+
+## See it
+
+- [Several presets on drums and acoustic guitar, each after a dry take](<https://www.youtube.com/watch?v=vt7_mph6O_M>), by ElephantDSP
 
 ## Good for
 
@@ -62,7 +66,7 @@ It is an easy recommendation for someone learning reverb, and quick enough for s
 | Newer versions are looked for at | [github.com/cvde/RoomReverb](<https://github.com/cvde/RoomReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/room-reverb`, revision 3 |
+| Package | `klang/room-reverb`, revision 4 |
 
 ## Without an installer
 

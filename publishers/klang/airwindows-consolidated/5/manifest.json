@@ -1,0 +1,325 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/airwindows-consolidated",
+  "revision": 5,
+  "product": {
+    "name": "Airwindows Consolidated",
+    "maker": "Airwindows and baconpaul",
+    "tagline": "Hundreds of characterful effects from one developer, in a single plugin.",
+    "summary": "A browser for the whole Airwindows collection: consoles, tapes, reverbs, compressors, dithers and oddities, each with its own notes from the author.",
+    "description": "Airwindows is known for small effects that each do one thing with conviction. This plugin gathers all of them behind one interface with search, favourites, collections and the author's own explanation beside the controls.\n\nThere are no meters and no graphs to steer by, which is the point. Pick one, read what it is for, and listen.",
+    "features": [
+      "The complete Airwindows collection in one plugin",
+      "Browse by category or search by name",
+      "Author's notes shown beside each effect",
+      "Favourites and curated collections",
+      "Resizable interface with light and dark modes"
+    ],
+    "categories": [
+      "Collection",
+      "Saturation",
+      "EQ",
+      "Compressor",
+      "Reverb"
+    ],
+    "notes": [
+      "Its maker replaces the download every few days and keeps no older one. Klang keeps this one, with its source."
+    ],
+    "goodFor": [
+      "Trying many kinds of effect from one slot",
+      "Choosing by ear, without meters or graphs",
+      "Reading what an effect is for while using it",
+      "Deep ambient spaces around pads"
+    ],
+    "controls": [
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more of the effect and less of the plain sound."
+      },
+      {
+        "name": "Replace",
+        "does": "Lets new sound replace more of the reverb space already there."
+      },
+      {
+        "name": "Brightness",
+        "does": "Makes the reverb brighter, both going in and coming out."
+      },
+      {
+        "name": "Detune",
+        "does": "Shifts the pitch of both channels further, widening the sound."
+      },
+      {
+        "name": "Bigness",
+        "does": "Enlarges the reverb space."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.airwindows.com/",
+    "manual": "https://github.com/baconpaul/airwin2rack/blob/main/doc/manualdaw.md",
+    "source": "https://github.com/baconpaul/airwin2rack",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YSUj_qvFuyk",
+        "title": "One effect after another is picked and its sliders moved",
+        "by": "Elektronick Musick",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8_mO9r_xEuw",
+        "title": "Its developer shows how to find, choose and read about the effects",
+        "by": "airwindows",
+        "language": "en",
+        "start": 80
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0-only",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/baconpaul/airwin2rack/blob/DAWPlugin/res/LICENSE.gpl3",
+      "https://github.com/baconpaul/airwin2rack/blob/DAWPlugin/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2019-2026, Paul Walker",
+    "thirdParty": [
+      {
+        "name": "Airwindows algorithms, by Chris Johnson",
+        "licence": "MIT"
+      },
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "af2f8214c3353d3a17af03a434ce754bd8ba5a60b384955daa402e2ef494afc5",
+      "bytes": 178126,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 1200,
+      "alt": "A dark window with the effect name Galactic in a black bar on top, five round knobs with value boxes at the left and a long text from the author at the right.",
+      "caption": "The chosen effect is named on top, with its knobs at the left and the author's notes beside them.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "d74a8a97c8218f8ae8907c1779a3f764818bdc3b9b33f983934f73bd18d43989",
+      "bytes": 608939,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Voice in Galactic",
+      "alt": "A wide, long space opens behind the voice.",
+      "plugin": "Airwindows Consolidated",
+      "version": "2026.12.23",
+      "settings": "Dry/Wet 0.4, Replace 0.4",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "797433696",
+            "name": "Dry/Wet",
+            "value": 0.4000000059604645,
+            "says": "  0.4000"
+          },
+          {
+            "id": "797433692",
+            "name": "Replace",
+            "value": 0.4000000059604645,
+            "says": "  0.4000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:616c4658:44746872"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b8ba4b53bb876d9db6a2a38404a7b1189a07de4c55cc242917fe519872334a04",
+      "bytes": 624410,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Synth in Galactic",
+      "alt": "The line leaves a drifting, detuned space behind it.",
+      "plugin": "Airwindows Consolidated",
+      "version": "2026.12.23",
+      "settings": "Dry/Wet 0.45, Detune 0.8, Brightness 0.7",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "797433696",
+            "name": "Dry/Wet",
+            "value": 0.44999998807907104,
+            "says": "  0.4500"
+          },
+          {
+            "id": "797433694",
+            "name": "Detune",
+            "value": 0.800000011920929,
+            "says": "  0.8000"
+          },
+          {
+            "id": "797433693",
+            "name": "Brightness",
+            "value": 0.699999988079071,
+            "says": "  0.7000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:616c4658:44746872"
+      }
+    }
+  ],
+  "release": {
+    "version": "2026.12.23",
+    "tag": "DAWPlugin",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Airwindows Consolidated",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Airwindows Consolidated.component",
+        "format": "AU",
+        "minimumMacos": "10.11",
+        "bytes": 38252244,
+        "reportedVersion": "1.2026.358",
+        "components": [
+          {
+            "nativeId": "61756678:616c4658:44746872",
+            "name": "Airwindows Consolidated",
+            "plugin": "Airwindows Consolidated"
+          }
+        ]
+      },
+      {
+        "name": "Airwindows Consolidated.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.11",
+        "bytes": 38846773,
+        "reportedVersion": "1.2026.358",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb44746872616c4658",
+            "name": "Airwindows Consolidated",
+            "plugin": "Airwindows Consolidated"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 51933531,
+          "sha256": "3f879f88d050b8fc7dc1353d87932053352253698acc5b3a3a5403be3b9be3e6",
+          "url": "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-2026-12-23-3117e4a.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Airwindows Consolidated.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        },
+        {
+          "bundle": "Airwindows Consolidated.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        }
+      ],
+      "permission": {
+        "basis": "licence",
+        "reference": null,
+        "source": {
+          "sha256": "3780ce2b8a485b59752fdf9510b22a3363457c2b0c95e43a6dbf7a4f8c3ed729",
+          "bytes": 167212318,
+          "archive": "zip"
+        }
+      }
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/baconpaul/airwin2rack",
+    "tagPrefix": null,
+    "rolling": true
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/baconpaul/airwin2rack"
+      }
+    ]
+  }
+}

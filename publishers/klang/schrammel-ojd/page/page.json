@@ -49,7 +49,15 @@
   "links": {
     "website": "https://schrammel.io/",
     "manual": null,
-    "source": "https://github.com/JanosGit/Schrammel_OJD"
+    "source": "https://github.com/JanosGit/Schrammel_OJD",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=IZllyZAZFYU",
+        "title": "The pedal's knobs and mode switch turned, with captions",
+        "by": "Schrammel DSP",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

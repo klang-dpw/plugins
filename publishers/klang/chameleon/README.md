@@ -4,7 +4,7 @@
 
 **One vintage-style amp head with three distinct voices.**
 
-![An amp head with tweed-like edges, a black control strip with a three-way switch marked red, gold and green, six black knobs, the name Chameleon, a red light and a crosshatched grille cloth below.](<3/media/window.webp>)
+![An amp head with tweed-like edges, a black control strip with a three-way switch marked red, gold and green, six black knobs, the name Chameleon, a red light and a crosshatched grille cloth below.](<4/media/window.webp>)
 
 *The switch at the left picks red, gold or green; the six knobs sit beside it.*
 
@@ -16,8 +16,12 @@ Add a cabinet after it, or load one inside the plugin, and it sits comfortably a
 
 ## Hear it
 
-- **Crunchy strum**: [without it](<3/media/crunchy-strum-before.flac>), [with it](<3/media/crunchy-strum.flac>). The clean guitar picks up distortion from the amp. Set to: Gain 0.8.
-- **Bright picking**: [without it](<3/media/bright-picking-before.flac>), [with it](<3/media/bright-picking.flac>). Low gain with more treble and presence. Set to: Gain 0.25, Treble 5, Presence 4, Bass -3.
+- **Crunchy strum**: [without it](<4/media/crunchy-strum-before.flac>), [with it](<4/media/crunchy-strum.flac>). The clean guitar picks up distortion from the amp. Set to: Gain 0.8.
+- **Bright picking**: [without it](<4/media/bright-picking-before.flac>), [with it](<4/media/bright-picking.flac>). Low gain with more treble and presence. Set to: Gain 0.25, Treble 5, Presence 4, Bass -3.
+
+## See it
+
+- [A walk through the three voices, then playing through them](<https://www.youtube.com/watch?v=SIOZlmnDSAw>), by Amner Hunter
 
 ## Good for
 
@@ -61,7 +65,7 @@ Add a cabinet after it, or load one inside the plugin, and it sits comfortably a
 | Newer versions are looked for at | [github.com/GuitarML/Chameleon](<https://github.com/GuitarML/Chameleon>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/chameleon`, revision 3 |
+| Package | `klang/chameleon`, revision 4 |
 
 ## Without an installer
 

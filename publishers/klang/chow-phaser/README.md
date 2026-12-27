@@ -4,11 +4,11 @@
 
 **A thick vintage-inspired phaser with feedback you can push too far.**
 
-![A dark window titled ChowPhaser Stereo with two matching sets of nine grey knobs ringed in purple, and two small black displays with purple rings at the top right.](<4/media/window.webp>)
+![A dark window titled ChowPhaser Stereo with two matching sets of nine grey knobs ringed in purple, and two small black displays with purple rings at the top right.](<5/media/window.webp>)
 
 *Each side has its own nine knobs, and the two rings on top show the movement.*
 
-![A dark window titled ChowPhaser Mono with nine large grey knobs in three columns, a blank black display at the top right and a small 10x box below.](<4/media/window-2.webp>)
+![A dark window titled ChowPhaser Mono with nine large grey knobs in three columns, a blank black display at the top right and a small 10x box below.](<5/media/window-2.webp>)
 
 *The mono version has one set of knobs: depth and frequency, feedback, stages and drive.*
 
@@ -20,8 +20,13 @@ The mono plugin turns a mono source into a wide stereo result. The stereo plugin
 
 ## Hear it
 
-- **Clean guitar chords**: [without it](<4/media/clean-guitar-chords-before.flac>), [with it](<4/media/clean-guitar-chords.flac>). A slow sweep moves through the notes. Set to: LFO Depth 0.9, LFO Freq 0.4, Feedback 0.45.
-- **Squelching synth**: [without it](<4/media/squelching-synth-before.flac>), [with it](<4/media/squelching-synth.flac>). High feedback makes the sweep squelch. Set to: LFO Depth 0.95, LFO Freq 1.1, Feedback 0.85, Stages 12.
+- **Clean guitar chords**: [without it](<5/media/clean-guitar-chords-before.flac>), [with it](<5/media/clean-guitar-chords.flac>). A slow sweep moves through the notes. Set to: LFO Depth 0.9, LFO Freq 0.4, Feedback 0.45.
+- **Squelching synth**: [without it](<5/media/squelching-synth-before.flac>), [with it](<5/media/squelching-synth.flac>). High feedback makes the sweep squelch. Set to: LFO Depth 0.95, LFO Freq 1.1, Feedback 0.85, Stages 12.
+
+## See it
+
+- [The mono phaser's knobs are turned while a loop plays](<https://www.youtube.com/watch?v=QuDWKLaUi_Q>), by Chowdhury DSP
+- [The knobs of both sides of the stereo phaser are set one after another](<https://www.youtube.com/watch?v=yENLNhKQ1ss>), by Soundgeek
 
 ## Good for
 
@@ -67,7 +72,7 @@ The mono plugin turns a mono source into a wide stereo result. The stereo plugin
 | Newer versions are looked for at | [github.com/jatinchowdhury18/ChowPhaser](<https://github.com/jatinchowdhury18/ChowPhaser>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 66 MB |
-| Package | `klang/chow-phaser`, revision 4 |
+| Package | `klang/chow-phaser`, revision 5 |
 
 ## Without an installer
 

@@ -58,7 +58,21 @@
   "links": {
     "website": null,
     "manual": null,
-    "source": "https://github.com/tiagolr/tetraop"
+    "source": "https://github.com/tiagolr/tetraop",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=1YSSWMZztDY",
+        "title": "Sounds played one after another with the synthesizer open",
+        "by": "SYNTH ANATOMY",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=af5le1D-G8I",
+        "title": "The four oscillators, their modulation and routing explained",
+        "by": "X3N",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

@@ -50,7 +50,21 @@
   "links": {
     "website": "https://strangeloopsaudio.gumroad.com/",
     "manual": null,
-    "source": "https://github.com/StrangeLoopsAudio/gRainbow"
+    "source": "https://github.com/StrangeLoopsAudio/gRainbow",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=F_Pc66i5C-k",
+        "title": "From loading a clip to playing its grains across the keys",
+        "by": "Strange Loops Audio",
+        "language": "en"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LqM1NuIxsLY",
+        "title": "Sounds loaded and grain settings changed while notes play",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

@@ -4,7 +4,7 @@
 
 **A small synth on one page, for quick basses, pads and leads.**
 
-![A dark brown window with four outlined rows of round dials in pale blue and cream, each with its value inside, and buttons for sync, unison and chorus.](<3/media/window.webp>)
+![A dark brown window with four outlined rows of round dials in pale blue and cream, each with its value inside, and buttons for sync, unison and chorus.](<4/media/window.webp>)
 
 *Waves on top, envelope and filter next, then movement and pitch: everything on one page.*
 
@@ -16,8 +16,12 @@ A chorus makes it wide, and unison makes it thick. Sixteen presets, for bass, ke
 
 ## Hear it
 
-- **Small round bass**: [listen](<3/media/small-round-bass.flac>), [the notes](<3/media/small-round-bass.mid>). Each low note starts bright and closes quickly. Set to: Frequency 300 Hz, Env → Filter 0.7, Decay 0.35, Sustain 0.3, Saw 0.5, Release 0.2.
-- **Slow pad**: [listen](<3/media/slow-pad.flac>), [the notes](<3/media/slow-pad.mid>). Slow chords swell in and fade away. Set to: Chorus ON, Attack 0.35, Release 0.65, Frequency 2500 Hz, Square 0.
+- **Small round bass**: [listen](<4/media/small-round-bass.flac>), [the notes](<4/media/small-round-bass.mid>). Each low note starts bright and closes quickly. Set to: Frequency 300 Hz, Env → Filter 0.7, Decay 0.35, Sustain 0.3, Saw 0.5, Release 0.2.
+- **Slow pad**: [listen](<4/media/slow-pad.flac>), [the notes](<4/media/slow-pad.mid>). Slow chords swell in and fade away. Set to: Chorus ON, Attack 0.35, Release 0.65, Frequency 2500 Hz, Square 0.
+
+## See it
+
+- [Sound examples in a row, with the knobs set anew for each](<https://www.youtube.com/watch?v=tlVj-rSUN0w>), by Onsen Audio
 
 ## Good for
 
@@ -64,7 +68,7 @@ A chorus makes it wide, and unison makes it thick. Sixteen presets, for bass, ke
 | Newer versions are looked for at | [github.com/utokusa/OS-251](<https://github.com/utokusa/OS-251>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 41 MB |
-| Package | `klang/os-251`, revision 3 |
+| Package | `klang/os-251`, revision 4 |
 
 ## Without an installer
 

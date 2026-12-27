@@ -58,7 +58,21 @@
   "links": {
     "website": null,
     "manual": null,
-    "source": "https://github.com/tiagolr/qdelay"
+    "source": "https://github.com/tiagolr/qdelay",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=vrqkGABplzg",
+        "title": "Presets tried one after another on synth and drum parts",
+        "by": "Mack Beats Studio",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TxHikBNWJ1U",
+        "title": "A short talk through several presets and what the controls do",
+        "by": "Snowdrift",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

@@ -4,7 +4,7 @@
 
 **Convolution reverb with a drawable envelope on the send and the tail.**
 
-![A black window with blue-violet accents: a small impulse response view at the upper left, two rows of knobs beside it, and a large graph below with a rising white curve over the waveform.](<4/media/window.webp>)
+![A black window with blue-violet accents: a small impulse response view at the upper left, two rows of knobs beside it, and a large graph below with a rising white curve over the waveform.](<5/media/window.webp>)
 
 *The large curve is the drawn pattern; the small view at left shows the impulse response.*
 
@@ -16,8 +16,13 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 
 ## Hear it
 
-- **Room on drums**: [without it](<4/media/stretched-drum-space-before.flac>), [with it](<4/media/room-on-drums.flac>). A room tail follows each drum hit. Set to: DryWet Mix 0.35.
-- **Stretched drum space**: [without it](<4/media/stretched-drum-space-before.flac>), [with it](<4/media/stretched-drum-space.flac>). The same impulse stretched, so the space lasts longer. Set to: DryWet Mix 0.4, IR Stretch 0.6.
+- **Room on drums**: [without it](<5/media/stretched-drum-space-before.flac>), [with it](<5/media/room-on-drums.flac>). A room tail follows each drum hit. Set to: DryWet Mix 0.35.
+- **Stretched drum space**: [without it](<5/media/stretched-drum-space-before.flac>), [with it](<5/media/stretched-drum-space.flac>). The same impulse stretched, so the space lasts longer. Set to: DryWet Mix 0.4, IR Stretch 0.6.
+
+## See it
+
+- [Envelopes drawn and impulses browsed while the reverb plays](<https://www.youtube.com/watch?v=Fhw7hYklZO8>), by Elektronick Musick
+- [A walk through the knobs, the drawn envelopes and the impulse list](<https://www.youtube.com/watch?v=byoNihHKQQI>), by CoinxDaProducer
 
 ## Good for
 
@@ -61,7 +66,7 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 | Newer versions are looked for at | [github.com/tiagolr/reevr](<https://github.com/tiagolr/reevr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/reev-r`, revision 4 |
+| Package | `klang/reev-r`, revision 5 |
 
 ## Before it is installed
 

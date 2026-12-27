@@ -53,7 +53,22 @@
   "links": {
     "website": "https://github.com/xunil-cloud/CloudReverb",
     "manual": null,
-    "source": "https://github.com/xunil-cloud/CloudReverb"
+    "source": "https://github.com/xunil-cloud/CloudReverb",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=8aGVY8x_MpA",
+        "title": "Factory presets one after another on the same short piano line",
+        "by": "satyatunes",
+        "language": null,
+        "start": 20
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=IIA9FMUZV7s",
+        "title": "Knobs and the routing switch are moved one at a time",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

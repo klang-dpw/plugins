@@ -4,7 +4,7 @@
 
 **Six vintage kinds of synthesizer behind one panel.**
 
-![A charcoal panel with six mode buttons on top, red and blue section headings, a large filter cutoff knob, a green scope, effects and a keyboard below.](<2/media/window.webp>)
+![A charcoal panel with six mode buttons on top, red and blue section headings, a large filter cutoff knob, a green scope, effects and a keyboard below.](<3/media/window.webp>)
 
 *The six buttons along the top turn the panel into different kinds of synthesizer.*
 
@@ -16,9 +16,13 @@ Below them all lie an arpeggiator, a table for routing movement from anything to
 
 ## Hear it
 
-- **Analog string bed**: [listen](<2/media/analog-string-bed.flac>), [the notes](<2/media/analog-string-bed.mid>). Long chords swell and move by steps. Set to: Analog Strings.
-- **Squelching acid line**: [listen](<2/media/squelching-acid-line.flac>), [the notes](<2/media/squelching-acid-line.mid>). The filter chirps on accents and notes slide. Set to: Acid Squelch.
-- **Glass chimes**: [listen](<2/media/glass-chimes.flac>), [the notes](<2/media/glass-chimes.mid>). High notes ring out one after another. Set to: Glass Bells.
+- **Analog string bed**: [listen](<3/media/analog-string-bed.flac>), [the notes](<3/media/analog-string-bed.mid>). Long chords swell and move by steps. Set to: Analog Strings.
+- **Squelching acid line**: [listen](<3/media/squelching-acid-line.flac>), [the notes](<3/media/squelching-acid-line.mid>). The filter chirps on accents and notes slide. Set to: Acid Squelch.
+- **Glass chimes**: [listen](<3/media/glass-chimes.flac>), [the notes](<3/media/glass-chimes.mid>). High notes ring out one after another. Set to: Glass Bells.
+
+## See it
+
+- [Keys played while the synthesizer types and presets change](<https://www.youtube.com/watch?v=067UfWx2mUE>), by astroboy
 
 ## Good for
 
@@ -67,7 +71,7 @@ Below them all lie an arpeggiator, a table for routing movement from anything to
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/sunset-circuits`, revision 2 |
+| Package | `klang/sunset-circuits`, revision 3 |
 
 ## Before it is installed
 

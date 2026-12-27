@@ -59,7 +59,21 @@
   "links": {
     "website": "https://chowdsp.com/products.html",
     "manual": null,
-    "source": "https://github.com/Chowdhury-DSP/ChowMultiTool"
+    "source": "https://github.com/Chowdhury-DSP/ChowMultiTool",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QqK7k7NHpsw",
+        "title": "A curve is drawn by hand and the equaliser bands fit themselves to it",
+        "by": "Chowdhury DSP",
+        "language": "en"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=42MhWM9lICQ",
+        "title": "A silent tour of the equalisers, the waveshaper and the band splitter",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

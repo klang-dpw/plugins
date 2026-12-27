@@ -4,7 +4,7 @@
 
 **Mallets, strings and bells from two physical resonators.**
 
-![A white window with round knobs and teal highlights: noise and mallet at the left, two resonators in the middle, the mix at the right and a keyboard below.](<2/media/window.webp>)
+![A white window with round knobs and teal highlights: noise and mallet at the left, two resonators in the middle, the mix at the right and a keyboard below.](<3/media/window.webp>)
 
 *Noise and mallet strike at the left; the two resonators that ring are in the middle.*
 
@@ -16,9 +16,13 @@ Add a second resonator in series or parallel for body and complexity. It can als
 
 ## Hear it
 
-- **Wooden mallets**: [listen](<2/media/wooden-mallets.flac>), [the notes](<2/media/wooden-mallets.mid>). Short struck notes with a wooden ring. Set to: Marimba.
-- **Tower bells**: [listen](<2/media/tower-bells.flac>), [the notes](<2/media/tower-bells.mid>). Each high note rings on after the strike. Set to: Bells.
-- **Calm harp**: [listen](<2/media/calm-harp.flac>), [the notes](<2/media/calm-harp.mid>). Overlapping plucked notes over wide chords. Set to: Harp.
+- **Wooden mallets**: [listen](<3/media/wooden-mallets.flac>), [the notes](<3/media/wooden-mallets.mid>). Short struck notes with a wooden ring. Set to: Marimba.
+- **Tower bells**: [listen](<3/media/tower-bells.flac>), [the notes](<3/media/tower-bells.mid>). Each high note rings on after the strike. Set to: Bells.
+- **Calm harp**: [listen](<3/media/calm-harp.flac>), [the notes](<3/media/calm-harp.mid>). Overlapping plucked notes over wide chords. Set to: Harp.
+
+## See it
+
+- [Presets played one after another on the two resonators](<https://www.youtube.com/watch?v=1CDofyplHVY>), by Elektronick Musick
 
 ## Good for
 
@@ -65,7 +69,7 @@ Add a second resonator in series or parallel for body and complexity. It can als
 | Newer versions are looked for at | [github.com/tiagolr/ripplerx](<https://github.com/tiagolr/ripplerx>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/ripplerx`, revision 2 |
+| Package | `klang/ripplerx`, revision 3 |
 
 ## Before it is installed
 

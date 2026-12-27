@@ -4,11 +4,11 @@
 
 **A deep hybrid synthesizer with thousands of sounds, and its effects too.**
 
-![A busy grey and orange window with oscillator sliders at the left, filters and envelopes in the middle, a blue modulation row and an orange LFO with a wave below.](<3/media/window.webp>)
+![A busy grey and orange window with oscillator sliders at the left, filters and envelopes in the middle, a blue modulation row and an orange LFO with a wave below.](<4/media/window.webp>)
 
 *Oscillators are at the left, filters and envelopes in the middle, modulation along the bottom.*
 
-![A pale window with a black effect chooser reading Off on top, two columns of six orange knobs with empty grey labels, and an orange title bar.](<3/media/window-2.webp>)
+![A pale window with a black effect chooser reading Off on top, two columns of six orange knobs with empty grey labels, and an orange title bar.](<4/media/window-2.webp>)
 
 *The effects plugin: choose an effect in the box on top and its knobs fill in below.*
 
@@ -20,8 +20,13 @@ It comes with a huge library of patches and wavetables and supports microtuning 
 
 ## Hear it
 
-- **Wide saw pad**: [listen](<3/media/wide-saw-pad.flac>), [the notes](<3/media/wide-saw-pad.mid>). Stacked saws swell slowly into a room. Set to: A Osc 1 Unison Voices 7 voices, A Osc 1 Unison Detune 18 cents, A Amp EG Attack 600 ms, A Amp EG Release 1.5 s, FX A1 FX Type Reverb 2.
-- **Tearing sync lead**: [listen](<3/media/tearing-sync-lead.flac>), [the notes](<3/media/tearing-sync-lead.mid>). A hard-edged melody with echoes behind it. Set to: A Osc 1 Sync 19 semitones, FX A1 FX Type Delay.
+- **Wide saw pad**: [listen](<4/media/wide-saw-pad.flac>), [the notes](<4/media/wide-saw-pad.mid>). Stacked saws swell slowly into a room. Set to: A Osc 1 Unison Voices 7 voices, A Osc 1 Unison Detune 18 cents, A Amp EG Attack 600 ms, A Amp EG Release 1.5 s, FX A1 FX Type Reverb 2.
+- **Tearing sync lead**: [listen](<4/media/tearing-sync-lead.flac>), [the notes](<4/media/tearing-sync-lead.mid>). A hard-edged melody with echoes behind it. Set to: A Osc 1 Sync 19 semitones, FX A1 FX Type Delay.
+
+## See it
+
+- [Patches played in a music program, the whole window in view](<https://www.youtube.com/watch?v=OCH0m-lCrVI>), by Jean Marc Vignolo
+- [Finding your way through the patch menu and the sounds](<https://www.youtube.com/watch?v=vDaQ1Dw9kgM>), by Hip Hop Makers
 
 ## Good for
 
@@ -73,7 +78,7 @@ It comes with a huge library of patches and wavetables and supports microtuning 
 | Newer versions are looked for at | [github.com/surge-synthesizer/releases-xt](<https://github.com/surge-synthesizer/releases-xt>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 185 MB |
-| Package | `klang/surge-xt`, revision 3 |
+| Package | `klang/surge-xt`, revision 4 |
 
 ## Without an installer
 

@@ -63,7 +63,15 @@
   "links": {
     "website": "https://github.com/tiagolr/gate12",
     "manual": null,
-    "source": "https://github.com/tiagolr/gate12"
+    "source": "https://github.com/tiagolr/gate12",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=b92FEotHuxM",
+        "title": "Gate shapes drawn and switched over a playing part",
+        "by": "DTMer_info",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

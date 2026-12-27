@@ -55,7 +55,22 @@
   "links": {
     "website": "https://www.airwindows.com/",
     "manual": "https://github.com/baconpaul/airwin2rack/blob/main/doc/manualdaw.md",
-    "source": "https://github.com/baconpaul/airwin2rack"
+    "source": "https://github.com/baconpaul/airwin2rack",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YSUj_qvFuyk",
+        "title": "One effect after another is picked and its sliders moved",
+        "by": "Elektronick Musick",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8_mO9r_xEuw",
+        "title": "Its developer shows how to find, choose and read about the effects",
+        "by": "airwindows",
+        "language": "en",
+        "start": 80
+      }
+    ]
   },
   "pictures": [
     {

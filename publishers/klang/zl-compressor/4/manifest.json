@@ -1,0 +1,360 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-compressor",
+  "revision": 4,
+  "product": {
+    "name": "ZL Compressor",
+    "maker": "ZL Audio",
+    "tagline": "A transparent, visual compressor that also expands and shapes.",
+    "summary": "A precise dynamics processor with four compression styles, four processing directions and a live display of what it does to the signal.",
+    "description": "ZL Compressor shows the signal, its level and the gain change on one scrolling display, so you set it by eye as well as by ear. Compress downwards, inflate upwards, expand or shape: the same controls cover all four directions.\n\nA side-chain equalizer with eight bands decides what the detector hears, and lookahead and oversampling keep fast settings clean. It is a good first choice when you want control without colour.",
+    "features": [
+      "Compress, inflate, expand and shape",
+      "Four processor styles",
+      "Eight-band side-chain equalizer",
+      "Lookahead and up to 8x oversampling",
+      "Optional clipper after the compressor",
+      "Peak and RMS display in real time"
+    ],
+    "categories": [
+      "Compressor",
+      "Expander"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ],
+    "goodFor": [
+      "Controlling level without adding colour",
+      "Seeing gain changes while you set them",
+      "Expanding quiet parts away from loud ones",
+      "Keeping the detector from reacting to lows"
+    ],
+    "controls": [
+      {
+        "name": "Threshold (dB)",
+        "does": "Moves the level where processing starts higher."
+      },
+      {
+        "name": "Ratio",
+        "does": "Makes the processing above the threshold stronger."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the level change set in more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after a loud moment."
+      },
+      {
+        "name": "Compression Direction",
+        "does": "Picks compress, inflate, expand or shape."
+      },
+      {
+        "name": "Makeup Gain",
+        "does": "Raises the level after processing."
+      },
+      {
+        "name": "Wet",
+        "does": "Gives more of the processed sound, less of the original."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlcompressor/",
+    "manual": "https://zl-audio.github.io/plugins/zlcompressor/manual/",
+    "source": "https://github.com/ZL-Audio/ZLCompressor",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=WDxXEAfy4rg",
+        "title": "A short tour: the curve, the meters and the side-chain equalizer",
+        "by": "Luyu Liu",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=IGMPTfiJfdw",
+        "title": "The controls changed one by one on drums and other tracks",
+        "by": "【RMC】ryo-hey's music channel",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLCompressor/blob/0.6.1/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d281f966de13dac0eba34dc67c1d81a6a0e59db77802c2adfce8b24f393ffe5c",
+      "bytes": 45336,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 742,
+      "alt": "A near-black window with an orange transfer curve over faint level lines. Small icons run down the left edge and a strip of dark round knobs and buttons lies along the bottom.",
+      "caption": "The orange curve shows the response; the main knobs run along the bottom.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "c88e45e9f098454ab429297291038a06880f943a50203da2bcb59070f0cd9445",
+      "bytes": 709242,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ed805e70f1674db98264a83281ee6f9f6183fe4b9e0bb098882302e3d7cfe28b",
+      "bytes": 822019,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Rising drum room",
+      "alt": "The room rises after each hit.",
+      "plugin": "ZL Compressor",
+      "version": "0.6.1",
+      "settings": "Threshold -42 dB, Ratio 10, Attack 5, Release 120",
+      "matched": true,
+      "before": "c88e45e9f098454ab429297291038a06880f943a50203da2bcb59070f0cd9445",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "602006635",
+            "name": "Threshold (dB)",
+            "value": 0.4264705777168274,
+            "says": "-42.0"
+          },
+          {
+            "id": "108285963",
+            "name": "Ratio",
+            "value": 0.6716744303703308,
+            "says": "10.00"
+          },
+          {
+            "id": "740224584",
+            "name": "Attack",
+            "value": 0.06226939335465431,
+            "says": "5.00"
+          },
+          {
+            "id": "1090594823",
+            "name": "Release",
+            "value": 0.2200232297182083,
+            "says": "120.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f6d70:5a6c6975"
+      }
+    },
+    {
+      "sha256": "55fe95bf0db2f64a1877063f63307d3a9bb34eabf33a642870a2981beac1cd9d",
+      "bytes": 715775,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5a052169d0933c7afca93f7a2cd8781ca5c9ac43043e7382a282b5698fd80380",
+      "bytes": 649176,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tightened kit",
+      "alt": "Expanding: the quiet ringing between hits drops back.",
+      "plugin": "ZL Compressor",
+      "version": "0.6.1",
+      "settings": "Compression Direction Expand, Threshold -34 dB, Ratio 2, Attack 1, Release 120",
+      "matched": true,
+      "before": "55fe95bf0db2f64a1877063f63307d3a9bb34eabf33a642870a2981beac1cd9d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "472345167",
+            "name": "Compression Direction",
+            "value": 2,
+            "says": "Expand"
+          },
+          {
+            "id": "602006635",
+            "name": "Threshold (dB)",
+            "value": 0.4852941036224365,
+            "says": "-34.0"
+          },
+          {
+            "id": "108285963",
+            "name": "Ratio",
+            "value": 0.31546488404273987,
+            "says": "2.00"
+          },
+          {
+            "id": "740224584",
+            "name": "Attack",
+            "value": 0.013615141622722149,
+            "says": "1.00"
+          },
+          {
+            "id": "1090594823",
+            "name": "Release",
+            "value": 0.2200232297182083,
+            "says": "120.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f6d70:5a6c6975"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.6.1",
+    "tag": "0.6.1",
+    "publishedAt": "2026-09-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Compressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Compressor.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 8382373,
+        "reportedVersion": "0.6.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f6d70:5a6c6975",
+            "name": "ZL Compressor",
+            "plugin": "ZL Compressor"
+          }
+        ]
+      },
+      {
+        "name": "ZL Compressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 8393410,
+        "reportedVersion": "0.6.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c6975436f6d70",
+            "name": "ZL Compressor",
+            "plugin": "ZL Compressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 14112081,
+          "sha256": "f3398bf867c30713c20a3e295a1b204b7dee725c4bd33f9705b0a52ddc6b4e8e",
+          "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-x86-64.dmg"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "dmg",
+          "bytes": 12527352,
+          "sha256": "7a38ed5a54aea2300ee430decbd261d5c6539573ff6e7d56071bc49ce3d6df0d",
+          "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-arm64.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Compressor.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Compressor.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Compressor.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Compressor.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLCompressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLCompressor"
+      }
+    ]
+  }
+}

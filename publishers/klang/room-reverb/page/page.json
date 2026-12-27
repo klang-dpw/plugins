@@ -56,7 +56,16 @@
   "links": {
     "website": "https://www.elephantdsp.com/",
     "manual": null,
-    "source": "https://github.com/cvde/RoomReverb"
+    "source": "https://github.com/cvde/RoomReverb",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=vt7_mph6O_M",
+        "title": "Several presets on drums and acoustic guitar, each after a dry take",
+        "by": "ElephantDSP",
+        "language": null,
+        "start": 13
+      }
+    ]
   },
   "pictures": [
     {

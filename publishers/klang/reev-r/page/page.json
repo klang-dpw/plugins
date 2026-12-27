@@ -49,7 +49,21 @@
   "links": {
     "website": "https://github.com/tiagolr/reevr",
     "manual": null,
-    "source": "https://github.com/tiagolr/reevr"
+    "source": "https://github.com/tiagolr/reevr",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Fhw7hYklZO8",
+        "title": "Envelopes drawn and impulses browsed while the reverb plays",
+        "by": "Elektronick Musick",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=byoNihHKQQI",
+        "title": "A walk through the knobs, the drawn envelopes and the impulse list",
+        "by": "CoinxDaProducer",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

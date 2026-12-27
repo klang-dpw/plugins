@@ -1,0 +1,325 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/resonarium",
+  "revision": 3,
+  "product": {
+    "name": "Resonarium",
+    "maker": "Gabriel Soule",
+    "tagline": "Strings and tubes that only exist as mathematics.",
+    "summary": "For plucked, bowed and struck sounds that respond like objects rather than recordings. At its best with a controller that senses pressure and movement.",
+    "description": "Resonarium sends short impulses, noise or a recording into groups of resonators that can feed each other. Small changes matter: the same model can be a harp, a bell or a sheet of metal in the wind.\n\nIt follows MPE controllers, so pressing or sliding a finger bends the resonance itself. Hover over a control and it tells you what it does.",
+    "features": [
+      "Four models of eight coupled resonators",
+      "Impulse, noise, sequence and sample exciters",
+      "Made for MPE",
+      "Drawable envelopes, LFOs and random sources",
+      "Chorus, phaser, distortion and delay",
+      "16 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Sound design"
+    ],
+    "notes": [
+      "Protect your ears: some settings suddenly get very loud. Start with the volume low, above all on headphones.",
+      "It makes no sound when it opens. Choose a preset first.",
+      "The preset Netherstorm can overload when several or high notes are played.",
+      "Its maker knows of problems in Logic and FL Studio, and adds no new features, only fixes."
+    ],
+    "goodFor": [
+      "Plucked and struck sounds like physical objects",
+      "Bells and metal that don't exist",
+      "Expressive playing with a pressure-sensing controller",
+      "Sound design from impulses, noise or recordings"
+    ],
+    "controls": [
+      {
+        "name": "Reverb Mix",
+        "does": "Brings more reverb into the sound."
+      },
+      {
+        "name": "Reverb Decay",
+        "does": "Makes the reverb tail last longer."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "Delay Feedback",
+        "does": "Makes the echoes repeat longer."
+      },
+      {
+        "name": "Output Gain",
+        "does": "Makes the whole instrument louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/gabrielsoule/resonarium",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=WBmI4-WkFrU",
+        "title": "Presets played while the whole window is in view",
+        "by": "Elektronick Musick",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=RZFAHyCgO2w",
+        "title": "A walk through the resonators and a sound built from them",
+        "by": "Polarity Music",
+        "language": "en",
+        "start": 55
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/gabrielsoule/resonarium/blob/v0.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "9a58a9f3eead3e79f266fbf0fddd699cde360ba0e763a2c62953b31f9b307352",
+      "bytes": 211122,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2564,
+      "height": 1778,
+      "alt": "A dark window with exciter knobs down the left, a grid of eight resonators in the middle, envelopes and curves below and effects down the right, with purple accents.",
+      "caption": "The middle grid sets eight resonators; the sources that strike them are on the left.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f6eb271efe2abb984efe6acd77cd2754077954688120c04bdd02e281a758f9a8",
+      "bytes": 550150,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wooden bells",
+      "alt": "High notes struck and left to ring.",
+      "plugin": "Resonarium",
+      "version": "0.1.1",
+      "settings": "Wooden Bells",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": "Wooden Bells",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:52657349:536f756c"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "b953c69020530e57283ff5d3976e55ebdda5b3087cc3fae69b9bc1de39b50d92",
+      "bytes": 302898,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 470204,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Plain bass",
+      "alt": "A round bass line with room between the notes.",
+      "plugin": "Resonarium",
+      "version": "0.1.1",
+      "settings": "Simple Bass",
+      "matched": true,
+      "before": null,
+      "notes": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "start": {
+        "program": "Simple Bass",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:52657349:536f756c"
+      }
+    },
+    {
+      "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "bytes": 240,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "3f6bcac78b84aa9b6b10df1d30ead16a14443be38f8eaa700f796b1084335ca3",
+      "bytes": 375141,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Modal keys",
+      "alt": "Seventh chords with a small melody on resonators.",
+      "plugin": "Resonarium",
+      "version": "0.1.1",
+      "settings": "Modal Keys",
+      "matched": true,
+      "before": null,
+      "notes": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "start": {
+        "program": "Modal Keys",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:52657349:536f756c"
+      }
+    },
+    {
+      "sha256": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "bytes": 329,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-09-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Resonarium",
+        "kind": "instrument",
+        "presets": {
+          "count": 67,
+          "names": [
+            "Bamboozled",
+            "Colour Out of Space",
+            "Garden of Unearthly Delights",
+            "Machine Hearts",
+            "Modal Keys",
+            "Netherstorm",
+            "Panned Pots And Pans",
+            "Phastic Square Pluck",
+            "Shreddin' Guitar",
+            "Simple Bass",
+            "Soft Cascade",
+            "TH-XXX",
+            "Took Too Much Train",
+            "Waterphone",
+            "Wood to Brass",
+            "Wooden Bells"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Resonarium.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 33789596,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:52657349:536f756c",
+            "name": "Resonarium",
+            "plugin": "Resonarium"
+          }
+        ]
+      },
+      {
+        "name": "Resonarium.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 34397838,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb536f756c52657349",
+            "name": "Resonarium",
+            "plugin": "Resonarium"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 55331264,
+          "sha256": "9189f5ee6461a73dcc0b7b5fdb8a486bbbe5f0dc487433bf5a1d4f77bde3b0de",
+          "url": "https://github.com/gabrielsoule/resonarium/releases/download/v0.1.1/Resonarium-Instrument-0.1.1-macOS-notarized.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Resonarium.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "K2AXHVS6MZ"
+        },
+        {
+          "bundle": "Resonarium.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "K2AXHVS6MZ"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/gabrielsoule/resonarium",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/gabrielsoule/resonarium"
+      }
+    ]
+  }
+}

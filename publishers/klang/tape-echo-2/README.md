@@ -4,7 +4,7 @@
 
 **A three-head tape echo with springs, sync and a big mode dial.**
 
-![A black hardware-style window with a VU meter at upper left, a large head select dial on a green panel in the middle, silver knobs on both sides and a silver strip of switches along the bottom.](<3/media/window.webp>)
+![A black hardware-style window with a VU meter at upper left, a large head select dial on a green panel in the middle, silver knobs on both sides and a silver strip of switches along the bottom.](<4/media/window.webp>)
 
 *The big green dial picks the playback heads; repeat rate and intensity sit to its right.*
 
@@ -16,8 +16,13 @@ Sync follows the host while staying within what a motor could do, so echoes glid
 
 ## Hear it
 
-- **Wavering synth echoes**: [without it](<3/media/wavering-synth-echoes-before.flac>), [with it](<3/media/wavering-synth-echoes.flac>). The echoes pile up and waver in pitch. Set to: Repeat Rate 0.5, Intensity 0.7, Wow & Flutter 0.6, Mix 0.45.
-- **Dub voice**: [without it](<3/media/dub-voice-before.flac>), [with it](<3/media/dub-voice.flac>). Dark repeats and a spring reverb trail after each word. Set to: Mode 8, Repeat Rate 0.4, Intensity 0.6, Echo Volume 0.9, Reverb Volume 0.7, Treble -0.5, Mix 0.45.
+- **Wavering synth echoes**: [without it](<4/media/wavering-synth-echoes-before.flac>), [with it](<4/media/wavering-synth-echoes.flac>). The echoes pile up and waver in pitch. Set to: Repeat Rate 0.5, Intensity 0.7, Wow & Flutter 0.6, Mix 0.45.
+- **Dub voice**: [without it](<4/media/dub-voice-before.flac>), [with it](<4/media/dub-voice.flac>). Dark repeats and a spring reverb trail after each word. Set to: Mode 8, Repeat Rate 0.4, Intensity 0.6, Echo Volume 0.9, Reverb Volume 0.7, Treble -0.5, Mix 0.45.
+
+## See it
+
+- [Presets and the head dial tried on a playing track](<https://www.youtube.com/watch?v=jeVsSj3MrYU>), by astroboy
+- [Every control explained, from the head dial to the tape's age](<https://www.youtube.com/watch?v=1X3Hn5koFDk>), by Creative Sauce
 
 ## Good for
 
@@ -64,7 +69,7 @@ Sync follows the host while staying within what a motor could do, so echoes glid
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/tape-echo-2`, revision 3 |
+| Package | `klang/tape-echo-2`, revision 4 |
 
 ## Before it is installed
 

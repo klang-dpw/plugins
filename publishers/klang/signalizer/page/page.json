@@ -53,7 +53,22 @@
   "links": {
     "website": "https://jthorborg.com/index.html?ipage=signalizer",
     "manual": null,
-    "source": "https://github.com/jthorborg/signalizer"
+    "source": "https://github.com/jthorborg/signalizer",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=dHWDmufiohc",
+        "title": "The scope's time and trigger modes shown on kicks and other sounds",
+        "by": "Janus Lynggaard Thorborg",
+        "language": null,
+        "start": 14
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pxbiqOSjx_4",
+        "title": "A spoken tour of the stereo field, waveform and spectrum views",
+        "by": "Missing Lynx teaches music",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

@@ -68,7 +68,23 @@
   "links": {
     "website": "https://sonosaurus.com/paulxstretch/",
     "manual": null,
-    "source": "https://github.com/essej/paulxstretch"
+    "source": "https://github.com/essej/paulxstretch",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=78iA6qlhRmY",
+        "title": "Building an ambient piece from stretched sounds",
+        "by": "Tony Tyson",
+        "language": "en",
+        "start": 55
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=9G_EOLUB468",
+        "title": "Going through the features with the window filling the screen",
+        "by": "Epicfuzz",
+        "language": "en",
+        "start": 112
+      }
+    ]
   },
   "pictures": [
     {

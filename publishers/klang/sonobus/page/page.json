@@ -58,7 +58,16 @@
   "links": {
     "website": "https://sonobus.net/",
     "manual": "https://sonobus.net/sonobus_userguide.html",
-    "source": "https://github.com/sonosaurus/sonobus"
+    "source": "https://github.com/sonosaurus/sonobus",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=8q4b2qxdy2M",
+        "title": "Adding it to a track and setting up to play together online",
+        "by": "Thomas Powell",
+        "language": "en",
+        "start": 155
+      }
+    ]
   },
   "pictures": [
     {

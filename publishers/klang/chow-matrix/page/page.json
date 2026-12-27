@@ -41,7 +41,22 @@
   "links": {
     "website": "https://chowdsp.com/products.html",
     "manual": "https://chowdsp.com/manuals/ChowMatrixManual.pdf",
-    "source": "https://github.com/Chowdhury-DSP/chowmatrix"
+    "source": "https://github.com/Chowdhury-DSP/chowmatrix",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=1mt5DaT_akE",
+        "title": "Delay nodes are added, branched and shaped in the tree",
+        "by": "Chowdhury DSP",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=0w-NwVvWE9c",
+        "title": "A walk through the delay tree, its nodes and each node's settings",
+        "by": "Mirko ClangLab",
+        "language": "en",
+        "start": 35
+      }
+    ]
   },
   "pictures": [
     {

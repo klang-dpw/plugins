@@ -66,7 +66,21 @@
   "links": {
     "website": "https://kayrock.org/kr106/",
     "manual": "https://kayrockscreenprinting.github.io/ultramaster_kr106/website/guide.html",
-    "source": "https://github.com/kayrockscreenprinting/ultramaster_kr106"
+    "source": "https://github.com/kayrockscreenprinting/ultramaster_kr106",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=zMb5XoBLMAo",
+        "title": "The synthesizer played, its sliders and switches moving",
+        "by": "ADL-MusicLab",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gzYHRycutWU",
+        "title": "Presets tried from a computer keyboard, with comments",
+        "by": "Art1fact",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {
