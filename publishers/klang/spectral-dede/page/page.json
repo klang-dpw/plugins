@@ -83,6 +83,7 @@
         "R1 Fb L=-6.0 dB",
         "R1 Fb R=-6.0 dB"
       ],
+      "settings": "Region 1: 300 Hz to 6 kHz, delay -3 dB, feedback -6 dB",
       "play": {
         "sound": {
           "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
@@ -105,6 +106,7 @@
         "R1 Delay Level=0.0 dB",
         "R1 Reverb Send=-3.0 dB"
       ],
+      "settings": "Region 1: up to 12 kHz, blur 1.5 s, delay 0 dB, reverb send -3 dB",
       "play": {
         "sound": {
           "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",

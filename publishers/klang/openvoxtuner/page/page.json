@@ -80,13 +80,12 @@
       }
     },
     {
-      "title": "Three voices",
-      "listen": "Two more voices sing along, above and below.",
+      "title": "Second voice",
+      "listen": "A second voice sings along below the first.",
       "plugin": "OpenVoxTuner",
       "set": [
         "Harmony Enable=On",
-        "Harmony Type=3rd Below + Above",
-        "Harmony Volume=1.00",
+        "Harmony Type=3rd Below",
         "Scale=Major"
       ],
       "play": {

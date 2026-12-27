@@ -78,7 +78,7 @@
       "set": [
         "Mode=Stop",
         "Sync=Off",
-        "Slowdown Length=5000.0 ms"
+        "Slowdown Length=5.00 s"
       ],
       "asItIs": true,
       "play": {
@@ -98,7 +98,7 @@
       "set": [
         "Mode=Start",
         "Sync=Off",
-        "Speedup Length=4000.0 ms"
+        "Speedup Length=4.00 s"
       ],
       "asItIs": true,
       "play": {

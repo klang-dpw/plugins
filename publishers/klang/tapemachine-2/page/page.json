@@ -88,21 +88,23 @@
       }
     },
     {
-      "title": "Old piano reel",
-      "listen": "The held notes waver as if the reel turned unevenly.",
+      "title": "Driven bass",
+      "listen": "The bass thickens and its plucks get softer.",
       "set": [
-        "Wow=100",
-        "Flutter=70",
-        "Input Gain=6"
+        "Input Gain=12",
+        "Bias=15",
+        "Calibration=0",
+        "Transformer=1"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
-          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
         },
         "from": 0,
-        "seconds": 7,
-        "credit": "Kimiko Ishizaka (CC0)"
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
       }
     }
   ]
