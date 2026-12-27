@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "5f69c7e7636519e8f2345483b6eb8f22a050af81fefd7f2f1f5eea3224b602e5",
+      "key": "b42c38cbdd0339609d16f63c73da1a462c3b70d0887c383319a4b9929eafcfad",
+      "material": {
+        "name": "first-light.mid",
+        "sha256": "eaa3532a3c0a47c04051880da5000b16c817294c09da7453e919d5e7dcb0c5b0",
+        "from": 0,
+        "seconds": 11
+      },
+      "format": "AU",
+      "nativeId": "61756d75:4f727279:41746c73",
+      "processor": "arm64",
+      "gains": {
+        "before": null,
+        "example": -6.243
+      },
+      "madeWith": "klang-feed 0.2.1"
+    },
+    {
+      "sha256": "f4148711f4204a59cc54132b4137b4445a4c00362064e01a9c4d1cbc4035e495",
+      "key": "f80470252112afd8b0b518df07bbb50a71739dcb721aace906a84d6da9d08b75",
+      "material": {
+        "name": "singing-bowls.mid",
+        "sha256": "eaa3532a3c0a47c04051880da5000b16c817294c09da7453e919d5e7dcb0c5b0",
+        "from": 0,
+        "seconds": 11
+      },
+      "format": "AU",
+      "nativeId": "61756d75:4f727279:41746c73",
+      "processor": "arm64",
+      "gains": {
+        "before": null,
+        "example": 0.021
+      },
+      "madeWith": "klang-feed 0.2.1"
+    }
+  ]
+}

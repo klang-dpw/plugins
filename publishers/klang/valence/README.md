@@ -4,7 +4,7 @@
 
 **One held chord, four arpeggios that drift apart and meet again.**
 
-![A dark blue window with coloured orbits around a glowing centre like an atom at the left, and shape knobs, four layer switches and harmony settings at the right.](<2/media/window.webp>)
+![A dark blue window with coloured orbits around a glowing centre like an atom at the left, and shape knobs, four layer switches and harmony settings at the right.](<3/media/window.webp>)
 
 *The orbits are the layers; the count at the top tells when they line up again.*
 
@@ -13,6 +13,11 @@ For patterns that keep changing under your hands, in techno, house, drum and bas
 Each of the four layers has its own length, speed, pattern and MIDI channel, so they slide against each other. The window counts the bars until they line up again.
 
 Step rows add accents, ties, ratchets and chance. It can fill out a chord from one or two keys, or walk through chords by itself.
+
+## Hear it
+
+- **Held chord**: [listen](<3/media/held-chord.flac>), [the notes](<3/media/held-chord.mid>). One held chord becomes several patterns that shift apart. Set to: Phase Drift, Play Playing, Clock Free.
+- **Glass patterns**: [listen](<3/media/glass-patterns.flac>), [the notes](<3/media/glass-patterns.mid>). Short bright notes circle around the chord you hold. Set to: Glass Cycles, Play Playing, Clock Free.
 
 ## Good for
 
@@ -60,7 +65,7 @@ Step rows add accents, ties, ratchets and chance. It can fill out a chord from o
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 25 MB |
-| Package | `klang/valence`, revision 2 |
+| Package | `klang/valence`, revision 3 |
 
 ## Before it is installed
 

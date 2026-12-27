@@ -4,19 +4,28 @@
 
 **Pitch correction, from a light touch to a hard, robotic snap.**
 
-![A dark window with blue accents: a piano keyboard beside a wide pitch graph, and below it panels with Speed and Amount knobs, a key and scale picker and harmony controls.](<2/media/window.webp>)
+![A dark window with blue accents: a piano keyboard beside a wide pitch graph, and below it panels with Speed and Amount knobs, a key and scale picker and harmony controls.](<3/media/window.webp>)
 
 *Speed and Amount are at the lower left, key and scale in the middle, under the pitch graph.*
 
-![A small dark window titled OpenVoxKey with a short instruction, a Group menu, a Send button and the words No signal in large grey letters.](<2/media/window-2.webp>)
+![A small dark window titled OpenVoxKey with a short instruction, a Group menu, a Send button and the words No signal in large grey letters.](<3/media/window-2.webp>)
 
 *OpenVoxKey goes on the accompaniment and shows the key it detects.*
+
+![The tuner with a melody drawn in green over a keyboard, two blue lines around it, and harmony settings switched on at the lower right.](<3/media/maker.webp>)
+
+*The green line is the voice after tuning, with harmonies above and below it.*
 
 For vocals that need to land on the note, or to jump there on purpose. Choose a key and a scale, set speed and amount, and watch the voice and its correction as two lines.
 
 The curve editor lets you draw the pitch yourself where the automatic correction isn’t what you want. Humanize and Vibrato keep a singer sounding like one.
 
 It can add up to four harmony voices made from the voice itself, and has a gate, a compressor, formant control and a reverb. OpenVoxKey comes with it: put it on the accompaniment and it tells OpenVoxTuner the key.
+
+## Hear it
+
+- **Snapped voice**: [without it](<3/media/second-voice-before.flac>), [with it](<3/media/snapped-voice.flac>). Every slide becomes a hard step from note to note. Set to: Speed 0, Humanize 0, Vibrato Preserve 0, Scale Minor Pentatonic.
+- **Second voice**: [without it](<3/media/second-voice-before.flac>), [with it](<3/media/second-voice.flac>). A second voice sings along below the first. Set to: Harmony Enable On, Harmony Type 3rd Below, Scale Major.
 
 ## Good for
 
@@ -58,7 +67,7 @@ It can add up to four harmony voices made from the voice itself, and has a gate,
 | Newer versions are looked for at | [github.com/EiffelBS/OpenVoxTuner](<https://github.com/EiffelBS/OpenVoxTuner>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 84 MB |
-| Package | `klang/openvoxtuner`, revision 2 |
+| Package | `klang/openvoxtuner`, revision 3 |
 
 ## Good to know
 

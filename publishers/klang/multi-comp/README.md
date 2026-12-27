@@ -4,7 +4,7 @@
 
 **Seven classic compressor styles and a multiband mode in one plugin.**
 
-![A black window titled Opto Compressor with a large cream needle meter in the middle, three brown knobs below it and level meters at both sides.](<2/media/window.webp>)
+![A black window titled Opto Compressor with a large cream needle meter in the middle, three brown knobs below it and level meters at both sides.](<3/media/window.webp>)
 
 *Peak Reduction, Gain and Mix sit below the needle; the style menu is at the top.*
 
@@ -16,7 +16,8 @@ Because all styles share one plugin, comparing them on the same material takes s
 
 ## Hear it
 
-- **Grabbed drums**: [without it](<2/media/grabbed-drums-before.flac>), [with it](<2/media/grabbed-drums.flac>). The quiet hits come up beside the loud ones. Set to: Mode Vintage FET, Input 20.0, Attack 0.80, Release 100, Ratio All.
+- **Grabbed drums**: [without it](<3/media/grabbed-drums-before.flac>), [with it](<3/media/grabbed-drums.flac>). The quiet hits come up beside the loud ones. Set to: Mode Vintage FET, Input 20, Attack 0.8, Release 100, Ratio All.
+- **Squeezed loop**: [without it](<3/media/squeezed-loop-before.flac>), [with it](<3/media/squeezed-loop.flac>). The room and the quiet hits rise up between the loud ones. Set to: Mode Classic VCA, Threshold -35, Ratio 20, Attack 0.1, Release 60.
 
 ## Good for
 
@@ -61,7 +62,7 @@ Because all styles share one plugin, comparing them on the same material takes s
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 42 MB |
-| Package | `klang/multi-comp`, revision 2 |
+| Package | `klang/multi-comp`, revision 3 |
 
 ## Before it is installed
 

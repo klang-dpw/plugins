@@ -4,7 +4,7 @@
 
 **Writes slow, ever-changing music and plays it on your synths.**
 
-![A dark blue window with a list of moods at the left, coloured dots on rings around a glowing chord name in the middle, five shape knobs at the right and eight part switches below.](<2/media/window.webp>)
+![A dark blue window with a list of moods at the left, coloured dots on rings around a glowing chord name in the middle, five shape knobs at the right and eight part switches below.](<3/media/window.webp>)
 
 *Pick a mood at the left, then nudge the shape knobs at the right.*
 
@@ -13,6 +13,11 @@ For ambient, drone, sleep or focus music that goes on for hours without repeatin
 Pick a mood and press play, then nudge density, motion and tension. All parts share one slowly moving harmony while their loops, of different lengths, drift past one another.
 
 Sessions can fade in and out on their own. The same variation number gives the same notes again, and what you hear can be captured as a MIDI file.
+
+## Hear it
+
+- **First light**: [listen](<3/media/first-light.flac>), [the notes](<3/media/singing-bowls.mid>). Single notes drift past, each lane on its own time. Set to: First Light, Play Playing, Clock Free.
+- **Singing bowls**: [listen](<3/media/singing-bowls.flac>), [the notes](<3/media/singing-bowls.mid>). Slow bell tones overlap and never quite repeat. Set to: Singing Bowls, Play Playing, Clock Free.
 
 ## Good for
 
@@ -60,7 +65,7 @@ Sessions can fade in and out on their own. The same variation number gives the s
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/orrery`, revision 2 |
+| Package | `klang/orrery`, revision 3 |
 
 ## Before it is installed
 

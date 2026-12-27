@@ -4,7 +4,7 @@
 
 **Listens to your mix and sets up a mastering chain to suit it.**
 
-![A pale grey-green window with a large drawn record on the left, six style buttons and three black knobs on the right, a dark loudness panel, and two boxes along the bottom.](<2/media/window.webp>)
+![A pale grey-green window with a large drawn record on the left, six style buttons and three black knobs on the right, a dark loudness panel, and two boxes along the bottom.](<3/media/window.webp>)
 
 *Pick a style and target at the top; the lower right box lists what was done.*
 
@@ -60,7 +60,7 @@ You choose one of six styles, a strength and a loudness target, and compare with
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 38 MB |
-| Package | `klang/lacquer`, revision 2 |
+| Package | `klang/lacquer`, revision 3 |
 
 ## Before it is installed
 

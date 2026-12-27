@@ -4,7 +4,7 @@
 
 **Bend time with a drawn curve: scratches, stutters and half-speed.**
 
-![A black and green window with pattern numbers and tools on top and a large grid below, holding a white line of steps, zigzags and curves over a green waveform.](<3/media/window.webp>)
+![A black and green window with pattern numbers and tools on top and a large grid below, holding a white line of steps, zigzags and curves over a green waveform.](<4/media/window.webp>)
 
 *The white line is the time curve: steps stutter, and curves bend the speed.*
 
@@ -13,6 +13,11 @@ A delay whose time follows a pattern you draw, for tape stops, scratches, repeat
 TIME-12 moves the playback position along a curve. A rising line repeats, a falling one speeds up, and steps stutter. It is an easy way to add fills to a loop without editing audio.
 
 Patterns follow the beat, MIDI or transients, and twelve of them can be switched from the keyboard.
+
+## Hear it
+
+- **Shuffled drums**: [without it](<4/media/shuffled-drums-before.flac>), [with it](<4/media/shuffled-drums.flac>). The same loop comes back with its hits in another order. Set to: Shuffle 2.
+- **Scratched line**: [without it](<4/media/scratched-line-before.flac>), [with it](<4/media/scratched-line.flac>). The line runs forward and back like a turned record. Set to: Complex 4.
 
 ## Good for
 
@@ -56,7 +61,7 @@ Patterns follow the beat, MIDI or transients, and twelve of them can be switched
 | Newer versions are looked for at | [github.com/tiagolr/time12](<https://github.com/tiagolr/time12>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/time-12`, revision 3 |
+| Package | `klang/time-12`, revision 4 |
 
 ## Before it is installed
 

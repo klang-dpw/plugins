@@ -76,12 +76,12 @@
   },
   "media": [
     {
-      "sha256": "6d6bae6c86b28d6a424dfa6aa8a586400bb5312128d65328ad84cbb2ca986b84",
-      "bytes": 100504,
+      "sha256": "d07e97b5f89b304f59477efd5756cc2a0ae5b82e754bd69f4b880e3b936199cf",
+      "bytes": 100852,
       "type": "image/webp",
       "role": "interface",
-      "width": 516,
-      "height": 1416,
+      "width": 760,
+      "height": 1496,
       "alt": "A tall brushed metal pedal with a large Saturation knob, a smaller Volume knob, the name Decorator, a red light and a round footswitch.",
       "caption": "Two knobs and a footswitch: that is all of it.",
       "credit": "Alex Zarco (GPL-3.0)"

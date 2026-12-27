@@ -4,7 +4,7 @@
 
 **A fast, precise dynamic equalizer with up to 24 bands.**
 
-![A dark window filled by a frequency graph with a thick yellow curve over thinner coloured ones, four coloured dots at its peaks and dip, and a slim bar of settings on top.](<2/media/window.webp>)
+![A dark window filled by a frequency graph with a thick yellow curve over thinner coloured ones, four coloured dots at its peaks and dip, and a slim bar of settings on top.](<3/media/window.webp>)
 
 *Each coloured dot is a band, and the yellow line is their combined curve.*
 
@@ -13,6 +13,11 @@ A modern dynamic equalizer with up to 24 bands, six filter structures and a flui
 ZL Equalizer 2 puts the curve first. Double-click to add a band, drag it into place, and make any band dynamic with its own threshold, attack, release and side-chain filter. Collision detection points out where two signals fight for the same range.
 
 Under the surface it works in 64-bit floating point with de-cramped filters, so high-frequency curves keep their shape near the top of the spectrum. Choose minimum phase for everyday work, or another structure when phase matters.
+
+## Hear it
+
+- **Brighter kit**: [without it](<3/media/brighter-kit-before.flac>), [with it](<3/media/brighter-kit.flac>). The cymbals open up and the snare gets sharper. Set to: Band 1: high shelf at 5 kHz, +9 dB.
+- **Fuller piano**: [without it](<3/media/fuller-piano-before.flac>), [with it](<3/media/fuller-piano.flac>). The left hand gains weight under the melody. Set to: Band 1: low shelf at 300 Hz, +9 dB.
 
 ## Good for
 
@@ -55,7 +60,7 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLEqualizer](<https://github.com/ZL-Audio/ZLEqualizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/zl-equalizer-2`, revision 2 |
+| Package | `klang/zl-equalizer-2`, revision 3 |
 
 ## Before it is installed
 

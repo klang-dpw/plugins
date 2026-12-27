@@ -79,22 +79,6 @@
       }
     },
     {
-      "title": "Stuttering beat",
-      "listen": "Short pieces of the beat repeat like a stuck record.",
-      "program": "Stutter 3",
-      "set": [],
-      "play": {
-        "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7.flac",
-          "sha256": "1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7"
-        },
-        "from": 0,
-        "seconds": 7.5,
-        "bpm": 128,
-        "credit": "Software-Entwicklungskit (CC0)"
-      }
-    },
-    {
       "title": "Scratched line",
       "listen": "The line runs forward and back like a turned record.",
       "program": "Complex 4",
