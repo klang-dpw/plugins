@@ -1,0 +1,338 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/sawstar",
+  "revision": 3,
+  "product": {
+    "name": "SAWSTAR",
+    "maker": "RobCZart82",
+    "tagline": "A straightforward synthesizer for trance leads, pads and plucks.",
+    "summary": "For wide leads, soft pads and short plucks without a long study first. The signal runs left to right on one page: oscillators, mixer, filter, envelopes, effects and output.",
+    "description": "Two oscillators stack up to seven detuned layers, joined by a sub oscillator and coloured noise. There are four filter modes with drive, two LFOs and an arpeggiator.\n\nChorus, delay, reverb and stereo width are built in. The preset browser explains how a saved sound is made, which helps when you want to learn from it.",
+    "features": [
+      "Two oscillators with seven-layer unison",
+      "Sub oscillator and noise",
+      "Low-pass, high-pass and band-pass filters",
+      "Arpeggiator and two LFOs",
+      "Chorus, delay and reverb",
+      "30 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "Only VST3: there is no Audio Unit.",
+      "It adds a small latency of 32 samples."
+    ],
+    "goodFor": [
+      "Wide trance leads",
+      "Short plucked arpeggios",
+      "Soft pads under a breakdown",
+      "Learning from how presets are made"
+    ],
+    "controls": [
+      {
+        "name": "Mix",
+        "does": "Brings in more of the detuned layers on the first oscillator."
+      },
+      {
+        "name": "Detune",
+        "does": "Spreads those layers further apart in pitch."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and makes the sound brighter."
+      },
+      {
+        "name": "Env Amount",
+        "does": "Lets the filter envelope move the cutoff further."
+      },
+      {
+        "name": "Decay",
+        "does": "Makes each note take longer to fall to its held level."
+      },
+      {
+        "name": "OSC2",
+        "does": "Adds more of the second oscillator."
+      },
+      {
+        "name": "Delay",
+        "does": "Switches on the echoes."
+      },
+      {
+        "name": "Reverb",
+        "does": "Switches on the reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/RobCZart82/SAWSTAR",
+    "manual": "https://github.com/RobCZart82/SAWSTAR/blob/v1.2.2/docs/USER_MANUAL.md",
+    "source": "https://github.com/RobCZart82/SAWSTAR"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/RobCZart82/SAWSTAR/blob/v1.2.2/LICENSE",
+      "https://github.com/RobCZart82/SAWSTAR/blob/v1.2.2/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 RobCZart82",
+    "thirdParty": [
+      {
+        "name": "Orbitron font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Creator logo",
+        "licence": "LicenseRef-All-Rights-Reserved"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "b62143443347f3172071bdad27c31bd8ce3373846e42d33cba5846d098d2d334",
+      "bytes": 171088,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2560,
+      "height": 1520,
+      "alt": "A dark blue window with columns for oscillators, mixer, filter, two envelopes, effects and an output meter, and a keyboard along the bottom.",
+      "caption": "Read it left to right, from the oscillators through filter and envelopes to effects and output.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "074a814089198649b6539a6cfe27bdada2b47913dc029972b4c998a82f4810b8",
+      "bytes": 921497,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 349091,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Trance pluck",
+      "alt": "Short bright notes echo behind the line.",
+      "plugin": "SAWSTAR",
+      "version": "1.2.2",
+      "settings": "Cutoff 900 Hz, Env Amount 36 st, F Decay 180 ms, Decay 220 ms, Sustain 0.1 ratio, Mix 60 %, Delay On",
+      "matched": true,
+      "before": null,
+      "notes": "05d6824af0f9ac8f9ec66dd2e01d0038d3902ede098da0adb65142675e2e83d3",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "8",
+            "name": "Cutoff",
+            "value": 0.5510708379251146,
+            "says": "900.00 Hz"
+          },
+          {
+            "id": "11",
+            "name": "Env Amount",
+            "value": 0.6875,
+            "says": "36.000 st"
+          },
+          {
+            "id": "14",
+            "name": "F Decay",
+            "value": 0.5638181262758265,
+            "says": "180.00 ms"
+          },
+          {
+            "id": "2",
+            "name": "Decay",
+            "value": 0.5856056702055515,
+            "says": "220.00 ms"
+          },
+          {
+            "id": "3",
+            "name": "Sustain",
+            "value": 0.1,
+            "says": "0.100 ratio"
+          },
+          {
+            "id": "6",
+            "name": "Mix",
+            "value": 0.6,
+            "says": "60.000 %"
+          },
+          {
+            "id": "46",
+            "name": "Delay",
+            "value": 1,
+            "says": "On"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "f2aee70d00de4f4e5243383253775374"
+      }
+    },
+    {
+      "sha256": "05d6824af0f9ac8f9ec66dd2e01d0038d3902ede098da0adb65142675e2e83d3",
+      "bytes": 609,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "5e591229ba53d807d249e64a4720ad85af4cf4ba030abfdb0789b36903a87e21",
+      "bytes": 1296878,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Soft wide pad",
+      "alt": "Stacked, detuned chords swell in slowly.",
+      "plugin": "SAWSTAR",
+      "version": "1.2.2",
+      "settings": "Attack 700 ms, Release 1500 ms, Mix 70 %, Cutoff 3000 Hz, Chorus On, Reverb On",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1",
+            "name": "Attack",
+            "value": 0.7112745100035641,
+            "says": "700.00 ms"
+          },
+          {
+            "id": "4",
+            "name": "Release",
+            "value": 0.7940228147639202,
+            "says": "1500.00 ms"
+          },
+          {
+            "id": "6",
+            "name": "Mix",
+            "value": 0.7,
+            "says": "70.000 %"
+          },
+          {
+            "id": "8",
+            "name": "Cutoff",
+            "value": 0.7253637530185604,
+            "says": "3000.00 Hz"
+          },
+          {
+            "id": "42",
+            "name": "Chorus",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "54",
+            "name": "Reverb",
+            "value": 1,
+            "says": "On"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "f2aee70d00de4f4e5243383253775374"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.2.2",
+    "tag": "v1.2.2",
+    "publishedAt": "2026-11-13",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SAWSTAR",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "SAWSTAR.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 4672784,
+        "reportedVersion": "1.2.2",
+        "components": [
+          {
+            "nativeId": "f2aee70d00de4f4e5243383253775374",
+            "name": "SAWSTAR",
+            "plugin": "SAWSTAR"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 2992849,
+          "sha256": "8a9c4f872172e80cdd9ed1c3b04b9335990f65768c2d841edcda6d9befefcb4f",
+          "url": "https://github.com/RobCZart82/SAWSTAR/releases/download/v1.2.2/SAWSTAR-1.2.2-macOS-Universal-Manual.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "SAWSTAR.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "SAWSTAR.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/RobCZart82/SAWSTAR",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/RobCZart82/SAWSTAR"
+      }
+    ]
+  }
+}

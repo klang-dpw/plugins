@@ -68,9 +68,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark window showing four simple angel figures in blue, green, pink and gold under a round window, two square pads for the voice at the right and a keyboard below.",
-      "credit": "Klang",
-      "caption": "The four angels show who sings; the two pads at the right shape the chosen voice."
+      "alt": "A dark blue stage with four angels in blue, green, pink and gold under a round window, two pads for the chosen voice at the right, and a keyboard at the bottom.",
+      "credit": "mtyas (MIT)",
+      "caption": "Four angels sing a chord, and the lit keys show who has which note."
     }
   ],
   "sounds": [

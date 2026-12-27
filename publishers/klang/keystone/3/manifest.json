@@ -1,0 +1,294 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/keystone",
+  "revision": 3,
+  "product": {
+    "name": "Keystone",
+    "maker": "deadlyAman",
+    "tagline": "Pitch correction for a voice, fast enough to sing through.",
+    "summary": "For keeping a singer in tune, from a light touch to the hard, stepped effect. Choose the key and the scale, sing, and watch on the meter where each note lands.",
+    "description": "Retune decides how quickly a note is pulled into place, and Humanize lets slides and long notes breathe. Consonants and breaths pass almost untouched.\n\nThere is a live mode with very little delay and a studio mode that follows moving notes more closely. Two harmony voices, transposing and a control for the size of the throat are in the settings at the side.",
+    "features": [
+      "Live and studio modes",
+      "Keeps the voice’s character when shifted",
+      "Choose your own notes for a scale",
+      "Two harmony voices",
+      "Share key and scale between tracks"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "The maker has not yet tried it in a music program on a real Mac.",
+      "Choosing notes from a keyboard does not work in Logic Pro, only in hosts that load the VST3."
+    ],
+    "goodFor": [
+      "Keeping a singer in tune while they sing",
+      "The hard, stepped voice effect",
+      "Adding harmony voices to a lead"
+    ],
+    "controls": [
+      {
+        "name": "Key",
+        "does": "Chooses the key that notes are pulled toward."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses which notes of the key are allowed."
+      },
+      {
+        "name": "Retune Speed",
+        "does": "Higher values pull notes into place more slowly."
+      },
+      {
+        "name": "Humanize",
+        "does": "Lets slides and long notes breathe more."
+      },
+      {
+        "name": "Harmony Voice 1",
+        "does": "Chooses the interval of the first added harmony voice."
+      },
+      {
+        "name": "Harmony Level",
+        "does": "Makes the harmony voices louder."
+      },
+      {
+        "name": "Throat",
+        "does": "Changes the apparent size of the singer's throat."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/deadlyAman/keystone",
+    "manual": null,
+    "source": "https://github.com/deadlyAman/keystone"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/deadlyAman/keystone/blob/v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "a04bb72462946648e4407a125bb060405e82eeb11ad7e397416f1cd63d951b59",
+      "bytes": 254408,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1520,
+      "height": 1368,
+      "alt": "A black window with glowing blue rings: a half-round meter reading A over two large knobs, and beside it note buttons and rows of smaller knobs.",
+      "caption": "The meter shows the note being sung; the right half opens for the finer settings.",
+      "credit": "deadlyAman (AGPL-3.0)"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "18c81bc7eb1cd70477975ea0878144fc5b33624df0b71b5c5db8086733ad19d1",
+      "bytes": 365876,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Hard tuning",
+      "alt": "The slides between notes turn into sudden steps.",
+      "plugin": "Keystone",
+      "version": "1.1.0",
+      "settings": "Retune Speed 0 ms, Humanize 0 %",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1213086891",
+            "name": "Retune Speed",
+            "value": 0,
+            "says": "0 ms"
+          },
+          {
+            "id": "540937479",
+            "name": "Humanize",
+            "value": 0,
+            "says": "0 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4b797374:446c616d"
+      }
+    },
+    {
+      "sha256": "f9cf60e26bc7c6618df147d9342739bdfc0d6d2839fc552f6314baaed3ae3d72",
+      "bytes": 307502,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "6e5cb21eabcdc856b0fce24c169d392aa750bc7f47fa9730caf602e8879bf037",
+      "bytes": 323266,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Octave below",
+      "alt": "A second voice sings an octave under the lead.",
+      "plugin": "Keystone",
+      "version": "1.1.0",
+      "settings": "Harmony Voice 1 Octave down, Harmony Level 75 %",
+      "matched": true,
+      "before": "f9cf60e26bc7c6618df147d9342739bdfc0d6d2839fc552f6314baaed3ae3d72",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "99048893",
+            "name": "Harmony Voice 1",
+            "value": 0,
+            "says": "Octave down"
+          },
+          {
+            "id": "1724338960",
+            "name": "Harmony Level",
+            "value": 0.75,
+            "says": "75 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4b797374:446c616d"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Keystone",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Keystone.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 30908114,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:4b797374:446c616d",
+            "name": "Keystone",
+            "plugin": "Keystone"
+          }
+        ]
+      },
+      {
+        "name": "Keystone.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 30970612,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb446c616d4b797374",
+            "name": "Keystone",
+            "plugin": "Keystone"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 46597160,
+          "sha256": "2c090ff20997fc8108fe6385b76468e10811dfe393b1051c2c3339f16dc2d653",
+          "url": "https://github.com/deadlyAman/keystone/releases/download/v1.1.0/Keystone-1.1.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Keystone.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Keystone.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/deadlyAman/keystone",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/deadlyAman/keystone"
+      }
+    ]
+  }
+}

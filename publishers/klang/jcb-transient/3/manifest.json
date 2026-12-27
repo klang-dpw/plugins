@@ -1,0 +1,303 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-transient",
+  "revision": 3,
+  "product": {
+    "name": "JCBTransient",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "Shape the attack and the sustain of a sound separately.",
+    "summary": "For making drums snap harder or ring less, and for bringing plucked parts forward or back. Attack and sustain can each be raised or lowered by up to 18 dB.",
+    "description": "You set how sensitive it is and how its envelope moves, and a graph shows the input, the output and the change as it happens.\n\nA filtered or external sidechain decides what it reacts to, lookahead keeps fast peaks from slipping through, and Delta lets you hear only the attack or sustain change.",
+    "features": [
+      "Attack and sustain ±18 dB",
+      "Sensitivity and envelope controls",
+      "Internal or external sidechain",
+      "Lookahead up to 10 ms",
+      "Delta listening",
+      "Soft clipper and dry/wet"
+    ],
+    "categories": [
+      "Effects",
+      "Dynamics",
+      "Drums"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Made for stereo, with both sides always linked.",
+      "Needs macOS 12 or later, though the maker’s page says older."
+    ],
+    "goodFor": [
+      "Making drums snap harder",
+      "Shortening drums that ring too long",
+      "Pushing plucked parts back in a mix",
+      "Bringing out the body of soft hits"
+    ],
+    "controls": [
+      {
+        "name": "Attack Gain",
+        "does": "Makes the start of each hit stronger."
+      },
+      {
+        "name": "Sustain Gain",
+        "does": "Makes the ring after each hit louder."
+      },
+      {
+        "name": "Sensitivity",
+        "does": "Changes how readily it reacts to hits."
+      },
+      {
+        "name": "Lookahead",
+        "does": "Lets it catch fast peaks before they slip through."
+      },
+      {
+        "name": "Soft Clip",
+        "does": "Rounds off more of the peaks."
+      },
+      {
+        "name": "DELTA-LISTEN",
+        "does": "Lets you hear only the change being made."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBTransient"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBTransient/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "json-parser",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "a54d04c37feb619292135bb4784ea001fe88325431a840b9ec8ba18b4e2a8b2e",
+      "bytes": 81914,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2520,
+      "height": 720,
+      "alt": "A wide, low window shading from purple to blue. Round knobs sit on both sides of a central graph with a grey waveform, filter knobs sit above it and level meters stand at the edges.",
+      "caption": "Attack and sustain controls are at the left, the graph in the middle, timing at the right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "da014d71a3664487ed9a8251fccd32b65fd33f382fb00f15dc58034f77c46300",
+      "bytes": 536306,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1c518fe416498c91c7759c6c6b06c4446a6f12522507f6a6e17ca0d5d657e02e",
+      "bytes": 481648,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Snappy dry drums",
+      "alt": "Each hit snaps harder and rings less.",
+      "plugin": "JCBTransient",
+      "version": "1.0.1",
+      "settings": "Attack Gain 10, Sustain Gain -10",
+      "matched": true,
+      "before": "da014d71a3664487ed9a8251fccd32b65fd33f382fb00f15dc58034f77c46300",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "58270393",
+            "name": "Attack Gain",
+            "value": 0.7777777910232544,
+            "says": "10.0"
+          },
+          {
+            "id": "611957399",
+            "name": "Sustain Gain",
+            "value": 0.2222222238779068,
+            "says": "-10.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4533:436f6556"
+      }
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "225a7c00e4c6077762f7593b35ef6049e620a2027d9fea7a177b4acbf214e49b",
+      "bytes": 287244,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Softened guitar",
+      "alt": "The pick attacks fall back and the notes ring longer.",
+      "plugin": "JCBTransient",
+      "version": "1.0.1",
+      "settings": "Attack Gain -10, Sustain Gain 8",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "58270393",
+            "name": "Attack Gain",
+            "value": 0.2222222238779068,
+            "says": "-10.0"
+          },
+          {
+            "id": "611957399",
+            "name": "Sustain Gain",
+            "value": 0.7222222089767456,
+            "says": "8.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4533:436f6556"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2025-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBTransient",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBTransient.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 22530341,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f4533:436f6556",
+            "name": "JCBTransient",
+            "plugin": "JCBTransient"
+          }
+        ]
+      },
+      {
+        "name": "JCBTransient.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 23142062,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4533",
+            "name": "JCBTransient",
+            "plugin": "JCBTransient"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 32719501,
+          "sha256": "9a742290d54ee397480bad3269a75d0da396e0dd8169668550cd12576b7b0bab",
+          "url": "https://github.com/cjitter/JCBTransient/releases/download/v1.0.1/JCBTransient-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBTransient.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBTransient.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBTransient",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBTransient"
+      }
+    ]
+  }
+}

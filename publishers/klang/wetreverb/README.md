@@ -4,7 +4,7 @@
 
 **A grainy old style digital reverb with five spaces.**
 
-![A tan hardware-style panel with green level meters for input and output, the name WetReverb in large dark letters, and five square numbered buttons with the first one lit.](<2/media/window.webp>)
+![A tan hardware-style panel with green level meters for input and output, the name WetReverb in large dark letters, and five square numbered buttons with the first one lit.](<3/media/window.webp>)
 
 *The five numbered buttons choose the space; the meters on top show input and output.*
 
@@ -16,8 +16,8 @@ The controls are few and easy to read, with level meters and a window you can re
 
 ## Hear it
 
-- **Grainy plate voice**: [without it](<2/media/cathedral-voice-before.flac>), [with it](<2/media/grainy-plate-voice.flac>). Reverb only, no dry voice: a grainy plate tail. Set to: Reverb Mode Plate.
-- **Cathedral voice**: [without it](<2/media/cathedral-voice-before.flac>), [with it](<2/media/cathedral-voice.flac>). Reverb only: a much larger space around the voice. Set to: Reverb Mode Cathedral.
+- **Grainy plate voice**: [without it](<3/media/cathedral-voice-before.flac>), [with it](<3/media/grainy-plate-voice.flac>). Reverb only, no dry voice: a grainy plate tail. Set to: Reverb Mode Plate.
+- **Cathedral voice**: [without it](<3/media/cathedral-voice-before.flac>), [with it](<3/media/cathedral-voice.flac>). Reverb only: a much larger space around the voice. Set to: Reverb Mode Cathedral.
 
 ## Good for
 
@@ -56,7 +56,7 @@ The controls are few and easy to read, with level meters and a window you can re
 | Newer versions are looked for at | [github.com/yonie/WetReverb](<https://github.com/yonie/WetReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/wetreverb`, revision 2 |
+| Package | `klang/wetreverb`, revision 3 |
 
 ## Good to know
 

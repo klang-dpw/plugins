@@ -4,9 +4,9 @@
 
 **Four singing angels who sing the words you type.**
 
-![A dark window showing four simple angel figures in blue, green, pink and gold under a round window, two square pads for the voice at the right and a keyboard below.](<2/media/window.webp>)
+![A dark blue stage with four angels in blue, green, pink and gold under a round window, two pads for the chosen voice at the right, and a keyboard at the bottom.](<3/media/window.webp>)
 
-*The four angels show who sings; the two pads at the right shape the chosen voice.*
+*Four angels sing a chord, and the lit keys show who has which note.*
 
 For a small choir that sings your own lyrics from a keyboard. Type the words and play chords, let them hold plain vowels for a pad, or have them speak a line on every key.
 
@@ -16,9 +16,9 @@ Words can be timed to the bars of your song, and eight languages are understood.
 
 ## Hear it
 
-- **Held vowels**: [listen](<2/media/held-vowels.flac>), [the notes](<2/media/held-vowels.mid>). Four voices move by step on slow chords. Set to: Ahh Pad.
-- **Low monks**: [listen](<2/media/low-monks.flac>), [the notes](<2/media/low-monks.mid>). A slow low line under a held note. Set to: Monks.
-- **Spoken herald**: [listen](<2/media/spoken-herald.flac>), [the notes](<2/media/spoken-herald.mid>). Each key speaks its part of a line. Set to: Herald Speaks.
+- **Held vowels**: [listen](<3/media/held-vowels.flac>), [the notes](<3/media/held-vowels.mid>). Four voices move by step on slow chords. Set to: Ahh Pad.
+- **Low monks**: [listen](<3/media/low-monks.flac>), [the notes](<3/media/low-monks.mid>). A slow low line under a held note. Set to: Monks.
+- **Spoken herald**: [listen](<3/media/spoken-herald.flac>), [the notes](<3/media/spoken-herald.mid>). Each key speaks its part of a line. Set to: Herald Speaks.
 
 ## Good for
 
@@ -68,7 +68,7 @@ Words can be timed to the bars of your song, and eight languages are understood.
 | Newer versions are looked for at | [github.com/mtyas/tune-the-angels-plugin](<https://github.com/mtyas/tune-the-angels-plugin>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 58 MB |
-| Package | `klang/tune-the-angels-plugin`, revision 2 |
+| Package | `klang/tune-the-angels-plugin`, revision 3 |
 
 ## Before it is installed
 

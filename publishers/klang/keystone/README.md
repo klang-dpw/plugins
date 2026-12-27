@@ -4,9 +4,9 @@
 
 **Pitch correction for a voice, fast enough to sing through.**
 
-![A tall black window with blue light rings: key and scale menus at the top, a half-round tuning meter with a red needle, two large knobs and rows of buttons below.](<2/media/window.webp>)
+![A black window with glowing blue rings: a half-round meter reading A over two large knobs, and beside it note buttons and rows of smaller knobs.](<3/media/window.webp>)
 
-*The half-round meter shows the note being sung and how far off it is.*
+*The meter shows the note being sung; the right half opens for the finer settings.*
 
 For keeping a singer in tune, from a light touch to the hard, stepped effect. Choose the key and the scale, sing, and watch on the meter where each note lands.
 
@@ -16,8 +16,8 @@ There is a live mode with very little delay and a studio mode that follows movin
 
 ## Hear it
 
-- **Hard tuning**: [without it](<2/media/hard-tuning-before.flac>), [with it](<2/media/hard-tuning.flac>). The slides between notes turn into sudden steps. Set to: Retune Speed 0 ms, Humanize 0 %.
-- **Octave below**: [without it](<2/media/octave-below-before.flac>), [with it](<2/media/octave-below.flac>). A second voice sings an octave under the lead. Set to: Harmony Voice 1 Octave down, Harmony Level 75 %.
+- **Hard tuning**: [without it](<3/media/hard-tuning-before.flac>), [with it](<3/media/hard-tuning.flac>). The slides between notes turn into sudden steps. Set to: Retune Speed 0 ms, Humanize 0 %.
+- **Octave below**: [without it](<3/media/octave-below-before.flac>), [with it](<3/media/octave-below.flac>). A second voice sings an octave under the lead. Set to: Harmony Voice 1 Octave down, Harmony Level 75 %.
 
 ## Good for
 
@@ -62,7 +62,7 @@ There is a live mode with very little delay and a studio mode that follows movin
 | Newer versions are looked for at | [github.com/deadlyAman/keystone](<https://github.com/deadlyAman/keystone>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 62 MB |
-| Package | `klang/keystone`, revision 2 |
+| Package | `klang/keystone`, revision 3 |
 
 ## Before it is installed
 

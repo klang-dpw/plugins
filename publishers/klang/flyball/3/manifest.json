@@ -1,0 +1,361 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/flyball",
+  "revision": 3,
+  "product": {
+    "name": "Flyball",
+    "maker": "FX-Mechanics",
+    "tagline": "An eight band dynamic equalizer that reacts to what it hears.",
+    "summary": "For taming a harsh spot only when it shows up, or making room for a voice or a kick only when it plays. Each of eight bands can stay still or move with the level.",
+    "description": "Bands can cut, boost or expand, listen to the track or to a sidechain, and work on the middle, the sides or one channel.\n\nYou can choose how quickly and in what manner each band follows, with oversampling for the cleanest result. Factory presets give you common starting points.",
+    "features": [
+      "Eight bands, static or dynamic",
+      "Bell, shelf and cut filters",
+      "Compress, expand and upward modes",
+      "External sidechain",
+      "Mid, side, left or right per band",
+      "Oversampling up to four times"
+    ],
+    "categories": [
+      "Dynamic EQ",
+      "EQ",
+      "Dynamics"
+    ],
+    "notes": [
+      "Upward modes with high feedback can behave strongly; it warns you above 50 percent."
+    ],
+    "goodFor": [
+      "Taming a harsh spot only when it appears",
+      "Making room for a voice or kick",
+      "Treating the middle apart from the sides",
+      "Everyday equalizing with up to eight bands"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Freq",
+        "does": "Moves the first band higher up the spectrum."
+      },
+      {
+        "name": "Band 1 Gain",
+        "does": "Boosts the first band's part of the sound."
+      },
+      {
+        "name": "Band 1 Range",
+        "does": "Lets the band's gain move further as the level changes."
+      },
+      {
+        "name": "Band 1 Ratio",
+        "does": "Makes the band react more strongly to the level."
+      },
+      {
+        "name": "Band 1 Mode",
+        "does": "Chooses whether the band compresses, expands or works upwards."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings up more of the equalized sound against the original."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://fx-mechanics.com",
+    "manual": null,
+    "source": "https://github.com/odoare/Flyball"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/odoare/Flyball/blob/v0.1.1/LICENSE",
+      "https://github.com/odoare/Flyball/blob/v0.1.1/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "6cb79d78461c601b6ea99061a60d2c8a1befefa0942ef1a81f518e4176b42b40",
+      "bytes": 90626,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1552,
+      "height": 1032,
+      "alt": "A dark window with a spectrum and three coloured bands bent into it, orange meters at the right, and rows of knobs for filter, dynamics and detection at the bottom.",
+      "caption": "Coloured bands bend with the sound; the chosen one has its settings below.",
+      "credit": "FX-Mechanics (AGPL-3.0)"
+    },
+    {
+      "sha256": "f7f839ca753e27cd3f0e247dbd32f8807c0a27f4c6563b39a92e5a514846ba01",
+      "bytes": 695395,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "28ff67745954032c521a4973c509671edd335c28a629fc398c0127b856bd6db3",
+      "bytes": 693221,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The lows grow and a boxy middle steps back.",
+      "plugin": "Flyball",
+      "version": "0.1.1",
+      "settings": "Band 1 On, Band 1 Type Low shelf, Band 1 Gain +9 dB, Band 2 On, Band 2 Freq 450 Hz, Band 2 Gain -8 dB",
+      "matched": true,
+      "before": "f7f839ca753e27cd3f0e247dbd32f8807c0a27f4c6563b39a92e5a514846ba01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "92059663",
+            "name": "Band 1 On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "422669674",
+            "name": "Band 1 Type",
+            "value": 1,
+            "says": "Low shelf"
+          },
+          {
+            "id": "422259119",
+            "name": "Band 1 Gain",
+            "value": 0.6875,
+            "says": "+9.0 dB"
+          },
+          {
+            "id": "92089454",
+            "name": "Band 2 On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "450874695",
+            "name": "Band 2 Freq",
+            "value": 0.45072752237319946,
+            "says": "450 Hz"
+          },
+          {
+            "id": "450888270",
+            "name": "Band 2 Gain",
+            "value": 0.3333333432674408,
+            "says": "-8.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:464c5942:46584d45"
+      }
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c7bae5c0f3c0dde9d9f209c774ecfa99d2839dae4ceccece6c63d6d2af0c5bdb",
+      "bytes": 383391,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clearer voice",
+      "alt": "Low rumble goes and the words come forward.",
+      "plugin": "Flyball",
+      "version": "0.1.1",
+      "settings": "Band 1 On, Band 1 Type High-pass, Band 1 Freq 250 Hz, Band 2 On, Band 2 Freq 3 kHz, Band 2 Gain +11 dB",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "92059663",
+            "name": "Band 1 On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "422669674",
+            "name": "Band 1 Type",
+            "value": 3,
+            "says": "High-pass"
+          },
+          {
+            "id": "422245544",
+            "name": "Band 1 Freq",
+            "value": 0.3656366765499115,
+            "says": "250 Hz"
+          },
+          {
+            "id": "92089454",
+            "name": "Band 2 On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "450874695",
+            "name": "Band 2 Freq",
+            "value": 0.7253637313842773,
+            "says": "3.00 kHz"
+          },
+          {
+            "id": "450888270",
+            "name": "Band 2 Gain",
+            "value": 0.7291666865348816,
+            "says": "+11.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:464c5942:46584d45"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Flyball",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Flyball.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 14642032,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "com.fx-mechanics.Flyball",
+            "name": "Flyball",
+            "plugin": "Flyball"
+          }
+        ]
+      },
+      {
+        "name": "Flyball.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14655092,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:464c5942:46584d45",
+            "name": "Flyball",
+            "plugin": "Flyball"
+          }
+        ]
+      },
+      {
+        "name": "Flyball.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 14718671,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb46584d45464c5942",
+            "name": "Flyball",
+            "plugin": "Flyball"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26168353,
+          "sha256": "b4c73d05e0105d1b15e93adacdef24fdc5187748407bbbe0dd5c28d649a23924",
+          "url": "https://github.com/odoare/Flyball/releases/download/v0.1.1/Flyball-0.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Flyball.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Flyball.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Flyball.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/odoare/Flyball",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/odoare/Flyball"
+      }
+    ]
+  }
+}

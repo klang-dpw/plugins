@@ -4,7 +4,7 @@
 
 **A tempo delay with ping-pong, tape wear and ducking.**
 
-![A dark window with a large drawing of echoes as blue bars above the middle line and orange bars below, level meters at the right and three panels of knobs.](<2/media/window.webp>)
+![A dark window with a large drawing of echoes as blue bars above the middle line and orange bars below, level meters at the right and three panels of knobs.](<3/media/window.webp>)
 
 *Blue bars show the left echoes and orange bars the right ones, placed in time.*
 
@@ -16,8 +16,8 @@ Wow, drive and a darker chip style voicing add age, and ducking clears space whi
 
 ## Hear it
 
-- **Wandering voice**: [without it](<2/media/wandering-voice-before.flac>), [with it](<2/media/wandering-voice.flac>). The echoes swap sides and waver as they fade. Set to: Mode Ping-pong, Wow & flutter 45%, Tape drive 40%, Feedback 55%.
-- **Guitar slapback**: [without it](<2/media/guitar-slapback-before.flac>), [with it](<2/media/guitar-slapback.flac>). One quick echo sits right behind each note. Set to: Sync Off, Time 110.0 ms, Feedback 10%, Mix 40%.
+- **Wandering voice**: [without it](<3/media/wandering-voice-before.flac>), [with it](<3/media/wandering-voice.flac>). The echoes swap sides and waver as they fade. Set to: Mode Ping-pong, Wow & flutter 45%, Tape drive 40%, Feedback 55%.
+- **Guitar slapback**: [without it](<3/media/guitar-slapback-before.flac>), [with it](<3/media/guitar-slapback.flac>). One quick echo sits right behind each note. Set to: Sync Off, Time 110 ms, Feedback 10%, Mix 40%.
 
 ## Good for
 
@@ -63,7 +63,7 @@ Wow, drive and a darker chip style voicing add age, and ducking clears space whi
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-delay](<https://github.com/hamelatoire-plugins/open-delay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 64 MB |
-| Package | `klang/open-delay`, revision 2 |
+| Package | `klang/open-delay`, revision 3 |
 
 ## Before it is installed
 

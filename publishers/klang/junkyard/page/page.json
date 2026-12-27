@@ -72,9 +72,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "Dark metal panels with yellow warning stripes: a large bitrate dial beside a green readout, a black display with a blue picture of the sound, a row of tape knobs and width, input, mix and output knobs.",
-      "credit": "Klang",
-      "caption": "Codec damage is top left, tape wear below it, and the display shows the sound."
+      "alt": "A black and yellow window: a codec panel reading 56 kbps, a blue picture of the sound cut by red lines, and a tape panel with six knobs below.",
+      "credit": "Junkyard Audio (AGPL-3.0)",
+      "caption": "The red lines in the display are the glitches it tears into the sound."
     }
   ],
   "sounds": [

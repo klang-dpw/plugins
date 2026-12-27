@@ -1,0 +1,357 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/hojt-guitar-amp",
+  "revision": 3,
+  "product": {
+    "name": "Hojt Guitar Amp",
+    "maker": "Højte Audio",
+    "tagline": "A guitar amp and a whole pedal board in one window.",
+    "summary": "For plugging a guitar straight in and finding a sound, clean or heavy, without stacking other effects. Pick an amp, switch on the pedals you want and drag them into the order you like.",
+    "description": "There are sixteen amps of the maker’s own design, each with a cabinet, and pedals from gate, wah and fuzz to delay and reverb. Two amps can run at once, a heavy one and a clean one.\n\nThe cabinets are made in the plugin, and you can load an impulse response of your own instead. A looper, a tuner and a metronome are there for practice.",
+    "features": [
+      "16 amps with their own cabinets",
+      "13 pedals in any order",
+      "Two amps side by side",
+      "Your own cabinet impulse responses",
+      "Looper, tuner and metronome",
+      "Factory presets and your own"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp",
+      "Distortion"
+    ],
+    "notes": [
+      "Saved presets and your cabinet files live in a Hojt Audio folder inside Documents.",
+      "Comes as VST3 and CLAP. There is no Audio Unit.",
+      "The maker says the Mac build has not yet been tried in a DAW.",
+      "Asks GitHub for a newer version when its window opens, about once a day. The OFF switch appears only on the line announcing a new version, and applies to that saved instance."
+    ],
+    "goodFor": [
+      "Plugging in a guitar and finding a sound",
+      "Heavy and clean amps played side by side",
+      "A pedal board in any order",
+      "Practising with looper, tuner and metronome"
+    ],
+    "controls": [
+      {
+        "name": "Amp",
+        "does": "Chooses which of the sixteen amps you play through."
+      },
+      {
+        "name": "Gain",
+        "does": "Drives the amp harder for more distortion."
+      },
+      {
+        "name": "Master",
+        "does": "Raises the amp's level."
+      },
+      {
+        "name": "Drive",
+        "does": "Switches on the drive pedal."
+      },
+      {
+        "name": "Fuzz",
+        "does": "Switches on the fuzz pedal."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more room around the guitar."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hojte.net/hojte-audio/dsp/",
+    "manual": null,
+    "source": "https://github.com/FrankDrebin893/hojte-audio"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/FrankDrebin893/hojte-audio/blob/v0.10.0/LICENSE",
+      "https://github.com/FrankDrebin893/hojte-audio/blob/v0.10.0/NOTICE.md",
+      "https://github.com/FrankDrebin893/hojte-audio/blob/v0.10.0/crates/suite_common/assets/fonts/BebasNeue-OFL.txt",
+      "https://github.com/FrankDrebin893/hojte-audio/blob/v0.10.0/crates/suite_common/assets/fonts/BowlbyOneSC-OFL.txt",
+      "https://github.com/FrankDrebin893/hojte-audio/blob/v0.10.0/crates/suite_common/assets/fonts/IBMPlexMono-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Bebas Neue, Bowlby One SC and IBM Plex Mono fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "0ac5596a5c1a985205d94ae72233ea68dfb0c6d1636c3e8c386c765a14a8cdcb",
+      "bytes": 202390,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 926,
+      "alt": "A studio scene with an amp head marked ROAR and a four-speaker cabinet on a wooden shelf, a red strip with meters and presets on top, and a row of coloured pedals along the bottom joined by cables.",
+      "caption": "The amp and cabinet stand in the middle, with the pedals in a row along the bottom.",
+      "credit": "Højte Audio (GPL-3.0-or-later)"
+    },
+    {
+      "sha256": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "bytes": 266252,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5bc30357afcd1902b093e02d4c817bf8a9f43f5166d283e638788cdb3e0e615e",
+      "bytes": 326392,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Crunch rhythm",
+      "alt": "The dry guitar comes out of an amp with crunch.",
+      "plugin": "Hojt Guitar Amp",
+      "version": "0.10.0",
+      "settings": "Gain 7",
+      "matched": true,
+      "before": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3165055",
+            "name": "Gain",
+            "value": 0.699999988079071,
+            "says": "7.0"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "486f6a74477569746172416d70303033"
+      }
+    },
+    {
+      "sha256": "39e332d7a8dbd76d98bb629812c5f4deab1a6ea3cc26277c8bd61cb94d14f7fe",
+      "bytes": 260901,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1faf5073d3989165e879e9e61a8b32bfe1c9e039f326524705e222d32489eb64",
+      "bytes": 530855,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean and spacious",
+      "alt": "A clean amp with chorus and a reverb tail.",
+      "plugin": "Hojt Guitar Amp",
+      "version": "0.10.0",
+      "settings": "Amp Clear, Chorus On, Reverb On, Reverb Mix 35 %",
+      "matched": true,
+      "before": "39e332d7a8dbd76d98bb629812c5f4deab1a6ea3cc26277c8bd61cb94d14f7fe",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "96708",
+            "name": "Amp",
+            "value": 0,
+            "says": "Clear"
+          },
+          {
+            "id": "1123272472",
+            "name": "Chorus",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "389898092",
+            "name": "Reverb",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1349420655",
+            "name": "Reverb Mix",
+            "value": 0.3499999940395355,
+            "says": "35  %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "486f6a74477569746172416d70303033"
+      }
+    },
+    {
+      "sha256": "fc69bff2737b6a08f87660eda18b69df7cc4bd3c6b91563b28742568339dd90c",
+      "bytes": 268069,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b12d8a085186a736fb01881356337960d6c7a3dd605ece87c6a9e216355d0173",
+      "bytes": 328863,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Fuzz lead",
+      "alt": "The fuzz pedal turns the picking thick and distorted.",
+      "plugin": "Hojt Guitar Amp",
+      "version": "0.10.0",
+      "settings": "Fuzz On, Fuzz Amount 7",
+      "matched": true,
+      "before": "fc69bff2737b6a08f87660eda18b69df7cc4bd3c6b91563b28742568339dd90c",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1649588175",
+            "name": "Fuzz",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "411046463",
+            "name": "Fuzz Amount",
+            "value": 0.699999988079071,
+            "says": "7.0"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "486f6a74477569746172416d70303033"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.10.0",
+    "tag": "v0.10.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Hojt Guitar Amp",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "HojtGuitarAmp.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 94381619,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.guitarpitchshifter.guitar-amp",
+            "name": "Hojt Guitar Amp",
+            "plugin": "Hojt Guitar Amp"
+          }
+        ]
+      },
+      {
+        "name": "HojtGuitarAmp.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 94381619,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "486f6a74477569746172416d70303033",
+            "name": "Hojt Guitar Amp",
+            "plugin": "Hojt Guitar Amp"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 173303087,
+          "sha256": "08678aa153710dc6b99dd56e575063f7a00adb41eef9ac3b40482b6ebbffcb92",
+          "url": "https://github.com/FrankDrebin893/hojte-audio/releases/download/v0.10.0/HojtGuitarAmp-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "HojtGuitarAmp.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "HojtGuitarAmp.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/FrankDrebin893/hojte-audio",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/FrankDrebin893/hojte-audio"
+      }
+    ]
+  }
+}

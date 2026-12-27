@@ -4,9 +4,13 @@
 
 **Learns a noise, then takes it out.**
 
-![A grey-blue window with a large spectrum graph in the middle, a Reduction slider at the left and a Threshold slider at the right, and Learn Noise and Adaptive buttons on top.](<2/media/window.webp>)
+![A grey-blue window with a large spectrum graph in the middle, a Reduction slider at the left and a Threshold slider at the right, and Learn Noise and Adaptive buttons on top.](<3/media/window.webp>)
 
 *The graph shows what comes in, the learned noise and what is left.*
+
+![The same window at work: a grey sound, an orange noise line and a green curve with five points across the graph, and advanced sliders below.](<3/media/maker.webp>)
+
+*Once it has learned the noise, the green curve sets how much goes at each pitch.*
 
 For recordings with hiss, hum or a fan behind them. Play it a moment with only the noise, let it learn that, and turn the noise down.
 
@@ -58,7 +62,7 @@ You can listen to what it takes away, so you hear at once when it starts eating 
 | Newer versions are looked for at | [github.com/lucianodato/noise-repellent](<https://github.com/lucianodato/noise-repellent>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/noise-repellent`, revision 2 |
+| Package | `klang/noise-repellent`, revision 3 |
 
 ## Before it is installed
 

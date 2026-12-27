@@ -4,7 +4,7 @@
 
 **Draw boxes on the spectrum, and give each its own delay.**
 
-![A dark window with a column of numbered coloured regions at the left, a large spectrum split by vertical borders with coloured dots, and pitch, freeze and blur settings for one region below.](<3/media/window.webp>)
+![A dark window with a column of numbered coloured regions at the left, a large spectrum split by vertical borders with coloured dots, and pitch, freeze and blur settings for one region below.](<4/media/window.webp>)
 
 *Each coloured region on the spectrum has its own settings, shown below for the chosen one.*
 
@@ -13,6 +13,11 @@ For echoes that only some of the sound gets. Draw a box around the highs, the me
 Up to eight boxes work at once. How high you draw one matters too: it can keep only the peaks that rise into it, or only what lies beneath them, so a tune and its background can go separate ways.
 
 Inside the loop of a delay each repeat can climb an octave, get dirtier or slide in pitch. A delay can follow your tempo, or be tuned by the notes you play. The dry sound stays whole, and the boxes are added on top of it.
+
+## Hear it
+
+- **Echoed line**: [without it](<4/media/echoed-line-before.flac>), [with it](<4/media/echoed-line.flac>). Echoes answer the line from side to side. Set to: Region 1: 300 Hz to 6 kHz, delay -3 dB, feedback -6 dB.
+- **Smeared drums**: [without it](<4/media/smeared-drums-before.flac>), [with it](<4/media/smeared-drums.flac>). The hits blur into a cloud that hangs behind the beat. Set to: Region 1: up to 12 kHz, blur 1.5 s, delay 0 dB, reverb send -3 dB.
 
 ## Good for
 
@@ -58,7 +63,7 @@ Inside the loop of a delay each repeat can climb an octave, get dirtier or slide
 | Newer versions are looked for at | [github.com/odoare/SpectralDede](<https://github.com/odoare/SpectralDede>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/spectral-dede`, revision 3 |
+| Package | `klang/spectral-dede`, revision 4 |
 
 ## Before it is installed
 

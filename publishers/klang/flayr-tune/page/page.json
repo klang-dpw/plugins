@@ -66,9 +66,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark window with a pitch graph with teal lines above a one-octave keyboard, a large retune speed knob at the right and rows of smaller knobs along the bottom.",
-      "credit": "Klang",
-      "caption": "The graph shows the sung pitch, and the large knob at the right sets the retune speed."
+      "alt": "A dark blue window with a melody drawn as green lines over note names, a keyboard with the scale lit in green below it, and a large retune speed knob at the right.",
+      "credit": "Flayr Labs (AGPL-3.0)",
+      "caption": "The thin line is what was sung, the green one what comes out."
     }
   ],
   "sounds": [

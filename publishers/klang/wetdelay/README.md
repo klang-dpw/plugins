@@ -4,7 +4,7 @@
 
 **A short, grainy delay for slapback and thickening.**
 
-![A dark brushed metal panel with green level meters for input and output, large pale lettering reading WET DELAY, and a row of six time buttons with one lit red.](<2/media/window.webp>)
+![A dark brushed metal panel with green level meters for input and output, large pale lettering reading WET DELAY, and a row of six time buttons with one lit red.](<3/media/window.webp>)
 
 *Six buttons pick the echo time; meters above show what goes in and out.*
 
@@ -16,8 +16,8 @@ There is also a hidden tap tempo: tap the logo to set the time by hand. Few cont
 
 ## Hear it
 
-- **Late voice**: [without it](<2/media/late-voice-before.flac>), [with it](<2/media/late-voice.flac>). Echoes only: the voice comes back grainy, without the dry sound. Set to: Delay Time 120 ms.
-- **Late guitar**: [without it](<2/media/late-guitar-before.flac>), [with it](<2/media/late-guitar.flac>). Echoes only: the guitar arrives late and rougher. Set to: Delay Time 400 ms.
+- **Late voice**: [without it](<3/media/late-voice-before.flac>), [with it](<3/media/late-voice.flac>). Echoes only: the voice comes back grainy, without the dry sound. Set to: Delay Time 120 ms.
+- **Late guitar**: [without it](<3/media/late-guitar-before.flac>), [with it](<3/media/late-guitar.flac>). Echoes only: the guitar arrives late and rougher. Set to: Delay Time 400 ms.
 
 ## Good for
 
@@ -55,7 +55,7 @@ There is also a hidden tap tempo: tap the logo to set the time by hand. Few cont
 | Newer versions are looked for at | [github.com/yonie/WetDelay](<https://github.com/yonie/WetDelay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/wetdelay`, revision 2 |
+| Package | `klang/wetdelay`, revision 3 |
 
 ## Good to know
 

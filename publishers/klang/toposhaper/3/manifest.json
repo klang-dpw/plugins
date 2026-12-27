@@ -1,0 +1,297 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/toposhaper",
+  "revision": 3,
+  "product": {
+    "name": "Toposhaper",
+    "maker": "Ankalot",
+    "tagline": "A distortion that bends the shape between a sound’s own peaks.",
+    "summary": "For distortion that keeps the outline of a sound while its inside changes, from a gentle roundness to full ruin. You draw the bend on a blackboard and watch the result on a small oscilloscope.",
+    "description": "It finds the high and low points of the wave, pins them where they are, and reshapes only what lies between. Threshold decides which points count, so fine detail can stay or turn into texture.\n\nSmoothing calms the parts between the points before they are bent, and folding lets the curve turn back on itself. A few presets show the range.",
+    "features": [
+      "Curve you draw by hand",
+      "Threshold for which peaks are kept",
+      "Two kinds of smoothing",
+      "Optional folding",
+      "Oversampling up to 8 times",
+      "Oscilloscope that marks the pinned points"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Sound design"
+    ],
+    "notes": [
+      "Adds a delay of 2048 samples, so it is better for mixing than for playing through live."
+    ],
+    "goodFor": [
+      "Distortion that keeps a sound's outline",
+      "Gentle roundness on a synth line",
+      "Turning fine detail into texture",
+      "Ruining a loop by hand-drawn curve"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Bends the wave between its peaks more strongly."
+      },
+      {
+        "name": "Threshold",
+        "does": "Keeps only larger peaks fixed, so less detail is preserved."
+      },
+      {
+        "name": "Smooth Mix",
+        "does": "Calms the parts between the peaks more before bending."
+      },
+      {
+        "name": "Smooth Mode",
+        "does": "Chooses between the two kinds of smoothing."
+      },
+      {
+        "name": "Oversampling",
+        "does": "Raises the oversampling rate, up to 8 times."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Ankalot/Toposhaper",
+    "manual": null,
+    "source": "https://github.com/Ankalot/Toposhaper"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Ankalot/Toposhaper/blob/v0.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Caveat and Oswald fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "6a2dec5f77d9e323e9cfc18620157ab5e35c9e284ccfe879237023730789ef1e",
+      "bytes": 140000,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1362,
+      "alt": "A cartoon laboratory with a sleeping cat on a shelf, a green blackboard with a rising curve, three flasks marked Drive, Thresh and Smooth, and an oscilloscope showing a blue wave with dots.",
+      "caption": "Draw the bend on the blackboard; dots on the oscilloscope mark the peaks that stay put.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "e962c57a02e10941a8e5929336408999a1df1cc65df7545b5fef9d56dabba3dc",
+      "bytes": 610941,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Analogue line",
+      "alt": "The tone changes while the line keeps its outline.",
+      "plugin": "Toposhaper",
+      "version": "0.1.0",
+      "settings": "Threshold 0.3",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "602006635",
+            "name": "Threshold",
+            "value": 0.29999998211860657,
+            "says": "0.30"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:54707368:416e6b74"
+      }
+    },
+    {
+      "sha256": "f9cd5bcecaba5de4eeb42e1640afadb6af9ff68722adea8cd668f67c65dd4285",
+      "bytes": 194883,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "597afd4837fdd7f109b67fd3d5f037c11fc9c9c2ec4bdf7b64896ff1b9d5515b",
+      "bytes": 189872,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry bass",
+      "alt": "New edge grows on the bass notes.",
+      "plugin": "Toposhaper",
+      "version": "0.1.0",
+      "settings": "Threshold 0.05",
+      "matched": true,
+      "before": "f9cd5bcecaba5de4eeb42e1640afadb6af9ff68722adea8cd668f67c65dd4285",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "602006635",
+            "name": "Threshold",
+            "value": 0.04999999701976776,
+            "says": "0.05"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:54707368:416e6b74"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-10-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Toposhaper",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Toposhaper.component",
+        "format": "AU",
+        "minimumMacos": "10.11",
+        "bytes": 12093241,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:54707368:416e6b74",
+            "name": "Toposhaper",
+            "plugin": "Toposhaper"
+          }
+        ]
+      },
+      {
+        "name": "Toposhaper.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.11",
+        "bytes": 12343829,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb416e6b7454707368",
+            "name": "Toposhaper",
+            "plugin": "Toposhaper"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5140678,
+          "sha256": "bb9aee8a3cf7c9f288c9fc5ecddd98bf1f40e73131a2fe53313d72f91fb2ecf7",
+          "url": "https://github.com/Ankalot/Toposhaper/releases/download/v0.1.0/Toposhaper-v0.1.0-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5250305,
+          "sha256": "f24b32ee7156adf967873b7ba461263dfeaaaba82fa99b24542ef4b2469ab573",
+          "url": "https://github.com/Ankalot/Toposhaper/releases/download/v0.1.0/Toposhaper-v0.1.0-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Toposhaper.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Toposhaper.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Toposhaper.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Ankalot/Toposhaper",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Ankalot/Toposhaper"
+      }
+    ]
+  }
+}

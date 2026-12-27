@@ -67,9 +67,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A window with a list of twelve empty instrument slots at the left, a wooden stage in a concert hall with seven hall thumbnails, knobs for humanizing and the hall below, and a keyboard.",
-      "credit": "Klang",
-      "caption": "Pick one of seven halls below the stage, then load instruments into the slots."
+      "alt": "A warm brown window: a full orchestra on the stage of a wooden concert hall, a list of loaded instruments at the left, seven halls to choose from, knobs, and a keyboard at the bottom.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "With instruments loaded, the players sit on the stage of the hall you pick."
     }
   ],
   "sounds": []

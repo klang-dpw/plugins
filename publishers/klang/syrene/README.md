@@ -4,9 +4,13 @@
 
 **A whole vocal chain, from tuning to reverb, in one small window.**
 
-![A narrow dark window with a large blue and white orb inside a dial showing a note, a fader on each side, a row of module names and six round knobs at the bottom.](<2/media/window.webp>)
+![A narrow dark window with a large blue and white orb inside a dial showing a note, a fader on each side, a row of module names and six round knobs at the bottom.](<3/media/window.webp>)
 
 *The dial sets tuning amount; pick a module below it to change its knobs.*
+
+![Three dark panels side by side, each with a marbled blue and white dial in a glowing ring and six small knobs below it.](<3/media/maker.webp>)
+
+*Three of its modules: tuning, voice and reverb, each with its own knobs.*
 
 For getting a sung or rapped vocal finished without a row of plugins. Load a preset, set the key, or let it find the key for you, and adjust one module at a time.
 
@@ -16,9 +20,9 @@ Harmonies stay in the key of the song. Echo and reverb duck under the words and 
 
 ## Hear it
 
-- **Hard tuning**: [without it](<2/media/hard-tuning-before.flac>), [with it](<2/media/hard-tuning.flac>). The voice jumps from note to note. Set to: Retune Speed 0 ms, Tune Amount 100%, Humanize 0%.
-- **Octave voices**: [without it](<2/media/octave-voices-before.flac>), [with it](<2/media/octave-voices.flac>). Other octaves sing along with the voice. Set to: Layers On On, Harmony Octaves, Harmony Level 80%.
-- **Echoes between**: [without it](<2/media/echoes-between-before.flac>), [with it](<2/media/echoes-between.flac>). Echoes and reverb fill the gaps between words. Set to: Echo On On, Echo Mix 45%, Reverb Mix 40%, Feedback 50%.
+- **Hard tuning**: [without it](<3/media/hard-tuning-before.flac>), [with it](<3/media/hard-tuning.flac>). The voice jumps from note to note. Set to: Retune Speed 0 ms, Tune Amount 100%, Humanize 0%.
+- **Octave voices**: [without it](<3/media/octave-voices-before.flac>), [with it](<3/media/octave-voices.flac>). Other octaves sing along with the voice. Set to: Layers On, Harmony Octaves, Harmony Level 80%.
+- **Echoes between**: [without it](<3/media/echoes-between-before.flac>), [with it](<3/media/echoes-between.flac>). Echoes and reverb fill the gaps between words. Set to: Echo On, Echo Mix 45%, Reverb Mix 40%, Feedback 50%.
 
 ## Good for
 
@@ -67,7 +71,7 @@ Harmonies stay in the key of the song. Echo and reverb duck under the words and 
 | Newer versions are looked for at | [github.com/xandertaylorx/syrene](<https://github.com/xandertaylorx/syrene>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 29 MB |
-| Package | `klang/syrene`, revision 2 |
+| Package | `klang/syrene`, revision 3 |
 
 ## Before it is installed
 

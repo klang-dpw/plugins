@@ -4,7 +4,7 @@
 
 **Tape echo and spring reverb, side by side in one calm window.**
 
-![A dark grey frame around a pale blue delay half and a pale pink reverb half, each with a large grey knob and several smaller ones. A drawing of coiled springs sits at the top right.](<3/media/window.webp>)
+![A dark grey frame around a pale blue delay half and a pale pink reverb half, each with a large grey knob and several smaller ones. A drawing of coiled springs sits at the top right.](<4/media/window.webp>)
 
 *Delay knobs sit on the blue side, reverb knobs on the pink, with the springs drawn at right.*
 
@@ -16,8 +16,8 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 
 ## Hear it
 
-- **Dub guitar echoes**: [without it](<3/media/spring-tank-guitar-before.flac>), [with it](<3/media/dub-guitar-echoes.flac>). Each phrase repeats behind itself, darker than the original. Set to: Delay Seconds 0.360, Delay Dry/Wet 40.0, Delay Feedback 65.0, Delay Lowpass 3000, Delay Drift 20.0, Reverb Active Off.
-- **Spring tank guitar**: [without it](<3/media/spring-tank-guitar-before.flac>), [with it](<3/media/spring-tank-guitar.flac>). The spring tail that follows the notes. Set to: Delay Dry/Wet 0.0, Reverb Dry/Wet 45.0, Reverb Decay 4.000.
+- **Dub guitar echoes**: [without it](<4/media/spring-tank-guitar-before.flac>), [with it](<4/media/dub-guitar-echoes.flac>). Each phrase repeats behind itself, darker than the original. Set to: Delay Seconds 0.36, Delay Dry/Wet 40, Delay Feedback 65, Delay Lowpass 3000, Delay Drift 20, Reverb Active Off.
+- **Spring tank guitar**: [without it](<4/media/spring-tank-guitar-before.flac>), [with it](<4/media/spring-tank-guitar.flac>). The spring tail that follows the notes. Set to: Delay Dry/Wet 0, Reverb Dry/Wet 45, Reverb Decay 4.
 
 ## Good for
 
@@ -61,7 +61,7 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 | Newer versions are looked for at | [github.com/smiarx/aelapse](<https://github.com/smiarx/aelapse>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/aelapse`, revision 3 |
+| Package | `klang/aelapse`, revision 4 |
 
 ## Before it is installed
 

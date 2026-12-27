@@ -4,7 +4,7 @@
 
 **A physical model of a reel-to-reel machine, from hiss to hysteresis.**
 
-![A dark red window with four grey panels side by side: gain knobs, tape knobs, loss sliders and flutter knobs. A bar along the bottom holds oversampling, mode, mix group and preset choices.](<3/media/window.webp>)
+![A dark red window with four grey panels side by side: gain knobs, tape knobs, loss sliders and flutter knobs. A bar along the bottom holds oversampling, mode, mix group and preset choices.](<4/media/window.webp>)
 
 *Four panels run from gain through tape and playback losses to flutter, each with tabs above.*
 
@@ -16,8 +16,8 @@ Add wow, flutter, dropouts or the chewed sound of a damaged reel when clean is n
 
 ## Hear it
 
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The hits turn rounder and the kit darker. Set to: Tape Drive 0.90, Tape Saturation 0.85, Input Gain 6.00 dB, Tape Speed 7.50.
-- **Worn piano**: [without it](<3/media/worn-piano-before.flac>), [with it](<3/media/worn-piano.flac>). The pitch of the notes drifts and wavers. Set to: Wow Depth 0.90, Flutter Depth 0.60, Tape Speed 3.75.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The hits turn rounder and the kit darker. Set to: Tape Drive 0.9, Tape Saturation 0.85, Input Gain 6 dB, Tape Speed 7.5.
+- **Worn piano**: [without it](<4/media/worn-piano-before.flac>), [with it](<4/media/worn-piano.flac>). The pitch of the notes drifts and wavers. Set to: Wow Depth 0.9, Flutter Depth 0.6, Tape Speed 3.75.
 
 ## Good for
 
@@ -66,7 +66,7 @@ Add wow, flutter, dropouts or the chewed sound of a damaged reel when clean is n
 | Looked at for what it does | A reviewer, version 2.11.4 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/chow-tape-model`, revision 3 |
+| Package | `klang/chow-tape-model`, revision 4 |
 
 ## Good to know
 

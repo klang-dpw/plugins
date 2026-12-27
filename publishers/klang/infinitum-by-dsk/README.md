@@ -4,9 +4,13 @@
 
 **Press play, and a landscape of sound drifts by for hours.**
 
-![A window with a wide view of snowy mountains over a lake, and below it dark blue panels for harmony, a round play button, four large dials, session settings and a keyboard.](<2/media/window.webp>)
+![A window with a wide view of snowy mountains over a lake, and below it dark blue panels for harmony, a round play button, four large dials, session settings and a keyboard.](<3/media/window.webp>)
 
 *Choose a landscape under the view, then turn the four large dials.*
+
+![The same window with a night city in pink and purple rain across the view, the row of landscapes under it, dials, and a keyboard at the bottom.](<3/media/maker.webp>)
+
+*Each landscape is another world to look at: here Neon Rain.*
 
 For ambient music, film and quiet rooms, when you want something that moves but never loops. Choose a mood, press Play, and turn four large knobs from night to day and from room to cathedral.
 
@@ -16,8 +20,8 @@ Each journey starts from a number, and the same number always gives the same one
 
 ## Hear it
 
-- **Pale water**: [listen](<2/media/pale-water.flac>), [the notes](<2/media/pale-water.mid>). Layers come and go by themselves over a held chord. Set to: Pale Lagoon, Fade In 0.1​000000.
-- **Wet streets**: [listen](<2/media/wet-streets.flac>), [the notes](<2/media/wet-streets.mid>). Another mood, following a new chord halfway through. Set to: Rain-Soaked Streets, Fade In 0.1​000000.
+- **Pale water**: [listen](<3/media/pale-water.flac>), [the notes](<3/media/pale-water.mid>). Layers come and go by themselves over a held chord. Set to: Pale Lagoon, Fade In 0.1.
+- **Wet streets**: [listen](<3/media/wet-streets.flac>), [the notes](<3/media/wet-streets.mid>). Another mood, following a new chord halfway through. Set to: Rain-Soaked Streets, Fade In 0.1.
 
 ## Good for
 
@@ -62,7 +66,7 @@ Each journey starts from a number, and the same number always gives the same one
 | Newer versions are looked for at | [github.com/dskmusic/infinitum-by-dsk](<https://github.com/dskmusic/infinitum-by-dsk>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 35 MB |
-| Package | `klang/infinitum-by-dsk`, revision 2 |
+| Package | `klang/infinitum-by-dsk`, revision 3 |
 
 ## Before it is installed
 

@@ -4,19 +4,19 @@
 
 **Four focused reverbs: hall, room, plate and early reflections.**
 
-![A dark grey window titled Dragonfly Hall with a green dragonfly, green knobs, four level faders at the left, a preset list at the top and a decay display in the middle.](<2/media/window.webp>)
+![A dark grey window titled Dragonfly Hall with a green dragonfly, green knobs, four level faders at the left, a preset list at the top and a decay display in the middle.](<3/media/window.webp>)
 
 *The middle display shows how long each frequency rings in the hall.*
 
-![A dark grey window titled Dragonfly Room with a blue dragonfly, blue knobs, four level faders, a preset list and a decay display.](<2/media/window-2.webp>)
+![A dark grey window titled Dragonfly Room with a blue dragonfly, blue knobs, four level faders, a preset list and a decay display.](<3/media/window-2.webp>)
 
 *Pick a room from the list at the top, then adjust size and decay at the left.*
 
-![A dark grey window titled Dragonfly Plate with a yellow dragonfly, dry and wet faders, a decay display, preset and reverb type lists and yellow knobs.](<2/media/window-3.webp>)
+![A dark grey window titled Dragonfly Plate with a yellow dragonfly, dry and wet faders, a decay display, preset and reverb type lists and yellow knobs.](<3/media/window-3.webp>)
 
 *The plate has its presets and three reverb types along the top.*
 
-![A dark grey window titled Dragonfly Early Reflections with an orange dragonfly, dry and wet faders, a list of reflection types and four orange knobs.](<2/media/window-4.webp>)
+![A dark grey window titled Dragonfly Early Reflections with an orange dragonfly, dry and wet faders, a list of reflection types and four orange knobs.](<3/media/window-4.webp>)
 
 *Choose a reflection type in the middle; size, width and the cuts sit at the right.*
 
@@ -28,8 +28,8 @@ Every plugin shows how the decay spreads over frequency and opens with a list of
 
 ## Hear it
 
-- **Voice in a hall**: [without it](<2/media/voice-in-a-hall-before.flac>), [with it](<2/media/voice-in-a-hall.flac>). The voice sits in a hall that rings after each phrase. Set to: Late Level 40.000000 %, Decay 2.800000 s, Size 36.000000 m, Predelay 25.000000 ms.
-- **Dry kit**: [without it](<2/media/dry-kit-before.flac>), [with it](<2/media/dry-kit.flac>). A room appears around the close drums. Set to: Early Level 35.000000 %, Late Level 40.000000 %, Decay 0.900000 s.
+- **Voice in a hall**: [without it](<3/media/voice-in-a-hall-before.flac>), [with it](<3/media/voice-in-a-hall.flac>). The voice sits in a hall that rings after each phrase. Set to: Late Level 40 %, Decay 2.8 s, Size 36 m, Predelay 25 ms.
+- **Dry kit**: [without it](<3/media/dry-kit-before.flac>), [with it](<3/media/dry-kit.flac>). A room appears around the close drums. Set to: Early Level 35 %, Late Level 40 %, Decay 0.9 s.
 
 ## Good for
 
@@ -76,7 +76,7 @@ Every plugin shows how the decay spreads over frequency and opens with a list of
 | Newer versions are looked for at | [github.com/michaelwillis/dragonfly-reverb](<https://github.com/michaelwillis/dragonfly-reverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/dragonfly-reverb`, revision 2 |
+| Package | `klang/dragonfly-reverb`, revision 3 |
 
 ## Before it is installed
 

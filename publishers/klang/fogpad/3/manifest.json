@@ -1,0 +1,293 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fogpad",
+  "revision": 3,
+  "product": {
+    "name": "Fogpad",
+    "maker": "igorski.nl",
+    "tagline": "A reverb you can freeze, pitch, filter and wear down to dust.",
+    "summary": "An ambient reverb whose reflections can be frozen, filtered, pitch-shifted and slowly disintegrated.",
+    "description": "Fogpad is a reverb for texture rather than rooms. Hold a chord in the freeze, detune it, then let the bit crusher and filter eat away at what remains.\n\nThe hand-drawn panel has few labels you will recognise and no wrong settings. Try it as a send on something plain.",
+    "features": [
+      "Freeze for endless reflections",
+      "Pitch shifting of the reverb",
+      "Filter with modulation",
+      "Bit crushing before or after the reverb",
+      "Separate dry and wet levels"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+    ],
+    "goodFor": [
+      "Ambient washes behind a plain part",
+      "Freezing a chord into an endless bed",
+      "Reverb tails that wobble and decay to grit",
+      "Texture as a send, rather than rooms"
+    ],
+    "controls": [
+      {
+        "name": "Size",
+        "does": "Makes the reverb larger."
+      },
+      {
+        "name": "Wet mix",
+        "does": "Adds more reverb."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the reflections endlessly."
+      },
+      {
+        "name": "Wobble",
+        "does": "Makes the reverb's pitch waver more."
+      },
+      {
+        "name": "Filter cutoff",
+        "does": "Raises the filter, letting more highs through."
+      },
+      {
+        "name": "Bother bits",
+        "does": "Crushes the sound into rougher bits."
+      },
+      {
+        "name": "Bother pre/post",
+        "does": "Puts the crushing before or after the reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/download/fogpad",
+    "manual": null,
+    "source": "https://github.com/igorski/fogpad"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/igorski/fogpad/blob/1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2018 Igor Zinken",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d4b14db6a2943581ea79212e1a47dcebea2fb83252657a8879b3e636a56f8743",
+      "bytes": 68572,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1060,
+      "alt": "A black window with hand-drawn lettering, light blue section banners, white ring knobs in two rows and rough blue brush strokes like clouds at the lower right.",
+      "caption": "The sections Mist, Hue, Murk, Bother and Commingle group the knobs, with dry and wet in Commingle.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "93d4608c40e0ee257364495bd34d896fe07803c5a391823fa95ef8409861b048",
+      "bytes": 682269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Washed voice",
+      "alt": "The reverb tail wavers behind the voice.",
+      "plugin": "Fogpad",
+      "version": "1.0.3",
+      "settings": "Size 0.85, Wobble 0.85, Wet mix 0.45, Dry mix 0.75",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1",
+            "name": "Size",
+            "value": 0.85,
+            "says": "0.85 0 - 1"
+          },
+          {
+            "id": "7",
+            "name": "Wobble",
+            "value": 0.85,
+            "says": "0.85 0 - 1"
+          },
+          {
+            "id": "15",
+            "name": "Wet mix",
+            "value": 0.45,
+            "says": "0.45 0 - 1"
+          },
+          {
+            "id": "14",
+            "name": "Dry mix",
+            "value": 0.75,
+            "says": "0.75 0 - 1"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "f2458509cbf4392604c11db7ffffffff"
+      }
+    },
+    {
+      "sha256": "078952ed55aa318dd1e6c8a0a259fc1e4cb1c9eaa6b0b7abd329e1c5d9f37ca6",
+      "bytes": 477444,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Kimiko Ishizaka (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1efe334f8aa7cea4ae3defb87c9e4564c9440bf87bdcfacc802ca45915e84e97",
+      "bytes": 750276,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Crumbling keys",
+      "alt": "The reverb turns grainy and worn.",
+      "plugin": "Fogpad",
+      "version": "1.0.3",
+      "settings": "Size 0.75, Wet mix 0.45, Bother bits 0.65, Bother pre/post Post-reverb mix",
+      "matched": true,
+      "before": "078952ed55aa318dd1e6c8a0a259fc1e4cb1c9eaa6b0b7abd329e1c5d9f37ca6",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1",
+            "name": "Size",
+            "value": 0.75,
+            "says": "0.75 0 - 1"
+          },
+          {
+            "id": "15",
+            "name": "Wet mix",
+            "value": 0.45,
+            "says": "0.45 0 - 1"
+          },
+          {
+            "id": "9",
+            "name": "Bother bits",
+            "value": 0.65,
+            "says": "0.65 0 - 1"
+          },
+          {
+            "id": "12",
+            "name": "Bother pre/post",
+            "value": 0.500125,
+            "says": "Post-reverb mix"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "f2458509cbf4392604c11db7ffffffff"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "1.0.3",
+    "publishedAt": "2025-05-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AUv3",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Fogpad",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "fogpad.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.10",
+        "bytes": 15775688,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "f2458509cbf4392604c11db7ffffffff",
+            "name": "FogPad",
+            "plugin": "Fogpad"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9472202,
+          "sha256": "206bfe64ea8b26067f3d550d24ba6e93f5550c1f588e92c2b3d3128c8ba1dc0a",
+          "url": "https://github.com/igorski/fogpad/releases/download/1.0.3/fogpad.1.0.3_macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "fogpad.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/igorski/fogpad",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/igorski/fogpad"
+      }
+    ]
+  }
+}

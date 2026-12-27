@@ -4,7 +4,7 @@
 
 **A drum machine that keeps finding new grooves.**
 
-![A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.](<2/media/window.webp>)
+![A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.](<3/media/window.webp>)
 
 *Drag the point on the map at the left to change the groove; the pads are on top.*
 
@@ -16,8 +16,8 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 
 ## Hear it
 
-- **Dusty head nod**: [listen](<2/media/dusty-head-nod.flac>), [the notes](<2/media/dusty-head-nod.mid>). The kit plays its own groove, with no keys to follow. Set to: Hip Hop Boom Bap 90s, Sync To Host Off, Internal BPM 92.0 BPM.
-- **Deep dub pulse**: [listen](<2/media/deep-dub-pulse.flac>), [the notes](<2/media/deep-dub-pulse.mid>). Another kit and groove, shifting a little by chance. Set to: Techno Dub Subspace, Sync To Host Off, Internal BPM 122.0 BPM, Topo Chaos 25%.
+- **Dusty head nod**: [listen](<3/media/dusty-head-nod.flac>), [the notes](<3/media/dusty-head-nod.mid>). The kit plays its own groove, with no keys to follow. Set to: Hip Hop Boom Bap 90s, Sync To Host Off, Internal BPM 92 BPM.
+- **Deep dub pulse**: [listen](<3/media/deep-dub-pulse.flac>), [the notes](<3/media/deep-dub-pulse.mid>). Another kit and groove, shifting a little by chance. Set to: Techno Dub Subspace, Sync To Host Off, Internal BPM 122 BPM, Topo Chaos 25%.
 
 ## Good for
 
@@ -67,7 +67,7 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 | Newer versions are looked for at | [github.com/mtyas/mutadrums](<https://github.com/mtyas/mutadrums>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 39 MB |
-| Package | `klang/mutadrums`, revision 2 |
+| Package | `klang/mutadrums`, revision 3 |
 
 ## Before it is installed
 

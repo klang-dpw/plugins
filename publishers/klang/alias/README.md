@@ -4,7 +4,7 @@
 
 **A synth that makes music out of digital folding.**
 
-![A cream window with a wide pink strip of red and blue bars across the top. Below are three panels of red knobs ringed in blue, labelled Rate, Tone and Play.](<2/media/window.webp>)
+![A cream window with a wide pink strip of red and blue bars across the top. Below are three panels of red knobs ringed in blue, labelled Rate, Tone and Play.](<3/media/window.webp>)
 
 *The strip of bars shows each harmonic; the Rate panel at the left does the folding.*
 
@@ -16,8 +16,8 @@ Tie the rate to the note and every key has the same colour; leave it fixed and e
 
 ## Hear it
 
-- **Metal plucks**: [listen](<2/media/metal-plucks.flac>), [the notes](<2/media/metal-plucks.mid>). Each note starts bright and metallic, then dies away. Set to: Rate mode Tracked, Ratio 7.00×, Env amount -2.00 oct, Env decay 300 ms, Decay 500 ms, Sustain 0 %.
-- **Glass pad**: [listen](<2/media/glass-pad.flac>), [the notes](<2/media/glass-pad.mid>). The harmonics slide slowly while each chord is held. Set to: Env amount 0 oct, LFO rate 0.20 Hz, LFO depth 0.80 oct, Attack 700 ms, Release 2.00 s.
+- **Metal plucks**: [listen](<3/media/metal-plucks.flac>), [the notes](<3/media/metal-plucks.mid>). Each note starts bright and metallic, then dies away. Set to: Rate mode Tracked, Ratio 7×, Env amount -2 oct, Env decay 300 ms, Decay 500 ms, Sustain 0 %.
+- **Glass pad**: [listen](<3/media/glass-pad.flac>), [the notes](<3/media/glass-pad.mid>). The harmonics slide slowly while each chord is held. Set to: Env amount 0 oct, LFO rate 0.2 Hz, LFO depth 0.8 oct, Attack 700 ms, Release 2 s.
 
 ## Good for
 
@@ -63,7 +63,7 @@ Tie the rate to the note and every key has the same colour; leave it fixed and e
 | Newer versions are looked for at | [github.com/SpacekidLabs/alias](<https://github.com/SpacekidLabs/alias>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/alias`, revision 2 |
+| Package | `klang/alias`, revision 3 |
 
 ## Good to know
 

@@ -71,5 +71,26 @@
       "caption": "Bend the two curves to shape how the music slows down and winds up again."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Synth winding up",
+      "listen": "The line starts from nothing and climbs to its speed.",
+      "set": [
+        "Mode=Start",
+        "Sync=Off",
+        "Speedup Length=4.00 s"
+      ],
+      "asItIs": true,
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 5.45,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
 }

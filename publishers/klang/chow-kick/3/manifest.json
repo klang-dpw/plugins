@@ -1,0 +1,281 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chow-kick",
+  "revision": 3,
+  "product": {
+    "name": "ChowKick",
+    "maker": "chowdsp",
+    "tagline": "A kick drum synthesizer built from an old drum machine circuit.",
+    "summary": "A dedicated kick drum instrument that shapes a pulse and sends it through a tuned resonant filter, the way early drum machines did.",
+    "description": "ChowKick models how the circuit makes the sound. A pulse with adjustable width, decay and noise hits a resonant filter, and the filter rings as the drum. The two displays show pulse and filter as you tune them.\n\nFollow the keyboard to play bass lines, or fix the pitch for a steady kick. Bounce, tone and tightness take it from soft to hard.",
+    "features": [
+      "Pulse shaper with noise",
+      "Resonant filter with several modes",
+      "Follows incoming notes or a fixed pitch",
+      "Portamento and polyphony",
+      "Tuning support",
+      "Factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums"
+    ],
+    "notes": [
+      "The publisher's installer also places a tuning library in the system Library. The plugin runs without them, and the catalog does not install them."
+    ],
+    "goodFor": [
+      "Kicks built like an early drum machine",
+      "Bass lines that follow the keyboard",
+      "Tuning a kick to your song"
+    ],
+    "controls": [
+      {
+        "name": "Frequency",
+        "does": "Raises the pitch at which the drum rings."
+      },
+      {
+        "name": "Q",
+        "does": "Makes the filter ring longer and clearer."
+      },
+      {
+        "name": "Damping",
+        "does": "Damps the ringing of the filter more."
+      },
+      {
+        "name": "Tight",
+        "does": "Tightens the hit."
+      },
+      {
+        "name": "Bounce",
+        "does": "Adds more bounce to the hit."
+      },
+      {
+        "name": "Tone",
+        "does": "Lets more of the upper end through."
+      },
+      {
+        "name": "Pulse Width [ms]",
+        "does": "Makes the pulse that strikes the filter longer."
+      },
+      {
+        "name": "Noise Amount",
+        "does": "Adds more noise to the strike."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://chowdsp.com/manuals/ChowKickManual.pdf",
+    "source": "https://github.com/Chowdhury-DSP/ChowKick"
+  },
+  "licence": {
+    "plugin": "BSD-3-Clause",
+    "source": "BSD-3-Clause",
+    "texts": [
+      "https://github.com/Chowdhury-DSP/ChowKick/blob/v1.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2020, jatinchowdhury18",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "214330c75b6af53f45fd2f36384efe1e5d61b23be20fa1478375600eb2dd3de5",
+      "bytes": 98774,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1700,
+      "height": 1200,
+      "alt": "A blue-grey window with a pulse display on the left and a filter curve on the right, rows of grey knobs with orange rings, a level slider and a keyboard below.",
+      "caption": "Watch the two displays: the pulse on the left strikes the filter on the right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "7f478ee054dec3c054b3694d28e383c3a8f1ec76e6dece73985d2b9a8ef79cfe",
+      "bytes": 199324,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 365714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Ringing kick",
+      "alt": "A round, pitched kick on each beat.",
+      "plugin": "ChowKick",
+      "version": "1.2.0",
+      "settings": "Frequency 60 Hz, Q 0.7",
+      "matched": true,
+      "before": null,
+      "notes": "114d1fd313b796811491b583ab08f5074319e7fa48345bc84a39bb2f164f9aa5",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1791195831",
+            "name": "Frequency",
+            "value": 0.36730390787124634,
+            "says": "60.00 Hz"
+          },
+          {
+            "id": "108403858",
+            "name": "Q",
+            "value": 0.49643585085868835,
+            "says": "0.70"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4b696b35:43686f77"
+      }
+    },
+    {
+      "sha256": "114d1fd313b796811491b583ab08f5074319e7fa48345bc84a39bb2f164f9aa5",
+      "bytes": 202,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "f26d1a01e3ad942c4ac48e1829b0219325b27ea97a18976b180056ce8aee7eae",
+      "bytes": 211912,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 365714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Bouncing kick",
+      "alt": "The same drum, with a bounce in each hit.",
+      "plugin": "ChowKick",
+      "version": "1.2.0",
+      "settings": "Bouncy",
+      "matched": true,
+      "before": null,
+      "notes": "114d1fd313b796811491b583ab08f5074319e7fa48345bc84a39bb2f164f9aa5",
+      "start": {
+        "program": "Bouncy",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:4b696b35:43686f77"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "publishedAt": "2023-01-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ChowKick",
+        "kind": "instrument",
+        "presets": {
+          "count": 5,
+          "names": [
+            "Bouncy",
+            "Tight",
+            "Tonal",
+            "Wonky Synth"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ChowKick.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 9745769,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4b696b35:43686f77",
+            "name": "ChowKick",
+            "plugin": "ChowKick"
+          }
+        ]
+      },
+      {
+        "name": "ChowKick.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 10236291,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f774b696b35",
+            "name": "ChowKick",
+            "plugin": "ChowKick"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 18907522,
+          "sha256": "de1833ac2bfd7f9d74ba61cb64f3fb7c600de348cba6b46d9c05c8df14d158f7",
+          "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Mac-1.2.0.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ChowKick.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "ChowKick.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Chowdhury-DSP/ChowKick",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Chowdhury-DSP/ChowKick"
+      }
+    ]
+  }
+}

@@ -67,6 +67,13 @@
       "alt": "A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.",
       "credit": "Klang",
       "caption": "Each band has its cut knob on top; the needle shows the harmonics added."
+    },
+    {
+      "file": "maker.webp",
+      "role": "interface",
+      "alt": "The same equalizer in black, with cream knobs and a lit needle meter at the right.",
+      "credit": "Osamuyuu (AGPL-3.0)",
+      "caption": "It also comes in black."
     }
   ],
   "sounds": [

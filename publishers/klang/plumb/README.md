@@ -4,7 +4,7 @@
 
 **Keeps a singer in tune, gently or as a hard effect, with little delay.**
 
-![A dark window in a gold frame, with a brass plumb bob at left, a note graph with sung and corrected pitch in the middle, key buttons below it and three round knobs at lower right.](<2/media/window.webp>)
+![A dark window in a gold frame, with a brass plumb bob at left, a note graph with sung and corrected pitch in the middle, key buttons below it and three round knobs at lower right.](<3/media/window.webp>)
 
 *The graph shows sung and corrected notes beside the swinging plumb bob.*
 
@@ -16,8 +16,8 @@ Three delay modes trade speed for care, the shortest under a millisecond. You wa
 
 ## Hear it
 
-- **Stepped robot voice**: [without it](<2/media/stepped-robot-voice-before.flac>), [with it](<2/media/stepped-robot-voice.flac>). The voice jumps from note to note without sliding. Set to: Speed 0.0​000000, Style 100.0​000000, Humanize 0.0​000000, Flex 0.0​000000.
-- **Another throat**: [without it](<2/media/another-throat-before.flac>), [with it](<2/media/another-throat.flac>). The same melody comes from a different-sounding voice. Set to: Throat 5.0​000000.
+- **Stepped robot voice**: [without it](<3/media/stepped-robot-voice-before.flac>), [with it](<3/media/stepped-robot-voice.flac>). The voice jumps from note to note without sliding. Set to: Speed 0, Style 100, Humanize 0, Flex 0.
+- **Another throat**: [without it](<3/media/another-throat-before.flac>), [with it](<3/media/another-throat.flac>). The same melody comes from a different-sounding voice. Set to: Throat 5.
 
 ## Good for
 
@@ -64,7 +64,7 @@ Three delay modes trade speed for care, the shortest under a millisecond. You wa
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/plumb`, revision 2 |
+| Package | `klang/plumb`, revision 3 |
 
 ## Before it is installed
 

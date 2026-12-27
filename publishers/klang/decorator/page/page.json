@@ -48,9 +48,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A tall brushed steel pedal on a black background with a large Saturation knob, a smaller Volume knob, the name Decorator, a glowing red light and a metal footswitch. An interface level box sits below.",
-      "credit": "Klang",
-      "caption": "Two knobs and a footswitch, with the interface level setting at the bottom."
+      "alt": "A tall brushed metal pedal with a large Saturation knob, a smaller Volume knob, the name Decorator, a red light and a round footswitch.",
+      "credit": "Alex Zarco (GPL-3.0)",
+      "caption": "Two knobs and a footswitch: that is all of it."
     }
   ],
   "sounds": [

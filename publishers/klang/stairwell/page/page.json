@@ -74,6 +74,13 @@
       "alt": "A dark window with a dot plot of early reflections and a bar graph of decay on top, a numbered mode selector at the left, rows of orange-ringed knobs and faders with meters at the right.",
       "credit": "Klang",
       "caption": "Pick one of five spaces at the left; the top graphs show reflections and decay."
+    },
+    {
+      "file": "maker.webp",
+      "role": "interface",
+      "alt": "The same window in amber, with Stairwell chosen at the left, the decay drawn as amber steps on top, and three rows of knobs.",
+      "credit": "FX-Mechanics (AGPL-3.0)",
+      "caption": "Every space has its own colour: this is the concrete stairwell."
     }
   ],
   "sounds": [

@@ -1,0 +1,340 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/lustretx",
+  "revision": 4,
+  "product": {
+    "name": "Lustre TX",
+    "maker": "Holtackers Audio",
+    "tagline": "Quiet saturation for a finished mix: warmth below, air above.",
+    "summary": "For a mix that is clean but a little thin. Red adds presence to the highs, Blue adds weight to the lows, and what they add stays small enough that you feel it more than you hear it.",
+    "description": "The music itself passes nearly untouched. Each colour works on its own part of the sound, and only the harmonics it makes are blended back. Crystal Drive is a gentle soft clip after both.\n\nAuto Gain and Match hold the level still while you turn, so you judge colour and not volume. Tolerance gives left and right the small differences of two real channels.",
+    "features": [
+      "Red for the highs, Blue for the lows, or both",
+      "Crystal Drive, a gentle soft clip",
+      "Auto Gain and Match for fair comparison",
+      "2x, 4x or 8x oversampling",
+      "Dry and wet blend, and a mono check",
+      "Level meters with calibration"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Mastering"
+    ],
+    "notes": [
+      "There is no Audio Unit, so hosts that only load that format cannot use it.",
+      "It delays the sound by 78 milliseconds. The host makes up for it, but it is not for playing live through."
+    ],
+    "goodFor": [
+      "A clean mix that sounds a little thin",
+      "Adding presence to the highs",
+      "Adding weight to the lows",
+      "Comparing colour at a matched level"
+    ],
+    "controls": [
+      {
+        "name": "Red",
+        "does": "Adds more harmonics to the highs."
+      },
+      {
+        "name": "Blue",
+        "does": "Adds more harmonics to the lows, when Blue is on."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes harder into the soft clip, when Crystal Drive is on."
+      },
+      {
+        "name": "Blend",
+        "does": "Brings in more of the processed sound against the dry."
+      },
+      {
+        "name": "Input Trim",
+        "does": "Raises the level going into the colour."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/Sengarion/LustreTX/wiki",
+    "source": "https://github.com/Sengarion/LustreTX"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Sengarion/LustreTX/blob/v3.3.0/LICENSE",
+      "https://github.com/Sengarion/LustreTX/blob/v3.3.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "bf44550bf4f7c56592cfab2088c1d82e4ee0d8a0cb17efda9cd7107e9692643b",
+      "bytes": 43134,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1320,
+      "height": 504,
+      "alt": "A black rack panel in three framed parts: a red input knob on the left, blue, red and cream knobs in the middle, and tall level meters with two more knobs on the right.",
+      "caption": "Blue and Red in the middle set the colour; the cream knob is Drive.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "bytes": 751426,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "0bf37edf039b7c65482e3410762de51da8cdd70a37b7f12c1d8b6aa757316c5e",
+      "bytes": 859924,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Club mix",
+      "alt": "A little more edge on top and weight below.",
+      "plugin": "Lustre TX",
+      "version": "3.3.0",
+      "settings": "Input Trim +24 dB, Blue On, Red 30, Blue 30, Crystal Drive On, Drive 30",
+      "matched": true,
+      "before": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "100358090",
+            "name": "Input Trim",
+            "value": 1,
+            "says": "+24.0 dB"
+          },
+          {
+            "id": "761498585",
+            "name": "Blue On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "112785",
+            "name": "Red",
+            "value": 1,
+            "says": "30"
+          },
+          {
+            "id": "3027034",
+            "name": "Blue",
+            "value": 1,
+            "says": "30"
+          },
+          {
+            "id": "115787408",
+            "name": "Crystal Drive",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1727365094",
+            "name": "Drive",
+            "value": 1,
+            "says": "30"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb486c74614c737478"
+      }
+    },
+    {
+      "sha256": "d0ceaabcdd7179544fa8177f4e7b30a0f2dbbf022a0876127b998a9ab3d77258",
+      "bytes": 767433,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "bainmack (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "6be1fa2b28a4613164d57cfa9139c782f60cacac9cdd5af0e9b3340a8d6b29e5",
+      "bytes": 855678,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Rock band",
+      "alt": "The low end gains a little weight.",
+      "plugin": "Lustre TX",
+      "version": "3.3.0",
+      "settings": "Input Trim +24 dB, Red Off, Blue On, Blue 30, Crystal Drive On, Drive 30",
+      "matched": true,
+      "before": "d0ceaabcdd7179544fa8177f4e7b30a0f2dbbf022a0876127b998a9ab3d77258",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "100358090",
+            "name": "Input Trim",
+            "value": 1,
+            "says": "+24.0 dB"
+          },
+          {
+            "id": "108388944",
+            "name": "Red On",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "761498585",
+            "name": "Blue On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "3027034",
+            "name": "Blue",
+            "value": 1,
+            "says": "30"
+          },
+          {
+            "id": "115787408",
+            "name": "Crystal Drive",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1727365094",
+            "name": "Drive",
+            "value": 1,
+            "says": "30"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb486c74614c737478"
+      }
+    }
+  ],
+  "release": {
+    "version": "3.3.0",
+    "tag": "v3.3.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Lustre TX",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Lustre TX.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 9345122,
+        "reportedVersion": "3.3.0",
+        "components": [
+          {
+            "nativeId": "ch.holtackers.lustretx",
+            "name": "Lustre TX",
+            "plugin": "Lustre TX"
+          }
+        ]
+      },
+      {
+        "name": "Lustre TX.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9355321,
+        "reportedVersion": "3.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb486c74614c737478",
+            "name": "Lustre TX",
+            "plugin": "Lustre TX"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 10284944,
+          "sha256": "887d76679d6d925bcb6a021cb1decab69a15a6a12857c98d882261f1a231fcfa",
+          "url": "https://github.com/Sengarion/LustreTX/releases/download/v3.3.0/Lustre-TX-3.3.0-macOS-Apple-silicon.zip"
+        },
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10928303,
+          "sha256": "f4179382851e7ed6ceadafe6202a493b27b2fd2ed7ae6f4584961cb6182a1ff1",
+          "url": "https://github.com/Sengarion/LustreTX/releases/download/v3.3.0/Lustre-TX-3.3.0-macOS-Intel.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Lustre TX.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Lustre TX.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Sengarion/LustreTX",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Sengarion/LustreTX"
+      }
+    ]
+  }
+}

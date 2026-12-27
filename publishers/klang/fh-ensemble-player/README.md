@@ -4,9 +4,9 @@
 
 **Seats your own instruments on a stage, like an orchestra in a hall.**
 
-![A window with a list of twelve empty instrument slots at the left, a wooden stage in a concert hall with seven hall thumbnails, knobs for humanizing and the hall below, and a keyboard.](<2/media/window.webp>)
+![A warm brown window: a full orchestra on the stage of a wooden concert hall, a list of loaded instruments at the left, seven halls to choose from, knobs, and a keyboard at the bottom.](<3/media/window.webp>)
 
-*Pick one of seven halls below the stage, then load instruments into the slots.*
+*With instruments loaded, the players sit on the stage of the hall you pick.*
 
 For string parts, brass and choirs made from your own samples or instruments. Up to twelve of them play from one MIDI track, each in its seat, in a hall you choose.
 
@@ -55,7 +55,7 @@ Small differences in timing and strength keep the players from sounding like one
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-ensemble-player](<https://github.com/Faderhaus-vst/fh-ensemble-player>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/fh-ensemble-player`, revision 2 |
+| Package | `klang/fh-ensemble-player`, revision 3 |
 
 ## Before it is installed
 

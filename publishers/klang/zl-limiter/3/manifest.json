@@ -1,0 +1,298 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-limiter",
+  "revision": 3,
+  "product": {
+    "name": "ZL Limiter",
+    "maker": "ZL Audio",
+    "tagline": "A true-peak limiter with a clear view of every peak.",
+    "summary": "An early but capable limiter with true-peak control, lookahead, adaptive recovery and a scrolling display of gain reduction and loudness.",
+    "description": "ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.\n\nThe project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.",
+    "features": [
+      "True-peak limiting",
+      "Oversampling up to 32x",
+      "Adjustable lookahead and adaptive recovery",
+      "Channel link control to preserve width",
+      "Scrolling waveform and loudness metering"
+    ],
+    "categories": [
+      "Limiter",
+      "Mastering"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads.",
+      "The project calls this plugin a work in progress."
+    ],
+    "goodFor": [
+      "Raising a master without peaks going over",
+      "Catching stray drum peaks",
+      "Seeing which peaks get limited"
+    ],
+    "controls": [
+      {
+        "name": "Input Gain",
+        "does": "Pushes the sound harder into the limiter."
+      },
+      {
+        "name": "Output Ceiling",
+        "does": "Lets the output peaks reach a higher level."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the limiter's attack stage take longer."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the limiter take longer to let go."
+      },
+      {
+        "name": "Lookahead",
+        "does": "Lets the limiter see peaks further ahead."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zllimiter/",
+    "manual": "https://zl-audio.github.io/plugins/zllimiter/manual/",
+    "source": "https://github.com/ZL-Audio/ZLLimiter"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLLimiter/blob/0.1.0/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "203025aec2824dbd705067366b697d862b7aea9aec59bdf7a479bbe84047b82b",
+      "bytes": 38336,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 742,
+      "alt": "A nearly black window with a toolbar for ceiling and oversampling, a large empty display with level lines, and a small panel of five round knobs at the lower left.",
+      "caption": "Ceiling is set at the top; lookahead, recovery, attack and release sit at the lower left.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "880777caf19a8fdb28a56e71badb62d2f1c8f8ce247d6f59e0473494a0f1e418",
+      "bytes": 782051,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "Peaks are held while the quieter sounds come up.",
+      "plugin": "ZL Limiter",
+      "version": "0.1.0",
+      "settings": "Input Gain 20",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1386281684",
+            "name": "Input Gain",
+            "value": 0.8666666746139526,
+            "says": "20.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4c696d31:5a6c6975"
+      }
+    },
+    {
+      "sha256": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "bytes": 751426,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "21ddc0c31e4a93d4f721a0a1724b3512666d33d7dbceebb19030f5290cec14d4",
+      "bytes": 774354,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Club mix",
+      "alt": "The full mix turns denser and the hits flatten.",
+      "plugin": "ZL Limiter",
+      "version": "0.1.0",
+      "settings": "Input Gain 18, Release 30",
+      "matched": true,
+      "before": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1386281684",
+            "name": "Input Gain",
+            "value": 0.800000011920929,
+            "says": "18.00"
+          },
+          {
+            "id": "1090594823",
+            "name": "Release",
+            "value": 0.12948785722255707,
+            "says": "30.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4c696d31:5a6c6975"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "0.1.0",
+    "publishedAt": "2026-11-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Limiter",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Limiter.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 6895708,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:4c696d31:5a6c6975",
+            "name": "ZL Limiter",
+            "plugin": "ZL Limiter"
+          }
+        ]
+      },
+      {
+        "name": "ZL Limiter.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 6906810,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c69754c696d31",
+            "name": "ZL Limiter",
+            "plugin": "ZL Limiter"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 5890023,
+          "sha256": "f861b93a71076fa2ed58c3a076d5efff27cc570eaea954d2be5a1c74b97d1c9a",
+          "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-x86-64.dmg"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "dmg",
+          "bytes": 5205833,
+          "sha256": "0cb4530042b91ca90ebe8d8a0c07e8890e7cba0fc75f3ee5e5ef328782a8753f",
+          "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.1.0/ZL.Limiter-0.1.0-macOS-arm64.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Limiter.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Limiter.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Limiter.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Limiter.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLLimiter",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLLimiter"
+      }
+    ]
+  }
+}

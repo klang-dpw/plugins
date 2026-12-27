@@ -1,0 +1,345 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-spectrum-equalizer",
+  "revision": 3,
+  "product": {
+    "name": "ZL Spectrum Equalizer",
+    "maker": "ZL Audio",
+    "tagline": "A dynamic equalizer that reacts frequency by frequency.",
+    "summary": "A linear-phase equalizer whose dynamic bands work inside the spectrum, taming resonances where they appear instead of turning down the whole band.",
+    "description": "ZL Spectrum Equalizer looks like its sibling, but its dynamics run in the frequency domain. A dynamic band follows each part of the spectrum on its own, so a harsh note can be controlled while its neighbours stay untouched.\n\nUse it on bright vocals, ringing drums and dense mixes. Resolution, smoothing and tilt decide how surgical it is and how much latency it adds.",
+    "features": [
+      "Up to 24 linear-phase bands",
+      "Per-frequency dynamics with threshold, attack and release",
+      "Ten filter types and five stereo modes",
+      "Selectable spectral resolution",
+      "Side-chain smoothing and tilt"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Spectral"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ],
+    "goodFor": [
+      "Taming harsh notes on bright vocals",
+      "Controlling ringing on drums",
+      "Calming resonances in a dense mix",
+      "Precise linear-phase tone shaping"
+    ],
+    "controls": [
+      {
+        "name": "Freq0",
+        "does": "Moves the first band higher in frequency."
+      },
+      {
+        "name": "Gain0",
+        "does": "Raises the level of the first band."
+      },
+      {
+        "name": "Q0",
+        "does": "Makes the first band narrower."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlspeceq/",
+    "manual": "https://zl-audio.github.io/plugins/zlspeceq/manual/",
+    "source": "https://github.com/ZL-Audio/ZLSpectrumEqualizer"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLSpectrumEqualizer/blob/0.1.2/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "0f5bbfd7f9492a73ac968192029ea0735ee3cda8d7530c6f9d62fd3f533e2f48",
+      "bytes": 32448,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 742,
+      "alt": "A nearly black graph with a thick orange curve over thin coloured band curves and four coloured dots, a frequency scale below and a small toolbar on top.",
+      "caption": "Each coloured dot is a band, and the orange line is their combined curve.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "726b400caa226f0479cc07495c1eca5c11de5c8551e05e0ec970999590951d88",
+      "bytes": 765371,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "bainmack (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7ffeeb2bde5df267e7632085be39e61b9b191d0b19f8d4252a13393499a549ac",
+      "bytes": 716311,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tamed rock mix",
+      "alt": "The harsh upper middle steps back where it sticks out.",
+      "plugin": "ZL Spectrum Equalizer",
+      "version": "0.1.2",
+      "settings": "Band 1: 3 kHz, dynamic, up to -18 dB",
+      "matched": true,
+      "before": "726b400caa226f0479cc07495c1eca5c11de5c8551e05e0ec970999590951d88",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "194881719",
+            "name": "Filter Status0",
+            "value": 2,
+            "says": "On"
+          },
+          {
+            "id": "97695928",
+            "name": "Freq0",
+            "value": 0.6082339286804199,
+            "says": "3000.0"
+          },
+          {
+            "id": "3551",
+            "name": "Q0",
+            "value": 0.44817376136779785,
+            "says": "0.500"
+          },
+          {
+            "id": "1889142321",
+            "name": "Dynamic ON0",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1937950819",
+            "name": "Target Gain0",
+            "value": 0.20000000298023224,
+            "says": "-18.00"
+          },
+          {
+            "id": "1204865991",
+            "name": "Threshold Band (dB)0",
+            "value": 0.30000001192092896,
+            "says": "-20.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53657175:5a6c6975"
+      }
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b03e1182fc0ffb99a54d7764f1fc8b97fd7bcc00c803d1a71d9907fc9dc891cf",
+      "bytes": 587897,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Softer cymbals",
+      "alt": "The bright edge of the cymbals is held back.",
+      "plugin": "ZL Spectrum Equalizer",
+      "version": "0.1.2",
+      "settings": "Band 1: high shelf at 5 kHz, dynamic, up to -20 dB",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "194881719",
+            "name": "Filter Status0",
+            "value": 2,
+            "says": "On"
+          },
+          {
+            "id": "329780399",
+            "name": "Filter Type0",
+            "value": 3,
+            "says": "High Shelf"
+          },
+          {
+            "id": "97695928",
+            "name": "Freq0",
+            "value": 0.6585599184036255,
+            "says": "5000.0"
+          },
+          {
+            "id": "1889142321",
+            "name": "Dynamic ON0",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1937950819",
+            "name": "Target Gain0",
+            "value": 0.1666666716337204,
+            "says": "-20.00"
+          },
+          {
+            "id": "1204865991",
+            "name": "Threshold Band (dB)0",
+            "value": 0.25,
+            "says": "-25.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53657175:5a6c6975"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.2",
+    "tag": "0.1.2",
+    "publishedAt": "2026-11-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Spectrum Equalizer",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Spectrum Equalizer.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 8142617,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "61756678:53657175:5a6c6975",
+            "name": "ZL Spectrum Equalizer",
+            "plugin": "ZL Spectrum Equalizer"
+          }
+        ]
+      },
+      {
+        "name": "ZL Spectrum Equalizer.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 8153707,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c697553657175",
+            "name": "ZL Spectrum Equalizer",
+            "plugin": "ZL Spectrum Equalizer"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 6672487,
+          "sha256": "7a86445b239421cb4c77745494579f675cd7b4dacdf3e0a855ce864cbd1acda3",
+          "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-x86-64.dmg"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "dmg",
+          "bytes": 5808458,
+          "sha256": "bbb1be4f72fda6242a0eb6225291eab2c2204d4286aa2891f1ecc3c1a3c6dca7",
+          "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Spectrum Equalizer.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Spectrum Equalizer.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Spectrum Equalizer.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Spectrum Equalizer.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLSpectrumEqualizer",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer"
+      }
+    ]
+  }
+}

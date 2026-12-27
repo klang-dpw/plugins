@@ -4,7 +4,7 @@
 
 **A delay where every echo plays back at another tape speed.**
 
-![A dark blue window with delay, speed and feedback knobs across the top, a seven-band equalizer at the lower left, and a clip knob with dry and wet faders at the lower right.](<2/media/window.webp>)
+![A dark blue window with delay, speed and feedback knobs across the top, a seven-band equalizer at the lower left, and a clip knob with dry and wet faders at the lower right.](<3/media/window.webp>)
 
 *Delay, speed and feedback are on top; the equalizer below shapes the repeats.*
 
@@ -16,8 +16,8 @@ A seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading s
 
 ## Hear it
 
-- **Climbing voice**: [without it](<2/media/climbing-voice-before.flac>), [with it](<2/media/climbing-voice.flac>). Each echo comes back higher and shorter. Set to: Speed 1.500x, Time 350 ms, Feedback 0.65.
-- **Sinking tabla**: [without it](<2/media/sinking-tabla-before.flac>), [with it](<2/media/sinking-tabla.flac>). The echoes drop in pitch and stretch out. Set to: Speed 0.500x, Time 333 ms, Feedback 0.60.
+- **Climbing voice**: [without it](<3/media/climbing-voice-before.flac>), [with it](<3/media/climbing-voice.flac>). Each echo comes back higher and shorter. Set to: Speed 1.5x, Time 350 ms, Feedback 0.65.
+- **Sinking tabla**: [without it](<3/media/sinking-tabla-before.flac>), [with it](<3/media/sinking-tabla.flac>). The echoes drop in pitch and stretch out. Set to: Speed 0.5x, Time 333 ms, Feedback 0.6.
 
 ## Good for
 
@@ -63,7 +63,7 @@ A seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading s
 | Newer versions are looked for at | [github.com/silvansky/VarispeedDelay](<https://github.com/silvansky/VarispeedDelay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/varispeed-delay`, revision 2 |
+| Package | `klang/varispeed-delay`, revision 3 |
 
 ## Before it is installed
 

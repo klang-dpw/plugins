@@ -4,7 +4,7 @@
 
 **Multiband distortion with deep modulation and a library of sounds.**
 
-![A dark blue window with a frequency display across the top, tabs and four macro knobs below it, and a list of effects at left beside a large Drive knob, a waveform box and two small knobs.](<3/media/window.webp>)
+![A dark blue window with a frequency display across the top, tabs and four macro knobs below it, and a list of effects at left beside a large Drive knob, a waveform box and two small knobs.](<4/media/window.webp>)
 
 *Frequency bands show across the top; the chosen band's effect chain and Drive knob sit below.*
 
@@ -13,6 +13,11 @@ A multiband distortion that splits the spectrum, gives each band its own chain o
 Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the parameters.
 
 A large preset library shows what it can do, and four macros keep a complex patch playable. Choose between several skins, from a warm wooden cabinet to plain line art.
+
+## Hear it
+
+- **Gritty bass**: [without it](<4/media/gritty-bass-before.flac>), [with it](<4/media/gritty-bass.flac>). The clean bass picks up a rough, buzzing edge. Set to: Drive 60.
+- **Crushed beat**: [without it](<4/media/crushed-beat-before.flac>), [with it](<4/media/crushed-beat.flac>). The loop turns coarse, like a very old sampler. Set to: BitDepth 6, DownSample 8.
 
 ## Good for
 
@@ -57,7 +62,7 @@ A large preset library shows what it can do, and four macros keep a complex patc
 | Looked at for what it does | A reviewer, version 2.1.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 85 MB |
-| Package | `klang/fire`, revision 3 |
+| Package | `klang/fire`, revision 4 |
 
 ## Before it is installed
 

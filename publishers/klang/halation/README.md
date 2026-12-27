@@ -4,7 +4,7 @@
 
 **Echo and reverb as one space, with a single slider between them.**
 
-![A dark window with a drawing of a room in the upper half. Below it run a long slider from Delay to Space, a row of pale round knobs, and rows of buttons.](<2/media/window.webp>)
+![A dark window with a drawing of a room in the upper half. Below it run a long slider from Delay to Space, a row of pale round knobs, and rows of buttons.](<3/media/window.webp>)
 
 *The long slider across the middle turns echoes into a room.*
 
@@ -16,9 +16,9 @@ Inside the loop you can switch on shimmer, reverse, grains, a tuned resonator, s
 
 ## Hear it
 
-- **Echoing voice**: [without it](<2/media/echoing-voice-before.flac>), [with it](<2/media/echoing-voice.flac>). Separate tape echoes follow the words. Set to: Delay / Space 0.0​000000, Mix 40.0​000000.
-- **Melting voice**: [without it](<2/media/melting-voice-before.flac>), [with it](<2/media/melting-voice.flac>). The echoes blur into one large room. Set to: Delay / Space 75.0​000000, Mix 40.0​000000, Length 65.0​000000.
-- **Rising synth**: [without it](<2/media/rising-synth-before.flac>), [with it](<2/media/rising-synth.flac>). The tail climbs above the line. Set to: On: shimmer On, Shimmer 70.0​000000, Delay / Space 70.0​000000, Mix 40.0​000000.
+- **Echoing voice**: [without it](<3/media/echoing-voice-before.flac>), [with it](<3/media/echoing-voice.flac>). Separate tape echoes follow the words. Set to: Delay / Space 0, Mix 40.
+- **Melting voice**: [without it](<3/media/melting-voice-before.flac>), [with it](<3/media/melting-voice.flac>). The echoes blur into one large room. Set to: Delay / Space 75, Mix 40, Length 65.
+- **Rising synth**: [without it](<3/media/rising-synth-before.flac>), [with it](<3/media/rising-synth.flac>). The tail climbs above the line. Set to: On: shimmer On, Shimmer 70, Delay / Space 70, Mix 40.
 
 ## Good for
 
@@ -66,7 +66,7 @@ Inside the loop you can switch on shimmer, reverse, grains, a tuned resonator, s
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/halation`, revision 2 |
+| Package | `klang/halation`, revision 3 |
 
 ## Before it is installed
 

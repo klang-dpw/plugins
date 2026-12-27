@@ -4,9 +4,13 @@
 
 **A reverb that climbs from a small room to an endless shimmer.**
 
-![A dark window with a dot plot of early reflections and a bar graph of decay on top, a numbered mode selector at the left, rows of orange-ringed knobs and faders with meters at the right.](<2/media/window.webp>)
+![A dark window with a dot plot of early reflections and a bar graph of decay on top, a numbered mode selector at the left, rows of orange-ringed knobs and faders with meters at the right.](<3/media/window.webp>)
 
 *Pick one of five spaces at the left; the top graphs show reflections and decay.*
+
+![The same window in amber, with Stairwell chosen at the left, the decay drawn as amber steps on top, and three rows of knobs.](<3/media/maker.webp>)
+
+*Every space has its own colour: this is the concrete stairwell.*
 
 For space around voices, guitars and synths, from a tight room to a long wash. Five floors take you from a room through a stairwell, a plate and a hall up to a shimmering top.
 
@@ -16,8 +20,8 @@ A freeze button holds the tail as a pad, and a view of the early reflections and
 
 ## Hear it
 
-- **Voice on plate**: [without it](<2/media/voice-on-plate-before.flac>), [with it](<2/media/voice-on-plate.flac>). A tail follows each sung phrase. Set to: Mode Plate, Mix 40.0, Decay 2.20.
-- **Heavenly guitar**: [without it](<2/media/heavenly-guitar-before.flac>), [with it](<2/media/heavenly-guitar.flac>). A higher shimmer rises out of the long tail. Set to: Mode Heaven, Mix 45.0, Decay 6.00, Shimmer 75.0.
+- **Voice on plate**: [without it](<3/media/voice-on-plate-before.flac>), [with it](<3/media/voice-on-plate.flac>). A tail follows each sung phrase. Set to: Mode Plate, Mix 40, Decay 2.2.
+- **Heavenly guitar**: [without it](<3/media/heavenly-guitar-before.flac>), [with it](<3/media/heavenly-guitar.flac>). A higher shimmer rises out of the long tail. Set to: Mode Heaven, Mix 45, Decay 6, Shimmer 75.
 
 ## Good for
 
@@ -65,7 +69,7 @@ A freeze button holds the tail as a pad, and a view of the early reflections and
 | Newer versions are looked for at | [github.com/odoare/StairwellToHeaven](<https://github.com/odoare/StairwellToHeaven>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/stairwell`, revision 2 |
+| Package | `klang/stairwell`, revision 3 |
 
 ## Before it is installed
 

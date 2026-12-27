@@ -4,7 +4,7 @@
 
 **Two studio tape decks, with real choices of tape and speed.**
 
-![A silver rack panel with two large cream VU meters, a row of drop-down menus for machine, tape speed and tape type among others, and knobs for gain, bias, noise, wow, flutter and filters.](<2/media/window.webp>)
+![A silver rack panel with two large cream VU meters, a row of drop-down menus for machine, tape speed and tape type among others, and knobs for gain, bias, noise, wow, flutter and filters.](<3/media/window.webp>)
 
 *Two VU meters on top, the deck and tape choices beneath, and the knobs below.*
 
@@ -13,6 +13,11 @@ A studio tape machine with Swiss and American deck models, several tape formulat
 TapeMachine 2 asks the questions an engineer would: which deck, which tape, what speed, which equalization standard. The Swiss deck leans precise, the American one fuller, and speeds from slow to 30 inches per second move the low-frequency bump and the top end.
 
 Link input and output to hear more drive at the same level. The advanced page opens calibration, crosstalk, head width and a four-band reproduce equalizer.
+
+## Hear it
+
+- **Studio kit**: [without it](<3/media/studio-kit-before.flac>), [with it](<3/media/studio-kit.flac>). The hits round off and the kit sits closer together. Set to: Input Gain 12, Bias 75, Repro LF 4, Repro HF -4.
+- **Driven bass**: [without it](<3/media/driven-bass-before.flac>), [with it](<3/media/driven-bass.flac>). The bass thickens and its plucks get softer. Set to: Input Gain 12, Bias 15, Calibration 0, Transformer 1.
 
 ## Good for
 
@@ -58,7 +63,7 @@ Link input and output to hear more drive at the same level. The advanced page op
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/tapemachine-2`, revision 2 |
+| Package | `klang/tapemachine-2`, revision 3 |
 
 ## Before it is installed
 

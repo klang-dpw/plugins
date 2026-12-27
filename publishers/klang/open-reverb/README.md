@@ -4,7 +4,7 @@
 
 **A reverb with 29 spaces, from tight rooms to huge drifting ones.**
 
-![A dark blue window with a large decay graph with purple and orange falling lines, tall level meters at the right, and grouped knobs for space, decay, tone and output along the bottom.](<2/media/window.webp>)
+![A dark blue window with a large decay graph with purple and orange falling lines, tall level meters at the right, and grouped knobs for space, decay, tone and output along the bottom.](<3/media/window.webp>)
 
 *The graph draws the early reflections and the tail as decay and damping change.*
 
@@ -16,9 +16,9 @@ Freeze holds the tail for as long as you like, and ducking keeps the reverb out 
 
 ## Hear it
 
-- **Hall voice**: [without it](<2/media/hall-voice-before.flac>), [with it](<2/media/hall-voice.flac>). A dry voice now rings on in a hall. Set to: Mix 45%, Decay 3.50 s.
-- **Gated drums**: [without it](<2/media/gated-drums-before.flac>), [with it](<2/media/gated-drums.flac>). Each hit gets a burst of space that stops short. Set to: Mode Nonlinear, Mix 45%.
-- **Deep piano**: [without it](<2/media/deep-piano-before.flac>), [with it](<2/media/deep-piano.flac>). The notes hang on in a very large space. Set to: Mode Deep Space, Decay 9.00 s, Mix 45%.
+- **Hall voice**: [without it](<3/media/hall-voice-before.flac>), [with it](<3/media/hall-voice.flac>). A dry voice now rings on in a hall. Set to: Mix 45%, Decay 3.5 s.
+- **Gated drums**: [without it](<3/media/gated-drums-before.flac>), [with it](<3/media/gated-drums.flac>). Each hit gets a burst of space that stops short. Set to: Mode Nonlinear, Mix 45%.
+- **Deep piano**: [without it](<3/media/deep-piano-before.flac>), [with it](<3/media/deep-piano.flac>). The notes hang on in a very large space. Set to: Mode Deep Space, Decay 9 s, Mix 45%.
 
 ## Good for
 
@@ -65,7 +65,7 @@ Freeze holds the tail for as long as you like, and ducking keeps the reverb out 
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-reverb](<https://github.com/hamelatoire-plugins/open-reverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 42 MB |
-| Package | `klang/open-reverb`, revision 2 |
+| Package | `klang/open-reverb`, revision 3 |
 
 ## Before it is installed
 

@@ -4,7 +4,7 @@
 
 **Bends pitch and space in three bands, like a sound remembered in a fever.**
 
-![A dark, scratchy window with a pink hand-drawn title. Three chalk triangles, marked low, mid and hi, each hold three round knobs with pink marks. Sliders for bottom and mix and a freeze box sit below.](<2/media/window.webp>)
+![A dark, scratchy window with a pink hand-drawn title. Three chalk triangles, marked low, mid and hi, each hold three round knobs with pink marks. Sliders for bottom and mix and a freeze box sit below.](<3/media/window.webp>)
 
 *The three triangles hold the knobs for low, mid and high; freeze and mix are below.*
 
@@ -16,8 +16,8 @@ Distortion and reverb colour the result, the reverb tail can be frozen and held,
 
 ## Hear it
 
-- **Swaying synth**: [without it](<2/media/swaying-synth-before.flac>), [with it](<2/media/swaying-synth.flac>). The line's pitch sways in lows, mids and highs. Set to: Low LFO even 0.30, Mid LFO even 0.40, Mid LFO odd 0.30, Hi LFO even 0.40.
-- **Drifting voice**: [without it](<2/media/drifting-voice-before.flac>), [with it](<2/media/drifting-voice.flac>). The voice wavers and trails into a room. Set to: Mid LFO even 0.35, Mid LFO odd 0.25, Hi LFO even 0.25, Wet / dry mix 0.70.
+- **Swaying synth**: [without it](<3/media/swaying-synth-before.flac>), [with it](<3/media/swaying-synth.flac>). The line's pitch sways in lows, mids and highs. Set to: Low LFO even 0.3, Mid LFO even 0.4, Mid LFO odd 0.3, Hi LFO even 0.4.
+- **Drifting voice**: [without it](<3/media/drifting-voice-before.flac>), [with it](<3/media/drifting-voice.flac>). The voice wavers and trails into a room. Set to: Mid LFO even 0.35, Mid LFO odd 0.25, Hi LFO even 0.25, Wet / dry mix 0.7.
 
 ## Good for
 
@@ -63,7 +63,7 @@ Distortion and reverb colour the result, the reverb tail can be frozen and held,
 | Newer versions are looked for at | [github.com/igorski/delirion](<https://github.com/igorski/delirion>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/delirion`, revision 2 |
+| Package | `klang/delirion`, revision 3 |
 
 ## Without an installer
 

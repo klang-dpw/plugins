@@ -4,7 +4,7 @@
 
 **A whole bass rig in one window, from tuner to looper.**
 
-![A gold-brown window of dark panels. Coloured pedals run along the top and lower right, a silver amp head with glowing tubes sits in the middle, with a green tuner, level meters, an equalizer and a bottom strip for player, looper and metronome.](<2/media/window.webp>)
+![A gold-brown window of dark panels. Coloured pedals run along the top and lower right, a silver amp head with glowing tubes sits in the middle, with a green tuner, level meters, an equalizer and a bottom strip for player, looper and metronome.](<3/media/window.webp>)
 
 *The amp head sits in the middle, with pedals above and below and the tuner at left.*
 
@@ -16,9 +16,9 @@ For practice there is a player for backing tracks, a four-track looper, a metron
 
 ## Hear it
 
-- **Amp and cabinet**: [without it](<2/media/octave-below-before.flac>), [with it](<2/media/amp-and-cabinet.flac>). The clean direct bass turns into an amp in a room. Set to: Gain 6.0.
-- **Fuzz bass**: [without it](<2/media/fuzz-bass-before.flac>), [with it](<2/media/fuzz-bass.flac>). The notes turn thick and buzzing. Set to: Fuzz On On, Fuzz 75 %.
-- **Octave below**: [without it](<2/media/octave-below-before.flac>), [with it](<2/media/octave-below.flac>). A lower voice follows each note. Set to: Octaver On On, Octaver Sub 90 %.
+- **Amp and cabinet**: [without it](<3/media/octave-below-before.flac>), [with it](<3/media/amp-and-cabinet.flac>). The clean direct bass turns into an amp in a room. Set to: Gain 6.
+- **Fuzz bass**: [without it](<3/media/fuzz-bass-before.flac>), [with it](<3/media/fuzz-bass.flac>). The notes turn thick and buzzing. Set to: Fuzz On, Fuzz 75 %.
+- **Octave below**: [without it](<3/media/octave-below-before.flac>), [with it](<3/media/octave-below.flac>). A lower voice follows each note. Set to: Octaver On, Octaver Sub 90 %.
 
 ## Good for
 
@@ -67,7 +67,7 @@ For practice there is a player for backing tracks, a four-track looper, a metron
 | Newer versions are looked for at | [github.com/Weylland/bass-amp](<https://github.com/Weylland/bass-amp>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/bass-amp`, revision 2 |
+| Package | `klang/bass-amp`, revision 3 |
 
 ## Before it is installed
 

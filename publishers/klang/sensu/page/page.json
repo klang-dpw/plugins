@@ -65,6 +65,13 @@
       "alt": "A pale pink rack panel with a half-open paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.",
       "credit": "Klang",
       "caption": "The fan in the middle opens with the width, between the Width and Attack knobs."
+    },
+    {
+      "file": "maker.webp",
+      "role": "interface",
+      "alt": "The same window in black and gold, with the fan in the middle drawn in blue and gold between two large knobs.",
+      "credit": "Osamuyuu (AGPL-3.0)",
+      "caption": "It also comes in black."
     }
   ],
   "sounds": [

@@ -71,5 +71,52 @@
       "caption": "Each coloured region on the spectrum has its own settings, shown below for the chosen one."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Echoed line",
+      "listen": "Echoes answer the line from side to side.",
+      "set": [
+        "R1 On=On",
+        "R1 Low=300.0 Hz",
+        "R1 High=6.00 kHz",
+        "R1 Delay Level=-3.0 dB",
+        "R1 Fb L=-6.0 dB",
+        "R1 Fb R=-6.0 dB"
+      ],
+      "settings": "Region 1: 300 Hz to 6 kHz, delay -3 dB, feedback -6 dB",
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Smeared drums",
+      "listen": "The hits blur into a cloud that hangs behind the beat.",
+      "set": [
+        "R1 On=On",
+        "R1 High=12.00 kHz",
+        "R1 Blur On=On",
+        "R1 Blur Time=1.50 s",
+        "R1 Delay Level=0.0 dB",
+        "R1 Reverb Send=-3.0 dB"
+      ],
+      "settings": "Region 1: up to 12 kHz, blur 1.5 s, delay 0 dB, reverb send -3 dB",
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
 }

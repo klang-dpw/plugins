@@ -1,0 +1,312 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kiss-of-shame",
+  "revision": 3,
+  "product": {
+    "name": "The Kiss of Shame",
+    "maker": "Eros Marcello",
+    "tagline": "Tape colour, wow and flutter, and the damage of a badly stored reel.",
+    "summary": "For warming up a track or wearing it out, from a gentle drift in pitch to a reel that sounds rescued from a flood. One large knob sets how unsteady the tape is, under a pair of turning reels.",
+    "description": "Pick one of two tape types, push the input, and add hiss or the faint echo that tape picks up from its neighbouring layer. Blend keeps some of the clean signal beside it.\n\nFour kinds of storage, from a studio closet to a hurricane, decide how the tape has aged, and Age sets how far it has gone. Lean on a reel with the mouse for a flange, or double-click the large knob to push the wobble past its normal range.",
+    "features": [
+      "Two tape types",
+      "Wow, flutter and drift on one knob",
+      "Four storage conditions with an Age control",
+      "Hiss, print-through and a dry blend",
+      "Flange by touching the reels",
+      "Reels can be folded away"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Lo-fi",
+      "Saturation"
+    ],
+    "notes": [
+      "Age does nothing until a storage condition is chosen.",
+      "The wobble and the dropouts are random, so two bounces of the same part will not be identical."
+    ],
+    "goodFor": [
+      "A gentle drift in pitch on keys",
+      "Warming a track with tape colour",
+      "Wearing a part out like a damaged reel",
+      "Flanging by hand on the turning reels"
+    ],
+    "controls": [
+      {
+        "name": "Shame",
+        "does": "Makes the tape more unsteady, with more wow, flutter and drift."
+      },
+      {
+        "name": "Input",
+        "does": "Pushes the signal harder onto the tape."
+      },
+      {
+        "name": "Environment",
+        "does": "Chooses how the tape has been stored."
+      },
+      {
+        "name": "Age",
+        "does": "Ages the tape further, once a storage condition is chosen."
+      },
+      {
+        "name": "Hiss",
+        "does": "Adds more tape noise."
+      },
+      {
+        "name": "Blend",
+        "does": "Brings up more of the tape sound against the clean signal."
+      },
+      {
+        "name": "Print Through",
+        "does": "Adds a faint echo from the neighbouring layer of tape."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://the-kiss-of-shame.vercel.app",
+    "manual": null,
+    "source": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/blob/v2.0.1/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c37dbcd020639603205985fc1ff94491740876cfd0139176d761733b19295359",
+      "bytes": 147348,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1406,
+      "alt": "Two large tape reels and a tape head above a dark, rusty panel with red-rimmed knobs, two round level meters and a big knob lit with a red upside-down cross.",
+      "caption": "The big lit knob sets how unsteady the tape is, beneath the two reels.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "2b70760c88af21798dc2753b546972c9329a8b50f4f6475c3f78971546c75031",
+      "bytes": 464013,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "d55376ab3e67323cf250d4cbcbed7ac689a4a0fecc495ac1d945efed928e047a",
+      "bytes": 394875,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Stored piano",
+      "alt": "The piano's pitch drifts and its sound wears thin.",
+      "plugin": "The Kiss Of Shame",
+      "version": "2.0.1",
+      "settings": "Shame 1, Environment Hot Locker, Age 1, Input 0.7",
+      "matched": true,
+      "before": "2b70760c88af21798dc2753b546972c9329a8b50f4f6475c3f78971546c75031",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109399876",
+            "name": "Shame",
+            "value": 1,
+            "says": "1.000"
+          },
+          {
+            "id": "2061578771",
+            "name": "Environment",
+            "value": 3,
+            "says": "Hot Locker"
+          },
+          {
+            "id": "96511",
+            "name": "Age",
+            "value": 1,
+            "says": "1.000"
+          },
+          {
+            "id": "100358090",
+            "name": "Input",
+            "value": 0.7000000476837158,
+            "says": "0.700"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:506c7567:494c6f76"
+      }
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7aa317df5c19e625dbba4ba84bccd912f853b923a55cf3f2939b1354bede8f26",
+      "bytes": 354496,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Hissing guitar",
+      "alt": "Tape hiss and a slight wobble join the guitar.",
+      "plugin": "The Kiss Of Shame",
+      "version": "2.0.1",
+      "settings": "Shame 0.2, Input 0.75, Hiss 0.4",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109399876",
+            "name": "Shame",
+            "value": 0.20000000298023224,
+            "says": "0.200"
+          },
+          {
+            "id": "100358090",
+            "name": "Input",
+            "value": 0.7500000596046448,
+            "says": "0.750"
+          },
+          {
+            "id": "3202849",
+            "name": "Hiss",
+            "value": 0.4000000059604645,
+            "says": "0.400"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:506c7567:494c6f76"
+      }
+    }
+  ],
+  "release": {
+    "version": "2.0.1",
+    "tag": "v2.0.1",
+    "publishedAt": "2026-06-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "The Kiss Of Shame",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "The Kiss Of Shame.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 121004273,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:506c7567:494c6f76",
+            "name": "The Kiss Of Shame",
+            "plugin": "The Kiss Of Shame"
+          }
+        ]
+      },
+      {
+        "name": "The Kiss Of Shame.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 121577016,
+        "reportedVersion": "2.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb494c6f76506c7567",
+            "name": "The Kiss Of Shame",
+            "plugin": "The Kiss Of Shame"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 298956091,
+          "sha256": "83e34af3b01394c2200f5494da81149faaa13e4c0249f761c5f04c266d89246e",
+          "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/releases/download/v2.0.1/TheKissOfShame-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "The Kiss Of Shame.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "The Kiss Of Shame.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2"
+      }
+    ]
+  }
+}

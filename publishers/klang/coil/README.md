@@ -4,7 +4,7 @@
 
 **A synth whose harmonics wind up and spring back.**
 
-![A pale window with sixteen wavy lines stacked across it, the top one orange and the rest black. A long row of vertical sliders in groups runs along the bottom.](<3/media/window.webp>)
+![A pale window with sixteen wavy lines stacked across it, the top one orange and the rest black. A long row of vertical sliders in groups runs along the bottom.](<4/media/window.webp>)
 
 *Each line is one harmonic; the Twist sliders at the lower left move them.*
 
@@ -16,9 +16,9 @@ You can also choose which harmonics exist, squeeze or stretch them, and carve vo
 
 ## Hear it
 
-- **Snapping plucks**: [listen](<3/media/snapping-plucks.flac>), [the notes](<3/media/snapping-plucks.mid>). Each note springs into place as it starts. Set to: Twist env +160, Twist decay 0.25 s, Decay 0.50 s, Sustain 0 %, Release 0.50 s.
-- **Turning pad**: [listen](<3/media/turning-pad.flac>), [the notes](<3/media/turning-pad.mid>). The shimmer keeps turning while each chord is held. Set to: Spin 0.40  Hz, Ripple 60 %, Attack 0.80 s, Release 2.00 s.
-- **Bent bells**: [listen](<3/media/bent-bells.flac>), [the notes](<3/media/bent-bells.mid>). Stretched harmonics ring out like small bells. Set to: Stretch +60, Decay 3.00 s, Sustain 0 %, Release 3.00 s.
+- **Snapping plucks**: [listen](<4/media/snapping-plucks.flac>), [the notes](<4/media/snapping-plucks.mid>). Each note springs into place as it starts. Set to: Twist env +160, Twist decay 0.25 s, Decay 0.5 s, Sustain 0 %, Release 0.5 s.
+- **Turning pad**: [listen](<4/media/turning-pad.flac>), [the notes](<4/media/turning-pad.mid>). The shimmer keeps turning while each chord is held. Set to: Spin 0.4 Hz, Ripple 60 %, Attack 0.8 s, Release 2 s.
+- **Bent bells**: [listen](<4/media/bent-bells.flac>), [the notes](<4/media/bent-bells.mid>). Stretched harmonics ring out like small bells. Set to: Stretch +60, Decay 3 s, Sustain 0 %, Release 3 s.
 
 ## Good for
 
@@ -65,7 +65,7 @@ You can also choose which harmonics exist, squeeze or stretch them, and carve vo
 | Newer versions are looked for at | [github.com/SpacekidLabs/coil](<https://github.com/SpacekidLabs/coil>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/coil`, revision 3 |
+| Package | `klang/coil`, revision 4 |
 
 ## Good to know
 

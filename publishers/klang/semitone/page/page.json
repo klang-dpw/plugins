@@ -61,8 +61,8 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A cream window with a tall black pitch fader at left, a green digital display across the top, three mode buttons, an attack lock button and three small sliders at right.",
-      "credit": "Klang",
+      "alt": "A cream window with a tall fader at the left, a green display reading plus 7 and perfect fifth up, and buttons and small sliders below it.",
+      "credit": "Pedro Seibel (AGPL-3.0)",
       "caption": "The tall fader sets the interval and the green display names it."
     }
   ],

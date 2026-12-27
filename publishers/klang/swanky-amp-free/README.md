@@ -4,7 +4,7 @@
 
 **A tube amplifier that goes from glassy clean to thick drive.**
 
-![A dark grey window in six boxes: levels, cabinet, preamp, staging, power amp and tone, filled with silver knobs, with level meters at the top left and a few red accents.](<2/media/window.webp>)
+![A dark grey window in six boxes: levels, cabinet, preamp, staging, power amp and tone, filled with silver knobs, with level meters at the top left and a few red accents.](<3/media/window.webp>)
 
 *Preamp and power amp are on the left; cabinet, staging and tone on the right.*
 
@@ -16,8 +16,8 @@ A cabinet is built in, with brightness and distance, and can be switched off if 
 
 ## Hear it
 
-- **Glassy guitar**: [without it](<2/media/glassy-guitar-before.flac>), [with it](<2/media/glassy-guitar.flac>). The direct guitar now sounds through an amp and cabinet. Set to: Preamp Drive -0.80, Power Drive -0.60.
-- **Thick drive**: [without it](<2/media/thick-drive-before.flac>), [with it](<2/media/thick-drive.flac>). The same guitar is pushed into thick drive. Set to: Preamp Drive 0.60, Power Drive 0.40, Stages 4.00.
+- **Glassy guitar**: [without it](<3/media/glassy-guitar-before.flac>), [with it](<3/media/glassy-guitar.flac>). The direct guitar now sounds through an amp and cabinet. Set to: Preamp Drive -0.8, Power Drive -0.6.
+- **Thick drive**: [without it](<3/media/thick-drive-before.flac>), [with it](<3/media/thick-drive.flac>). The same guitar is pushed into thick drive. Set to: Preamp Drive 0.6, Power Drive 0.4, Stages 4.
 
 ## Good for
 
@@ -64,7 +64,7 @@ A cabinet is built in, with brightness and distance, and can be switched off if 
 | Newer versions are looked for at | [github.com/resonantdsp/SwankyAmp](<https://github.com/resonantdsp/SwankyAmp>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 106 MB |
-| Package | `klang/swanky-amp-free`, revision 2 |
+| Package | `klang/swanky-amp-free`, revision 3 |
 
 ## Good to know
 

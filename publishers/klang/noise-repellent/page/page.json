@@ -66,6 +66,13 @@
       "alt": "A grey-blue window with a large spectrum graph in the middle, a Reduction slider at the left and a Threshold slider at the right, and Learn Noise and Adaptive buttons on top.",
       "credit": "Klang",
       "caption": "The graph shows what comes in, the learned noise and what is left."
+    },
+    {
+      "file": "maker.webp",
+      "role": "interface",
+      "alt": "The same window at work: a grey sound, an orange noise line and a green curve with five points across the graph, and advanced sliders below.",
+      "credit": "Luciano Dato (GPL-3.0-or-later)",
+      "caption": "Once it has learned the noise, the green curve sets how much goes at each pitch."
     }
   ],
   "sounds": []

@@ -4,7 +4,7 @@
 
 **One red knob that pushes a sound into an old console and rounds its peaks.**
 
-![A worn blue-grey metal plate with a screw in each corner. A large red knob with a numbered scale sits at the left, two black displays with amber digits at the right, under a blue label.](<2/media/window.webp>)
+![A worn blue-grey metal plate with a screw in each corner. A large red knob with a numbered scale sits at the left, two black displays with amber digits at the right, under a blue label.](<3/media/window.webp>)
 
 *Turn the red knob and watch the Clipped display at its right.*
 
@@ -16,8 +16,8 @@ A little weight in the lowest notes and a small difference between left and righ
 
 ## Hear it
 
-- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The sharp hits are rounded and the drums come forward. Set to: Gain +75.00.
-- **Dry bass**: [without it](<2/media/dry-bass-before.flac>), [with it](<2/media/dry-bass.flac>). The bass gets denser as its peaks are rounded. Set to: Gain +60.00.
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The sharp hits are rounded and the drums come forward. Set to: Gain +75.
+- **Dry bass**: [without it](<3/media/dry-bass-before.flac>), [with it](<3/media/dry-bass.flac>). The bass gets denser as its peaks are rounded. Set to: Gain +60.
 
 ## Good for
 
@@ -56,7 +56,7 @@ A little weight in the lowest notes and a small difference between left and righ
 | Newer versions are looked for at | [github.com/Creme74/Clipper-73](<https://github.com/Creme74/Clipper-73>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 29 MB |
-| Package | `klang/clipper-73`, revision 2 |
+| Package | `klang/clipper-73`, revision 3 |
 
 ## Before it is installed
 

@@ -4,7 +4,7 @@
 
 **Run a clean track through worn tape, old vinyl or a telephone.**
 
-![A brown window with two large tape reels, a needle level meter and a small scope at the right, six machine buttons, a row of cream knobs and tabs with more controls.](<2/media/window.webp>)
+![A brown window with two large tape reels, a needle level meter and a small scope at the right, six machine buttons, a row of cream knobs and tabs with more controls.](<3/media/window.webp>)
 
 *Pick one of six machines with the buttons under the reels.*
 
@@ -16,9 +16,9 @@ The tape can be stopped from a button or a MIDI note. Damage follows the song po
 
 ## Hear it
 
-- **Worn cassette**: [without it](<2/media/worn-cassette-before.flac>), [with it](<2/media/worn-cassette.flac>). The piano's pitch wavers as on a tired cassette. Set to: Machine Cassette, Wear 85.0​000000, Wow 0.7​500001, Flutter 0.4​000000.
-- **Phone call**: [without it](<2/media/phone-call-before.flac>), [with it](<2/media/phone-call.flac>). The voice shrinks to a telephone line. Set to: Machine Phone.
-- **Old record**: [without it](<2/media/old-record-before.flac>), [with it](<2/media/old-record.flac>). Crackle and scratches run over the drums. Set to: Machine Vinyl, Crackle 90.0​000000, Scratches 3, Wear 80.0​000000.
+- **Worn cassette**: [without it](<3/media/worn-cassette-before.flac>), [with it](<3/media/worn-cassette.flac>). The piano's pitch wavers as on a tired cassette. Set to: Machine Cassette, Wear 85, Wow 0.75, Flutter 0.4.
+- **Phone call**: [without it](<3/media/phone-call-before.flac>), [with it](<3/media/phone-call.flac>). The voice shrinks to a telephone line. Set to: Machine Phone.
+- **Old record**: [without it](<3/media/old-record-before.flac>), [with it](<3/media/old-record.flac>). Crackle and scratches run over the drums. Set to: Machine Vinyl, Crackle 90, Scratches 3, Wear 80.
 
 ## Good for
 
@@ -68,7 +68,7 @@ The tape can be stopped from a button or a MIDI note. Damage follows the song po
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/tarnish`, revision 2 |
+| Package | `klang/tarnish`, revision 3 |
 
 ## Before it is installed
 

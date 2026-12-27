@@ -1,0 +1,293 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/bombaz",
+  "revision": 3,
+  "product": {
+    "name": "Bombaz",
+    "maker": "audiodev.blog",
+    "tagline": "A simple bass synth with one big pad to shape the sound.",
+    "summary": "For deep, solid bass lines and for adding weight under a kick or another bass. It plays one note at a time, and you shape the tone by dragging a point around a single pad.",
+    "description": "One direction of the pad sets how wide each pulse is and the other how hard it is driven, so you go from a soft low tone to a buzzy one in a single movement.\n\nOctave, fine tune, glide and pitch bend are there for playing it, and little else gets in the way.",
+    "features": [
+      "One note at a time",
+      "XY pad for width and drive",
+      "Octave switch down to two below",
+      "Fine tune up to 100 cents",
+      "Glide and pitch bend of seven semitones"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Bass"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Deep, solid bass lines",
+      "Adding weight under a kick drum",
+      "Shaping bass tone with one gesture"
+    ],
+    "controls": [
+      {
+        "name": "Width",
+        "does": "Changes how wide each pulse of the wave is."
+      },
+      {
+        "name": "Drive",
+        "does": "Drives the pulse harder, from soft towards buzzy."
+      },
+      {
+        "name": "Octave",
+        "does": "Moves the bass up by octaves."
+      },
+      {
+        "name": "Glide",
+        "does": "Slides longer from one note to the next."
+      },
+      {
+        "name": "Tune",
+        "does": "Raises the pitch in fine steps."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiodev.blog/bombaz/",
+    "manual": null,
+    "source": "https://github.com/hollance/bombaz"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hollance/bombaz/blob/v1.0.1/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "3276278b4048aedae61e8b67169a79f58bcd9b370411d83ec04d4a3955c1fb70",
+      "bytes": 32256,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 840,
+      "height": 580,
+      "alt": "A grey textured window with a large square pad holding a pink dot, its axes marked Drive and Width. An octave button and two white knobs, Tuning and Glide, stand at the right.",
+      "caption": "Drag the pink dot: up and down for Drive, side to side for Width.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "b96e5884ab8b122867ce27010866cbbf716903b540e32648c0472ac0568fc02f",
+      "bytes": 251620,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 470204,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Soft floor",
+      "alt": "A soft, low bass that leaves room around it.",
+      "plugin": "Bombaz",
+      "version": "1.0.1",
+      "settings": "Octave 0, Drive 8, Width 50",
+      "matched": true,
+      "before": null,
+      "notes": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1125333424",
+            "name": "Octave",
+            "value": 2,
+            "says": "0"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.07999999821186066,
+            "says": "8.00"
+          },
+          {
+            "id": "113126854",
+            "name": "Width",
+            "value": 0.5,
+            "says": "50.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4262617a:4476626c"
+      }
+    },
+    {
+      "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "bytes": 240,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "33cacfdbae38c81b1cadf75f3b824e9e3365abbce747c1b6b6fa2630181129e6",
+      "bytes": 232199,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 432000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Buzzing bass",
+      "alt": "The same bass, harder and with a buzz on every note.",
+      "plugin": "Bombaz",
+      "version": "1.0.1",
+      "settings": "Octave 0, Drive 85, Width 18",
+      "matched": true,
+      "before": null,
+      "notes": "3baa4f63edeb2009c60dff6546d5572c824bc760abcb78ea5c63c62a143ee823",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1125333424",
+            "name": "Octave",
+            "value": 2,
+            "says": "0"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.8500000238418579,
+            "says": "85.00"
+          },
+          {
+            "id": "113126854",
+            "name": "Width",
+            "value": 0.18000000715255737,
+            "says": "18.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4262617a:4476626c"
+      }
+    },
+    {
+      "sha256": "3baa4f63edeb2009c60dff6546d5572c824bc760abcb78ea5c63c62a143ee823",
+      "bytes": 114,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2026-07-04",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Bombaz",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Bombaz.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 7344160,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756d75:4262617a:4476626c",
+            "name": "Bombaz",
+            "plugin": "Bombaz"
+          }
+        ]
+      },
+      {
+        "name": "Bombaz.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 7328346,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4476626c4262617a",
+            "name": "Bombaz",
+            "plugin": "Bombaz"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15782429,
+          "sha256": "dedcda6319e2d8e66319db54c11a8e5c8587b3e309fae81aa2582f5e66dbb81d",
+          "url": "https://github.com/hollance/bombaz/releases/download/v1.0.1/Bombaz-v1.0.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Bombaz.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "MGCEKGP4Y4"
+        },
+        {
+          "bundle": "Bombaz.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "MGCEKGP4Y4"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hollance/bombaz",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hollance/bombaz"
+      }
+    ]
+  }
+}

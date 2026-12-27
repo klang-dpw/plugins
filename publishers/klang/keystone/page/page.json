@@ -67,9 +67,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A tall black window with blue light rings: key and scale menus at the top, a half-round tuning meter with a red needle, two large knobs and rows of buttons below.",
-      "credit": "Klang",
-      "caption": "The half-round meter shows the note being sung and how far off it is."
+      "alt": "A black window with glowing blue rings: a half-round meter reading A over two large knobs, and beside it note buttons and rows of smaller knobs.",
+      "credit": "deadlyAman (AGPL-3.0)",
+      "caption": "The meter shows the note being sung; the right half opens for the finer settings."
     }
   ],
   "sounds": [

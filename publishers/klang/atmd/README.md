@@ -4,7 +4,7 @@
 
 **A fat three-oscillator mono synth in a wooden case.**
 
-![A synth in a wooden case: a black panel with silver knobs and blue and orange rocker switches, above a long keyboard with two wheels at the left.](<2/media/window.webp>)
+![A synth in a wooden case: a black panel with silver knobs and blue and orange rocker switches, above a long keyboard with two wheels at the left.](<3/media/window.webp>)
 
 *The panel reads left to right: controllers, oscillators, mixer, filter and loudness, output.*
 
@@ -16,8 +16,8 @@ The third oscillator can wobble the pitch or filter instead of sounding. Extra s
 
 ## Hear it
 
-- **Heavy glide**: [listen](<2/media/heavy-glide.flac>), [the notes](<2/media/heavy-glide.mid>). Each bass note slides heavily into the next. Set to: Fat Bass, Glide On, Glide 3.0.
-- **Singing lead**: [listen](<2/media/singing-lead.flac>), [the notes](<2/media/singing-lead.mid>). One voice sings the melody, a note at a time. Set to: Lucky Lead.
+- **Heavy glide**: [listen](<3/media/heavy-glide.flac>), [the notes](<3/media/heavy-glide.mid>). Each bass note slides heavily into the next. Set to: Fat Bass, Glide On, Glide 3.
+- **Singing lead**: [listen](<3/media/singing-lead.flac>), [the notes](<3/media/singing-lead.mid>). One voice sings the melody, a note at a time. Set to: Lucky Lead.
 
 ## Good for
 
@@ -63,7 +63,7 @@ The third oscillator can wobble the pitch or filter instead of sounding. Extra s
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 55 MB |
-| Package | `klang/atmd`, revision 2 |
+| Package | `klang/atmd`, revision 3 |
 
 ## Before it is installed
 

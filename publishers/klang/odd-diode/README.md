@@ -4,7 +4,7 @@
 
 **A distortion with a different diode for each half of the wave.**
 
-![A window in lavender, grey purple and black. Diode buttons sit top and bottom left beside drawings of each half of the wave, with a band of knobs and five harmonic bars across the middle.](<2/media/window.webp>)
+![A window in lavender, grey purple and black. Diode buttons sit top and bottom left beside drawings of each half of the wave, with a band of knobs and five harmonic bars across the middle.](<3/media/window.webp>)
 
 *The top and bottom drawings show how each half of the wave is cut.*
 
@@ -16,8 +16,8 @@ Beside them, five odd harmonics can be mixed in by hand. Boost pushes much harde
 
 ## Hear it
 
-- **Dirty bass**: [without it](<2/media/dirty-bass-before.flac>), [with it](<2/media/dirty-bass.flac>). The clean bass gets a rough, uneven edge. Set to: Drive 24.0 dB.
-- **Snapping drum dirt**: [without it](<2/media/snapping-drum-dirt-before.flac>), [with it](<2/media/snapping-drum-dirt.flac>). The drum hits crunch and bite. Set to: Up diode Silicon, Down diode Snap, Drive 24.0 dB.
+- **Dirty bass**: [without it](<3/media/dirty-bass-before.flac>), [with it](<3/media/dirty-bass.flac>). The clean bass gets a rough, uneven edge. Set to: Drive 24 dB.
+- **Snapping drum dirt**: [without it](<3/media/snapping-drum-dirt-before.flac>), [with it](<3/media/snapping-drum-dirt.flac>). The drum hits crunch and bite. Set to: Up diode Silicon, Down diode Snap, Drive 24 dB.
 
 ## Good for
 
@@ -62,7 +62,7 @@ Beside them, five odd harmonics can be mixed in by hand. Boost pushes much harde
 | Newer versions are looked for at | [github.com/SpacekidLabs/odd-diode](<https://github.com/SpacekidLabs/odd-diode>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 26 MB |
-| Package | `klang/odd-diode`, revision 2 |
+| Package | `klang/odd-diode`, revision 3 |
 
 ## Good to know
 

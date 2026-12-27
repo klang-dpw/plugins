@@ -67,9 +67,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark window with a large spectrum graph in blue-grey lines, a row below for learning the current and reference sounds and matching, and sliders for phase, amount, smoothing and link along the bottom.",
-      "credit": "Klang",
-      "caption": "Learn your sound and the reference in the middle row, then press Match."
+      "alt": "A dark window with a wide graph: two falling lines for the two sounds and a purple curve between them, buttons to learn each below, and a row of sliders at the bottom.",
+      "credit": "Céline Audio (AGPL-3.0)",
+      "caption": "The purple curve is the match it worked out between your sound and the reference."
     }
   ],
   "sounds": []

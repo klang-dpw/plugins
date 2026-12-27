@@ -4,7 +4,7 @@
 
 **A dynamic equalizer that reacts frequency by frequency.**
 
-![A nearly black graph with a thick orange curve over thin coloured band curves and four coloured dots, a frequency scale below and a small toolbar on top.](<2/media/window.webp>)
+![A nearly black graph with a thick orange curve over thin coloured band curves and four coloured dots, a frequency scale below and a small toolbar on top.](<3/media/window.webp>)
 
 *Each coloured dot is a band, and the orange line is their combined curve.*
 
@@ -13,6 +13,11 @@ A linear-phase equalizer whose dynamic bands work inside the spectrum, taming re
 ZL Spectrum Equalizer looks like its sibling, but its dynamics run in the frequency domain. A dynamic band follows each part of the spectrum on its own, so a harsh note can be controlled while its neighbours stay untouched.
 
 Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing and tilt decide how surgical it is and how much latency it adds.
+
+## Hear it
+
+- **Tamed rock mix**: [without it](<3/media/tamed-rock-mix-before.flac>), [with it](<3/media/tamed-rock-mix.flac>). The harsh upper middle steps back where it sticks out. Set to: Band 1: 3 kHz, dynamic, up to -18 dB.
+- **Softer cymbals**: [without it](<3/media/softer-cymbals-before.flac>), [with it](<3/media/softer-cymbals.flac>). The bright edge of the cymbals is held back. Set to: Band 1: high shelf at 5 kHz, dynamic, up to -20 dB.
 
 ## Good for
 
@@ -54,7 +59,7 @@ Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing an
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLSpectrumEqualizer](<https://github.com/ZL-Audio/ZLSpectrumEqualizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/zl-spectrum-equalizer`, revision 2 |
+| Package | `klang/zl-spectrum-equalizer`, revision 3 |
 
 ## Before it is installed
 

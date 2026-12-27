@@ -4,9 +4,9 @@
 
 **A tape saturation pedal for guitar with two knobs and a footswitch.**
 
-![A tall brushed steel pedal on a black background with a large Saturation knob, a smaller Volume knob, the name Decorator, a glowing red light and a metal footswitch. An interface level box sits below.](<2/media/window.webp>)
+![A tall brushed metal pedal with a large Saturation knob, a smaller Volume knob, the name Decorator, a red light and a round footswitch.](<3/media/window.webp>)
 
-*Two knobs and a footswitch, with the interface level setting at the bottom.*
+*Two knobs and a footswitch: that is all of it.*
 
 For giving a guitar the thickness of driven tape, from almost clean to heavy and squashed. It is modelled from ten neural captures of one digital stompbox, so there is nothing to load.
 
@@ -16,8 +16,8 @@ It is a mono effect: a stereo input is summed and the same result comes out on b
 
 ## Hear it
 
-- **Thick guitar**: [without it](<2/media/thick-guitar-before.flac>), [with it](<2/media/thick-guitar.flac>). The clean strum turns dense and squashed. Set to: Saturation 4:00.
-- **Warm bass line**: [without it](<2/media/warm-bass-line-before.flac>), [with it](<2/media/warm-bass-line.flac>). The bass notes grow thicker with tape drive. Set to: Saturation 2:00.
+- **Thick guitar**: [without it](<3/media/thick-guitar-before.flac>), [with it](<3/media/thick-guitar.flac>). The clean strum turns dense and squashed. Set to: Saturation 4:00.
+- **Warm bass line**: [without it](<3/media/warm-bass-line-before.flac>), [with it](<3/media/warm-bass-line.flac>). The bass notes grow thicker with tape drive. Set to: Saturation 2:00.
 
 ## Good for
 
@@ -58,7 +58,7 @@ It is a mono effect: a stereo input is summed and the same result comes out on b
 | Newer versions are looked for at | [github.com/alejandrozarco/decorator](<https://github.com/alejandrozarco/decorator>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 63 MB |
-| Package | `klang/decorator`, revision 2 |
+| Package | `klang/decorator`, revision 3 |
 
 ## Before it is installed
 

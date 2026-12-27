@@ -4,9 +4,13 @@
 
 **A guitar and bass cabinet worked out from its physics, with mics you move by hand.**
 
-![A dark window with a 3D speaker cabinet and a microphone at upper left, front and side plans in the middle, tables of settings on the right and two response graphs along the bottom.](<2/media/window.webp>)
+![A dark window with a 3D speaker cabinet and a microphone at upper left, front and side plans in the middle, tables of settings on the right and two response graphs along the bottom.](<3/media/window.webp>)
 
 *Drag the mic at the left; the graphs below show the response and impedance.*
+
+![A black window with a room drawn in thin lines, a cabinet and two microphones standing in it, the cabinet from the front and side, and graphs along the bottom.](<3/media/maker.webp>)
+
+*Step back from the cabinet, and place it with its microphones in the room.*
 
 For putting an amp sound in a speaker and a room without loading any recordings. Pick a cabinet or build your own, then drag microphones around it.
 
@@ -16,8 +20,8 @@ There are controls for how the speaker is driven by the amp, and the whole setup
 
 ## Hear it
 
-- **Closed cabinet**: [without it](<2/media/open-back-before.flac>), [with it](<2/media/closed-cabinet.flac>). The riff now comes out of a speaker. Set to: Room 15%.
-- **Open back**: [without it](<2/media/open-back-before.flac>), [with it](<2/media/open-back.flac>). An open cabinet in a large room. Set to: Open Back On, Room 75%, Room Size 85%.
+- **Closed cabinet**: [without it](<3/media/open-back-before.flac>), [with it](<3/media/closed-cabinet.flac>). The riff now comes out of a speaker. Set to: Room 15%.
+- **Open back**: [without it](<3/media/open-back-before.flac>), [with it](<3/media/open-back.flac>). An open cabinet in a large room. Set to: Open Back On, Room 75%, Room Size 85%.
 
 ## Good for
 
@@ -65,7 +69,7 @@ There are controls for how the speaker is driven by the amp, and the whole setup
 | Newer versions are looked for at | [github.com/Celine-audio/PHONICS](<https://github.com/Celine-audio/PHONICS>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 50 MB |
-| Package | `klang/phonics`, revision 2 |
+| Package | `klang/phonics`, revision 3 |
 
 ## Before it is installed
 

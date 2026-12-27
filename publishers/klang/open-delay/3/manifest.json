@@ -1,0 +1,338 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/open-delay",
+  "revision": 3,
+  "product": {
+    "name": "Open Delay",
+    "maker": "Hamelatoire",
+    "tagline": "A tempo delay with ping-pong, tape wear and ducking.",
+    "summary": "For slapbacks, dotted eighths and long dubby trails that stay in time with the song. The echoes are drawn on screen, so you can see where each one will land.",
+    "description": "Echoes can run in stereo, bounce from side to side or keep separate left and right times. Filters in the feedback path make every repeat thinner and darker.\n\nWow, drive and a darker chip style voicing add age, and ducking clears space while you play.",
+    "features": [
+      "Stereo, ping-pong and dual modes",
+      "Tempo sync or free time up to 4 s",
+      "Filters in the feedback",
+      "Wow, drive and modulation",
+      "Ducking and width",
+      "Factory and user presets"
+    ],
+    "categories": [
+      "Delay",
+      "Effects",
+      "Lo-fi"
+    ],
+    "notes": [
+      "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ],
+    "goodFor": [
+      "Slapback on a voice or guitar",
+      "Dotted eighths that stay in time",
+      "Long dubby trails with worn repeats",
+      "Echoes that duck while you play"
+    ],
+    "controls": [
+      {
+        "name": "Note",
+        "does": "Chooses the echo's note length when synced to the song."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "High cut",
+        "does": "Raising it keeps the repeats brighter."
+      },
+      {
+        "name": "Wow & flutter",
+        "does": "Makes the pitch of the echoes waver more."
+      },
+      {
+        "name": "Tape drive",
+        "does": "Adds more drive to the echoes."
+      },
+      {
+        "name": "Duck",
+        "does": "Turns the echoes down more while you play."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-delay/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-delay"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hamelatoire-plugins/open-delay/blob/v0.7.0/COPYING"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "f2e0fe861a1561100df6bc07ae429b82ac9a6bdbbbc7e2f2f7bf9819000689d5",
+      "bytes": 41176,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1242,
+      "alt": "A dark window with a large drawing of echoes as blue bars above the middle line and orange bars below, level meters at the right and three panels of knobs.",
+      "caption": "Blue bars show the left echoes and orange bars the right ones, placed in time.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "cb70a647c6797a53761543d2f44810893d0d20dc71036a870f671e2de1c3f12d",
+      "bytes": 558932,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wandering voice",
+      "alt": "The echoes swap sides and waver as they fade.",
+      "plugin": "Open Delay",
+      "version": "0.7.0",
+      "settings": "Mode Ping-pong, Wow & flutter 45%, Tape drive 40%, Feedback 55%",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357091",
+            "name": "Mode",
+            "value": 0.99975,
+            "says": "Ping-pong"
+          },
+          {
+            "id": "1364913297",
+            "name": "Wow & flutter",
+            "value": 0.45,
+            "says": "45%"
+          },
+          {
+            "id": "95852938",
+            "name": "Tape drive",
+            "value": 0.4,
+            "says": "40%"
+          },
+          {
+            "id": "1955982213",
+            "name": "Feedback",
+            "value": 0.578875,
+            "says": "55%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:446c6179:486d6c74"
+      }
+    },
+    {
+      "sha256": "cdcfa331173d0c0c64083dd62e9695be6e06020dbec9b03c515f70f65f304e04",
+      "bytes": 245361,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "51eaced66080e02a32f7614a981f2131c16e0072a725ece8912e3dcb505d8c4e",
+      "bytes": 243362,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Guitar slapback",
+      "alt": "One quick echo sits right behind each note.",
+      "plugin": "Open Delay",
+      "version": "0.7.0",
+      "settings": "Sync Off, Time 110 ms, Feedback 10%, Mix 40%",
+      "matched": true,
+      "before": "cdcfa331173d0c0c64083dd62e9695be6e06020dbec9b03c515f70f65f304e04",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3545755",
+            "name": "Sync",
+            "value": 0.25,
+            "says": "Off"
+          },
+          {
+            "id": "3560141",
+            "name": "Time",
+            "value": 0.4063205,
+            "says": "110.0 ms"
+          },
+          {
+            "id": "1955982213",
+            "name": "Feedback",
+            "value": 0.10525,
+            "says": "10%"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.4,
+            "says": "40%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:446c6179:486d6c74"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.7.0",
+    "tag": "v0.7.0",
+    "publishedAt": "2026-12-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Open Delay",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OpenDelay.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 21140890,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.hamelatoire.delay",
+            "name": "Open Delay",
+            "plugin": "Open Delay"
+          }
+        ]
+      },
+      {
+        "name": "OpenDelay.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22006127,
+        "reportedVersion": "0.7.0",
+        "components": [
+          {
+            "nativeId": "61756678:446c6179:486d6c74",
+            "name": "Open Delay",
+            "plugin": "Open Delay"
+          }
+        ]
+      },
+      {
+        "name": "OpenDelay.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 21140890,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "48616d656c61746f697265446c61795f",
+            "name": "Open Delay",
+            "plugin": "Open Delay"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 38671754,
+          "sha256": "2d3f6b6e65ceb221829e22e592120e672a2ec06f4aed709ecdfd4589ab118e0e",
+          "url": "https://github.com/hamelatoire-plugins/open-delay/releases/download/v0.7.0/open-delay-plugins-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OpenDelay.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenDelay.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenDelay.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hamelatoire-plugins/open-delay",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hamelatoire-plugins/open-delay"
+      }
+    ]
+  }
+}

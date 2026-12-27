@@ -4,7 +4,7 @@
 
 **Thirty kinds of distortion, on the whole sound or band by band.**
 
-![A black and white window of square blocks: the distortion kind at the top, a grid of small sliders at the left, level meters, a curve at the right and a bottom strip.](<2/media/window.webp>)
+![A black and white window of square blocks: the distortion kind at the top, a grid of small sliders at the left, level meters, a curve at the right and a bottom strip.](<3/media/window.webp>)
 
 *The curve at the right shows how the chosen distortion bends the signal.*
 
@@ -16,8 +16,8 @@ Automatic gain keeps the level about where it was, so you hear the change in ton
 
 ## Hear it
 
-- **Tube bass**: [without it](<2/media/tube-bass-before.flac>), [with it](<2/media/tube-bass.flac>). The bass notes gain a rough edge. Set to: Mode Triode Stage, Drive 18.0 dB.
-- **Folded drums**: [without it](<2/media/folded-drums-before.flac>), [with it](<2/media/folded-drums.flac>). The hits fold over themselves into a rough buzz. Set to: Mode Topology Fold, Drive 20.0 dB.
+- **Tube bass**: [without it](<3/media/tube-bass-before.flac>), [with it](<3/media/tube-bass.flac>). The bass notes gain a rough edge. Set to: Mode Triode Stage, Drive 18 dB.
+- **Folded drums**: [without it](<3/media/folded-drums-before.flac>), [with it](<3/media/folded-drums.flac>). The hits fold over themselves into a rough buzz. Set to: Mode Topology Fold, Drive 20 dB.
 
 ## Good for
 
@@ -61,7 +61,7 @@ Automatic gain keeps the level about where it was, so you hear the change in ton
 | Newer versions are looked for at | [github.com/lsooxlla8/default\_distortion](<https://github.com/lsooxlla8/default_distortion>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 52 MB |
-| Package | `klang/default-distortion`, revision 2 |
+| Package | `klang/default-distortion`, revision 3 |
 
 ## Before it is installed
 

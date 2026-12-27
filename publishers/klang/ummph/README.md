@@ -4,7 +4,7 @@
 
 **Crushes a drum room mic until the room breathes.**
 
-![A black stitched leather window with a cream script nameplate, four large knobs in a row, three small knobs below, a metal toggle switch and two level bars at lower right.](<2/media/window.webp>)
+![A black stitched leather window with a cream script nameplate, four large knobs in a row, three small knobs below, a metal toggle switch and two level bars at lower right.](<3/media/window.webp>)
 
 *Four large knobs set crush, drive, tone and mix; the bars show squeeze and output.*
 
@@ -16,8 +16,8 @@ A low cut keeps the kick from making everything duck, and Tone tames bright cymb
 
 ## Hear it
 
-- **Breathing room**: [without it](<2/media/breathing-room-before.flac>), [with it](<2/media/breathing-room.flac>). The room swells up after every hit. Set to: Crush 8.0, Breathe 200 ms.
-- **Blended squeeze**: [without it](<2/media/blended-squeeze-before.flac>), [with it](<2/media/blended-squeeze.flac>). The kit gets denser while the untouched hits remain. Set to: Crush 8.0, Smash Off, Mix 60 %.
+- **Breathing room**: [without it](<3/media/breathing-room-before.flac>), [with it](<3/media/breathing-room.flac>). The room swells up after every hit. Set to: Crush 8, Breathe 200 ms.
+- **Blended squeeze**: [without it](<3/media/blended-squeeze-before.flac>), [with it](<3/media/blended-squeeze.flac>). The kit gets denser while the untouched hits remain. Set to: Crush 8, Smash Off, Mix 60 %.
 
 ## Good for
 
@@ -62,7 +62,7 @@ A low cut keeps the kick from making everything duck, and Tone tames bright cymb
 | Newer versions are looked for at | [github.com/rafetangorra-tech/ummph](<https://github.com/rafetangorra-tech/ummph>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/ummph`, revision 2 |
+| Package | `klang/ummph`, revision 3 |
 
 ## Good to know
 

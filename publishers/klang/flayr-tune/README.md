@@ -4,9 +4,9 @@
 
 **Pitch correction with a note-by-note drawing mode.**
 
-![A dark window with a pitch graph with teal lines above a one-octave keyboard, a large retune speed knob at the right and rows of smaller knobs along the bottom.](<2/media/window.webp>)
+![A dark blue window with a melody drawn as green lines over note names, a keyboard with the scale lit in green below it, and a large retune speed knob at the right.](<3/media/window.webp>)
 
-*The graph shows the sung pitch, and the large knob at the right sets the retune speed.*
+*The thin line is what was sung, the green one what comes out.*
 
 For tuning a vocal on the fly, subtly or as a hard effect, and for fixing single notes by hand. Choose the key and how quickly it pulls toward it.
 
@@ -16,8 +16,8 @@ Graph mode records the pitch along your song so you can draw, slide or drag note
 
 ## Hear it
 
-- **Stepped voice**: [without it](<2/media/stepped-voice-before.flac>), [with it](<2/media/stepped-voice.flac>). The slides between notes turn into sudden steps. Set to: Retune Speed 0.0.
-- **Reshaped voice**: [without it](<2/media/reshaped-voice-before.flac>), [with it](<2/media/reshaped-voice.flac>). The voice changes character while singing the same notes. Set to: Formant Shift 4.0.
+- **Stepped voice**: [without it](<3/media/stepped-voice-before.flac>), [with it](<3/media/stepped-voice.flac>). The slides between notes turn into sudden steps. Set to: Retune Speed 0.
+- **Reshaped voice**: [without it](<3/media/reshaped-voice-before.flac>), [with it](<3/media/reshaped-voice.flac>). The voice changes character while singing the same notes. Set to: Formant Shift 4.
 
 ## Good for
 
@@ -64,7 +64,7 @@ Graph mode records the pitch along your song so you can draw, slide or drag note
 | Newer versions are looked for at | [github.com/FlayrLabs/flayr-tune](<https://github.com/FlayrLabs/flayr-tune>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/flayr-tune`, revision 2 |
+| Package | `klang/flayr-tune`, revision 3 |
 
 ## Good to know
 

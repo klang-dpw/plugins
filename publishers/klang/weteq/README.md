@@ -4,7 +4,7 @@
 
 **A four band equalizer in the spirit of a classic mixing desk.**
 
-![A tall dark panel with screws in its corners, green and yellow level meters at upper left, a red gain knob and two white filter knobs below, and red, green, blue and black band knobs at right.](<2/media/window.webp>)
+![A tall dark panel with screws in its corners, green and yellow level meters at upper left, a red gain knob and two white filter knobs below, and red, green, blue and black band knobs at right.](<3/media/window.webp>)
 
 *Each colour at right is one band, with gain beside frequency.*
 
@@ -16,7 +16,8 @@ Saturation and a little crosstalk add to the desk feel, and it adds no delay. It
 
 ## Hear it
 
-- **Reshaped studio drums**: [without it](<2/media/reshaped-studio-drums-before.flac>), [with it](<2/media/reshaped-studio-drums.flac>). The lows and highs rise while the boxy middle drops. Set to: LF Gain +6.1 dB, LMF Gain -7.0 dB, HF Gain +6.1 dB.
+- **Reshaped studio drums**: [without it](<3/media/reshaped-studio-drums-before.flac>), [with it](<3/media/reshaped-studio-drums.flac>). The lows and highs rise while the boxy middle drops. Set to: LF Gain +6.1 dB, LMF Gain -7 dB, HF Gain +6.1 dB.
+- **Telephone mix**: [without it](<3/media/telephone-mix-before.flac>), [with it](<3/media/telephone-mix.flac>). Only the narrow middle of the song is left. Set to: HPF 589 Hz, LPF 2.97 kHz, HMF Gain +8.9 dB.
 
 ## Good for
 
@@ -62,7 +63,7 @@ Saturation and a little crosstalk add to the desk feel, and it adds no delay. It
 | Newer versions are looked for at | [github.com/yonie/WetEQ](<https://github.com/yonie/WetEQ>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/weteq`, revision 2 |
+| Package | `klang/weteq`, revision 3 |
 
 ## Good to know
 

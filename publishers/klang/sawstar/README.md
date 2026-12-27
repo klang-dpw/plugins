@@ -4,7 +4,7 @@
 
 **A straightforward synthesizer for trance leads, pads and plucks.**
 
-![A dark blue window with columns for oscillators, mixer, filter, two envelopes, effects and an output meter, and a keyboard along the bottom.](<2/media/window.webp>)
+![A dark blue window with columns for oscillators, mixer, filter, two envelopes, effects and an output meter, and a keyboard along the bottom.](<3/media/window.webp>)
 
 *Read it left to right, from the oscillators through filter and envelopes to effects and output.*
 
@@ -16,8 +16,8 @@ Chorus, delay, reverb and stereo width are built in. The preset browser explains
 
 ## Hear it
 
-- **Trance pluck**: [listen](<2/media/trance-pluck.flac>), [the notes](<2/media/trance-pluck.mid>). Short bright notes echo behind the line. Set to: Cutoff 900.00 Hz, Env Amount 36.000 st, F Decay 180.00 ms, Decay 220.00 ms, Sustain 0.100 ratio, Mix 60.000 %, Delay On.
-- **Soft wide pad**: [listen](<2/media/soft-wide-pad.flac>), [the notes](<2/media/soft-wide-pad.mid>). Stacked, detuned chords swell in slowly. Set to: Attack 700.00 ms, Release 1500.00 ms, Mix 70.000 %, Cutoff 3000.00 Hz, Chorus On, Reverb On.
+- **Trance pluck**: [listen](<3/media/trance-pluck.flac>), [the notes](<3/media/trance-pluck.mid>). Short bright notes echo behind the line. Set to: Cutoff 900 Hz, Env Amount 36 st, F Decay 180 ms, Decay 220 ms, Sustain 0.1 ratio, Mix 60 %, Delay On.
+- **Soft wide pad**: [listen](<3/media/soft-wide-pad.flac>), [the notes](<3/media/soft-wide-pad.mid>). Stacked, detuned chords swell in slowly. Set to: Attack 700 ms, Release 1500 ms, Mix 70 %, Cutoff 3000 Hz, Chorus On, Reverb On.
 
 ## Good for
 
@@ -67,7 +67,7 @@ Chorus, delay, reverb and stereo width are built in. The preset browser explains
 | Newer versions are looked for at | [github.com/RobCZart82/SAWSTAR](<https://github.com/RobCZart82/SAWSTAR>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 5 MB |
-| Package | `klang/sawstar`, revision 2 |
+| Package | `klang/sawstar`, revision 3 |
 
 ## Before it is installed
 

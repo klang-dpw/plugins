@@ -1,0 +1,384 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/syrene",
+  "revision": 3,
+  "product": {
+    "name": "Syrene",
+    "maker": "Xander Taylor",
+    "tagline": "A whole vocal chain, from tuning to reverb, in one small window.",
+    "summary": "For getting a sung or rapped vocal finished without a row of plugins. Load a preset, set the key, or let it find the key for you, and adjust one module at a time.",
+    "description": "Seven modules follow each other: tuning, voice shaping, harmonies, dynamics, warmth, echo and reverb. The tuning can be so gentle that slides and vibrato survive, or as hard and robotic as you like.\n\nHarmonies stay in the key of the song. Echo and reverb duck under the words and come up in the gaps. A live mode keeps the delay short while recording, and a studio mode is there for mixing.",
+    "features": [
+      "Tuning with 11 scales and a key finder",
+      "Harmonies that follow the key",
+      "Compressor, de-esser, gate and a level rider",
+      "Fourteen reverbs and five echoes",
+      "135 presets, many for one module alone",
+      "Live and studio modes"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch",
+      "Reverb"
+    ],
+    "notes": [
+      "It delays the sound by 3 milliseconds in live mode and 12 in studio mode."
+    ],
+    "goodFor": [
+      "Finishing a sung or rapped vocal",
+      "Hard, robotic tuning as an effect",
+      "Harmonies from a single voice",
+      "Echo that stays out of the words"
+    ],
+    "controls": [
+      {
+        "name": "Tune Amount",
+        "does": "Pulls the voice more strongly towards the notes."
+      },
+      {
+        "name": "Retune Speed",
+        "does": "Lets the voice reach each note more slowly."
+      },
+      {
+        "name": "Compress",
+        "does": "Evens out the voice more."
+      },
+      {
+        "name": "De-Ess",
+        "does": "Softens sharp s sounds more."
+      },
+      {
+        "name": "Warmth",
+        "does": "Adds more saturation."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb."
+      },
+      {
+        "name": "Harmony Level",
+        "does": "Makes the added harmonies louder."
+      },
+      {
+        "name": "Echo Mix",
+        "does": "Adds more echo."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://xandertaylorx.github.io/syrene/",
+    "manual": null,
+    "source": "https://github.com/xandertaylorx/syrene"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/xandertaylorx/syrene/blob/v1.1.0/LICENSE",
+      "https://github.com/xandertaylorx/syrene/blob/v1.1.0/Assets/Geist-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Geist font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1bc992da52e8ac64688f39c3c55e4e4e22f16abc3d184b1c28b778cc1c8b8493",
+      "bytes": 53424,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 880,
+      "height": 1528,
+      "alt": "A narrow dark window with a large blue and white orb inside a dial showing a note, a fader on each side, a row of module names and six round knobs at the bottom.",
+      "caption": "The dial sets tuning amount; pick a module below it to change its knobs.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "d92e9962d5be0754c4c670d596e7e61f8c5a43085fb57c70a29117e846ddfe38",
+      "bytes": 169016,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2752,
+      "height": 1584,
+      "alt": "Three dark panels side by side, each with a marbled blue and white dial in a glowing ring and six small knobs below it.",
+      "caption": "Three of its modules: tuning, voice and reverb, each with its own knobs.",
+      "credit": "Xander Taylor (AGPL-3.0)"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ab0a2662d9b6cf9d7429c004fc7cb347e9ef8656bad8c4991748569ca8cf35b4",
+      "bytes": 555154,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Hard tuning",
+      "alt": "The voice jumps from note to note.",
+      "plugin": "Syrene",
+      "version": "1.1.0",
+      "settings": "Retune Speed 0 ms, Tune Amount 100%, Humanize 0%",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "516557120",
+            "name": "Retune Speed",
+            "value": 0,
+            "says": "0 ms"
+          },
+          {
+            "id": "463103615",
+            "name": "Tune Amount",
+            "value": 1,
+            "says": "100%"
+          },
+          {
+            "id": "506554918",
+            "name": "Humanize",
+            "value": 0,
+            "says": "0%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53797231:5379726e"
+      }
+    },
+    {
+      "sha256": "1d0251303348a04d7d22633af5a66a18102201c6c2719f90024425a8c18f2a52",
+      "bytes": 366729,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "357c2097c813a669d7588bfd5dba6b1a95d6ff58f653dbb30833e6fff0a3818e",
+      "bytes": 596816,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Octave voices",
+      "alt": "Other octaves sing along with the voice.",
+      "plugin": "Syrene",
+      "version": "1.1.0",
+      "settings": "Layers On, Harmony Octaves, Harmony Level 80%",
+      "matched": true,
+      "before": "1d0251303348a04d7d22633af5a66a18102201c6c2719f90024425a8c18f2a52",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1037745754",
+            "name": "Layers On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "841201502",
+            "name": "Harmony",
+            "value": 4,
+            "says": "Octaves"
+          },
+          {
+            "id": "306238761",
+            "name": "Harmony Level",
+            "value": 0.7999999523162842,
+            "says": "80%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53797231:5379726e"
+      }
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b1c55bb8e04e1b2fb98d98b550a63a39932c043938fbf54d80abf98d12500ed5",
+      "bytes": 690140,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Echoes between",
+      "alt": "Echoes and reverb fill the gaps between words.",
+      "plugin": "Syrene",
+      "version": "1.1.0",
+      "settings": "Echo On, Echo Mix 45%, Reverb Mix 40%, Feedback 50%",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "229808697",
+            "name": "Echo On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "681616706",
+            "name": "Echo Mix",
+            "value": 0.44999998807907104,
+            "says": "45%"
+          },
+          {
+            "id": "1099662528",
+            "name": "Reverb Mix",
+            "value": 0.3999999761581421,
+            "says": "40%"
+          },
+          {
+            "id": "229808406",
+            "name": "Feedback",
+            "value": 0.5,
+            "says": "50%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53797231:5379726e"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Syrene",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Syrene.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 14251078,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:53797231:5379726e",
+            "name": "Syrene",
+            "plugin": "Syrene"
+          }
+        ]
+      },
+      {
+        "name": "Syrene.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 14314013,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5379726e53797231",
+            "name": "Syrene",
+            "plugin": "Syrene"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 17837678,
+          "sha256": "13b03ffe8dbe27c4352243976364af28a861476bfcb4c9e4c0476f2c6f154770",
+          "url": "https://github.com/xandertaylorx/syrene/releases/download/v1.1.0/Syrene-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Syrene.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Syrene.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/xandertaylorx/syrene",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/xandertaylorx/syrene"
+      }
+    ]
+  }
+}

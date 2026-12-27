@@ -74,6 +74,13 @@
       "alt": "A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.",
       "credit": "Klang",
       "caption": "The left needle shows gain reduction; compressor knobs sit lower left and limiter knobs beside them."
+    },
+    {
+      "file": "maker.webp",
+      "role": "interface",
+      "alt": "The same compressor in black, with amber knobs, two lit needle meters and small switches.",
+      "credit": "Osamuyuu (AGPL-3.0)",
+      "caption": "It also comes in black."
     }
   ],
   "sounds": [
