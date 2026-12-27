@@ -77,7 +77,7 @@
       "title": "Smothered kit",
       "listen": "The kit turns dense and rough, with its tail pulled up.",
       "set": [
-        "Smthr=12.000000",
+        "Smthr=24.000000",
         "Mix=100.000000"
       ],
       "play": {
