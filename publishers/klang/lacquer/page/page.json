@@ -69,42 +69,5 @@
       "caption": "Pick a style and target at the top; the lower right box lists what was done."
     }
   ],
-  "sounds": [
-    {
-      "title": "Rock mix",
-      "listen": "The mix grows denser and its low end warmer.",
-      "set": [
-        "Style=Warm",
-        "Intensity=100"
-      ],
-      "play": {
-        "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
-          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
-        },
-        "from": 4,
-        "seconds": 7,
-        "bpm": 130,
-        "credit": "bainmack (CC0)"
-      }
-    },
-    {
-      "title": "Punchy beat",
-      "listen": "The hits step forward from the rest of the loop.",
-      "set": [
-        "Style=Punchy",
-        "Intensity=100"
-      ],
-      "play": {
-        "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7.flac",
-          "sha256": "1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7"
-        },
-        "from": 0,
-        "seconds": 7.5,
-        "bpm": 128,
-        "credit": "Software-Entwicklungskit (CC0)"
-      }
-    }
-  ]
+  "sounds": []
 }
