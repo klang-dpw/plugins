@@ -68,18 +68,18 @@
   },
   "pictures": [
     {
-      "file": "window.webp",
-      "role": "interface",
-      "alt": "A window with a black header, a red record button and a sheet of speckled paper. Knobs, menus and octave buttons fill the lower part of the sheet.",
-      "credit": "Klang",
-      "caption": "Record with the red button; your notes appear on the paper, above the settings."
-    },
-    {
       "file": "maker.webp",
       "role": "interface",
       "alt": "A window like a paper note, in Spanish, with seven red notes drawn on a grid, a red record button above, and knobs and menus below.",
       "credit": "4EVERTOOLS (AGPL-3.0)",
       "caption": "What you hummed, as notes: drag them into your song with the black button."
+    },
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A window with a black header, a red record button and a sheet of speckled paper. Knobs, menus and octave buttons fill the lower part of the sheet.",
+      "credit": "Klang",
+      "caption": "Record with the red button; your notes appear on the paper, above the settings."
     }
   ],
   "sounds": []

@@ -70,18 +70,18 @@
   },
   "pictures": [
     {
-      "file": "window.webp",
-      "role": "interface",
-      "alt": "A dark window with a white waveform and a dashed threshold line in the middle, meters and tall faders on both sides, and blue-ringed knobs and two switches along the bottom.",
-      "credit": "Klang",
-      "caption": "The Transients and Length faders flank the waveform; the dashed line is the threshold."
-    },
-    {
       "file": "maker.webp",
       "role": "interface",
       "alt": "A dark teal window with eight snare hits in white over a dashed threshold line, a spectrum in three bands below, faders at both sides and a row of knobs.",
       "credit": "Kyantech Labs (AGPL-3.0)",
       "caption": "At work on a snare: the hits on top, and the bands they are split into below."
+    },
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a white waveform and a dashed threshold line in the middle, meters and tall faders on both sides, and blue-ringed knobs and two switches along the bottom.",
+      "credit": "Klang",
+      "caption": "The Transients and Length faders flank the waveform; the dashed line is the threshold."
     }
   ],
   "sounds": [

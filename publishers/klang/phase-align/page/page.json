@@ -58,9 +58,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark brushed-metal panel with a Delay knob at the top left, a Phase knob at the top right, three round switches between them, a green band meter screen, and Meter and Analyse buttons.",
-      "credit": "Klang",
-      "caption": "The screen shows how well the two tracks agree, band by band, once a sidechain arrives."
+      "alt": "A dark brushed-metal panel with a Delay knob at the top left, a Phase knob at the top right and three round switches between them. Below, a screen with seven green bars, and large Meter and Analyse buttons.",
+      "credit": "Leigh Pierce (AGPL-3.0)",
+      "caption": "The green bars show how well the two tracks agree, band by band; the blue lines, how they came in."
     }
   ],
   "sounds": []

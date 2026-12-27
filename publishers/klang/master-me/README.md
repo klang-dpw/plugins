@@ -4,13 +4,13 @@
 
 **Automatic mastering for streams, podcasts and broadcasts.**
 
-![A dark grey window with tall teal and purple level meters on both sides, a target slider at the left, a welcome text above an empty loudness graph, and five preset buttons along the bottom.](<3/media/window.webp>)
-
-*Pick one of the presets along the bottom; the slider at left sets the loudness target.*
-
-![The expert page: small panels for gate, EQ, leveler, compressors and limiter joined by arrows, between tall purple loudness meters.](<3/media/maker.webp>)
+![A dark grey window on its expert page: small panels for gate, EQ, leveler, compressors and limiter joined by arrows, between tall green and purple level meters.](<4/media/maker.webp>)
 
 *Expert mode opens every stage, from the gate to the final limiter.*
+
+![The easy page: a welcome text above an empty loudness graph, a target slider at the left, and five preset buttons along the bottom.](<4/media/window.webp>)
+
+*Easy mode: pick one of the presets along the bottom, and set the loudness target at the left.*
 
 A complete mastering chain that levels, balances and limits a live signal by itself, with an easy mode for everyone and an expert mode for engineers.
 
@@ -20,8 +20,8 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 
 ## Hear it
 
-- **Finished drum loop**: [without it](<3/media/finished-drum-loop-before.flac>), [with it](<3/media/finished-drum-loop.flac>). The hits come out denser and more even. Set to: Target -14, kneecomp strength 70, low strength 40, high strength 40, limiter strength 100.
-- **Levelled piano**: [without it](<3/media/levelled-piano-before.flac>), [with it](<3/media/levelled-piano.flac>). The quiet notes come up until all sit close together. Set to: Target -14, leveler speed 100, leveler max + 40, kneecomp strength 100, kneecomp tar-thresh -12, low strength 60, high strength 60, limiter strength 100.
+- **Finished drum loop**: [without it](<4/media/finished-drum-loop-before.flac>), [with it](<4/media/finished-drum-loop.flac>). The hits come out denser and more even. Set to: Target -14, kneecomp strength 70, low strength 40, high strength 40, limiter strength 100.
+- **Levelled piano**: [without it](<4/media/levelled-piano-before.flac>), [with it](<4/media/levelled-piano.flac>). The quiet notes come up until all sit close together. Set to: Target -14, leveler speed 100, leveler max + 40, kneecomp strength 100, kneecomp tar-thresh -12, low strength 60, high strength 60, limiter strength 100.
 
 ## Good for
 
@@ -65,7 +65,7 @@ Expert mode opens each stage. Use it on a stream output, a podcast, or a rough m
 | Newer versions are looked for at | [github.com/trummerschlunk/master\_me](<https://github.com/trummerschlunk/master_me>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/master-me`, revision 3 |
+| Package | `klang/master-me`, revision 4 |
 
 ## Before it is installed
 

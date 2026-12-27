@@ -4,13 +4,13 @@
 
 **Hum a melody and drag it out as notes.**
 
-![A window with a black header, a red record button and a sheet of speckled paper. Knobs, menus and octave buttons fill the lower part of the sheet.](<3/media/window.webp>)
-
-*Record with the red button; your notes appear on the paper, above the settings.*
-
-![A window like a paper note, in Spanish, with seven red notes drawn on a grid, a red record button above, and knobs and menus below.](<3/media/maker.webp>)
+![A window like a paper note, in Spanish, with seven red notes drawn on a grid, a red record button above, and knobs and menus below.](<4/media/maker.webp>)
 
 *What you hummed, as notes: drag them into your song with the black button.*
+
+![A window with a black header, a red record button and a sheet of speckled paper. Knobs, menus and octave buttons fill the lower part of the sheet.](<4/media/window.webp>)
+
+*Record with the red button; your notes appear on the paper, above the settings.*
 
 For the tune in your head that you can sing but not play. Record yourself humming or whistling over the beat, and drag the notes onto any instrument, in the right bar.
 
@@ -64,7 +64,7 @@ You can also move, stretch, add and delete notes by hand. The voice itself passe
 | Newer versions are looked for at | [github.com/sosa13m/4everhum](<https://github.com/sosa13m/4everhum>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 26 MB |
-| Package | `klang/4everhum`, revision 3 |
+| Package | `klang/4everhum`, revision 4 |
 
 ## Before it is installed
 

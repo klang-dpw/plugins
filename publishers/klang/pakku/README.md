@@ -4,13 +4,13 @@
 
 **A transient shaper for adding snap or body to drums.**
 
-![A dark window with a white waveform and a dashed threshold line in the middle, meters and tall faders on both sides, and blue-ringed knobs and two switches along the bottom.](<3/media/window.webp>)
-
-*The Transients and Length faders flank the waveform; the dashed line is the threshold.*
-
-![A dark teal window with eight snare hits in white over a dashed threshold line, a spectrum in three bands below, faders at both sides and a row of knobs.](<3/media/maker.webp>)
+![A dark teal window with eight snare hits in white over a dashed threshold line, a spectrum in three bands below, faders at both sides and a row of knobs.](<4/media/maker.webp>)
 
 *At work on a snare: the hits on top, and the bands they are split into below.*
+
+![A dark window with a white waveform and a dashed threshold line in the middle, meters and tall faders on both sides, and blue-ringed knobs and two switches along the bottom.](<4/media/window.webp>)
+
+*The Transients and Length faders flank the waveform; the dashed line is the threshold.*
 
 For making drums hit harder, or softening them and bringing out their tail. Turn the attack and length up or down, on the whole sound or on three bands separately.
 
@@ -20,8 +20,8 @@ A limiter or soft clipper at the end keeps peaks in check, with latency reported
 
 ## Hear it
 
-- **Dry groove**: [without it](<3/media/dry-groove-before.flac>), [with it](<3/media/dry-groove.flac>). Each hit strikes harder and stops sooner. Set to: Threshold -30 dB, Transient SB 0.75, Tail SB -0.6.
-- **Tabla loop**: [without it](<3/media/tabla-loop-before.flac>), [with it](<3/media/tabla-loop.flac>). The strikes soften and their ring comes forward. Set to: Threshold -30 dB, Transient SB -0.65, Tail SB 0.75.
+- **Dry groove**: [without it](<4/media/dry-groove-before.flac>), [with it](<4/media/dry-groove.flac>). Each hit strikes harder and stops sooner. Set to: Threshold -30 dB, Transient SB 0.75, Tail SB -0.6.
+- **Tabla loop**: [without it](<4/media/tabla-loop-before.flac>), [with it](<4/media/tabla-loop.flac>). The strikes soften and their ring comes forward. Set to: Threshold -30 dB, Transient SB -0.65, Tail SB 0.75.
 
 ## Good for
 
@@ -70,7 +70,7 @@ A limiter or soft clipper at the end keeps peaks in check, with latency reported
 | Newer versions are looked for at | [github.com/danielalves96/pakku-vst](<https://github.com/danielalves96/pakku-vst>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/pakku`, revision 3 |
+| Package | `klang/pakku`, revision 4 |
 
 ## Before it is installed
 

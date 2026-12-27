@@ -56,18 +56,18 @@
   },
   "pictures": [
     {
-      "file": "window.webp",
-      "role": "interface",
-      "alt": "A dark grey window with tall teal and purple level meters on both sides, a target slider at the left, a welcome text above an empty loudness graph, and five preset buttons along the bottom.",
-      "credit": "Klang",
-      "caption": "Pick one of the presets along the bottom; the slider at left sets the loudness target."
-    },
-    {
       "file": "maker.webp",
       "role": "interface",
-      "alt": "The expert page: small panels for gate, EQ, leveler, compressors and limiter joined by arrows, between tall purple loudness meters.",
+      "alt": "A dark grey window on its expert page: small panels for gate, EQ, leveler, compressors and limiter joined by arrows, between tall green and purple level meters.",
       "credit": "Klaus Scheuermann (GPL-3.0)",
       "caption": "Expert mode opens every stage, from the gate to the final limiter."
+    },
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The easy page: a welcome text above an empty loudness graph, a target slider at the left, and five preset buttons along the bottom.",
+      "credit": "Klang",
+      "caption": "Easy mode: pick one of the presets along the bottom, and set the loudness target at the left."
     }
   ],
   "sounds": [
