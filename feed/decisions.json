@@ -1,7 +1,16 @@
 {
   "format": "klang-decisions/1",
   "paused": [],
-  "resumed": [],
+  "resumed": [
+    {
+      "id": "klang/harmonic-compressor",
+      "revision": 2,
+      "at": "2026-12-27T20:05:39Z",
+      "ends": [
+        "2026-12-27T10:31:06Z"
+      ]
+    }
+  ],
   "withdrawn": [],
   "unfit": [],
   "floors": {},
