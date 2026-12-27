@@ -72,24 +72,6 @@
         "bpm": 124,
         "credit": "Software-Entwicklungskit (CC0)"
       }
-    },
-    {
-      "title": "Rough synth line",
-      "listen": "The clean line turns thick and buzzy.",
-      "set": [
-        "Smthr=13.000000",
-        "Mix=100.000000"
-      ],
-      "play": {
-        "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
-          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
-        },
-        "from": 0,
-        "seconds": 5.45,
-        "bpm": 132,
-        "credit": "Software-Entwicklungskit (CC0)"
-      }
     }
   ]
 }

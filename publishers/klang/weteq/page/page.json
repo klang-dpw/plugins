@@ -96,7 +96,7 @@
       "listen": "Only the narrow middle of the song is left.",
       "set": [
         "HPF=589 Hz",
-        "LPF=3.00 kHz",
+        "LPF=2.97 kHz",
         "HMF Gain=+9.0 dB"
       ],
       "play": {
