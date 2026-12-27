@@ -1,0 +1,314 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/byod",
+  "revision": 5,
+  "product": {
+    "name": "BYOD",
+    "maker": "chowdsp",
+    "tagline": "Build your own distortion by wiring circuits on a board.",
+    "summary": "A modular board for distortion: place drives, filters, amps and utilities, wire them in any order and save the result as your own pedal.",
+    "description": "BYOD opens with an input, an output and an empty board between them. Add modules, from modelled analog circuits to purely digital shapes, and patch them in series, in parallel or around a crossover.\n\nIt is a pedalboard for people who like to take pedals apart. Presets show useful starting points, and each module has an information page that credits its source.",
+    "features": [
+      "Free wiring between modules",
+      "Modelled analog drives and digital distortions",
+      "Amp, tone-shaping and utility modules",
+      "Splitters and mixers for parallel paths",
+      "Oversampling",
+      "Presets to learn from"
+    ],
+    "categories": [
+      "Distortion",
+      "Guitar",
+      "Modular"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Building a distortion pedal of your own",
+      "Running two drive circuits side by side",
+      "Learning what each part of a pedal does",
+      "Trying unusual orders of drive, tone and amp"
+    ],
+    "controls": [
+      {
+        "name": "Out Gain",
+        "does": "Raises the level of everything that leaves the board."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://github.com/Chowdhury-DSP/BYOD/blob/main/manual/Manual.md",
+    "source": "https://github.com/Chowdhury-DSP/BYOD",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=7S3X5-e-hhY",
+        "title": "Modules wired on the board while a clip plays",
+        "by": "Chowdhury DSP",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Sdtds5ZLOzA",
+        "title": "A chain built from nothing: modules added, swapped and turned",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Chowdhury-DSP/BYOD/blob/v1.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Icons from FontAwesome and several libraries under their own terms, listed in the project",
+        "licence": null
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "93763e8f17aaa2d9bb07250fb34a1a4257ef47927200e958414f40b4cc3e6633",
+      "bytes": 109668,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2016,
+      "height": 1208,
+      "alt": "A dark board with coloured modules joined by cables, from a yellow input on the left to a blue output on the right. Each module has large grey knobs.",
+      "caption": "Follow the cables from input to output; each coloured box is one module with its own knobs.",
+      "credit": "chowdsp (GPL-3.0)"
+    },
+    {
+      "sha256": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "bytes": 284152,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1e0cb813987bf8cac692a9f041a0bb50a2833ecc4350efa2972e4bcca61b2c37",
+      "bytes": 379222,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "High gain riff",
+      "alt": "The clean strings turn into a thick distorted wall.",
+      "plugin": "BYOD",
+      "version": "1.3.0",
+      "settings": "Modern Hi-Gain",
+      "matched": true,
+      "before": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "start": {
+        "program": "Modern Hi-Gain",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756678:44717530:43686f77"
+      }
+    },
+    {
+      "sha256": "51e61fdcc346283fe89b82bb0af1ed468c5ea0c4cae739e28ef29c0f7babf4d4",
+      "bytes": 537865,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Chopped guitar",
+      "alt": "The chords are cut into pieces and swirl.",
+      "plugin": "BYOD",
+      "version": "1.3.0",
+      "settings": "Chopped Flange",
+      "matched": true,
+      "before": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "start": {
+        "program": "Chopped Flange",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756678:44717530:43686f77"
+      }
+    },
+    {
+      "sha256": "f9cd5bcecaba5de4eeb42e1640afadb6af9ff68722adea8cd668f67c65dd4285",
+      "bytes": 194883,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "8d95795407bb2114826b0fe16838a59e0b70d3880b497cf52529710fb5bf7df6",
+      "bytes": 181145,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Bass with teeth",
+      "alt": "The bass gains a growl on top of its low end.",
+      "plugin": "BYOD",
+      "version": "1.3.0",
+      "settings": "Bass Face",
+      "matched": true,
+      "before": "f9cd5bcecaba5de4eeb42e1640afadb6af9ff68722adea8cd668f67c65dd4285",
+      "start": {
+        "program": "Bass Face",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756678:44717530:43686f77"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "publishedAt": "2024-03-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "AAX",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "BYOD",
+        "kind": "effect",
+        "presets": {
+          "count": 40,
+          "names": [
+            "Bass Face",
+            "Instant Metal",
+            "Modern Hi-Gain",
+            "Chopped Flange",
+            "Laser Cave",
+            "Mixed In Modulation",
+            "Seasick Phase",
+            "American Sound",
+            "Big Muff",
+            "Big Muff (Ram's Head 56)",
+            "Big Muff (Russian)",
+            "Big Muff (Triangle)",
+            "Centaur",
+            "Hot Cakes",
+            "Hot Fuzz",
+            "King Of Tone",
+            "MXR Distortion",
+            "OctaVerb",
+            "RAT",
+            "Tube Screamer",
+            "Wah Pedal",
+            "ZenDrive",
+            "Black Sabbath",
+            "Boston"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "BYOD.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 37090309,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "61756678:44717530:43686f77",
+            "name": "BYOD",
+            "plugin": "BYOD"
+          }
+        ]
+      },
+      {
+        "name": "BYOD.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 37225227,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f7744717530",
+            "name": "BYOD",
+            "plugin": "BYOD"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 89127908,
+          "sha256": "997a0508b00a583d8563eb0e330c7e318fe43e7f4f3b06ba3d389221aeb7254a",
+          "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Mac-1.3.0.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "BYOD.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "BYOD.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Chowdhury-DSP/BYOD",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Chowdhury-DSP/BYOD"
+      }
+    ]
+  }
+}

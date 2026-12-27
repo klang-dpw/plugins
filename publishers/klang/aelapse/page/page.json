@@ -59,7 +59,15 @@
   "links": {
     "website": "https://github.com/smiarx/aelapse",
     "manual": null,
-    "source": "https://github.com/smiarx/aelapse"
+    "source": "https://github.com/smiarx/aelapse",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QFNVgy2odFs",
+        "title": "Delay and spring controls turned, each explained at the top",
+        "by": "s-audio",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

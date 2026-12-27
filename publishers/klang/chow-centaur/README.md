@@ -4,7 +4,7 @@
 
 **A famously transparent overdrive pedal, modelled three ways.**
 
-![A mustard yellow window with three large grey knobs with blue arcs, labelled Gain, Tone and Level. Three buttons stand at the right and a black rectangle at the top right.](<3/media/window.webp>)
+![A mustard yellow window with three large grey knobs with blue arcs, labelled Gain, Tone and Level. Three buttons stand at the right and a black rectangle at the top right.](<4/media/window.webp>)
 
 *Gain, tone and level sit in a row; the menu at right picks the model.*
 
@@ -16,8 +16,12 @@ The model began as a university project and can run as a traditional circuit sim
 
 ## Hear it
 
-- **Fattened clean guitar**: [without it](<3/media/smooth-driven-guitar-before.flac>), [with it](<3/media/fattened-clean-guitar.flac>). The notes get thicker while the picking stays clear. Set to: Gain 0.35, Treble 0.6.
-- **Smooth driven guitar**: [without it](<3/media/smooth-driven-guitar-before.flac>), [with it](<3/media/smooth-driven-guitar.flac>). With the gain right up, the notes turn into overdrive. Set to: Gain 1.
+- **Fattened clean guitar**: [without it](<4/media/smooth-driven-guitar-before.flac>), [with it](<4/media/fattened-clean-guitar.flac>). The notes get thicker while the picking stays clear. Set to: Gain 0.35, Treble 0.6.
+- **Smooth driven guitar**: [without it](<4/media/smooth-driven-guitar-before.flac>), [with it](<4/media/smooth-driven-guitar.flac>). With the gain right up, the notes turn into overdrive. Set to: Gain 1.
+
+## See it
+
+- [Every knob turned, first the circuit model and then the neural one](<https://www.youtube.com/watch?v=HmmjAquk0Q0>), by Plugin Librarian
 
 ## Good for
 
@@ -59,7 +63,7 @@ The model began as a university project and can run as a traditional circuit sim
 | Newer versions are looked for at | [github.com/jatinchowdhury18/KlonCentaur](<https://github.com/jatinchowdhury18/KlonCentaur>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/chow-centaur`, revision 3 |
+| Package | `klang/chow-centaur`, revision 4 |
 
 ## Without an installer
 

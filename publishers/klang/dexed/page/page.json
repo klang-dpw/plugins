@@ -56,7 +56,16 @@
   "links": {
     "website": "https://asb2m10.github.io/dexed/",
     "manual": null,
-    "source": "https://github.com/asb2m10/dexed"
+    "source": "https://github.com/asb2m10/dexed",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=wSs1-020nNY",
+        "title": "Presets played while the keys and envelopes move",
+        "by": "artofdreammusic",
+        "language": null,
+        "start": 18
+      }
+    ]
   },
   "pictures": [
     {

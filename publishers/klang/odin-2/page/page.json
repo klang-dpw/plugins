@@ -62,7 +62,22 @@
   "links": {
     "website": "https://thewavewarden.com/pages/odin-2",
     "manual": null,
-    "source": "https://github.com/TheWaveWarden/odin2"
+    "source": "https://github.com/TheWaveWarden/odin2",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=1Zq2FmiZc-E",
+        "title": "Arpeggio and sequence presets, one after another",
+        "by": "ADL-MusicLab",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=lW9cE6s-7Wg",
+        "title": "Through the preset groups, then a sound built from the start",
+        "by": "Infinite Knot",
+        "language": "en",
+        "start": 170
+      }
+    ]
   },
   "pictures": [
     {

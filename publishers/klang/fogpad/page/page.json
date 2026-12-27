@@ -61,7 +61,16 @@
   "links": {
     "website": "https://www.igorski.nl/download/fogpad",
     "manual": null,
-    "source": "https://github.com/igorski/fogpad"
+    "source": "https://github.com/igorski/fogpad",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=__8o426DiVQ",
+        "title": "Trying the controls on a guitar track, one after another",
+        "by": "Miskatonic Audio Dept",
+        "language": "en",
+        "start": 76
+      }
+    ]
   },
   "pictures": [
     {

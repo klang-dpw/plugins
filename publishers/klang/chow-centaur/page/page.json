@@ -41,7 +41,15 @@
   "links": {
     "website": "https://chowdsp.com/products.html",
     "manual": null,
-    "source": "https://github.com/jatinchowdhury18/KlonCentaur"
+    "source": "https://github.com/jatinchowdhury18/KlonCentaur",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=HmmjAquk0Q0",
+        "title": "Every knob turned, first the circuit model and then the neural one",
+        "by": "Plugin Librarian",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

@@ -4,7 +4,7 @@
 
 **A synthesizer of six sine waves that modulate one another.**
 
-![A dark window with six orange ratios on top, a triangle of small knobs with one lit in orange, a mixer beside it, and an envelope with sliders at the right.](<4/media/window.webp>)
+![A dark window with six orange ratios on top, a triangle of small knobs with one lit in orange, a mixer beside it, and an envelope with sliders at the right.](<5/media/window.webp>)
 
 *Choose a knob in the triangle, and its envelope and movement open at the right.*
 
@@ -13,6 +13,10 @@ A compact synthesizer that explores phase, frequency and amplitude modulation be
 Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.
 
 It is small, fast and expressive, with solid support for modern controllers. A second version sends the operators to separate outputs.
+
+## See it
+
+- [A walk round the operators, the envelopes and the wave shapes](<https://www.youtube.com/watch?v=fXvhu4k6iPI>), by Baconpaul
 
 ## Good for
 
@@ -51,7 +55,7 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 | Newer versions are looked for at | [github.com/baconpaul/six-sines](<https://github.com/baconpaul/six-sines>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 128 MB |
-| Package | `klang/six-sines`, revision 4 |
+| Package | `klang/six-sines`, revision 5 |
 
 ## Good to know
 

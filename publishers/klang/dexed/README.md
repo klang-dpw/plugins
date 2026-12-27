@@ -4,7 +4,7 @@
 
 **The digital sound of the 1980s, six operators at a time.**
 
-![A brown panel with six identical operator blocks of knobs and teal envelope graphs, a lower strip with the logo, algorithm diagram and modulation knobs, and a keyboard underneath.](<2/media/window.webp>)
+![A brown panel with six identical operator blocks of knobs and teal envelope graphs, a lower strip with the logo, algorithm diagram and modulation knobs, and a keyboard underneath.](<3/media/window.webp>)
 
 *Six numbered blocks show every operator; the algorithm diagram below shows how they connect.*
 
@@ -16,8 +16,12 @@ It loads the classic cartridge files, and there are tens of thousands of them. O
 
 ## Hear it
 
-- **Soft keys**: [listen](<2/media/soft-keys.flac>), [the notes](<2/media/soft-keys.mid>). Seventh chords and melody on a patch built from two operator pairs. Set to: Algorithm 5, OP2 Output Level 68, OP4 Output Level 58, OP5 Output Level 0, OP6 Output Level 0, OP3 Eg Rate1 80.
-- **Slow pad**: [listen](<2/media/slow-pad.flac>), [the notes](<2/media/slow-pad.mid>). Four long chords on a pad from the loaded cartridge. Set to: Slow3D Pad.
+- **Soft keys**: [listen](<3/media/soft-keys.flac>), [the notes](<3/media/soft-keys.mid>). Seventh chords and melody on a patch built from two operator pairs. Set to: Algorithm 5, OP2 Output Level 68, OP4 Output Level 58, OP5 Output Level 0, OP6 Output Level 0, OP3 Eg Rate1 80.
+- **Slow pad**: [listen](<3/media/slow-pad.flac>), [the notes](<3/media/slow-pad.mid>). Four long chords on a pad from the loaded cartridge. Set to: Slow3D Pad.
+
+## See it
+
+- [Presets played while the keys and envelopes move](<https://www.youtube.com/watch?v=wSs1-020nNY>), by artofdreammusic
 
 ## Good for
 
@@ -64,7 +68,7 @@ It loads the classic cartridge files, and there are tens of thousands of them. O
 | Newer versions are looked for at | [github.com/asb2m10/dexed](<https://github.com/asb2m10/dexed>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/dexed`, revision 2 |
+| Package | `klang/dexed`, revision 3 |
 
 ## Without an installer
 

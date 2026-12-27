@@ -36,7 +36,21 @@
   "links": {
     "website": "https://chowdsp.com/products.html",
     "manual": "https://github.com/Chowdhury-DSP/BYOD/blob/main/manual/Manual.md",
-    "source": "https://github.com/Chowdhury-DSP/BYOD"
+    "source": "https://github.com/Chowdhury-DSP/BYOD",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=7S3X5-e-hhY",
+        "title": "Modules wired on the board while a clip plays",
+        "by": "Chowdhury DSP",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Sdtds5ZLOzA",
+        "title": "A chain built from nothing: modules added, swapped and turned",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

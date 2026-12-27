@@ -4,7 +4,7 @@
 
 **A fast, precise dynamic equalizer with up to 24 bands.**
 
-![A dark window filled by a frequency graph with a thick yellow curve over thinner coloured ones, four coloured dots at its peaks and dip, and a slim bar of settings on top.](<3/media/window.webp>)
+![A dark window filled by a frequency graph with a thick yellow curve over thinner coloured ones, four coloured dots at its peaks and dip, and a slim bar of settings on top.](<4/media/window.webp>)
 
 *Each coloured dot is a band, and the yellow line is their combined curve.*
 
@@ -16,8 +16,13 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 
 ## Hear it
 
-- **Brighter kit**: [without it](<3/media/brighter-kit-before.flac>), [with it](<3/media/brighter-kit.flac>). The cymbals open up and the snare gets sharper. Set to: Band 1: high shelf at 5 kHz, +9 dB.
-- **Fuller piano**: [without it](<3/media/fuller-piano-before.flac>), [with it](<3/media/fuller-piano.flac>). The left hand gains weight under the melody. Set to: Band 1: low shelf at 300 Hz, +9 dB.
+- **Brighter kit**: [without it](<4/media/brighter-kit-before.flac>), [with it](<4/media/brighter-kit.flac>). The cymbals open up and the snare gets sharper. Set to: Band 1: high shelf at 5 kHz, +9 dB.
+- **Fuller piano**: [without it](<4/media/fuller-piano-before.flac>), [with it](<4/media/fuller-piano.flac>). The left hand gains weight under the melody. Set to: Band 1: low shelf at 300 Hz, +9 dB.
+
+## See it
+
+- [Bands added and pulled on a guitar loop](<https://www.youtube.com/watch?v=-YFrfD6jWas>), by OneLoveProduction
+- [A full tutorial in chapters, from the first band to the dynamics](<https://www.youtube.com/watch?v=VzmNqjWfE2Y>), by Luyu Liu
 
 ## Good for
 
@@ -60,7 +65,7 @@ Under the surface it works in 64-bit floating point with de-cramped filters, so 
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLEqualizer](<https://github.com/ZL-Audio/ZLEqualizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/zl-equalizer-2`, revision 3 |
+| Package | `klang/zl-equalizer-2`, revision 4 |
 
 ## Before it is installed
 

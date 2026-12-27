@@ -59,7 +59,15 @@
   "links": {
     "website": "https://benjamindehli.github.io/overtonium/",
     "manual": "https://benjamindehli.github.io/overtonium/controls/",
-    "source": "https://github.com/benjamindehli/overtonium"
+    "source": "https://github.com/benjamindehli/overtonium",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=CiGE-H80V2k",
+        "title": "Factory presets, one after another, with the whole panel in view",
+        "by": "AnDerington",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

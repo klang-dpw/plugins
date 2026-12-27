@@ -60,7 +60,22 @@
   "links": {
     "website": "https://surge-synth-team.org/ob-xf/",
     "manual": null,
-    "source": "https://github.com/surge-synthesizer/OB-Xf"
+    "source": "https://github.com/surge-synthesizer/OB-Xf",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=tCyLuVC6ofc",
+        "title": "Presets played one after another, the panel in full view",
+        "by": "Simon Le Grec",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=d63vS7gjo60",
+        "title": "A tour of the panel, then presets played on a keyboard",
+        "by": "Moby Pixel",
+        "language": "en",
+        "start": 185
+      }
+    ]
   },
   "pictures": [
     {

@@ -32,7 +32,15 @@
   "links": {
     "website": "https://github.com/baconpaul/six-sines",
     "manual": "https://github.com/baconpaul/six-sines/blob/main/doc/manual.md",
-    "source": "https://github.com/baconpaul/six-sines"
+    "source": "https://github.com/baconpaul/six-sines",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=fXvhu4k6iPI",
+        "title": "A walk round the operators, the envelopes and the wave shapes",
+        "by": "Baconpaul",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

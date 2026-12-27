@@ -41,7 +41,22 @@
   "links": {
     "website": "https://zl-audio.github.io/plugins/zlequalizer2/",
     "manual": "https://zl-audio.github.io/plugins/zlequalizer2/manual/",
-    "source": "https://github.com/ZL-Audio/ZLEqualizer"
+    "source": "https://github.com/ZL-Audio/ZLEqualizer",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=-YFrfD6jWas",
+        "title": "Bands added and pulled on a guitar loop",
+        "by": "OneLoveProduction",
+        "language": null,
+        "start": 15
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=VzmNqjWfE2Y",
+        "title": "A full tutorial in chapters, from the first band to the dynamics",
+        "by": "Luyu Liu",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {
