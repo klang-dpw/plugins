@@ -91,6 +91,28 @@
         "bpm": 132,
         "credit": "Software-Entwicklungskit (CC0)"
       }
+    },
+    {
+      "title": "Dub voice",
+      "listen": "Dark repeats and a spring reverb trail after each word.",
+      "set": [
+        "Mode=8",
+        "Repeat Rate=0.4",
+        "Intensity=0.6",
+        "Echo Volume=0.9",
+        "Reverb Volume=0.7",
+        "Treble=-0.5",
+        "Mix=0.45"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
     }
   ]
 }

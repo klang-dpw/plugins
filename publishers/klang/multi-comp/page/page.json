@@ -86,6 +86,27 @@
         "bpm": 106,
         "credit": "esares (drummer Pedro Galindo) (CC0)"
       }
+    },
+    {
+      "title": "Squeezed loop",
+      "listen": "The room and the quiet hits rise up between the loud ones.",
+      "set": [
+        "Mode=Classic VCA",
+        "#34=-35.0",
+        "#35=20.0",
+        "#36=0.1",
+        "#37=60"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
     }
   ]
 }

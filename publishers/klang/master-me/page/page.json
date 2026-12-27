@@ -61,6 +61,13 @@
       "alt": "A dark grey window with tall teal and purple level meters on both sides, a target slider at the left, a welcome text above an empty loudness graph, and five preset buttons along the bottom.",
       "credit": "Klang",
       "caption": "Pick one of the presets along the bottom; the slider at left sets the loudness target."
+    },
+    {
+      "file": "maker.webp",
+      "role": "interface",
+      "alt": "The expert page: small panels for gate, EQ, leveler, compressors and limiter joined by arrows, between tall purple loudness meters.",
+      "credit": "Klaus Scheuermann (GPL-3.0)",
+      "caption": "Expert mode opens every stage, from the gate to the final limiter."
     }
   ],
   "sounds": [
@@ -83,6 +90,29 @@
         "seconds": 6.79,
         "bpm": 106,
         "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Levelled piano",
+      "listen": "The quiet notes come up until all sit close together.",
+      "set": [
+        "Target=-14",
+        "leveler speed=100",
+        "leveler max +=40",
+        "kneecomp strength=100",
+        "kneecomp tar-thresh=-12",
+        "low strength=60",
+        "high strength=60",
+        "limiter strength=100"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
+          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Kimiko Ishizaka (CC0)"
       }
     }
   ]

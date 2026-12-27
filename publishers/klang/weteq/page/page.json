@@ -90,6 +90,25 @@
         "bpm": 106,
         "credit": "esares (drummer Pedro Galindo) (CC0)"
       }
+    },
+    {
+      "title": "Telephone mix",
+      "listen": "Only the narrow middle of the song is left.",
+      "set": [
+        "HPF=600 Hz",
+        "LPF=3.00 kHz",
+        "HMF Gain=+9.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 4,
+        "seconds": 7,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
     }
   ]
 }
