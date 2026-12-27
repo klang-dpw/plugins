@@ -4,9 +4,9 @@
 
 **An eight band dynamic equalizer that reacts to what it hears.**
 
-![A dark window with a large spectrum graph, a yellow flat line across it, and gain knobs and meters at the right. Below are eight coloured band tabs and red-rimmed knobs for filter, dynamics and detection.](<2/media/window.webp>)
+![A dark window with a spectrum and three coloured bands bent into it, orange meters at the right, and rows of knobs for filter, dynamics and detection at the bottom.](<3/media/window.webp>)
 
-*The graph shows the spectrum; the chosen band's filter, dynamics and detection settings are below.*
+*Coloured bands bend with the sound; the chosen one has its settings below.*
 
 For taming a harsh spot only when it shows up, or making room for a voice or a kick only when it plays. Each of eight bands can stay still or move with the level.
 
@@ -16,8 +16,8 @@ You can choose how quickly and in what manner each band follows, with oversampli
 
 ## Hear it
 
-- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The lows grow and a boxy middle steps back. Set to: Band 1 On On, Band 1 Type Low shelf, Band 1 Gain +9.0 dB, Band 2 On On, Band 2 Freq 450 Hz, Band 2 Gain -8.0 dB.
-- **Clearer voice**: [without it](<2/media/clearer-voice-before.flac>), [with it](<2/media/clearer-voice.flac>). Low rumble goes and the words come forward. Set to: Band 1 On On, Band 1 Type High-pass, Band 1 Freq 250 Hz, Band 2 On On, Band 2 Freq 3.00 kHz, Band 2 Gain +11.0 dB.
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The lows grow and a boxy middle steps back. Set to: Band 1 On, Band 1 Type Low shelf, Band 1 Gain +9 dB, Band 2 On, Band 2 Freq 450 Hz, Band 2 Gain -8 dB.
+- **Clearer voice**: [without it](<3/media/clearer-voice-before.flac>), [with it](<3/media/clearer-voice.flac>). Low rumble goes and the words come forward. Set to: Band 1 On, Band 1 Type High-pass, Band 1 Freq 250 Hz, Band 2 On, Band 2 Freq 3 kHz, Band 2 Gain +11 dB.
 
 ## Good for
 
@@ -63,7 +63,7 @@ You can choose how quickly and in what manner each band follows, with oversampli
 | Newer versions are looked for at | [github.com/odoare/Flyball](<https://github.com/odoare/Flyball>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/flyball`, revision 2 |
+| Package | `klang/flyball`, revision 3 |
 
 ## Before it is installed
 

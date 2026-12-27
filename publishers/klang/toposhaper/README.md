@@ -4,7 +4,7 @@
 
 **A distortion that bends the shape between a sound’s own peaks.**
 
-![A cartoon laboratory with a sleeping cat on a shelf, a green blackboard with a rising curve, three flasks marked Drive, Thresh and Smooth, and an oscilloscope showing a blue wave with dots.](<2/media/window.webp>)
+![A cartoon laboratory with a sleeping cat on a shelf, a green blackboard with a rising curve, three flasks marked Drive, Thresh and Smooth, and an oscilloscope showing a blue wave with dots.](<3/media/window.webp>)
 
 *Draw the bend on the blackboard; dots on the oscilloscope mark the peaks that stay put.*
 
@@ -16,8 +16,8 @@ Smoothing calms the parts between the points before they are bent, and folding l
 
 ## Hear it
 
-- **Analogue line**: [without it](<2/media/analogue-line-before.flac>), [with it](<2/media/analogue-line.flac>). The tone changes while the line keeps its outline. Set to: Threshold 0.30.
-- **Dry bass**: [without it](<2/media/dry-bass-before.flac>), [with it](<2/media/dry-bass.flac>). New edge grows on the bass notes. Set to: Threshold 0.05.
+- **Analogue line**: [without it](<3/media/analogue-line-before.flac>), [with it](<3/media/analogue-line.flac>). The tone changes while the line keeps its outline. Set to: Threshold 0.3.
+- **Dry bass**: [without it](<3/media/dry-bass-before.flac>), [with it](<3/media/dry-bass.flac>). New edge grows on the bass notes. Set to: Threshold 0.05.
 
 ## Good for
 
@@ -62,7 +62,7 @@ Smoothing calms the parts between the points before they are bent, and folding l
 | Newer versions are looked for at | [github.com/Ankalot/Toposhaper](<https://github.com/Ankalot/Toposhaper>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/toposhaper`, revision 2 |
+| Package | `klang/toposhaper`, revision 3 |
 
 ## Before it is installed
 

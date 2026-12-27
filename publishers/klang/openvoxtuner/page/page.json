@@ -56,6 +56,13 @@
       "alt": "A small dark window titled OpenVoxKey with a short instruction, a Group menu, a Send button and the words No signal in large grey letters.",
       "credit": "Klang",
       "caption": "OpenVoxKey goes on the accompaniment and shows the key it detects."
+    },
+    {
+      "file": "maker.webp",
+      "role": "interface",
+      "alt": "The tuner with a melody drawn in green over a keyboard, two blue lines around it, and harmony settings switched on at the lower right.",
+      "credit": "EiffelBS (AGPL-3.0)",
+      "caption": "The green line is the voice after tuning, with harmonies above and below it."
     }
   ],
   "sounds": [

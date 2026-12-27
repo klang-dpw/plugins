@@ -4,7 +4,7 @@
 
 **A kick drum and the rumble behind it, in one unruly machine.**
 
-![A rusty, bomb-shaped panel with a green scope on top, columns of knobs on coloured stripes in the middle and six larger knobs on the orange nose.](<2/media/window.webp>)
+![A rusty, bomb-shaped panel with a green scope on top, columns of knobs on coloured stripes in the middle and six larger knobs on the orange nose.](<3/media/window.webp>)
 
 *Each coloured column is one stage, from the two voices to ducking.*
 
@@ -16,8 +16,8 @@ The effects can duck out of the way of each hit, which gives the rolling bass of
 
 ## Hear it
 
-- **Short thump**: [listen](<2/media/short-thump.flac>), [the notes](<2/media/rolling-rumble.mid>). A tight, dry hit on each beat. Set to: Delay Mix 0.00, Reverb Mix 0.00, Amp Decay 300 ms.
-- **Rolling rumble**: [listen](<2/media/rolling-rumble.flac>), [the notes](<2/media/rolling-rumble.mid>). A dark tail swells back between the kicks. Set to: Reverb Mix 0.45, Reverb Decay 0.75, Duck Routing AB, Duck Depth 0.90, Duck Rel 180 ms.
+- **Short thump**: [listen](<3/media/short-thump.flac>), [the notes](<3/media/rolling-rumble.mid>). A tight, dry hit on each beat. Set to: Delay Mix 0, Reverb Mix 0, Amp Decay 300 ms.
+- **Rolling rumble**: [listen](<3/media/rolling-rumble.flac>), [the notes](<3/media/rolling-rumble.mid>). A dark tail swells back between the kicks. Set to: Reverb Mix 0.45, Reverb Decay 0.75, Duck Routing AB, Duck Depth 0.9, Duck Rel 180 ms.
 
 ## Good for
 
@@ -63,7 +63,7 @@ The effects can duck out of the way of each hit, which gives the rolling bass of
 | Newer versions are looked for at | [github.com/hyperfocusdsp/bombo](<https://github.com/hyperfocusdsp/bombo>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 106 MB |
-| Package | `klang/bombo`, revision 2 |
+| Package | `klang/bombo`, revision 3 |
 
 ## Good to know
 

@@ -4,7 +4,7 @@
 
 **Ruins sound the way a bad MP3 does, and then much further.**
 
-![A grey window in the style of an old computer, with a blue and orange name plate, a large white bitrate dial, a grid of blue squares, a spectrum display, two small square pads and a column of knobs at right.](<2/media/window.webp>)
+![A grey window in the style of an old computer, with a blue and orange name plate, a large white bitrate dial, a grid of blue squares, a spectrum display, two small square pads and a column of knobs at right.](<3/media/window.webp>)
 
 *The big dial in the middle sets the bitrate; the frequency grid sits at lower left.*
 
@@ -16,8 +16,8 @@ The rest of its panel does what no encoder was meant to do. Send frequencies to 
 
 ## Hear it
 
-- **Low bitrate voice**: [without it](<2/media/low-bitrate-voice-before.flac>), [with it](<2/media/low-bitrate-voice.flac>). The voice turns watery and thin. Set to: Bitrate 16.
-- **Broken drums**: [without it](<2/media/broken-drums-before.flac>), [with it](<2/media/broken-drums.flac>). The drums smear and ring back into themselves. Set to: Bitrate 24, MDCT feedback 0.50.
+- **Low bitrate voice**: [without it](<3/media/low-bitrate-voice-before.flac>), [with it](<3/media/low-bitrate-voice.flac>). The voice turns watery and thin. Set to: Bitrate 16.
+- **Broken drums**: [without it](<3/media/broken-drums-before.flac>), [with it](<3/media/broken-drums.flac>). The drums smear and ring back into themselves. Set to: Bitrate 24, MDCT feedback 0.5.
 
 ## Good for
 
@@ -65,7 +65,7 @@ The rest of its panel does what no encoder was meant to do. Send frequencies to 
 | Newer versions are looked for at | [github.com/ArdenButterfield/Maim](<https://github.com/ArdenButterfield/Maim>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/maim`, revision 2 |
+| Package | `klang/maim`, revision 3 |
 
 ## Good to know
 

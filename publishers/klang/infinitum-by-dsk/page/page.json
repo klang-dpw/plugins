@@ -63,6 +63,13 @@
       "alt": "A window with a wide view of snowy mountains over a lake, and below it dark blue panels for harmony, a round play button, four large dials, session settings and a keyboard.",
       "credit": "Klang",
       "caption": "Choose a landscape under the view, then turn the four large dials."
+    },
+    {
+      "file": "maker.webp",
+      "role": "interface",
+      "alt": "The same window with a night city in pink and purple rain across the view, the row of landscapes under it, dials, and a keyboard at the bottom.",
+      "credit": "DSK Music (GPL-3.0)",
+      "caption": "Each landscape is another world to look at: here Neon Rain."
     }
   ],
   "sounds": [

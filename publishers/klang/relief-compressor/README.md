@@ -4,7 +4,7 @@
 
 **Clean compression with a sidechain equaliser you can shape.**
 
-![A pale green window with a transfer curve and level meters on the left, a gain reduction meter beside it, and yellow, green and grey knobs with detector buttons on the right.](<2/media/window.webp>)
+![A pale green window with a transfer curve and level meters on the left, a gain reduction meter beside it, and yellow, green and grey knobs with detector buttons on the right.](<3/media/window.webp>)
 
 *The curve and the GR meter at the left show what the compressor is doing.*
 
@@ -16,8 +16,8 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 
 ## Hear it
 
-- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The loud hits are held closer to the quiet ones. Set to: Threshold -30.0 dB, Ratio 8.0 .
-- **Even bass**: [without it](<2/media/even-bass-before.flac>), [with it](<2/media/even-bass.flac>). The notes come out more even in level. Set to: Detector Type RMS, Threshold -28.0 dB, Ratio 6.0 , Attack 30.0 ms.
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The loud hits are held closer to the quiet ones. Set to: Threshold -30 dB, Ratio 8.
+- **Even bass**: [without it](<3/media/even-bass-before.flac>), [with it](<3/media/even-bass.flac>). The notes come out more even in level. Set to: Detector Type RMS, Threshold -28 dB, Ratio 6, Attack 30 ms.
 
 ## Good for
 
@@ -62,7 +62,7 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 | Newer versions are looked for at | [github.com/Kiriki-liszt/Relief\_Compressor](<https://github.com/Kiriki-liszt/Relief_Compressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 4 MB |
-| Package | `klang/relief-compressor`, revision 2 |
+| Package | `klang/relief-compressor`, revision 3 |
 
 ## Before it is installed
 

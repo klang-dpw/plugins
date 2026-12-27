@@ -4,7 +4,7 @@
 
 **A synth whose waveform wanders a little with every cycle.**
 
-![A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.](<2/media/window.webp>)
+![A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.](<3/media/window.webp>)
 
 *Watch the points of the waveform; the dot in the pink field sets how far they drift.*
 
@@ -16,8 +16,8 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 
 ## Hear it
 
-- **Breathing pad**: [listen](<2/media/breathing-pad.flac>), [the notes](<2/media/breathing-pad.mid>). The tone shifts slightly while each chord is held. Set to: Attack 600 ms, Release 3.00 s, Evolution 55%.
-- **Breaking apart**: [listen](<2/media/breaking-apart.flac>), [the notes](<2/media/breaking-apart.mid>). A held fifth roughens as the wave wanders further. Set to: Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy.
+- **Breathing pad**: [listen](<3/media/breathing-pad.flac>), [the notes](<3/media/breathing-pad.mid>). The tone shifts slightly while each chord is held. Set to: Attack 600 ms, Release 3 s, Evolution 55%.
+- **Breaking apart**: [listen](<3/media/breaking-apart.flac>), [the notes](<3/media/breaking-apart.mid>). A held fifth roughens as the wave wanders further. Set to: Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy.
 
 ## Good for
 
@@ -65,7 +65,7 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 | Newer versions are looked for at | [github.com/SpacekidLabs/gendy](<https://github.com/SpacekidLabs/gendy>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/gendy`, revision 2 |
+| Package | `klang/gendy`, revision 3 |
 
 ## Good to know
 

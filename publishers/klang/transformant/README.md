@@ -4,7 +4,7 @@
 
 **Make any sound speak in vowels, then wreck its voice.**
 
-![A tall black window with red lettering and a thin red frame. Round arc knobs for threshold, two vowels, oscillator speeds and depths, drive and dry/wet are joined by dashed red lines.](<2/media/window.webp>)
+![A tall black window with red lettering and a thin red frame. Round arc knobs for threshold, two vowels, oscillator speeds and depths, drive and dry/wet are joined by dashed red lines.](<3/media/window.webp>)
 
 *The two vowel knobs sit near the top, their oscillators below, then drive and mix.*
 
@@ -16,8 +16,8 @@ Crush or drive the result before or after the filter. It turns one held note int
 
 ## Hear it
 
-- **Talking riff**: [without it](<2/media/talking-riff-before.flac>), [with it](<2/media/talking-riff.flac>). The riff opens and closes like a mouth. Set to: Vowel L LFO rate 1.50 Hz, Vowel L LFO depth 100 %, Dry/wet mix 100 %.
-- **Crushed synth**: [without it](<2/media/crushed-synth-before.flac>), [with it](<2/media/crushed-synth.flac>). Two sides talk at different speeds, with crushed edges. Set to: Vowel Sync Off, Vowel L LFO rate 0.80 Hz, Vowel R LFO rate 2.20 Hz, Distortion Type Bitcrusher, Drive 40 % 0 - 1, Dry/wet mix 100 %.
+- **Talking riff**: [without it](<3/media/talking-riff-before.flac>), [with it](<3/media/talking-riff.flac>). The riff opens and closes like a mouth. Set to: Vowel L LFO rate 1.5 Hz, Vowel L LFO depth 100 %, Dry/wet mix 100 %.
+- **Crushed synth**: [without it](<3/media/crushed-synth-before.flac>), [with it](<3/media/crushed-synth.flac>). Two sides talk at different speeds, with crushed edges. Set to: Vowel Sync Off, Vowel L LFO rate 0.8 Hz, Vowel R LFO rate 2.2 Hz, Distortion Type Bitcrusher, Drive 40 %, Dry/wet mix 100 %.
 
 ## Good for
 
@@ -63,7 +63,7 @@ Crush or drive the result before or after the filter. It turns one held note int
 | Newer versions are looked for at | [github.com/igorski/transformant](<https://github.com/igorski/transformant>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/transformant`, revision 2 |
+| Package | `klang/transformant`, revision 3 |
 
 ## Good to know
 

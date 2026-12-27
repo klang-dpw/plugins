@@ -4,7 +4,7 @@
 
 **A grain synth that finds the pitches in your audio and plays them in tune.**
 
-![A grey window with a rainbow between two sleeping clouds, a waveform and keyboard under it, grain and envelope graphs at the left, and macros and an LFO at the right.](<2/media/window.webp>)
+![A grey window with a rainbow between two sleeping clouds, a waveform and keyboard under it, grain and envelope graphs at the left, and macros and an LFO at the right.](<3/media/window.webp>)
 
 *The rainbow shows grains playing; grain shape and envelopes are at the left.*
 
@@ -16,8 +16,8 @@ Shape the grains for the whole sound or note by note, then move things with enve
 
 ## Hear it
 
-- **Grain chords**: [listen](<2/media/grain-chords.flac>), [the notes](<2/media/grain-chords.mid>). Long chords made from grains of one recording.
-- **Slow grains**: [listen](<2/media/slow-grains.flac>), [the notes](<2/media/slow-grains.mid>). With fewer grains a second, the texture starts to pulse. Set to: Master Grain Rate 3.0​000000.
+- **Grain chords**: [listen](<3/media/grain-chords.flac>), [the notes](<3/media/grain-chords.mid>). Long chords made from grains of one recording.
+- **Slow grains**: [listen](<3/media/slow-grains.flac>), [the notes](<3/media/slow-grains.mid>). With fewer grains a second, the texture starts to pulse. Set to: Master Grain Rate 3.
 
 ## Good for
 
@@ -60,7 +60,7 @@ Shape the grains for the whole sound or note by note, then move things with enve
 | Newer versions are looked for at | [github.com/StrangeLoopsAudio/gRainbow](<https://github.com/StrangeLoopsAudio/gRainbow>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 52 MB |
-| Package | `klang/grainbow`, revision 2 |
+| Package | `klang/grainbow`, revision 3 |
 
 ## Good to know
 

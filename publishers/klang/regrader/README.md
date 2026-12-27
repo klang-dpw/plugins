@@ -4,7 +4,7 @@
 
 **A delay whose repeats fall apart in a different way each time.**
 
-![A green on black window in the style of an old terminal, with five boxes of sliders for echoes, bit crushing, rate, filter and wobble, and a short note at the lower right.](<2/media/window.webp>)
+![A green on black window in the style of an old terminal, with five boxes of sliders for echoes, bit crushing, rate, filter and wobble, and a short note at the lower right.](<3/media/window.webp>)
 
 *Each box of sliders is one kind of damage done to the echoes.*
 
@@ -16,8 +16,8 @@ Sync it to the beat and automate the damage. It is most useful on the sounds you
 
 ## Hear it
 
-- **Crumbling drums**: [without it](<2/media/crumbling-drums-before.flac>), [with it](<2/media/crumbling-drums.flac>). The repeats turn grainy behind the clean hits. Set to: Delay feedback 0.60 0 - 1, Bit resolution 0.25 0 - 16, Decimator resolution 0.30 1 - 32, Decimator rate 0.40 %.
-- **Wobbling synth**: [without it](<2/media/wobbling-synth-before.flac>), [with it](<2/media/wobbling-synth.flac>). The echoes sweep and warble while the line plays. Set to: Delay feedback 0.60 0 - 1, Flanger LFO rate 1.50 Hz, Flanger width 0.70 %, Flanger feedback 0.60 %, Filter LFO rate 1.00 Hz.
+- **Crumbling drums**: [without it](<3/media/crumbling-drums-before.flac>), [with it](<3/media/crumbling-drums.flac>). The repeats turn grainy behind the clean hits. Set to: Delay feedback 0.6, Bit resolution 0.25 0 - 16, Decimator resolution 0.3 1 - 32, Decimator rate 0.4 %.
+- **Wobbling synth**: [without it](<3/media/wobbling-synth-before.flac>), [with it](<3/media/wobbling-synth.flac>). The echoes sweep and warble while the line plays. Set to: Delay feedback 0.6, Flanger LFO rate 1.5 Hz, Flanger width 0.7 %, Flanger feedback 0.6 %, Filter LFO rate 1 Hz.
 
 ## Good for
 
@@ -62,7 +62,7 @@ Sync it to the beat and automate the damage. It is most useful on the sounds you
 | Newer versions are looked for at | [github.com/igorski/regrader](<https://github.com/igorski/regrader>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/regrader`, revision 2 |
+| Package | `klang/regrader`, revision 3 |
 
 ## Good to know
 

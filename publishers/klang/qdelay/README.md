@@ -4,7 +4,7 @@
 
 **A stereo delay with swing, ducking and a warm side.**
 
-![A dark window with coral accents: a display of echoes fading out at the top left, rows of round knobs in the middle and along the bottom, an equaliser graph with four points at the right and a level meter.](<2/media/window.webp>)
+![A dark window with coral accents: a display of echoes fading out at the top left, rows of round knobs in the middle and along the bottom, an equaliser graph with four points at the right and a level meter.](<3/media/window.webp>)
 
 *The bars at top left show the repeats dying away; the feedback equaliser graph sits right.*
 
@@ -16,8 +16,8 @@ What happens to the repeats is the fun of it: an equalizer inside the feedback, 
 
 ## Hear it
 
-- **Swung guitar**: [without it](<2/media/swung-guitar-before.flac>), [with it](<2/media/swung-guitar.flac>). Echoes bounce from side to side with a swing. Set to: Mix 0.45, Mode Ping-Pong, Swing 0.50.
-- **Backwards piano**: [without it](<2/media/backwards-piano-before.flac>), [with it](<2/media/backwards-piano.flac>). The piano notes return reversed behind the playing. Set to: Mix 0.45, Reverse On.
+- **Swung guitar**: [without it](<3/media/swung-guitar-before.flac>), [with it](<3/media/swung-guitar.flac>). Echoes bounce from side to side with a swing. Set to: Mix 0.45, Mode Ping-Pong, Swing 0.5.
+- **Backwards piano**: [without it](<3/media/backwards-piano-before.flac>), [with it](<3/media/backwards-piano.flac>). The piano notes return reversed behind the playing. Set to: Mix 0.45, Reverse On.
 
 ## Good for
 
@@ -61,7 +61,7 @@ What happens to the repeats is the fun of it: an equalizer inside the feedback, 
 | Newer versions are looked for at | [github.com/tiagolr/qdelay](<https://github.com/tiagolr/qdelay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/qdelay`, revision 2 |
+| Package | `klang/qdelay`, revision 3 |
 
 ## Before it is installed
 

@@ -4,9 +4,13 @@
 
 **A console-style compressor and limiter with an amber glow.**
 
-![A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.](<2/media/window.webp>)
+![A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.](<3/media/window.webp>)
 
 *The left needle shows gain reduction; compressor knobs sit lower left and limiter knobs beside them.*
+
+![The same compressor in black, with amber knobs, two lit needle meters and small switches.](<3/media/maker.webp>)
+
+*It also comes in black.*
 
 For holding a mix, a drum bus or a voice together with some weight. The harder it works, the more colour it adds, and Drive pushes the transformers behind it without changing the level.
 
@@ -16,8 +20,8 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 
 ## Hear it
 
-- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The kit sits closer together and gains colour. Set to: Comp Threshold -30 dBFS, Comp Ratio 4:1, Comp Gain +8 dB, Drive +6.0 dB.
-- **Steady voice**: [without it](<2/media/steady-voice-before.flac>), [with it](<2/media/steady-voice.flac>). Quiet and loud words come closer in level. Set to: Comp Threshold -34 dBFS, Comp Ratio 3:1, Comp Gain +8 dB.
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The kit sits closer together and gains colour. Set to: Comp Threshold -30 dBFS, Comp Ratio 4:1, Comp Gain +8 dB, Drive +6 dB.
+- **Steady voice**: [without it](<3/media/steady-voice-before.flac>), [with it](<3/media/steady-voice.flac>). Quiet and loud words come closer in level. Set to: Comp Threshold -34 dBFS, Comp Ratio 3:1, Comp Gain +8 dB.
 
 ## Good for
 
@@ -63,7 +67,7 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 | Newer versions are looked for at | [github.com/Osamuyuu/kohaku](<https://github.com/Osamuyuu/kohaku>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 54 MB |
-| Package | `klang/kohaku`, revision 2 |
+| Package | `klang/kohaku`, revision 3 |
 
 ## Before it is installed
 

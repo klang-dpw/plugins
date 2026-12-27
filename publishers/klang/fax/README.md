@@ -4,7 +4,7 @@
 
 **A lo-fi effect that sends your sound down a fax line.**
 
-![A cream window with two large panels of black and white dots marked left line and right line. Below are round white knobs grouped as scanner, line and out, with a preset name and a Fax or Phone switch on top.](<3/media/window.webp>)
+![A cream window with two large panels of black and white dots marked left line and right line. Below are round white knobs grouped as scanner, line and out, with a preset name and a Fax or Phone switch on top.](<4/media/window.webp>)
 
 *The two printed strips show each side; the scanner, line and output knobs sit below.*
 
@@ -16,9 +16,9 @@ Then the line can go wrong: noise flips dots, dropouts make the receiver lose it
 
 ## Hear it
 
-- **Faxed beat**: [without it](<3/media/faxed-beat-before.flac>), [with it](<3/media/faxed-beat.flac>). The beat comes back as a grainy, scratchy copy. Set to: Dither 30.0  %, Resolution 60.0  %.
-- **Phone voice**: [without it](<3/media/phone-voice-before.flac>), [with it](<3/media/phone-voice.flac>). The voice narrows to a telephone line with noise. Set to: Line Phone, Line noise 20.0  %.
-- **Broken transmission**: [without it](<3/media/broken-transmission-before.flac>), [with it](<3/media/broken-transmission.flac>). Lines drop out, skew and repeat as the paper slips. Set to: Dropouts 45.0  %, Skew 30.0  %, Paper feed 40.0  %.
+- **Faxed beat**: [without it](<4/media/faxed-beat-before.flac>), [with it](<4/media/faxed-beat.flac>). The beat comes back as a grainy, scratchy copy. Set to: Dither 30 %, Resolution 60 %.
+- **Phone voice**: [without it](<4/media/phone-voice-before.flac>), [with it](<4/media/phone-voice.flac>). The voice narrows to a telephone line with noise. Set to: Line Phone, Line noise 20 %.
+- **Broken transmission**: [without it](<4/media/broken-transmission-before.flac>), [with it](<4/media/broken-transmission.flac>). Lines drop out, skew and repeat as the paper slips. Set to: Dropouts 45 %, Skew 30 %, Paper feed 40 %.
 
 ## Good for
 
@@ -64,7 +64,7 @@ Then the line can go wrong: noise flips dots, dropouts make the receiver lose it
 | Newer versions are looked for at | [github.com/SpacekidLabs/fax](<https://github.com/SpacekidLabs/fax>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/fax`, revision 3 |
+| Package | `klang/fax`, revision 4 |
 
 ## Good to know
 

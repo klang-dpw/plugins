@@ -4,7 +4,7 @@
 
 **A reverb you can freeze, pitch, filter and wear down to dust.**
 
-![A black window with hand-drawn lettering, light blue section banners, white ring knobs in two rows and rough blue brush strokes like clouds at the lower right.](<2/media/window.webp>)
+![A black window with hand-drawn lettering, light blue section banners, white ring knobs in two rows and rough blue brush strokes like clouds at the lower right.](<3/media/window.webp>)
 
 *The sections Mist, Hue, Murk, Bother and Commingle group the knobs, with dry and wet in Commingle.*
 
@@ -16,8 +16,8 @@ The hand-drawn panel has few labels you will recognise and no wrong settings. Tr
 
 ## Hear it
 
-- **Washed voice**: [without it](<2/media/washed-voice-before.flac>), [with it](<2/media/washed-voice.flac>). The reverb tail wavers behind the voice. Set to: Size 0.85 0 - 1, Wobble 0.85 0 - 1, Wet mix 0.45 0 - 1, Dry mix 0.75 0 - 1.
-- **Crumbling keys**: [without it](<2/media/crumbling-keys-before.flac>), [with it](<2/media/crumbling-keys.flac>). The reverb turns grainy and worn. Set to: Size 0.75 0 - 1, Wet mix 0.45 0 - 1, Bother bits 0.65 0 - 1, Bother pre/post Post-reverb mix.
+- **Washed voice**: [without it](<3/media/washed-voice-before.flac>), [with it](<3/media/washed-voice.flac>). The reverb tail wavers behind the voice. Set to: Size 0.85, Wobble 0.85, Wet mix 0.45, Dry mix 0.75.
+- **Crumbling keys**: [without it](<3/media/crumbling-keys-before.flac>), [with it](<3/media/crumbling-keys.flac>). The reverb turns grainy and worn. Set to: Size 0.75, Wet mix 0.45, Bother bits 0.65, Bother pre/post Post-reverb mix.
 
 ## Good for
 
@@ -64,7 +64,7 @@ The hand-drawn panel has few labels you will recognise and no wrong settings. Tr
 | Newer versions are looked for at | [github.com/igorski/fogpad](<https://github.com/igorski/fogpad>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/fogpad`, revision 2 |
+| Package | `klang/fogpad`, revision 3 |
 
 ## Good to know
 

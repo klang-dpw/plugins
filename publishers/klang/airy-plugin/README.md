@@ -4,7 +4,7 @@
 
 **Air, sparkle and width for a voice, in one window.**
 
-![A window with three dark displays on top: a blue curve, orange bars and a green dotted stereo trace. Below, white panels hold silver knobs with blue, orange and green rings, and a bottom strip has three more knobs.](<2/media/window.webp>)
+![A window with three dark displays on top: a blue curve, orange bars and a green dotted stereo trace. Below, white panels hold silver knobs with blue, orange and green rings, and a bottom strip has three more knobs.](<3/media/window.webp>)
 
 *Each column pairs a display with its knobs: Air, Sparkle and Space, with De-ess below.*
 
@@ -16,8 +16,8 @@ Space widens only what lies above a pitch you choose, and is made so that nothin
 
 ## Hear it
 
-- **Solo voice**: [without it](<2/media/solo-voice-before.flac>), [with it](<2/media/solo-voice.flac>). The voice comes forward with a brighter top, the esses held. Set to: Air +9.0 dB, Sparkle 60%, De-ess 55%.
-- **Clean guitar**: [without it](<2/media/clean-guitar-before.flac>), [with it](<2/media/clean-guitar.flac>). Tape-style overtones add brightness to the strings. Set to: Saturation Tape, Sparkle 100%, Drive 100%, Focus 3.0 kHz, Air +12.0 dB.
+- **Solo voice**: [without it](<3/media/solo-voice-before.flac>), [with it](<3/media/solo-voice.flac>). The voice comes forward with a brighter top, the esses held. Set to: Air +9 dB, Sparkle 60%, De-ess 55%.
+- **Clean guitar**: [without it](<3/media/clean-guitar-before.flac>), [with it](<3/media/clean-guitar.flac>). Tape-style overtones add brightness to the strings. Set to: Saturation Tape, Sparkle 100%, Drive 100%, Focus 3 kHz, Air +12 dB.
 
 ## Good for
 
@@ -64,7 +64,7 @@ Space widens only what lies above a pitch you choose, and is made so that nothin
 | Newer versions are looked for at | [github.com/EwinAM/airy-plugin](<https://github.com/EwinAM/airy-plugin>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/airy-plugin`, revision 2 |
+| Package | `klang/airy-plugin`, revision 3 |
 
 ## Before it is installed
 

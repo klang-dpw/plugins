@@ -4,7 +4,7 @@
 
 **A compressor with four characters and no added delay.**
 
-![A dark window with blue threshold and ratio faders on the left, a curve graph in the middle, level meters and an output fader on the right, and mode buttons and sliders below.](<2/media/window.webp>)
+![A dark window with blue threshold and ratio faders on the left, a curve graph in the middle, level meters and an output fader on the right, and mode buttons and sliders below.](<3/media/window.webp>)
 
 *The curve shows the settings; meters beside it show input, reduction and output.*
 
@@ -16,8 +16,8 @@ One button makes up part of the lost level. Meters show input, reduction and out
 
 ## Hear it
 
-- **Even voice**: [without it](<2/media/even-voice-before.flac>), [with it](<2/media/even-voice.flac>). Quiet and loud words come closer in level. Set to: Threshold -32.0, Ratio 6.0​000005, Auto Makeup On.
-- **Squashed drums**: [without it](<2/media/squashed-drums-before.flac>), [with it](<2/media/squashed-drums.flac>). The hits flatten and the tails come forward. Set to: Mode FET, Threshold -34.0, Ratio 11.9​999990, Attack 1.0​000001, Release 80.0​000839, Auto Makeup On.
+- **Even voice**: [without it](<3/media/even-voice-before.flac>), [with it](<3/media/even-voice.flac>). Quiet and loud words come closer in level. Set to: Threshold -32, Ratio 6, Auto Makeup On.
+- **Squashed drums**: [without it](<3/media/squashed-drums-before.flac>), [with it](<3/media/squashed-drums.flac>). The hits flatten and the tails come forward. Set to: Mode FET, Threshold -34, Ratio 12, Attack 1, Release 80, Auto Makeup On.
 
 ## Good for
 
@@ -64,7 +64,7 @@ One button makes up part of the lost level. Meters show input, reduction and out
 | Newer versions are looked for at | [github.com/Jun-Murakami/ZeroComp](<https://github.com/Jun-Murakami/ZeroComp>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/zerocomp`, revision 2 |
+| Package | `klang/zerocomp`, revision 3 |
 
 ## Without an installer
 

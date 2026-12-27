@@ -4,7 +4,7 @@
 
 **A classic FET compressor with stepped knobs and fast action.**
 
-![A black hardware-style panel with green input and output meters at the sides, an orange gain reduction meter in the middle, two large grey knobs and three speed buttons.](<2/media/window.webp>)
+![A black hardware-style panel with green input and output meters at the sides, an orange gain reduction meter in the middle, two large grey knobs and three speed buttons.](<3/media/window.webp>)
 
 *Input is at the left, Output at the right, and the middle meter shows gain reduction.*
 
@@ -16,8 +16,8 @@ Three speeds and a gain reduction meter are all you need to work it, and it adds
 
 ## Hear it
 
-- **Held voice**: [without it](<2/media/held-voice-before.flac>), [with it](<2/media/held-voice.flac>). Quiet and loud words come closer together. Set to: Input +18 dB.
-- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The hits are held down and the room between comes up. Set to: Input +20 dB, Mode FAST.
+- **Held voice**: [without it](<3/media/held-voice-before.flac>), [with it](<3/media/held-voice.flac>). Quiet and loud words come closer together. Set to: Input +18 dB.
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The hits are held down and the room between comes up. Set to: Input +20 dB, Mode FAST.
 
 ## Good for
 
@@ -58,7 +58,7 @@ Three speeds and a gain reduction meter are all you need to work it, and it adds
 | Newer versions are looked for at | [github.com/yonie/WetCompressor](<https://github.com/yonie/WetCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/wetcompressor`, revision 2 |
+| Package | `klang/wetcompressor`, revision 3 |
 
 ## Without an installer
 

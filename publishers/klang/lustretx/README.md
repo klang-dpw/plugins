@@ -4,7 +4,7 @@
 
 **Quiet saturation for a finished mix: warmth below, air above.**
 
-![A black rack panel in three framed parts: a red input knob on the left, blue, red and cream knobs in the middle, and tall level meters with two more knobs on the right.](<3/media/window.webp>)
+![A black rack panel in three framed parts: a red input knob on the left, blue, red and cream knobs in the middle, and tall level meters with two more knobs on the right.](<4/media/window.webp>)
 
 *Blue and Red in the middle set the colour; the cream knob is Drive.*
 
@@ -16,8 +16,8 @@ Auto Gain and Match hold the level still while you turn, so you judge colour and
 
 ## Hear it
 
-- **Club mix**: [without it](<3/media/club-mix-before.flac>), [with it](<3/media/club-mix.flac>). A little more edge on top and weight below. Set to: Input Trim +24.0 dB, Blue On On, Red 30, Blue 30, Crystal Drive On, Drive 30.
-- **Rock band**: [without it](<3/media/rock-band-before.flac>), [with it](<3/media/rock-band.flac>). The low end gains a little weight. Set to: Input Trim +24.0 dB, Red On Off, Blue On On, Blue 30, Crystal Drive On, Drive 30.
+- **Club mix**: [without it](<4/media/club-mix-before.flac>), [with it](<4/media/club-mix.flac>). A little more edge on top and weight below. Set to: Input Trim +24 dB, Blue On, Red 30, Blue 30, Crystal Drive On, Drive 30.
+- **Rock band**: [without it](<4/media/rock-band-before.flac>), [with it](<4/media/rock-band.flac>). The low end gains a little weight. Set to: Input Trim +24 dB, Red Off, Blue On, Blue 30, Crystal Drive On, Drive 30.
 
 ## Good for
 
@@ -61,7 +61,7 @@ Auto Gain and Match hold the level still while you turn, so you judge colour and
 | Newer versions are looked for at | [github.com/Sengarion/LustreTX](<https://github.com/Sengarion/LustreTX>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 19 MB |
-| Package | `klang/lustretx`, revision 3 |
+| Package | `klang/lustretx`, revision 4 |
 
 ## Before it is installed
 

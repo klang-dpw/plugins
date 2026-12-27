@@ -4,7 +4,7 @@
 
 **Equalisers, a waveshaper and test tones, behind one menu.**
 
-![A grey toolbar over a black grid. A white curve rises and falls between eight coloured round points, and a row of coloured band buttons runs along the bottom.](<3/media/window.webp>)
+![A grey toolbar over a black grid. A white curve rises and falls between eight coloured round points, and a row of coloured band buttons runs along the bottom.](<4/media/window.webp>)
 
 *The white curve shows the equalizer; each coloured point is a band you can drag.*
 
@@ -16,9 +16,9 @@ It opens on its title page with no tool selected, so it does nothing until you a
 
 ## Hear it
 
-- **Dry groove**: [without it](<3/media/dry-groove-before.flac>), [with it](<3/media/dry-groove.flac>). Lows and highs are both lifted. Set to: Tool EQ, EQ Band 2 On/Off On, EQ Band 2 Type Low-Shelf, EQ Band 2 Gain 7.00 dB, EQ Band 6 On/Off On, EQ Band 6 Type High-Shelf.
-- **Folded bass**: [without it](<3/media/folded-bass-before.flac>), [with it](<3/media/folded-bass.flac>). The waveshaper gives the bass a rough, buzzing edge. Set to: Tool Waveshaper, Waveshaper Shape Fold Fuzz, Waveshaper Gain 6.00 dB.
-- **Filtered synth**: [without it](<3/media/filtered-synth-before.flac>), [with it](<3/media/filtered-synth.flac>). The highs close off and the cutoff rings. Set to: Tool SVF, SVF Cutoff 700.00 Hz, SVF Q 4.00.
+- **Dry groove**: [without it](<4/media/dry-groove-before.flac>), [with it](<4/media/dry-groove.flac>). Lows and highs are both lifted. Set to: Tool EQ, EQ Band 2 On/Off On, EQ Band 2 Type Low-Shelf, EQ Band 2 Gain 7 dB, EQ Band 6 On/Off On, EQ Band 6 Type High-Shelf.
+- **Folded bass**: [without it](<4/media/folded-bass-before.flac>), [with it](<4/media/folded-bass.flac>). The waveshaper gives the bass a rough, buzzing edge. Set to: Tool Waveshaper, Waveshaper Shape Fold Fuzz, Waveshaper Gain 6 dB.
+- **Filtered synth**: [without it](<4/media/filtered-synth-before.flac>), [with it](<4/media/filtered-synth.flac>). The highs close off and the cutoff rings. Set to: Tool SVF, SVF Cutoff 700 Hz, SVF Q 4.
 
 ## Good for
 
@@ -64,7 +64,7 @@ It opens on its title page with no tool selected, so it does nothing until you a
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/ChowMultiTool](<https://github.com/Chowdhury-DSP/ChowMultiTool>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 72 MB |
-| Package | `klang/chow-multitool`, revision 3 |
+| Package | `klang/chow-multitool`, revision 4 |
 
 ## Without an installer
 

@@ -4,9 +4,9 @@
 
 **An equaliser that learns a reference sound and shapes yours toward it.**
 
-![A dark window with a large spectrum graph in blue-grey lines, a row below for learning the current and reference sounds and matching, and sliders for phase, amount, smoothing and link along the bottom.](<2/media/window.webp>)
+![A dark window with a wide graph: two falling lines for the two sounds and a purple curve between them, buttons to learn each below, and a row of sliders at the bottom.](<3/media/window.webp>)
 
-*Learn your sound and the reference in the middle row, then press Match.*
+*The purple curve is the match it worked out between your sound and the reference.*
 
 For bringing a take or a mix closer in tone to one you like. Let it listen to your track, then to the reference, and it draws the curve between them.
 
@@ -59,7 +59,7 @@ Minimum phase adds no delay, linear phase keeps the timing of the waves intact, 
 | Newer versions are looked for at | [github.com/Celine-audio/AURA](<https://github.com/Celine-audio/AURA>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 60 MB |
-| Package | `klang/aura`, revision 2 |
+| Package | `klang/aura`, revision 3 |
 
 ## Before it is installed
 

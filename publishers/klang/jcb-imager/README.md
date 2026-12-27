@@ -4,7 +4,7 @@
 
 **A stereo width tool that works on three frequency bands.**
 
-![A wide purple and teal window with a spectrum at the left, three large knobs marked LOW, MID and HIGH with position sliders in the middle, a goniometer at the right and level faders at both edges.](<2/media/window.webp>)
+![A wide purple and teal window with a spectrum at the left, three large knobs marked LOW, MID and HIGH with position sliders in the middle, a goniometer at the right and level faders at both edges.](<3/media/window.webp>)
 
 *LOW, MID and HIGH set each band's width; the goniometer at the right shows the result.*
 
@@ -16,8 +16,8 @@ It can also read and write XY or mid and side signals. A dry and wet knob blends
 
 ## Hear it
 
-- **Club mix**: [without it](<2/media/club-mix-before.flac>), [with it](<2/media/club-mix.flac>). The mix opens up to both sides while the low end stays put. Set to: Mid Width 2.00, High Width 2.00.
-- **Hall orchestra**: [without it](<2/media/hall-orchestra-before.flac>), [with it](<2/media/hall-orchestra.flac>). The orchestra spreads further to the sides. Set to: Mid Width 1.80, High Width 2.00.
+- **Club mix**: [without it](<3/media/club-mix-before.flac>), [with it](<3/media/club-mix.flac>). The mix opens up to both sides while the low end stays put. Set to: Mid Width 2, High Width 2.
+- **Hall orchestra**: [without it](<3/media/hall-orchestra-before.flac>), [with it](<3/media/hall-orchestra.flac>). The orchestra spreads further to the sides. Set to: Mid Width 1.8, High Width 2.
 
 ## Good for
 
@@ -63,7 +63,7 @@ It can also read and write XY or mid and side signals. A dry and wet knob blends
 | Newer versions are looked for at | [github.com/cjitter/JCBImager](<https://github.com/cjitter/JCBImager>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 51 MB |
-| Package | `klang/jcb-imager`, revision 2 |
+| Package | `klang/jcb-imager`, revision 3 |
 
 ## Good to know
 

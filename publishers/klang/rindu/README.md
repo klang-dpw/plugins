@@ -4,7 +4,7 @@
 
 **A clean guitar amp for chime and glass, with echoes and a hall behind it.**
 
-![A midnight blue window crossed by thin golden cracks, with gold-ringed blue knobs in three rows under the headings The Pedal, The Amp and The Air.](<2/media/window.webp>)
+![A midnight blue window crossed by thin golden cracks, with gold-ringed blue knobs in three rows under the headings The Pedal, The Amp and The Air.](<3/media/window.webp>)
 
 *The pedal sits at the top, the amp in the middle and chorus, echo and reverb below.*
 
@@ -16,9 +16,9 @@ Behind it come a wide chorus, a delay that ages from clear to worn tape, and a l
 
 ## Hear it
 
-- **Chiming chords**: [without it](<2/media/swelling-guitar-before.flac>), [with it](<2/media/chiming-chords.flac>). Echoes and a long hall trail behind the clean guitar. Set to: Echo 5.0, Reverb 5.5, Chorus 4.0.
-- **Swelling guitar**: [without it](<2/media/swelling-guitar-before.flac>), [with it](<2/media/swelling-guitar.flac>). Notes fade in and an octave glows in the reverb. Set to: Swell 5.0, Shimmer 7.0, Reverb 7.0.
-- **Edge of crunch**: [without it](<2/media/edge-of-crunch-before.flac>), [with it](<2/media/edge-of-crunch.flac>). The same amp breaks up a little. Set to: Volume 7.5, Drive 3.0, Echo 1.5, Reverb 2.5.
+- **Chiming chords**: [without it](<3/media/swelling-guitar-before.flac>), [with it](<3/media/chiming-chords.flac>). Echoes and a long hall trail behind the clean guitar. Set to: Echo 5, Reverb 5.5, Chorus 4.
+- **Swelling guitar**: [without it](<3/media/swelling-guitar-before.flac>), [with it](<3/media/swelling-guitar.flac>). Notes fade in and an octave glows in the reverb. Set to: Swell 5, Shimmer 7, Reverb 7.
+- **Edge of crunch**: [without it](<3/media/edge-of-crunch-before.flac>), [with it](<3/media/edge-of-crunch.flac>). The same amp breaks up a little. Set to: Volume 7.5, Drive 3, Echo 1.5, Reverb 2.5.
 
 ## Good for
 
@@ -67,7 +67,7 @@ Behind it come a wide chorus, a delay that ages from clear to worn tape, and a l
 | Newer versions are looked for at | [github.com/ClayShentrup/rindu](<https://github.com/ClayShentrup/rindu>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/rindu`, revision 2 |
+| Package | `klang/rindu`, revision 3 |
 
 ## Before it is installed
 

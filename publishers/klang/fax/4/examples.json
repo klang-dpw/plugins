@@ -1,0 +1,59 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "9dbe88986a9f63081e09da55ce70f94e8d99422c31928f59ada397b61db0ec64",
+      "key": "b12eff32e87c31886386922e5c369a345c57381509fd225a22d4e1f20fb6390d",
+      "material": {
+        "name": "1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7.flac",
+        "sha256": "1aa6059a827e6ed09d630a8b57cf857060601bdf8abcdad46a1f12d7a1fc3cf7",
+        "from": 0,
+        "seconds": 7.5
+      },
+      "format": "VST3",
+      "nativeId": "53704b4c4661784d616368696e652121",
+      "processor": "x86_64",
+      "gains": {
+        "before": -1.961,
+        "example": -2.488
+      },
+      "madeWith": "klang-feed 0.1.5"
+    },
+    {
+      "sha256": "d0f9b2274fbd9a43362f2f5e367d620e560bc8f8f219b73f4d7c879e724d15d1",
+      "key": "0b45936268d3a23fafcf940530cb1037045923c1c72ca9ae1ca84b726b04339c",
+      "material": {
+        "name": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+        "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f",
+        "from": 0,
+        "seconds": 6.5
+      },
+      "format": "VST3",
+      "nativeId": "53704b4c4661784d616368696e652121",
+      "processor": "x86_64",
+      "gains": {
+        "before": -2.61,
+        "example": -2.818
+      },
+      "madeWith": "klang-feed 0.1.5"
+    },
+    {
+      "sha256": "b644294a649e96e222b0e38a250187931ee47a51cc8198b2b88591d55923dff8",
+      "key": "3e889d3e0b40b8d2a870bbcae7d95e4ddcb895e21e298f68f27793630b8d7084",
+      "material": {
+        "name": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+        "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983",
+        "from": 0,
+        "seconds": 7.27
+      },
+      "format": "VST3",
+      "nativeId": "53704b4c4661784d616368696e652121",
+      "processor": "x86_64",
+      "gains": {
+        "before": 0.023,
+        "example": -0.942
+      },
+      "madeWith": "klang-feed 0.1.5"
+    }
+  ]
+}

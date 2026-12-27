@@ -1,0 +1,326 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/swanky-amp-free",
+  "revision": 3,
+  "product": {
+    "name": "Swanky Amp Free",
+    "maker": "Resonant DSP",
+    "tagline": "A tube amplifier that goes from glassy clean to thick drive.",
+    "summary": "For guitar that should answer to how hard you play. Set how many stages the preamp has, push the power amp, and let it sag.",
+    "description": "Instead of copying one amplifier it models tubes, tone stack and power stage, and gives you the controls to build your own from them. Stages, Overhead and Low Cut decide how the drive builds up, Tight and Sag how it feels.\n\nA cabinet is built in, with brightness and distance, and can be switched off if you use one of your own.",
+    "features": [
+      "One to five preamp stages",
+      "Separate preamp and power amp drive",
+      "Sag, from stiff to spongy",
+      "Built-in cabinet you can switch off",
+      "Ten factory presets",
+      "Automatic or fixed oversampling"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Distortion"
+    ],
+    "notes": [
+      "In your plugin list it is called Swanky Amp Free 2.",
+      "Up to once a day it looks on its maker’s website for a newer version when its window opens. That also lets the maker count installations."
+    ],
+    "goodFor": [
+      "A direct guitar that needs an amp",
+      "Clean tones that answer to your playing",
+      "Building your own drive, stage by stage"
+    ],
+    "controls": [
+      {
+        "name": "Preamp Drive",
+        "does": "Drives the preamp harder, for more distortion."
+      },
+      {
+        "name": "Stages",
+        "does": "Adds preamp stages that build up the drive."
+      },
+      {
+        "name": "Power Drive",
+        "does": "Pushes the power amp harder."
+      },
+      {
+        "name": "Power Sag",
+        "does": "Makes the power amp feel spongier."
+      },
+      {
+        "name": "Preamp Tight",
+        "does": "Makes the preamp's response tighter."
+      },
+      {
+        "name": "Presence",
+        "does": "Adds more bite in the upper range."
+      },
+      {
+        "name": "Cabinet Distance",
+        "does": "Moves the sound further from the cabinet."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://resonantdsp.com/products/swanky-amp-free/",
+    "manual": "https://resonantdsp.com/manuals/swanky-amp-free/",
+    "source": "https://github.com/resonantdsp/SwankyAmp"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/resonantdsp/SwankyAmp/blob/v2.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "0af8b4ea9e88eced7c74d6936d21184f50128d258e9d7feb5cdc39e198ce8466",
+      "bytes": 57808,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1728,
+      "height": 1024,
+      "alt": "A dark grey window in six boxes: levels, cabinet, preamp, staging, power amp and tone, filled with silver knobs, with level meters at the top left and a few red accents.",
+      "caption": "Preamp and power amp are on the left; cabinet, staging and tone on the right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "bytes": 284152,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "91234c7d9f5db83f6a9e768079962d6909a6c9afafe4626192632b99ea310196",
+      "bytes": 301743,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Glassy guitar",
+      "alt": "The direct guitar now sounds through an amp and cabinet.",
+      "plugin": "Swanky Amp Free 2",
+      "version": "2.0.1",
+      "settings": "Preamp Drive -0.8, Power Drive -0.6",
+      "matched": true,
+      "before": "f5d3fc6fe09021f49d9014ddbf8a8d58d4219855d063c4ed63a0e45c48265fee",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "14",
+            "name": "Preamp Drive",
+            "value": -0.79975,
+            "says": "-0.80"
+          },
+          {
+            "id": "17",
+            "name": "Power Drive",
+            "value": -0.59975,
+            "says": "-0.60"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53774132:52736e74"
+      }
+    },
+    {
+      "sha256": "969c03114711302a055b277e204cacc6fc6a5f25a89c3c81e06998252857532b",
+      "bytes": 277021,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "cb9423e2464bea5b07116bcf27dbe89f481dfac4e8b11162c60bcdf9a57e9adb",
+      "bytes": 386755,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Thick drive",
+      "alt": "The same guitar is pushed into thick drive.",
+      "plugin": "Swanky Amp Free 2",
+      "version": "2.0.1",
+      "settings": "Preamp Drive 0.6, Power Drive 0.4, Stages 4",
+      "matched": true,
+      "before": "969c03114711302a055b277e204cacc6fc6a5f25a89c3c81e06998252857532b",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "14",
+            "name": "Preamp Drive",
+            "value": 0.59975,
+            "says": "0.60"
+          },
+          {
+            "id": "17",
+            "name": "Power Drive",
+            "value": 0.39975000000000005,
+            "says": "0.40"
+          },
+          {
+            "id": "7",
+            "name": "Stages",
+            "value": 4,
+            "says": "4.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53774132:52736e74"
+      }
+    }
+  ],
+  "release": {
+    "version": "2.0.1",
+    "tag": "v2.0.1",
+    "publishedAt": "2026-10-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Swanky Amp Free 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Swanky Amp Free 2.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 37432871,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "com.resonantdsp.swanky-amp-2",
+            "name": "Swanky Amp Free 2",
+            "plugin": "Swanky Amp Free 2"
+          }
+        ]
+      },
+      {
+        "name": "Swanky Amp Free 2.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 30752824,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:53774132:52736e74",
+            "name": "Swanky Amp Free 2",
+            "plugin": "Swanky Amp Free 2"
+          }
+        ]
+      },
+      {
+        "name": "Swanky Amp Free 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 37486887,
+        "reportedVersion": "2.0.1",
+        "components": [
+          {
+            "nativeId": "8a6576c4f236f2efe439eed75c81ba10",
+            "name": "Swanky Amp Free 2",
+            "plugin": "Swanky Amp Free 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 71666125,
+          "sha256": "71bc4700e85d6d1edde77fb0db3beb8f3b24078171d49fa90d95b66062786ed3",
+          "url": "https://github.com/resonantdsp/SwankyAmp/releases/download/v2.0.1/swanky-amp-free-2.0.1-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Swanky Amp Free 2.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "U4JWU4JK99"
+        },
+        {
+          "bundle": "Swanky Amp Free 2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "U4JWU4JK99"
+        },
+        {
+          "bundle": "Swanky Amp Free 2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "U4JWU4JK99"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/resonantdsp/SwankyAmp",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/resonantdsp/SwankyAmp"
+      },
+      {
+        "title": "Its website",
+        "url": "https://resonantdsp.com/products/swanky-amp-free/"
+      }
+    ]
+  }
+}

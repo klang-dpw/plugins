@@ -4,7 +4,7 @@
 
 **Hundreds of characterful effects from one developer, in a single plugin.**
 
-![A dark window with the effect name Galactic in a black bar on top, five round knobs with value boxes at the left and a long text from the author at the right.](<3/media/window.webp>)
+![A dark window with the effect name Galactic in a black bar on top, five round knobs with value boxes at the left and a long text from the author at the right.](<4/media/window.webp>)
 
 *The chosen effect is named on top, with its knobs at the left and the author's notes beside them.*
 
@@ -16,8 +16,8 @@ There are no meters and no graphs to steer by, which is the point. Pick one, rea
 
 ## Hear it
 
-- **Voice in Galactic**: [without it](<3/media/voice-in-galactic-before.flac>), [with it](<3/media/voice-in-galactic.flac>). A wide, long space opens behind the voice. Set to: Dry/Wet   0.4000, Replace   0.4000.
-- **Synth in Galactic**: [without it](<3/media/synth-in-galactic-before.flac>), [with it](<3/media/synth-in-galactic.flac>). The line leaves a drifting, detuned space behind it. Set to: Dry/Wet   0.4500, Detune   0.8000, Brightness   0.7000.
+- **Voice in Galactic**: [without it](<4/media/voice-in-galactic-before.flac>), [with it](<4/media/voice-in-galactic.flac>). A wide, long space opens behind the voice. Set to: Dry/Wet 0.4, Replace 0.4.
+- **Synth in Galactic**: [without it](<4/media/synth-in-galactic-before.flac>), [with it](<4/media/synth-in-galactic.flac>). The line leaves a drifting, detuned space behind it. Set to: Dry/Wet 0.45, Detune 0.8, Brightness 0.7.
 
 ## Good for
 
@@ -65,7 +65,7 @@ There are no meters and no graphs to steer by, which is the point. Pick one, rea
 | Newer versions are looked for at | [github.com/baconpaul/airwin2rack](<https://github.com/baconpaul/airwin2rack>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 77 MB |
-| Package | `klang/airwindows-consolidated`, revision 3 |
+| Package | `klang/airwindows-consolidated`, revision 4 |
 
 ## Good to know
 

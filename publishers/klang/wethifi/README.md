@@ -4,7 +4,7 @@
 
 **A three-knob enhancer for bass, mids and highs.**
 
-![A beige panel in a wooden frame with three brown knobs in a column, each on a pale coloured strip, a round black scope screen with a white waveform at the right and a green light in the corner.](<2/media/window.webp>)
+![A beige panel in a wooden frame with three brown knobs in a column, each on a pale coloured strip, a round black scope screen with a white waveform at the right and a green light in the corner.](<3/media/window.webp>)
 
 *Three knobs on the left, and a round scope showing the signal on the right.*
 
@@ -16,8 +16,8 @@ A round screen shows the signal as a scope or spectrum, and a small light warns 
 
 ## Hear it
 
-- **Polished club mix**: [without it](<2/media/polished-club-mix-before.flac>), [with it](<2/media/polished-club-mix.flac>). The bass firms up and the top gets more shine. Set to: Tight Bass 8.00, Silky Highs 8.00.
-- **Forward vocal**: [without it](<2/media/forward-vocal-before.flac>), [with it](<2/media/forward-vocal.flac>). The voice's middle and top step forward. Set to: Focused Mids 8.00, Silky Highs 6.00.
+- **Polished club mix**: [without it](<3/media/polished-club-mix-before.flac>), [with it](<3/media/polished-club-mix.flac>). The bass firms up and the top gets more shine. Set to: Tight Bass 8, Silky Highs 8.
+- **Forward vocal**: [without it](<3/media/forward-vocal-before.flac>), [with it](<3/media/forward-vocal.flac>). The voice's middle and top step forward. Set to: Focused Mids 8, Silky Highs 6.
 
 ## Good for
 
@@ -57,7 +57,7 @@ A round screen shows the signal as a scope or spectrum, and a small light warns 
 | Newer versions are looked for at | [github.com/yonie/WetHiFi](<https://github.com/yonie/WetHiFi>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/wethifi`, revision 2 |
+| Package | `klang/wethifi`, revision 3 |
 
 ## Without an installer
 

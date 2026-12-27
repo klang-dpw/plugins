@@ -1,0 +1,299 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/atmd",
+  "revision": 3,
+  "product": {
+    "name": "ATMD",
+    "maker": "Audio Tools",
+    "tagline": "A fat three-oscillator mono synth in a wooden case.",
+    "summary": "For round, heavy bass and leads that glide from note to note. It recreates a classic American mono synth of 1970, with three oscillators running into its well-loved ladder filter.",
+    "description": "The controls read from left to right, as the sound travels: oscillators, mixer, filter and loudness. Push the mixer and the filter starts to saturate; turn up its emphasis and it whistles on its own.\n\nThe third oscillator can wobble the pitch or filter instead of sounding. Extra settings add more voices, unison, delay and reverb.",
+    "features": [
+      "Three oscillators, six waveforms each",
+      "Four-pole ladder filter",
+      "Glide and two contour generators",
+      "External input and white or pink noise",
+      "Up to 8 voices, or unison",
+      "32 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "Bass"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Round, heavy bass under a track",
+      "Leads that glide from note to note",
+      "Thick mono lines from three oscillators"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff Frequency",
+        "does": "Opens the ladder filter and brightens the sound."
+      },
+      {
+        "name": "Emphasis",
+        "does": "Raises the filter's peak until it whistles on its own."
+      },
+      {
+        "name": "Amount of Contour",
+        "does": "Makes the filter envelope sweep further."
+      },
+      {
+        "name": "Filter Decay",
+        "does": "Makes the filter close more slowly after each attack."
+      },
+      {
+        "name": "Osc 1 Volume",
+        "does": "Pushes the first oscillator harder into the filter."
+      },
+      {
+        "name": "Glide",
+        "does": "Slides longer from one note to the next."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/atmd/",
+    "manual": "https://audiotools.com.ar/atmd/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/atmd-v1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "1c7e3e9e5695958a532bfe95601d288097e009dc69b542df1f9e86124d5b1e1d",
+      "bytes": 187736,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2402,
+      "height": 1548,
+      "alt": "A synth in a wooden case: a black panel with silver knobs and blue and orange rocker switches, above a long keyboard with two wheels at the left.",
+      "caption": "The panel reads left to right: controllers, oscillators, mixer, filter and loudness, output.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "958ce0bbfbfd08feb7482ca386b8198f46b8e31a135a6ce6cdd9274ad0b45a65",
+      "bytes": 258032,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 432000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Heavy glide",
+      "alt": "Each bass note slides heavily into the next.",
+      "plugin": "Audio Tools ATMD",
+      "version": "1.0.3",
+      "settings": "Fat Bass, Glide On, Glide 3",
+      "matched": true,
+      "before": null,
+      "notes": "3baa4f63edeb2009c60dff6546d5572c824bc760abcb78ea5c63c62a143ee823",
+      "start": {
+        "program": "Fat Bass",
+        "set": [
+          {
+            "id": "1435988153",
+            "name": "Glide",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "98444197",
+            "name": "Glide",
+            "value": 0.30000001192092896,
+            "says": "3.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:41746d64:41746c73"
+      }
+    },
+    {
+      "sha256": "3baa4f63edeb2009c60dff6546d5572c824bc760abcb78ea5c63c62a143ee823",
+      "bytes": 114,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "eaf9509b3793d47f12484b3b3de263b4cd800a46b8313820e4f9ceb7dbd25293",
+      "bytes": 742520,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Singing lead",
+      "alt": "One voice sings the melody, a note at a time.",
+      "plugin": "Audio Tools ATMD",
+      "version": "1.0.3",
+      "settings": "Lucky Lead",
+      "matched": true,
+      "before": null,
+      "notes": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "start": {
+        "program": "Lucky Lead",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:41746d64:41746c73"
+      }
+    },
+    {
+      "sha256": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "bytes": 151,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "atmd-v1.0.3",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools ATMD",
+        "kind": "instrument",
+        "presets": {
+          "count": 32,
+          "names": [
+            "Fat Bass",
+            "Taurus Low",
+            "Plucked Bass",
+            "Squelch Bass",
+            "Rubber Bass",
+            "Moog Thump",
+            "Funk Clav Bass",
+            "Sub Drop",
+            "Lucky Lead",
+            "Prog Solo",
+            "Square Whistle",
+            "Singing Filter",
+            "Fifth Lead",
+            "Thin Pulse Lead",
+            "Screamer",
+            "Detuned Saws",
+            "Brass Section",
+            "Soft Horn",
+            "Organ Keys",
+            "Electric Piano",
+            "Harpsichord",
+            "Kick",
+            "Snare",
+            "Hi-Hat"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ATMD.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 27534677,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756d75:41746d64:41746c73",
+            "name": "Audio Tools ATMD",
+            "plugin": "Audio Tools ATMD"
+          }
+        ]
+      },
+      {
+        "name": "ATMD.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 27595749,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341746d64",
+            "name": "Audio Tools ATMD",
+            "plugin": "Audio Tools ATMD"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 60965538,
+          "sha256": "b2da543a81869bf637fdacc40ad345f76ca29055713ad88748e5b378d519e353",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/atmd-v1.0.3/ATMD-1.0.3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ATMD.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ATMD.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "atmd-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}

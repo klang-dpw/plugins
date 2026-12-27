@@ -4,7 +4,7 @@
 
 **A colourful amp-model player with a cabinet and tone section.**
 
-![A purple frame around a dark amp panel with a bright green display showing a large AX logo and two loaded file names. A row of switches and white knobs runs below.](<2/media/window.webp>)
+![A purple frame around a bright green display with a large AX, two file slots at its right, and below it white knobs for input, bass, mid, treble, depth, presence and output.](<3/media/window.webp>)
 
 *The loaded model and cabinet sit at the right of the display, the tone knobs below.*
 
@@ -16,8 +16,8 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 
 ## Hear it
 
-- **Clean guitar**: [without it](<2/media/clean-guitar-before.flac>), [with it](<2/media/clean-guitar.flac>). The dry guitar takes on the sound of an amp and cabinet.
-- **Dry bass**: [without it](<2/media/dry-bass-before.flac>), [with it](<2/media/dry-bass.flac>). The bass goes into the model harder, with more low end. Set to: INPUT 9, BASS 3.
+- **Clean guitar**: [without it](<3/media/clean-guitar-before.flac>), [with it](<3/media/clean-guitar.flac>). The dry guitar takes on the sound of an amp and cabinet.
+- **Dry bass**: [without it](<3/media/dry-bass-before.flac>), [with it](<3/media/dry-bass.flac>). The bass goes into the model harder, with more low end. Set to: INPUT 9, BASS 3.
 
 ## Good for
 
@@ -62,7 +62,7 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 | Newer versions are looked for at | [github.com/AidaDSP/AIDA-X](<https://github.com/AidaDSP/AIDA-X>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/aida-x`, revision 2 |
+| Package | `klang/aida-x`, revision 3 |
 
 ## Before it is installed
 

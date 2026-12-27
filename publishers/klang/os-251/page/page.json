@@ -69,8 +69,8 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark brown panel with four framed rows of round controls with pale blue arcs, for waves, envelope and filter, movement, and pitch.",
-      "credit": "Klang",
+      "alt": "A dark brown window with four outlined rows of round dials in pale blue and cream, each with its value inside, and buttons for sync, unison and chorus.",
+      "credit": "Onsen Audio (GPL-3.0)",
       "caption": "Waves on top, envelope and filter next, then movement and pitch: everything on one page."
     }
   ],

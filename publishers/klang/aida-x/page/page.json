@@ -63,8 +63,8 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A purple frame around a dark amp panel with a bright green display showing a large AX logo and two loaded file names. A row of switches and white knobs runs below.",
-      "credit": "Klang",
+      "alt": "A purple frame around a bright green display with a large AX, two file slots at its right, and below it white knobs for input, bass, mid, treble, depth, presence and output.",
+      "credit": "Aida DSP (GPL-3.0)",
       "caption": "The loaded model and cabinet sit at the right of the display, the tone knobs below."
     }
   ],

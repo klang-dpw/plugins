@@ -1,0 +1,338 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/murmur",
+  "revision": 3,
+  "product": {
+    "name": "Murmur",
+    "maker": "Audio Tools",
+    "tagline": "Breaks incoming sound into a cloud of tiny grains.",
+    "summary": "For turning a held note, a voice or a piano phrase into a moving texture. It records what comes in and plays small pieces of it back, scattered in time and pitch.",
+    "description": "Press freeze to hold the last seconds and drift through them slowly, without the pitch changing. Feed the grains back with octaves added and the cloud climbs.\n\nRandom pitches can be kept to a scale or chord, and grains can follow the tempo or a MIDI keyboard. Each one appears on screen as a little bird.",
+    "features": [
+      "Up to 128 grains",
+      "16 seconds of memory",
+      "Freeze and slow scanning",
+      "Pitch kept to scales or chords",
+      "Two LFOs, delay and reverb",
+      "30 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Modulation",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Turning a held note into a moving texture",
+      "Scattering a piano phrase into grains",
+      "Freezing a moment of voice and drifting through"
+    ],
+    "controls": [
+      {
+        "name": "Size",
+        "does": "Makes each grain longer."
+      },
+      {
+        "name": "Density",
+        "does": "Plays more grains every second."
+      },
+      {
+        "name": "Spray",
+        "does": "Scatters the grains further apart in time."
+      },
+      {
+        "name": "Pitch Random",
+        "does": "Scatters the grains further apart in pitch."
+      },
+      {
+        "name": "Feedback",
+        "does": "Feeds more of the grains back into the cloud."
+      },
+      {
+        "name": "Freeze",
+        "does": "Switching it on holds the last seconds and drifts through them."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the grain cloud against the original."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/murmur/",
+    "manual": "https://audiotools.com.ar/murmur/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/murmur-v1.0.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "20f0d525fcf81edf35f368f0198fe66f5caf410b358f6bf721d8b805dff3faf5",
+      "bytes": 55478,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2108,
+      "height": 1326,
+      "alt": "A dark window with a large timeline showing the recorded sound and a cluster of small white bird shapes. Round controls stand in a column on the right and a row below, with a Freeze button.",
+      "caption": "Each bird on the timeline is a grain; Size, Density and Mix are at the right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "bebdb705e6facf2a98c840c37aedcb0cd57ea1a1f84c850a1aa8ee09e3fd9abf",
+      "bytes": 499348,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "4dc83de100f08795d1c849018cfea353939876c55946910e3da869693a6066e5",
+      "bytes": 515403,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Scattered piano",
+      "alt": "The phrase breaks into a cloud of small pieces.",
+      "plugin": "Audio Tools Murmur",
+      "version": "1.0.4",
+      "settings": "Spray 1 s, Density 40 /s, Mix 65 %",
+      "matched": true,
+      "before": "bebdb705e6facf2a98c840c37aedcb0cd57ea1a1f84c850a1aa8ee09e3fd9abf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109654189",
+            "name": "Spray",
+            "value": 0.3535533845424652,
+            "says": "1.00 s"
+          },
+          {
+            "id": "1552717032",
+            "name": "Density",
+            "value": 0.6151715517044067,
+            "says": "40 /s"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.649875,
+            "says": "65 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:4d726d72:41746c73"
+      }
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5cd2421019561ae150131b6aebf15937deb677e614683cc40c0126e3a25bb3cb",
+      "bytes": 867393,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Climbing voice",
+      "alt": "Octaves build up in a cloud behind the voice.",
+      "plugin": "Audio Tools Murmur",
+      "version": "1.0.4",
+      "settings": "Shimmer 60 %, Feedback 60 %, Size 400 ms, Mix 55 %",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2061464833",
+            "name": "Shimmer",
+            "value": 0.599875,
+            "says": "60 %"
+          },
+          {
+            "id": "1955982213",
+            "name": "Feedback",
+            "value": 0.6185,
+            "says": "60 %"
+          },
+          {
+            "id": "3530753",
+            "name": "Size",
+            "value": 0.6151715517044067,
+            "says": "400 ms"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.549875,
+            "says": "55 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:4d726d72:41746c73"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "murmur-v1.0.4",
+    "publishedAt": "2026-10-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Murmur",
+        "kind": "effect",
+        "presets": {
+          "count": 30,
+          "names": [
+            "First Murmur",
+            "Slow Fog",
+            "Starling Cloud",
+            "Dust Motes",
+            "Choir Rising",
+            "Glass Halo",
+            "Cathedral Bloom",
+            "Stretch Ten Times",
+            "Reverse Glacier",
+            "Held Chord",
+            "Eighth Notes",
+            "Sixteenth Stutter",
+            "Triplet Rain",
+            "Gated Swells",
+            "Octave Shower",
+            "Major Sparkle",
+            "Minor Mist",
+            "Pentatonic Wind",
+            "Fifths Drone",
+            "Down Below",
+            "Tape Scatter",
+            "Reverse Swell",
+            "Granular Wash",
+            "Underwater"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Murmur.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 17173247,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756d66:4d726d72:41746c73",
+            "name": "Audio Tools Murmur",
+            "plugin": "Audio Tools Murmur"
+          }
+        ]
+      },
+      {
+        "name": "Murmur.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 17251103,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c734d726d72",
+            "name": "Audio Tools Murmur",
+            "plugin": "Audio Tools Murmur"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 23537711,
+          "sha256": "5ce7b698e1093ffd6056b9f377026837bec7ae5153a2143d929fa58d579850f7",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/murmur-v1.0.4/Murmur-1.0.4-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Murmur.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Murmur.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "murmur-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}

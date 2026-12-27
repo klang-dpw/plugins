@@ -65,8 +65,8 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark mixer with thirty-two narrow channels in blue, red, pink and yellow, each a column of small knobs with a fader at the bottom, and effect controls along the top.",
-      "credit": "Klang",
+      "alt": "A dark window with 32 narrow columns of small knobs in many colours, each ending in a bright level bar, and a row of main controls on top.",
+      "credit": "Dehli Musikk (AGPL-3.0)",
       "caption": "Each numbered column is one harmonic, with its own knobs and level fader at the bottom."
     }
   ],

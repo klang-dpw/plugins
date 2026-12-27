@@ -4,7 +4,7 @@
 
 **A semi-modular powerhouse with a wooden frame and endless routing.**
 
-![A grey synthesizer window with wooden sides: blue oscillator and filter panels, empty slots for more, envelope sliders at left, an effect panel and a modulation table at lower right.](<2/media/window.webp>)
+![A grey synthesizer window with wooden sides: blue oscillator and filter panels, empty slots for more, envelope sliders at left, an effect panel and a modulation table at lower right.](<3/media/window.webp>)
 
 *Oscillators and filters are on top, envelopes and LFOs left, the modulation table lower right.*
 
@@ -16,9 +16,9 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 
 ## Hear it
 
-- **Moving arpeggio**: [listen](<2/media/moving-arpeggio.flac>), [the notes](<2/media/moving-arpeggio.mid>). Held chords break into a running pattern with echoes. Set to: Arpeggiator On 1, Delay On 1, Filter1 Frequency 3500.0​009766, Filter1 Resonance 0.3​000000, AmpEnv Release 0.2​000000.
-- **Filter bass**: [listen](<2/media/filter-bass.flac>), [the notes](<2/media/filter-bass.mid>). Short notes with the filter snapping shut after each. Set to: Filter1 Frequency 299.9​999084, Filter1 Resonance 0.5​000000, Filter1 Envelope Amount 0.6​000000, FilterEnv Decay 0.3​000001.
-- **Slow pad**: [listen](<2/media/slow-pad.flac>), [the notes](<2/media/slow-pad.mid>). Chords swell in and trail off in reverb. Set to: AmpEnv Attack 0.6​000001, AmpEnv Release 1.4​999999, Filter1 Frequency 2500.0​000000, Chorus On 1, Reverb On 1.
+- **Moving arpeggio**: [listen](<3/media/moving-arpeggio.flac>), [the notes](<3/media/moving-arpeggio.mid>). Held chords break into a running pattern with echoes. Set to: Arpeggiator On, Delay On, Filter1 Frequency 3500, Filter1 Resonance 0.3, AmpEnv Release 0.2.
+- **Filter bass**: [listen](<3/media/filter-bass.flac>), [the notes](<3/media/filter-bass.mid>). Short notes with the filter snapping shut after each. Set to: Filter1 Frequency 300, Filter1 Resonance 0.5, Filter1 Envelope Amount 0.6, FilterEnv Decay 0.3.
+- **Slow pad**: [listen](<3/media/slow-pad.flac>), [the notes](<3/media/slow-pad.mid>). Chords swell in and trail off in reverb. Set to: AmpEnv Attack 0.6, AmpEnv Release 1.5, Filter1 Frequency 2500, Chorus On, Reverb On.
 
 ## Good for
 
@@ -67,7 +67,7 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 | Newer versions are looked for at | [github.com/TheWaveWarden/odin2](<https://github.com/TheWaveWarden/odin2>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 155 MB |
-| Package | `klang/odin-2`, revision 2 |
+| Package | `klang/odin-2`, revision 3 |
 
 ## Before it is installed
 

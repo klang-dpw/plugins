@@ -4,7 +4,7 @@
 
 **Saturation in up to six bands, each with a character of its own.**
 
-![A dark window with an orange spectrum split into numbered bands across the top. Below are a panel for each of three bands with drive knobs, and a narrow modulation strip.](<2/media/window.webp>)
+![A dark window with an orange spectrum split into numbered bands across the top. Below are a panel for each of three bands with drive knobs, and a narrow modulation strip.](<3/media/window.webp>)
 
 *Drag the dividers in the spectrum to set the bands; each band's controls sit below.*
 
@@ -16,8 +16,8 @@ Each band has drive, mix, tone, width, feedback and a control that either tighte
 
 ## Hear it
 
-- **Big beat**: [without it](<2/media/big-beat-before.flac>), [with it](<2/media/big-beat.flac>). The low and middle of the beat grow thicker and rougher. Set to: Band 1 Style Broken Tube, Band 1 Drive 30.00, Band 2 Style Crunch, Band 2 Drive 36.00.
-- **Synth line**: [without it](<2/media/synth-line-before.flac>), [with it](<2/media/synth-line.flac>). The middle of the line gains bite. Set to: Band 2 Style Crunch, Band 2 Drive 38.00.
+- **Big beat**: [without it](<3/media/big-beat-before.flac>), [with it](<3/media/big-beat.flac>). The low and middle of the beat grow thicker and rougher. Set to: Band 1 Style Broken Tube, Band 1 Drive 30, Band 2 Style Crunch, Band 2 Drive 36.
+- **Synth line**: [without it](<3/media/synth-line-before.flac>), [with it](<3/media/synth-line.flac>). The middle of the line gains bite. Set to: Band 2 Style Crunch, Band 2 Drive 38.
 
 ## Good for
 
@@ -63,7 +63,7 @@ Each band has drive, mix, tone, width, feedback and a control that either tighte
 | Newer versions are looked for at | [github.com/DJNURK/ember](<https://github.com/DJNURK/ember>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/ember`, revision 2 |
+| Package | `klang/ember`, revision 3 |
 
 ## Before it is installed
 

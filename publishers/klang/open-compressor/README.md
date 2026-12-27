@@ -4,7 +4,7 @@
 
 **Even out a track, and watch the level being turned down.**
 
-![A dark window with a blue transfer curve at the left, an orange gain reduction graph in the middle and level meters at the right. Below are six round knobs and two on/off switches.](<2/media/window.webp>)
+![A dark window with a blue transfer curve at the left, an orange gain reduction graph in the middle and level meters at the right. Below are six round knobs and two on/off switches.](<3/media/window.webp>)
 
 *The curve and the orange history show how much the level is turned down.*
 
@@ -16,8 +16,8 @@ It works in mono or stereo, has factory presets to start from, and lets you save
 
 ## Hear it
 
-- **Parallel squashed kit**: [without it](<2/media/parallel-squashed-kit-before.flac>), [with it](<2/media/parallel-squashed-kit.flac>). Quieter details of the kit rise under the hits. Set to: Threshold -40.0 dB, Ratio 20:1, Attack 1.00 ms, Release 100 ms, Mix 55%.
-- **Evened vocal**: [without it](<2/media/evened-vocal-before.flac>), [with it](<2/media/evened-vocal.flac>). Loud and soft words come closer in level. Set to: Threshold -32.0 dB, Ratio 5.0:1, Auto release On.
+- **Parallel squashed kit**: [without it](<3/media/parallel-squashed-kit-before.flac>), [with it](<3/media/parallel-squashed-kit.flac>). Quieter details of the kit rise under the hits. Set to: Threshold -40 dB, Ratio 20:1, Attack 1 ms, Release 100 ms, Mix 55%.
+- **Evened vocal**: [without it](<3/media/evened-vocal-before.flac>), [with it](<3/media/evened-vocal.flac>). Loud and soft words come closer in level. Set to: Threshold -32 dB, Ratio 5:1, Auto release On.
 
 ## Good for
 
@@ -61,7 +61,7 @@ It works in mono or stereo, has factory presets to start from, and lets you save
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-compressor](<https://github.com/hamelatoire-plugins/open-compressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 64 MB |
-| Package | `klang/open-compressor`, revision 2 |
+| Package | `klang/open-compressor`, revision 3 |
 
 ## Before it is installed
 

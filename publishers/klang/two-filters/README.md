@@ -4,9 +4,9 @@
 
 **Two filters that dance to patterns you draw yourself.**
 
-![A dark grey window with two filter graphs on top, one filled with an orange curve, two step pattern grids below them, rows of small knobs, and a column of main knobs on the left.](<2/media/window.webp>)
+![A dark window in two halves, each with an orange filter curve, three knobs and a grid of orange step bars, and a column of main knobs at the left.](<3/media/window.webp>)
 
-*Filter curves are on top; draw each step pattern in the grid beneath.*
+*Each filter shows its curve on top and the steps that move it beneath.*
 
 For a pad that pulses, a loop that talks, or a plain sound that needs a life of its own. Choose two filters, draw two patterns, and let them move together.
 
@@ -16,8 +16,8 @@ Two step patterns, in time with your song, push the cutoff, the resonance, the m
 
 ## Hear it
 
-- **Pulsing synth**: [without it](<2/media/pulsing-synth-before.flac>), [with it](<2/media/pulsing-synth.flac>). The filter flips open and shut. Set to: To F1 CO 30.00 semitones, Steps 2, Step 1.1 100.00 %, Step 1.2 -100.00 %, Resonance 1 45.00 %, Cutoff 1 700.00 Hz.
-- **Slow swell**: [without it](<2/media/slow-swell-before.flac>), [with it](<2/media/slow-swell.flac>). The sound opens and closes smoothly. Set to: To F1 CO 36.00 semitones, Steps 4, Step 1.3 100.00 %, Rate 2.00 Hz, Smooth 2.00 , Resonance 1 35.00 %.
+- **Pulsing synth**: [without it](<3/media/pulsing-synth-before.flac>), [with it](<3/media/pulsing-synth.flac>). The filter flips open and shut. Set to: To F1 CO 30 semitones, Steps 2, Step 1.1 100 %, Step 1.2 -100 %, Resonance 1 45 %, Cutoff 1 700 Hz.
+- **Slow swell**: [without it](<3/media/slow-swell-before.flac>), [with it](<3/media/slow-swell.flac>). The sound opens and closes smoothly. Set to: To F1 CO 36 semitones, Steps 4, Step 1.3 100 %, Rate 2 Hz, Smooth 2, Resonance 1 35 %.
 
 ## Good for
 
@@ -65,7 +65,7 @@ Two step patterns, in time with your song, push the cutoff, the resonance, the m
 | Newer versions are looked for at | [github.com/baconpaul/two-filters](<https://github.com/baconpaul/two-filters>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/two-filters`, revision 2 |
+| Package | `klang/two-filters`, revision 3 |
 
 ## Good to know
 

@@ -4,7 +4,7 @@
 
 **A delay whose echoes you place one by one.**
 
-![A dark window with a grid where four cyan lines stand along a time line, knobs below and at the right, and a level meter at the far right.](<2/media/window.webp>)
+![A dark window with a grid where four cyan lines stand along a time line, knobs below and at the right, and a level meter at the far right.](<3/media/window.webp>)
 
 *Each upright line on the grid is one echo, standing where it will fall.*
 
@@ -16,8 +16,8 @@ Damping, saturation and a little blur colour the repeats, and ducking keeps them
 
 ## Hear it
 
-- **Bouncing guitar**: [without it](<2/media/bouncing-guitar-before.flac>), [with it](<2/media/bouncing-guitar.flac>). The echoes jump from side to side after each phrase. Set to: Mode Ping-Pong, Num Taps 6, Time Sync 1/8, Mix 0.45.
-- **Echo rhythm**: [without it](<2/media/echo-rhythm-before.flac>), [with it](<2/media/echo-rhythm.flac>). Loud and soft echoes make a pattern around the drums. Set to: Num Taps 4, Time Sync 1/16, Tap 2 Amp Left 0.2​000000, Tap 2 Amp Right 0.2​000000, Mix 0.45.
+- **Bouncing guitar**: [without it](<3/media/bouncing-guitar-before.flac>), [with it](<3/media/bouncing-guitar.flac>). The echoes jump from side to side after each phrase. Set to: Mode Ping-Pong, Num Taps 6, Time Sync 1/8, Mix 0.45.
+- **Echo rhythm**: [without it](<3/media/echo-rhythm-before.flac>), [with it](<3/media/echo-rhythm.flac>). Loud and soft echoes make a pattern around the drums. Set to: Num Taps 4, Time Sync 1/16, Tap 2 Amp Left 0.2, Tap 2 Amp Right 0.2, Mix 0.45.
 
 ## Good for
 
@@ -61,7 +61,7 @@ Damping, saturation and a little blur colour the repeats, and ducking keeps them
 | Newer versions are looked for at | [github.com/tiagolr/sirial](<https://github.com/tiagolr/sirial>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/sirial`, revision 2 |
+| Package | `klang/sirial`, revision 3 |
 
 ## Before it is installed
 

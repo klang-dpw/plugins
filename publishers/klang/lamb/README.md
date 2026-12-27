@@ -4,7 +4,7 @@
 
 **A smooth lookahead limiter and compressor with a moving gain graph.**
 
-![A light window with a wide gain reduction graph on top, level meters at its right, rows of horizontal sliders below and a curve view at the lower right.](<2/media/window.webp>)
+![A light window with a wide gain reduction graph on top, level meters at its right, rows of horizontal sliders below and a curve view at the lower right.](<3/media/window.webp>)
 
 *The red and blue lines on the top graph show how far the gain is pulled down.*
 
@@ -16,8 +16,8 @@ At full lookahead and an infinite ratio it works as a brickwall limiter. With th
 
 ## Hear it
 
-- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The loudest hits are held down and the quieter detail rises. Set to: input\_gain 12.0  dB, thresh -6.0  dB, release 80.00  ms.
-- **Bass line**: [without it](<2/media/bass-line-before.flac>), [with it](<2/media/bass-line.flac>). The notes come out more even in level. Set to: ratio 4.00:1, thresh -24.0  dB, release 200.00  ms, knee 6.0  dB.
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The loudest hits are held down and the quieter detail rises. Set to: input gain 12 dB, thresh -6 dB, release 80 ms.
+- **Bass line**: [without it](<3/media/bass-line-before.flac>), [with it](<3/media/bass-line.flac>). The notes come out more even in level. Set to: ratio 4:1, thresh -24 dB, release 200 ms, knee 6 dB.
 
 ## Good for
 
@@ -66,7 +66,7 @@ At full lookahead and an infinite ratio it works as a brickwall limiter. With th
 | Newer versions are looked for at | [github.com/magnetophon/lamb-rs](<https://github.com/magnetophon/lamb-rs>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 35 MB |
-| Package | `klang/lamb`, revision 2 |
+| Package | `klang/lamb`, revision 3 |
 
 ## Before it is installed
 

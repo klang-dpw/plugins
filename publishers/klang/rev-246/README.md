@@ -4,7 +4,7 @@
 
 **Dense, grainy digital reverb from the age of levers and red LEDs.**
 
-![A dark blue-green hardware panel with red LED readouts on top, six tapered red levers with black buttons below, programme buttons at the left and three faders at the right.](<2/media/window.webp>)
+![A dark blue-green hardware panel with red LED readouts on top, six tapered red levers with black buttons below, programme buttons at the left and three faders at the right.](<3/media/window.webp>)
 
 *The red readouts show what the six levers set; the programme buttons are at the left.*
 
@@ -16,8 +16,8 @@ Switch the 16-bit stage or the transformer on and off to choose how much period 
 
 ## Hear it
 
-- **Voice in a hall**: [without it](<2/media/voice-in-a-hall-before.flac>), [with it](<2/media/voice-in-a-hall.flac>). A thick, grainy tail follows each line. Set to: Program L: long reverb, Decay RT 2.2 s, Mix 40.00 %.
-- **Gated drums**: [without it](<2/media/gated-drums-before.flac>), [with it](<2/media/gated-drums.flac>). Each hit gets a burst of reverb that stops short. Set to: Program N: non-linear, Mix 45.00 %.
+- **Voice in a hall**: [without it](<3/media/voice-in-a-hall-before.flac>), [with it](<3/media/voice-in-a-hall.flac>). A thick, grainy tail follows each line. Set to: Program L: long reverb, Decay RT 2.2 s, Mix 40 %.
+- **Gated drums**: [without it](<3/media/gated-drums-before.flac>), [with it](<3/media/gated-drums.flac>). Each hit gets a burst of reverb that stops short. Set to: Program N: non-linear, Mix 45 %.
 
 ## Good for
 
@@ -64,7 +64,7 @@ Switch the 16-bit stage or the transformer on and off to choose how much period 
 | Newer versions are looked for at | [github.com/tehguitarist/REV-246](<https://github.com/tehguitarist/REV-246>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/rev-246`, revision 2 |
+| Package | `klang/rev-246`, revision 3 |
 
 ## Without an installer
 

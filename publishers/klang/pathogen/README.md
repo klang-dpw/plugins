@@ -4,9 +4,9 @@
 
 **A synth where one sound can slowly infect another.**
 
-![A cream panel like a lab sheet with labelled boxes, green wave and envelope displays, small beige knobs, and a purple box at the lower right with a dish of green cells and an Infect knob.](<2/media/window.webp>)
+![A cream window full of small green panels for oscillators, filters and envelopes, and a purple box with a round dish of green and purple cells beside a large Infect knob.](<3/media/window.webp>)
 
-*The purple Infection box holds the strain menu, the dish of cells and the Infect knob.*
+*Purple cells in the dish show how far the infection has spread into the sound.*
 
 For basses, plucks and leads in the manner of late-90s dance music. Load a sound, choose a second one as the strain, and turn one knob to let it take over.
 
@@ -16,9 +16,9 @@ Mutate changes the patch at random, a little or a lot, and keeps it audible. Wha
 
 ## Hear it
 
-- **Healthy bass**: [listen](<2/media/healthy-bass.flac>), [the notes](<2/media/infected-bass.mid>). The bass line before any infection. Set to: Rubber Bass.
-- **Infected bass**: [listen](<2/media/infected-bass.flac>), [the notes](<2/media/infected-bass.mid>). The same line with a pad strain taking over. Set to: Rubber Bass, Infection 72.
-- **Glass bells**: [listen](<2/media/glass-bells.flac>), [the notes](<2/media/glass-bells.mid>). High notes left to ring one by one. Set to: Glass Bell.
+- **Healthy bass**: [listen](<3/media/healthy-bass.flac>), [the notes](<3/media/infected-bass.mid>). The bass line before any infection. Set to: Rubber Bass.
+- **Infected bass**: [listen](<3/media/infected-bass.flac>), [the notes](<3/media/infected-bass.mid>). The same line with a pad strain taking over. Set to: Rubber Bass, Infection 72.
+- **Glass bells**: [listen](<3/media/glass-bells.flac>), [the notes](<3/media/glass-bells.mid>). High notes left to ring one by one. Set to: Glass Bell.
 
 ## Good for
 
@@ -66,7 +66,7 @@ Mutate changes the patch at random, a little or a lot, and keeps it audible. Wha
 | Newer versions are looked for at | [github.com/dpskvn/pathogen](<https://github.com/dpskvn/pathogen>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/pathogen`, revision 2 |
+| Package | `klang/pathogen`, revision 3 |
 
 ## Without an installer
 

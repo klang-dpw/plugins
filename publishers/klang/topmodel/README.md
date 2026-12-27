@@ -4,7 +4,7 @@
 
 **A synthesizer that builds each note from a model of something struck, plucked or bowed.**
 
-![A dark window with a drawn vibrating line across the top, below it panels for exciter, resonator, body, pickup, preamp, modulation and reverb with coloured knobs and graphs, and a keyboard.](<2/media/window.webp>)
+![A dark window with a drawn vibrating line across the top, below it panels for exciter, resonator, body, pickup, preamp, modulation and reverb with coloured knobs and graphs, and a keyboard.](<3/media/window.webp>)
 
 *The top drawing shows the vibrating body, with the hammer and pickup marked on it.*
 
@@ -16,9 +16,9 @@ Each section draws what it does, and you can drag the drawing to change it. Ther
 
 ## Hear it
 
-- **Slapped bass**: [listen](<2/media/slapped-bass.flac>), [the notes](<2/media/slapped-bass.mid>). A low plucked line with short, hard notes. Set to: Slap Carbon.
-- **Wooden bars**: [listen](<2/media/wooden-bars.flac>), [the notes](<2/media/wooden-bars.mid>). Struck bars over a marimba resonator, soft and hard. Set to: Exciter Type Strike, Resonator Type Free Bar, Body Type Marimba Resonator, Exciter Hardness 0.55, Decay Time 2.00, Reverb Mix 0.22.
-- **Bowed string**: [listen](<2/media/bowed-string.flac>), [the notes](<2/media/bowed-string.mid>). A bowed string draws a slow line. Set to: Exciter Type Bow, Resonator Type String, Body Type Violin Body, Pickup Type Microphone, Reverb Mix 0.25.
+- **Slapped bass**: [listen](<3/media/slapped-bass.flac>), [the notes](<3/media/slapped-bass.mid>). A low plucked line with short, hard notes. Set to: Slap Carbon.
+- **Wooden bars**: [listen](<3/media/wooden-bars.flac>), [the notes](<3/media/wooden-bars.mid>). Struck bars over a marimba resonator, soft and hard. Set to: Exciter Type Strike, Resonator Type Free Bar, Body Type Marimba Resonator, Exciter Hardness 0.55, Decay Time 2, Reverb Mix 0.22.
+- **Bowed string**: [listen](<3/media/bowed-string.flac>), [the notes](<3/media/bowed-string.mid>). A bowed string draws a slow line. Set to: Exciter Type Bow, Resonator Type String, Body Type Violin Body, Pickup Type Microphone, Reverb Mix 0.25.
 
 ## Good for
 
@@ -67,7 +67,7 @@ Each section draws what it does, and you can drag the drawing to change it. Ther
 | Newer versions are looked for at | [github.com/mtyas/TopModel](<https://github.com/mtyas/TopModel>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/topmodel`, revision 2 |
+| Package | `klang/topmodel`, revision 3 |
 
 ## Before it is installed
 

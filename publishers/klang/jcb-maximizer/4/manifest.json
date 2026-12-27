@@ -1,0 +1,304 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-maximizer",
+  "revision": 4,
+  "product": {
+    "name": "JCBMaximizer",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "Makes a track louder and keeps its peaks under a hard ceiling.",
+    "summary": "For the end of a mix or a loud bus, where you want more level and no peaks over a set ceiling. Raise the input gain and set the ceiling.",
+    "description": "It follows either peaks or average level, with attack, a release you can set or leave automatic, and up to 5 ms of lookahead that the host compensates.\n\nDelta lets you hear what is being limited. A low cut removes rumble and offset, and a dither switch is there for a final 16-bit bounce.",
+    "features": [
+      "Ceiling from −60 to 0 dB",
+      "Peak or RMS detection",
+      "Automatic release",
+      "Lookahead up to 5 ms",
+      "Delta listening",
+      "16-bit dither"
+    ],
+    "categories": [
+      "Effects",
+      "Limiter",
+      "Mastering",
+      "Dynamics"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Needs macOS 12 or later, though the maker’s page says older."
+    ],
+    "goodFor": [
+      "Making a finished track louder",
+      "Keeping peaks under a set ceiling",
+      "Hearing exactly what a limiter takes away"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Pushes the sound louder into the ceiling."
+      },
+      {
+        "name": "Ceiling",
+        "does": "Raises the highest level the peaks may reach."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the limiting take hold more slowly."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the limiting let go more slowly."
+      },
+      {
+        "name": "DELTA",
+        "does": "Switching it on plays only what is being limited."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBMaximizer"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBMaximizer/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "json-parser",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "8e35a0742a885193f7edbd9be38f18f9ed23c69335f49e77e7cb8a9e105ff70e",
+      "bytes": 82716,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2520,
+      "height": 720,
+      "alt": "A wide purple and blue window with Gain and Ceiling knobs on the left, a graph with a green diagonal line over a blue waveform in the middle, four round timing controls on the right and meters at both ends.",
+      "caption": "The middle graph shows the limiting; Gain and Ceiling are at its left.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "91547dfb25414a47784bf226ae2bfe3acdfb8ebefefd88285ecd70b029393cf7",
+      "bytes": 669117,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7398779dbe8d4590f330c112229d799da1d5900b81912e39d7afc56c51de0e26",
+      "bytes": 789303,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Louder drums",
+      "alt": "The same hits come out louder under the ceiling.",
+      "plugin": "JCBMaximizer",
+      "version": "1.0.1",
+      "settings": "Gain 9",
+      "matched": false,
+      "before": "91547dfb25414a47784bf226ae2bfe3acdfb8ebefefd88285ecd70b029393cf7",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "719458461",
+            "name": "Gain",
+            "value": 0.375,
+            "says": "9.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4534:436f6556"
+      }
+    },
+    {
+      "sha256": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "bytes": 751426,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1bbe6ffaa8b2717e6316fe6cca934a513a010a1a986a6c7567eed1bf66040869",
+      "bytes": 816200,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Club mix",
+      "alt": "The sharpest hits are held down and the body moves forward.",
+      "plugin": "JCBMaximizer",
+      "version": "1.0.1",
+      "settings": "Gain 22, Attack 1 ms, Release 50 ms, Detection Peak",
+      "matched": true,
+      "before": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "719458461",
+            "name": "Gain",
+            "value": 0.9166666865348816,
+            "says": "22.0"
+          },
+          {
+            "id": "95247389",
+            "name": "Attack",
+            "value": 0.02513749524950981,
+            "says": "1.0 ms"
+          },
+          {
+            "id": "96186783",
+            "name": "Release",
+            "value": 0.11607430875301361,
+            "says": "50.0 ms"
+          },
+          {
+            "id": "1819018710",
+            "name": "Detection",
+            "value": 0,
+            "says": "Peak"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4534:436f6556"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2025-11-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBMaximizer",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBMaximizer.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 21871760,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f4534:436f6556",
+            "name": "JCBMaximizer",
+            "plugin": "JCBMaximizer"
+          }
+        ]
+      },
+      {
+        "name": "JCBMaximizer.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 22500030,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4534",
+            "name": "JCBMaximizer",
+            "plugin": "JCBMaximizer"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 31399131,
+          "sha256": "c0d2ce489d628660f6678df404d2f7f1b56e38798c3b6068cc1d61d20184602f",
+          "url": "https://github.com/cjitter/JCBMaximizer/releases/download/v1.0.1/JCBMaximizer-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBMaximizer.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBMaximizer.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBMaximizer",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBMaximizer"
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
 
 **Plays one synth three ways at once: clean, through an amp and in a room.**
 
-![A dark window with amp, room send and room controls at the left, a waveform scope on top, three tall bars in green, orange and blue and level meters at both sides.](<2/media/window.webp>)
+![A dark window with amp, room send and room controls at the left, a waveform scope on top, three tall bars in green, orange and blue and level meters at both sides.](<3/media/window.webp>)
 
 *The three bars in the middle blend clean, amp and room; amp and room settings sit left.*
 
@@ -16,8 +16,8 @@ Instead of the built-in ones you can load your own amp captures, room recordings
 
 ## Hear it
 
-- **Synth through amp**: [without it](<2/media/synth-through-amp-before.flac>), [with it](<2/media/synth-through-amp.flac>). The line gains dirt and some air around it. Set to: Built-in amp British crunch, Amp drive +12.0 dB, Amp level 80%, Room level 45%.
-- **Drums in garage**: [without it](<2/media/drums-in-garage-before.flac>), [with it](<2/media/drums-in-garage.flac>). The dry machine moves into a room. Set to: Built-in room Garage, Room send clean 100%, Room level 60%, Amp level 30%.
+- **Synth through amp**: [without it](<3/media/synth-through-amp-before.flac>), [with it](<3/media/synth-through-amp.flac>). The line gains dirt and some air around it. Set to: Built-in amp British crunch, Amp drive +12 dB, Amp level 80%, Room level 45%.
+- **Drums in garage**: [without it](<3/media/drums-in-garage-before.flac>), [with it](<3/media/drums-in-garage.flac>). The dry machine moves into a room. Set to: Built-in room Garage, Room send clean 100%, Room level 60%, Amp level 30%.
 
 ## Good for
 
@@ -67,7 +67,7 @@ Instead of the built-in ones you can load your own amp captures, room recordings
 | Newer versions are looked for at | [github.com/NoiseMeldOrg/split-mix](<https://github.com/NoiseMeldOrg/split-mix>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 120 MB |
-| Package | `klang/split-mix`, revision 2 |
+| Package | `klang/split-mix`, revision 3 |
 
 ## Good to know
 

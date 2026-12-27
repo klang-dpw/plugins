@@ -4,7 +4,7 @@
 
 **Makes a track louder and keeps its peaks under a hard ceiling.**
 
-![A wide purple and blue window with Gain and Ceiling knobs on the left, a graph with a green diagonal line over a blue waveform in the middle, four round timing controls on the right and meters at both ends.](<3/media/window.webp>)
+![A wide purple and blue window with Gain and Ceiling knobs on the left, a graph with a green diagonal line over a blue waveform in the middle, four round timing controls on the right and meters at both ends.](<4/media/window.webp>)
 
 *The middle graph shows the limiting; Gain and Ceiling are at its left.*
 
@@ -16,8 +16,8 @@ Delta lets you hear what is being limited. A low cut removes rumble and offset, 
 
 ## Hear it
 
-- **Louder drums**: [without it](<3/media/louder-drums-before.flac>), [with it](<3/media/louder-drums.flac>). The same hits come out louder under the ceiling. Set to: Gain 9.0. It is not made equally loud.
-- **Club mix**: [without it](<3/media/club-mix-before.flac>), [with it](<3/media/club-mix.flac>). The sharpest hits are held down and the body moves forward. Set to: Gain 22.0, Attack 1.0 ms, Release 50.0 ms, Detection Peak.
+- **Louder drums**: [without it](<4/media/louder-drums-before.flac>), [with it](<4/media/louder-drums.flac>). The same hits come out louder under the ceiling. Set to: Gain 9. It is not made equally loud.
+- **Club mix**: [without it](<4/media/club-mix-before.flac>), [with it](<4/media/club-mix.flac>). The sharpest hits are held down and the body moves forward. Set to: Gain 22, Attack 1 ms, Release 50 ms, Detection Peak.
 
 ## Good for
 
@@ -61,7 +61,7 @@ Delta lets you hear what is being limited. A low cut removes rumble and offset, 
 | Newer versions are looked for at | [github.com/cjitter/JCBMaximizer](<https://github.com/cjitter/JCBMaximizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/jcb-maximizer`, revision 3 |
+| Package | `klang/jcb-maximizer`, revision 4 |
 
 ## Good to know
 

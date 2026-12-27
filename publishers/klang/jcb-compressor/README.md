@@ -4,7 +4,7 @@
 
 **A detailed compressor with sidechain, lookahead and a live graph.**
 
-![A wide purple and teal window with round knobs on both sides, a graph with a white curve over a blue waveform in the middle and level faders at the edges.](<2/media/window.webp>)
+![A wide purple and teal window with round knobs on both sides, a graph with a white curve over a blue waveform in the middle and level faders at the edges.](<3/media/window.webp>)
 
 *The middle graph draws the transfer curve over the moving waveform.*
 
@@ -16,8 +16,8 @@ The sidechain can listen to the input or another track, with high and low cuts. 
 
 ## Hear it
 
-- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The loud hits come down and the room comes forward. Set to: Threshold -32.0, Ratio 8.0 : 1, Attack 10.0 ms, Release 120 ms.
-- **Steady bass**: [without it](<2/media/steady-bass-before.flac>), [with it](<2/media/steady-bass.flac>). The bass notes come out more even in level. Set to: Threshold -32.0, Ratio 6.0 : 1, Release 200 ms.
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The loud hits come down and the room comes forward. Set to: Threshold -32, Ratio 8 : 1, Attack 10 ms, Release 120 ms.
+- **Steady bass**: [without it](<3/media/steady-bass-before.flac>), [with it](<3/media/steady-bass.flac>). The bass notes come out more even in level. Set to: Threshold -32, Ratio 6 : 1, Release 200 ms.
 
 ## Good for
 
@@ -64,7 +64,7 @@ The sidechain can listen to the input or another track, with high and low cuts. 
 | Newer versions are looked for at | [github.com/cjitter/JCBCompressor](<https://github.com/cjitter/JCBCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/jcb-compressor`, revision 2 |
+| Package | `klang/jcb-compressor`, revision 3 |
 
 ## Good to know
 

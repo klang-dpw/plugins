@@ -4,9 +4,13 @@
 
 **A stereo widener that also sharpens hits in the centre.**
 
-![A pale pink rack panel with a half-open paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.](<2/media/window.webp>)
+![A pale pink rack panel with a half-open paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.](<3/media/window.webp>)
 
 *The fan in the middle opens with the width, between the Width and Attack knobs.*
+
+![The same window in black and gold, with the fan in the middle drawn in blue and gold between two large knobs.](<3/media/maker.webp>)
+
+*It also comes in black.*
 
 For a mix that feels narrow or a little sleepy. It opens the sides and sharpens only the hits in the centre, and a paper fan in the window opens as wide as your sound has become.
 
@@ -16,8 +20,8 @@ What you hear in mono does not change with the width. Since louder always seems 
 
 ## Hear it
 
-- **Wider rock**: [without it](<2/media/wider-rock-before.flac>), [with it](<2/media/wider-rock.flac>). The sides open out and the centre hits sharpen. Set to: Width +6.0 dB, Attack +6.0 dB.
-- **Punchier club beat**: [without it](<2/media/punchier-club-beat-before.flac>), [with it](<2/media/punchier-club-beat.flac>). The hits in the middle jump forward. Set to: Attack +10.0 dB, Low Mono 120 Hz.
+- **Wider rock**: [without it](<3/media/wider-rock-before.flac>), [with it](<3/media/wider-rock.flac>). The sides open out and the centre hits sharpen. Set to: Width +6 dB, Attack +6 dB.
+- **Punchier club beat**: [without it](<3/media/punchier-club-beat-before.flac>), [with it](<3/media/punchier-club-beat.flac>). The hits in the middle jump forward. Set to: Attack +10 dB, Low Mono 120 Hz.
 
 ## Good for
 
@@ -60,7 +64,7 @@ What you hear in mono does not change with the width. Since louder always seems 
 | Newer versions are looked for at | [github.com/Osamuyuu/sensu](<https://github.com/Osamuyuu/sensu>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/sensu`, revision 2 |
+| Package | `klang/sensu`, revision 3 |
 
 ## Before it is installed
 

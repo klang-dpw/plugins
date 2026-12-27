@@ -69,9 +69,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark panel between wooden sides: an empty sample screen on top, a row of black knobs, eight coloured rubber pads below and three modulators at the right.",
-      "credit": "Klang",
-      "caption": "Drop a sample on a pad below, then shape it with the row of knobs above."
+      "alt": "A dark window with wooden sides: eight pads named after drum sounds at the bottom left, a row of knobs, and a green display with a waveform on top.",
+      "credit": "fenrikos (AGPL-3.0)",
+      "caption": "Every pad holds a sample of yours; the chosen one is drawn in the display."
     }
   ],
   "sounds": []

@@ -4,7 +4,7 @@
 
 **Moves the notes of a finished sound into your key.**
 
-![A light window with a large colour wheel of the twelve notes at the left, the key in its centre. At the right are two big rings, In Key and Color, small round knobs, a rainbow range bar and two level knobs.](<2/media/window.webp>)
+![A light window with a large colour wheel of the twelve notes at the left, the key in its centre. At the right are two big rings, In Key and Color, small round knobs, a rainbow range bar and two level knobs.](<3/media/window.webp>)
 
 *Coloured notes on the wheel belong to the key; click them to build your own scale.*
 
@@ -16,8 +16,8 @@ Color lets the key ring along like strings, from a soft shine to noise that beco
 
 ## Hear it
 
-- **Piano aria**: [without it](<2/media/piano-aria-before.flac>), [with it](<2/media/piano-aria.flac>). The major-key piece is moved towards minor. Set to: Key G, Scale Minor, Snap 50 %.
-- **Ringing guitar**: [without it](<2/media/ringing-guitar-before.flac>), [with it](<2/media/ringing-guitar.flac>). Notes of the key ring on behind the playing. Set to: Color 65 %, Decay 2.50 s ms.
+- **Piano aria**: [without it](<3/media/piano-aria-before.flac>), [with it](<3/media/piano-aria.flac>). The major-key piece is moved towards minor. Set to: Key G, Scale Minor, Snap 50 %.
+- **Ringing guitar**: [without it](<3/media/ringing-guitar-before.flac>), [with it](<3/media/ringing-guitar.flac>). Notes of the key ring on behind the playing. Set to: Color 65 %, Decay 2.5 s ms.
 
 ## Good for
 
@@ -63,7 +63,7 @@ Color lets the key ring along like strings, from a soft shine to noise that beco
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-hue](<https://github.com/Faderhaus-vst/fh-hue>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 23 MB |
-| Package | `klang/fh-hue`, revision 2 |
+| Package | `klang/fh-hue`, revision 3 |
 
 ## Before it is installed
 

@@ -1,0 +1,287 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/aida-x",
+  "revision": 3,
+  "product": {
+    "name": "AIDA-X",
+    "maker": "Aida DSP",
+    "tagline": "A colourful amp-model player with a cabinet and tone section.",
+    "summary": "An amp-model player with built-in cabinet simulation, a full tone section and an included model, so it makes a sound as soon as it opens.",
+    "description": "AIDA-X plays neural models of amplifiers, pedals or complete chains and follows them with a cabinet impulse response. The tone section can sit before or after the model, as an amp or as a mixer would have it.\n\nIt ships with a model and a cabinet, which makes it a friendly first step into captured amps.",
+    "features": [
+      "Loads trained amp, pedal and chain models",
+      "Cabinet simulation with impulse responses",
+      "Bass, middle, treble, depth and presence",
+      "Tone section before or after the model",
+      "Model and cabinet included"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Dry guitar that needs an amp and cabinet",
+      "Trying captured amps for the first time",
+      "Running pedal or full chain captures"
+    ],
+    "controls": [
+      {
+        "name": "INPUT",
+        "does": "Sends a stronger signal into the loaded model."
+      },
+      {
+        "name": "BASS",
+        "does": "Raises the low end."
+      },
+      {
+        "name": "MID",
+        "does": "Raises the middle of the sound."
+      },
+      {
+        "name": "TREBLE",
+        "does": "Raises the high end."
+      },
+      {
+        "name": "PRESENCE",
+        "does": "Raises the presence range in the upper part of the sound."
+      },
+      {
+        "name": "DEPTH",
+        "does": "Raises the depth of the low end."
+      },
+      {
+        "name": "OUTPUT",
+        "does": "Makes the whole output louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://aida-x.cc/",
+    "manual": null,
+    "source": "https://github.com/AidaDSP/AIDA-X"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/AidaDSP/AIDA-X/blob/1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "1fda31d777b943d927f3d2d41aff01b677f667e687b4342cc54e9e2c16f19b53",
+      "bytes": 71914,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1878,
+      "height": 757,
+      "alt": "A purple frame around a bright green display with a large AX, two file slots at its right, and below it white knobs for input, bass, mid, treble, depth, presence and output.",
+      "caption": "The loaded model and cabinet sit at the right of the display, the tone knobs below.",
+      "credit": "Aida DSP (GPL-3.0)"
+    },
+    {
+      "sha256": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "bytes": 266252,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "3535c0345321db3a439e89f5c147252a3b061993daf5bed6800cab7707db2ed8",
+      "bytes": 280248,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean guitar",
+      "alt": "The dry guitar takes on the sound of an amp and cabinet.",
+      "plugin": "AIDA-X",
+      "version": "1.1.0",
+      "settings": null,
+      "matched": true,
+      "before": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853"
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "d7eb1c370974fbef158872579c1221eac5b37f100bd2b3b53db962f1d3746390",
+      "bytes": 182084,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry bass",
+      "alt": "The bass goes into the model harder, with more low end.",
+      "plugin": "AIDA-X",
+      "version": "1.1.0",
+      "settings": "INPUT 9, BASS 3",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "49",
+            "name": "INPUT",
+            "value": 0.875,
+            "says": "9"
+          },
+          {
+            "id": "53",
+            "name": "BASS",
+            "value": 0.6875,
+            "says": "3"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:41696458:41696461"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "1.1.0",
+    "publishedAt": "2024-02-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "AIDA-X",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "AIDA-X.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 8405836,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:41696458:41696461",
+            "name": "AIDA-X",
+            "plugin": "AIDA-X"
+          }
+        ]
+      },
+      {
+        "name": "AIDA-X.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 5273526,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c636164696100000000",
+            "name": "AIDA-X",
+            "plugin": "AIDA-X"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 15297716,
+          "sha256": "cea68478ed1923e79e7285d75a90fe8074dafc1a8884ee0ba7c9d1c92814a226",
+          "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-macos-universal-10.15.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "AIDA-X.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "AIDA-X.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "AIDA-X.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "AIDA-X.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/AidaDSP/AIDA-X",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/AidaDSP/AIDA-X"
+      }
+    ]
+  }
+}

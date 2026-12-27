@@ -4,7 +4,7 @@
 
 **Big, brassy, slightly unstable polysynth sound.**
 
-![A black synthesizer with grey panels of black knobs, red digital readouts and small switches, wooden side pieces, the OB-Xf logo at the upper left and a patch display at the lower left.](<2/media/window.webp>)
+![A black synthesizer with grey panels of black knobs, red digital readouts and small switches, wooden side pieces, the OB-Xf logo at the upper left and a patch display at the lower left.](<3/media/window.webp>)
 
 *Oscillators, filter and envelopes run across the top, with patch buttons along the bottom.*
 
@@ -16,8 +16,8 @@ Everything is on the panel, so programming it is quick and instructive. It can i
 
 ## Hear it
 
-- **Brass fanfare**: [listen](<2/media/brass-fanfare.flac>), [the notes](<2/media/brass-fanfare.mid>). The filter opens into each chord. Set to: Osc 2 Volume 0.0 dB, Osc 2 Detune 9.0 cents, Filter Cutoff 500.0 Hz, Filter Env Amount 55.0 %, Filter Env Attack 89.99 ms, Filter Env Decay 1.20 s.
-- **Wide pad**: [listen](<2/media/wide-pad.flac>), [the notes](<2/media/wide-pad.mid>). Long chords fade in and overlap, with two detuned oscillators. Set to: Osc 2 Volume 0.0 dB, Osc 2 Detune 14.0 cents, Filter Cutoff 1500.0 Hz, Amp Env Attack 600.02 ms, Amp Env Release 1.50 s, Amp Env Decay 2.00 s.
+- **Brass fanfare**: [listen](<3/media/brass-fanfare.flac>), [the notes](<3/media/brass-fanfare.mid>). The filter opens into each chord. Set to: Osc 2 Volume 0 dB, Osc 2 Detune 9 cents, Filter Cutoff 500 Hz, Filter Env Amount 55 %, Filter Env Attack 89.99 ms, Filter Env Decay 1.2 s.
+- **Wide pad**: [listen](<3/media/wide-pad.flac>), [the notes](<3/media/wide-pad.mid>). Long chords fade in and overlap, with two detuned oscillators. Set to: Osc 2 Volume 0 dB, Osc 2 Detune 14 cents, Filter Cutoff 1500 Hz, Amp Env Attack 600 ms, Amp Env Release 1.5 s, Amp Env Decay 2 s.
 
 ## Good for
 
@@ -65,7 +65,7 @@ Everything is on the panel, so programming it is quick and instructive. It can i
 | Newer versions are looked for at | [github.com/surge-synthesizer/OB-Xf](<https://github.com/surge-synthesizer/OB-Xf>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/ob-xf`, revision 2 |
+| Package | `klang/ob-xf`, revision 3 |
 
 ## Without an installer
 

@@ -4,7 +4,7 @@
 
 **A vocal reverb in bronze and green, with four kinds of room.**
 
-![A brown window with a raised gold name. Framed groups hold brushed gold knobs with green arcs, one much larger than the rest, above a green readout.](<2/media/window.webp>)
+![A brown window with a raised gold name. Framed groups hold brushed gold knobs with green arcs, one much larger than the rest, above a green readout.](<3/media/window.webp>)
 
 *The large decay knob has the reverb's length under it; tone and space controls sit right.*
 
@@ -16,8 +16,8 @@ A slow movement inside the tail keeps it from ringing. It works on mono and ster
 
 ## Hear it
 
-- **Solo voice**: [without it](<2/media/solo-voice-before.flac>), [with it](<2/media/solo-voice.flac>). The plate steps back while the voice sings, then rises. Set to: Algorithm Plate, Mix 0.4​000000, Decay RT60 2.8​000000 s, Duck amount 0.7​000000, Pre-delay 50.0​000000 ms.
-- **Soft piano**: [without it](<2/media/soft-piano-before.flac>), [with it](<2/media/soft-piano.flac>). A long hall hangs behind each note. Set to: Algorithm Hall, Mix 0.4​000000, Decay RT60 5.0​000000 s, Duck amount 0.0​000000.
+- **Solo voice**: [without it](<3/media/solo-voice-before.flac>), [with it](<3/media/solo-voice.flac>). The plate steps back while the voice sings, then rises. Set to: Algorithm Plate, Mix 0.4, Decay RT60 2.8 s, Duck amount 0.7, Pre-delay 50 ms.
+- **Soft piano**: [without it](<3/media/soft-piano-before.flac>), [with it](<3/media/soft-piano.flac>). A long hall hangs behind each note. Set to: Algorithm Hall, Mix 0.4, Decay RT60 5 s, Duck amount 0.
 
 ## Good for
 
@@ -63,7 +63,7 @@ A slow movement inside the tail keeps it from ringing. It works on mono and ster
 | Newer versions are looked for at | [github.com/masarray/arsonverb](<https://github.com/masarray/arsonverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/arsonverb`, revision 2 |
+| Package | `klang/arsonverb`, revision 3 |
 
 ## Before it is installed
 

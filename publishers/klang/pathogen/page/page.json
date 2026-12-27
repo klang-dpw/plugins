@@ -66,9 +66,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A cream panel like a lab sheet with labelled boxes, green wave and envelope displays, small beige knobs, and a purple box at the lower right with a dish of green cells and an Infect knob.",
-      "credit": "Klang",
-      "caption": "The purple Infection box holds the strain menu, the dish of cells and the Infect knob."
+      "alt": "A cream window full of small green panels for oscillators, filters and envelopes, and a purple box with a round dish of green and purple cells beside a large Infect knob.",
+      "credit": "Dino Paskvan (MIT)",
+      "caption": "Purple cells in the dish show how far the infection has spread into the sound."
     }
   ],
   "sounds": [

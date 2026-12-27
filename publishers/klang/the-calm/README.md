@@ -4,7 +4,7 @@
 
 **A sleepy octave pedal that leaps, stutters and rings.**
 
-![A tall cream pedal painted with clouds, daisies and a sleeping rabbit, with large green, blue and orange knobs, small knobs and meters at the top and two metal foot switches at the bottom.](<2/media/window.webp>)
+![A cream pedal with a sleeping rabbit among flowers, a green, a blue and an orange knob above it, a small display, and two metal foot switches at the bottom.](<3/media/window.webp>)
 
 *The two foot switches, UP and WAY UP, make the pitch leap.*
 
@@ -16,8 +16,8 @@ The switches can go one octave up or two, held or latched, and Rise sets how lon
 
 ## Hear it
 
-- **Octave guitar**: [without it](<2/media/octave-guitar-before.flac>), [with it](<2/media/octave-guitar.flac>). The guitar jumps an octave up, grainy and unsteady. Set to: Up On, Up Latch On.
-- **Wild guitar**: [without it](<2/media/wild-guitar-before.flac>), [with it](<2/media/wild-guitar.flac>). Two octaves up, stuttering and ringing like metal. Set to: Way Up On, Way Up Latch On, Order 75%, Sloth 75%.
+- **Octave guitar**: [without it](<3/media/octave-guitar-before.flac>), [with it](<3/media/octave-guitar.flac>). The guitar jumps an octave up, grainy and unsteady. Set to: Up On, Up Latch On.
+- **Wild guitar**: [without it](<3/media/wild-guitar-before.flac>), [with it](<3/media/wild-guitar.flac>). Two octaves up, stuttering and ringing like metal. Set to: Way Up On, Way Up Latch On, Order 75%, Sloth 75%.
 
 ## Good for
 
@@ -62,7 +62,7 @@ The switches can go one octave up or two, held or latched, and Rise sets how lon
 | Newer versions are looked for at | [github.com/wn6134/the-calm](<https://github.com/wn6134/the-calm>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/the-calm`, revision 2 |
+| Package | `klang/the-calm`, revision 3 |
 
 ## Before it is installed
 

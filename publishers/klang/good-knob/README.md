@@ -4,7 +4,7 @@
 
 **A mix finisher: denser, more even, a little wider, then louder.**
 
-![A cream window with five upright cards in orange, yellow, green, teal and blue for input, equalizer, character, limiter and output, joined by arrows, with white knobs and black bar meters.](<2/media/window.webp>)
+![A cream window with five upright cards in orange, yellow, green, teal and blue for input, equalizer, character, limiter and output, joined by arrows, with white knobs and black bar meters.](<3/media/window.webp>)
 
 *The signal runs left to right, with the big Amount knob of Character in the middle.*
 
@@ -16,8 +16,8 @@ The limiter has a punchy mode and a clean one. Match Loudness turns the result d
 
 ## Hear it
 
-- **Club mix**: [without it](<2/media/club-mix-before.flac>), [with it](<2/media/club-mix.flac>). The mix gets denser and more even. Set to: Character 1.000, Input Gain 12.000, Limiter Input Gain 12.000.
-- **Rock band**: [without it](<2/media/rock-band-before.flac>), [with it](<2/media/rock-band.flac>). Quieter parts come up closer to the hits. Set to: Character 1.000, Input Gain 12.000, Limiter Input Gain 12.000, EQ High Gain 4.000.
+- **Club mix**: [without it](<3/media/club-mix-before.flac>), [with it](<3/media/club-mix.flac>). The mix gets denser and more even. Set to: Character 1, Input Gain 12, Limiter Input Gain 12.
+- **Rock band**: [without it](<3/media/rock-band-before.flac>), [with it](<3/media/rock-band.flac>). Quieter parts come up closer to the hits. Set to: Character 1, Input Gain 12, Limiter Input Gain 12, EQ High Gain 4.
 
 ## Good for
 
@@ -62,7 +62,7 @@ The limiter has a punchy mode and a clean one. Match Loudness turns the result d
 | Newer versions are looked for at | [github.com/sebastianmattar/good-knob](<https://github.com/sebastianmattar/good-knob>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 39 MB |
-| Package | `klang/good-knob`, revision 2 |
+| Package | `klang/good-knob`, revision 3 |
 
 ## Before it is installed
 

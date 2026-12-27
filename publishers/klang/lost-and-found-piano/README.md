@@ -4,7 +4,7 @@
 
 **Two well-loved free pianos from the early 2000s, acoustic and electric, revived.**
 
-![A dark grey window with Acoustic and Electric tabs on top, two rows of round dark knobs in labelled groups, and a keyboard along the bottom.](<2/media/window.webp>)
+![A dark grey window with Acoustic and Electric tabs on top, two rows of round dark knobs in labelled groups, and a keyboard along the bottom.](<3/media/window.webp>)
 
 *Pick Acoustic or Electric at the top; tuning, tone, hammers and reverb are all below.*
 
@@ -16,8 +16,8 @@ The author says it may not be the finest piano around, but it is fun to play. Tu
 
 ## Hear it
 
-- **Worn upright tune**: [listen](<2/media/worn-upright-tune.flac>), [the notes](<2/media/worn-upright-tune.mid>). A slow tune, its notes slightly out of tune. Set to: Random Detuning 14.0 ¢, Mix 50 %.
-- **Electric evening**: [listen](<2/media/electric-evening.flac>), [the notes](<2/media/electric-evening.mid>). Warm chords that wobble gently in level. Set to: Instrument Electric, Modulation Trem 40, Mix 40 %.
+- **Worn upright tune**: [listen](<3/media/worn-upright-tune.flac>), [the notes](<3/media/worn-upright-tune.mid>). A slow tune, its notes slightly out of tune. Set to: Random Detuning 14 ¢, Mix 50 %.
+- **Electric evening**: [listen](<3/media/electric-evening.flac>), [the notes](<3/media/electric-evening.mid>). Warm chords that wobble gently in level. Set to: Instrument Electric, Modulation Trem 40, Mix 40 %.
 
 ## Good for
 
@@ -65,7 +65,7 @@ The author says it may not be the finest piano around, but it is fun to play. Tu
 | Newer versions are looked for at | [github.com/hollance/lost-and-found-piano](<https://github.com/hollance/lost-and-found-piano>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/lost-and-found-piano`, revision 2 |
+| Package | `klang/lost-and-found-piano`, revision 3 |
 
 ## Good to know
 

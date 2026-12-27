@@ -66,8 +66,8 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A tall cream pedal painted with clouds, daisies and a sleeping rabbit, with large green, blue and orange knobs, small knobs and meters at the top and two metal foot switches at the bottom.",
-      "credit": "Klang",
+      "alt": "A cream pedal with a sleeping rabbit among flowers, a green, a blue and an orange knob above it, a small display, and two metal foot switches at the bottom.",
+      "credit": "BetaRabbit (AGPL-3.0)",
       "caption": "The two foot switches, UP and WAY UP, make the pitch leap."
     }
   ],

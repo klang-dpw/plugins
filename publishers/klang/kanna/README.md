@@ -4,9 +4,13 @@
 
 **An equalizer for cutting that gives back a little warmth.**
 
-![A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.](<2/media/window.webp>)
+![A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.](<3/media/window.webp>)
 
 *Each band has its cut knob on top; the needle shows the harmonics added.*
+
+![The same equalizer in black, with cream knobs and a lit needle meter at the right.](<3/media/maker.webp>)
+
+*It also comes in black.*
 
 For cleaning up a track without making it thin. Each cut takes something away and returns a trace of it as warm overtones, so a boomy bass or a boxy voice gets lighter but keeps its body.
 
@@ -16,8 +20,8 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 
 ## Hear it
 
-- **Boomy bass**: [without it](<2/media/boomy-bass-before.flac>), [with it](<2/media/boomy-bass.flac>). The boom thins out, with warm overtones given back. Set to: Low Freq 250 Hz, Low Cut Amount -12.0 dB, Harmonics 200 %.
-- **Boxy voice**: [without it](<2/media/boxy-voice-before.flac>), [with it](<2/media/boxy-voice.flac>). The boxy middle of the voice is turned down. Set to: Mid Cut Amount -10.0 dB, Harmonics 150 %.
+- **Boomy bass**: [without it](<3/media/boomy-bass-before.flac>), [with it](<3/media/boomy-bass.flac>). The boom thins out, with warm overtones given back. Set to: Low Freq 250 Hz, Low Cut Amount -12 dB, Harmonics 200 %.
+- **Boxy voice**: [without it](<3/media/boxy-voice-before.flac>), [with it](<3/media/boxy-voice.flac>). The boxy middle of the voice is turned down. Set to: Mid Cut Amount -10 dB, Harmonics 150 %.
 
 ## Good for
 
@@ -61,7 +65,7 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 | Newer versions are looked for at | [github.com/Osamuyuu/kanna](<https://github.com/Osamuyuu/kanna>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/kanna`, revision 2 |
+| Package | `klang/kanna`, revision 3 |
 
 ## Before it is installed
 

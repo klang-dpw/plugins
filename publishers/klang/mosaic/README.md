@@ -4,9 +4,9 @@
 
 **A pad sampler that fits the pads you already have.**
 
-![A dark panel between wooden sides: an empty sample screen on top, a row of black knobs, eight coloured rubber pads below and three modulators at the right.](<2/media/window.webp>)
+![A dark window with wooden sides: eight pads named after drum sounds at the bottom left, a row of knobs, and a green display with a waveform on top.](<3/media/window.webp>)
 
-*Drop a sample on a pad below, then shape it with the row of knobs above.*
+*Every pad holds a sample of yours; the chosen one is drawn in the display.*
 
 For playing your own samples from a pad controller, live or in a song. Make a grid of up to eight by eight pads, drop a sound on each and choose whether it holds, runs to its end or loops.
 
@@ -60,7 +60,7 @@ Three slow movements can be sent to all pads or to one. The sounds and the contr
 | Newer versions are looked for at | [github.com/FenrirRhogar/MOSAIC](<https://github.com/FenrirRhogar/MOSAIC>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/mosaic`, revision 2 |
+| Package | `klang/mosaic`, revision 3 |
 
 ## Before it is installed
 

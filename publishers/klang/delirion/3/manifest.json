@@ -1,0 +1,314 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/delirion",
+  "revision": 3,
+  "product": {
+    "name": "Delirion",
+    "maker": "Igor Zinken",
+    "tagline": "Bends pitch and space in three bands, like a sound remembered in a fever.",
+    "summary": "For turning a pad, a voice or a loop into something seasick and dreamlike. It moves the pitch of the lows, mids and highs separately, then adds grit and a long room.",
+    "description": "Each band has two slow movements that can be linked or left to drift apart. Their direction can be reversed, and they can follow your tempo.\n\nDistortion and reverb colour the result, the reverb tail can be frozen and held, and a mix knob decides how far from the original you go.",
+    "features": [
+      "Three bands moved separately",
+      "Linkable slow movements",
+      "Tempo sync",
+      "Reverb freeze",
+      "Distortion",
+      "Dry and wet mix"
+    ],
+    "categories": [
+      "Modulation",
+      "Sound design",
+      "Ambient",
+      "Reverb"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Pads that should feel seasick and dreamlike",
+      "Voices that drift away from their pitch",
+      "Loops that need grit and a long room",
+      "Freezing a reverb tail into a drone"
+    ],
+    "controls": [
+      {
+        "name": "Wet / dry mix",
+        "does": "Moves the sound further from the original."
+      },
+      {
+        "name": "Low drive",
+        "does": "Adds more grit to the low end."
+      },
+      {
+        "name": "Beat sync",
+        "does": "Makes the slow movements follow your tempo."
+      },
+      {
+        "name": "Invert",
+        "does": "Reverses the direction of the slow movements."
+      },
+      {
+        "name": "Mid LFO link",
+        "does": "Ties the two slow movements of the mids together."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the reverb tail for as long as it is on."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/igorski/delirion",
+    "manual": null,
+    "source": "https://github.com/igorski/delirion"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/igorski/delirion/blob/1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d96ce4f6abe9e6f126c3d7884072b5b6d12a4ea267b95ec5f70dfc5295df13ea",
+      "bytes": 42880,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 830,
+      "alt": "A dark, scratchy window with a pink hand-drawn title. Three chalk triangles, marked low, mid and hi, each hold three round knobs with pink marks. Sliders for bottom and mix and a freeze box sit below.",
+      "caption": "The three triangles hold the knobs for low, mid and high; freeze and mix are below.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ac86953c683c70cae7055e467855c0a7fefdc3a580c2332d612431a2271e025c",
+      "bytes": 643949,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Swaying synth",
+      "alt": "The line's pitch sways in lows, mids and highs.",
+      "plugin": "Delirion",
+      "version": "1.1.0",
+      "settings": "Low LFO even 0.3, Mid LFO even 0.4, Mid LFO odd 0.3, Hi LFO even 0.4",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "184087291",
+            "name": "Low LFO even",
+            "value": 0.29999998211860657,
+            "says": "0.30"
+          },
+          {
+            "id": "1341224327",
+            "name": "Mid LFO even",
+            "value": 0.3999999761581421,
+            "says": "0.40"
+          },
+          {
+            "id": "1844389666",
+            "name": "Mid LFO odd",
+            "value": 0.29999998211860657,
+            "says": "0.30"
+          },
+          {
+            "id": "1070447790",
+            "name": "Hi LFO even",
+            "value": 0.3999999761581421,
+            "says": "0.40"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44307070:49474f52"
+      }
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "12a23c6be7d247095db30d889c2189ebb4113d28b09078eea4ff1a6f0ac71674",
+      "bytes": 588823,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Drifting voice",
+      "alt": "The voice wavers and trails into a room.",
+      "plugin": "Delirion",
+      "version": "1.1.0",
+      "settings": "Mid LFO even 0.35, Mid LFO odd 0.25, Hi LFO even 0.25, Wet / dry mix 0.7",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1341224327",
+            "name": "Mid LFO even",
+            "value": 0.3499999940395355,
+            "says": "0.35"
+          },
+          {
+            "id": "1844389666",
+            "name": "Mid LFO odd",
+            "value": 0.25,
+            "says": "0.25"
+          },
+          {
+            "id": "1070447790",
+            "name": "Hi LFO even",
+            "value": 0.25,
+            "says": "0.25"
+          },
+          {
+            "id": "1518426039",
+            "name": "Wet / dry mix",
+            "value": 0.699999988079071,
+            "says": "0.70"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44307070:49474f52"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "1.1.0",
+    "publishedAt": "2026-02-05",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Delirion",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Delirion.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 7981661,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:44307070:49474f52",
+            "name": "Delirion",
+            "plugin": "Delirion"
+          }
+        ]
+      },
+      {
+        "name": "Delirion.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 8023347,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb49474f5244307070",
+            "name": "Delirion",
+            "plugin": "Delirion"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6617231,
+          "sha256": "3b9f4aa3b01d3b5e55577325bf7c7b7eb30bc5709537d838dfcf659a81a93022",
+          "url": "https://github.com/igorski/delirion/releases/download/1.1.0/delirion.1.1.0_macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Delirion.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        },
+        {
+          "bundle": "Delirion.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/igorski/delirion",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/igorski/delirion"
+      }
+    ]
+  }
+}

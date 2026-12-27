@@ -4,7 +4,7 @@
 
 **An additive synthesizer with thirty-two sine waves on a mixing desk.**
 
-![A dark mixer with thirty-two narrow channels in blue, red, pink and yellow, each a column of small knobs with a fader at the bottom, and effect controls along the top.](<2/media/window.webp>)
+![A dark window with 32 narrow columns of small knobs in many colours, each ending in a bright level bar, and a row of main controls on top.](<3/media/window.webp>)
 
 *Each numbered column is one harmonic, with its own knobs and level fader at the bottom.*
 
@@ -16,9 +16,9 @@ Start with the tuning knobs. At one end every harmonic fits the note exactly and
 
 ## Hear it
 
-- **Drawbar walk**: [listen](<2/media/drawbar-walk.flac>), [the notes](<2/media/drawbar-walk.mid>). Full organ chords built from sine waves. Set to: Drawbar Organ.
-- **Glass singing**: [listen](<2/media/glass-singing.flac>), [the notes](<2/media/glass-singing.mid>). Slow chords with a glassy, moving tone. Set to: Glass Armonica.
-- **Little music box**: [listen](<2/media/little-music-box.flac>), [the notes](<2/media/little-music-box.mid>). High notes struck and left to ring. Set to: Music Box.
+- **Drawbar walk**: [listen](<3/media/drawbar-walk.flac>), [the notes](<3/media/drawbar-walk.mid>). Full organ chords built from sine waves. Set to: Drawbar Organ.
+- **Glass singing**: [listen](<3/media/glass-singing.flac>), [the notes](<3/media/glass-singing.mid>). Slow chords with a glassy, moving tone. Set to: Glass Armonica.
+- **Little music box**: [listen](<3/media/little-music-box.flac>), [the notes](<3/media/little-music-box.mid>). High notes struck and left to ring. Set to: Music Box.
 
 ## Good for
 
@@ -66,7 +66,7 @@ Start with the tuning knobs. At one end every harmonic fits the note exactly and
 | Newer versions are looked for at | [github.com/benjamindehli/overtonium](<https://github.com/benjamindehli/overtonium>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/overtonium`, revision 2 |
+| Package | `klang/overtonium`, revision 3 |
 
 ## Good to know
 

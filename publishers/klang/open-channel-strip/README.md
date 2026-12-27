@@ -4,7 +4,7 @@
 
 **Filters, gate, EQ, compressor and colour in one channel strip.**
 
-![A dark blue panel with colour buttons on top, boxes of blue-ringed knobs for filters, EQ, compressor, colour and output, level meters at the right and a response curve along the bottom.](<2/media/window.webp>)
+![A dark blue panel with colour buttons on top, boxes of blue-ringed knobs for filters, EQ, compressor, colour and output, level meters at the right and a response curve along the bottom.](<3/media/window.webp>)
 
 *Each box is one section of the strip; the curve below draws the filters and EQ.*
 
@@ -16,8 +16,8 @@ A simple view keeps the common knobs in front, and presets give you places to st
 
 ## Hear it
 
-- **Tight kit**: [without it](<2/media/tight-kit-before.flac>), [with it](<2/media/tight-kit.flac>). The kit is gated, compressed and brighter, with less box. Set to: Gate on On, Gate threshold -32.0 dB, Threshold -30.0 dB, Makeup 6.0 dB, Low mid gain -6.0 dB, High shelf gain 5.0 dB.
-- **Tape bass**: [without it](<2/media/tape-bass-before.flac>), [with it](<2/media/tape-bass.flac>). Tape colour thickens the bass notes. Set to: Colour Tape, Colour amount 80%, Low shelf gain 3.0 dB.
+- **Tight kit**: [without it](<3/media/tight-kit-before.flac>), [with it](<3/media/tight-kit.flac>). The kit is gated, compressed and brighter, with less box. Set to: Gate On, Gate threshold -32 dB, Threshold -30 dB, Makeup 6 dB, Low mid gain -6 dB, High shelf gain 5 dB.
+- **Tape bass**: [without it](<3/media/tape-bass-before.flac>), [with it](<3/media/tape-bass.flac>). Tape colour thickens the bass notes. Set to: Colour Tape, Colour amount 80%, Low shelf gain 3 dB.
 
 ## Good for
 
@@ -63,7 +63,7 @@ A simple view keeps the common knobs in front, and presets give you places to st
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-channel-strip](<https://github.com/hamelatoire-plugins/open-channel-strip>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 64 MB |
-| Package | `klang/open-channel-strip`, revision 2 |
+| Package | `klang/open-channel-strip`, revision 3 |
 
 ## Before it is installed
 

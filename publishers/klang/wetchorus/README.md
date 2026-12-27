@@ -4,7 +4,7 @@
 
 **Chorus and vibrato from the amplifiers of the 1970s.**
 
-![A black box-like window with an olive panel holding two silver knobs and a switch with a red light, and a black panel with the name and three level meters.](<3/media/window.webp>)
+![A black box-like window with an olive panel holding two silver knobs and a switch with a red light, and a black panel with the name and three level meters.](<4/media/window.webp>)
 
 *Speed, Depth and Mode are on the left; meters for input and output on the right.*
 
@@ -16,8 +16,8 @@ The usual switch between vibrato and chorus is a knob here. Slow speeds give a g
 
 ## Hear it
 
-- **Watery guitar**: [without it](<3/media/watery-guitar-before.flac>), [with it](<3/media/watery-guitar.flac>). The chords widen and sway. Set to: Depth DEEP, Speed 4.1  (0.43 Hz).
-- **Wobbling piano**: [without it](<3/media/wobbling-piano-before.flac>), [with it](<3/media/wobbling-piano.flac>). The pitch of the piano wobbles. Set to: Mode VIB, Depth DEEP, Speed 7.0  (2.07 Hz).
+- **Watery guitar**: [without it](<4/media/watery-guitar-before.flac>), [with it](<4/media/watery-guitar.flac>). The chords widen and sway. Set to: Depth DEEP, Speed 4.1 (0.43 Hz).
+- **Wobbling piano**: [without it](<4/media/wobbling-piano-before.flac>), [with it](<4/media/wobbling-piano.flac>). The pitch of the piano wobbles. Set to: Mode VIB, Depth DEEP, Speed 7 (2.07 Hz).
 
 ## Good for
 
@@ -61,7 +61,7 @@ The usual switch between vibrato and chorus is a knob here. Slow speeds give a g
 | Newer versions are looked for at | [github.com/yonie/WetChorus](<https://github.com/yonie/WetChorus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/wetchorus`, revision 3 |
+| Package | `klang/wetchorus`, revision 4 |
 
 ## Good to know
 

@@ -4,7 +4,7 @@
 
 **A phaser that drifts, keeps time or follows the drums.**
 
-![A lime green window with black lines stacked like mountain ridges in a large grid. Motion, rate and stage buttons are on the left, and a row of round knobs runs along the bottom.](<3/media/window.webp>)
+![A lime green window with black lines stacked like mountain ridges in a large grid. Motion, rate and stage buttons are on the left, and a row of round knobs runs along the bottom.](<4/media/window.webp>)
 
 *The ridges show the notches moving; Motion at the top left chooses what drives them.*
 
@@ -16,8 +16,8 @@ Three tick boxes add an input transformer, a rounder feedback and a softer top. 
 
 ## Hear it
 
-- **Turning guitar**: [without it](<3/media/turning-guitar-before.flac>), [with it](<3/media/turning-guitar.flac>). A sweep moves slowly through the notes. Set to: Motion Free, Rate 0.50  Hz, Feedback 75  %, Stages 12.
-- **Pushed drums**: [without it](<3/media/pushed-drums-before.flac>), [with it](<3/media/pushed-drums.flac>). Each loud hit pushes the sweep upward. Set to: Motion Hits, Sensitivity -24.0  dB, Glide 250  ms, Feedback 75  %.
+- **Turning guitar**: [without it](<4/media/turning-guitar-before.flac>), [with it](<4/media/turning-guitar.flac>). A sweep moves slowly through the notes. Set to: Motion Free, Rate 0.5 Hz, Feedback 75 %, Stages 12.
+- **Pushed drums**: [without it](<4/media/pushed-drums-before.flac>), [with it](<4/media/pushed-drums.flac>). Each loud hit pushes the sweep upward. Set to: Motion Hits, Sensitivity -24 dB, Glide 250 ms, Feedback 75 %.
 
 ## Good for
 
@@ -63,7 +63,7 @@ Three tick boxes add an input transformer, a rounder feedback and a softer top. 
 | Newer versions are looked for at | [github.com/SpacekidLabs/phaser](<https://github.com/SpacekidLabs/phaser>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/phaser`, revision 3 |
+| Package | `klang/phaser`, revision 4 |
 
 ## Good to know
 

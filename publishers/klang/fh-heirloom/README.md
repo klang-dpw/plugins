@@ -4,7 +4,7 @@
 
 **Makes a clean sound feel like an old recording.**
 
-![A cream panel in a wooden case like an old radio, with a lit brown tuning scale, a large brown dial at the right and rows of dark knobs and switches below.](<2/media/window.webp>)
+![A cream panel in a wooden case like an old radio, with a lit brown tuning scale, a large brown dial at the right and rows of dark knobs and switches below.](<3/media/window.webp>)
 
 *The big dial sets the sample rate on the lit scale; saturation, movement, noise and chorus sit below.*
 
@@ -16,9 +16,9 @@ Below it are saturation in two flavours, a steady or random wobble, a chorus and
 
 ## Hear it
 
-- **Worn synth line**: [without it](<2/media/worn-synth-line-before.flac>), [with it](<2/media/worn-synth-line.flac>). The line turns dull, wobbly and hissy. Set to: Resample 5.50 kHz, Movement 45 %, Noise 25 %.
-- **Piano on vinyl**: [without it](<2/media/piano-on-vinyl-before.flac>), [with it](<2/media/piano-on-vinyl.flac>). Vinyl noise and wear settle around the piano. Set to: Resample 11.0 kHz, Noise Source Vinyl 1, Noise 35 %, Tape Loss 40 %.
-- **Crushed drums**: [without it](<2/media/crushed-drums-before.flac>), [with it](<2/media/crushed-drums.flac>). The hits get rougher and grittier. Set to: Resample 8.00 kHz, Bits 8.0 bit, Saturation 60 %.
+- **Worn synth line**: [without it](<3/media/worn-synth-line-before.flac>), [with it](<3/media/worn-synth-line.flac>). The line turns dull, wobbly and hissy. Set to: Resample 5.5 kHz, Movement 45 %, Noise 25 %.
+- **Piano on vinyl**: [without it](<3/media/piano-on-vinyl-before.flac>), [with it](<3/media/piano-on-vinyl.flac>). Vinyl noise and wear settle around the piano. Set to: Resample 11 kHz, Noise Source Vinyl 1, Noise 35 %, Tape Loss 40 %.
+- **Crushed drums**: [without it](<3/media/crushed-drums-before.flac>), [with it](<3/media/crushed-drums.flac>). The hits get rougher and grittier. Set to: Resample 8 kHz, Bits 8 bit, Saturation 60 %.
 
 ## Good for
 
@@ -64,7 +64,7 @@ Below it are saturation in two flavours, a steady or random wobble, a chorus and
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-heirloom](<https://github.com/Faderhaus-vst/fh-heirloom>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/fh-heirloom`, revision 2 |
+| Package | `klang/fh-heirloom`, revision 3 |
 
 ## Before it is installed
 

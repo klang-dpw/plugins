@@ -66,9 +66,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark grey window with two filter graphs on top, one filled with an orange curve, two step pattern grids below them, rows of small knobs, and a column of main knobs on the left.",
-      "credit": "Klang",
-      "caption": "Filter curves are on top; draw each step pattern in the grid beneath."
+      "alt": "A dark window in two halves, each with an orange filter curve, three knobs and a grid of orange step bars, and a column of main knobs at the left.",
+      "credit": "BaconPaul (MIT)",
+      "caption": "Each filter shows its curve on top and the steps that move it beneath."
     }
   ],
   "sounds": [

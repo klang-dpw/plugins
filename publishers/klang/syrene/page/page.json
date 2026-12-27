@@ -76,6 +76,13 @@
       "alt": "A narrow dark window with a large blue and white orb inside a dial showing a note, a fader on each side, a row of module names and six round knobs at the bottom.",
       "credit": "Klang",
       "caption": "The dial sets tuning amount; pick a module below it to change its knobs."
+    },
+    {
+      "file": "maker.webp",
+      "role": "interface",
+      "alt": "Three dark panels side by side, each with a marbled blue and white dial in a glowing ring and six small knobs below it.",
+      "credit": "Xander Taylor (AGPL-3.0)",
+      "caption": "Three of its modules: tuning, voice and reverb, each with its own knobs."
     }
   ],
   "sounds": [

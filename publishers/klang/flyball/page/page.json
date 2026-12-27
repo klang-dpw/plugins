@@ -64,9 +64,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark window with a large spectrum graph, a yellow flat line across it, and gain knobs and meters at the right. Below are eight coloured band tabs and red-rimmed knobs for filter, dynamics and detection.",
-      "credit": "Klang",
-      "caption": "The graph shows the spectrum; the chosen band's filter, dynamics and detection settings are below."
+      "alt": "A dark window with a spectrum and three coloured bands bent into it, orange meters at the right, and rows of knobs for filter, dynamics and detection at the bottom.",
+      "credit": "FX-Mechanics (AGPL-3.0)",
+      "caption": "Coloured bands bend with the sound; the chosen one has its settings below."
     }
   ],
   "sounds": [

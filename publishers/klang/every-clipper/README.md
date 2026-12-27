@@ -4,7 +4,7 @@
 
 **Nine ways to clip a sound, side by side and at the same loudness.**
 
-![A brushed grey metal faceplate with two rows of green, yellow and red level lamps, a small green oscilloscope at lower left, four cream knobs, green readouts at right and a red jewel lamp at top right.](<2/media/window.webp>)
+![A brushed grey metal faceplate with two rows of green, yellow and red level lamps, a small green oscilloscope at lower left, four cream knobs, green readouts at right and a red jewel lamp at top right.](<3/media/window.webp>)
 
 *The scope at lower left draws the clipping curve beside the drive knob.*
 
@@ -16,8 +16,8 @@ You can listen to only what the clipper takes away, let it match the loudness of
 
 ## Hear it
 
-- **Clipped studio drums**: [without it](<2/media/clipped-studio-drums-before.flac>), [with it](<2/media/clipped-studio-drums.flac>). The hits get flattened and the quieter details come forward. Set to: Mode Hard K, Drive +24.0 dB.
-- **Folded synth**: [without it](<2/media/folded-synth-before.flac>), [with it](<2/media/folded-synth.flac>). The synth line grows new, sharp overtones. Set to: Mode Foldback, Drive +24.0 dB.
+- **Clipped studio drums**: [without it](<3/media/clipped-studio-drums-before.flac>), [with it](<3/media/clipped-studio-drums.flac>). The hits get flattened and the quieter details come forward. Set to: Mode Hard K, Drive +24 dB.
+- **Folded synth**: [without it](<3/media/folded-synth-before.flac>), [with it](<3/media/folded-synth.flac>). The synth line grows new, sharp overtones. Set to: Mode Foldback, Drive +24 dB.
 
 ## Good for
 
@@ -63,7 +63,7 @@ You can listen to only what the clipper takes away, let it match the loudness of
 | Newer versions are looked for at | [github.com/Creme74/Every-Clipper](<https://github.com/Creme74/Every-Clipper>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/every-clipper`, revision 2 |
+| Package | `klang/every-clipper`, revision 3 |
 
 ## Before it is installed
 

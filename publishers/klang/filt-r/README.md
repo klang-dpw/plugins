@@ -4,7 +4,7 @@
 
 **A filter with patterns you draw for cutoff and resonance.**
 
-![A black window with blue controls: a row of twelve pattern numbers, knobs for cutoff, resonance and envelope, and a large grid where a white zigzag line is drawn over a blue waveform.](<3/media/window.webp>)
+![A black window with blue controls: a row of twelve pattern numbers, knobs for cutoff, resonance and envelope, and a large grid where a white zigzag line is drawn over a blue waveform.](<4/media/window.webp>)
 
 *The white line on the grid is the drawn pattern, over the incoming sound in blue.*
 
@@ -16,8 +16,8 @@ Resonance has its own pattern, so peaks can land where you want them. A sequence
 
 ## Hear it
 
-- **Sweeping guitar**: [without it](<3/media/sweeping-guitar-before.flac>), [with it](<3/media/sweeping-guitar.flac>). The filter opens and closes over the strumming. Set to: Filter Type Analog 24, Resonance 0.5​000000, Sync 1/2.
-- **Pulsing drums**: [without it](<3/media/pulsing-drums-before.flac>), [with it](<3/media/pulsing-drums.flac>). A band-pass sweep moves through the kit on each beat. Set to: Filter Mode Band Pass, Sync Rate Hz, Rate Hz 1.77, Resonance 0.4​000000.
+- **Sweeping guitar**: [without it](<4/media/sweeping-guitar-before.flac>), [with it](<4/media/sweeping-guitar.flac>). The filter opens and closes over the strumming. Set to: Filter Type Analog 24, Resonance 0.5, Sync 1/2.
+- **Pulsing drums**: [without it](<4/media/pulsing-drums-before.flac>), [with it](<4/media/pulsing-drums.flac>). A band-pass sweep moves through the kit on each beat. Set to: Filter Mode Band Pass, Sync Rate Hz, Rate Hz 1.77, Resonance 0.4.
 
 ## Good for
 
@@ -62,7 +62,7 @@ Resonance has its own pattern, so peaks can land where you want them. A sequence
 | Newer versions are looked for at | [github.com/tiagolr/filtr](<https://github.com/tiagolr/filtr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/filt-r`, revision 3 |
+| Package | `klang/filt-r`, revision 4 |
 
 ## Before it is installed
 

@@ -4,7 +4,7 @@
 
 **Colour chain for a whole mix: five stages, together or one by one.**
 
-![A wide graphite rack panel with two cream VU meters either side of a dark screen showing an orange curve. Below are five columns of black knobs, several with coloured caps.](<2/media/window.webp>)
+![A wide graphite rack panel with two cream VU meters either side of a dark screen showing an orange curve. Below are five columns of black knobs, several with coloured caps.](<3/media/window.webp>)
 
 *The middle screen draws the chosen stage, here Drive, with all five stages' knobs below.*
 
@@ -16,8 +16,8 @@ Every stage draws what it does: a curve, a spectrum, a stereo picture. Stages fa
 
 ## Hear it
 
-- **Full mix colour**: [without it](<2/media/full-mix-colour-before.flac>), [with it](<2/media/full-mix-colour.flac>). The mix gets weight, shine and wider sides. Set to: Drive Drive 12.0 dB, Shelf EQ Low 3.0 dB, Shelf EQ High 4.0 dB, Width Width 150 %, Iron Amount 75 %.
-- **Driven drum bus**: [without it](<2/media/driven-drum-bus-before.flac>), [with it](<2/media/driven-drum-bus.flac>). The drum hits pick up overtones and grit. Set to: Drive Drive 20.0 dB, Drive Density 70 %, Iron Amount 80 %.
+- **Full mix colour**: [without it](<3/media/full-mix-colour-before.flac>), [with it](<3/media/full-mix-colour.flac>). The mix gets weight, shine and wider sides. Set to: Drive Drive 12 dB, Shelf EQ Low 3 dB, Shelf EQ High 4 dB, Width Width 150 %, Iron Amount 75 %.
+- **Driven drum bus**: [without it](<3/media/driven-drum-bus-before.flac>), [with it](<3/media/driven-drum-bus.flac>). The drum hits pick up overtones and grit. Set to: Drive Drive 20 dB, Drive Density 70 %, Iron Amount 80 %.
 
 ## Good for
 
@@ -65,7 +65,7 @@ Every stage draws what it does: a curve, a spectrum, a stereo picture. Stages fa
 | Newer versions are looked for at | [github.com/FenrirRhogar/fenix](<https://github.com/FenrirRhogar/fenix>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 282 MB |
-| Package | `klang/fenix`, revision 2 |
+| Package | `klang/fenix`, revision 3 |
 
 ## Before it is installed
 
