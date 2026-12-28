@@ -1,0 +1,233 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/st-vox",
+  "revision": 1,
+  "product": {
+    "name": "ST Vox",
+    "maker": "Stokarski Studios",
+    "tagline": "A whole vocal chain in one window, from pitch correction to harmonies and echoes.",
+    "summary": "For getting a voice ready without stacking a row of plugins. Tune it, clean it, shape it, compress it, then add harmony voices that follow the song’s key or a MIDI keyboard.",
+    "description": "Correction covers tuning, a gate, an automatic tone EQ, a de-esser, an EQ, a compressor and saturation, in the order you choose with tuning first. Four pairs of harmony voices can follow the key or the notes you play.\n\nBehind them are delay, reverb, modulation and a doubler. A tracking mode lowers the delay while you record, and a short listen can find the key for you.",
+    "features": [
+      "Pitch correction with key detection",
+      "Gate, tone match, de-esser, EQ, compressor and saturation",
+      "Eight harmony voices by key or MIDI",
+      "Delay, reverb, modulation and doubler",
+      "Tracking and mixing latency modes",
+      "A picture for every module that you can work in"
+    ],
+    "categories": [
+      "Vocals",
+      "Pitch",
+      "Effects",
+      "Dynamics"
+    ],
+    "notes": [
+      "An early version, 0.3.9.",
+      "Mixing mode adds about 70 ms of latency at 48 kHz. Switch to Tracking while you record.",
+      "In an Audio Unit host, playing the harmonies from MIDI needs the second entry, ST Vox (MIDI)."
+    ],
+    "goodFor": [
+      "A lead vocal that needs one finished chain",
+      "Quick backing harmonies for a demo",
+      "Gentle or hard tuning on a sung take",
+      "Spoken voice that needs cleaning and levelling"
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-vox"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/davidstokarski/st-vox/blob/v0.3.9/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "ST Shell",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Inter typeface",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9d6b8ab7140d231ea04df1fba3a41360fab75d51a183540dae044d32c6690538",
+      "bytes": 51334,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1018,
+      "alt": "The ST Vox window showing the sung notes on a pitch grid, with cards for tuning, gate, tone shaping, de-esser and EQ below.",
+      "caption": "Pitch correction at work on a sung line",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    },
+    {
+      "sha256": "9f9c19de37b2bb799844a18720af76ec1dc7b826c79289f009a6d41212680e7d",
+      "bytes": 54912,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1018,
+      "alt": "The harmonies page with a lead voice in the middle and four pairs of voices spread from left to right.",
+      "caption": "Placing the harmony voices",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    },
+    {
+      "sha256": "d2f79901f233e1dcf5dbd21e164865d2af06c44b5e5b24820dc4c052f3621fba",
+      "bytes": 61984,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1018,
+      "alt": "The effects page with delay, reverb, modulation and doubler cards side by side.",
+      "caption": "Delay and reverb behind the voice",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.3.9",
+    "tag": "v0.3.9",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ST Vox",
+        "kind": "effect"
+      },
+      {
+        "name": "ST Vox (MIDI)",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ST Vox.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 23017835,
+        "reportedVersion": "0.3.9",
+        "components": [
+          {
+            "nativeId": "61756678:53747678:53744175",
+            "name": "ST Vox",
+            "plugin": "ST Vox"
+          },
+          {
+            "nativeId": "61756d66:53747678:53744175",
+            "name": "ST Vox (MIDI)",
+            "plugin": "ST Vox (MIDI)"
+          }
+        ]
+      },
+      {
+        "name": "ST Vox.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23094404,
+        "reportedVersion": "0.3.9",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5374417553747678",
+            "name": "ST Vox",
+            "plugin": "ST Vox"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 18860670,
+          "sha256": "5ff1eecebe88d6b3639767becf788d38ce0dd1df78bdb4da46462082999d5896",
+          "url": "https://github.com/davidstokarski/st-vox/releases/download/v0.3.9/ST-Vox-0.3.9-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ST Vox.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ST Vox.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.9",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window opens it asks the maker’s website, stokarskistudios.com, for the newest version, at most every six hours, and offers a newer one at most once a day. “Check for Updates” in its settings menu turns this off for all ST plugins.",
+          "details": {
+            "off": "in-settings",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/davidstokarski/st-vox",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/davidstokarski/st-vox"
+      }
+    ]
+  }
+}
