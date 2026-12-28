@@ -1,0 +1,124 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "YREV57",
+    "maker": "Leigh Pierce",
+    "tagline": "A digital reverb in the style of two mid 1980s studio units.",
+    "summary": "For the dense, glossy reverbs heard on many records of that decade, on drums, voices and keys. Switch between two eras and pick a program to start from.",
+    "description": "Early reflections, an extra effect, equalizers and a ducker let you shape the space further than a simple reverb allows. A character knob goes from clean to the sound of the old converters.\n\nThe programs include new ones and ones set as printed in the old owners’ manuals. Start from a program and adjust from there.",
+    "features": [
+      "Two eras with their own sound",
+      "Early reflection patterns",
+      "Extra effect slot and gate",
+      "Ducker and equalizers for the reverb",
+      "New and period style factory programs"
+    ],
+    "categories": [
+      "Reverb",
+      "Effects"
+    ],
+    "notes": [
+      "A new instance starts half wet. On a send, turn Mix all the way up."
+    ],
+    "goodFor": [
+      "Dense, glossy reverb in an eighties style",
+      "Gated snares and big drum ambience",
+      "Plates and halls for voices and keys",
+      "Keeping reverb out of the way by ducking"
+    ],
+    "controls": [
+      {
+        "name": "Reverb Time",
+        "does": "Makes the reverb tail last longer."
+      },
+      {
+        "name": "Pre-delay",
+        "does": "Puts a longer gap before the reverb."
+      },
+      {
+        "name": "Mix",
+        "does": "Raises the reverb against the dry sound."
+      },
+      {
+        "name": "Room Size",
+        "does": "Makes the early reflections suggest a larger space."
+      },
+      {
+        "name": "Era",
+        "does": "Switches between the two eras, each with its own sound."
+      },
+      {
+        "name": "Character",
+        "does": "Moves from clean toward the sound of the old converters."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/tehguitarist/YREV57/blob/v1.0.2/docs/manual.md",
+    "source": "https://github.com/tehguitarist/YREV57"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black rack unit with a green text display, two era keys, rows of knobs for reverb and effects, reflection buttons and an equaliser graph.",
+      "credit": "Klang",
+      "caption": "The green display names the program; reverb knobs sit at the left."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Vocal plate",
+      "listen": "A plate tail follows each sung phrase.",
+      "program": "Vocal Plate",
+      "set": [
+        "Mix=40.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Gated studio snare",
+      "listen": "Each hit gets a burst of reverb that cuts off.",
+      "program": "Gated Snare",
+      "set": [
+        "Mix=45.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Large hall guitar",
+      "listen": "A long tail hangs behind the guitar notes.",
+      "program": "Large Hall",
+      "set": [
+        "Mix=45.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

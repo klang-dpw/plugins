@@ -1,0 +1,103 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "OpenRig",
+    "maker": "Naveen Kashyap",
+    "tagline": "A whole guitar and bass rig in one window: pedals, amps, cabinets and studio effects.",
+    "summary": "Plug in, pick a preset and play, or drag pedals, amps, cabinets and microphones into your own chain. All the built in gear is its own design, and nothing needs to be downloaded.",
+    "description": "You can split the signal between amps, keep a clean path around them and finish with rack effects and a mixer. It also plays neural amp captures and cabinet impulse responses that you bring yourself.\n\nFor practice and the stage there is a looper, an 8 track recorder that can slow a song down, a strobe tuner and a mode for a MIDI pedalboard. Give it a recording of a lone guitar and it suggests the closest amp and cab.",
+    "features": [
+      "Pedals, amps, cabs, microphones and racks",
+      "Split rigs and a clean DI path",
+      "Loads .nam captures and impulse responses",
+      "Looper and 8 track recorder",
+      "Strobe tuner and live mode",
+      "Finds a rig close to a recorded guitar"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp",
+      "Bass"
+    ],
+    "notes": [
+      "The download is large, about 240 MB.",
+      "Matching a recording gives a starting point only. It does not match echo or reverb, and a full song throws it off.",
+      "Neural captures and impulse responses are not included, and large captures use more processor."
+    ],
+    "goodFor": [
+      "Building a guitar or bass rig",
+      "Practising with a looper and slowed songs",
+      "Playing neural amp captures you bring",
+      "Live sets with a MIDI pedalboard"
+    ],
+    "controls": [
+      {
+        "name": "Input Trim",
+        "does": "Sends a stronger signal into the rig."
+      },
+      {
+        "name": "Output Level",
+        "does": "Makes the whole rig louder."
+      },
+      {
+        "name": "Tuner Mute",
+        "does": "Silences the output while the tuner is on."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://naveenkash.github.io/openrig/",
+    "manual": null,
+    "source": "https://github.com/naveenkash/openrig"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black amp head with a red control panel and a row of silver knobs on a wooden stage, with a preset bar above and pedals listed right.",
+      "credit": "Naveen Kashyap (AGPL-3.0)",
+      "caption": "The amp stands on the stage; pedals, amps, cabs and racks are picked at right."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A large rack strobe tuner with green bars, above a signal chain of pedals, amp and cabinet, with the gear list at the right.",
+      "credit": "Naveen Kashyap (AGPL-3.0)",
+      "caption": "The strip below the tuner shows the signal chain from guitar to cabinet."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Clean DI guitar",
+      "listen": "The dry guitar goes through the rig as it opens.",
+      "set": [],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Dry bass line",
+      "listen": "The direct bass gains the sound of the rig.",
+      "set": [
+        "Input Trim=6.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
+}

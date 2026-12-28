@@ -1,0 +1,100 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "mtyaSampler",
+    "maker": "mtyas",
+    "tagline": "A sampler that turns your own recordings into an instrument you can shape.",
+    "summary": "For building playable instruments from your own sounds, or for bending a recording into pads and textures. It maps samples across the keys, plays them five ways and can record a whole instrument for you, take by take.",
+    "description": "Drop in files or folders and they are laid out by key and velocity. Play them straight, looped, sliced or as a cloud of grains, then move things with envelopes, LFOs and four macros.\n\nThe Create page tells you which note comes next, counts you in, records, trims and maps each take. It can also play a hardware synth over MIDI and sample it on its own, while you do something else.",
+    "features": [
+      "One-shot, loop, ping-pong, slice and granular playback",
+      "Layers across keys and velocities, with round robin",
+      "A recording assistant, with automatic sampling over MIDI",
+      "Filters that can ring on their own, three envelopes and four LFOs",
+      "Six effects in any order",
+      "Imports SFZ files and other common sampler formats"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Sound design"
+    ],
+    "notes": [
+      "It comes without sounds: a new instance is empty until you load or record samples.",
+      "An early version (0.3). Its maker’s own notes say parts of it have not yet been tried in a DAW.",
+      "No Audio Unit, so hosts that only load Audio Units cannot use it."
+    ],
+    "goodFor": [
+      "Playable instruments from your own recordings",
+      "Bending a sample into pads and textures",
+      "Sampling a hardware synth over MIDI",
+      "Recording and mapping an instrument take by take"
+    ],
+    "controls": [
+      {
+        "name": "Playback Mode",
+        "does": "Chooses one-shot, loop, ping-pong, slice or granular playback."
+      },
+      {
+        "name": "Grain Position",
+        "does": "Moves the grains later into the sample."
+      },
+      {
+        "name": "Grain Size",
+        "does": "Makes each grain longer."
+      },
+      {
+        "name": "Grain Spray",
+        "does": "Scatters the grains more widely around their position."
+      },
+      {
+        "name": "Filter Cutoff",
+        "does": "Opens the filter and lets more highs through."
+      },
+      {
+        "name": "Env 1 (Amp) Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Tape Wow",
+        "does": "Adds more slow pitch wavering from the tape effect."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://mtyas.com",
+    "manual": "https://github.com/mtyas/mtyaSampler/blob/v0.3.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/mtyaSampler"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark sampler window with an orange waveform and a marked grain region, knobs, filter, envelope and LFO graphs, an effect chain and a keyboard.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "The waveform marks where grains are taken; effects run in a chain below."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A grid of orange zones by key and velocity over a keyboard, with a layer table below and mapping settings at the right.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "Each orange block is a sample layer placed by key range and velocity."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The main sampler window with loop points marked on the waveform and a small box for finding start and end.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "Loop markers sit on the waveform, beside a tool that finds start and end."
+    },
+    {
+      "file": "window-4.webp",
+      "role": "interface",
+      "alt": "A dark dialog over the sampler listing modulation sources, their targets and an amount slider for each.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "Each row sends one source to one target by an adjustable amount."
+    }
+  ],
+  "sounds": []
+}

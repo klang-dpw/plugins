@@ -1,0 +1,132 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Kickback",
+    "maker": "Nyegaard",
+    "tagline": "A drum machine where every drum is a circuit, solved while it plays.",
+    "summary": "For drum patterns with the feel of classic analog machines, and a circuit behind each hit that you can open up. There are no samples; sequence it inside the plugin or play it from your keyboard.",
+    "description": "Sixteen drums, each with its own board, and for ten of them a choice of circuits from four classic 1980s machines. Program up to eight patterns of 32 steps, set how hard and how often each hit plays, or drag the pattern into your project as MIDI.\n\nClick a drum and its circuit appears. Change a part, run a wire from one drum to another so the bass drum wakes a conga, or lower the supply voltage for all of them. A pedal, echo and room can take as much of each drum as you like.",
+    "features": [
+      "16 drums solved part by part, no samples",
+      "Alternative circuits for ten of them",
+      "Eight patterns of up to 32 steps",
+      "Wires between drums and editable circuits",
+      "Separate outputs per drum",
+      "22 kits"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer",
+      "Analog"
+    ],
+    "notes": [
+      "Heavy on the processor, most of all the snare and toms of one alternative circuit set. If it crackles, raise the buffer size.",
+      "An early version. It has not been compared with the hardware it follows, and its maker says the Mac build had not been tried in a host."
+    ],
+    "goodFor": [
+      "Drum patterns in an analog machine style",
+      "Editing the circuit behind each drum",
+      "Dragging step patterns into your project",
+      "Separate drum outputs for mixing"
+    ],
+    "controls": [
+      {
+        "name": "Bass Drum decay",
+        "does": "Makes the bass drum ring longer."
+      },
+      {
+        "name": "Snare Drum tune",
+        "does": "Raises the pitch of the snare."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays the off-beat steps for a looser feel."
+      },
+      {
+        "name": "Supply",
+        "does": "Raises the supply voltage of every drum circuit."
+      },
+      {
+        "name": "Echo",
+        "does": "Adds more echo."
+      },
+      {
+        "name": "Room",
+        "does": "Adds more room around the drums."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented hits stand out more."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Nyegaard/rosin-family",
+    "manual": null,
+    "source": "https://github.com/Nyegaard/rosin-family"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark green drum machine with a coloured step grid, knobs at the right, a lit circuit board for the bass drum and a green scope.",
+      "credit": "Nyegaard (AGPL-3.0)",
+      "caption": "Below the step grid is the bass drum's circuit, with wires to other drums."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The drum machine with its step grid above a circuit board seen at an angle in depth, knobs for the bass drum and a scope.",
+      "credit": "Nyegaard (AGPL-3.0)",
+      "caption": "The selected drum's circuit board can be viewed in depth."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The drum machine with its step grid above a dark schematic of the snare drum, a tray of part symbols, knobs and a scope.",
+      "credit": "Nyegaard (AGPL-3.0)",
+      "caption": "The snare's schematic sits beside a tray of parts for changing it."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Machine kit beat",
+      "listen": "Kick, snare and hats straight from the circuits.",
+      "set": [
+        "With the host=Off"
+      ],
+      "play": {
+        "notes": "drums.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Long kick, echo",
+      "listen": "The kick rings long and the hits repeat.",
+      "set": [
+        "With the host=Off",
+        "Bass Drum decay=85%",
+        "Echo=45%",
+        "Snare Drum send=80%"
+      ],
+      "play": {
+        "notes": "drums.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Fuzz pedal drums",
+      "listen": "The drums turn rough through the fuzz pedal.",
+      "set": [
+        "With the host=Off",
+        "Pedal=Fuzz",
+        "Pedal amount=80%"
+      ],
+      "play": {
+        "notes": "drums.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

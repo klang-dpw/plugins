@@ -1,0 +1,122 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ES 1",
+    "maker": "Claude Henchoz",
+    "tagline": "A clean two-oscillator analog-style synth with one control per job.",
+    "summary": "For basses, leads, pads and plucks without menus to dig through. The whole synth is on one orderly panel in light or dark, and it can open patch files and banks in the .sy1 format of a well-known free synth.",
+    "description": "Two oscillators and a sub go through one of five filters, with FM, ring modulation, sync and a thick detune when you want more. A scope in the header shows the shape of what you are playing.\n\nA drive, phaser and compressor section, equalizer, tempo delay, chorus and arpeggiator finish the sound. The 64 factory programs carry the names of household gadgets from the 1970s.",
+    "features": [
+      "Two oscillators, sub, FM, ring modulation and sync",
+      "Five filter types with saturation",
+      "Poly, mono and legato, up to 32 voices and unison",
+      "Effects, equalizer, delay, chorus and arpeggiator",
+      "Imports and saves .sy1 patches and banks",
+      "64 factory programs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "VST3 only.",
+      "An early version (0.4)."
+    ],
+    "goodFor": [
+      "Analog style basses, leads and plucks",
+      "Learning subtractive synthesis on one panel",
+      "Opening .sy1 patches and banks",
+      "Arpeggios locked to your song"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter for a brighter sound."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the frequencies around the filter cutoff."
+      },
+      {
+        "name": "Osc Mix",
+        "does": "Shifts the balance from oscillator 1 toward oscillator 2."
+      },
+      {
+        "name": "Sub Level",
+        "does": "Adds more of the sub oscillator underneath."
+      },
+      {
+        "name": "Saturation",
+        "does": "Saturates the filter for a rougher tone."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Spreads the unison voices further apart in pitch."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/claudehenchoz/es1/blob/v0.4.2/README.md",
+    "source": "https://github.com/claudehenchoz/es1"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A synth panel split diagonally into light and dark halves, with labelled boxes of small knobs, switches and sliders and a waveform display on top.",
+      "credit": "Claude Henchoz (GPL-3.0)",
+      "caption": "Each labelled box does one job; the scope at the top shows the wave."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Round synth bass",
+      "listen": "A low line with the sub oscillator underneath.",
+      "set": [
+        "Cutoff=350 Hz",
+        "Sub Level=70",
+        "Delay On=Off",
+        "Chorus On=Off"
+      ],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Detuned synth pad",
+      "listen": "Wide chords that swell in slowly.",
+      "set": [
+        "Amp Attack=600 ms",
+        "Amp Release=1.50 s",
+        "Cutoff=2.50 kHz",
+        "Unison=On",
+        "Unison Detune=25.0 ct"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Arpeggiated chords",
+      "listen": "Held chords turn into a running pattern.",
+      "set": [
+        "Arp On=On",
+        "Arp Beat=1/16",
+        "Arp Range=2 oct",
+        "Amp Release=200 ms",
+        "Delay Mix=30"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

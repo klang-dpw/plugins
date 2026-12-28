@@ -1,0 +1,48 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Skein",
+    "maker": "Dawn Cairn Studio",
+    "tagline": "Bowed, struck and plucked strings with twelve more ringing behind them.",
+    "summary": "For string tones that hum on after you play, from wooden and warm to glassy and strange. Blend a bow, a felt hammer and a pick, and let a second set of strings answer in your key.",
+    "description": "Three ways to set a string going, mixed as you like. One large dial moves the material from wood through wire and glass to stone, and position, brightness, decay and body shape the rest.\n\nBehind the played notes sit twelve sympathetic strings. Choose their key, octave and tuning, or let them follow what you play. Drag across them on screen to strum, or hold a drone underneath.",
+    "features": [
+      "12 voices, calculated with no samples",
+      "Bow, strike and pluck blended",
+      "Material from wood to wire, glass and stone",
+      "Twelve sympathetic strings in ten tunings",
+      "16 presets and your own"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "Apple silicon only, on macOS 13 or later.",
+      "An early version."
+    ],
+    "goodFor": [
+      "String tones that hum on after playing",
+      "Blending bowed, struck and plucked sounds",
+      "Drones held under other parts",
+      "Strange tones from glass or stone materials"
+    ]
+  },
+  "links": {
+    "website": "https://dawncairn.studio/plugins/",
+    "manual": null,
+    "source": "https://github.com/willworth/dawn-cairn-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark brown window with twelve labelled strings, some glowing, knobs for exciter, material and space, and a small keyboard below.",
+      "credit": "Dawn Cairn Studio (AGPL-3.0)",
+      "caption": "The twelve strings in the middle are the ones that ring along behind your notes."
+    }
+  ],
+  "sounds": []
+}

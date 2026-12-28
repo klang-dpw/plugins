@@ -1,0 +1,140 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "asd.4op",
+    "maker": "ASD.303",
+    "tagline": "A four-operator FM synth that shows you how its sound is put together.",
+    "summary": "For basses, bells, pads and plucks made by letting four oscillators shape each other. The screen always shows how they are wired and which are sounding, so FM is easier to follow and to learn.",
+    "description": "Choose one of eleven ways to connect the operators, give each a wave or draw up to 64 harmonics, and drag the curves of its envelope. Envelopes and the LFO can run in time with the song.\n\nEach voice has a filter with drive, and a matrix lets velocity, aftertouch and the wheels move the sound. Unison makes it wide, a shaper makes it rough, and 63 presets give you places to start.",
+    "features": [
+      "Four operators in eleven algorithms",
+      "Drawn harmonics and band-limited waves",
+      "Envelopes with curves and tempo loops",
+      "Filter per voice, LFO with drawn steps, pitch envelope",
+      "Unison, shaper, spread",
+      "63 presets, each saved as a small file"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [
+      "This is a beta, so expect some bugs.",
+      "On a Mac it needs macOS 14 or newer.",
+      "The maker says the VST3 has not yet been tried by hand in a DAW."
+    ],
+    "goodFor": [
+      "Learning how FM synthesis fits together",
+      "Bells and plucks with clear attacks",
+      "Basses with a rough edge",
+      "Pads that shift while they hold"
+    ],
+    "controls": [
+      {
+        "name": "Algorithm",
+        "does": "Steps through the eleven ways of wiring the four operators."
+      },
+      {
+        "name": "B Level",
+        "does": "Raises operator B, which brightens the tone when B modulates."
+      },
+      {
+        "name": "B Coarse",
+        "does": "Moves operator B to a higher multiple of the note."
+      },
+      {
+        "name": "B Feedback",
+        "does": "Feeds more of operator B back into itself."
+      },
+      {
+        "name": "A Attack",
+        "does": "Makes operator A take longer to reach full level."
+      },
+      {
+        "name": "A Release",
+        "does": "Lets operator A ring longer after you let go."
+      },
+      {
+        "name": "Filter Frequency",
+        "does": "Raises the point where the voice filter acts."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://asd303.dev",
+    "manual": "https://github.com/asd-303/asd.4op/blob/v0.1.0/docs/features.md",
+    "source": "https://github.com/asd-303/asd.4op"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black window with four round operators wired together at the left, a lime green envelope curve at the top right and two rows of knobs.",
+      "credit": "ASD.303 (GPL-3.0)",
+      "caption": "The diagram at the left shows how the four operators are wired together."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same black window showing a tall repeating green wave, with knobs for glide, time, volume, tone and spread below.",
+      "credit": "ASD.303 (GPL-3.0)",
+      "caption": "The green line draws the wave of the whole sound."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The black window's filter page with a green envelope curve, filter type boxes and knobs for frequency, resonance, drive and envelope.",
+      "credit": "ASD.303 (GPL-3.0)",
+      "caption": "The curve shows how the filter envelope rises and falls over each note."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "FM bells",
+      "listen": "Each high note rings and fades on its own.",
+      "set": [
+        "B Coarse=x7",
+        "B Level=-8.0 dB",
+        "A Sustain=0 %",
+        "A Decay=3.00 s",
+        "A Release=2.00 s",
+        "B Decay=1.50 s"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Growling FM bass",
+      "listen": "Short hard notes with a rough edge.",
+      "set": [
+        "B Coarse=x1",
+        "B Level=-3.0 dB",
+        "B Feedback=45 %",
+        "B Sustain=60 %",
+        "A Decay=300.0 ms"
+      ],
+      "play": {
+        "notes": "bass-growl.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Slow FM pad",
+      "listen": "The tone brightens slowly inside each chord.",
+      "set": [
+        "A Attack=400.0 ms",
+        "A Sustain=80 %",
+        "A Release=1.50 s",
+        "B Attack=2.00 s",
+        "B Sustain=70 %"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}
