@@ -1,0 +1,231 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ca-72",
+  "revision": 1,
+  "product": {
+    "name": "CA-72",
+    "maker": "Idle Foundry",
+    "tagline": "A circuit model of a three-oscillator synth from the early 1970s, with a few additions.",
+    "summary": "For fat basses, singing leads and drifting brass with the knobs of an old American monosynth. It plays one note like the original, or chords with a whole instrument behind every key.",
+    "description": "The voice was worked out from the circuit drawings of the hardware, so the oscillators, mixer, filter and contours behave as parts of one machine. Turning the output back into the input is as much part of it as the filter.\n\nAround it are things the original did not have: up to ten voices, unison, stereo spread, drive, an arpeggiator, macros, velocity and expressive controllers. A separate app is included, which can also run your own effects after the synth.",
+    "features": [
+      "Three oscillators and a ladder-style filter",
+      "One note, up to ten voices, or unison",
+      "Arpeggiator and macros",
+      "Per-note expression and MIDI Learn",
+      "Three quality levels",
+      "Factory presets and your own"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "Bass"
+    ],
+    "notes": [
+      "The higher quality levels and many voices are very heavy on the processor. ULTRA does not keep up in real time on most computers.",
+      "An open issue reports that HI and ULTRA with several voices can drop notes even when your host shows no overload.",
+      "The installer places the plug-ins for all users of the computer and also offers a separate app.",
+      "The separate app can let an AI agent control it through a connection on your own computer. This is off until you allow it."
+    ],
+    "goodFor": [
+      "Bass lines that need weight",
+      "Lead melodies with glide and vibrato",
+      "Brass and pads played as chords",
+      "Learning how a classic synth is patched"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/idlefoundry/ca-72/blob/v0.3.2/docs/quick-start.md",
+    "source": "https://github.com/idlefoundry/ca-72"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/idlefoundry/ca-72/blob/v0.3.2/LICENSE",
+      "https://github.com/idlefoundry/ca-72/blob/v0.3.2/THIRD-PARTY-NOTICES.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "URW Gothic (panel lettering)",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "e5c419891e9f598d95e2e1e378341828d4d5175a4125a67e287daf6a610b054f",
+      "bytes": 189146,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 685,
+      "alt": "A wide black synthesizer panel in a wooden frame, with knobs and coloured switches above and a lower strip with voice, stereo and output controls.",
+      "caption": "The plug-in window with the voice and stereo page",
+      "credit": "Idle Foundry (GPL-3.0-or-later)"
+    },
+    {
+      "sha256": "57f9f54372ebe541b6f19cecc4ddeeec7b7ffad781739e48fa2db8d32e24fde1",
+      "bytes": 153166,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 685,
+      "alt": "The same black panel in its wooden frame, with a playable piano keyboard in the lower half.",
+      "caption": "The separate app with its keyboard shown",
+      "credit": "Idle Foundry (GPL-3.0-or-later)"
+    }
+  ],
+  "release": {
+    "version": "0.3.2",
+    "tag": "v0.3.2",
+    "publishedAt": "2026-11-05",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "CA-72",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "CA-72.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 36935750,
+        "reportedVersion": "0.3.2",
+        "components": [
+          {
+            "nativeId": "com.idlefoundry.ca-72",
+            "name": "CA-72",
+            "plugin": "CA-72"
+          }
+        ]
+      },
+      {
+        "name": "CA-72.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 37917056,
+        "reportedVersion": "0.3.2",
+        "components": [
+          {
+            "nativeId": "61756d75:43413732:49646c46",
+            "name": "CA-72",
+            "plugin": "CA-72"
+          }
+        ]
+      },
+      {
+        "name": "CA-72.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 36935750,
+        "reportedVersion": "0.3.2",
+        "components": [
+          {
+            "nativeId": "49646c65466f756e6472794341373221",
+            "name": "CA-72",
+            "plugin": "CA-72"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 130503336,
+          "sha256": "786d1176101bb70741caefeb485f21e51d08f63cb311fd9bcc4067e378ca87ad",
+          "url": "https://github.com/idlefoundry/ca-72/releases/download/v0.3.2/CA-72-0.3.2-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "CA-72.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "3JA8JUZ36W"
+        },
+        {
+          "bundle": "CA-72.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "3JA8JUZ36W"
+        },
+        {
+          "bundle": "CA-72.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "3JA8JUZ36W"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.2",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Looks for a new version of itself only when you click Check for Updates.",
+          "details": {
+            "when": "when-asked"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/idlefoundry/ca-72",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/idlefoundry/ca-72"
+      }
+    ]
+  }
+}
