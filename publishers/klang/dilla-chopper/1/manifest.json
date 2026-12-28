@@ -1,0 +1,189 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/dilla-chopper",
+  "revision": 1,
+  "product": {
+    "name": "Dilla Chopper",
+    "maker": "Vibe Audio",
+    "tagline": "Chops what you play through it into 16 slices and shuffles them in time.",
+    "summary": "For turning a loop into a new one while it plays. It cuts the last bar, or the last two or four, into 16 slices and plays them back in a new order, in time with the song.",
+    "description": "The 16 pads along the bottom are the steps of a bar, and each shows the slice it plays. Click a pad to silence its step. Randomness decides how many steps are rearranged, and each position of the fader always gives the same order, so a groove you like can be found again.\n\nSwing pushes every other step late, Choke cuts the slices short, and Feedback adds an echo in time with the song. Warmth rounds off the top, lifts the low end and adds some grit.",
+    "features": [
+      "16 pads that show and silence each step",
+      "A Randomness fader whose positions always repeat",
+      "Slices from the last one, two or four bars",
+      "Swing, choke and a tempo-synced echo",
+      "Warmth with old sampler grit",
+      "Dry/wet, input and output levels"
+    ],
+    "categories": [
+      "Rhythm",
+      "Lo-fi",
+      "Effects"
+    ],
+    "notes": [
+      "With the song stopped it keeps chopping at the song’s tempo.",
+      "Its slices come from what has just played, so the first bar has little to choose from.",
+      "The same slice can turn up more than once in a bar, and others not at all."
+    ],
+    "goodFor": [
+      "A sample loop that needs a new order",
+      "Off-beat, late swing on a straight loop",
+      "Fills, by moving the Randomness fader",
+      "Stuttering drum breaks"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Phillmeeh/dilla-chopper"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Phillmeeh/dilla-chopper/blob/144b76f/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (C) 2026 Vibe Audio",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "db59eac1537864e4fc530e79b1f9473a3e8e26ef4d3a11cac34ab378e3408fc3",
+      "bytes": 86692,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1000,
+      "alt": "A brushed metal window with wooden sides: input and output knobs, a lit level meter, a tall Randomness fader, five smaller knobs, and 16 amber pads numbered with the slice each plays.",
+      "caption": "Each amber pad shows the slice its step plays.",
+      "credit": "Vibe Audio (AGPL-3.0)"
+    },
+    {
+      "sha256": "40daf638e5ed82f4a1122eef6bbfce9810c2d8a4e7a66568322e63c2fe3ce043",
+      "bytes": 43186,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1080,
+      "height": 540,
+      "alt": "The Dilla Chopper window: a level meter and Randomness fader in the middle, knobs on both sides, and a row of 16 lit pads below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Dilla Chopper",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Dilla Chopper.component",
+        "format": "AU",
+        "minimumMacos": "13.0",
+        "bytes": 4110147,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:44636831:56696265",
+            "name": "Dilla Chopper",
+            "plugin": "Dilla Chopper"
+          }
+        ]
+      },
+      {
+        "name": "Dilla Chopper.vst3",
+        "format": "VST3",
+        "minimumMacos": "13.0",
+        "bytes": 4197682,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5669626544636831",
+            "name": "Dilla Chopper",
+            "plugin": "Dilla Chopper"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 3189698,
+          "sha256": "225c93727a848eaedb353bf8a26dd248c8f255da380f1fead6ff527c10ded8f6",
+          "url": "https://github.com/Phillmeeh/dilla-chopper/releases/download/v1.0.0/DillaChopper-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Dilla Chopper.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Dilla Chopper.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Phillmeeh/dilla-chopper",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Phillmeeh/dilla-chopper"
+      }
+    ]
+  }
+}
