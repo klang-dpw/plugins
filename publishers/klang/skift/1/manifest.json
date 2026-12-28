@@ -1,0 +1,210 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/skift",
+  "revision": 1,
+  "product": {
+    "name": "SKIFT",
+    "maker": "Hellquist Music",
+    "tagline": "A large synth with step sequencers for effects and notes built in.",
+    "summary": "For basses, leads, pads and patterns that move by themselves. Three oscillators feed two filters, and sequencers can chop, filter and echo the sound step by step while you hold a key.",
+    "description": "Each oscillator can be a classic wave, a wavetable, FM, noise, a sub or a sample, including your own audio file. There are 37 filter models, six envelopes, two LFOs, and you can drag a modulation straight onto a knob.\n\nBeside the effect sequencer there is a note sequencer with a piano roll and an arpeggiator. An effects rack, macros, chord mode, microtuning and 185 factory sounds round it out.",
+    "features": [
+      "Three oscillators with six kinds of source",
+      "Two filters with 37 models",
+      "Step sequencer for effects, note sequencer and arpeggiator",
+      "Drag modulation onto knobs",
+      "Eight-slot effects rack",
+      "185 factory presets and microtuning"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sequencer",
+      "Sound design"
+    ],
+    "notes": [
+      "The first public release.",
+      "The distortion has no anti-aliasing yet, so hard settings on high notes can add unwanted tones.",
+      "From 1 December to 15 January it switches to a Christmas look by itself."
+    ],
+    "goodFor": [
+      "Rolling basses for techno and trance",
+      "Rhythmic textures from a single held key",
+      "Evolving pads and drones",
+      "Sound design with your own samples"
+    ]
+  },
+  "links": {
+    "website": "https://skift.hellquist.org",
+    "manual": "https://github.com/hellquist413/SKIFT/blob/v1.0.0/docs/MANUAL.md",
+    "source": "https://github.com/hellquist413/SKIFT"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/hellquist413/SKIFT/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Chopin Ballade note data (Mutopia Project edition)",
+        "licence": "CC-BY-SA-4.0"
+      },
+      {
+        "name": "Moss002 texture (ambientCG)",
+        "licence": "CC0-1.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "b98a5277f3df7504c254d36131b99e4602b055a474b667c8318aaddbed30581c",
+      "bytes": 212314,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1269,
+      "alt": "A dark blue synth window with three oscillators, two filters, an envelope, a step sequencer with coloured lanes, macros and a row of scopes at the bottom.",
+      "caption": "The synth page with the effect sequencer and scopes.",
+      "credit": "Hellquist Music (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-11-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SKIFT",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "SKIFT.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 36557334,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d75:53594e46:48656c6c",
+            "name": "SKIFT",
+            "plugin": "SKIFT"
+          }
+        ]
+      },
+      {
+        "name": "SKIFT.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 37184982,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb48656c6c53594e46",
+            "name": "SKIFT",
+            "plugin": "SKIFT"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14296900,
+          "sha256": "78ca1507548f2ef81b32a5bcf0929f0069b1ac2574a63576103a6a3acdd84423",
+          "url": "https://github.com/hellquist413/SKIFT/releases/download/v1.0.0/SKIFT-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14499433,
+          "sha256": "21ee79de68ba88e4960e19f208ac8e80b9baeef4590e45ee5c88df766708c509",
+          "url": "https://github.com/hellquist413/SKIFT/releases/download/v1.0.0/SKIFT-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "SKIFT.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "SKIFT.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Once a day, when its window is open, it asks GitHub whether a newer version is out and shows an Update button if so. It sends nothing about you, and you can turn it off in Settings.",
+          "details": {
+            "off": "in-settings",
+            "often": "daily",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hellquist413/SKIFT",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hellquist413/SKIFT"
+      }
+    ]
+  }
+}
