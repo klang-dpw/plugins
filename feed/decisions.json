@@ -702,6 +702,22 @@
       "why": "It is GPL 3 or later. Its licence file opens with the maker's own introduction, so GitHub can't tell. Its text says so. The owner took it on 28 December 2026.",
       "by": "olofd",
       "until": "2027-06-26"
+    },
+    {
+      "id": "klang/zoo-tron-iii",
+      "check": "form.picture",
+      "about": "media c72685e3421b",
+      "why": "Its window is this small, and its words can be read.",
+      "by": "olofd",
+      "until": "2027-06-26"
+    },
+    {
+      "id": "klang/zoo-tron-iii",
+      "check": "form.picture",
+      "about": "media ecf6d3d479d1",
+      "why": "Its window is this small, and its words can be read.",
+      "by": "olofd",
+      "until": "2027-06-26"
     }
   ]
 }
