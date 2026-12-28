@@ -1,0 +1,193 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/bitbuddy",
+  "revision": 1,
+  "product": {
+    "name": "BitBuddy",
+    "maker": "BitBuddy Labs",
+    "tagline": "A friendly chiptune synth with the old console tricks on simple knobs.",
+    "summary": "For 8-bit melodies, basses, drums and game sound effects, even if you have never made music before. Hold one key and it plays the classic fast chord arpeggio, or lock a scale so that every note fits.",
+    "description": "Pick a wave, shape it, and add movement, crunch and echo in numbered steps, with a plain explanation under the pointer. Modes copy the limits of old sound chips when you want it to sound truly of its time.\n\nOne tap makes a coin, jump or laser sound that you can save as a file. You can draw your own wave, turn a recording of your voice into an instrument, or open a MIDI file and hear it chiptune style.",
+    "features": [
+      "Ten chip sounds, including drums and a wave you draw",
+      "One-key chords and arpeggios, with scale lock",
+      "Modes with the limits of classic game consoles",
+      "Random game sound effects and jingles, saved as WAV",
+      "31 presets, your own presets and share codes"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "Recording your voice, humming a tune and the backing band work only in the standalone app."
+    ],
+    "goodFor": [
+      "Chiptune leads and bouncing basses",
+      "Sound effects for a small game",
+      "A first synth for a curious beginner or child",
+      "Hearing a MIDI song in 8-bit style"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/metavillain/BitBuddy/blob/v1.2.1/docs/BEGINNERS-GUIDE.md",
+    "source": "https://github.com/metavillain/BitBuddy"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/metavillain/BitBuddy/blob/v1.2.1/LICENSE",
+      "https://github.com/metavillain/BitBuddy/blob/v1.2.1/assets/PressStart2P-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Press Start 2P",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "fff1746f0579f7093429e14ab5e4df775a62eb58ae82317723e29cb401d8064e",
+      "bytes": 121436,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 970,
+      "alt": "A colourful pixel-style panel with numbered boxes for sound, envelope, chords, movement, crunch, filter, game sounds and a keyboard.",
+      "caption": "A lead preset, with the wave on the small screen.",
+      "credit": "BitBuddy Labs (AGPL-3.0)"
+    },
+    {
+      "sha256": "c6ec2ba8de977df7885ea98dc70f9075ed1c08cda1fb7fc5bdb8dc577ae88d5d",
+      "bytes": 117266,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 968,
+      "height": 873,
+      "alt": "The BitBuddy window: numbered, coloured boxes of controls in a pixel font, a small green scope screen and a keyboard at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "publishedAt": "2026-11-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "BitBuddy",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "BitBuddy.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 12018040,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "61756d75:42626431:4262646c",
+            "name": "BitBuddy",
+            "plugin": "BitBuddy"
+          }
+        ]
+      },
+      {
+        "name": "BitBuddy.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 12107521,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4262646c42626431",
+            "name": "BitBuddy",
+            "plugin": "BitBuddy"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 19592377,
+          "sha256": "2d6ac71a1f66a4cdc586cc2ee8b18c50ad7d6db1ea6ef0ff2e771a97e19b50b9",
+          "url": "https://github.com/metavillain/BitBuddy/releases/download/v1.2.1/BitBuddy-1.2.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "BitBuddy.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "BitBuddy.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/metavillain/BitBuddy",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/metavillain/BitBuddy"
+      }
+    ]
+  }
+}
