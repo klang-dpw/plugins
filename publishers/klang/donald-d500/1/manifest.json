@@ -1,0 +1,227 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/donald-d500",
+  "revision": 1,
+  "product": {
+    "name": "Donald D500",
+    "maker": "Michi71",
+    "tagline": "A synth in the late 80s style: a short sampled attack on top of synthesised sound.",
+    "summary": "For glassy bells, airy pads, digital brass and keys with the character of late 80s synthesizers. Each sound mixes short recorded attacks and loops with simple synth waves that can also ring against each other.",
+    "description": "A patch has two tones, which you can stack or split across the keyboard, and each tone has two partials joined in one of seven ways. Every partial can have its own filter and envelopes.\n\nChorus, rotary speaker, equalizer, delay, reverb and an old converter stage finish the sound. There are 101 factory presets, and you can add your own recordings as samples.",
+    "features": [
+      "Two tones of two partials, up to 32 voices",
+      "105 built-in attacks and loops",
+      "Ring modulation between partials",
+      "101 factory presets",
+      "Your own WAV, AIFF or FLAC samples",
+      "MIDI Learn on the controls"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sampler"
+    ],
+    "notes": [
+      "Your own samples are read when the plugin starts, so reopen it after adding files.",
+      "Its version number is still below 1.0."
+    ],
+    "goodFor": [
+      "Bell and glass keys that cut through a mix",
+      "Wide pads under a song",
+      "Digital brass and plucks for an 80s sound",
+      "Split sounds for playing live"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/Michi71/Donald_D500/blob/v0.6.6/README.md",
+    "source": "https://github.com/Michi71/Donald_D500"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0-or-later",
+    "source": "AGPL-3.0-or-later",
+    "texts": [
+      "https://github.com/Michi71/Donald_D500/blob/v0.6.6/LICENSE",
+      "https://github.com/Michi71/Donald_D500/blob/v0.6.6/THIRD_PARTY.md",
+      "https://github.com/Michi71/Donald_D500/blob/v0.6.6/assets/samples/musescore_general/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "MuseScore_General samples (FluidR3 lineage)",
+        "licence": "MIT"
+      },
+      {
+        "name": "Roboto Condensed font",
+        "licence": "Apache-2.0"
+      },
+      {
+        "name": "Roboto Mono font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "7bf3ea757fc60803d30d6fb4f981255e16f5d69bd2292f47650a8cc7a472bd2c",
+      "bytes": 51488,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1330,
+      "height": 846,
+      "alt": "A dark hardware-style synthesizer panel with a joystick, a green display showing a brass preset, rows of faders for one oscillator, an envelope curve and a piano keyboard.",
+      "caption": "The oscillator page with a brass preset loaded",
+      "credit": "Michi71 (AGPL-3.0-or-later)"
+    },
+    {
+      "sha256": "4773cbfac0f60dc543244239ffd67a11dcc42c2d6892935c893f45a24f32f3ca",
+      "bytes": 56834,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1330,
+      "height": 846,
+      "alt": "The Donald D500 window: a dark synthesizer front panel with a joystick, a preset display, tabs, a bank of faders, an envelope curve and a piano keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.6.6",
+    "tag": "v0.6.6",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Donald D500",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Donald D500.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 38265663,
+        "reportedVersion": "0.6.6",
+        "components": [
+          {
+            "nativeId": "de.michi71.donaldd500",
+            "name": "Donald D500",
+            "plugin": "Donald D500"
+          }
+        ]
+      },
+      {
+        "name": "Donald D500.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 38458951,
+        "reportedVersion": "0.6.6",
+        "components": [
+          {
+            "nativeId": "61756d75:44643568:4d693731",
+            "name": "Donald D500",
+            "plugin": "Donald D500"
+          }
+        ]
+      },
+      {
+        "name": "Donald D500.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 38565198,
+        "reportedVersion": "0.6.6",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d69373144643568",
+            "name": "Donald D500",
+            "plugin": "Donald D500"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 87005874,
+          "sha256": "0ddef9f91ae08e9f787e50274026120664725dc74ecb18bd97d336ca70e8811f",
+          "url": "https://github.com/Michi71/Donald_D500/releases/download/v0.6.6/DonaldD500-0.6.6-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Donald D500.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        },
+        {
+          "bundle": "Donald D500.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        },
+        {
+          "bundle": "Donald D500.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.6.6",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Michi71/Donald_D500",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Michi71/Donald_D500"
+      }
+    ]
+  }
+}
