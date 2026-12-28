@@ -1,0 +1,223 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/resonance-verb",
+  "revision": 1,
+  "product": {
+    "name": "Resonance Verb",
+    "maker": "mtyas",
+    "tagline": "A reverb made of piano strings that ring only on the notes you choose.",
+    "summary": "For a tail that stays in key. Play any audio into it and only the open strings answer, which you choose by holding a chord on MIDI, picking a scale or letting the plugin listen to the music and follow it.",
+    "description": "Think of shouting into a grand piano with some of the dampers lifted. The sound that matches those strings blooms and the rest dies away, so a vocal or a drum loop picks up a halo in the right harmony.\n\nA chord lane can open strings in time with the song. You can swap the piano for harp, sitar, dulcimer, vibraphone or chime strings, prepare them with bolts and screws, or keep them singing.",
+    "features": [
+      "Up to 64 modelled strings with stiffness and unisons",
+      "Open strings by MIDI, scale, chord lane or by following the input",
+      "Six string sets",
+      "Blur, tone, ducking and compression",
+      "A second output with the reverb alone",
+      "22 factory presets"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb",
+      "Physical modelling"
+    ],
+    "notes": [
+      "The default preset waits for MIDI notes: hold a chord, or pick a scale or a Scale mode preset, to hear the strings.",
+      "An early version (0.11)."
+    ],
+    "goodFor": [
+      "A vocal halo that stays in the song’s key",
+      "Drums that ring out a chord",
+      "Turning noise or percussion into a pad",
+      "A guitar or synth with strings answering behind it"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/mtyas/resonance-verb/blob/v0.11.0/docs/USER_GUIDE.md",
+    "source": "https://github.com/mtyas/resonance-verb"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/mtyas/resonance-verb/blob/v0.11.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "51b295fd45bf4247527117f3969f6d51e11de1c8a6b9f9de5746878ab3e53a0a",
+      "bytes": 74526,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 850,
+      "alt": "A dark brown panel with an 88-key strip showing open strings in amber, a chord lane and rows of knobs with graphs for blur, tone and compression.",
+      "caption": "A C major scale opened, with the strings ringing.",
+      "credit": "mtyas (AGPL-3.0)"
+    },
+    {
+      "sha256": "763b518d0897960a884b51e790b43ded95a0a75338ff234bbd3dfe6f0814c658",
+      "bytes": 77450,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 850,
+      "alt": "The preset browser listing factory presets by name, category and author, with a description on the right.",
+      "caption": "The preset browser.",
+      "credit": "mtyas (AGPL-3.0)"
+    },
+    {
+      "sha256": "2f7820e1b832998ca52bb2efe49d0345176c2c66de1767530e1940007f863c05",
+      "bytes": 76042,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 850,
+      "alt": "The Resonance Verb window: an 88-key strip and chord lane above panels for performance, input, strings, character, tuning, blur, tone, dynamics and output.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.11.0",
+    "tag": "v0.11.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Resonance Verb",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Resonance Verb.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 14584277,
+        "reportedVersion": "0.11.0",
+        "components": [
+          {
+            "nativeId": "com.matthewtyas.resonanceverb",
+            "name": "Resonance Verb",
+            "plugin": "Resonance Verb"
+          }
+        ]
+      },
+      {
+        "name": "Resonance Verb.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 14585135,
+        "reportedVersion": "0.11.0",
+        "components": [
+          {
+            "nativeId": "61756d66:52737631:4d747961",
+            "name": "Resonance Verb",
+            "plugin": "Resonance Verb"
+          }
+        ]
+      },
+      {
+        "name": "Resonance Verb.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 14616438,
+        "reportedVersion": "0.11.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d74796152737631",
+            "name": "Resonance Verb",
+            "plugin": "Resonance Verb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 23871104,
+          "sha256": "22ea5f6e40c913ac7c085072e0450515668535d336e4421ca37e497ce8ddd47d",
+          "url": "https://github.com/mtyas/resonance-verb/releases/download/v0.11.0/ResonanceVerb-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Resonance Verb.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Resonance Verb.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Resonance Verb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.11.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/resonance-verb",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/resonance-verb"
+      }
+    ]
+  }
+}
