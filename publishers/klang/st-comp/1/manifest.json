@@ -1,0 +1,222 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/st-comp",
+  "revision": 1,
+  "product": {
+    "name": "ST Comp",
+    "maker": "Stokarski Studios",
+    "tagline": "A compressor with thirteen styles, from clean and precise to coloured and crushed.",
+    "summary": "For levelling, gluing or pumping almost any source. Switch between modern and vintage styles with your settings in place, and watch the gain change on a level display that fills the window.",
+    "description": "The styles include clean, glue, vocal, mastering, pumping and upward compression, along with takes on FET, optical, variable mu and diode circuits. A saturation stage follows, with tube, tape and transformer colours.\n\nThe sidechain has its own filters, an external input and a listen button. Lookahead, hold, range, mix and mid and side modes are all there when you want them.",
+    "features": [
+      "Thirteen compression styles",
+      "Upward compression that leaves silence alone",
+      "Saturation after the compressor, up to 8x oversampled",
+      "Sidechain filters, external input and listen",
+      "Level and knee displays you can drag",
+      "Parallel mix, lookahead and mid/side modes"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics",
+      "Saturation"
+    ],
+    "notes": [
+      "An early version, 0.3.8.",
+      "Lookahead adds latency."
+    ],
+    "goodFor": [
+      "A drum bus that needs glue",
+      "Vocals that jump in level",
+      "Pads or bass pumping against a kick",
+      "Bringing up room sound and quiet detail"
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-comp"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/davidstokarski/st-comp/blob/v0.3.8/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "ST Shell",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Inter typeface",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "6fa687326741e132c08ad940e60dfa480428f52fb3a60ecb592f3bc209934d36",
+      "bytes": 118786,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1327,
+      "alt": "The ST Comp window in its upward style, with blue traces along the top showing where quiet parts are raised, a knee graph and a row of knobs.",
+      "caption": "Upward compression bringing up detail",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    },
+    {
+      "sha256": "7ceb0d9bb3a2b8ea78438a141bb9b60312287f8262d6ce2af25cc1850d34db3e",
+      "bytes": 127542,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1327,
+      "alt": "The ST Comp window with the sidechain panel open, showing the detector’s filter curve over its spectrum.",
+      "caption": "Shaping what the compressor listens to",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    },
+    {
+      "sha256": "adadab5d1a98690dbd9a646d2491a591ed9bb4cfafcf0034e9f5593a42f75675",
+      "bytes": 94746,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1327,
+      "alt": "The multiview listing several tracks, each with a small compressor module of knobs and a level history.",
+      "caption": "Every ST plugin in the session on one screen",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.3.8",
+    "tag": "v0.3.8",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ST Comp",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ST Comp.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 19361873,
+        "reportedVersion": "0.3.8",
+        "components": [
+          {
+            "nativeId": "61756678:5374636d:53744175",
+            "name": "ST Comp",
+            "plugin": "ST Comp"
+          }
+        ]
+      },
+      {
+        "name": "ST Comp.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 19406605,
+        "reportedVersion": "0.3.8",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb537441755374636d",
+            "name": "ST Comp",
+            "plugin": "ST Comp"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16515756,
+          "sha256": "e450a54bdf3cfedf419b0e655f7cafb0b9dce6193abb6708c1a2aadc917576d3",
+          "url": "https://github.com/davidstokarski/st-comp/releases/download/v0.3.8/ST-Comp-0.3.8-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ST Comp.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ST Comp.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.8",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window opens it asks the maker’s website, stokarskistudios.com, for the newest version, at most every six hours, and offers a newer one at most once a day. “Check for Updates” in its settings menu turns this off for all ST plugins.",
+          "details": {
+            "off": "in-settings",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/davidstokarski/st-comp",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/davidstokarski/st-comp"
+      }
+    ]
+  }
+}
