@@ -1,0 +1,187 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/spool",
+  "revision": 1,
+  "product": {
+    "name": "Spool",
+    "maker": "Dawn Cairn Studio",
+    "tagline": "Four tape loops of different lengths that drift apart and slowly wear out.",
+    "summary": "For building slow clouds from a guitar, viola, voice or synth. Each of four loops has its own length, so they never line up the same way twice, and every pass leaves the tape a little more worn.",
+    "description": "Play into the reels and watch each ring fill with what is on its tape. Lengths run from 1.2 to 24 seconds and never lock to a tempo. Feedback decides how much survives a pass, while wear, flutter, dropouts and bleed add the faults of an old machine.\n\nPull the varispeed lever to drop or raise what is already recorded and play over it at normal pitch. Run the old tape backwards, stop the motor, or hold the loops so nothing new goes on and nothing fades.",
+    "features": [
+      "Four loops from 1.2 to 24 seconds",
+      "Wear, flutter, dropouts and bleed between reels",
+      "Varispeed by up to an octave, and reverse",
+      "Tape stop and Hold, also from a sustain pedal",
+      "Level, pan, mute and record for each loop",
+      "Room and mix controls"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Tape",
+      "Ambient"
+    ],
+    "notes": [
+      "Apple silicon only, on macOS 13 or later.",
+      "An early version.",
+      "A saved project or preset keeps the settings, not what is recorded on the tape."
+    ],
+    "goodFor": [
+      "Ambient guitar layers that slowly decay",
+      "Voice or viola stacked into a choir",
+      "A synth chord ridden into a half speed cloud",
+      "Broken tape textures from short loops"
+    ]
+  },
+  "links": {
+    "website": "https://dawncairn.studio/plugins/",
+    "manual": null,
+    "source": "https://github.com/willworth/dawn-cairn-plugins"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/willworth/dawn-cairn-plugins/blob/spool-v0.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "b8a7ffc50c1a85b2f1d81737067abbdb3befe0b92d2084e46e06c22d3551d32e",
+      "bytes": 195748,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1240,
+      "alt": "A cream window with four tape reels ringed by recorded sound, length, level and pan sliders under each, a varispeed lever and knobs for the tape’s condition.",
+      "caption": "Four loops recording at different lengths.",
+      "credit": "Dawn Cairn Studio (AGPL-3.0)"
+    },
+    {
+      "sha256": "1b01f73eac9c03d0e208329efcbc1404d687d387eac9527708d4d951a896a8dc",
+      "bytes": 72630,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 620,
+      "alt": "The Spool window: four tape reels in a row with sliders beneath, a varispeed lever at the right and knobs for wear and mix along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "spool-v0.1.0",
+    "publishedAt": "2026-12-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Spool",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Spool.component",
+        "format": "AU",
+        "minimumMacos": "13.0",
+        "bytes": 4181250,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756d66:53706f6c:57577274",
+            "name": "Spool",
+            "plugin": "Spool"
+          }
+        ]
+      },
+      {
+        "name": "Spool.vst3",
+        "format": "VST3",
+        "minimumMacos": "13.0",
+        "bytes": 4244208,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5757727453706f6c",
+            "name": "Spool",
+            "plugin": "Spool"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 5248185,
+          "sha256": "8975db6485a3cd9921b1fa7821ceaa6e709c32baf7e31e6c9435fed4e16f458a",
+          "url": "https://github.com/willworth/dawn-cairn-plugins/releases/download/spool-v0.1.0/spool-0.1.0-macos-arm64.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Spool.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Spool.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/willworth/dawn-cairn-plugins",
+    "tagPrefix": "spool-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/willworth/dawn-cairn-plugins"
+      }
+    ]
+  }
+}
