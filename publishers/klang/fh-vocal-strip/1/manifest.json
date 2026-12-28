@@ -1,0 +1,205 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-vocal-strip",
+  "revision": 1,
+  "product": {
+    "name": "FH Vocal Strip",
+    "maker": "Faderhaus",
+    "tagline": "A whole vocal chain in one plugin, from noise removal to limiter.",
+    "summary": "For getting a voice to sit right without building a chain by hand. Eleven modules run in a fixed order, and presets for rap, pop, rock and speech set all of them at once.",
+    "description": "The chain holds denoise, gate, pitch correction, EQ, de-esser, compressor, saturation, ensemble, delay, reverb and limiter. Each is a full plugin of its own: click its tile to open its controls, or switch it off.\n\nA single switch moves between Live, with low latency for singing, and Recording, with better quality for mixing. Your sound stays the same either way.",
+    "features": [
+      "Eleven modules in one window",
+      "Includes pitch correction, EQ and reverb",
+      "Presets for rap, pop, rock and speech",
+      "Live and Recording modes",
+      "Total latency shown and reported to the host"
+    ],
+    "categories": [
+      "Vocals",
+      "Effects",
+      "Pitch",
+      "Dynamics"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "Even in Live mode, pitch correction adds about 20 ms of latency. Switch it off if that bothers you while singing.",
+      "The order of the modules is fixed."
+    ],
+    "goodFor": [
+      "A rap or pop vocal that needs a finished sound quickly",
+      "A podcast voice with room noise and uneven level",
+      "Singing through effects while you record"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-vocal-strip"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-vocal-strip/blob/v1.0.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Source Sans 3",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "7cf070990770c7d4ffe7c4d21536c5d4e9ef93e2654799f86c6c4510d29da215",
+      "bytes": 62932,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1200,
+      "alt": "A dark window with a row of eleven module tiles on top and the pitch correction module open below, with a tuning meter, knobs and a small keyboard.",
+      "caption": "The chain, with pitch correction open.",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "faac5df83642289242dda2ba74060e73cb2ad5e2577cd2ba979a55d6c38c38ec",
+      "bytes": 41214,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 800,
+      "alt": "The FH Vocal Strip window: a row of module tiles above the controls of the selected module.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "v1.0.4",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Vocal Strip",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Vocal Strip.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 24882113,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756678:56737472:50626179",
+            "name": "FH Vocal Strip",
+            "plugin": "FH Vocal Strip"
+          }
+        ]
+      },
+      {
+        "name": "FH Vocal Strip.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 25264482,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617956737472",
+            "name": "FH Vocal Strip",
+            "plugin": "FH Vocal Strip"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10966516,
+          "sha256": "000705d918acf65af0933dbe4cb375daf40f6c634de567d0259cca1a1fa1ae80",
+          "url": "https://github.com/Faderhaus-vst/fh-vocal-strip/releases/download/v1.0.4/FHVocalStrip-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 11157238,
+          "sha256": "d85d21d9fbed206709070a38d9ad20e73d93758bc48dab87b9f7b6d68e1e3916",
+          "url": "https://github.com/Faderhaus-vst/fh-vocal-strip/releases/download/v1.0.4/FHVocalStrip-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Vocal Strip.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH Vocal Strip.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.4",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-vocal-strip",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-vocal-strip"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}
