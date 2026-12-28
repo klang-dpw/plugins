@@ -1,0 +1,199 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/anode",
+  "revision": 1,
+  "product": {
+    "name": "Anode",
+    "maker": "Ozda",
+    "tagline": "A wavetable synth with a modelled tube and tape stage.",
+    "summary": "For basses, leads and pads with some warmth and grit, and for quick stand-ins for real instruments. Two morphing oscillators run through a filter and then a modelled tube and tape stage that you can drive as far as you like.",
+    "description": "You can see what is moving: the wavetables are drawn in three dimensions and every modulated knob shows a ring. Drop your own audio file on an oscillator to use it as a wavetable.\n\nAlongside the synth sounds there is a set of playable instruments, from piano and violin to bağlama, ud and ney. They are modelled with wavetables, not sampled, so treat them as characterful stand-ins.",
+    "features": [
+      "Two wavetable oscillators with warp and unison, plus sub and noise",
+      "Tube and tape stage with up to 8x oversampling",
+      "Six-slot modulation matrix and two LFOs",
+      "Poly, mono and legato with 12 voices",
+      "Your own wavetables by drag and drop",
+      "118 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "Heavy patches can take about a third of one processor core, even on a recent Apple chip.",
+      "Strong warp settings and the tube stage without oversampling can alias on high notes.",
+      "Its maker says it has not yet been used at length in a DAW."
+    ],
+    "goodFor": [
+      "Bass with tube grit that shows up on small speakers",
+      "Wobbling and moving basses",
+      "Vowel and glass pads",
+      "Sketching parts with stand-in acoustic instruments"
+    ]
+  },
+  "links": {
+    "website": "https://ozgurdenizakgun.github.io/anode/",
+    "manual": null,
+    "source": "https://github.com/ozgurdenizakgun/anode"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ozgurdenizakgun/anode/blob/v1.4.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "a369e170df0872eff682acff266b621cbaeb2383357a330d9a7622df312f7ef0",
+      "bytes": 153298,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1245,
+      "alt": "A dark panel with two orange 3D wavetable views, filter and envelope graphs, two LFOs, a modulation matrix and tube and chorus knobs.",
+      "caption": "A wobbling bass held, with its modulation showing.",
+      "credit": "Ozda (AGPL-3.0)"
+    },
+    {
+      "sha256": "5cc3b74f92371d341cdd08756244b47def1da685cecd290d1ef2b4e00cd576b8",
+      "bytes": 137710,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1245,
+      "alt": "The same panel with a legato bass preset, the second oscillator on a tube-shaped table.",
+      "caption": "A legato bass through the tube and tape stage.",
+      "credit": "Ozda (AGPL-3.0)"
+    },
+    {
+      "sha256": "06235ef1c40a913a9bd75614faba648e213618c3efa1fbb517583a8d6a146823",
+      "bytes": 63148,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1060,
+      "height": 660,
+      "alt": "The Anode window: oscillators on the left and middle, sub, noise, filter and modulation on the right, envelopes and LFOs below, with orange for sound and blue for movement.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.4.0",
+    "tag": "v1.4.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Anode",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Anode.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12751410,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "61756d75:416e6465:4f7a6461",
+            "name": "Anode",
+            "plugin": "Anode"
+          }
+        ]
+      },
+      {
+        "name": "Anode.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12856779,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4f7a6461416e6465",
+            "name": "Anode",
+            "plugin": "Anode"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14725712,
+          "sha256": "f56a052508b690585fc8028dcb3bd75d7cfeb7b65e6f7e2bbb2550d7b1481732",
+          "url": "https://github.com/ozgurdenizakgun/anode/releases/download/v1.4.0/Anode-v1.4.0-macOS-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Anode.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Anode.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.4.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ozgurdenizakgun/anode",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ozgurdenizakgun/anode"
+      }
+    ]
+  }
+}
