@@ -1,0 +1,185 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/skein",
+  "revision": 1,
+  "product": {
+    "name": "Skein",
+    "maker": "Dawn Cairn Studio",
+    "tagline": "Bowed, struck and plucked strings with twelve more ringing behind them.",
+    "summary": "For string tones that hum on after you play, from wooden and warm to glassy and strange. Blend a bow, a felt hammer and a pick, and let a second set of strings answer in your key.",
+    "description": "Three ways to set a string going, mixed as you like. One large dial moves the material from wood through wire and glass to stone, and position, brightness, decay and body shape the rest.\n\nBehind the played notes sit twelve sympathetic strings. Choose their key, octave and tuning, or let them follow what you play. Drag across them on screen to strum, or hold a drone underneath.",
+    "features": [
+      "12 voices, calculated with no samples",
+      "Bow, strike and pluck blended",
+      "Material from wood to wire, glass and stone",
+      "Twelve sympathetic strings in ten tunings",
+      "16 presets and your own"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "Apple silicon only, on macOS 13 or later.",
+      "An early version."
+    ],
+    "goodFor": [
+      "Slow bowed pads for ambient pieces",
+      "Plucked and struck lines with a long halo",
+      "Drones under a folk or film cue",
+      "Glassy tones that no real string makes"
+    ]
+  },
+  "links": {
+    "website": "https://dawncairn.studio/plugins/",
+    "manual": null,
+    "source": "https://github.com/willworth/dawn-cairn-plugins"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/willworth/dawn-cairn-plugins/blob/skein-v0.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c8b98d7230294d3f2f5fe8feb516656ffb08e672d02f8c31c05640aa20373d68",
+      "bytes": 110558,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1200,
+      "alt": "A dark window with a preset name, twelve labelled strings with some glowing, knobs for bow, material and space, and a keyboard.",
+      "caption": "A bowed glass sound, with the sympathetic strings ringing.",
+      "credit": "Dawn Cairn Studio (AGPL-3.0)"
+    },
+    {
+      "sha256": "987a26d3d86c38dee116c45b91c252fb47e8568d0e5c4acb97961791d7b2481e",
+      "bytes": 47620,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 900,
+      "height": 600,
+      "alt": "The Skein window: twelve horizontal strings above knobs for the exciter, material and sympathy, with a keyboard along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "skein-v0.3.0",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Skein",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Skein.component",
+        "format": "AU",
+        "minimumMacos": "13.0",
+        "bytes": 4191381,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "61756d75:536b6569:57577274",
+            "name": "Skein",
+            "plugin": "Skein"
+          }
+        ]
+      },
+      {
+        "name": "Skein.vst3",
+        "format": "VST3",
+        "minimumMacos": "13.0",
+        "bytes": 4254133,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb57577274536b6569",
+            "name": "Skein",
+            "plugin": "Skein"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 5254878,
+          "sha256": "e656e0d910bf8e50b11d73c68881869948455371534b21eec3d448ae74fa8170",
+          "url": "https://github.com/willworth/dawn-cairn-plugins/releases/download/skein-v0.3.0/skein-0.3.0-macos-arm64.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Skein.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Skein.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/willworth/dawn-cairn-plugins",
+    "tagPrefix": "skein-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/willworth/dawn-cairn-plugins"
+      }
+    ]
+  }
+}
