@@ -1,0 +1,81 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# FH Spectral
+
+**A spectral compressor that tames harsh spots band by band.**
+
+![A dark window with a spectrum and two thresholds, green bars showing the cut in each band, two small EQ curves and a row of knobs.](<1/media/fh-spectral-0.webp>)
+
+*Cutting resonances in 64 bands.*
+
+![The FH Spectral window: a spectrum with thresholds and gain bars above two small EQs and green knobs.](<1/media/fh-spectral.webp>)
+
+For smoothing a sharp vocal, a ringing snare or a crowded mix without turning the whole thing down. It listens in up to 64 bands and lowers only the ones that poke out.
+
+It can react to level, like a compressor, or to resonances that stand above their neighbours. It can also lift quiet detail from below, and two small EQs set where it listens hardest and how the result is balanced.
+
+You can limit it to one part of the spectrum, let it learn that part by listening, and press Delta to hear only what it takes away.
+
+## Good for
+
+- A vocal with sharp, piercing moments
+- Cymbals or guitars that ring in one spot
+- A mix where quiet detail gets buried
+- A dull recording with a few loud resonances
+
+## What it offers
+
+- Up to 64 bands, with no phase shift
+- Downward and upward compression
+- Level or resonance detection
+- Sidechain EQ and output EQ
+- Stereo, mid and side modes
+- Delta, solo and Learn
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Faderhaus |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Effect: Spectral, Compressor, Dynamics |
+| Licence | [AGPL-3.0](<https://github.com/Faderhaus-vst/fh-spectral/blob/v0.1.3/LICENSE>) |
+| Parts under other terms | Source Sans 3: OFL-1.1 |
+| Version | 0.1.3, of 2026-12-24 |
+| Source | [github.com/Faderhaus-vst/fh-spectral](<https://github.com/Faderhaus-vst/fh-spectral>) |
+| Formats | AU, VST3 |
+| Oldest macOS | 11.0 |
+| Newer versions are looked for at | [github.com/Faderhaus-vst/fh-spectral](<https://github.com/Faderhaus-vst/fh-spectral>) |
+| Looked at for what it does | A reviewer, version 0.1.3 |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 45 MB |
+| Package | `klang/fh-spectral`, revision 1 |
+
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
+## Good to know
+
+- The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.
+- An early version, numbered 0.1.
+- It adds about 43 ms of latency at 48 kHz, so it is for mixing and not for playing live.
+
+## Without an installer
+
+1. Download the files for your Mac, and compare the digest:
+   - Apple silicon and Intel: `FHSpectral-Mac.component.zip` from [github.com/Faderhaus-vst/fh-spectral/releases/download/v0.1.3/FHSpectral-Mac.component.zip](<https://github.com/Faderhaus-vst/fh-spectral/releases/download/v0.1.3/FHSpectral-Mac.component.zip>), 10 MB<br>SHA-256 `67d7b54143d832c67308b62a68f8fbc86ae52c5752607269269cb06049172767`
+   - Apple silicon and Intel: `FHSpectral-Mac.vst3.zip` from [github.com/Faderhaus-vst/fh-spectral/releases/download/v0.1.3/FHSpectral-Mac.vst3.zip](<https://github.com/Faderhaus-vst/fh-spectral/releases/download/v0.1.3/FHSpectral-Mac.vst3.zip>), 10 MB<br>SHA-256 `c94bf423023e837db43307648192856e0bc7bd0d950b607de3d8d325384cb235`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `FH Spectral.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `FH Spectral.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `FH Spectral.component` | FH Spectral | `61756678:53706374:50626179` | 0.1.3 | By no developer (ad-hoc) |
+| `FH Spectral.vst3` | FH Spectral | `abcdef019182faeb5062617953706374` | 0.1.3 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
