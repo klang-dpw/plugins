@@ -8,6 +8,7 @@ on:
     inputs:
       id: { description: "What it is to be called here, as klang/gate", required: true, type: string }
       files: { description: "Its files' addresses in its maker's GitHub release, with a space between", required: true, type: string }
+      mac: { description: "Which Mac looks. Apple silicon only for what has nothing in it for Intel", type: choice, options: [intel, apple-silicon], default: intel }
   # A change to it shows here that it still works, with a plugin that is approved.
   pull_request:
     paths: [.github/workflows/first-look.yml, .github/scripts/first-look.sh]
@@ -16,8 +17,9 @@ permissions: { contents: read }
 jobs:
   look:
     if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
-    # Intel, as those Macs are the ones that are free; what is found out on Apple silicon is for “On a Mac”.
-    runs-on: macos-15-intel
+    # Intel, as those Macs are the ones that are free; what is found out on Apple silicon is for “On a Mac”. But a plugin made for
+    # Apple silicon alone can't be asked what it is anywhere else.
+    runs-on: ${{ inputs.mac == 'apple-silicon' && 'macos-26' || 'macos-15-intel' }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
