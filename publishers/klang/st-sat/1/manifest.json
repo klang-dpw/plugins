@@ -1,0 +1,211 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/st-sat",
+  "revision": 1,
+  "product": {
+    "name": "ST Sat",
+    "maker": "Stokarski Studios",
+    "tagline": "Saturation in up to six bands, with dynamics, reverb and modulation for each.",
+    "summary": "For warmth, grit or outright destruction, placed only where you want it. Split the sound into bands on the spectrum and give each one its own style, drive, tone and movement.",
+    "description": "There are 27 styles across tube, tape, saturation, amp, clipping and effects, with automatic gain to keep levels comparable. Each band has upward and downward dynamics, a resonant feedback loop, a four point tone curve and its own reverb.\n\nLFOs, envelope followers and macros can be dragged onto the knobs, and oversampling goes up to 8x.",
+    "features": [
+      "Up to six bands with adjustable crossovers",
+      "27 saturation styles",
+      "Upward and downward dynamics per band",
+      "A reverb per band with eight sounds",
+      "LFOs, envelope followers and macros",
+      "Mid, side, left or right processing per band"
+    ],
+    "categories": [
+      "Saturation",
+      "Distortion",
+      "Dynamics",
+      "Sound design"
+    ],
+    "notes": [
+      "An early version, 0.3.8.",
+      "Many bands with high oversampling ask more of the processor."
+    ],
+    "goodFor": [
+      "Drums that need weight and crunch",
+      "Bass that has to be heard on small speakers",
+      "A touch of tape on the top of a mix",
+      "Moving, broken textures for sound design"
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-sat"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/davidstokarski/st-sat/blob/v0.3.8/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "ST Shell",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Inter typeface",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1d19c9b2f6ff8b40a4058e046c68a5a21643e90bff8b43b378e41ec918348dc5",
+      "bytes": 81794,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1327,
+      "alt": "The ST Sat window with three coloured bands on a spectrum, a control panel for the middle band and an LFO, envelope and macro below.",
+      "caption": "Three bands on drums, with an LFO moving the drive",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    },
+    {
+      "sha256": "9562b7aabbacc9e3f8996c081b26a1c076c88d286f9c3125e54459aaf864199b",
+      "bytes": 30812,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1040,
+      "height": 690,
+      "alt": "The ST Sat window: a dark spectrum with band handles across it and a preset bar on top.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.3.8",
+    "tag": "v0.3.8",
+    "publishedAt": "2026-12-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ST Sat",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ST Sat.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 20642090,
+        "reportedVersion": "0.3.8",
+        "components": [
+          {
+            "nativeId": "61756678:53747374:53744175",
+            "name": "ST Sat",
+            "plugin": "ST Sat"
+          }
+        ]
+      },
+      {
+        "name": "ST Sat.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 20673278,
+        "reportedVersion": "0.3.8",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5374417553747374",
+            "name": "ST Sat",
+            "plugin": "ST Sat"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 17424514,
+          "sha256": "1a7e88694ff2526444501e13299124d0f9e76becefc5bf0c41a765e43a7d90fc",
+          "url": "https://github.com/davidstokarski/st-sat/releases/download/v0.3.8/ST-Sat-0.3.8-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ST Sat.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ST Sat.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.8",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window opens it asks the maker’s website, stokarskistudios.com, for the newest version, at most every six hours, and offers a newer one at most once a day. “Check for Updates” in its settings menu turns this off for all ST plugins.",
+          "details": {
+            "off": "in-settings",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/davidstokarski/st-sat",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/davidstokarski/st-sat"
+      }
+    ]
+  }
+}
