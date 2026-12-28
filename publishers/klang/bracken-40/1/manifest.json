@@ -1,0 +1,200 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/bracken-40",
+  "revision": 1,
+  "product": {
+    "name": "Bracken 40",
+    "maker": "teebs-12",
+    "tagline": "A rare Australian valve amp of the 1960s, rebuilt from its circuit drawings.",
+    "summary": "For warm valve guitar tones from an amp few people have heard. Volume, Treble and Bass, two inputs and three versions of the circuit, with a cabinet and a studio room to play through.",
+    "description": "The Bass input is fuller and breaks up sooner, Rhythm is leaner and brighter. Vintage is the circuit as drawn, while Cream and Modern add part changes that keep it firmer and break up more gradually.\n\nSmall neural networks trained on a full circuit simulation make it light enough to play live, and a lamp switches in the simulation itself for mixing. Load one or two cabinet impulse responses, or use the built in cab.",
+    "features": [
+      "Volume, Treble and Bass with two inputs",
+      "Three circuit versions",
+      "Optional full circuit simulation",
+      "Built in cab, or blend two impulse responses",
+      "Studio room sound and a tuner",
+      "Four skins and a resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [
+      "It is modelled from drawings, not from a real amp, and several part values are estimates. Its maker calls it an interpretation.",
+      "The full circuit lamps use four to five times the processing, so they suit mixing better than live playing.",
+      "A good cabinet impulse response makes a large difference. The built in cab is a basic one."
+    ],
+    "goodFor": [
+      "Clean and edge of breakup electric guitar",
+      "A saggy, compressed lead at high volume",
+      "Guitar tracks that want their own cabinet impulse responses"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/teebs-12/bracken-40"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/teebs-12/bracken-40/blob/v0.4.1/LICENSE",
+      "https://github.com/teebs-12/bracken-40/blob/v0.4.1/CREDITS.md",
+      "https://github.com/teebs-12/bracken-40/blob/v0.4.1/fonts/Lato-OFL.txt",
+      "https://github.com/teebs-12/bracken-40/blob/v0.4.1/skins/fonts/PT_Sans-OFL.txt",
+      "https://github.com/teebs-12/bracken-40/blob/v0.4.1/skins/fonts/CrimsonText-OFL.txt",
+      "https://github.com/teebs-12/bracken-40/blob/v0.4.1/skins/fonts/Arvo-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Built in room, from the RSoANU impulse response dataset",
+        "licence": "CC-BY-4.0"
+      },
+      {
+        "name": "Lato, PT Sans, Crimson Text and Arvo fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "b1e9fb7eccefd899e3d4b8186af1d9c7205ebf92b98737a52cc80810f5dfc22f",
+      "bytes": 374632,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1120,
+      "alt": "A cream control panel with three large green knobs, circuit buttons and input and output knobs, a name badge, and a lower panel for cabinet and room files, framed by ferns.",
+      "caption": "The amp panel with its cab and room",
+      "credit": "teebs-12 (AGPL-3.0)"
+    },
+    {
+      "sha256": "e5295d2ad45e970a47bae12cc561baf3435385389544f6a63a86615c7e641068",
+      "bytes": 128494,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 900,
+      "height": 560,
+      "alt": "The Bracken 40 window: a cream amp panel with green knobs over a woven front with ferns and a cabinet and room section.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.4.1",
+    "tag": "v0.4.1",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Bracken 40",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Bracken 40.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 41183790,
+        "reportedVersion": "0.4.1",
+        "components": [
+          {
+            "nativeId": "61756678:426b3430:42726b6e",
+            "name": "Bracken 40",
+            "plugin": "Bracken 40"
+          }
+        ]
+      },
+      {
+        "name": "Bracken 40.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 41865547,
+        "reportedVersion": "0.4.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb42726b6e426b3430",
+            "name": "Bracken 40",
+            "plugin": "Bracken 40"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 49754415,
+          "sha256": "52e82e910e144e5ea2a41682d94d5f7526fe8c981e5930f5a48d9c2afb47c36a",
+          "url": "https://github.com/teebs-12/bracken-40/releases/download/v0.4.1/Bracken-40-Mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Bracken 40.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Bracken 40.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.4.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/teebs-12/bracken-40",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/teebs-12/bracken-40"
+      }
+    ]
+  }
+}
