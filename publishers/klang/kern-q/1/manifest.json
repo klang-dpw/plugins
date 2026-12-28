@@ -1,0 +1,209 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kern-q",
+  "revision": 1,
+  "product": {
+    "name": "Kern-Q",
+    "maker": "Kernlab",
+    "tagline": "A clean parametric equaliser with up to 24 bands, each able to turn dynamic.",
+    "summary": "For precise tone work on single tracks and on the mix. Double-click to add a band, drag it on the curve, and make any band with gain react to the level of the music when a fixed cut is too much.",
+    "description": "Bands come as bells, shelves, cuts, notch, band pass and tilt, with slopes up to brickwall, and can work on stereo, left, right, mid or side. It adds no latency.\n\nDynamic bands have a fixed or automatic threshold and can listen to the sidechain. You can hold a speaker button to hear only what one band touches, and drag to hunt for trouble.",
+    "features": [
+      "Up to 24 bands with slopes from 6 dB per octave to brickwall",
+      "Dynamic bands with automatic threshold and sidechain",
+      "Stereo, left, right, mid or side per band",
+      "Zero latency",
+      "Band listening and spectrum analyser",
+      "Gain scale and auto gain"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "It has no preset list of its own. Save settings with your host’s presets."
+    ],
+    "goodFor": [
+      "Harsh spots that only jump out now and then",
+      "Cuts and boosts on any track in a mix",
+      "Gentle mid and side moves on a master",
+      "Hunting down a ringing frequency by ear"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Zhekich123/Kern-Q"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Zhekich123/Kern-Q/blob/v1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "6765382ab84ae7fb587b73c87801f489c261bbb73d9fada43474d4c1ee2e7e49",
+      "bytes": 84614,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1254,
+      "alt": "The Kern-Q window with a low cut, a low boost, a dynamic dip and high bands drawn over a spectrum, and a panel of knobs for the chosen band.",
+      "caption": "A dynamic band dipping in the upper mids",
+      "credit": "Kernlab (AGPL-3.0)"
+    },
+    {
+      "sha256": "9fac34e107e05993a2001b4429165e502762181ec236d9f1ce786e01245e1a1c",
+      "bytes": 20104,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1040,
+      "height": 652,
+      "alt": "The Kern-Q window: a large frequency graph with a level scale, and output, gain scale and auto gain along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "v1.0.3",
+    "publishedAt": "2026-12-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Kern-Q",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Kern-Q.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 9536823,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "com.kernlab.kernq",
+            "name": "Kern-Q",
+            "plugin": "Kern-Q"
+          }
+        ]
+      },
+      {
+        "name": "Kern-Q.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 9509773,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756678:4b726e71:41636c6e",
+            "name": "Kern-Q",
+            "plugin": "Kern-Q"
+          }
+        ]
+      },
+      {
+        "name": "Kern-Q.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9571847,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41636c6e4b726e71",
+            "name": "Kern-Q",
+            "plugin": "Kern-Q"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 11782073,
+          "sha256": "8d3629c60ac9109beb6e9af0f2212bac3a6e58466c129254ec50c142a2164d1a",
+          "url": "https://github.com/Zhekich123/Kern-Q/releases/download/v1.0.3/Kern-Q-1.0.3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Kern-Q.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kern-Q.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kern-Q.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Zhekich123/Kern-Q",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Zhekich123/Kern-Q"
+      }
+    ]
+  }
+}
