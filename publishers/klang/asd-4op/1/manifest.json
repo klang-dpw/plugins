@@ -1,0 +1,252 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/asd-4op",
+  "revision": 1,
+  "product": {
+    "name": "asd.4op",
+    "maker": "ASD.303",
+    "tagline": "A four-operator FM synth that shows you how its sound is put together.",
+    "summary": "For basses, bells, pads and plucks made by letting four oscillators shape each other. The screen always shows how they are wired and which are sounding, so FM is easier to follow and to learn.",
+    "description": "Choose one of eleven ways to connect the operators, give each a wave or draw up to 64 harmonics, and drag the curves of its envelope. Envelopes and the LFO can run in time with the song.\n\nEach voice has a filter with drive, and a matrix lets velocity, aftertouch and the wheels move the sound. Unison makes it wide, a shaper makes it rough, and 63 presets give you places to start.",
+    "features": [
+      "Four operators in eleven algorithms",
+      "Drawn harmonics and band-limited waves",
+      "Envelopes with curves and tempo loops",
+      "Filter per voice, LFO with drawn steps, pitch envelope",
+      "Unison, shaper, spread",
+      "63 presets, each saved as a small file"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [
+      "This is a beta, so expect some bugs.",
+      "On a Mac it needs macOS 14 or newer.",
+      "The maker says the VST3 has not yet been tried by hand in a DAW."
+    ],
+    "goodFor": [
+      "FM basses that cut through a mix",
+      "Glassy bells and electric keys",
+      "Slow moving pads",
+      "Learning how FM synthesis works"
+    ]
+  },
+  "links": {
+    "website": "https://asd303.dev",
+    "manual": "https://github.com/asd-303/asd.4op/blob/v0.1.0/docs/features.md",
+    "source": "https://github.com/asd-303/asd.4op"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/asd-303/asd.4op/blob/v0.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DM Sans",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Fira Sans",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "c68f5b1b9cdd99867eb46bffdee4a794e26057dc1e5767e64e15e20d0cee0b89",
+      "bytes": 68760,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1120,
+      "alt": "A black window with four connected operators at the left, a bright envelope curve for a pad sound and two rows of knobs.",
+      "caption": "A pad’s envelopes and how the operators connect.",
+      "credit": "ASD.303 (GPL-3.0)"
+    },
+    {
+      "sha256": "3406fd3c8dfbb672a576bf5eeed6ed23d1dd330d109dfa63bc744f10fe8ad289",
+      "bytes": 79256,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1120,
+      "alt": "The same window showing the wave of the whole sound as a tall repeating line, with knobs for glide and volume.",
+      "caption": "The wave of all operators together.",
+      "credit": "ASD.303 (GPL-3.0)"
+    },
+    {
+      "sha256": "6d7251747a670ed057e147c93879e63fb4295fd669ec5b4c1641b7c5cd1880fa",
+      "bytes": 67452,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1120,
+      "alt": "The window’s filter page with a yellow-green envelope curve and knobs for frequency, resonance and drive.",
+      "caption": "The filter and its envelope.",
+      "credit": "ASD.303 (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "asd.4op",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "asd.4op.clap",
+        "format": "CLAP",
+        "minimumMacos": "14.0",
+        "bytes": 8299716,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "dev.asd303.4op",
+            "name": "asd.4op",
+            "plugin": "asd.4op"
+          }
+        ]
+      },
+      {
+        "name": "asd.4op.component",
+        "format": "AU",
+        "minimumMacos": "14.0",
+        "bytes": 9323547,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:41346f70:41736433",
+            "name": "asd.4op",
+            "plugin": "asd.4op"
+          }
+        ]
+      },
+      {
+        "name": "asd.4op.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.0",
+        "bytes": 9527700,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "83db10f63b975a92863c08aae6d60678",
+            "name": "asd.4op",
+            "plugin": "asd.4op"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3828921,
+          "sha256": "986cdd8df7733cd6c49cb6ee19bf2a721a351ff8e8f849d79fd3dd395ebab397",
+          "url": "https://github.com/asd-303/asd.4op/releases/download/v0.1.0/asd.4op-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3372183,
+          "sha256": "d79b8917879d67c6e836f8e94c0996a24038d332884ca4b063ceccd5a3144cc0",
+          "url": "https://github.com/asd-303/asd.4op/releases/download/v0.1.0/asd.4op-macOS-CLAP.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3888913,
+          "sha256": "9fcea822d817bcd592ba9aa48a8f1f19cc5e31543645e60100148192a28d1e89",
+          "url": "https://github.com/asd-303/asd.4op/releases/download/v0.1.0/asd.4op-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "asd.4op.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "asd.4op.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "asd.4op.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/asd-303/asd.4op",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/asd-303/asd.4op"
+      }
+    ]
+  }
+}
