@@ -1,0 +1,194 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/theremin-53",
+  "revision": 1,
+  "product": {
+    "name": "Theremin 53",
+    "maker": "Vintage63",
+    "tagline": "A theremin you can play with notes, automation or the mouse.",
+    "summary": "For gliding, singing lines from concert hall to flying saucer. Play it with MIDI notes, draw pitch and volume as automation, or drag across the chart with the mouse.",
+    "description": "One voice that slides from note to note, with pitch bend, vibrato from the mod wheel and loudness from expression. Snap pulls the pitch into a key and scale when you want to stay in tune, or leave it free like the real instrument.\n\nShape the tone with wave, voice, sub and tube drive, then add a filter, delay and reverb. A small laboratory section brings noise, drift, a second transmitter and a drone for eerie and broken sounds.",
+    "features": [
+      "MIDI, automation and mouse playing",
+      "Snap to key and scale, or free pitch",
+      "25 presets and your own sounds",
+      "Tube drive, singing voice body and sub octave",
+      "Tempo synced delay and reverb",
+      "Resizable window with hints in English and German"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "Plays one note at a time.",
+      "Its maker says the Mac version is tested automatically but has not been tried by hand on a Mac.",
+      "Showing itself on one family of controller keyboards works on Windows only."
+    ],
+    "goodFor": [
+      "Surf guitar style melodies that wail",
+      "Ghostly lines for film and horror scenes",
+      "Science fiction effects and sirens",
+      "A soft, voice like lead over pads"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/warspite-ctrl/theremin-53/blob/v1.1.1/docs/README.txt",
+    "source": "https://github.com/warspite-ctrl/theremin-53"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/warspite-ctrl/theremin-53/blob/v1.1.1/LICENSE",
+      "https://github.com/warspite-ctrl/theremin-53/blob/v1.1.1/docs/THIRD-PARTY-LICENSES.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Jost font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "b9734a6005806172695fa208934551d264a15c9503edd40aac595bde227bc0d9",
+      "bytes": 123250,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1650,
+      "height": 1080,
+      "alt": "A green valve radio style case with glowing tubes, a round scope, a pale chart with a curve drawn on it and two rows of knobs.",
+      "caption": "A note drawn on the pitch chart, with the scope running.",
+      "credit": "Vintage63 (GPL-3.0)"
+    },
+    {
+      "sha256": "32697eb67fc863befe674ccfe179f501ea415bd45531c3bfa5896c30278a2079",
+      "bytes": 114466,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1650,
+      "height": 1080,
+      "alt": "The same instrument with its preset list open, grouped into classic, science fiction, vocal, ambient, horror, dark and experimental sounds.",
+      "caption": "The preset list.",
+      "credit": "Vintage63 (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-12-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Theremin 53",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Theremin53.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 5755866,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756d75:546d3533:56743633",
+            "name": "Theremin 53",
+            "plugin": "Theremin 53"
+          }
+        ]
+      },
+      {
+        "name": "Theremin53.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 5860270,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c6333356d5433367456",
+            "name": "Theremin 53",
+            "plugin": "Theremin 53"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8667940,
+          "sha256": "cf26f1cd36027c2443b5f6af48c78db4eafa3d52151e94a09e6128672b1a8285",
+          "url": "https://github.com/warspite-ctrl/theremin-53/releases/download/v1.1.1/Theremin53-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Theremin53.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Theremin53.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.1.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/warspite-ctrl/theremin-53",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/warspite-ctrl/theremin-53"
+      }
+    ]
+  }
+}
