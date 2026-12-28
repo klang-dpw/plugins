@@ -1,0 +1,186 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/skein-resonator",
+  "revision": 1,
+  "product": {
+    "name": "Skein Resonator",
+    "maker": "Dawn Cairn Studio",
+    "tagline": "A harp of sympathetic strings that rings behind whatever you play into it.",
+    "summary": "For giving a guitar, viola, harmonica or voice a halo of ringing strings tuned to your key. Freeze holds a chord so you can play over it, and Catch crossfades to the next one.",
+    "description": "Your sound sets twelve strings ringing. Pick their key, octave and one of ten tunings, or let them follow what you play, then choose whether they are made of wood, wire, glass or stone.\n\nSensitivity, body, brightness and decay shape how they answer, and Mix sets how far they stand behind you. A sustain pedal works Freeze and Catch while your hands are busy.",
+    "features": [
+      "Twelve sympathetic strings, no samples",
+      "Ten tunings in any of 12 keys, or follow your playing",
+      "Material from wood to wire, glass and stone",
+      "Freeze and Catch, also from a sustain pedal",
+      "16 presets and your own"
+    ],
+    "categories": [
+      "Effects",
+      "Physical modelling",
+      "Ambient",
+      "Guitar"
+    ],
+    "notes": [
+      "Apple silicon only, on macOS 13 or later.",
+      "An early version.",
+      "Logic and GarageBand list it as a MIDI-controlled effect, not as an ordinary one."
+    ],
+    "goodFor": [
+      "An acoustic guitar that wants a drone behind it",
+      "Solo viola or voice with a ringing halo",
+      "Harmonica blues with strings tuned to the key",
+      "Held chords to improvise over"
+    ]
+  },
+  "links": {
+    "website": "https://dawncairn.studio/plugins/",
+    "manual": null,
+    "source": "https://github.com/willworth/dawn-cairn-plugins"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/willworth/dawn-cairn-plugins/blob/skein-resonator-v0.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "8f5dc5de9e6d88efb384b485989f25d36f9424420ad6116af92b33ecbd46e82d",
+      "bytes": 109802,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1720,
+      "height": 1040,
+      "alt": "A dark window with twelve labelled strings, some lit, knobs for input, material and mix, and buttons to freeze and catch.",
+      "caption": "A blues tuning answering the input.",
+      "credit": "Dawn Cairn Studio (AGPL-3.0)"
+    },
+    {
+      "sha256": "87eab16fd10dfa650e6f0e62cecc3778dc266d1acd0afce21e5fd5bb26816a1a",
+      "bytes": 41956,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 860,
+      "height": 520,
+      "alt": "The Skein Resonator window: twelve horizontal strings above knobs for input and body, a material dial, and sympathy and mix controls.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "skein-resonator-v0.3.0",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Skein Resonator",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Skein Resonator.component",
+        "format": "AU",
+        "minimumMacos": "13.0",
+        "bytes": 4174327,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "61756d66:536b5278:57577274",
+            "name": "Skein Resonator",
+            "plugin": "Skein Resonator"
+          }
+        ]
+      },
+      {
+        "name": "Skein Resonator.vst3",
+        "format": "VST3",
+        "minimumMacos": "13.0",
+        "bytes": 4237093,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb57577274536b5278",
+            "name": "Skein Resonator",
+            "plugin": "Skein Resonator"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 5235483,
+          "sha256": "2bf98fa0f8f3846a4316091ed7e09735609338b5b4d8829c1cb6cefcd1e8aec7",
+          "url": "https://github.com/willworth/dawn-cairn-plugins/releases/download/skein-resonator-v0.3.0/skein-resonator-0.3.0-macos-arm64.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Skein Resonator.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Skein Resonator.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/willworth/dawn-cairn-plugins",
+    "tagPrefix": "skein-resonator-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/willworth/dawn-cairn-plugins"
+      }
+    ]
+  }
+}
