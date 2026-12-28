@@ -1,0 +1,205 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-compressor-2",
+  "revision": 1,
+  "product": {
+    "name": "FH Compressor 2",
+    "maker": "Faderhaus",
+    "tagline": "A compressor with six styles, added colour and a sidechain EQ you can drag.",
+    "summary": "One compressor for tracks, buses and pumping effects. A moving history and a curve you can drag show what it does while you set it.",
+    "description": "Choose between Clean, Opto, Vocal, Punch, Bus and Pumping, then add tube, tape or transistor colour if you like.\n\nA high pass, a low pass and a bell shape what the detector hears, or an external sidechain can drive it. There is lookahead, hold, auto release and a dry and wet control for parallel compression.",
+    "features": [
+      "Six compression styles",
+      "Tube, tape and transistor colour",
+      "Draggable curve and sidechain EQ",
+      "External sidechain",
+      "Lookahead up to 20 ms",
+      "Auto gain, presets, A and B"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics",
+      "Saturation"
+    ],
+    "notes": [
+      "An early version, numbered below 1.0.",
+      "Auto gain is on when you first load it. Keep that in mind when you set the makeup gain.",
+      "The maker calls its Mac versions a beta."
+    ],
+    "goodFor": [
+      "A vocal that needs to stay in front",
+      "A drum bus with more punch",
+      "A bass or pad that ducks under the kick"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-compressor-2"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-compressor-2/blob/v0.1.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Source Sans 3 font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "80b35a97ba94c9d416321123442eeafc6022708eb9b8265ac943899d7bb61311",
+      "bytes": 68474,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 900,
+      "alt": "A dark window with orange accents: a gain reduction history, a transfer curve with a draggable point and rows of knobs and small sliders.",
+      "caption": "Compressing, with the curve beside the history",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "7a42bcf58fc7b87082bce96f9764e954654bbb03b1f28f076800b8954c2be92f",
+      "bytes": 40834,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "The FH Compressor 2 window: a dark panel with a level history, a compression curve and orange knobs.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.2",
+    "tag": "v0.1.2",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Compressor 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Compressor 2.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22244134,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "61756678:436d7032:50626179",
+            "name": "FH Compressor 2",
+            "plugin": "FH Compressor 2"
+          }
+        ]
+      },
+      {
+        "name": "FH Compressor 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22626409,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb50626179436d7032",
+            "name": "FH Compressor 2",
+            "plugin": "FH Compressor 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9800342,
+          "sha256": "31fffe8ff9f7e04d87083a92d73ae596c4d1380a88a81ca5350ae5ae52ada57a",
+          "url": "https://github.com/Faderhaus-vst/fh-compressor-2/releases/download/v0.1.2/FHCompressor2-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9995604,
+          "sha256": "6b71dcab6aabb55b6d9b1f2b7b02bdf06f7ce36cd0d73bbb037f935e60e5f1e8",
+          "url": "https://github.com/Faderhaus-vst/fh-compressor-2/releases/download/v0.1.2/FHCompressor2-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Compressor 2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH Compressor 2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.2",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-compressor-2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-compressor-2"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}
