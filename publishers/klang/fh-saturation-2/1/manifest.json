@@ -1,0 +1,204 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-saturation-2",
+  "revision": 1,
+  "product": {
+    "name": "FH Saturation 2",
+    "maker": "Faderhaus",
+    "tagline": "Saturation in up to six frequency bands, each with its own style and tone.",
+    "summary": "For warmth, density or outright dirt exactly where you want it. You split the sound into bands, give each a style such as tube, tape or fuzz-like folding, and drive the mids hard while the bass stays clean.",
+    "description": "Every band has its own drive, mix, level, pan and a small tone section. A dynamics control gives back some of the punch that saturation takes away, or squeezes further, and a tuned feedback loop can make a band howl.\n\nAuto gain keeps the loudness in check so you can judge the colour. It works in left and right or mid and side, with optional oversampling.",
+    "features": [
+      "Up to six bands with adjustable crossovers",
+      "Tube, tape, transistor, diode, fold and clip",
+      "Dynamics and tuned feedback for each band",
+      "Tone controls for each band",
+      "Left and right or mid and side",
+      "Auto gain and oversampling up to 4x"
+    ],
+    "categories": [
+      "Saturation",
+      "Distortion"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "With much feedback a band can get loud quickly. Raise it slowly."
+    ],
+    "goodFor": [
+      "Bass that has to be heard on small speakers",
+      "A drum bus that needs to sound thicker",
+      "A vocal that wants some warmth and presence",
+      "A synth line to be broken up on purpose"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-saturation-2"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-saturation-2/blob/v1.1.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Source Sans 3",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "6b9b2a940ab0fc363d3bbc5b1097cafdf7a5020232441739337590124e08f269",
+      "bytes": 55384,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 900,
+      "alt": "A dark window with three coloured frequency bands on top, the middle tape band selected, and its drive, tone knobs and curve below.",
+      "caption": "Three bands: tube, tape and transistor.",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "cb28ec6236f7c901297ecf551ca4615d9085ad938baca94bb241d82580846a7a",
+      "bytes": 36058,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "The FH Saturation 2 window: frequency bands above the red drive knob and curve of the selected band.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.2",
+    "tag": "v1.1.2",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Saturation 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Saturation 2.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22260632,
+        "reportedVersion": "1.1.2",
+        "components": [
+          {
+            "nativeId": "61756678:53617432:50626179",
+            "name": "FH Saturation 2",
+            "plugin": "FH Saturation 2"
+          }
+        ]
+      },
+      {
+        "name": "FH Saturation 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22659421,
+        "reportedVersion": "1.1.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617953617432",
+            "name": "FH Saturation 2",
+            "plugin": "FH Saturation 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9815606,
+          "sha256": "8f97f2d1c5d5f4a46fbe3e67fd7a63aa8f1244796bb5ef4255ddeceaca0e3dcd",
+          "url": "https://github.com/Faderhaus-vst/fh-saturation-2/releases/download/v1.1.2/FHSaturation2-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10005798,
+          "sha256": "cc23c0d9862012e79c9b574e29973ee99e703cc11eca0f4dc99e8673409bc074",
+          "url": "https://github.com/Faderhaus-vst/fh-saturation-2/releases/download/v1.1.2/FHSaturation2-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Saturation 2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH Saturation 2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.1.2",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-saturation-2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-saturation-2"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}
