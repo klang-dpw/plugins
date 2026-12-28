@@ -1,0 +1,203 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/pro8",
+  "revision": 1,
+  "product": {
+    "name": "PRO8",
+    "maker": "mtzvfilm",
+    "tagline": "An eight-voice analog-style polysynth modelled on a real hardware unit.",
+    "summary": "For pads, drones, leads and arpeggios with the slight unevenness of an analog synth. Two oscillators per voice run into a resonant filter, with a front panel where every control is in view.",
+    "description": "The maker measured a hardware synth and modelled its oscillators, filter, envelopes and drift. A Vintage control goes from eight identical voices to a well worn instrument, and unison can stack voices for one note or for each note you play.\n\nChorus, delay and reverb are saved with each sound, and there is an arpeggiator that follows your DAW. It comes with 100 sounds of its own and reads .syx banks from the hardware.",
+    "features": [
+      "8 voices, up to 64",
+      "Two oscillators per voice with sync and poly-mod",
+      "Resonant filter that can sing on its own",
+      "Arpeggiator synced to the DAW",
+      "Chorus, delay and reverb stored in each sound",
+      "100 factory sounds and 26 banks"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Slow pads that drift and move",
+      "Drones and ambient beds",
+      "Leads with glide and vibrato",
+      "Arpeggios locked to the song"
+    ]
+  },
+  "links": {
+    "website": "https://mtzvfilm.github.io/PRO8/",
+    "manual": null,
+    "source": "https://github.com/mtzvfilm/PRO8"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/mtzvfilm/PRO8/blob/v1.0.4/LICENSE",
+      "https://github.com/mtzvfilm/PRO8/blob/v1.0.4/plugin/resources/THIRD_PARTY_LICENSES.txt",
+      "https://github.com/mtzvfilm/PRO8/blob/v1.0.4/core/fonts/DSEG-LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DSEG font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "c13db2ba466e770e8ba4c6746cbc15615538e3f9635ac7cf9e478a47ead8c20c",
+      "bytes": 60308,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 784,
+      "alt": "The PRO8 window: a black panel with white knobs, red lights and a red preset display.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "v1.0.4",
+    "publishedAt": "2026-12-04",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "PRO8",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "PRO8.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 801821,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "com.mtzvfilm.pro8",
+            "name": "PRO8",
+            "plugin": "PRO8"
+          }
+        ]
+      },
+      {
+        "name": "PRO8.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 1518976,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756d75:50726f38:4d747a76",
+            "name": "PRO8",
+            "plugin": "PRO8"
+          }
+        ]
+      },
+      {
+        "name": "PRO8.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 2132621,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "6d2777e77cac584298f9f41cbc2f9274",
+            "name": "PRO8",
+            "plugin": "PRO8"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 1730089,
+          "sha256": "101ccc96419c3cdeab608597c9462612128f77c1dd1732b61c46bd2001321727",
+          "url": "https://github.com/mtzvfilm/PRO8/releases/download/v1.0.4/PRO8-1.0.4.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "PRO8.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "PRO8.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "PRO8.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.4",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtzvfilm/PRO8",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtzvfilm/PRO8"
+      }
+    ]
+  }
+}
