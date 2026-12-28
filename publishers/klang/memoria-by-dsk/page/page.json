@@ -73,6 +73,13 @@
       "alt": "A dim painted room with an old piano and a sunlit window at top left, a coloured song map at top right, and dark blue panels of knobs above a long keyboard.",
       "credit": "DSK Music (GPL-3.0)",
       "caption": "The slider under the room goes from Present to Memory; the song map sits beside it."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark blue window with a long list of preset names, moods on the left and tags along the bottom.",
+      "credit": "DSK Music (GPL-3.0)",
+      "caption": "Its presets can be searched by mood, category and tag."
     }
   ],
   "sounds": [

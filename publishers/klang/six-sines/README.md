@@ -4,9 +4,13 @@
 
 **A synthesizer of six sine waves that modulate one another.**
 
-![A dark window with six orange ratios on top, a triangle of small knobs with one lit in orange, a mixer beside it, and an envelope with sliders at the right.](<5/media/window.webp>)
+![A dark window with six orange ratios on top, a triangle of small knobs with one lit in orange, a mixer beside it, and an envelope with sliders at the right.](<6/media/window.webp>)
 
 *Choose a knob in the triangle, and its envelope and movement open at the right.*
+
+![A black window with glowing purple and orange lines above and a spectrum in yellow below.](<6/media/more-1.webp>)
+
+*A built-in analyser shows the partials that the operators make.*
 
 A compact synthesizer that explores phase, frequency and amplitude modulation between six operators, laid out as a matrix you can see.
 
@@ -55,7 +59,7 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 | Newer versions are looked for at | [github.com/baconpaul/six-sines](<https://github.com/baconpaul/six-sines>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 128 MB |
-| Package | `klang/six-sines`, revision 5 |
+| Package | `klang/six-sines`, revision 6 |
 
 ## Good to know
 

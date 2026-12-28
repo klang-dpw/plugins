@@ -65,6 +65,13 @@
       "alt": "A graphite box with an orange tempo display, five large knobs, sixteen lit step buttons and a grey one-octave keyboard. A dark pattern editor with note, accent and slide rows lies underneath.",
       "credit": "Klang",
       "caption": "Five large knobs shape the sound; the whole pattern shows in the editor below."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "Sixteen steps with their pitches, orange time boxes, red accents and blue slides.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The pattern editor: time and pitch are apart, so the rhythm can change under the notes."
     }
   ],
   "sounds": [

@@ -4,9 +4,13 @@
 
 **A groovebox for hard, hypnotic techno, with every sound made on the spot.**
 
-![A very dark window with eight voice strips and their knobs at left and right, a green step grid in the middle, two samplers and a master section along the bottom.](<2/media/window.webp>)
+![A very dark window with eight voice strips and their knobs at left and right, a green step grid in the middle, two samplers and a master section along the bottom.](<3/media/window.webp>)
 
 *The green grid in the middle holds the steps of the voice you have selected.*
+
+![The window in blue and orange, with drum channels at both sides and a running pattern of orange steps in the middle.](<3/media/more-1.webp>)
+
+*Another of its colour themes, with a pattern running.*
 
 For patterns that keep moving. Six drums and two basses follow your song’s tempo, and dice, fills and scenes change them while they play.
 
@@ -61,7 +65,7 @@ Two small samplers sit beside the voices, and a master section glues everything 
 | Newer versions are looked for at | [github.com/fabriziosalmi/oldschoolbox](<https://github.com/fabriziosalmi/oldschoolbox>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/oldschoolbox`, revision 2 |
+| Package | `klang/oldschoolbox`, revision 3 |
 
 ## Good to know
 

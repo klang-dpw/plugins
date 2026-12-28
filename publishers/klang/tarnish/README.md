@@ -4,9 +4,21 @@
 
 **Run a clean track through worn tape, old vinyl or a telephone.**
 
-![A brown window with two large tape reels, a needle level meter and a small scope at the right, six machine buttons, a row of cream knobs and tabs with more controls.](<3/media/window.webp>)
+![A brown window with two large tape reels, a needle level meter and a small scope at the right, six machine buttons, a row of cream knobs and tabs with more controls.](<4/media/window.webp>)
 
 *Pick one of six machines with the buttons under the reels.*
+
+![A brown window with a cassette, a level meter and rows of cream knobs.](<4/media/more-1.webp>)
+
+*With Cassette chosen, the deck and its faults change with it.*
+
+![A brown panel with a black record and a tone arm.](<4/media/more-2.webp>)
+
+*Vinyl, with its scratches.*
+
+![A brown panel with a radio dial, a signal meter and a loudspeaker grille.](<4/media/more-3.webp>)
+
+*And an old radio.*
 
 For warming a mix a little or wrecking a loop on purpose. Choose studio tape, cassette, video tape, vinyl, AM radio or phone, then decide how tired the machine is.
 
@@ -16,9 +28,9 @@ The tape can be stopped from a button or a MIDI note. Damage follows the song po
 
 ## Hear it
 
-- **Worn cassette**: [without it](<3/media/worn-cassette-before.flac>), [with it](<3/media/worn-cassette.flac>). The piano's pitch wavers as on a tired cassette. Set to: Machine Cassette, Wear 85, Wow 0.75, Flutter 0.4.
-- **Phone call**: [without it](<3/media/phone-call-before.flac>), [with it](<3/media/phone-call.flac>). The voice shrinks to a telephone line. Set to: Machine Phone.
-- **Old record**: [without it](<3/media/old-record-before.flac>), [with it](<3/media/old-record.flac>). Crackle and scratches run over the drums. Set to: Machine Vinyl, Crackle 90, Scratches 3, Wear 80.
+- **Worn cassette**: [without it](<4/media/worn-cassette-before.flac>), [with it](<4/media/worn-cassette.flac>). The piano's pitch wavers as on a tired cassette. Set to: Machine Cassette, Wear 85, Wow 0.75, Flutter 0.4.
+- **Phone call**: [without it](<4/media/phone-call-before.flac>), [with it](<4/media/phone-call.flac>). The voice shrinks to a telephone line. Set to: Machine Phone.
+- **Old record**: [without it](<4/media/old-record-before.flac>), [with it](<4/media/old-record.flac>). Crackle and scratches run over the drums. Set to: Machine Vinyl, Crackle 90, Scratches 3, Wear 80.
 
 ## Good for
 
@@ -68,7 +80,7 @@ The tape can be stopped from a button or a MIDI note. Damage follows the song po
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/tarnish`, revision 3 |
+| Package | `klang/tarnish`, revision 4 |
 
 ## Before it is installed
 

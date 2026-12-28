@@ -4,7 +4,11 @@
 
 **Play and record with people elsewhere, straight from your session.**
 
-![A dark window with a blue Connect button on top, a large black area asking you to press it and to use headphones with a microphone, and record, metronome, effects and level controls below.](<3/media/window.webp>)
+![A dark window with three musicians, Floyd, Animal and Janice, each with level, pan and delay, and a wave of a played file below.](<4/media/more-1.webp>)
+
+*A session with three others: each has their own level, pan and connection.*
+
+![A dark window with a blue Connect button on top, a large black area asking you to press it and to use headphones with a microphone, and record, metronome, effects and level controls below.](<4/media/window.webp>)
 
 *Press Connect to join a group; recording and levels are along the bottom.*
 
@@ -64,7 +68,7 @@ There is a compressor, a gate and an EQ for what you send, a shared reverb, a me
 | Newer versions are looked for at | [github.com/sonosaurus/sonobus](<https://github.com/sonosaurus/sonobus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 156 MB |
-| Package | `klang/sonobus`, revision 3 |
+| Package | `klang/sonobus`, revision 4 |
 
 ## Good to know
 

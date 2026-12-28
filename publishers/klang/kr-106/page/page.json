@@ -89,6 +89,13 @@
       "alt": "A synthesizer panel with red, blue and white section headings, rows of sliders and yellow buttons, a green waveform screen at the right and a long keyboard below, between wooden sides.",
       "credit": "Klang",
       "caption": "The controls run left to right as the sound travels, with the waveform screen at the far right."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "Green dot-matrix text on black: eight columns with the names of 128 sounds.",
+      "credit": "Ultramaster (GPL-3.0)",
+      "caption": "All 128 sounds on one screen, shown like an old terminal."
     }
   ],
   "sounds": [

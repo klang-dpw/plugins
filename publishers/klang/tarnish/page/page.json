@@ -74,6 +74,27 @@
       "alt": "A brown window with two large tape reels, a needle level meter and a small scope at the right, six machine buttons, a row of cream knobs and tabs with more controls.",
       "credit": "Klang",
       "caption": "Pick one of six machines with the buttons under the reels."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A brown window with a cassette, a level meter and rows of cream knobs.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "With Cassette chosen, the deck and its faults change with it."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A brown panel with a black record and a tone arm.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "Vinyl, with its scratches."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "A brown panel with a radio dial, a signal meter and a loudspeaker grille.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "And an old radio."
     }
   ],
   "sounds": [

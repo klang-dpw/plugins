@@ -62,11 +62,25 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A pale green window with a black record, a black panel of loudness numbers, and a list of what was done.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "After listening to a song, it lists what it did and how loud the result is."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A pale grey-green window with a large drawn record on the left, six style buttons and three black knobs on the right, a dark loudness panel, and two boxes along the bottom.",
       "credit": "Klang",
       "caption": "Pick a style and target at the top; the lower right box lists what was done."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A black record with a cream label that reads minus 14 LUFS, with Play and Export below.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The groove is the song itself, and the label its loudness."
     }
   ],
   "sounds": []

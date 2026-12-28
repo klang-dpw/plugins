@@ -1,0 +1,346 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/plumb",
+  "revision": 4,
+  "product": {
+    "name": "Plumb",
+    "maker": "Audio Tools",
+    "tagline": "Keeps a singer in tune, gently or as a hard effect, with little delay.",
+    "summary": "For correcting a vocal while it is being sung as well as in the mix. Set the key and it nudges notes into place, or snaps them for the stepped robot sound.",
+    "description": "One control decides how far it goes, from moving only the centre of each note to flattening every wobble. It can find the key for you, or take the notes from MIDI.\n\nThree delay modes trade speed for care, the shortest under a millisecond. You watch the sung and corrected pitch side by side, and can shift the throat for character.",
+    "features": [
+      "Delay from under 1 ms to 21 ms",
+      "14 scales and a custom one",
+      "Key detection and MIDI notes",
+      "Natural to hard correction",
+      "Formant shift",
+      "25 presets"
+    ],
+    "categories": [
+      "Effects",
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "It is made for one voice. A stereo track is corrected as a single mono sum."
+    ],
+    "goodFor": [
+      "The stepped robot voice on a hook",
+      "Gentle pitch correction while mixing a vocal",
+      "Correcting a singer while they record",
+      "Changing the character of a voice"
+    ],
+    "controls": [
+      {
+        "name": "Key",
+        "does": "Sets the key that notes are corrected to."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses which notes the voice may land on."
+      },
+      {
+        "name": "Amount",
+        "does": "Corrects the voice further toward the notes."
+      },
+      {
+        "name": "Speed",
+        "does": "Gives each note longer to reach its pitch."
+      },
+      {
+        "name": "Throat",
+        "does": "Shifts the throat for a different vocal character."
+      },
+      {
+        "name": "Latency mode",
+        "does": "Trades a shorter delay for more careful processing."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/plumb/",
+    "manual": "https://audiotools.com.ar/plumb/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/plumb-v1.0.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "f7e30fddf95d6c225798549de009e14f10e47ebb5a829e3e718acc01de985437",
+      "bytes": 65232,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1024,
+      "alt": "A dark window in a brass frame with a brass plumb bob, and sung notes as golden lines over a pitch grid.",
+      "caption": "A sung melody: white is what came in, gold what comes out.",
+      "credit": "Audio Tools (AGPL-3.0)"
+    },
+    {
+      "sha256": "fd76742bb2781a8a7e84e5687123f8491ba908f4a707f3efce6536e65a1ca559",
+      "bytes": 70656,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1228,
+      "alt": "A dark window in a gold frame, with a brass plumb bob at left, a note graph with sung and corrected pitch in the middle, key buttons below it and three round knobs at lower right.",
+      "caption": "The graph shows sung and corrected notes beside the swinging plumb bob.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "14e0363694f046c01414c2b4e50bf1b5ea46b133f00150e1662618e9ac28af21",
+      "bytes": 89208,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1024,
+      "alt": "The same window with rows of brass-coloured knobs in the place of the notes.",
+      "caption": "The Advanced page, for vibrato, formants and MIDI.",
+      "credit": "Audio Tools (AGPL-3.0)"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ef77abe6d31349114c2a799982b131278f8dcb275d1a5a12c1f236dce5742e7a",
+      "bytes": 358512,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Stepped robot voice",
+      "alt": "The voice jumps from note to note without sliding.",
+      "plugin": "Audio Tools Plumb",
+      "version": "1.0.2",
+      "settings": "Speed 0, Style 100, Humanize 0, Flex 0",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109641799",
+            "name": "Speed",
+            "value": 0,
+            "says": "0.0000000"
+          },
+          {
+            "id": "109780401",
+            "name": "Style",
+            "value": 1,
+            "says": "100.0000000"
+          },
+          {
+            "id": "540937479",
+            "name": "Humanize",
+            "value": 0,
+            "says": "0.0000000"
+          },
+          {
+            "id": "3145721",
+            "name": "Flex",
+            "value": 0,
+            "says": "0.0000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:506c6d62:41746c73"
+      }
+    },
+    {
+      "sha256": "1d0251303348a04d7d22633af5a66a18102201c6c2719f90024425a8c18f2a52",
+      "bytes": 366729,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "06905a2931b68a240f5717cc5086c2f26985c0c81ccef95a626e85303fe1183d",
+      "bytes": 358103,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Another throat",
+      "alt": "The same melody comes from a different-sounding voice.",
+      "plugin": "Audio Tools Plumb",
+      "version": "1.0.2",
+      "settings": "Throat 5",
+      "matched": true,
+      "before": "1d0251303348a04d7d22633af5a66a18102201c6c2719f90024425a8c18f2a52",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1273050020",
+            "name": "Throat",
+            "value": 0.7083333134651184,
+            "says": "5.0000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:506c6d62:41746c73"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "plumb-v1.0.2",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools Plumb",
+        "kind": "effect",
+        "presets": {
+          "count": 25,
+          "names": [
+            "Natural Lead",
+            "Gentle Polish",
+            "Pop Lead",
+            "Ballad",
+            "Backing Vocals",
+            "Choir Section",
+            "Hard Tune",
+            "Hard Tune, Live",
+            "Soft Robot",
+            "Stepped Glide",
+            "Warble",
+            "Stage Natural",
+            "Stage Firm",
+            "Tracking",
+            "Low Voice",
+            "High Voice",
+            "Rap Pitch Lock",
+            "Instrument",
+            "Throat Down",
+            "Throat Up",
+            "Octave Down",
+            "Octave Up",
+            "Chipmunk",
+            "Added Vibrato"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Plumb.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 17004946,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756d66:506c6d62:41746c73",
+            "name": "Audio Tools Plumb",
+            "plugin": "Audio Tools Plumb"
+          }
+        ]
+      },
+      {
+        "name": "Plumb.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 17122862,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c73506c6d62",
+            "name": "Audio Tools Plumb",
+            "plugin": "Audio Tools Plumb"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 33881798,
+          "sha256": "2eea70823583daf04fdc32cbb1002505f84b938c79fe02e6c14b32baa4290c87",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/plumb-v1.0.2/Plumb-1.0.2-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Plumb.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Plumb.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "plumb-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}

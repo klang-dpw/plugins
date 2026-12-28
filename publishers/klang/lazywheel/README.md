@@ -4,9 +4,17 @@
 
 **A tonewheel organ with a motor you can switch off mid-chord.**
 
-![A wooden organ top with white, brown and black drawbars over a dark panel, cream rocker switches and black knobs below, a half-moon speed switch and a keyboard with dark preset keys.](<2/media/window.webp>)
+![A wooden organ top with white, brown and black drawbars over a dark panel, cream rocker switches and black knobs below, a half-moon speed switch and a keyboard with dark preset keys.](<3/media/window.webp>)
 
 *Drawbars sit on top, effects in the middle, and the speed switch at lower left.*
+
+![A wooden organ with drawbars above, rows of small preset buttons in the middle and a keyboard below.](<3/media/more-1.webp>)
+
+*The Presets page has drawbar settings for the upper and the lower manual.*
+
+![A dark panel over the organ with knobs for the rotor, the horn and the bass speaker.](<3/media/more-2.webp>)
+
+*The Expert panel shapes the rotary speaker: its crossover, filters and horn.*
 
 For jazz, gospel and rock organ with drawbars, percussion and a turning speaker. Switch the motor off and the whole organ sinks in pitch and fades, then climbs back when you start it again.
 
@@ -16,9 +24,9 @@ The lowest octave can hold your registrations, so you change them with a key whi
 
 ## Hear it
 
-- **Gospel walk**: [listen](<2/media/gospel-walk.flac>), [the notes](<2/media/gospel-walk.mid>). Full chords climb while the speaker spins fast. Set to: Gospel, Rotor Speed Fast.
-- **Soft flutes**: [listen](<2/media/soft-flutes.flac>), [the notes](<2/media/soft-flutes.mid>). Gentle voices answer each other with the speaker turning slowly. Set to: Soft Flutes.
-- **Percussive stabs**: [listen](<2/media/percussive-stabs.flac>), [the notes](<2/media/percussive-stabs.mid>). Short off-beat chords with a percussive attack on them. Set to: Percussive Pop.
+- **Gospel walk**: [listen](<3/media/gospel-walk.flac>), [the notes](<3/media/gospel-walk.mid>). Full chords climb while the speaker spins fast. Set to: Gospel, Rotor Speed Fast.
+- **Soft flutes**: [listen](<3/media/soft-flutes.flac>), [the notes](<3/media/soft-flutes.mid>). Gentle voices answer each other with the speaker turning slowly. Set to: Soft Flutes.
+- **Percussive stabs**: [listen](<3/media/percussive-stabs.flac>), [the notes](<3/media/percussive-stabs.mid>). Short off-beat chords with a percussive attack on them. Set to: Percussive Pop.
 
 ## Good for
 
@@ -67,7 +75,7 @@ The lowest octave can hold your registrations, so you change them with a key whi
 | Newer versions are looked for at | [github.com/easysteve-coder/LazyWheel](<https://github.com/easysteve-coder/LazyWheel>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 42 MB |
-| Package | `klang/lazywheel`, revision 2 |
+| Package | `klang/lazywheel`, revision 3 |
 
 ## Good to know
 

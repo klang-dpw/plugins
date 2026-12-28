@@ -65,6 +65,13 @@
       "alt": "A black and white window of square blocks: the distortion kind at the top, a grid of small sliders at the left, level meters, a curve at the right and a bottom strip.",
       "credit": "Klang",
       "caption": "The curve at the right shows how the chosen distortion bends the signal."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "The black and white window opened up, with a curve at the upper right and four frequency bands across the bottom.",
+      "credit": "icanseesounds (AGPL-3.0)",
+      "caption": "In multiband mode, each band gets its own share of the distortion."
     }
   ],
   "sounds": [

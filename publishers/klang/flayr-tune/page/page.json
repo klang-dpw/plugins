@@ -69,6 +69,13 @@
       "alt": "A dark blue window with a melody drawn as green lines over note names, a keyboard with the scale lit in green below it, and a large retune speed knob at the right.",
       "credit": "Flayr Labs (AGPL-3.0)",
       "caption": "The thin line is what was sung, the green one what comes out."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark window with sung notes as thin curves on a wide graph, and one line drawn in turquoise.",
+      "credit": "Flayr Labs (AGPL-3.0)",
+      "caption": "In Graph view, you can draw the pitch you want over what was sung."
     }
   ],
   "sounds": [

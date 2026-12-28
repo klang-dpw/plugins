@@ -4,9 +4,13 @@
 
 **Draw your own kicks and snares, layer by layer, right over the waveform.**
 
-![A dark window with layer knobs in blue and pink across the top, a large waveform with a blue pitch line in the middle, and drive, spectrum, output and master panels below.](<2/media/window.webp>)
+![A dark window with layer knobs in blue and pink across the top, a large waveform with a blue pitch line in the middle, and drive, spectrum, output and master panels below.](<3/media/window.webp>)
 
 *The blue line over the waveform is the drawn pitch; layers sit above it.*
+
+![A dark blue window with a falling envelope drawn over a drum's wave, and an equaliser and a spectrum below.](<3/media/more-1.webp>)
+
+*The drum's level is drawn by hand over its own wave; an equaliser follows.*
 
 For making kick and snare sounds from scratch or around your own samples. You draw how pitch and loudness move over the hit, and add noise, clicks and effects until it sits right.
 
@@ -16,8 +20,8 @@ The effects, two drives, EQ, two compressors, two clippers and a gated reverb, c
 
 ## Hear it
 
-- **Wired snare**: [listen](<2/media/wired-snare.flac>), [the notes](<2/media/wired-snare.mid>). A snare with its noisy wires, then more room. Set to: Key Track Off, Reverb Mix 20%.
-- **Built kick**: [listen](<2/media/built-kick.flac>), [the notes](<2/media/built-kick.mid>). The same window, now making a low kick. Set to: Key Track Off, Body Style Kick, Tune 52 Hz, Noise Level -inf, Length 500 ms.
+- **Wired snare**: [listen](<3/media/wired-snare.flac>), [the notes](<3/media/wired-snare.mid>). A snare with its noisy wires, then more room. Set to: Key Track Off, Reverb Mix 20%.
+- **Built kick**: [listen](<3/media/built-kick.flac>), [the notes](<3/media/built-kick.mid>). The same window, now making a low kick. Set to: Key Track Off, Body Style Kick, Tune 52 Hz, Noise Level -inf, Length 500 ms.
 
 ## Good for
 
@@ -63,7 +67,7 @@ The effects, two drives, EQ, two compressors, two clippers and a gated reverb, c
 | Newer versions are looked for at | [github.com/donjmilligan/drum-foundary](<https://github.com/donjmilligan/drum-foundary>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 56 MB |
-| Package | `klang/drum-foundry`, revision 2 |
+| Package | `klang/drum-foundry`, revision 3 |
 
 ## Before it is installed
 

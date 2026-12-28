@@ -72,6 +72,27 @@
       "alt": "A black synthesizer panel with rows of black knobs on the left and a field of patch sockets on the right, joined by a red cable. A keyboard fills the lower half.",
       "credit": "Klang",
       "caption": "The knobs sit on the left, the patch sockets and cable on the right, the preset bar on top."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A black synth with blue, green, yellow and red cables in its patch bay, above a keyboard.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "Patched by hand: drag a cable from one socket to another."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The black synth with a second panel of knobs for vocoder, polyphony, delay, reverb and system.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The Extensions page adds a vocoder, more voices, delay and reverb."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "A close view of large black knobs and metal sockets with a red, a yellow and a green cable.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The external signal processor lets another sound play the synth."
     }
   ],
   "sounds": [

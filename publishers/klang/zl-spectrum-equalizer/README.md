@@ -4,7 +4,11 @@
 
 **A dynamic equalizer that reacts frequency by frequency.**
 
-![A nearly black graph with a thick orange curve over thin coloured band curves and four coloured dots, a frequency scale below and a small toolbar on top.](<4/media/window.webp>)
+![A dark graph with a yellow curve that follows small ripples over a grey and purple spectrum.](<5/media/more-1.webp>)
+
+*Its bands react to the spectrum in fine detail, as the ripples on the curve show.*
+
+![A nearly black graph with a thick orange curve over thin coloured band curves and four coloured dots, a frequency scale below and a small toolbar on top.](<5/media/window.webp>)
 
 *Each coloured dot is a band, and the orange line is their combined curve.*
 
@@ -16,8 +20,8 @@ Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing an
 
 ## Hear it
 
-- **Tamed rock mix**: [without it](<4/media/tamed-rock-mix-before.flac>), [with it](<4/media/tamed-rock-mix.flac>). The harsh upper middle steps back where it sticks out. Set to: Band 1: 3 kHz, dynamic, up to -18 dB.
-- **Softer cymbals**: [without it](<4/media/softer-cymbals-before.flac>), [with it](<4/media/softer-cymbals.flac>). The bright edge of the cymbals is held back. Set to: Band 1: high shelf at 5 kHz, dynamic, up to -20 dB.
+- **Tamed rock mix**: [without it](<5/media/tamed-rock-mix-before.flac>), [with it](<5/media/tamed-rock-mix.flac>). The harsh upper middle steps back where it sticks out. Set to: Band 1: 3 kHz, dynamic, up to -18 dB.
+- **Softer cymbals**: [without it](<5/media/softer-cymbals-before.flac>), [with it](<5/media/softer-cymbals.flac>). The bright edge of the cymbals is held back. Set to: Band 1: high shelf at 5 kHz, dynamic, up to -20 dB.
 
 ## See it
 
@@ -64,7 +68,7 @@ Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing an
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLSpectrumEqualizer](<https://github.com/ZL-Audio/ZLSpectrumEqualizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/zl-spectrum-equalizer`, revision 4 |
+| Package | `klang/zl-spectrum-equalizer`, revision 5 |
 
 ## Before it is installed
 

@@ -52,6 +52,34 @@
       "alt": "A dark blue window with a frequency display across the top, tabs and four macro knobs below it, and a list of effects at left beside a large Drive knob, a waveform box and two small knobs.",
       "credit": "Klang",
       "caption": "Frequency bands show across the top; the chosen band's effect chain and Drive knob sit below."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "The window in olive and wood, with a picture of a glowing radio tube beside its Drive and Bias knobs.",
+      "credit": "jerryuhoo (Bluewings) (AGPL-3.0)",
+      "caption": "The Vintage look, with a warm tube as the shape."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The window in white, with a pale spectrum, a round Drive knob and two waves.",
+      "credit": "jerryuhoo (Bluewings) (AGPL-3.0)",
+      "caption": "The Paper look is light, with the same controls."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "The window in dark blue with a page of granular knobs: Position, Size, Pitch, Density, Texture.",
+      "credit": "jerryuhoo (Bluewings) (AGPL-3.0)",
+      "caption": "Each band can also break the sound into grains."
+    },
+    {
+      "file": "more-4.webp",
+      "role": "interface",
+      "alt": "A wide dark panel with a purple triangle wave, four LFOs in a list and knobs for rate, smooth and phase.",
+      "credit": "jerryuhoo (Bluewings) (AGPL-3.0)",
+      "caption": "Mod Forge is where the shapes that move other controls are drawn."
     }
   ],
   "sounds": [

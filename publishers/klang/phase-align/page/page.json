@@ -61,6 +61,20 @@
       "alt": "A dark brushed-metal panel with a Delay knob at the top left, a Phase knob at the top right and three round switches between them. Below, a screen with seven green bars, and large Meter and Analyse buttons.",
       "credit": "Leigh Pierce (AGPL-3.0)",
       "caption": "The green bars show how well the two tracks agree, band by band; the blue lines, how they came in."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A black display with a blue cloud of dots and a thin green upright line inside a circle.",
+      "credit": "Leigh Pierce (AGPL-3.0)",
+      "caption": "The vectorscope: blue is the sound before, green after it was brought into phase."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A black display with a blue wave and a green wave beside each other over a grid.",
+      "credit": "Leigh Pierce (AGPL-3.0)",
+      "caption": "The alignment view shows how far apart two waves are."
     }
   ],
   "sounds": []

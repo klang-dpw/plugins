@@ -4,9 +4,17 @@
 
 **Writes slow, ever-changing music and plays it on your synths.**
 
-![A dark blue window with a list of moods at the left, coloured dots on rings around a glowing chord name in the middle, five shape knobs at the right and eight part switches below.](<3/media/window.webp>)
+![A dark blue window with a list of moods at the left, coloured dots on rings around a glowing chord name in the middle, five shape knobs at the right and eight part switches below.](<4/media/window.webp>)
 
 *Pick a mood at the left, then nudge the shape knobs at the right.*
+
+![A glowing yellow sun with a chord name, and small coloured planets on thin rings around it.](<4/media/more-1.webp>)
+
+*Each planet is a part, and the sun is the chord they follow.*
+
+![A dark blue table with eight columns of settings, one for each lane.](<4/media/more-2.webp>)
+
+*The Advanced page: eight lanes with their own role, range and rhythm.*
 
 For ambient, drone, sleep or focus music that goes on for hours without repeating itself soon. It sends notes to other instruments on eight separate parts.
 
@@ -16,8 +24,8 @@ Sessions can fade in and out on their own. The same variation number gives the s
 
 ## Hear it
 
-- **First light**: [listen](<3/media/first-light.flac>), [the notes](<3/media/singing-bowls.mid>). Single notes drift past, each lane on its own time. Set to: First Light, Play Playing, Clock Free.
-- **Singing bowls**: [listen](<3/media/singing-bowls.flac>), [the notes](<3/media/singing-bowls.mid>). Slow bell tones overlap and never quite repeat. Set to: Singing Bowls, Play Playing, Clock Free.
+- **First light**: [listen](<4/media/first-light.flac>), [the notes](<4/media/singing-bowls.mid>). Single notes drift past, each lane on its own time. Set to: First Light, Play Playing, Clock Free.
+- **Singing bowls**: [listen](<4/media/singing-bowls.flac>), [the notes](<4/media/singing-bowls.mid>). Slow bell tones overlap and never quite repeat. Set to: Singing Bowls, Play Playing, Clock Free.
 
 ## Good for
 
@@ -65,7 +73,7 @@ Sessions can fade in and out on their own. The same variation number gives the s
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/orrery`, revision 3 |
+| Package | `klang/orrery`, revision 4 |
 
 ## Before it is installed
 

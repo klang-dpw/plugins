@@ -4,9 +4,17 @@
 
 **Lines up two recordings of the same source so they add instead of cancel.**
 
-![A dark brushed-metal panel with a Delay knob at the top left, a Phase knob at the top right and three round switches between them. Below, a screen with seven green bars, and large Meter and Analyse buttons.](<3/media/window.webp>)
+![A dark brushed-metal panel with a Delay knob at the top left, a Phase knob at the top right and three round switches between them. Below, a screen with seven green bars, and large Meter and Analyse buttons.](<4/media/window.webp>)
 
 *The green bars show how well the two tracks agree, band by band; the blue lines, how they came in.*
+
+![A black display with a blue cloud of dots and a thin green upright line inside a circle.](<4/media/more-1.webp>)
+
+*The vectorscope: blue is the sound before, green after it was brought into phase.*
+
+![A black display with a blue wave and a green wave beside each other over a grid.](<4/media/more-2.webp>)
+
+*The alignment view shows how far apart two waves are.*
 
 For drums with several microphones, or a bass recorded both direct and through a speaker. Feed it the other track and it helps you match timing, phase and polarity.
 
@@ -55,7 +63,7 @@ An analyse button listens to both and suggests settings for you to try. Then tru
 | Newer versions are looked for at | [github.com/tehguitarist/PhaseAlign](<https://github.com/tehguitarist/PhaseAlign>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/phase-align`, revision 3 |
+| Package | `klang/phase-align`, revision 4 |
 
 ## Good to know
 

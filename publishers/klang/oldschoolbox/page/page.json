@@ -79,6 +79,13 @@
       "alt": "A very dark window with eight voice strips and their knobs at left and right, a green step grid in the middle, two samplers and a master section along the bottom.",
       "credit": "Klang",
       "caption": "The green grid in the middle holds the steps of the voice you have selected."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "The window in blue and orange, with drum channels at both sides and a running pattern of orange steps in the middle.",
+      "credit": "Fabrizio Salmi (MIT)",
+      "caption": "Another of its colour themes, with a pattern running."
     }
   ],
   "sounds": []

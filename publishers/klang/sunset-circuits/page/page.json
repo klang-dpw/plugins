@@ -85,6 +85,27 @@
       "alt": "A charcoal panel with six mode buttons on top, red and blue section headings, a large filter cutoff knob, a green scope, effects and a keyboard below.",
       "credit": "Dusk Audio (GPL-3.0)",
       "caption": "The six buttons along the top turn the panel into different kinds of synthesizer."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "The synth in dark green and turquoise, with a grid of operator knobs at the left.",
+      "credit": "Dusk Audio (GPL-3.0)",
+      "caption": "Prism mode makes its sounds with FM."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The synth in pale grey and orange, with a pattern grid along the bottom.",
+      "credit": "Dusk Audio (GPL-3.0)",
+      "caption": "Acid mode has one voice, and a pattern with slides and accents."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "A dark list of 56 presets in four columns, with coloured labels for their mode.",
+      "credit": "Dusk Audio (GPL-3.0)",
+      "caption": "The preset browser: the colour tells the mode."
     }
   ],
   "sounds": [

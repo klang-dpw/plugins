@@ -4,7 +4,11 @@
 
 **A transparent, visual compressor that also expands and shapes.**
 
-![A near-black window with an orange transfer curve over faint level lines. Small icons run down the left edge and a strip of dark round knobs and buttons lies along the bottom.](<4/media/window.webp>)
+![A dark display with a white wave, a pink line for the reduction, an orange curve and knobs along the bottom.](<5/media/more-1.webp>)
+
+*At work: pink shows how much it turns down, over the curve it follows.*
+
+![A near-black window with an orange transfer curve over faint level lines. Small icons run down the left edge and a strip of dark round knobs and buttons lies along the bottom.](<5/media/window.webp>)
 
 *The orange curve shows the response; the main knobs run along the bottom.*
 
@@ -16,8 +20,8 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 
 ## Hear it
 
-- **Rising drum room**: [without it](<4/media/rising-drum-room-before.flac>), [with it](<4/media/rising-drum-room.flac>). The room rises after each hit. Set to: Threshold -42 dB, Ratio 10, Attack 5, Release 120.
-- **Tightened kit**: [without it](<4/media/tightened-kit-before.flac>), [with it](<4/media/tightened-kit.flac>). Expanding: the quiet ringing between hits drops back. Set to: Compression Direction Expand, Threshold -34 dB, Ratio 2, Attack 1, Release 120.
+- **Rising drum room**: [without it](<5/media/rising-drum-room-before.flac>), [with it](<5/media/rising-drum-room.flac>). The room rises after each hit. Set to: Threshold -42 dB, Ratio 10, Attack 5, Release 120.
+- **Tightened kit**: [without it](<5/media/tightened-kit-before.flac>), [with it](<5/media/tightened-kit.flac>). Expanding: the quiet ringing between hits drops back. Set to: Compression Direction Expand, Threshold -34 dB, Ratio 2, Attack 1, Release 120.
 
 ## See it
 
@@ -70,7 +74,7 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLCompressor](<https://github.com/ZL-Audio/ZLCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/zl-compressor`, revision 4 |
+| Package | `klang/zl-compressor`, revision 5 |
 
 ## Before it is installed
 

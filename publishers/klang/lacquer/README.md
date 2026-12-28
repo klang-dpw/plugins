@@ -4,9 +4,17 @@
 
 **Listens to your mix and sets up a mastering chain to suit it.**
 
-![A pale grey-green window with a large drawn record on the left, six style buttons and three black knobs on the right, a dark loudness panel, and two boxes along the bottom.](<3/media/window.webp>)
+![A pale green window with a black record, a black panel of loudness numbers, and a list of what was done.](<4/media/more-1.webp>)
+
+*After listening to a song, it lists what it did and how loud the result is.*
+
+![A pale grey-green window with a large drawn record on the left, six style buttons and three black knobs on the right, a dark loudness panel, and two boxes along the bottom.](<4/media/window.webp>)
 
 *Pick a style and target at the top; the lower right box lists what was done.*
+
+![A black record with a cream label that reads minus 14 LUFS, with Play and Export below.](<4/media/more-2.webp>)
+
+*The groove is the song itself, and the label its loudness.*
 
 For getting a finished song to a sensible loudness and balance without building a chain yourself. Let it listen on the master bus, or drop a mix file on it and export the master.
 
@@ -60,7 +68,7 @@ You choose one of six styles, a strength and a loudness target, and compare with
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 38 MB |
-| Package | `klang/lacquer`, revision 3 |
+| Package | `klang/lacquer`, revision 4 |
 
 ## Before it is installed
 

@@ -66,6 +66,20 @@
       "alt": "A cream window with a wide pink strip of red and blue bars across the top. Below are three panels of red knobs ringed in blue, labelled Rate, Tone and Play.",
       "credit": "SpaceKidLabs (GPL-3.0-or-later)",
       "caption": "The strip of bars shows each harmonic; the Rate panel at the left does the folding."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "The cream window on its FX page: five effects side by side, Diode, Phaser, Chorus, Delay and Reverb, each with one large red knob.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "The FX page puts five effects in a row after the synth."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The cream window on its MOD page: an LFO, an envelope, drawn steps and a random source, and sliders for what they move.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "The MOD page has eight sources that can move any knob."
     }
   ],
   "sounds": [

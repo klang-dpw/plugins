@@ -65,6 +65,13 @@
       "alt": "A dark window with a blue transfer curve at the left, an orange gain reduction graph in the middle and level meters at the right. Below are six round knobs and two on/off switches.",
       "credit": "Hamelatoire (GPL-3.0)",
       "caption": "The curve and the orange history show how much the level is turned down."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark window with the compression curve, orange gain reduction over a grey wave, and two rows of knobs.",
+      "credit": "Hamelatoire (GPL-3.0)",
+      "caption": "The Advanced view adds knee, lookahead, stereo link and a sidechain filter."
     }
   ],
   "sounds": [

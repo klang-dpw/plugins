@@ -1,0 +1,345 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-equalizer-2",
+  "revision": 5,
+  "product": {
+    "name": "ZL Equalizer 2",
+    "maker": "ZL Audio",
+    "tagline": "A fast, precise dynamic equalizer with up to 24 bands.",
+    "summary": "A modern dynamic equalizer with up to 24 bands, six filter structures and a fluid interface built around the curve.",
+    "description": "ZL Equalizer 2 puts the curve first. Double-click to add a band, drag it into place, and make any band dynamic with its own threshold, attack, release and side-chain filter. Collision detection points out where two signals fight for the same range.\n\nUnder the surface it works in 64-bit floating point with de-cramped filters, so high-frequency curves keep their shape near the top of the spectrum. Choose minimum phase for everyday work, or another structure when phase matters.",
+    "features": [
+      "Up to 24 bands, each static or dynamic",
+      "11 filter types and seven slopes",
+      "Five stereo modes, including mid and side",
+      "Six filter structures, from minimum phase to linear phase",
+      "Side-chain filter per dynamic band",
+      "Collision detection against another track"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ"
+    ],
+    "notes": [
+      "Apple silicon and Intel have separate downloads."
+    ],
+    "goodFor": [
+      "Shaping a full mix on a curve",
+      "Taming a range only when it gets loud",
+      "Finding where two tracks fight",
+      "Treating the middle and sides apart"
+    ],
+    "controls": [
+      {
+        "name": "Freq0",
+        "does": "Moves the first band higher in frequency."
+      },
+      {
+        "name": "Q0",
+        "does": "Makes the first band narrower."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/plugins/zlequalizer2/",
+    "manual": "https://zl-audio.github.io/plugins/zlequalizer2/manual/",
+    "source": "https://github.com/ZL-Audio/ZLEqualizer",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=-YFrfD6jWas",
+        "title": "Bands added and pulled on a guitar loop",
+        "by": "OneLoveProduction",
+        "language": null,
+        "start": 15
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=VzmNqjWfE2Y",
+        "title": "A full tutorial in chapters, from the first band to the dynamics",
+        "by": "Luyu Liu",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLEqualizer/blob/1.4.2/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "4056f95ba57421d5f37e1b32147ff2d63592e34b9a32fa671608c83782175a08",
+      "bytes": 99696,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1200,
+      "alt": "A dark graph with a yellow curve over a grey and purple spectrum, and a panel for the chosen band.",
+      "caption": "A dynamic band at work: the green area is how far it may move.",
+      "credit": "ZL Audio (Apache-2.0)"
+    },
+    {
+      "sha256": "28d6ddd484480fde93306ec9bcf6f6c576ffdb153d260e3afffad82d338ad9a5",
+      "bytes": 32578,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 742,
+      "alt": "A dark window filled by a frequency graph with a thick yellow curve over thinner coloured ones, four coloured dots at its peaks and dip, and a slim bar of settings on top.",
+      "caption": "Each coloured dot is a band, and the yellow line is their combined curve.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "28785f45b051c21bcd263eaba31210c3ca48cb6913b5db8b15c9ad19b53b10bb",
+      "bytes": 788542,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Brighter kit",
+      "alt": "The cymbals open up and the snare gets sharper.",
+      "plugin": "ZL Equalizer 2",
+      "version": "1.4.2",
+      "settings": "Band 1: high shelf at 5 kHz, +9 dB",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "194881719",
+            "name": "Filter Status0",
+            "value": 2,
+            "says": "On"
+          },
+          {
+            "id": "329780399",
+            "name": "Filter Type0",
+            "value": 3,
+            "says": "High Shelf"
+          },
+          {
+            "id": "97695928",
+            "name": "Freq0",
+            "value": 0.6585599184036255,
+            "says": "5000.0"
+          },
+          {
+            "id": "98116753",
+            "name": "Gain0",
+            "value": 0.6499999761581421,
+            "says": "9.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:45717532:5a6c6975"
+      }
+    },
+    {
+      "sha256": "c6b5832fb2b6f088c523a18e8b461746066252ece950fe0ddfafc607fb227840",
+      "bytes": 464206,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "f350b55c87847c4fd3b0a048c3ad9364d1b10ad8e36be68a9102079a198c1842",
+      "bytes": 429444,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Fuller piano",
+      "alt": "The left hand gains weight under the melody.",
+      "plugin": "ZL Equalizer 2",
+      "version": "1.4.2",
+      "settings": "Band 1: low shelf at 300 Hz, +9 dB",
+      "matched": true,
+      "before": "c6b5832fb2b6f088c523a18e8b461746066252ece950fe0ddfafc607fb227840",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "194881719",
+            "name": "Filter Status0",
+            "value": 2,
+            "says": "On"
+          },
+          {
+            "id": "329780399",
+            "name": "Filter Type0",
+            "value": 1,
+            "says": "Low Shelf"
+          },
+          {
+            "id": "97695928",
+            "name": "Freq0",
+            "value": 0.36928030848503113,
+            "says": "300.0"
+          },
+          {
+            "id": "98116753",
+            "name": "Gain0",
+            "value": 0.6499999761581421,
+            "says": "9.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:45717532:5a6c6975"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.4.2",
+    "tag": "1.4.2",
+    "publishedAt": "2026-11-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Equalizer 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Equalizer 2.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 10127062,
+        "reportedVersion": "1.4.2",
+        "components": [
+          {
+            "nativeId": "61756678:45717532:5a6c6975",
+            "name": "ZL Equalizer 2",
+            "plugin": "ZL Equalizer 2"
+          }
+        ]
+      },
+      {
+        "name": "ZL Equalizer 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 10142438,
+        "reportedVersion": "1.4.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c697545717532",
+            "name": "ZL Equalizer 2",
+            "plugin": "ZL Equalizer 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 12899502,
+          "sha256": "734eecee702bdb3d59651618393805fa9d3bbc97fe0df046b4a77090aacad25f",
+          "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-x86-64.dmg"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "dmg",
+          "bytes": 11413507,
+          "sha256": "12122f35b25d3707aac19e83ee9d57a47e7257962c92e40650392bb2e1b95fff",
+          "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-macOS-arm64.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Equalizer 2.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Equalizer 2.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Equalizer 2.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Equalizer 2.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLEqualizer",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLEqualizer"
+      }
+    ]
+  }
+}

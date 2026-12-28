@@ -72,6 +72,20 @@
       "alt": "A dark blue window with coloured orbits around a glowing centre like an atom at the left, and shape knobs, four layer switches and harmony settings at the right.",
       "credit": "Klang",
       "caption": "The orbits are the layers; the count at the top tells when they line up again."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A glowing nucleus of three yellow balls with orange and green orbits of points around it.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "Each orbit is a layer, and they meet again at the fusion."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A dark blue window with four coloured rows of steps and a table of values for each step.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The Layers page: four patterns of different lengths, step by step."
     }
   ],
   "sounds": [

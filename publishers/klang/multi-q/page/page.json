@@ -78,6 +78,27 @@
       "alt": "A black window with a large graph of coloured curves and numbered band points under a white sum curve, level meters at both sides, a row of band frequencies and a strip of knobs at the bottom.",
       "credit": "Klang",
       "caption": "Drag the numbered points; the white line shows what all the bands do together."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark grey equaliser with a column of red, brown, green and blue knobs for each band.",
+      "credit": "Dusk Audio (GPL-3.0)",
+      "caption": "British mode, laid out like a mixing desk."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A blue-green panel with black knobs for boosting and cutting lows and highs.",
+      "credit": "Dusk Audio (GPL-3.0)",
+      "caption": "Tube mode can boost and cut the same low end at once."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "A dark graph with a yellow curve that dips over a spectrum, and knobs for one band below.",
+      "credit": "Dusk Audio (GPL-3.0)",
+      "caption": "A dynamic band dips only when the sound asks for it."
     }
   ],
   "sounds": [

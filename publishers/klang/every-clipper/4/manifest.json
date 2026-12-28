@@ -1,0 +1,311 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/every-clipper",
+  "revision": 4,
+  "product": {
+    "name": "Every Clipper",
+    "maker": "Anotr Fuckn Plugn",
+    "tagline": "Nine ways to clip a sound, side by side and at the same loudness.",
+    "summary": "For finding out which kind of clipping suits a drum bus, a bass or a finished mix. Every mode sits behind the same drive knob, and the level can stay equal so you compare the sound and not the volume.",
+    "description": "The modes run from hard and soft clipping through versions that favour the low end or one side of the wave, to folding shapes for sound design. Morph blends two of them.\n\nYou can listen to only what the clipper takes away, let it match the loudness of the input, and end with a limiter that holds the true peak under zero.",
+    "features": [
+      "Nine modes, and a blend of two",
+      "Equal level while you turn the drive",
+      "Listen to what is removed",
+      "Loudness matching",
+      "Loudness and clipping readouts",
+      "True peak limiter at the end"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Limiter",
+      "Mastering"
+    ],
+    "notes": [
+      "Looks for a new version by itself, at most once a day when its window opens. It asks GitHub and sends nothing about you. Turn it off in the menu under ‘Check for updates automatically’.",
+      "Adds about 8.5 ms of delay."
+    ],
+    "goodFor": [
+      "Taming sharp peaks on a drum bus",
+      "Comparing clipping styles at equal level",
+      "Adding edge to a bass or mix",
+      "Folding synth lines into new shapes"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Pushes the signal harder into the clipper."
+      },
+      {
+        "name": "Mode",
+        "does": "Picks which of the nine kinds of clipping is used."
+      },
+      {
+        "name": "Delta",
+        "does": "Lets you hear only what the clipper takes away."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends more of the clipped sound with the untouched one."
+      },
+      {
+        "name": "Output",
+        "does": "Raises the level after the clipping."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Creme74/Every-Clipper",
+    "manual": "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/docs/manual/Every%20Clipper%20Manual.pdf",
+    "source": "https://github.com/Creme74/Every-Clipper"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/LICENSE",
+      "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/THIRD_PARTY_NOTICES.md",
+      "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/design/fonts/OFL-FiraSans.txt",
+      "https://github.com/Creme74/Every-Clipper/blob/v1.0.1/design/fonts/LICENSE-DejaVu.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Fira Sans font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "DejaVu Sans Mono font",
+        "licence": "Bitstream-Vera"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "4287a368ddcbd6e284b7f1e5e0c810fda7b778f5b1a54323dd69ff6a6912d98f",
+      "bytes": 83246,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1794,
+      "height": 708,
+      "alt": "A brushed grey metal faceplate with two rows of green, yellow and red level lamps, a small green oscilloscope at lower left, four cream knobs, green readouts at right and a red jewel lamp at top right.",
+      "caption": "The scope at lower left draws the clipping curve beside the drive knob.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "eb2da5382436d17fff9b0e839b48634d4addf5fde78a0adcda2e4f203a7fd9af",
+      "bytes": 73192,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1560,
+      "height": 616,
+      "alt": "A pale metal panel with two green level bars, a small round-cornered scope with a wavy curve, and four knobs.",
+      "caption": "In Morph mode it blends two clipping curves; the scope shows the result.",
+      "credit": "Anotr Fuckn Plugn (GPL-3.0)"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "e0afe3eaa4b103910961fc6d2c3a2c63d9440c7a1b840fc0bc6d821e60efe024",
+      "bytes": 784653,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clipped studio drums",
+      "alt": "The hits get flattened and the quieter details come forward.",
+      "plugin": "Every Clipper",
+      "version": "1.0.1",
+      "settings": "Mode Hard K, Drive +24 dB",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357091",
+            "name": "Mode",
+            "value": 1,
+            "says": "Hard K"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 1,
+            "says": "+24.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4576436c:416e4670"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ff9e5fd6ce368645cbfd16b0c8a7d13c40077a78b4d01f49500e62c56c9ae824",
+      "bytes": 789140,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Folded synth",
+      "alt": "The synth line grows new, sharp overtones.",
+      "plugin": "Every Clipper",
+      "version": "1.0.1",
+      "settings": "Mode Foldback, Drive +24 dB",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357091",
+            "name": "Mode",
+            "value": 6,
+            "says": "Foldback"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 1,
+            "says": "+24.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4576436c:416e4670"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2026-11-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Every Clipper",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Every Clipper.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 23774485,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:4576436c:416e4670",
+            "name": "Every Clipper",
+            "plugin": "Every Clipper"
+          }
+        ]
+      },
+      {
+        "name": "Every Clipper.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 23819005,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb416e46704576436c",
+            "name": "Every Clipper",
+            "plugin": "Every Clipper"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 31582840,
+          "sha256": "4243310ed3cd2f2836f461359c59f2aa2a1f9f12491c8a3b0f7a8a3f7192b5f7",
+          "url": "https://github.com/Creme74/Every-Clipper/releases/download/v1.0.1/Every-Clipper-1.0.1.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Every Clipper.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Every Clipper.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Creme74/Every-Clipper",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Creme74/Every-Clipper"
+      }
+    ]
+  }
+}

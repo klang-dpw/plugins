@@ -4,7 +4,11 @@
 
 **Strings and tubes that only exist as mathematics.**
 
-![A dark window with exciter knobs down the left, a grid of eight resonators in the middle, envelopes and curves below and effects down the right, with purple accents.](<3/media/window.webp>)
+![A black window with a table of numbers in rainbow colours in the middle and knobs and curves around it.](<4/media/more-1.webp>)
+
+*Eight resonators, a colour for each, with their pitch, decay and filters.*
+
+![A dark window with exciter knobs down the left, a grid of eight resonators in the middle, envelopes and curves below and effects down the right, with purple accents.](<4/media/window.webp>)
 
 *The middle grid sets eight resonators; the sources that strike them are on the left.*
 
@@ -16,9 +20,9 @@ It follows MPE controllers, so pressing or sliding a finger bends the resonance 
 
 ## Hear it
 
-- **Wooden bells**: [listen](<3/media/wooden-bells.flac>), [the notes](<3/media/wooden-bells.mid>). High notes struck and left to ring. Set to: Wooden Bells.
-- **Plain bass**: [listen](<3/media/plain-bass.flac>), [the notes](<3/media/plain-bass.mid>). A round bass line with room between the notes. Set to: Simple Bass.
-- **Modal keys**: [listen](<3/media/modal-keys.flac>), [the notes](<3/media/modal-keys.mid>). Seventh chords with a small melody on resonators. Set to: Modal Keys.
+- **Wooden bells**: [listen](<4/media/wooden-bells.flac>), [the notes](<4/media/wooden-bells.mid>). High notes struck and left to ring. Set to: Wooden Bells.
+- **Plain bass**: [listen](<4/media/plain-bass.flac>), [the notes](<4/media/plain-bass.mid>). A round bass line with room between the notes. Set to: Simple Bass.
+- **Modal keys**: [listen](<4/media/modal-keys.flac>), [the notes](<4/media/modal-keys.mid>). Seventh chords with a small melody on resonators. Set to: Modal Keys.
 
 ## See it
 
@@ -67,7 +71,7 @@ It follows MPE controllers, so pressing or sliding a finger bends the resonance 
 | Newer versions are looked for at | [github.com/gabrielsoule/resonarium](<https://github.com/gabrielsoule/resonarium>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 68 MB |
-| Package | `klang/resonarium`, revision 3 |
+| Package | `klang/resonarium`, revision 4 |
 
 ## Good to know
 

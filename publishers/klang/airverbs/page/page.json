@@ -69,6 +69,20 @@
       "alt": "A dark grey window with four panels of coloured knobs, one in each corner, around a black screen where four glowing stars surround a grid and a small ring. Rows of larger knobs and buttons run along the bottom.",
       "credit": "Klang",
       "caption": "Four reverbs sit in the corners; drag the ring on the middle screen to move between them."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A tall dark panel with two LFOs and an envelope follower, each with a wave, a Moves menu and a depth knob.",
+      "credit": "mtyas (Unlicense)",
+      "caption": "Two LFOs and a follower can move the reverb's own knobs while it rings."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A graph of three falling lines, for the lows, mids and highs, with the time each takes to fade.",
+      "credit": "mtyas (Unlicense)",
+      "caption": "The decay graph shows how long lows, mids and highs ring, and you can drag it."
     }
   ],
   "sounds": [

@@ -60,6 +60,13 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark display with an orange wave of sharp hits inside a larger blue wave.",
+      "credit": "ZL Audio (Apache-2.0)",
+      "caption": "Split into hits, in orange, and what rings on, in blue."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A very dark window with an empty frequency grid and a row of small icons and view names along the top.",

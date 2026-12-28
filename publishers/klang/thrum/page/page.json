@@ -76,6 +76,27 @@
       "alt": "A dark window with a fretboard with lit orange finger positions on top, a red solid-body electric guitar at the left and guitar, string and pickup controls at the right.",
       "credit": "Klang",
       "caption": "The fretboard on top lights up where the virtual player puts their fingers."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "An amplifier on a tall speaker cabinet in 3D, with a microphone in front of it, and orange buttons at the right.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The amp and cabinet; the microphone can be moved over the speaker."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "Thirteen guitar pedals in different colours, an amp and a cabinet in two rows, with the knobs of a delay below.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The pedalboard, in the order the sound goes through it."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "An orange guitar in 3D under a fretboard, with knobs for strings and pickups at the right.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "Another guitar of the six, with a chord on the fretboard."
     }
   ],
   "sounds": [

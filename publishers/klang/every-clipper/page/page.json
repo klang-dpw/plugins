@@ -65,6 +65,13 @@
       "alt": "A brushed grey metal faceplate with two rows of green, yellow and red level lamps, a small green oscilloscope at lower left, four cream knobs, green readouts at right and a red jewel lamp at top right.",
       "credit": "Klang",
       "caption": "The scope at lower left draws the clipping curve beside the drive knob."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A pale metal panel with two green level bars, a small round-cornered scope with a wavy curve, and four knobs.",
+      "credit": "Anotr Fuckn Plugn (GPL-3.0)",
+      "caption": "In Morph mode it blends two clipping curves; the scope shows the result."
     }
   ],
   "sounds": [

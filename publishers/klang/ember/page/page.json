@@ -60,6 +60,13 @@
       "alt": "A dark window with an orange spectrum split into numbered bands across the top. Below are a panel for each of three bands with drive knobs, and a narrow modulation strip.",
       "credit": "Klang",
       "caption": "Drag the dividers in the spectrum to set the bands; each band's controls sit below."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A black and orange window with an orange spectrum split into five bands, each with a large Drive knob.",
+      "credit": "EmberAudio (GPL-3.0)",
+      "caption": "Five bands, each with its own kind of distortion and drive."
     }
   ],
   "sounds": [

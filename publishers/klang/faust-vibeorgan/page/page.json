@@ -71,6 +71,13 @@
       "alt": "A dark brown console with three boxes of cream and brown stop buttons, coupler bars, two manuals and a pedalboard, and a row of round knobs along the bottom.",
       "credit": "Klang",
       "caption": "Click the stops in the three boxes; the knobs below set the church and tremulant."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A brown organ console with stops for Great, Swell and Pedal, some of them drawn, and three keyboards with keys held down.",
+      "credit": "GRAME (GPL-3.0)",
+      "caption": "A French romantic organ of two manuals, with its stops drawn and notes sounding."
     }
   ],
   "sounds": [

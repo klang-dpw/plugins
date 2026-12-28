@@ -4,9 +4,21 @@
 
 **Six vintage kinds of synthesizer behind one panel.**
 
-![A charcoal panel with six mode buttons on top, red and blue section headings, a large filter cutoff knob, a green scope, effects and a keyboard below.](<3/media/window.webp>)
+![A charcoal panel with six mode buttons on top, red and blue section headings, a large filter cutoff knob, a green scope, effects and a keyboard below.](<4/media/window.webp>)
 
 *The six buttons along the top turn the panel into different kinds of synthesizer.*
+
+![The synth in dark green and turquoise, with a grid of operator knobs at the left.](<4/media/more-1.webp>)
+
+*Prism mode makes its sounds with FM.*
+
+![The synth in pale grey and orange, with a pattern grid along the bottom.](<4/media/more-2.webp>)
+
+*Acid mode has one voice, and a pattern with slides and accents.*
+
+![A dark list of 56 presets in four columns, with coloured labels for their mode.](<4/media/more-3.webp>)
+
+*The preset browser: the colour tells the mode.*
 
 For warm pads in one song and a squelching bass line in the next. Six buttons along the top each turn it into another instrument, from an early polysynth to glassy digital FM.
 
@@ -16,9 +28,9 @@ Below them all lie an arpeggiator, a table for routing movement from anything to
 
 ## Hear it
 
-- **Analog string bed**: [listen](<3/media/analog-string-bed.flac>), [the notes](<3/media/analog-string-bed.mid>). Long chords swell and move by steps. Set to: Analog Strings.
-- **Squelching acid line**: [listen](<3/media/squelching-acid-line.flac>), [the notes](<3/media/squelching-acid-line.mid>). The filter chirps on accents and notes slide. Set to: Acid Squelch.
-- **Glass chimes**: [listen](<3/media/glass-chimes.flac>), [the notes](<3/media/glass-chimes.mid>). High notes ring out one after another. Set to: Glass Bells.
+- **Analog string bed**: [listen](<4/media/analog-string-bed.flac>), [the notes](<4/media/analog-string-bed.mid>). Long chords swell and move by steps. Set to: Analog Strings.
+- **Squelching acid line**: [listen](<4/media/squelching-acid-line.flac>), [the notes](<4/media/squelching-acid-line.mid>). The filter chirps on accents and notes slide. Set to: Acid Squelch.
+- **Glass chimes**: [listen](<4/media/glass-chimes.flac>), [the notes](<4/media/glass-chimes.mid>). High notes ring out one after another. Set to: Glass Bells.
 
 ## See it
 
@@ -71,7 +83,7 @@ Below them all lie an arpeggiator, a table for routing movement from anything to
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/sunset-circuits`, revision 3 |
+| Package | `klang/sunset-circuits`, revision 4 |
 
 ## Before it is installed
 

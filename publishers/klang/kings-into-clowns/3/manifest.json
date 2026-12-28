@@ -1,0 +1,321 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kings-into-clowns",
+  "revision": 3,
+  "product": {
+    "name": "Kings into Clowns",
+    "maker": "mtyas",
+    "tagline": "Breath, ringing strings and glass that dissolve into a haze.",
+    "summary": "For bowed strings, glass and bells that dissolve into a haze. One part makes a breath or a strike, the next rings like a string or a plate, and the last catches a few seconds and scatters them.",
+    "description": "Nearly every dial can be moved by three slow waves, three envelopes and a small melody maker that repeats itself with changes. A large living picture shows the sound, and you can strum it or drag through time in it.\n\nIt can also take a track’s own sound and let that ring the body and the cloud. Deeper inside are your own samples, tunings and waves, and a pad that blends four patches.",
+    "features": [
+      "Twelve voices for the breath",
+      "Six ringing bodies",
+      "Four kinds of cloud, with freeze",
+      "Three LFOs, three envelopes and a melody maker",
+      "Works as an effect too",
+      "Tunings, MPE and separate outputs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Physical modelling",
+      "Ambient"
+    ],
+    "notes": [
+      "The version is 0.78: the maker does not call it finished yet."
+    ],
+    "goodFor": [
+      "Bowed strings that melt into mist",
+      "Glass and bell tones for slow scenes",
+      "Evolving textures from a single held chord",
+      "Letting a track's sound ring and scatter"
+    ],
+    "controls": [
+      {
+        "name": "Voice Model",
+        "does": "Chooses what kind of breath or strike sets the sound going."
+      },
+      {
+        "name": "Resonator Model",
+        "does": "Chooses the body that rings, such as strings, a bell or a plate."
+      },
+      {
+        "name": "Rings Brightness",
+        "does": "Makes the ringing body brighter."
+      },
+      {
+        "name": "Cloud Mix",
+        "does": "Lets more of the scattered cloud into the sound."
+      },
+      {
+        "name": "Cloud Feedback",
+        "does": "Feeds the cloud back into itself so it lingers longer."
+      },
+      {
+        "name": "Cloud Freeze",
+        "does": "Holds what the cloud has caught, so it keeps sounding."
+      },
+      {
+        "name": "Space Reverb",
+        "does": "Adds more room around the sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://mtyas.com",
+    "manual": "https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/Kings-into-Clowns"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/LICENSE",
+      "https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Matthew Tyas (mtyas)",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Eurorack module code by Émilie Gillet",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "4eabbf861775ef13af418b81ef70f59ba20da642522d17b3176dcbc972e15e6a",
+      "bytes": 205438,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2560,
+      "height": 1600,
+      "alt": "A night-blue window. A large picture shows an orange ring, a green ring and a blue waveform; below are three panels of dials and a strip of modulators.",
+      "caption": "Across the top the sound travels from breath to body to sky, with the dials for each below.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "4ffb31a624a080bc1c7b29415c521043b9912d4fc7e04a531aadbf6cf6a0ba9a",
+      "bytes": 85856,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 820,
+      "alt": "A dark blue window with rows of round knobs, a pattern of dots, and a square pad with two patches on it.",
+      "caption": "The Workshop view has a pattern that plays itself and a pad that blends two patches.",
+      "credit": "mtyas (MIT)"
+    },
+    {
+      "sha256": "251d8952bc0c03f2a2354d04c37112e5b144c200039058c1cb7fddf918a37bf2",
+      "bytes": 1196900,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Glass cathedral",
+      "alt": "Each struck note rings on and drifts into a haze.",
+      "plugin": "Kings into Clowns",
+      "version": "0.78",
+      "settings": "II. Cathedral of Glass & Iron",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": "II. Cathedral of Glass & Iron",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:4b69436c:4d747961"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "727eb7842527738885d15a6c21e7f0329eb2b65abcdb3123d998e93f10f99031",
+      "bytes": 1038618,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Frozen cello",
+      "alt": "The bowed line leaves a fog behind it.",
+      "plugin": "Kings into Clowns",
+      "version": "0.78",
+      "settings": "IV. Bowed Cello in Subzero Fog",
+      "matched": true,
+      "before": null,
+      "notes": "aeb479a41e3fc98546d0b04b04dffb306cc2cf3f4359184b719077503723e22b",
+      "start": {
+        "program": "IV. Bowed Cello in Subzero Fog",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:4b69436c:4d747961"
+      }
+    },
+    {
+      "sha256": "aeb479a41e3fc98546d0b04b04dffb306cc2cf3f4359184b719077503723e22b",
+      "bytes": 241,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.78",
+    "tag": "v0.78",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Kings into Clowns",
+        "kind": "instrument",
+        "presets": {
+          "count": 8,
+          "names": [
+            "I. Kyoto Rain on Cedar Strings",
+            "II. Cathedral of Glass & Iron",
+            "III. Generative Deja-Vu Loom",
+            "IV. Bowed Cello in Subzero Fog",
+            "V. West-Coast Buchla Wavefold",
+            "VI. Spectral Memory Archive",
+            "VII. External Audio → Rings & Clouds FX",
+            "VIII. Standalone Rings Modal Marimba"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Kings into Clowns.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 22276775,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.kingsintoclowns",
+            "name": "Kings into Clowns",
+            "plugin": "Kings into Clowns"
+          }
+        ]
+      },
+      {
+        "name": "Kings into Clowns.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22288615,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4b69436c:4d747961",
+            "name": "Kings into Clowns",
+            "plugin": "Kings into Clowns"
+          }
+        ]
+      },
+      {
+        "name": "Kings into Clowns.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22897973,
+        "reportedVersion": "0.78.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d7479614b69436c",
+            "name": "Kings into Clowns",
+            "plugin": "Kings into Clowns"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 32005230,
+          "sha256": "4f0b1f881d35cdacf679b328c068fc7ee0df4f155fae190a3aa3b89649ebfd23",
+          "url": "https://github.com/mtyas/Kings-into-Clowns/releases/download/v0.78/Kings-into-Clowns-v0.78-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Kings into Clowns.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kings into Clowns.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kings into Clowns.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/Kings-into-Clowns",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/Kings-into-Clowns"
+      }
+    ]
+  }
+}

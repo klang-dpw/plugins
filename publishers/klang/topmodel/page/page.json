@@ -75,6 +75,13 @@
       "alt": "A dark window with a drawn vibrating line across the top, below it panels for exciter, resonator, body, pickup, preamp, modulation and reverb with coloured knobs and graphs, and a keyboard.",
       "credit": "Klang",
       "caption": "The top drawing shows the vibrating body, with the hammer and pickup marked on it."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark window with a blue string, a hammer and a pickup, and panels for body, preamp, tape delay and reverb.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "A string struck by a hammer, with the body, pickup and effects that follow it."
     }
   ],
   "sounds": [

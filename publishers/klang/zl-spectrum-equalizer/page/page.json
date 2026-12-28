@@ -63,6 +63,13 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark graph with a yellow curve that follows small ripples over a grey and purple spectrum.",
+      "credit": "ZL Audio (Apache-2.0)",
+      "caption": "Its bands react to the spectrum in fine detail, as the ripples on the curve show."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A nearly black graph with a thick orange curve over thin coloured band curves and four coloured dots, a frequency scale below and a small toolbar on top.",

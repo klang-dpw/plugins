@@ -1,0 +1,316 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/default-distortion",
+  "revision": 4,
+  "product": {
+    "name": "default_distortion",
+    "maker": "icanseesounds",
+    "tagline": "Thirty kinds of distortion, on the whole sound or band by band.",
+    "summary": "For anything from a little warmth on a voice to drums torn to pieces. Pick one of 30 kinds, drive it, and decide which part of the sound it touches.",
+    "description": "The list goes from soft clipping, tube and tape to folding, bit crushing and feedback. You can split the sound into bands and give each its own drive, or treat only the middle or the sides, or only the hits or the sustain.\n\nAutomatic gain keeps the level about where it was, so you hear the change in tone instead of the change in loudness. Oversampling is there when the edges get harsh.",
+    "features": [
+      "30 distortion kinds",
+      "Multiband mode",
+      "Mid and side or hit and sustain routing",
+      "Two automatic gain modes",
+      "Oversampling"
+    ],
+    "categories": [
+      "Distortion",
+      "Saturation",
+      "Lo-fi"
+    ],
+    "notes": [
+      "Looks for a new version about once a week by asking the maker’s release page. There is no switch to turn this off."
+    ],
+    "goodFor": [
+      "A little warmth on a thin voice",
+      "Tearing drums to pieces",
+      "Dirt on one band, leaving the rest"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Chooses which of the thirty kinds of distortion shapes the sound."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the sound harder into the distortion."
+      },
+      {
+        "name": "Tone",
+        "does": "Changes the tonal balance of the distorted sound."
+      },
+      {
+        "name": "Asymmetry",
+        "does": "Shapes the two halves of the wave more unequally."
+      },
+      {
+        "name": "Multiband Band Count",
+        "does": "Sets how many bands multiband mode splits the sound into."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the distorted sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://default-audio.github.io/",
+    "manual": null,
+    "source": "https://github.com/lsooxlla8/default_distortion"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/LICENSE.md",
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/LICENSES/AGPL-3.0.txt",
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/LICENSES/GPL-3.0.txt",
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/LICENSES/OFL-JetBrainsMono.txt",
+      "https://github.com/lsooxlla8/default_distortion/blob/v0.9.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Clipping code from an open-source synthesizer",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "Tape hysteresis code by Jatin Chowdhury and contributors",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "JetBrains Mono",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "92b4d435a37b858011a39b80040c4773d3c05c5085006a87041d17f732ffd728",
+      "bytes": 39578,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1620,
+      "height": 716,
+      "alt": "A black and white window of square blocks: the distortion kind at the top, a grid of small sliders at the left, level meters, a curve at the right and a bottom strip.",
+      "caption": "The curve at the right shows how the chosen distortion bends the signal.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "c84dded5fcce6daee25ff509c4a95dea6fb4d3d7953d2797aa3ad718ce50aece",
+      "bytes": 53514,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1944,
+      "height": 1350,
+      "alt": "The black and white window opened up, with a curve at the upper right and four frequency bands across the bottom.",
+      "caption": "In multiband mode, each band gets its own share of the distortion.",
+      "credit": "icanseesounds (AGPL-3.0)"
+    },
+    {
+      "sha256": "f9cd5bcecaba5de4eeb42e1640afadb6af9ff68722adea8cd668f67c65dd4285",
+      "bytes": 194883,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "359543b4d01a237ac7697dcbbcd1806bc57093952c020c8374eb60e0f2997a62",
+      "bytes": 228475,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tube bass",
+      "alt": "The bass notes gain a rough edge.",
+      "plugin": "default_distortion",
+      "version": "0.9.0",
+      "settings": "Mode Triode Stage, Drive 18 dB",
+      "matched": true,
+      "before": "f9cd5bcecaba5de4eeb42e1640afadb6af9ff68722adea8cd668f67c65dd4285",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357091",
+            "name": "Mode",
+            "value": 3,
+            "says": "Triode Stage"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.5,
+            "says": "18.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44647374:49637373"
+      }
+    },
+    {
+      "sha256": "ccc22816d270ec620e67b34a18f046d41aa2c5b13a7584085d9143aead72270a",
+      "bytes": 538261,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b8ab091f3bc03820148c42472b7af5650be11664fb500a05594101f4d91ce2d2",
+      "bytes": 562684,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Folded drums",
+      "alt": "The hits fold over themselves into a rough buzz.",
+      "plugin": "default_distortion",
+      "version": "0.9.0",
+      "settings": "Mode Topology Fold, Drive 20 dB",
+      "matched": true,
+      "before": "ccc22816d270ec620e67b34a18f046d41aa2c5b13a7584085d9143aead72270a",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357091",
+            "name": "Mode",
+            "value": 16,
+            "says": "Topology Fold"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.5555555820465088,
+            "says": "20.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44647374:49637373"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.9.0",
+    "tag": "v0.9.0",
+    "publishedAt": "2026-09-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "default_distortion",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "default_distortion.component",
+        "format": "AU",
+        "minimumMacos": "14.0",
+        "bytes": 25673075,
+        "reportedVersion": "0.9.0",
+        "components": [
+          {
+            "nativeId": "61756678:44647374:49637373",
+            "name": "default_distortion",
+            "plugin": "default_distortion"
+          }
+        ]
+      },
+      {
+        "name": "default_distortion.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.0",
+        "bytes": 26298039,
+        "reportedVersion": "0.9.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4963737344647374",
+            "name": "default_distortion",
+            "plugin": "default_distortion"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 29490428,
+          "sha256": "d35a7bb2a043299732c8bfc0d023d21799ff52877ef83ffa6e7be848e37cd300",
+          "url": "https://github.com/lsooxlla8/default_distortion/releases/download/v0.9.0/default_distortion-0.9.0-macOS-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "default_distortion.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "default_distortion.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/lsooxlla8/default_distortion",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/lsooxlla8/default_distortion"
+      }
+    ]
+  }
+}

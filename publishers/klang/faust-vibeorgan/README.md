@@ -4,9 +4,13 @@
 
 **Ten pipe organs, each in its own church, computed pipe by pipe.**
 
-![A dark brown console with three boxes of cream and brown stop buttons, coupler bars, two manuals and a pedalboard, and a row of round knobs along the bottom.](<3/media/window.webp>)
+![A dark brown console with three boxes of cream and brown stop buttons, coupler bars, two manuals and a pedalboard, and a row of round knobs along the bottom.](<4/media/window.webp>)
 
 *Click the stops in the three boxes; the knobs below set the church and tremulant.*
+
+![A brown organ console with stops for Great, Swell and Pedal, some of them drawn, and three keyboards with keys held down.](<4/media/more-1.webp>)
+
+*A French romantic organ of two manuals, with its stops drawn and notes sounding.*
 
 For organ parts that need a real instrument’s stops and a real building around it. Choose an organ, from an Italian one of 1600 to a French one of 1960, pull some stops and play.
 
@@ -16,8 +20,8 @@ Each MIDI channel plays one keyboard of the organ, and the pedal has its own. Th
 
 ## Hear it
 
-- **Baroque voices**: [listen](<3/media/baroque-voices.flac>), [the notes](<3/media/baroque-voices.mid>). Three voices answering each other in a North German organ. Set to: Organ North German Baroque 1690.
-- **Symphonic chords**: [listen](<3/media/symphonic-chords.flac>), [the notes](<3/media/symphonic-chords.mid>). Long chords and the church around them on a French organ. Set to: Organ French Symphonic 1880, Church 3.
+- **Baroque voices**: [listen](<4/media/baroque-voices.flac>), [the notes](<4/media/baroque-voices.mid>). Three voices answering each other in a North German organ. Set to: Organ North German Baroque 1690.
+- **Symphonic chords**: [listen](<4/media/symphonic-chords.flac>), [the notes](<4/media/symphonic-chords.mid>). Long chords and the church around them on a French organ. Set to: Organ French Symphonic 1880, Church 3.
 
 ## Good for
 
@@ -65,7 +69,7 @@ Each MIDI channel plays one keyboard of the organ, and the pedal has its own. Th
 | Newer versions are looked for at | [github.com/sletz/faust-vibeorgan](<https://github.com/sletz/faust-vibeorgan>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 50 MB |
-| Package | `klang/faust-vibeorgan`, revision 3 |
+| Package | `klang/faust-vibeorgan`, revision 4 |
 
 ## Before it is installed
 

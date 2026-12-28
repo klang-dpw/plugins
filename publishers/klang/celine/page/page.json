@@ -52,6 +52,13 @@
       "alt": "A dark drawing sheet with a white list of parts at the left, a small circuit of a resistor, two diodes and a volume pot in the middle, shortcut help at the right and knobs along the bottom.",
       "credit": "Klang",
       "caption": "Pick parts at the left, wire them on the sheet, and play your knobs along the bottom."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark drawing board with a small diode circuit, a list of parts on the left, and a scope with two waves below.",
+      "credit": "Céline Audio (AGPL-3.0-only)",
+      "caption": "Probes on the circuit show the wave going in and coming out."
     }
   ],
   "sounds": []

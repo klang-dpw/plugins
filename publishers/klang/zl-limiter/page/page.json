@@ -56,6 +56,13 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark display with a grey wave under a red line, with loudness numbers at the right.",
+      "credit": "ZL Audio (Apache-2.0)",
+      "caption": "Red shows what the limiter catches; true peak and loudness stand at the right."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A nearly black window with a toolbar for ceiling and oversampling, a large empty display with level lines, and a small panel of five round knobs at the lower left.",

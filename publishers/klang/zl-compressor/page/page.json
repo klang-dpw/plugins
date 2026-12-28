@@ -79,6 +79,13 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark display with a white wave, a pink line for the reduction, an orange curve and knobs along the bottom.",
+      "credit": "ZL Audio (Apache-2.0)",
+      "caption": "At work: pink shows how much it turns down, over the curve it follows."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A near-black window with an orange transfer curve over faint level lines. Small icons run down the left edge and a strip of dark round knobs and buttons lies along the bottom.",

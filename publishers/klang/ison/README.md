@@ -4,9 +4,17 @@
 
 **A choir that holds one long note for you to sing or play over.**
 
-![A grid of fifteen small dark screens with round knobs under each, showing wave drawings, spectra, breathing bars, a sequencer and a piano keyboard in orange, teal, purple, green and yellow.](<2/media/window.webp>)
+![A dark brown and grey window with two voices, a vowel display, a space section and a slow LFO curve, in D Dorian.](<3/media/more-1.webp>)
 
-*Each small screen is one page, from the two voices to the sequencer, effects and scale.*
+*Two droning voices, their vowels and the space around them, on one page.*
+
+![The same window with a row of eight chord steps, the second one lit, under a list of chord patterns.](<3/media/more-2.webp>)
+
+*The chord sequencer moves the drone through up to eight chords.*
+
+![The first page again in sand and beige.](<3/media/more-3.webp>)
+
+*A light, desert-coloured theme.*
 
 For drones under a voice, a flute or a quiet improvisation. A swarm of soft oscillators and a small choir of singers hold the note, and move slowly on their own.
 
@@ -16,8 +24,8 @@ Three slow modulators can move any knob, and a sequencer of eight steps changes 
 
 ## Hear it
 
-- **Held drone**: [listen](<2/media/held-drone.flac>), [the notes](<2/media/held-drone.mid>). The voices cross over when the held note changes.
-- **Stepping chords**: [listen](<2/media/stepping-chords.flac>), [the notes](<2/media/stepping-chords.mid>). The sequencer moves the choir from chord to chord. Set to: Seq on 1, Seq BPM 100.0, Glide 1.00.
+- **Held drone**: [listen](<3/media/held-drone.flac>), [the notes](<3/media/held-drone.mid>). The voices cross over when the held note changes.
+- **Stepping chords**: [listen](<3/media/stepping-chords.flac>), [the notes](<3/media/stepping-chords.mid>). The sequencer moves the choir from chord to chord. Set to: Seq On, Seq BPM 100, Glide 1.
 
 ## Good for
 
@@ -66,7 +74,7 @@ Three slow modulators can move any knob, and a sequencer of eight steps changes 
 | Newer versions are looked for at | [github.com/Akashic-Trance-Machines/Ison](<https://github.com/Akashic-Trance-Machines/Ison>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/ison`, revision 2 |
+| Package | `klang/ison`, revision 3 |
 
 ## Before it is installed
 

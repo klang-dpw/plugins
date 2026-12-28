@@ -71,6 +71,13 @@
       "alt": "A pale window with sixteen wavy lines stacked across it, the top one orange and the rest black. A long row of vertical sliders in groups runs along the bottom.",
       "credit": "SpaceKidLabs (GPL-3.0-or-later)",
       "caption": "Each line is one harmonic; the Twist sliders at the lower left move them."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "The cream window with wavy lines above and five effect cards below: Diode, Tape, Chorus, Möbius and Delay.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "Its Effects page holds five effects, each with its own small drawing."
     }
   ],
   "sounds": [

@@ -1,0 +1,59 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "cc0027e19ba30b19e4ba49a7e6c0295d42682183bd69576d41388f3ffdf96fc7",
+      "key": "63693035d8c696b85b0954ac27e98bc0ae2497b7717474e9fbfda958fa683f62",
+      "material": {
+        "name": "organ-gospel.mid",
+        "sha256": "cc1f81a0bf86dc27eeb5996aaad9ab3fff672ad5d3942cd26a1975225404e256",
+        "from": 0,
+        "seconds": 9.23076923076923
+      },
+      "format": "AU",
+      "nativeId": "61756d75:4f766c72:5363686d",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 3.405
+      },
+      "madeWith": "klang-feed 0.1.5"
+    },
+    {
+      "sha256": "01fa60cc4150ae9c4a5a27b38e4503b12a630f517355ed14a82c8ebe8aa6e6b8",
+      "key": "d13c8a5de2cf6a969aea4ef97b564ef83e28dfaf0e95930f32eeb1072f3e511d",
+      "material": {
+        "name": "organ-hall.mid",
+        "sha256": "68db132c48ae13ec57b2bfe207624a83f65526a3037e8d9a5a57be7a91e955d2",
+        "from": 0,
+        "seconds": 9.090909090909092
+      },
+      "format": "AU",
+      "nativeId": "61756d75:4f766c72:5363686d",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 6.773
+      },
+      "madeWith": "klang-feed 0.1.5"
+    },
+    {
+      "sha256": "2de374251076c4083694d81541b298535dfca2731b5f097bf42fab84b35247ba",
+      "key": "53d80a245673723d9f9c56a1f4b4ec20f443af78d86d12db82651e9a871ab981",
+      "material": {
+        "name": "stabs.mid",
+        "sha256": "9b839853e95645cc1deb2762fab038e7a2a2d362664fbfb330462a9f12d97017",
+        "from": 0,
+        "seconds": 7.164179104477612
+      },
+      "format": "AU",
+      "nativeId": "61756d75:4f766c72:5363686d",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 13.688
+      },
+      "madeWith": "klang-feed 0.1.5"
+    }
+  ]
+}

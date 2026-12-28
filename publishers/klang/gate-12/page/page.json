@@ -80,6 +80,13 @@
       "alt": "A black window with orange buttons, a row of numbered patterns and seven round knobs. The lower half is a large grid with a white triangular volume shape drawn on it.",
       "credit": "Klang",
       "caption": "The line on the grid is the volume over time; drag its points to reshape it."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark window with a zigzag line that gets smaller from left to right, over an orange wave.",
+      "credit": "tiagolr (GPL-3.0)",
+      "caption": "A pattern at work: the line is the volume over one bar."
     }
   ],
   "sounds": [

@@ -70,6 +70,13 @@
       "alt": "A three-dimensional electric piano with a gold lid and black case on thin chrome legs, a pedal below, standing on a curving rainbow stripe in a dark room.",
       "credit": "ytkimirti (AGPL-3.0)",
       "caption": "The whole piano in the live view, with its keys, legs and pedal."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A blue and wood electric piano in 3D on thin legs, on a rainbow-coloured floor.",
+      "credit": "ytkimirti (AGPL-3.0)",
+      "caption": "The second piano, whose hammers strike steel reeds."
     }
   ],
   "sounds": [

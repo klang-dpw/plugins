@@ -4,7 +4,11 @@
 
 **A true-peak limiter with a clear view of every peak.**
 
-![A nearly black window with a toolbar for ceiling and oversampling, a large empty display with level lines, and a small panel of five round knobs at the lower left.](<3/media/window.webp>)
+![A dark display with a grey wave under a red line, with loudness numbers at the right.](<4/media/more-1.webp>)
+
+*Red shows what the limiter catches; true peak and loudness stand at the right.*
+
+![A nearly black window with a toolbar for ceiling and oversampling, a large empty display with level lines, and a small panel of five round knobs at the lower left.](<4/media/window.webp>)
 
 *Ceiling is set at the top; lookahead, recovery, attack and release sit at the lower left.*
 
@@ -16,8 +20,8 @@ The project is young and still changing, so treat it as a promising preview and 
 
 ## Hear it
 
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). Peaks are held while the quieter sounds come up. Set to: Input Gain 20.
-- **Club mix**: [without it](<3/media/club-mix-before.flac>), [with it](<3/media/club-mix.flac>). The full mix turns denser and the hits flatten. Set to: Input Gain 18, Release 30.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). Peaks are held while the quieter sounds come up. Set to: Input Gain 20.
+- **Club mix**: [without it](<4/media/club-mix-before.flac>), [with it](<4/media/club-mix.flac>). The full mix turns denser and the hits flatten. Set to: Input Gain 18, Release 30.
 
 ## Good for
 
@@ -60,7 +64,7 @@ The project is young and still changing, so treat it as a promising preview and 
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLLimiter](<https://github.com/ZL-Audio/ZLLimiter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/zl-limiter`, revision 3 |
+| Package | `klang/zl-limiter`, revision 4 |
 
 ## Before it is installed
 

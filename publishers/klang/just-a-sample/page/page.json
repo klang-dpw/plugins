@@ -67,6 +67,13 @@
       "alt": "A light window with a large black waveform of drum hits on pale yellow, a small overview strip under it, and a top row with tuning, attack, release, playback, loop and volume controls.",
       "credit": "Klang",
       "caption": "The large waveform shows the loaded sound, with tuning, envelope and loop controls above it."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A pale yellow window with a black wave and the word Recording in the middle.",
+      "credit": "Binyamin Friedman (MIT)",
+      "caption": "It can record a sample straight into itself."
     }
   ],
   "sounds": []

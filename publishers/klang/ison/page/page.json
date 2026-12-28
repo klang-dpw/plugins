@@ -67,11 +67,25 @@
   },
   "pictures": [
     {
-      "file": "window.webp",
+      "file": "more-1.webp",
       "role": "interface",
-      "alt": "A grid of fifteen small dark screens with round knobs under each, showing wave drawings, spectra, breathing bars, a sequencer and a piano keyboard in orange, teal, purple, green and yellow.",
+      "alt": "A dark brown and grey window with two voices, a vowel display, a space section and a slow LFO curve, in D Dorian.",
       "credit": "Akashic Trance Machines (MPL-2.0)",
-      "caption": "Each small screen is one page, from the two voices to the sequencer, effects and scale."
+      "caption": "Two droning voices, their vowels and the space around them, on one page."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The same window with a row of eight chord steps, the second one lit, under a list of chord patterns.",
+      "credit": "Akashic Trance Machines (MPL-2.0)",
+      "caption": "The chord sequencer moves the drone through up to eight chords."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "The first page again in sand and beige.",
+      "credit": "Akashic Trance Machines (MPL-2.0)",
+      "caption": "A light, desert-coloured theme."
     }
   ],
   "sounds": [

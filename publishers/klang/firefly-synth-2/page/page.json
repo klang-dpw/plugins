@@ -64,6 +64,20 @@
       "alt": "A dense dark window with blue and orange accents: small graphs across the top, tabs for main, matrix and unison, and many rows of sliders and switches.",
       "credit": "Klang",
       "caption": "The graphs along the top show what moves; the rows below are oscillators, effects and modulators."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "The whole synth in green: small wave pictures across the top and dense rows of controls below.",
+      "credit": "Sjoerd van Kreel (MIT)",
+      "caption": "The same synth in its green theme; there are more colours to choose from."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The whole synth in red, with small wave pictures across the top and dense rows of controls below.",
+      "credit": "Sjoerd van Kreel (MIT)",
+      "caption": "And in red."
     }
   ],
   "sounds": [

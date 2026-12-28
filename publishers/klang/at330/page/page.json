@@ -71,6 +71,20 @@
       "alt": "A dark keyboard instrument framed in walnut, with sections for pitch shift, vibrato, strings, choir, vocoder and master. Coloured tablets and black knobs sit above a long keyboard.",
       "credit": "Klang",
       "caption": "The coloured tablets switch strings, choir and vocoder on; the small display shows the bands."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark page in a wooden frame with settings for envelopes, vocoder and ensemble, each with a sentence that explains it.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The Extended page says in words what each of its settings does."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A close view of yellow buttons for Strings and red ones for Choir.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "Strings and choir are switched in with large buttons."
     }
   ],
   "sounds": [

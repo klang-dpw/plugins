@@ -65,6 +65,20 @@
       "alt": "A synth in a wooden case: a black panel with silver knobs and blue and orange rocker switches, above a long keyboard with two wheels at the left.",
       "credit": "Klang",
       "caption": "The panel reads left to right: controllers, oscillators, mixer, filter and loudness, output."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "The wooden synth with a second panel: voices, expression, delay and reverb, with blue switches.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The Settings page adds up to eight voices, a delay and a reverb."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A close view of the black panel with large knobs for tune, range and waveform and two orange switches.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The oscillator bank, close up."
     }
   ],
   "sounds": [

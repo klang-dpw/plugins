@@ -4,9 +4,13 @@
 
 **A six-voice analog-style synthesizer from the 1980s school.**
 
-![A synthesizer panel with red, blue and white section headings, rows of sliders and yellow buttons, a green waveform screen at the right and a long keyboard below, between wooden sides.](<3/media/window.webp>)
+![A synthesizer panel with red, blue and white section headings, rows of sliders and yellow buttons, a green waveform screen at the right and a long keyboard below, between wooden sides.](<4/media/window.webp>)
 
 *The controls run left to right as the sound travels, with the waveform screen at the far right.*
+
+![Green dot-matrix text on black: eight columns with the names of 128 sounds.](<4/media/more-1.webp>)
+
+*All 128 sounds on one screen, shown like an old terminal.*
 
 For wide pads, round basses and strings that move on their own. One oscillator per voice, one filter and a chorus: there is little to learn and hardly a bad sound in it.
 
@@ -16,8 +20,8 @@ It has two characters, an earlier and a later one, which differ in how the envel
 
 ## Hear it
 
-- **Moving strings**: [listen](<3/media/moving-strings.flac>), [the notes](<3/media/moving-strings.mid>). The held chords drift and shimmer by themselves. Set to: A15 Moving Strings.
-- **Round bass**: [listen](<3/media/round-bass.flac>), [the notes](<3/media/round-bass.mid>). A full low line with space between the notes. Set to: A48 Synth Bass I.
+- **Moving strings**: [listen](<4/media/moving-strings.flac>), [the notes](<4/media/moving-strings.mid>). The held chords drift and shimmer by themselves. Set to: A15 Moving Strings.
+- **Round bass**: [listen](<4/media/round-bass.flac>), [the notes](<4/media/round-bass.mid>). A full low line with space between the notes. Set to: A48 Synth Bass I.
 
 ## See it
 
@@ -72,7 +76,7 @@ It has two characters, an earlier and a later one, which differ in how the envel
 | Newer versions are looked for at | [github.com/kayrockscreenprinting/ultramaster\_kr106](<https://github.com/kayrockscreenprinting/ultramaster_kr106>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 68 MB |
-| Package | `klang/kr-106`, revision 3 |
+| Package | `klang/kr-106`, revision 4 |
 
 ## Good to know
 

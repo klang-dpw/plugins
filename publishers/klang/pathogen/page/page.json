@@ -69,6 +69,13 @@
       "alt": "A cream window full of small green panels for oscillators, filters and envelopes, and a purple box with a round dish of green and purple cells beside a large Infect knob.",
       "credit": "Dino Paskvan (MIT)",
       "caption": "Purple cells in the dish show how far the infection has spread into the sound."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A round dish with green and purple cells, an Infect knob and a striped Mutate button.",
+      "credit": "Dino Paskvan (MIT)",
+      "caption": "Infect mixes another sound into the patch, and Mutate makes a new variation."
     }
   ],
   "sounds": [

@@ -74,6 +74,20 @@
       "alt": "A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.",
       "credit": "SpaceKidLabs (GPL-3.0-or-later)",
       "caption": "Watch the points of the waveform; the dot in the pink field sets how far they drift."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A colourful window with a grid: sources such as LFO, envelope and velocity on the left, targets along the top, dots where they meet.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "What moves what: put a dot where a source meets a target."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "Six small copies of the window in different colours, from sky blue to dark, white, orange and purple.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)",
+      "caption": "Six colour themes come with it."
     }
   ],
   "sounds": [

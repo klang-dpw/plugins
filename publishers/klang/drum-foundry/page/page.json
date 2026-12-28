@@ -68,6 +68,13 @@
       "alt": "A dark window with layer knobs in blue and pink across the top, a large waveform with a blue pitch line in the middle, and drive, spectrum, output and master panels below.",
       "credit": "Klang",
       "caption": "The blue line over the waveform is the drawn pitch; layers sit above it."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark blue window with a falling envelope drawn over a drum's wave, and an equaliser and a spectrum below.",
+      "credit": "Theres Tears Records (AGPL-3.0)",
+      "caption": "The drum's level is drawn by hand over its own wave; an equaliser follows."
     }
   ],
   "sounds": [

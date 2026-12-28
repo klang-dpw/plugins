@@ -49,6 +49,13 @@
       "alt": "A dark window with six orange ratios on top, a triangle of small knobs with one lit in orange, a mixer beside it, and an envelope with sliders at the right.",
       "credit": "BaconPaul (MIT)",
       "caption": "Choose a knob in the triangle, and its envelope and movement open at the right."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A black window with glowing purple and orange lines above and a spectrum in yellow below.",
+      "credit": "BaconPaul (MIT)",
+      "caption": "A built-in analyser shows the partials that the operators make."
     }
   ],
   "sounds": []

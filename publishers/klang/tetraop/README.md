@@ -4,9 +4,13 @@
 
 **Four wavetable oscillators that can modulate each other.**
 
-![A dark grey window with four oscillator panels and two filters, waveform displays for the first two, a red envelope graph and a green LFO graph below.](<4/media/window.webp>)
+![A dark grey window with four oscillator panels and two filters, waveform displays for the first two, a red envelope graph and a green LFO graph below.](<5/media/window.webp>)
 
 *Four oscillators fill the top; the envelope and LFO graphs sit underneath.*
+
+![A dark window with four oscillators showing different blue waves, an orange envelope and a green LFO.](<5/media/more-1.webp>)
+
+*Four oscillators with different waves, all sent through the first filter.*
 
 For basses, bells and metallic leads that move while you hold them. It joins the sweep of wavetables with the bite of FM.
 
@@ -16,9 +20,9 @@ Modulation is dragged where you want it: envelopes, LFOs, macros, velocity and m
 
 ## Hear it
 
-- **Metal bass**: [listen](<4/media/metal-bass.flac>), [the notes](<4/media/metal-bass.mid>). Short bass notes with a clanging FM edge. Set to: FM BA 0.45, B Level 0.35, B Pitch Semis 19, Mono On.
-- **FM bells**: [listen](<4/media/fm-bells.flac>), [the notes](<4/media/fm-bells.mid>). Struck notes that ring out and fade. Set to: FM BA 0.25, B Level 0.25, B Pitch Semis 31, Env1 Decay 1.5, Env1 Sustain 0, Env1 Release 1.5.
-- **Wide lead**: [listen](<4/media/wide-lead.flac>), [the notes](<4/media/wide-lead.mid>). A melody on two stacks of detuned voices. Set to: A Unison Voices 7, B Unison Voices 5, A Morph 0.66, B Morph 0.66, B Level 0.6.
+- **Metal bass**: [listen](<5/media/metal-bass.flac>), [the notes](<5/media/metal-bass.mid>). Short bass notes with a clanging FM edge. Set to: FM BA 0.45, B Level 0.35, B Pitch Semis 19, Mono On.
+- **FM bells**: [listen](<5/media/fm-bells.flac>), [the notes](<5/media/fm-bells.mid>). Struck notes that ring out and fade. Set to: FM BA 0.25, B Level 0.25, B Pitch Semis 31, Env1 Decay 1.5, Env1 Sustain 0, Env1 Release 1.5.
+- **Wide lead**: [listen](<5/media/wide-lead.flac>), [the notes](<5/media/wide-lead.mid>). A melody on two stacks of detuned voices. Set to: A Unison Voices 7, B Unison Voices 5, A Morph 0.66, B Morph 0.66, B Level 0.6.
 
 ## See it
 
@@ -69,7 +73,7 @@ Modulation is dragged where you want it: envelopes, LFOs, macros, velocity and m
 | Newer versions are looked for at | [github.com/tiagolr/tetraop](<https://github.com/tiagolr/tetraop>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/tetraop`, revision 4 |
+| Package | `klang/tetraop`, revision 5 |
 
 ## Before it is installed
 

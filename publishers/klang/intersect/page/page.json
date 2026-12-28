@@ -51,6 +51,13 @@
       "alt": "A dark window with a light blue waveform of drum hits cut into eight numbered, coloured slices. Below it are buttons for slicing and panels for time and pitch, filter, amp and playback.",
       "credit": "Klang",
       "caption": "The numbered strips mark the eight slices; the panels below shape the selected one."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark sampler with one long wave on the left and four coloured layers beside it, cut into numbered slices.",
+      "credit": "tucktuckg00se (GPL-3.0)",
+      "caption": "Several samples can lie side by side or in layers, each with its own slices."
     }
   ],
   "sounds": []

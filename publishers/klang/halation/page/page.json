@@ -64,11 +64,25 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark window with a glass room full of blue and orange points of light above rows of knobs.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The room fills with light as the sound does; here with a tail of many seconds."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A dark window with a drawing of a room in the upper half. Below it run a long slider from Delay to Space, a row of pale round knobs, and rows of buttons.",
       "credit": "Klang",
       "caption": "The long slider across the middle turns echoes into a room."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The glass room filled with violet light, marked Frozen.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "Frozen: the room holds what is in it."
     }
   ],
   "sounds": [

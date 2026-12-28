@@ -1,0 +1,344 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ember",
+  "revision": 4,
+  "product": {
+    "name": "Ember",
+    "maker": "EmberAudio",
+    "tagline": "Saturation in up to six bands, each with a character of its own.",
+    "summary": "For warming the low end with tape, biting the mids with an amp and leaving the air alone, all in one place. Use one band for a gentle colour, or six to take a drum loop apart.",
+    "description": "Nineteen styles run from clean tubes and tape through transformer and guitar amp to folding and crushed bits. They are matched in level, so changing style changes the sound and not the volume.\n\nEach band has drive, mix, tone, width, feedback and a control that either tightens or opens the dynamics. Drag an LFO, an envelope or a follower onto almost any knob to make it move.",
+    "features": [
+      "Up to six bands",
+      "19 styles of saturation",
+      "Modulation by dragging onto a knob",
+      "Mid and side, or stereo",
+      "Oversampling up to 16 times",
+      "35 presets and built-in lessons"
+    ],
+    "categories": [
+      "Effects",
+      "Saturation",
+      "Distortion",
+      "Mastering"
+    ],
+    "notes": [
+      "With all six bands in use it takes more of the processor than the maker aimed for."
+    ],
+    "goodFor": [
+      "Warming the low end of a mix",
+      "Biting mids while the air stays clean",
+      "Taking a drum loop apart by bands",
+      "Saturation that moves with the music"
+    ],
+    "controls": [
+      {
+        "name": "Band Count",
+        "does": "Splits the sound into more bands, up to six."
+      },
+      {
+        "name": "Band 1 Drive",
+        "does": "Pushes the lowest band harder into saturation."
+      },
+      {
+        "name": "Band 2 Drive",
+        "does": "Pushes the second band harder into saturation."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the saturated sound against the dry."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/DJNURK/ember",
+    "manual": "https://github.com/DJNURK/ember/blob/v2.1.1/docs/MANUAL.md",
+    "source": "https://github.com/DJNURK/ember"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/DJNURK/ember/blob/v2.1.1/LICENSE",
+      "https://github.com/DJNURK/ember/blob/v2.1.1/resources/fonts/Inter-OFL.txt",
+      "https://github.com/DJNURK/ember/blob/v2.1.1/resources/fonts/BarlowCondensed-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Inter and Barlow Condensed fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9c5e1db766825e613ca13db141cb559b2f561f97b60ebda1f70111b0192f3b75",
+      "bytes": 66934,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 960,
+      "alt": "A dark window with an orange spectrum split into numbered bands across the top. Below are a panel for each of three bands with drive knobs, and a narrow modulation strip.",
+      "caption": "Drag the dividers in the spectrum to set the bands; each band's controls sit below.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "aee71d6f342a4a837575338353cea865a80fd96d1c63f605226f58b0a4ac6398",
+      "bytes": 48758,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1180,
+      "height": 700,
+      "alt": "A black and orange window with an orange spectrum split into five bands, each with a large Drive knob.",
+      "caption": "Five bands, each with its own kind of distortion and drive.",
+      "credit": "EmberAudio (GPL-3.0)"
+    },
+    {
+      "sha256": "9aa254012a5a6f0f6e18ee4d6c86e4d6e442724a6cc0c25ecfcea89752cda90f",
+      "bytes": 746502,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "45d8b03c7d38ccdaa972fcc411566914ab0f9f7d3ceae1e285cb0c9fb45351c9",
+      "bytes": 720850,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Big beat",
+      "alt": "The low and middle of the beat grow thicker and rougher.",
+      "plugin": "Ember",
+      "version": "2.1.1",
+      "settings": "Band 1 Style Broken Tube, Band 1 Drive 30, Band 2 Style Crunch, Band 2 Drive 36",
+      "matched": true,
+      "before": "9aa254012a5a6f0f6e18ee4d6c86e4d6e442724a6cc0c25ecfcea89752cda90f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1461808757",
+            "name": "Band 1 Style",
+            "value": 3,
+            "says": "Broken Tube"
+          },
+          {
+            "id": "1447881294",
+            "name": "Band 1 Drive",
+            "value": 0.75,
+            "says": "30.00"
+          },
+          {
+            "id": "1490437908",
+            "name": "Band 2 Style",
+            "value": 9,
+            "says": "Crunch"
+          },
+          {
+            "id": "1476510445",
+            "name": "Band 2 Drive",
+            "value": 0.8999999761581421,
+            "says": "36.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:456d6231:456d6272"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "dacd3e02369677d680954587fce812adddb0163e157cb2eb835ca37b2560a7c6",
+      "bytes": 584427,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Synth line",
+      "alt": "The middle of the line gains bite.",
+      "plugin": "Ember",
+      "version": "2.1.1",
+      "settings": "Band 2 Style Crunch, Band 2 Drive 38",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1490437908",
+            "name": "Band 2 Style",
+            "value": 9,
+            "says": "Crunch"
+          },
+          {
+            "id": "1476510445",
+            "name": "Band 2 Drive",
+            "value": 0.949999988079071,
+            "says": "38.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:456d6231:456d6272"
+      }
+    }
+  ],
+  "release": {
+    "version": "2.1.1",
+    "tag": "v2.1.1",
+    "publishedAt": "2026-09-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Ember",
+        "kind": "effect",
+        "presets": {
+          "count": 36,
+          "names": [
+            "Bass Grind Upper",
+            "Bass Reamp Bite",
+            "Long Sub Bloom",
+            "Round and Warm",
+            "Sub Anchor",
+            "Synth Bass Iron",
+            "Bit Rot Texture",
+            "Broken Radio",
+            "Pulse Gate Grind",
+            "Resonant Howl",
+            "Ring of Foldback",
+            "Shimmer Haze",
+            "Vowel Sweep",
+            "Hat and Shaker Polish",
+            "Kick Weight and Click",
+            "Kit Sculpt Six",
+            "Overhead Sheen",
+            "Parallel Smash Bus",
+            "Room Mic Glue",
+            "Snare Crack",
+            "Acoustic Body and Air",
+            "Amp Room Dirt",
+            "Clean Electric Sparkle",
+            "Crunch Rhythm Stack"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Ember.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 14100817,
+        "reportedVersion": "2.1.1",
+        "components": [
+          {
+            "nativeId": "61756d66:456d6231:456d6272",
+            "name": "Ember",
+            "plugin": "Ember"
+          }
+        ]
+      },
+      {
+        "name": "Ember.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 14153704,
+        "reportedVersion": "2.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb456d6272456d6231",
+            "name": "Ember",
+            "plugin": "Ember"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16815300,
+          "sha256": "c59dc54f0c8b7d939b75400e163e93296aff9d80aead97535c2cc9f32a99ea14",
+          "url": "https://github.com/DJNURK/ember/releases/download/v2.1.1/Ember-2.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Ember.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Ember.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/DJNURK/ember",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/DJNURK/ember"
+      }
+    ]
+  }
+}

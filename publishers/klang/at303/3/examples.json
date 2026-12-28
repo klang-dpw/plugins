@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "0855076acf0c85bfcce278a8223741e4b831f58a3e828683c4e552a52194404a",
+      "key": "20a79ea824aad82a775e451b4445c8e3326c6a1277c75373003b395b85f438b8",
+      "material": {
+        "name": "acid.mid",
+        "sha256": "57a2b53959f384fde586f1585de62cde9d58d7f57b645526296f93bbd2f0303f",
+        "from": 0,
+        "seconds": 7.619047619047619
+      },
+      "format": "AU",
+      "nativeId": "61756d75:41743333:41746c73",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 2.24
+      },
+      "madeWith": "klang-feed 0.2.0"
+    },
+    {
+      "sha256": "965f5e62884f46ee36c980fd672a94d7ef53dc893e14e3427f79681832fc83b1",
+      "key": "922199a4071f869c60888b4daa4ab3bf7526d9e901bd949bde13428ca0daa21e",
+      "material": {
+        "name": "fuzzy-worm.mid",
+        "sha256": "7e4694500441744aeca14cced3e3056bcdf81ee9b94fbb2650028840b79ae0cb",
+        "from": 0,
+        "seconds": 7.5
+      },
+      "format": "AU",
+      "nativeId": "61756d75:41743333:41746c73",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -4.327
+      },
+      "madeWith": "klang-feed 0.2.0"
+    }
+  ]
+}

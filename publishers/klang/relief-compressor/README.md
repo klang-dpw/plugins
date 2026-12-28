@@ -4,9 +4,13 @@
 
 **Clean compression with a sidechain equaliser you can shape.**
 
-![A pale green window with a transfer curve and level meters on the left, a gain reduction meter beside it, and yellow, green and grey knobs with detector buttons on the right.](<3/media/window.webp>)
+![A pale green window with a transfer curve and level meters on the left, a gain reduction meter beside it, and yellow, green and grey knobs with detector buttons on the right.](<4/media/window.webp>)
 
 *The curve and the GR meter at the left show what the compressor is doing.*
+
+![A pale green window on its Sidechain EQ page, with a curve and blue and green knobs.](<4/media/more-1.webp>)
+
+*The Sidechain EQ page decides what the compressor listens to.*
 
 For everyday compression on tracks and buses. Choose how it listens, shape what it listens to with a small sidechain equaliser, and watch the curve and gain reduction as you set it.
 
@@ -16,8 +20,8 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 
 ## Hear it
 
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The loud hits are held closer to the quiet ones. Set to: Threshold -30 dB, Ratio 8.
-- **Even bass**: [without it](<3/media/even-bass-before.flac>), [with it](<3/media/even-bass.flac>). The notes come out more even in level. Set to: Detector Type RMS, Threshold -28 dB, Ratio 6, Attack 30 ms.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The loud hits are held closer to the quiet ones. Set to: Threshold -30 dB, Ratio 8.
+- **Even bass**: [without it](<4/media/even-bass-before.flac>), [with it](<4/media/even-bass.flac>). The notes come out more even in level. Set to: Detector Type RMS, Threshold -28 dB, Ratio 6, Attack 30 ms.
 
 ## Good for
 
@@ -62,7 +66,7 @@ Threshold, ratio, knee, attack and release are all there, with makeup, mix, inpu
 | Newer versions are looked for at | [github.com/Kiriki-liszt/Relief\_Compressor](<https://github.com/Kiriki-liszt/Relief_Compressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 4 MB |
-| Package | `klang/relief-compressor`, revision 3 |
+| Package | `klang/relief-compressor`, revision 4 |
 
 ## Before it is installed
 

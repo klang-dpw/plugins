@@ -4,9 +4,13 @@
 
 **Two electric pianos you can play and look inside.**
 
-![A three-dimensional electric piano with a gold lid and black case on thin chrome legs, a pedal below, standing on a curving rainbow stripe in a dark room.](<2/media/window.webp>)
+![A three-dimensional electric piano with a gold lid and black case on thin chrome legs, a pedal below, standing on a curving rainbow stripe in a dark room.](<3/media/window.webp>)
 
 *The whole piano in the live view, with its keys, legs and pedal.*
+
+![A blue and wood electric piano in 3D on thin legs, on a rainbow-coloured floor.](<3/media/more-1.webp>)
+
+*The second piano, whose hammers strike steel reeds.*
 
 For the soft bell of a tine piano and the growl of a reed piano, both in one plugin. Play them, or open the lid and watch each hammer, tine and pickup move as you do.
 
@@ -16,8 +20,8 @@ The view shows the whole piano, one key taken out and cut open, or the tine in f
 
 ## Hear it
 
-- **Tine ballad**: [listen](<2/media/tine-ballad.flac>), [the notes](<2/media/tine-ballad.mid>). Soft chords, then hard strikes that bark. Set to: Piano Tine.
-- **Reed groove**: [listen](<2/media/reed-groove.flac>), [the notes](<2/media/reed-groove.mid>). Short chords and hard accents on the reed piano. Set to: Piano Reed, Drive 0.4​500000, Vibrato 0.3​500000.
+- **Tine ballad**: [listen](<3/media/tine-ballad.flac>), [the notes](<3/media/tine-ballad.mid>). Soft chords, then hard strikes that bark. Set to: Piano Tine.
+- **Reed groove**: [listen](<3/media/reed-groove.flac>), [the notes](<3/media/reed-groove.mid>). Short chords and hard accents on the reed piano. Set to: Piano Reed, Drive 0.45, Vibrato 0.35.
 
 ## Good for
 
@@ -65,7 +69,7 @@ The view shows the whole piano, one key taken out and cut open, or the tine in f
 | Newer versions are looked for at | [github.com/ytkimirti/open-tine](<https://github.com/ytkimirti/open-tine>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/open-tine`, revision 2 |
+| Package | `klang/open-tine`, revision 3 |
 
 ## Before it is installed
 

@@ -82,6 +82,20 @@
       "alt": "A grey toolbar over a black grid. A white curve rises and falls between eight coloured round points, and a row of coloured band buttons runs along the bottom.",
       "credit": "chowdsp (GPL-3.0)",
       "caption": "The white curve shows the equalizer; each coloured point is a band you can drag."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A grey window with a red curve that swings up and down, and a typed formula across the middle.",
+      "credit": "chowdsp (GPL-3.0)",
+      "caption": "The waveshaper can take its curve from a formula you type."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A dark graph with crossing blue curves and two orange bars at the split points.",
+      "credit": "chowdsp (GPL-3.0)",
+      "caption": "The band splitter shows where three bands meet, and how steeply."
     }
   ],
   "sounds": [

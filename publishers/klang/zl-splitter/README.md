@@ -4,7 +4,11 @@
 
 **Split one track into two parts you can process separately.**
 
-![A very dark window with an empty frequency grid and a row of small icons and view names along the top.](<2/media/window.webp>)
+![A dark display with an orange wave of sharp hits inside a larger blue wave.](<3/media/more-1.webp>)
+
+*Split into hits, in orange, and what rings on, in blue.*
+
+![A very dark window with an empty frequency grid and a row of small icons and view names along the top.](<3/media/window.webp>)
 
 *Choose the kind of split with the icons along the top.*
 
@@ -57,7 +61,7 @@ Frequency splits can use matched analog-style or linear-phase filters, and a spe
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLSplitter](<https://github.com/ZL-Audio/ZLSplitter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/zl-splitter`, revision 2 |
+| Package | `klang/zl-splitter`, revision 3 |
 
 ## Before it is installed
 

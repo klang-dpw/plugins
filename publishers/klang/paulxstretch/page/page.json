@@ -88,6 +88,13 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark window with rows of sliders, a chain of effect boxes and a grey wave with a purple part selected.",
+      "credit": "Sonosaurus (GPL-3.0)",
+      "caption": "With a file loaded: drag over the wave to choose the part that is stretched."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A dark window with rows of purple and blue sliders, a chain of effect boxes joined by arrows, and an empty black waveform area reading No file loaded.",

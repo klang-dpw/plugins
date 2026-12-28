@@ -60,6 +60,13 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark graph with a yellow curve over a grey and purple spectrum, and a panel for the chosen band.",
+      "credit": "ZL Audio (Apache-2.0)",
+      "caption": "A dynamic band at work: the green area is how far it may move."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A dark window filled by a frequency graph with a thick yellow curve over thinner coloured ones, four coloured dots at its peaks and dip, and a slim bar of settings on top.",

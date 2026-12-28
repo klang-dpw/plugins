@@ -4,9 +4,13 @@
 
 **The squelching acid bass box, with its sequencer made easier to see.**
 
-![A graphite box with an orange tempo display, five large knobs, sixteen lit step buttons and a grey one-octave keyboard. A dark pattern editor with note, accent and slide rows lies underneath.](<2/media/window.webp>)
+![A graphite box with an orange tempo display, five large knobs, sixteen lit step buttons and a grey one-octave keyboard. A dark pattern editor with note, accent and slide rows lies underneath.](<3/media/window.webp>)
 
 *Five large knobs shape the sound; the whole pattern shows in the editor below.*
+
+![Sixteen steps with their pitches, orange time boxes, red accents and blue slides.](<3/media/more-1.webp>)
+
+*The pattern editor: time and pitch are apart, so the rhythm can change under the notes.*
 
 For acid lines that squelch, slide and build as the accents pile up. It recreates a classic 1981 bass line synthesizer, and shows the whole pattern on screen while it plays.
 
@@ -16,8 +20,8 @@ A page of well-known circuit changes pushes it further, with drive and a delay a
 
 ## Hear it
 
-- **Acid line**: [listen](<2/media/acid-line.flac>), [the notes](<2/media/acid-line.mid>). Notes slide into each other and accents jump out. Set to: First Squelch, Mode MIDI.
-- **Fuzzy worm**: [listen](<2/media/fuzzy-worm.flac>), [the notes](<2/media/fuzzy-worm.mid>). A rough, driven line with slides between some notes. Set to: Fuzz Worm, Mode MIDI.
+- **Acid line**: [listen](<3/media/acid-line.flac>), [the notes](<3/media/acid-line.mid>). Notes slide into each other and accents jump out. Set to: First Squelch, Mode MIDI.
+- **Fuzzy worm**: [listen](<3/media/fuzzy-worm.flac>), [the notes](<3/media/fuzzy-worm.mid>). A rough, driven line with slides between some notes. Set to: Fuzz Worm, Mode MIDI.
 
 ## Good for
 
@@ -63,7 +67,7 @@ A page of well-known circuit changes pushes it further, with drive and a delay a
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 26 MB |
-| Package | `klang/at303`, revision 2 |
+| Package | `klang/at303`, revision 3 |
 
 ## Before it is installed
 

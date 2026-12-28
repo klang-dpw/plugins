@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "5fa99041c19b17aa4979f1e6b64032011533542b1a816ebfc85971923ee5ded1",
+      "key": "f1cb641bcd08fa850af2df7a2ace3a8cae6b5b8eae3c7ab46f45b8f8c3eb1e94",
+      "material": {
+        "name": "held-chord.mid",
+        "sha256": "9bf38958edec99ca70ca195dbe8b1b9f364dd5abe6d95ef649fd64fda938421e",
+        "from": 0,
+        "seconds": 10
+      },
+      "format": "AU",
+      "nativeId": "61756d75:566c6e63:41746c73",
+      "processor": "arm64",
+      "gains": {
+        "before": null,
+        "example": 1.064
+      },
+      "madeWith": "klang-feed 0.2.1"
+    },
+    {
+      "sha256": "788bdce5a32d5da703b90bdb42f1b88457d8ee4aa80d277d7d0c6eb9f41cd4fa",
+      "key": "1bf3e9e0c834170bb9d9617b81583e583ae998779f383fc2515d45db994cc5cc",
+      "material": {
+        "name": "glass-patterns.mid",
+        "sha256": "ceefbc990eec922d0a10fdeb2fa5d288bc78fdad0adfdb0f2810df1cb4ff2b91",
+        "from": 0,
+        "seconds": 10
+      },
+      "format": "AU",
+      "nativeId": "61756d75:566c6e63:41746c73",
+      "processor": "arm64",
+      "gains": {
+        "before": null,
+        "example": 2.705
+      },
+      "madeWith": "klang-feed 0.2.1"
+    }
+  ]
+}

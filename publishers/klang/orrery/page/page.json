@@ -73,6 +73,20 @@
       "alt": "A dark blue window with a list of moods at the left, coloured dots on rings around a glowing chord name in the middle, five shape knobs at the right and eight part switches below.",
       "credit": "Klang",
       "caption": "Pick a mood at the left, then nudge the shape knobs at the right."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A glowing yellow sun with a chord name, and small coloured planets on thin rings around it.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "Each planet is a part, and the sun is the chord they follow."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A dark blue table with eight columns of settings, one for each lane.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The Advanced page: eight lanes with their own role, range and rhythm."
     }
   ],
   "sounds": [

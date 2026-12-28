@@ -4,9 +4,13 @@
 
 **A piano wrapped in tape, rain and dust, that can also play by itself.**
 
-![A dim painted room with an old piano and a sunlit window at top left, a coloured song map at top right, and dark blue panels of knobs above a long keyboard.](<2/media/window.webp>)
+![A dim painted room with an old piano and a sunlit window at top left, a coloured song map at top right, and dark blue panels of knobs above a long keyboard.](<3/media/window.webp>)
 
 *The slider under the room goes from Present to Memory; the song map sits beside it.*
+
+![A dark blue window with a long list of preset names, moods on the left and tags along the bottom.](<3/media/more-1.webp>)
+
+*Its presets can be searched by mood, category and tag.*
 
 For lo-fi beats, sad film scenes and late evenings. One slider takes the piano from a clear studio to an old tape found in the attic, and rain, vinyl or a fireplace can join it.
 
@@ -16,9 +20,9 @@ If you don’t play, let the hands do it. They write a whole song in one of twen
 
 ## Hear it
 
-- **Clear piano**: [listen](<2/media/clear-piano.flac>), [the notes](<2/media/attic-and-rain.mid>). A slow tune on the piano without age or background. Set to: Memory 0.0​000000, Tape 0.0​000000, Vinyl 0.0​000000, Hands Off.
-- **Attic and rain**: [listen](<2/media/attic-and-rain.flac>), [the notes](<2/media/attic-and-rain.mid>). The same tune, now aged, with rain behind it. Set to: Memory 0.8​000000, Tape 0.6​000000, World Rain, World Level 0.5​000000, Hands Off.
-- **Music box**: [listen](<2/media/music-box.flac>), [the notes](<2/media/music-box.mid>). High single notes, each left to ring. Set to: Piano Music Box, Hands Off.
+- **Clear piano**: [listen](<3/media/clear-piano.flac>), [the notes](<3/media/attic-and-rain.mid>). A slow tune on the piano without age or background. Set to: Memory 0, Tape 0, Vinyl 0, Hands Off.
+- **Attic and rain**: [listen](<3/media/attic-and-rain.flac>), [the notes](<3/media/attic-and-rain.mid>). The same tune, now aged, with rain behind it. Set to: Memory 0.8, Tape 0.6, World Rain, World Level 0.5, Hands Off.
+- **Music box**: [listen](<3/media/music-box.flac>), [the notes](<3/media/music-box.mid>). High single notes, each left to ring. Set to: Piano Music Box, Hands Off.
 
 ## Good for
 
@@ -66,7 +70,7 @@ If you don’t play, let the hands do it. They write a whole song in one of twen
 | Newer versions are looked for at | [github.com/dskmusic/memoria-by-dsk](<https://github.com/dskmusic/memoria-by-dsk>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/memoria-by-dsk`, revision 2 |
+| Package | `klang/memoria-by-dsk`, revision 3 |
 
 ## Before it is installed
 

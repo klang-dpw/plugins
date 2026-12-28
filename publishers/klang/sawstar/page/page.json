@@ -75,6 +75,20 @@
       "alt": "A dark blue window with columns for oscillators, mixer, filter, two envelopes, effects and an output meter, and a keyboard along the bottom.",
       "credit": "Klang",
       "caption": "Read it left to right, from the oscillators through filter and envelopes to effects and output."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark blue-green window with panels for performance, arpeggiator, LFO and modulation, above a keyboard.",
+      "credit": "RobCZart82 (MIT)",
+      "caption": "The Advanced page has the arpeggiator, two LFOs and four modulation links."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A dark blue-green window with a list of presets, their categories and a description of the one chosen.",
+      "credit": "RobCZart82 (MIT)",
+      "caption": "The preset browser explains how each sound is made."
     }
   ],
   "sounds": [

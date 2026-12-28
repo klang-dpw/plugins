@@ -67,11 +67,32 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A large black panel full of small sliders, with red, yellow and blue cables hanging across it.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The console with a patch: every cable can be moved."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A wide black modular panel in two rows of cabinets, full of round sockets, small knobs and upright sliders, with two cream meters at the upper right. A dark frame surrounds it.",
       "credit": "Klang",
       "caption": "The console view: oscillators on the left, filters and amplifiers in the middle, two meters on the right."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The lower part of the black panel with its cables, and the keyboard below it.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The keyboard has a panel of its own."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "A wide black panel with sixteen columns of knobs and red buttons, and cables at the right.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The sequencer, with its clock at the left."
     }
   ],
   "sounds": [

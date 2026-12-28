@@ -47,6 +47,20 @@
       "alt": "A black textured panel with a half circle of black and cream checkered rings under a tan dial with a red needle. An amber note name stands in the middle, with round buttons and numbers below.",
       "credit": "Klang",
       "caption": "Read the note and its offset in the middle, inside the strobe rings."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A gold and black tuner dial that reads G sharp 3, with frequency, age and vibrato in glowing panels below.",
+      "credit": "memoriainfinita (AGPL-3.0)",
+      "caption": "Opened up, it measures the exact frequency and the vibrato."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The same tuner in black on white, with a table of partials and a measurement table below.",
+      "credit": "memoriainfinita (AGPL-3.0)",
+      "caption": "The light look, with the first six partials of the note listed."
     }
   ],
   "sounds": []

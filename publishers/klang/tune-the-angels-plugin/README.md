@@ -4,9 +4,21 @@
 
 **Four singing angels who sing the words you type.**
 
-![A dark blue stage with four angels in blue, green, pink and gold under a round window, two pads for the chosen voice at the right, and a keyboard at the bottom.](<3/media/window.webp>)
+![A dark blue stage with four angels in blue, green, pink and gold under a round window, two pads for the chosen voice at the right, and a keyboard at the bottom.](<4/media/window.webp>)
 
 *Four angels sing a chord, and the lit keys show who has which note.*
+
+![Four angels in coloured robes with feathered wings, standing in snow under a round stained-glass window.](<4/media/more-1.webp>)
+
+*The choir on its 3D stage.*
+
+![A dark blue window with one singer chosen of four, two pads for the voice and rows of knobs.](<4/media/more-2.webp>)
+
+*Every singer has their own vowel, breath and body.*
+
+![A dark blue window with a reverb curve, a map of where the four singers stand, and a tone curve.](<4/media/more-3.webp>)
+
+*The Effects page places the singers and builds the cathedral.*
 
 For a small choir that sings your own lyrics from a keyboard. Type the words and play chords, let them hold plain vowels for a pad, or have them speak a line on every key.
 
@@ -16,9 +28,9 @@ Words can be timed to the bars of your song, and eight languages are understood.
 
 ## Hear it
 
-- **Held vowels**: [listen](<3/media/held-vowels.flac>), [the notes](<3/media/held-vowels.mid>). Four voices move by step on slow chords. Set to: Ahh Pad.
-- **Low monks**: [listen](<3/media/low-monks.flac>), [the notes](<3/media/low-monks.mid>). A slow low line under a held note. Set to: Monks.
-- **Spoken herald**: [listen](<3/media/spoken-herald.flac>), [the notes](<3/media/spoken-herald.mid>). Each key speaks its part of a line. Set to: Herald Speaks.
+- **Held vowels**: [listen](<4/media/held-vowels.flac>), [the notes](<4/media/held-vowels.mid>). Four voices move by step on slow chords. Set to: Ahh Pad.
+- **Low monks**: [listen](<4/media/low-monks.flac>), [the notes](<4/media/low-monks.mid>). A slow low line under a held note. Set to: Monks.
+- **Spoken herald**: [listen](<4/media/spoken-herald.flac>), [the notes](<4/media/spoken-herald.mid>). Each key speaks its part of a line. Set to: Herald Speaks.
 
 ## Good for
 
@@ -68,7 +80,7 @@ Words can be timed to the bars of your song, and eight languages are understood.
 | Newer versions are looked for at | [github.com/mtyas/tune-the-angels-plugin](<https://github.com/mtyas/tune-the-angels-plugin>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 58 MB |
-| Package | `klang/tune-the-angels-plugin`, revision 3 |
+| Package | `klang/tune-the-angels-plugin`, revision 4 |
 
 ## Before it is installed
 

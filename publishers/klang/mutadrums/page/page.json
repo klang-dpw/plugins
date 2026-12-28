@@ -76,6 +76,27 @@
       "alt": "A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.",
       "credit": "Klang",
       "caption": "Drag the point on the map at the left to change the groove; the pads are on top."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark window with eight coloured mixer channels, faders and level meters.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "The mixer, with a channel for each of eight drums."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A dark window with a grid of steps, coloured where a drum plays.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "Steps can be set by hand, or captured from what it made up."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "A dark window with a blue delay display and a purple reverb display, each with its knobs.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "A delay and a reverb that every drum can be sent to."
     }
   ],
   "sounds": [

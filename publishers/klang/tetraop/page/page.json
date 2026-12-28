@@ -81,6 +81,13 @@
       "alt": "A dark grey window with four oscillator panels and two filters, waveform displays for the first two, a red envelope graph and a green LFO graph below.",
       "credit": "Klang",
       "caption": "Four oscillators fill the top; the envelope and LFO graphs sit underneath."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark window with four oscillators showing different blue waves, an orange envelope and a green LFO.",
+      "credit": "tiagolr (GPL-3.0)",
+      "caption": "Four oscillators with different waves, all sent through the first filter."
     }
   ],
   "sounds": [

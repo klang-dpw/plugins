@@ -4,9 +4,17 @@
 
 **Echo and reverb as one space, with a single slider between them.**
 
-![A dark window with a drawing of a room in the upper half. Below it run a long slider from Delay to Space, a row of pale round knobs, and rows of buttons.](<3/media/window.webp>)
+![A dark window with a glass room full of blue and orange points of light above rows of knobs.](<4/media/more-1.webp>)
+
+*The room fills with light as the sound does; here with a tail of many seconds.*
+
+![A dark window with a drawing of a room in the upper half. Below it run a long slider from Delay to Space, a row of pale round knobs, and rows of buttons.](<4/media/window.webp>)
 
 *The long slider across the middle turns echoes into a room.*
+
+![The glass room filled with violet light, marked Frozen.](<4/media/more-2.webp>)
+
+*Frozen: the room holds what is in it.*
 
 For tails that start as clear echoes on the beat and melt into a huge room. Good on voices, synths and guitars, and for frozen or rising beds in ambient music.
 
@@ -16,9 +24,9 @@ Inside the loop you can switch on shimmer, reverse, grains, a tuned resonator, s
 
 ## Hear it
 
-- **Echoing voice**: [without it](<3/media/echoing-voice-before.flac>), [with it](<3/media/echoing-voice.flac>). Separate tape echoes follow the words. Set to: Delay / Space 0, Mix 40.
-- **Melting voice**: [without it](<3/media/melting-voice-before.flac>), [with it](<3/media/melting-voice.flac>). The echoes blur into one large room. Set to: Delay / Space 75, Mix 40, Length 65.
-- **Rising synth**: [without it](<3/media/rising-synth-before.flac>), [with it](<3/media/rising-synth.flac>). The tail climbs above the line. Set to: On: shimmer On, Shimmer 70, Delay / Space 70, Mix 40.
+- **Echoing voice**: [without it](<4/media/echoing-voice-before.flac>), [with it](<4/media/echoing-voice.flac>). Separate tape echoes follow the words. Set to: Delay / Space 0, Mix 40.
+- **Melting voice**: [without it](<4/media/melting-voice-before.flac>), [with it](<4/media/melting-voice.flac>). The echoes blur into one large room. Set to: Delay / Space 75, Mix 40, Length 65.
+- **Rising synth**: [without it](<4/media/rising-synth-before.flac>), [with it](<4/media/rising-synth.flac>). The tail climbs above the line. Set to: On: shimmer On, Shimmer 70, Delay / Space 70, Mix 40.
 
 ## Good for
 
@@ -66,7 +74,7 @@ Inside the loop you can switch on shimmer, reverse, grains, a tuned resonator, s
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/halation`, revision 3 |
+| Package | `klang/halation`, revision 4 |
 
 ## Before it is installed
 

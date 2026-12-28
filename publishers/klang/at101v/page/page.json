@@ -69,6 +69,27 @@
       "alt": "A grey synthesizer panel with rows of black faders with coloured marks, a few round knobs and small buttons above a large keyboard. The name stands in dotted letters on the right.",
       "credit": "Klang",
       "caption": "The faders run from modulator and oscillator on the left to filter and envelope on the right."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "The synth in bright blue, with sliders above and a chord held on its keyboard.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The body comes in other colours, such as this blue."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A grey page with a grid of notes, rows for accents and slides, and buttons on top.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The sequencer, with accents and slides for each step."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "A grey page of sliders for voices, expression, clock, chorus, delay and reverb.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "What the keyboard's front has no room for: more voices, chorus, delay and reverb."
     }
   ],
   "sounds": [

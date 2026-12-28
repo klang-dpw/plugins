@@ -4,7 +4,11 @@
 
 **A granular synthesizer for turning any recording into something else.**
 
-![A blue-grey window with coloured tabs for four voices, an empty recording area, cream panels with round coloured knobs, a modulation matrix below and four modulator shapes at the right.](<2/media/window.webp>)
+![A blue-grey and cream window with a purple wave on top, small round knobs, a table of links and four drawn shapes on the right.](<3/media/more-1.webp>)
+
+*A sample loaded: grains are taken from the purple wave, and the shapes on the right move the knobs.*
+
+![A blue-grey window with coloured tabs for four voices, an empty recording area, cream panels with round coloured knobs, a modulation matrix below and four modulator shapes at the right.](<3/media/window.webp>)
 
 *Drop a recording in the dark area on top; the grain knobs sit under it.*
 
@@ -53,7 +57,7 @@ Twelve modulators can be started one by one and sent to nearly everything. When 
 | Newer versions are looked for at | [github.com/publicsamples/Oi-Grandad](<https://github.com/publicsamples/Oi-Grandad>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 130 MB |
-| Package | `klang/oi-grandad`, revision 2 |
+| Package | `klang/oi-grandad`, revision 3 |
 
 ## Good to know
 

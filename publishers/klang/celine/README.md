@@ -4,9 +4,13 @@
 
 **Draw a preamp or pedal circuit, and play your sound through it.**
 
-![A dark drawing sheet with a white list of parts at the left, a small circuit of a resistor, two diodes and a volume pot in the middle, shortcut help at the right and knobs along the bottom.](<2/media/window.webp>)
+![A dark drawing sheet with a white list of parts at the left, a small circuit of a resistor, two diodes and a volume pot in the middle, shortcut help at the right and knobs along the bottom.](<3/media/window.webp>)
 
 *Pick parts at the left, wire them on the sheet, and play your knobs along the bottom.*
+
+![A dark drawing board with a small diode circuit, a list of parts on the left, and a scope with two waves below.](<3/media/more-1.webp>)
+
+*Probes on the circuit show the wave going in and coming out.*
 
 For everyone who has wondered what another capacitor would do. Put parts on a sheet, wire them up, and hear your own preamp or distortion pedal at once.
 
@@ -54,7 +58,7 @@ Probes show the voltage anywhere in the drawing while you play. It is a fine way
 | Newer versions are looked for at | [github.com/Celine-audio/Celine](<https://github.com/Celine-audio/Celine>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 62 MB |
-| Package | `klang/celine`, revision 2 |
+| Package | `klang/celine`, revision 3 |
 
 ## Before it is installed
 

@@ -4,9 +4,17 @@
 
 **A synth whose waveform wanders a little with every cycle.**
 
-![A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.](<3/media/window.webp>)
+![A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.](<4/media/window.webp>)
 
 *Watch the points of the waveform; the dot in the pink field sets how far they drift.*
+
+![A colourful window with a grid: sources such as LFO, envelope and velocity on the left, targets along the top, dots where they meet.](<4/media/more-1.webp>)
+
+*What moves what: put a dot where a source meets a target.*
+
+![Six small copies of the window in different colours, from sky blue to dark, white, orange and purple.](<4/media/more-2.webp>)
+
+*Six colour themes come with it.*
 
 For drones that breathe, uneasy pads and notes that crumble into noise. You see one cycle of the wave, and its points take a small random step each time round.
 
@@ -16,8 +24,8 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 
 ## Hear it
 
-- **Breathing pad**: [listen](<3/media/breathing-pad.flac>), [the notes](<3/media/breathing-pad.mid>). The tone shifts slightly while each chord is held. Set to: Attack 600 ms, Release 3 s, Evolution 55%.
-- **Breaking apart**: [listen](<3/media/breaking-apart.flac>), [the notes](<3/media/breaking-apart.mid>). A held fifth roughens as the wave wanders further. Set to: Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy.
+- **Breathing pad**: [listen](<4/media/breathing-pad.flac>), [the notes](<4/media/breathing-pad.mid>). The tone shifts slightly while each chord is held. Set to: Attack 600 ms, Release 3 s, Evolution 55%.
+- **Breaking apart**: [listen](<4/media/breaking-apart.flac>), [the notes](<4/media/breaking-apart.mid>). A held fifth roughens as the wave wanders further. Set to: Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy.
 
 ## Good for
 
@@ -65,7 +73,7 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 | Newer versions are looked for at | [github.com/SpacekidLabs/gendy](<https://github.com/SpacekidLabs/gendy>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/gendy`, revision 3 |
+| Package | `klang/gendy`, revision 4 |
 
 ## Good to know
 

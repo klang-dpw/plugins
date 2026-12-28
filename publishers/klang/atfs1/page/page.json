@@ -70,6 +70,27 @@
       "alt": "A silver rack front with a small green screen and black knobs, above a dark editor with a preset list, two large green graphs, a column of small knobs and a keyboard.",
       "credit": "Klang",
       "caption": "The large green graphs show how the eight operators connect and the spectrum coming out."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark blue window with a list of sounds and bright green displays with eight operators and a busy spectrum.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The Play page, with the spectrum of the sound as it plays."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A dark blue window with a green spectrum of thin lines and an envelope for one operator.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "Each of its operators has its own spectrum and envelope."
+    },
+    {
+      "file": "more-3.webp",
+      "role": "interface",
+      "alt": "A dark blue window with a wide green display of wavy lines.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "A formant sequence: the lines are how the vowels move over time."
     }
   ],
   "sounds": [

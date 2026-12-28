@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "9e8fa1c253a6c833f38d0420641c17eea7d3073f6dc4f6226c9c99d735e343d4",
+      "key": "a36a1dc0484a9518ac9e6d231c3b93459fbf81a966c8f9fed709b990a81200fd",
+      "material": {
+        "name": "tine-ballad.mid",
+        "sha256": "6fd8dd09a0a06acf034691a26e1cb2befa705497eff6fa932c33e4a46dc18cb3",
+        "from": 0,
+        "seconds": 9.473684210526315
+      },
+      "format": "AU",
+      "nativeId": "61756d75:54696e65:4f74696e",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -0.478
+      },
+      "madeWith": "klang-feed 0.1.5"
+    },
+    {
+      "sha256": "12e3d7d1611f599e261cb5a6eb5edfea8e704a153c088dd3800ebfd100c260d0",
+      "key": "3e57a7d23a9b4f6db44a08e598b4bdd9fee287712ae0cc2a5b6a2a88a27b1253",
+      "material": {
+        "name": "reed-groove.mid",
+        "sha256": "7eabbaa3c946f4cb314618dc76a6cc05e241f037d9da392238c5f6fc589c453f",
+        "from": 0,
+        "seconds": 7.826086956521739
+      },
+      "format": "AU",
+      "nativeId": "61756d75:54696e65:4f74696e",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -3.587
+      },
+      "madeWith": "klang-feed 0.1.5"
+    }
+  ]
+}

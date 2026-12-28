@@ -71,6 +71,13 @@
       "alt": "A pale green window with a transfer curve and level meters on the left, a gain reduction meter beside it, and yellow, green and grey knobs with detector buttons on the right.",
       "credit": "Klang",
       "caption": "The curve and the GR meter at the left show what the compressor is doing."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A pale green window on its Sidechain EQ page, with a curve and blue and green knobs.",
+      "credit": "yg331 (GPL-3.0)",
+      "caption": "The Sidechain EQ page decides what the compressor listens to."
     }
   ],
   "sounds": [

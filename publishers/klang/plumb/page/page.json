@@ -62,11 +62,25 @@
   },
   "pictures": [
     {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark window in a brass frame with a brass plumb bob, and sung notes as golden lines over a pitch grid.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "A sung melody: white is what came in, gold what comes out."
+    },
+    {
       "file": "window.webp",
       "role": "interface",
       "alt": "A dark window in a gold frame, with a brass plumb bob at left, a note graph with sung and corrected pitch in the middle, key buttons below it and three round knobs at lower right.",
       "credit": "Klang",
       "caption": "The graph shows sung and corrected notes beside the swinging plumb bob."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "The same window with rows of brass-coloured knobs in the place of the notes.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The Advanced page, for vibrato, formants and MIDI."
     }
   ],
   "sounds": [

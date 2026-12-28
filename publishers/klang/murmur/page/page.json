@@ -69,6 +69,20 @@
       "alt": "A dark window with a large timeline showing the recorded sound and a cluster of small white bird shapes. Round controls stand in a column on the right and a row below, with a Freeze button.",
       "credit": "Klang",
       "caption": "Each bird on the timeline is a grain; Size, Density and Mix are at the right."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A dark green window with eight panels of small orange knobs.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "The Advanced page has every control for the grains, pitch and two LFOs."
+    },
+    {
+      "file": "more-2.webp",
+      "role": "interface",
+      "alt": "A dark graph with a flock of small birds between two lines.",
+      "credit": "Audio Tools (AGPL-3.0)",
+      "caption": "Every bird is a grain: its height is the pitch, its place the time."
     }
   ],
   "sounds": [

@@ -1,0 +1,410 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/lazywheel",
+  "revision": 3,
+  "product": {
+    "name": "LazyWheel",
+    "maker": "Stephan Schmitt",
+    "tagline": "A tonewheel organ with a motor you can switch off mid-chord.",
+    "summary": "For jazz, gospel and rock organ with drawbars, percussion and a turning speaker. Switch the motor off and the whole organ sinks in pitch and fades, then climbs back when you start it again.",
+    "description": "Three sets of drawbars, a chorus, a drive and a spring reverb come before the rotary speaker and its tube amp. Kick the spring and it crashes, as if you had bumped the organ.\n\nThe lowest octave can hold your registrations, so you change them with a key while you play. The rotary speaker is also there as an effect of its own, for a guitar or a voice.",
+    "features": [
+      "Drawbars for upper, lower and pedal",
+      "Rotary speaker with its own amp",
+      "Motor that runs down and back up",
+      "Spring reverb you can kick",
+      "Registrations on the lowest keys",
+      "The rotary speaker as a separate effect"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Analog"
+    ],
+    "notes": [
+      "Two plugins come together: the organ, and the rotary speaker as an effect."
+    ],
+    "goodFor": [
+      "Jazz, gospel and rock organ parts",
+      "Stopping the organ motor for a pitch dive",
+      "Changing registrations by key while you play",
+      "Putting a turning speaker on guitar or voice"
+    ],
+    "controls": [
+      {
+        "name": "Rotor Speed",
+        "does": "Chooses whether the turning speaker spins slowly, stops or spins fast."
+      },
+      {
+        "name": "Motor Run",
+        "does": "Switched off, the organ sinks in pitch and fades."
+      },
+      {
+        "name": "Drawbar Upper 0",
+        "does": "Adds more of the lowest drawbar tone to the upper keyboard."
+      },
+      {
+        "name": "Percussion On/Off",
+        "does": "Adds a percussive attack to the notes."
+      },
+      {
+        "name": "Overdrive",
+        "does": "Switches the drive on."
+      },
+      {
+        "name": "Reverb",
+        "does": "Adds more reverb behind the organ."
+      },
+      {
+        "name": "Key Click",
+        "does": "Makes the click at each key press louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/easysteve-coder/LazyWheel",
+    "manual": null,
+    "source": "https://github.com/easysteve-coder/LazyWheel"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/easysteve-coder/LazyWheel/blob/v0.1.0/LICENSE",
+      "https://github.com/easysteve-coder/LazyWheel/blob/v0.1.0/OpenB3JUCE/Resources/render/Saira-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "setBfree (Beatrix engine)",
+        "licence": "GPL-2.0-or-later"
+      },
+      {
+        "name": "Open B3",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "fxChap Spring model",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "Saira font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "c04e632e3c2e49f0be136c51968969444593521c66d456186bdd5d636b43b5fb",
+      "bytes": 159852,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 760,
+      "alt": "A wooden organ top with white, brown and black drawbars over a dark panel, cream rocker switches and black knobs below, a half-moon speed switch and a keyboard with dark preset keys.",
+      "caption": "Drawbars sit on top, effects in the middle, and the speed switch at lower left.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "851f90286f8706ea99c04b4199841d5abba21dd7ce087da1d9a5ff4218ea52c7",
+      "bytes": 133608,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 760,
+      "alt": "A wooden organ with drawbars above, rows of small preset buttons in the middle and a keyboard below.",
+      "caption": "The Presets page has drawbar settings for the upper and the lower manual.",
+      "credit": "Stephan Schmitt (AGPL-3.0)"
+    },
+    {
+      "sha256": "c3a29adb008ffabb1fa7342ad557bb14d712950db1c74e925c5400f24c95bb83",
+      "bytes": 126612,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 760,
+      "alt": "A dark panel over the organ with knobs for the rotor, the horn and the bass speaker.",
+      "caption": "The Expert panel shapes the rotary speaker: its crossover, filters and horn.",
+      "credit": "Stephan Schmitt (AGPL-3.0)"
+    },
+    {
+      "sha256": "cc0027e19ba30b19e4ba49a7e6c0295d42682183bd69576d41388f3ffdf96fc7",
+      "bytes": 533234,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 443077,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Gospel walk",
+      "alt": "Full chords climb while the speaker spins fast.",
+      "plugin": "LazyWheel",
+      "version": "0.1.0",
+      "settings": "Gospel, Rotor Speed Fast",
+      "matched": true,
+      "before": null,
+      "notes": "cc1f81a0bf86dc27eeb5996aaad9ab3fff672ad5d3942cd26a1975225404e256",
+      "start": {
+        "program": "Gospel",
+        "set": [
+          {
+            "id": "275632433",
+            "name": "Rotor Speed",
+            "value": 2,
+            "says": "Fast"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4f766c72:5363686d"
+      }
+    },
+    {
+      "sha256": "cc1f81a0bf86dc27eeb5996aaad9ab3fff672ad5d3942cd26a1975225404e256",
+      "bytes": 387,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "01fa60cc4150ae9c4a5a27b38e4503b12a630f517355ed14a82c8ebe8aa6e6b8",
+      "bytes": 496152,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 436364,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Soft flutes",
+      "alt": "Gentle voices answer each other with the speaker turning slowly.",
+      "plugin": "LazyWheel",
+      "version": "0.1.0",
+      "settings": "Soft Flutes",
+      "matched": true,
+      "before": null,
+      "notes": "68db132c48ae13ec57b2bfe207624a83f65526a3037e8d9a5a57be7a91e955d2",
+      "start": {
+        "program": "Soft Flutes",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:4f766c72:5363686d"
+      }
+    },
+    {
+      "sha256": "68db132c48ae13ec57b2bfe207624a83f65526a3037e8d9a5a57be7a91e955d2",
+      "bytes": 211,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "2de374251076c4083694d81541b298535dfca2731b5f097bf42fab84b35247ba",
+      "bytes": 374924,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 343881,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Percussive stabs",
+      "alt": "Short off-beat chords with a percussive attack on them.",
+      "plugin": "LazyWheel",
+      "version": "0.1.0",
+      "settings": "Percussive Pop",
+      "matched": true,
+      "before": null,
+      "notes": "9b839853e95645cc1deb2762fab038e7a2a2d362664fbfb330462a9f12d97017",
+      "start": {
+        "program": "Percussive Pop",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:4f766c72:5363686d"
+      }
+    },
+    {
+      "sha256": "9b839853e95645cc1deb2762fab038e7a2a2d362664fbfb330462a9f12d97017",
+      "bytes": 713,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "LazyWheel Rotary",
+        "kind": "effect"
+      },
+      {
+        "name": "LazyWheel",
+        "kind": "instrument",
+        "presets": {
+          "count": 10,
+          "names": [
+            "Jazz Trio",
+            "Full Organ",
+            "Gospel",
+            "Rock Drive",
+            "Soul Ballad",
+            "Soft Flutes",
+            "Percussive Pop",
+            "Bluesy Grit",
+            "Theatre"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "LazyWheel Rotary.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 8697462,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:4f767274:5363686d",
+            "name": "LazyWheel Rotary",
+            "plugin": "LazyWheel Rotary"
+          }
+        ]
+      },
+      {
+        "name": "LazyWheel Rotary.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8777190,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5363686d4f767274",
+            "name": "LazyWheel Rotary",
+            "plugin": "LazyWheel Rotary"
+          }
+        ]
+      },
+      {
+        "name": "LazyWheel.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12236549,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4f766c72:5363686d",
+            "name": "LazyWheel",
+            "plugin": "LazyWheel"
+          }
+        ]
+      },
+      {
+        "name": "LazyWheel.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12269767,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5363686d4f766c72",
+            "name": "LazyWheel",
+            "plugin": "LazyWheel"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26576855,
+          "sha256": "b09c2d0262728c6548c5d8544d97ec4dca3b6e018e69023bce30e34d7874d078",
+          "url": "https://github.com/easysteve-coder/LazyWheel/releases/download/v0.1.0/LazyWheel-0.1.0-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "LazyWheel Rotary.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5FGSTNX7S3"
+        },
+        {
+          "bundle": "LazyWheel Rotary.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5FGSTNX7S3"
+        },
+        {
+          "bundle": "LazyWheel.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5FGSTNX7S3"
+        },
+        {
+          "bundle": "LazyWheel.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5FGSTNX7S3"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/easysteve-coder/LazyWheel",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/easysteve-coder/LazyWheel"
+      }
+    ]
+  }
+}

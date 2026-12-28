@@ -72,6 +72,13 @@
       "alt": "A clear plastic case with white panels and knobs, a mode dial at the left, a green blob in a black screen in the middle and a looper with transport buttons along the bottom.",
       "credit": "Klang",
       "caption": "Choose a mode on the left dial, and record loops with the buttons along the bottom."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A white and black window with a silvery drop in the middle and a recorded loop as a wave along the bottom.",
+      "credit": "Rango Labs (MIT)",
+      "caption": "With a loop recorded, the wave appears along the bottom, ready to be cut and layered."
     }
   ],
   "sounds": [

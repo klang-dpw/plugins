@@ -4,9 +4,13 @@
 
 **Turns what you play into small loops, clouds and glitches.**
 
-![A clear plastic case with white panels and knobs, a mode dial at the left, a green blob in a black screen in the middle and a looper with transport buttons along the bottom.](<3/media/window.webp>)
+![A clear plastic case with white panels and knobs, a mode dial at the left, a green blob in a black screen in the middle and a looper with transport buttons along the bottom.](<4/media/window.webp>)
 
 *Choose a mode on the left dial, and record loops with the buttons along the bottom.*
+
+![A white and black window with a silvery drop in the middle and a recorded loop as a wave along the bottom.](<4/media/more-1.webp>)
+
+*With a loop recorded, the wave appears along the bottom, ready to be cut and layered.*
 
 For guitar, keys or voice that should bloom into something larger than what you played. Pick one of eleven modes, raise the mix, and hold a chord to freeze it while the effect goes on.
 
@@ -16,8 +20,8 @@ A separate looper records up to a minute and layers on top, before or after the 
 
 ## Hear it
 
-- **Blooming guitar**: [without it](<3/media/blooming-guitar-before.flac>), [with it](<3/media/blooming-guitar.flac>). The phrase spreads into repeats around the playing. Set to: Space 0.5, Activity 0.65.
-- **Chopped drums**: [without it](<3/media/chopped-drums-before.flac>), [with it](<3/media/chopped-drums.flac>). Pieces of the groove come back in a new pattern. Set to: Mode Chop, Activity 0.7.
+- **Blooming guitar**: [without it](<4/media/blooming-guitar-before.flac>), [with it](<4/media/blooming-guitar.flac>). The phrase spreads into repeats around the playing. Set to: Space 0.5, Activity 0.65.
+- **Chopped drums**: [without it](<4/media/chopped-drums-before.flac>), [with it](<4/media/chopped-drums.flac>). Pieces of the groove come back in a new pattern. Set to: Mode Chop, Activity 0.7.
 
 ## Good for
 
@@ -66,7 +70,7 @@ A separate looper records up to a minute and layers on top, before or after the 
 | Newer versions are looked for at | [github.com/rangoxlabs/Motefield](<https://github.com/rangoxlabs/Motefield>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 61 MB |
-| Package | `klang/motefield`, revision 3 |
+| Package | `klang/motefield`, revision 4 |
 
 ## Good to know
 

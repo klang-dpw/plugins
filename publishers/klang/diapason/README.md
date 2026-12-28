@@ -4,9 +4,17 @@
 
 **A strobe tuner that also tells you how sure it is.**
 
-![A black textured panel with a half circle of black and cream checkered rings under a tan dial with a red needle. An amber note name stands in the middle, with round buttons and numbers below.](<2/media/window.webp>)
+![A black textured panel with a half circle of black and cream checkered rings under a tan dial with a red needle. An amber note name stands in the middle, with round buttons and numbers below.](<3/media/window.webp>)
 
 *Read the note and its offset in the middle, inside the strobe rings.*
+
+![A gold and black tuner dial that reads G sharp 3, with frequency, age and vibrato in glowing panels below.](<3/media/more-1.webp>)
+
+*Opened up, it measures the exact frequency and the vibrato.*
+
+![The same tuner in black on white, with a table of partials and a measurement table below.](<3/media/more-2.webp>)
+
+*The light look, with the first six partials of the note listed.*
 
 For tuning guitars, pianos, winds or anything else that holds a note. Turning rings show the note and its first six overtones, and it calls a note in tune only when the reading is certain enough.
 
@@ -55,7 +63,7 @@ The reference can be set from 400 to 480 Hz, and note names shown as letters, so
 | Newer versions are looked for at | [github.com/memoriainfinita/diapason](<https://github.com/memoriainfinita/diapason>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 38 MB |
-| Package | `klang/diapason`, revision 2 |
+| Package | `klang/diapason`, revision 3 |
 
 ## Before it is installed
 

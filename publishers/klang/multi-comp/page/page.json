@@ -63,6 +63,13 @@
       "alt": "A black window titled Opto Compressor with a large cream needle meter in the middle, three brown knobs below it and level meters at both sides.",
       "credit": "Klang",
       "caption": "Peak Reduction, Gain and Mix sit below the needle; the style menu is at the top."
+    },
+    {
+      "file": "more-1.webp",
+      "role": "interface",
+      "alt": "A black window with a cream meter in the middle, and four blue-grey knobs below.",
+      "credit": "Dusk Audio (GPL-3.0)",
+      "caption": "In Bus mode, it glues a whole mix together."
     }
   ],
   "sounds": [

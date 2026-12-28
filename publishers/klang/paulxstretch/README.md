@@ -4,7 +4,11 @@
 
 **Stretches any sound into a slow, shimmering cloud.**
 
-![A dark window with rows of purple and blue sliders, a chain of effect boxes joined by arrows, and an empty black waveform area reading No file loaded.](<3/media/window.webp>)
+![A dark window with rows of sliders, a chain of effect boxes and a grey wave with a purple part selected.](<4/media/more-1.webp>)
+
+*With a file loaded: drag over the wave to choose the part that is stretched.*
+
+![A dark window with rows of purple and blue sliders, a chain of effect boxes joined by arrows, and an empty black waveform area reading No file loaded.](<4/media/window.webp>)
 
 *Stretch amount sits near the top, and the order of effects runs above the waveform area.*
 
@@ -67,7 +71,7 @@ Freeze holds one moment for as long as you want. What you like can be recorded l
 | Newer versions are looked for at | [github.com/essej/paulxstretch](<https://github.com/essej/paulxstretch>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 58 MB |
-| Package | `klang/paulxstretch`, revision 3 |
+| Package | `klang/paulxstretch`, revision 4 |
 
 ## Good to know
 

@@ -4,9 +4,13 @@
 
 **Drop in one sound and play it, with nothing in the way.**
 
-![A light window with a large black waveform of drum hits on pale yellow, a small overview strip under it, and a top row with tuning, attack, release, playback, loop and volume controls.](<2/media/window.webp>)
+![A light window with a large black waveform of drum hits on pale yellow, a small overview strip under it, and a top row with tuning, attack, release, playback, loop and volume controls.](<3/media/window.webp>)
 
 *The large waveform shows the loaded sound, with tuning, envelope and loop controls above it.*
+
+![A pale yellow window with a black wave and the word Recording in the middle.](<3/media/more-1.webp>)
+
+*It can record a sample straight into itself.*
 
 For turning any recording into an instrument in seconds. Zoom in as far as you like, set where it starts, ends and loops, and play.
 
@@ -60,7 +64,7 @@ Reverb, distortion, EQ and chorus can be put in any order, and you can record st
 | Newer versions are looked for at | [github.com/BOBONA/Just-a-Sample](<https://github.com/BOBONA/Just-a-Sample>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 37 MB |
-| Package | `klang/just-a-sample`, revision 2 |
+| Package | `klang/just-a-sample`, revision 3 |
 
 ## Before it is installed
 
