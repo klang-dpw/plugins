@@ -1,0 +1,199 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/formalin",
+  "revision": 1,
+  "product": {
+    "name": "Formalin",
+    "maker": "Coleman",
+    "tagline": "A tape effect you hold in your hand: stop it, scrub it and let it go.",
+    "summary": "For tape stops, scratches and seasick wobble that you perform on a glass orb. Behind it sit wow and flutter, saturation, pitch shifting and a smeared reverb.",
+    "description": "Hold the orb to drag the sound to a halt, pull sideways to scrub or play backwards, and let go to watch it spin back up and catch up with live. The orb writes the Speed control, so your project can record what you did.\n\nA plain service panel holds every setting: pitch before or after the tape, wobble, drive and age, reverb smear and decay, stop time and output. The picture moves with the sound, slowing, clouding and yellowing as the tape does.",
+    "features": [
+      "Tape stop, scrub and reverse by hand",
+      "Wow, flutter, drive and age",
+      "Pitch shift of up to 12 semitones",
+      "Smeared reverb with its own wet and dry",
+      "Automatable speed"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Lo-fi",
+      "Pitch"
+    ],
+    "notes": [
+      "An early version, VST3 and CLAP only, so Logic and GarageBand cannot load it.",
+      "Its maker says the Mac build has not been tried in a host.",
+      "Stereo only. Wet-dry blends the reverb alone, not the whole effect."
+    ],
+    "goodFor": [
+      "Tape stops and drops before a chorus",
+      "Scratched and reversed moments on a vocal",
+      "Warbling, aged keys and guitar",
+      "Pitched reverb clouds behind a pad"
+    ]
+  },
+  "links": {
+    "website": "https://github.com/ColemanSWE/formalin",
+    "manual": null,
+    "source": "https://github.com/ColemanSWE/formalin"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/ColemanSWE/formalin/blob/v0.1.0/LICENSE",
+      "https://github.com/ColemanSWE/formalin/blob/v0.1.0/assets/fonts/PirataOne-OFL.txt",
+      "https://github.com/ColemanSWE/formalin/blob/v0.1.0/assets/fonts/NotoSansSymbols-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Pirata One font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Noto Sans Symbols font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "02544adea0b91eebcf5938591d8162a991c09b9b4b55eef7e274ac3f2c07e946",
+      "bytes": 49770,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 800,
+      "height": 450,
+      "alt": "A murky green tank with a glass orb holding a red creature, a specimen label with the name, the tape speed at the top right and gesture hints below.",
+      "caption": "The orb that stands for the tape.",
+      "credit": "Coleman (GPL-3.0)"
+    },
+    {
+      "sha256": "ce1ea9e787e695de1e3031c9067403256b3070e27773b2293c295b96cd0cc5e3",
+      "bytes": 41450,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 800,
+      "height": 450,
+      "alt": "The same tank with a white panel over its lower half, holding sliders for pitch, wobble, tape, reverb, transport and output.",
+      "caption": "The service panel with every setting.",
+      "credit": "Coleman (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-11-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Formalin",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Formalin.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 8289241,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "audio.formalin.tape",
+            "name": "Formalin",
+            "plugin": "Formalin"
+          }
+        ]
+      },
+      {
+        "name": "Formalin.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 8289241,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "466f726d616c696e5461706546783031",
+            "name": "Formalin",
+            "plugin": "Formalin"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8255144,
+          "sha256": "145a8ea1701f8ae1392901ada9280234604b0b368ab10d2bcfe5970e2236e4aa",
+          "url": "https://github.com/ColemanSWE/formalin/releases/download/v0.1.0/Formalin-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Formalin.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Formalin.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ColemanSWE/formalin",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ColemanSWE/formalin"
+      }
+    ]
+  }
+}
