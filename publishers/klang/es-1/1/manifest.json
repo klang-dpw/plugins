@@ -1,0 +1,157 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/es-1",
+  "revision": 1,
+  "product": {
+    "name": "ES 1",
+    "maker": "Claude Henchoz",
+    "tagline": "A clean two-oscillator analog-style synth with one control per job.",
+    "summary": "For basses, leads, pads and plucks without menus to dig through. The whole synth is on one orderly panel in light or dark, and it can open patch files and banks in the .sy1 format of a well-known free synth.",
+    "description": "Two oscillators and a sub go through one of five filters, with FM, ring modulation, sync and a thick detune when you want more. A scope in the header shows the shape of what you are playing.\n\nA drive, phaser and compressor section, equalizer, tempo delay, chorus and arpeggiator finish the sound. The 64 factory programs carry the names of household gadgets from the 1970s.",
+    "features": [
+      "Two oscillators, sub, FM, ring modulation and sync",
+      "Five filter types with saturation",
+      "Poly, mono and legato, up to 32 voices and unison",
+      "Effects, equalizer, delay, chorus and arpeggiator",
+      "Imports and saves .sy1 patches and banks",
+      "64 factory programs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "VST3 only.",
+      "An early version (0.4)."
+    ],
+    "goodFor": [
+      "Straightforward basses and leads",
+      "Detuned supersaw and pad sounds",
+      "Reusing a collection of .sy1 patches",
+      "Learning how a subtractive synth fits together"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/claudehenchoz/es1/blob/v0.4.2/README.md",
+    "source": "https://github.com/claudehenchoz/es1"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/claudehenchoz/es1/blob/v0.4.2/LICENSE",
+      "https://github.com/claudehenchoz/es1/blob/v0.4.2/THIRD_PARTY_LICENSES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Aileron",
+        "licence": "CC0-1.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "eb9065a084cce90076320c63d78ae33ee4aa2d3ff003f1f474e5319fcd36422c",
+      "bytes": 95786,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1419,
+      "height": 997,
+      "alt": "A clean window with labelled panels for oscillators, filter, envelopes, two LFOs, an arpeggiator and effects, split by a diagonal into a light and a dark half.",
+      "caption": "Its light and dark looks in one picture; everything is on one page.",
+      "credit": "Claude Henchoz (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.4.2",
+    "tag": "v0.4.2",
+    "publishedAt": "2026-10-31",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ES 1",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ES 1.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 3481727,
+        "reportedVersion": "0.4.2",
+        "components": [
+          {
+            "nativeId": "4553312d456c656b74726f6e53796e31",
+            "name": "ES 1",
+            "plugin": "ES 1"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 1774221,
+          "sha256": "d2231c156b0ff2ca80ba35de42881dc07337bf02f2947baaf544a6abf6aba105",
+          "url": "https://github.com/claudehenchoz/es1/releases/download/v0.4.2/ES1-0.4.2-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ES 1.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.4.2",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/claudehenchoz/es1",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/claudehenchoz/es1"
+      }
+    ]
+  }
+}
