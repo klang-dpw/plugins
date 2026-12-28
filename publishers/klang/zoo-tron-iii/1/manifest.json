@@ -1,0 +1,187 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zoo-tron-iii",
+  "revision": 1,
+  "product": {
+    "name": "Zoo-Tron III",
+    "maker": "Anthony Coffey",
+    "tagline": "A vintage style envelope filter that opens and closes with how hard you play.",
+    "summary": "For funky, vocal quacks on guitar, bass or keys. It is built from the circuit of a mid 1970s filter pedal, with a few extras the pedal never had, such as an LFO and a manual sweep.",
+    "description": "Gain drives the filter and its sweep together, Peak sets how sharp the quack is, and you pick low, band or high pass, a low or high range, and a sweep that goes up or down.\n\nInstead of your playing, an LFO in step with the song or a knob can move the filter. A display shows the filter curve moving over the spectrum of your sound.",
+    "features": [
+      "Modelled stage by stage from the pedal’s circuit",
+      "Low, band and high pass",
+      "Sweeps up or down",
+      "LFO with tempo sync, or manual sweep",
+      "Stereo width and dry mix",
+      "12 factory presets and your own"
+    ],
+    "categories": [
+      "Effects",
+      "Filter",
+      "Modulation",
+      "Guitar"
+    ],
+    "notes": [
+      "Nothing limits the output, so high Gain and Peak can get very loud. Turn Output down.",
+      "It was not matched to a real pedal, and parts of the sweep were tuned by ear.",
+      "An early version: its maker says it has not yet been tried in a DAW since the rebuild."
+    ],
+    "goodFor": [
+      "Funk bass with a rubbery quack",
+      "Rhythm guitar that answers your picking",
+      "Keys and synths with a slow synced sweep"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/anthonycoffey/zoo-tron"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/anthonycoffey/zoo-tron/blob/v0.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "ecf6d3d479d111fd4b75a2d3dffe1fba191c031235d393cfa31aa42e26544952",
+      "bytes": 22220,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 600,
+      "height": 664,
+      "alt": "A purple pedal shaped window with a filter curve display, the pedal’s two knobs and three switches, a strip of extra controls and an engage footswitch.",
+      "caption": "The filter curve and controls",
+      "credit": "Anthony Coffey (AGPL-3.0)"
+    },
+    {
+      "sha256": "c72685e3421bd4226c0b2f8d7ebab00fb7040b800b3a8fa0fae40cd34d7c8b9a",
+      "bytes": 24778,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 600,
+      "height": 664,
+      "alt": "The Zoo-Tron III window: a purple pedal face with a filter curve display, knobs, switches and a footswitch.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.2.0",
+    "tag": "v0.2.0",
+    "publishedAt": "2026-12-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Zoo-Tron III",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Zoo-Tron III.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 8399966,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:5a743361:596e6d65",
+            "name": "Zoo-Tron III",
+            "plugin": "Zoo-Tron III"
+          }
+        ]
+      },
+      {
+        "name": "Zoo-Tron III.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8443184,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb596e6d655a743361",
+            "name": "Zoo-Tron III",
+            "plugin": "Zoo-Tron III"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6729859,
+          "sha256": "afa9377e2dfae889a19927d2c1df081957e2c1885f9415c4d7e6836d71bd90dd",
+          "url": "https://github.com/anthonycoffey/zoo-tron/releases/download/v0.2.0/Zoo-Tron-III-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Zoo-Tron III.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Zoo-Tron III.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/anthonycoffey/zoo-tron",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/anthonycoffey/zoo-tron"
+      }
+    ]
+  }
+}
