@@ -1,0 +1,209 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ke-310-organ",
+  "revision": 1,
+  "product": {
+    "name": "KE-310 Organ",
+    "maker": "Yuguen Organ",
+    "tagline": "A home organ from 1979, with its drum rhythms built in.",
+    "summary": "For the small, warm sound of a living room organ. It has tone tabs for two keyboards and pedals, preset voices, a turning speaker, spring reverb and a rhythm section that can start with your left hand.",
+    "description": "The maker studied line recordings of the organ itself and rebuilt its voices in code, so no samples are played. Tabs choose the voices for the upper and lower keyboards and the pedals, and you can spread those over MIDI channels or split one keyboard.\n\nThe rhythm box has sixteen patterns from waltz to rock, with variation and break buttons, and follows the song’s tempo if you like. Separate outputs let you put the organ through a speaker or amp effect of your own.",
+    "features": [
+      "Upper, lower and pedal voices on tabs",
+      "Preset voices such as piano, banjo and marimba",
+      "Rotary speaker with two speeds, vibrato and spring reverb",
+      "Built-in rhythm box with sixteen patterns",
+      "28 registration presets",
+      "Separate outputs for the rotating and still sound"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [
+      "This is an early alpha version, and its sound and settings may still change.",
+      "The maker says the rotary speaker is an estimate, not yet measured.",
+      "The rhythm box is also offered as a plugin of its own, KE Rhythmbox, in a separate download."
+    ],
+    "goodFor": [
+      "Lounge and bossa nova backing with an old organ’s rhythm",
+      "Retro pop and film cues",
+      "Playing a two-manual organ from two MIDI keyboards",
+      "Soft chords under a vocal"
+    ]
+  },
+  "links": {
+    "website": "https://organ.yuguen.net/plugins/ke-310-organ",
+    "manual": null,
+    "source": "https://github.com/yugen-tanaka/ke-310-organ"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/yugen-tanaka/ke-310-organ/blob/v0.2.0-alpha/LICENSE",
+      "https://github.com/yugen-tanaka/ke-310-organ/blob/v0.2.0-alpha/THIRD_PARTY_LICENSES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "68e8aa4cbc141896d88099f3c6c5af88ee50bfa69f3c951ac65f8799f72d0a8c",
+      "bytes": 75928,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 760,
+      "alt": "A cream and black organ panel with a row of knobs, coloured tone tabs for both keyboards, pedals and effects, and rhythm buttons along the bottom.",
+      "caption": "The organ with its rhythm box.",
+      "credit": "Yuguen Organ (AGPL-3.0)"
+    },
+    {
+      "sha256": "34041fc18156cedc486abb495b6c2ac75fca1032b88712df8ad9433e1617fdee",
+      "bytes": 76096,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 760,
+      "alt": "The same organ panel with its bottom part showing settings for MIDI channels, tuning, rotary speeds and the rhythm box.",
+      "caption": "The settings, with the tabs still in reach.",
+      "credit": "Yuguen Organ (AGPL-3.0)"
+    },
+    {
+      "sha256": "fff2bf48cbc94a18daed83fcce96de802e48e48849a2b21d1ad1f58065b8c9b9",
+      "bytes": 80070,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 760,
+      "alt": "The KE-310 Organ window: knobs along the top, rows of coloured organ tabs and a rhythm section at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.2.0-alpha",
+    "tag": "v0.2.0-alpha",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "KE-310 Organ",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "KE-310 Organ.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 18658407,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4b333130:59674f72",
+            "name": "KE-310 Organ",
+            "plugin": "KE-310 Organ"
+          }
+        ]
+      },
+      {
+        "name": "KE-310 Organ.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 19315365,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb59674f724b333130",
+            "name": "KE-310 Organ",
+            "plugin": "KE-310 Organ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 22881459,
+          "sha256": "3e666e8cbc576f14a8634fc7023bb64661a8f832515b0ce532881301802d02df",
+          "url": "https://github.com/yugen-tanaka/ke-310-organ/releases/download/v0.2.0-alpha/KE-310-Organ-macOS-Universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "KE-310 Organ.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "KE-310 Organ.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "KE-310 Organ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.0-alpha",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yugen-tanaka/ke-310-organ",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yugen-tanaka/ke-310-organ"
+      }
+    ]
+  }
+}
