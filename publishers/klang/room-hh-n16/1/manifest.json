@@ -1,0 +1,203 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/room-hh-n16",
+  "revision": 1,
+  "product": {
+    "name": "Room HH-N16",
+    "maker": "Haba the Jut",
+    "tagline": "A true stereo room reverb that shows you its reflections and decay.",
+    "summary": "For putting a voice or instrument into a believable space, from a close booth to a cathedral or an open courtyard. Left and right keep their places, and two views show how the room rings.",
+    "description": "Pick one of twelve shapes for the early reflections, set size, pre-delay and decay, and decide how much of the early sound you hear against the tail. Decay goes up to 70 seconds for long, unreal spaces.\n\nThe lows and highs have their own decay times, filters trim what goes into the room, and a little movement keeps the tail smooth. Lock the mix and step through the presets on a reverb send.",
+    "features": [
+      "Twelve early reflection shapes",
+      "True stereo processing",
+      "Separate low and high decay",
+      "Envelope and decay time views",
+      "28 factory presets and your own",
+      "Mix lock"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Stereo",
+      "Effects"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Vocals that need a room around them",
+      "A drum room that was never recorded",
+      "Guitars in a small club or a large hall",
+      "Very long tails for ambient music"
+    ]
+  },
+  "links": {
+    "website": "https://hagenbarz.de",
+    "manual": null,
+    "source": "https://github.com/HagenBarz/Room-HH-N16"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/HagenBarz/Room-HH-N16/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1d6b4200ca3886c43ed05faab879d56142c24e3d8298a8570abe52099e252b45",
+      "bytes": 46862,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 992,
+      "height": 609,
+      "alt": "A dark window with a decay envelope graph and stereo meters on top, and four coloured groups of knobs for space, stereo and mix, absorption, and filter and modulation.",
+      "caption": "The envelope view of a jazz club preset.",
+      "credit": "Haba the Jut (GPL-3.0)"
+    },
+    {
+      "sha256": "a18536c60a7822966d29fd12adb28b428dce90f069a68e616d2fea30cd82d6af",
+      "bytes": 47092,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 992,
+      "height": 609,
+      "alt": "The same window showing decay time across frequencies as a curve with crossover markers.",
+      "caption": "The decay time view, low to high.",
+      "credit": "Haba the Jut (GPL-3.0)"
+    },
+    {
+      "sha256": "dd5a9499890152b20d74feeb177a5a5e1452ceeef2b401387ced832a8542c018",
+      "bytes": 46242,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 920,
+      "height": 565,
+      "alt": "The Room HH-N16 window: a preset menu and a decay graph with output meters above four groups of coloured knobs.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Room HH-N16",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Room HH-N16.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12279813,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:41783535:4862544a",
+            "name": "Room HH-N16",
+            "plugin": "Room HH-N16"
+          }
+        ]
+      },
+      {
+        "name": "Room HH-N16.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12398994,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4862544a41783535",
+            "name": "Room HH-N16",
+            "plugin": "Room HH-N16"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20223778,
+          "sha256": "dcebb12e40dcd09a5bcd1cb3dbf77a2374925717fc5be52469dedff29887658b",
+          "url": "https://github.com/HagenBarz/Room-HH-N16/releases/download/v1.0.0/Room-HH-N16-v1.0.0-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Room HH-N16.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Room HH-N16.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/HagenBarz/Room-HH-N16",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/HagenBarz/Room-HH-N16"
+      }
+    ]
+  }
+}
