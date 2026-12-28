@@ -1,0 +1,235 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/electropiano",
+  "revision": 1,
+  "product": {
+    "name": "electropiano",
+    "maker": "mtyas",
+    "tagline": "Electric pianos computed from their parts, with hybrids you put together yourself.",
+    "summary": "For warm tine and reed keys, funky struck strings and the odd instrument that never existed. Every note is calculated from hammer, string or reed, pickup and amp, so no recordings are played back.",
+    "description": "Pick one of six instruments and the window shows only what that one has. Play harder and the tone barks, strike a ringing note again and it keeps ringing, and add wear so that no two keys are quite alike.\n\nYou can also mix the parts: a tine into the other amp, or a reed on a magnetic pickup. Pedals, phaser, chorus, tape echo, reverb, EQ and a compressor are built in, so a finished keyboard sound needs nothing after it.",
+    "features": [
+      "Six instruments, one of them a hybrid of the others",
+      "No samples: tines, reeds, strings, pickups and amps are modelled",
+      "Pedals, modulation, echo, reverb, EQ and compressor",
+      "Cabinets with a movable microphone, or your own impulse response",
+      "Custom tunings and per-note expression",
+      "51 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling"
+    ],
+    "notes": [
+      "Its version number is still below 1.0."
+    ],
+    "goodFor": [
+      "Soul and neo-soul chords with some bark",
+      "Funk rhythm parts on struck strings",
+      "Soft, wobbling keys for late-night ballads",
+      "Inventing keyboard instruments that do not exist"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/mtyas/electropiano/blob/v0.86/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/electropiano"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/mtyas/electropiano/blob/v0.86/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "26f7c114cb78ddf2a14219023ac74b8130bbdc730e18ff10ce93e746eefd0708",
+      "bytes": 145916,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1552,
+      "alt": "A dark panel with six instrument buttons, knobs for hammers and pickup, a waveform with its overtones, amp and effect rows and a keyboard.",
+      "caption": "The tine piano, with a picture of one note and its overtones.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "4472e8d7bd545a9294d925d51602b1fb3f8ad40c34dd5ebab7ab2de0b9920585",
+      "bytes": 143860,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1552,
+      "alt": "The effects page with a drive pedal, envelope filter, phaser and chorus, each with a small curve.",
+      "caption": "Pedals and modulation.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "2f18f1d85b99d7dd3c1f03bd7595cb84c99e62b3967393c0ce1a81337d12e093",
+      "bytes": 151256,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1552,
+      "alt": "The hybrid instrument selected, with a choice of tine or reed, pickup type and amp.",
+      "caption": "A hybrid: one instrument’s resonator into another’s amp.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "290f0af0b66ba4400693113173e57b9307b88554230941d4b48002b4ac9a1c71",
+      "bytes": 125286,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1552,
+      "alt": "The play page with a tuning scale drawn as bars and settings for polyphony and wear.",
+      "caption": "Tunings and how the keys behave.",
+      "credit": "mtyas (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.86",
+    "tag": "v0.86",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "electropiano",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "electropiano.clap",
+        "format": "CLAP",
+        "minimumMacos": "15.0",
+        "bytes": 4946206,
+        "reportedVersion": "0.86",
+        "components": [
+          {
+            "nativeId": "com.mtyas.electropiano",
+            "name": "electropiano",
+            "plugin": "electropiano"
+          }
+        ]
+      },
+      {
+        "name": "electropiano.component",
+        "format": "AU",
+        "minimumMacos": "15.0",
+        "bytes": 4945455,
+        "reportedVersion": "0.86",
+        "components": [
+          {
+            "nativeId": "61756d75:65506e6f:4d747961",
+            "name": "electropiano",
+            "plugin": "electropiano"
+          }
+        ]
+      },
+      {
+        "name": "electropiano.vst3",
+        "format": "VST3",
+        "minimumMacos": "15.0",
+        "bytes": 4986830,
+        "reportedVersion": "0.86",
+        "components": [
+          {
+            "nativeId": "5079504853456c65635069616e6f3031",
+            "name": "electropiano",
+            "plugin": "electropiano"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15356873,
+          "sha256": "1b51120286106a3e713e164b564a2fd238cf35b088847b5aa91a424ae37ae857",
+          "url": "https://github.com/mtyas/electropiano/releases/download/v0.86/electropiano-v0.86-macOS-Universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "electropiano.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "electropiano.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "electropiano.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.86",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/electropiano",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/electropiano"
+      }
+    ]
+  }
+}
