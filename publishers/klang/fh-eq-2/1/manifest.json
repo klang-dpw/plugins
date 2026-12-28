@@ -1,0 +1,205 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-eq-2",
+  "revision": 1,
+  "product": {
+    "name": "FH EQ 2",
+    "maker": "Faderhaus",
+    "tagline": "A parametric EQ with up to 12 bands you drag on the spectrum, static or dynamic.",
+    "summary": "For cleaning up and shaping a voice, a drum bus or a whole mix. You place bands straight on the display, and any bell or shelf can be made to move only when the music gets loud or quiet in that range.",
+    "description": "Each band can work on both channels, the middle or the sides, so you can brighten the edges of a mix and leave the centre alone. Cuts go from gentle to very steep, and a band can be heard on its own while you hunt for a problem.\n\nThere is a mode without delay for tracking and a linear phase mode for mixing. A large analyzer with freeze, a heatmap and a note ruler shows where the sound sits.",
+    "features": [
+      "Up to 12 bands, with cuts up to 96 dB per octave",
+      "Dynamic bells and shelves, with external sidechain",
+      "Stereo, mid or side for each band",
+      "No latency or linear phase",
+      "Analyzer with freeze, heatmap and note ruler",
+      "Auto gain, solo and A/B"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "Linear phase mode adds latency, more at higher quality settings."
+    ],
+    "goodFor": [
+      "A vocal that needs harshness held back only when it shows",
+      "A bass that should step aside for the kick",
+      "A mix bus with mud in the low mids",
+      "Wider highs by lifting only the sides"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-eq-2"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-eq-2/blob/v1.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Source Sans 3",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "15a309e625694c181e52341189fe089d07f13250e04195846bb0f2d7e083e054",
+      "bytes": 68494,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 900,
+      "alt": "A dark EQ window with a spectrum, a turquoise curve with four numbered bands, a note ruler above and the knobs and dynamic settings of one band below.",
+      "caption": "Four bands, one of them dynamic.",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "9ce964250ea4971ece2f4cfdb870bbe4418f7927e6c0ea16b58f5bbc9476f69d",
+      "bytes": 23178,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "The FH EQ 2 window: a large spectrum with a turquoise EQ curve over the controls of the selected band.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH EQ 2",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH EQ 2.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22441984,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:45713270:50626179",
+            "name": "FH EQ 2",
+            "plugin": "FH EQ 2"
+          }
+        ]
+      },
+      {
+        "name": "FH EQ 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22840773,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617945713270",
+            "name": "FH EQ 2",
+            "plugin": "FH EQ 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9892025,
+          "sha256": "fb01fc71c610c92d5d0cf0dfad36ea373dae061c90be2a1b4b11cc35f87b692b",
+          "url": "https://github.com/Faderhaus-vst/fh-eq-2/releases/download/v1.2.0/FHEQ2-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10088207,
+          "sha256": "846bbd40f5340f1f6d4a77a68f010023a0394c4fe248b187b157f4f2566fe617",
+          "url": "https://github.com/Faderhaus-vst/fh-eq-2/releases/download/v1.2.0/FHEQ2-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH EQ 2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH EQ 2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-eq-2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-eq-2"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}
