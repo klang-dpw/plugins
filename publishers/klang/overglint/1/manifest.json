@@ -1,0 +1,193 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/overglint",
+  "revision": 1,
+  "product": {
+    "name": "Overglint",
+    "maker": "Plugarikehitys",
+    "tagline": "A stereo enhancer that lifts quiet detail and adds colour band by band.",
+    "summary": "Brings up quiet detail, adds saturation that reacts to level and adds upper harmonics. All three are mixed in beside the dry sound, with no added delay.",
+    "description": "Four bands run from the lows to the air. On the left you lift what is quiet, on the right you add saturation, and the middle of each row shows which of the two you are hearing and in what order.\n\nThree knobs set how much of each comes through, and a fourth sets the output. Left and right are detected on their own.",
+    "features": [
+      "Upward compression in four bands",
+      "Level dependent saturation in the same bands",
+      "Exciter that adds 2nd, 3rd and 4th harmonics",
+      "Saturation before, after or beside the lift",
+      "No added latency"
+    ],
+    "categories": [
+      "Dynamics",
+      "Saturation",
+      "Compressor"
+    ],
+    "notes": [
+      "Its maker calls it an experimental project with limited testing. Start with your monitors turned down.",
+      "Strong exciter settings can push the output above full scale.",
+      "The Audio Unit works on stereo channels."
+    ],
+    "goodFor": [
+      "A dull vocal that needs air and presence",
+      "An acoustic guitar where the small details get lost",
+      "A drum bus that needs more bite"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/awkinnunen/Overglint"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/awkinnunen/Overglint/blob/v1.2.1-ui.2/COPYING",
+      "https://github.com/awkinnunen/Overglint/blob/v1.2.1-ui.2/THIRD-PARTY-NOTICES.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Fira Sans and Fira Mono (drawn into the artwork)",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "41606583a6384d83bff284caaf802b9b569d23537356c6ad8e652866afcb45af",
+      "bytes": 86756,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1768,
+      "height": 1312,
+      "alt": "A dark window with two columns, one teal and one orange, each with sliders for four bands, signal paths between them and four knobs below.",
+      "caption": "Lift on the left, saturation on the right",
+      "credit": "Plugarikehitys (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.2.1-ui.2",
+    "tag": "v1.2.1-ui.2",
+    "publishedAt": "2026-12-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Overglint",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Overglint.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 1528520,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:41737472:506c6772",
+            "name": "Overglint",
+            "plugin": "Overglint"
+          }
+        ]
+      },
+      {
+        "name": "Overglint.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 1615638,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "2046504473616c637274734172676c50",
+            "name": "Overglint",
+            "plugin": "Overglint"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 4703802,
+          "sha256": "6ac751b5a001fdc67c9e7e654d4dc852e7a6bba7be6c59fd061e2253138fc28b",
+          "url": "https://github.com/awkinnunen/Overglint/releases/download/v1.2.1-ui.2/Overglint-1.2.1-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 4740449,
+          "sha256": "5ce3ad53f1b0057315765bc3c19bf0528781370066a00e5b44771246f10c4f3b",
+          "url": "https://github.com/awkinnunen/Overglint/releases/download/v1.2.1-ui.2/Overglint-1.2.1-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Overglint.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Overglint.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2.1-ui.2",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/awkinnunen/Overglint",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/awkinnunen/Overglint"
+      }
+    ]
+  }
+}
