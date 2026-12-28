@@ -1,0 +1,221 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/snaptune",
+  "revision": 1,
+  "product": {
+    "name": "SnapTune",
+    "maker": "Nico Fernandez",
+    "tagline": "Pitch correction for vocals, from gentle to hard tune.",
+    "summary": "For a voice that needs to sit in key, either without anyone noticing or with the robotic snap as an effect. Pick the key and how fast it pulls notes in.",
+    "description": "A tuner gauge and a moving graph show what was sung and what comes out. It can suggest the key after hearing you sing, or follow notes you play over MIDI.\n\nStudio mode keeps the voice’s character for mixing. Live mode answers much faster for monitoring while you record.",
+    "features": [
+      "13 scales and custom notes",
+      "Key detection",
+      "Formant shift",
+      "Studio and Live modes",
+      "MIDI target notes",
+      "Keep or add vibrato"
+    ],
+    "categories": [
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "Sends its maker an anonymous usage note once per session: version, system, processor type, music program, plugin format, a random install number and sessions that ended badly. Only a hidden file turns this off, not its settings.",
+      "To stop it, make an empty file named no-telemetry in the folder Library/Application Support/SnapTune. This also stops the version check.",
+      "Its maker can show a short notice with a link to their website in the plugin window.",
+      "Studio mode delays the voice by about 62 ms, which your host makes up for. Use Live mode while you record."
+    ],
+    "goodFor": [
+      "A lead vocal that drifts off key",
+      "The stepped robot effect on a hook",
+      "Hearing yourself in tune while recording"
+    ]
+  },
+  "links": {
+    "website": "https://getsnaptune.com",
+    "manual": "https://github.com/NicoFerni/snaptune/blob/v2.6.1/README.md",
+    "source": "https://github.com/NicoFerni/snaptune"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/NicoFerni/snaptune/blob/v2.6.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Literata and Rokkitt fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "2c251c45c59c24721d059cbf037e861b7c54d028bdad860a3fa39d6d0e837b81",
+      "bytes": 72874,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1344,
+      "alt": "A dark green window with key and scale choices on top, a tuner gauge and retune speed knob at left, a graph of sung and corrected notes at right and a row of knobs below.",
+      "caption": "Sung notes and corrected notes on the pitch graph",
+      "credit": "Nico Fernandez (AGPL-3.0)"
+    },
+    {
+      "sha256": "d1f4e0eb709316ebc46f2c9cdce1008221c6da19581b6e8d8829cead80d5735e",
+      "bytes": 33124,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 672,
+      "alt": "The SnapTune window: a dark green panel with key and scale buttons on top, a tuner gauge and retune speed knob at left, a pitch graph at right and a row of knobs below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.6.1",
+    "tag": "v2.6.1",
+    "publishedAt": "2026-12-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SnapTune",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "SnapTune.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 13981500,
+        "reportedVersion": "2.6.1",
+        "components": [
+          {
+            "nativeId": "61756d66:536e7074:4e63667a",
+            "name": "SnapTune",
+            "plugin": "SnapTune"
+          }
+        ]
+      },
+      {
+        "name": "SnapTune.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 14042371,
+        "reportedVersion": "2.6.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4e63667a536e7074",
+            "name": "SnapTune",
+            "plugin": "SnapTune"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 17802868,
+          "sha256": "628552f795f1c6e4c53c861da8828f5812db219f1ddc1360e6837eda70926425",
+          "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.6.1/SnapTune-2.6.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "SnapTune.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "SnapTune.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "2.6.1",
+      "found": [
+        {
+          "kind": "sends.usage",
+          "tell": "before-installing",
+          "what": "Sends its maker an anonymous usage note once per session: version, system, processor type, music program, plugin format, a random install number and sessions that ended badly. Only a hidden file turns this off, not its settings.",
+          "details": {
+            "as": "anonymous",
+            "off": "hidden",
+            "often": "at-start",
+            "to": "its maker",
+            "when": "by-default"
+          }
+        },
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Asks its maker’s website for a new version about once a day, when its window opens. Only a hidden file turns this off.",
+          "details": {
+            "off": "hidden",
+            "often": "daily",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/NicoFerni/snaptune",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/NicoFerni/snaptune"
+      }
+    ]
+  }
+}
