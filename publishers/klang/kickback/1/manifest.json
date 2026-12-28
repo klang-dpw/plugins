@@ -1,0 +1,217 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kickback",
+  "revision": 1,
+  "product": {
+    "name": "Kickback",
+    "maker": "Nyegaard",
+    "tagline": "A drum machine where every drum is a circuit, solved while it plays.",
+    "summary": "For drum patterns with the feel of classic analog machines, and a circuit behind each hit that you can open up. There are no samples; sequence it inside the plugin or play it from your keyboard.",
+    "description": "Sixteen drums, each with its own board, and for ten of them a choice of circuits from four classic 1980s machines. Program up to eight patterns of 32 steps, set how hard and how often each hit plays, or drag the pattern into your project as MIDI.\n\nClick a drum and its circuit appears. Change a part, run a wire from one drum to another so the bass drum wakes a conga, or lower the supply voltage for all of them. A pedal, echo and room can take as much of each drum as you like.",
+    "features": [
+      "16 drums solved part by part, no samples",
+      "Alternative circuits for ten of them",
+      "Eight patterns of up to 32 steps",
+      "Wires between drums and editable circuits",
+      "Separate outputs per drum",
+      "22 kits"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer",
+      "Analog"
+    ],
+    "notes": [
+      "Heavy on the processor, most of all the snare and toms of one alternative circuit set. If it crackles, raise the buffer size.",
+      "An early version. It has not been compared with the hardware it follows, and its maker says the Mac build had not been tried in a host."
+    ],
+    "goodFor": [
+      "Drum machine patterns with a circuit behind every hit",
+      "Bass drums you can retune by changing a capacitor",
+      "Odd rhythms from drums wired into each other",
+      "Separate drum outputs for mixing"
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Nyegaard/rosin-family",
+    "manual": null,
+    "source": "https://github.com/Nyegaard/rosin-family"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Nyegaard/rosin-family/blob/v0.2.0/LICENSE",
+      "https://github.com/Nyegaard/rosin-family/blob/v0.2.0/LICENSES/GPL-3.0-or-later.txt",
+      "https://github.com/Nyegaard/rosin-family/blob/v0.2.0/LICENSES/MIT-yocto_tr808_ngspice.txt",
+      "https://github.com/Nyegaard/rosin-family/blob/v0.2.0/NOTICE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "drawing and 3D code after Kelvin",
+        "licence": "GPL-3.0-or-later"
+      },
+      {
+        "name": "lemus circuit netlists",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "yocto_tr808_ngspice netlist",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "abd03b057e32d903dc3a5a1c943535dcc370f6863cc450f784fb2c6d68a225a6",
+      "bytes": 201100,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1335,
+      "alt": "A step grid with a row for each drum, knobs at the right, and below them the circuit of the bass drum with wires to other drums and a scope.",
+      "caption": "A pattern playing, with wires from drum to drum.",
+      "credit": "Nyegaard (AGPL-3.0)"
+    },
+    {
+      "sha256": "623d80b66a8dffefb64619a1ce62cf75f82f856bf5dd1a6608fcdc3260d3a98f",
+      "bytes": 221700,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1335,
+      "alt": "The drum machine with its step grid above a circuit board seen in depth, knobs for the bass drum and a scope.",
+      "caption": "The bass drum’s board in 3D.",
+      "credit": "Nyegaard (AGPL-3.0)"
+    },
+    {
+      "sha256": "4f6874e3b3c692fb322f6ecad713627307e95157cd50310e33ec3a7b59db40c9",
+      "bytes": 182654,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1335,
+      "alt": "The drum machine with its step grid above the snare drum’s schematic, a tray of parts, knobs and a scope.",
+      "caption": "A drum as a schematic you can edit.",
+      "credit": "Nyegaard (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.2.0",
+    "tag": "v0.2.0",
+    "publishedAt": "2026-12-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Kickback",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Kickback.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22989014,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4b69636b:526f736e",
+            "name": "Kickback",
+            "plugin": "Kickback"
+          }
+        ]
+      },
+      {
+        "name": "Kickback.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23580231,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb526f736e4b69636b",
+            "name": "Kickback",
+            "plugin": "Kickback"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26403255,
+          "sha256": "7ac2afa9f542fd06d39484aff596e1606773261000292c9937014c8e9be69ad9",
+          "url": "https://github.com/Nyegaard/rosin-family/releases/download/v0.2.0/Kickback-Mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Kickback.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kickback.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Nyegaard/rosin-family",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Nyegaard/rosin-family"
+      }
+    ]
+  }
+}
