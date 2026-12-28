@@ -1,0 +1,239 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/openrig",
+  "revision": 1,
+  "product": {
+    "name": "OpenRig",
+    "maker": "Naveen Kashyap",
+    "tagline": "A whole guitar and bass rig in one window: pedals, amps, cabinets and studio effects.",
+    "summary": "Plug in, pick a preset and play, or drag pedals, amps, cabinets and microphones into your own chain. All the built in gear is its own design, and nothing needs to be downloaded.",
+    "description": "You can split the signal between amps, keep a clean path around them and finish with rack effects and a mixer. It also plays neural amp captures and cabinet impulse responses that you bring yourself.\n\nFor practice and the stage there is a looper, an 8 track recorder that can slow a song down, a strobe tuner and a mode for a MIDI pedalboard. Give it a recording of a lone guitar and it suggests the closest amp and cab.",
+    "features": [
+      "Pedals, amps, cabs, microphones and racks",
+      "Split rigs and a clean DI path",
+      "Loads .nam captures and impulse responses",
+      "Looper and 8 track recorder",
+      "Strobe tuner and live mode",
+      "Finds a rig close to a recorded guitar"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp",
+      "Bass"
+    ],
+    "notes": [
+      "The download is large, about 240 MB.",
+      "Matching a recording gives a starting point only. It does not match echo or reverb, and a full song throws it off.",
+      "Neural captures and impulse responses are not included, and large captures use more processor."
+    ],
+    "goodFor": [
+      "A guitar or bass straight into the computer",
+      "Building a two amp rig",
+      "Practising a solo at a slower speed",
+      "Playing live from a MIDI pedalboard"
+    ]
+  },
+  "links": {
+    "website": "https://naveenkash.github.io/openrig/",
+    "manual": null,
+    "source": "https://github.com/naveenkash/openrig"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/naveenkash/openrig/blob/v1.0.3/LICENSE",
+      "https://github.com/naveenkash/openrig/blob/v1.0.3/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Guitar-TECHS dry guitar recordings, excerpts",
+        "licence": "CC-BY-4.0"
+      },
+      {
+        "name": "Inter and Barlow Condensed fonts",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Yellowtail font",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "4a0c42f4f6deca6defa3d25a4c5aebe9ebf9187b6899c326dcc35ab67d964b71",
+      "bytes": 130616,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 790,
+      "alt": "A red fronted amp head on a wooden stage, with a preset bar above and a list of pedals to the right.",
+      "caption": "An amp head in the rig",
+      "credit": "Naveen Kashyap (AGPL-3.0)"
+    },
+    {
+      "sha256": "f59a10a50577fd9c5ec960c25c5eebc451c81686ba61d76691ad8700cf0ab360",
+      "bytes": 162498,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1200,
+      "alt": "A rack strobe tuner shown large, with the signal chain of pedals, amp and cabinet below and the gear list to the right.",
+      "caption": "The strobe tuner and the signal chain",
+      "credit": "Naveen Kashyap (AGPL-3.0)"
+    },
+    {
+      "sha256": "d1758bd6d8c506bd188c3773ed7849a6228a75b19d9c26ae45a6009c86d6512b",
+      "bytes": 5946,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 900,
+      "height": 600,
+      "alt": "The OpenRig window: a large amp head in a room, the signal chain below it and a list of gear to the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "v1.0.3",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OpenRig",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OpenRig.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.0",
+        "bytes": 75544235,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "org.openrig.openrig",
+            "name": "OpenRig",
+            "plugin": "OpenRig"
+          }
+        ]
+      },
+      {
+        "name": "OpenRig.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 76491385,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756d66:4f726967:4f706e72",
+            "name": "OpenRig",
+            "plugin": "OpenRig"
+          }
+        ]
+      },
+      {
+        "name": "OpenRig.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 76586352,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4f706e724f726967",
+            "name": "OpenRig",
+            "plugin": "OpenRig"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 239983023,
+          "sha256": "43a1c43b0850ea9c40256af4079fe0b0230354efdc8e0ff4da5b00d6eaeba283",
+          "url": "https://github.com/naveenkash/openrig/releases/download/v1.0.3/OpenRig-1.0.3-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OpenRig.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenRig.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenRig.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/naveenkash/openrig",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/naveenkash/openrig"
+      }
+    ]
+  }
+}
