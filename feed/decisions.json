@@ -695,6 +695,13 @@
       "why": "Its instruments lie beside it once it is installed, and the test host has only the plugin.",
       "by": "olofd",
       "until": "2027-06-26"
+    },
+    {
+      "id": "klang/electropiano",
+      "check": "rights.licence",
+      "why": "It is GPL 3 or later. Its licence file opens with the maker's own introduction, so GitHub can't tell. Its text says so. The owner took it on 28 December 2026.",
+      "by": "olofd",
+      "until": "2027-06-26"
     }
   ]
 }
