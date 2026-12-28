@@ -1,0 +1,203 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-oszillo",
+  "revision": 1,
+  "product": {
+    "name": "FH Oszillo",
+    "maker": "Faderhaus",
+    "tagline": "A wavetable synth with three oscillators and modulation you patch by dragging.",
+    "summary": "For pads, basses, leads and keys that move. Three wavetable oscillators go through two filters, and envelopes, drawable LFOs and macros can be dragged onto any knob.",
+    "description": "Each oscillator has two warps and up to 16 unison voices, with a sub and noise beside them. The 60 wavetables are computed by the synth itself.\n\nThere are two effect buses and a main chain, a preset browser with tags and ratings, and preset packs that you can drop onto the window.",
+    "features": [
+      "3 wavetable oscillators plus sub and noise",
+      "60 wavetables and 36 filter types",
+      "4 envelopes, 10 drawable LFOs, 8 macros",
+      "15 effects in three chains",
+      "21 factory presets and preset packs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Modulation"
+    ],
+    "notes": [
+      "Some controls are visible but greyed out because they are not built yet, among them the sampler and granular oscillators, the arpeggiator and MPE.",
+      "The maker calls its Mac versions a beta."
+    ],
+    "goodFor": [
+      "Wide pads that slowly change",
+      "Basses with movement in them",
+      "Plucks and keys for electronic tracks"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-oszillo"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-oszillo/blob/v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Barlow Semi Condensed, Share Tech Mono and Source Sans 3 fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "21f872804e84ed038f6e1238a5a88e2e7ddac2d674a032e1776d0f273067e8ef",
+      "bytes": 217694,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1200,
+      "alt": "A silver synthesizer window with three wavetable displays and a filter on top, an envelope and an LFO drawn below, red macro knobs and a keyboard.",
+      "caption": "The oscillator page with a preset loaded",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "6961a940c69e8d02f6322765f5c7429a4f0aca974a712df92c597e1a4e06ee6c",
+      "bytes": 147028,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "The FH Oszillo window: a brushed metal synthesizer with waveform screens, an envelope, an LFO, macro knobs and a keyboard.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Oszillo",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Oszillo.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22987750,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4f737a6c:50626179",
+            "name": "FH Oszillo",
+            "plugin": "FH Oszillo"
+          }
+        ]
+      },
+      {
+        "name": "FH Oszillo.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23370289,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb506261794f737a6c",
+            "name": "FH Oszillo",
+            "plugin": "FH Oszillo"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10490091,
+          "sha256": "1956cb0a9b541eb825551c7ddb7a5896d9b46cb5032afe76fac0453d60d9a877",
+          "url": "https://github.com/Faderhaus-vst/fh-oszillo/releases/download/v1.1.0/FHOszillo-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10686086,
+          "sha256": "ab59185edea89d31e98ef3a265077fe52156e4c7c32893cdf28f5537718239b4",
+          "url": "https://github.com/Faderhaus-vst/fh-oszillo/releases/download/v1.1.0/FHOszillo-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Oszillo.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH Oszillo.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.1.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-oszillo",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-oszillo"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}
