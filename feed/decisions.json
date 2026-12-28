@@ -631,6 +631,38 @@
       "why": "The first version had no file for Apple silicon, so there is nothing to hold this one against. On its own it loads, plays and keeps its settings there.",
       "by": "olofd",
       "until": "2027-06-24"
+    },
+    {
+      "id": "klang/mtyasampler",
+      "check": "works.silent",
+      "about": "mtyaSampler (CLAP), Apple silicon",
+      "why": "It comes with no samples, so it has nothing to play until you load or record some.",
+      "by": "olofd",
+      "until": "2027-06-26"
+    },
+    {
+      "id": "klang/mtyasampler",
+      "check": "works.silent",
+      "about": "mtyaSampler (VST3), Apple silicon",
+      "why": "It comes with no samples, so it has nothing to play until you load or record some.",
+      "by": "olofd",
+      "until": "2027-06-26"
+    },
+    {
+      "id": "klang/mtyasampler",
+      "check": "works.silent",
+      "about": "mtyaSampler (CLAP), Intel",
+      "why": "It comes with no samples, so it has nothing to play until you load or record some.",
+      "by": "olofd",
+      "until": "2027-06-26"
+    },
+    {
+      "id": "klang/mtyasampler",
+      "check": "works.silent",
+      "about": "mtyaSampler (VST3), Intel",
+      "why": "It comes with no samples, so it has nothing to play until you load or record some.",
+      "by": "olofd",
+      "until": "2027-06-26"
     }
   ]
 }
