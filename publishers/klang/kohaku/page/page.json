@@ -86,12 +86,14 @@
   "sounds": [
     {
       "title": "Studio drums",
-      "listen": "The kit sits closer together and gains colour.",
+      "listen": "The hits thicken and the room comes up.",
       "set": [
-        "Comp Threshold=-30 dBFS",
-        "Comp Ratio=4:1",
-        "Comp Gain=+8 dB",
-        "Drive=+6.0 dB"
+        "Comp Threshold=-42 dBFS",
+        "Comp Ratio=6:1",
+        "Comp Attack=Fast",
+        "Comp Recovery=100 ms",
+        "Comp Gain=+12 dB",
+        "Drive=+10.0 dB"
       ],
       "play": {
         "sound": {
@@ -106,11 +108,14 @@
     },
     {
       "title": "Steady voice",
-      "listen": "Quiet and loud words come closer in level.",
+      "listen": "Quiet words and breaths come up to the loud ones.",
       "set": [
-        "Comp Threshold=-34 dBFS",
-        "Comp Ratio=3:1",
-        "Comp Gain=+8 dB"
+        "Comp Threshold=-42 dBFS",
+        "Comp Ratio=6:1",
+        "Comp Attack=Fast",
+        "Comp Recovery=100 ms",
+        "Comp Gain=+10 dB",
+        "Drive=+6.0 dB"
       ],
       "play": {
         "sound": {
@@ -118,7 +123,7 @@
           "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
         },
         "from": 0,
-        "seconds": 7.5,
+        "seconds": 7,
         "credit": "Ehved (CC0)"
       }
     }

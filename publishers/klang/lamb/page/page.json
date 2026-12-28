@@ -102,12 +102,12 @@
     },
     {
       "title": "Bass line",
-      "listen": "The notes come out more even in level.",
+      "listen": "Soft and hard notes come closer together.",
       "set": [
-        "ratio=4.00:1",
-        "thresh=-24.0  dB",
-        "release=200.00  ms",
-        "knee=6.0  dB"
+        "input_gain=18.0  dB",
+        "ratio=inf:1",
+        "thresh=-12.0  dB",
+        "release=40.00  ms"
       ],
       "play": {
         "sound": {

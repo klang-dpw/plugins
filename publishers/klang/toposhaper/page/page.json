@@ -68,9 +68,9 @@
   "sounds": [
     {
       "title": "Analogue line",
-      "listen": "The tone changes while the line keeps its outline.",
+      "listen": "The line turns rough and buzzing.",
       "set": [
-        "Threshold=0.30"
+        "Threshold=0.02"
       ],
       "play": {
         "sound": {
@@ -85,9 +85,9 @@
     },
     {
       "title": "Dry bass",
-      "listen": "New edge grows on the bass notes.",
+      "listen": "The clean bass gains a rasping edge.",
       "set": [
-        "Threshold=0.05"
+        "Threshold=0.01"
       ],
       "play": {
         "sound": {

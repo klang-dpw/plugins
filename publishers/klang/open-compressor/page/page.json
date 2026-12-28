@@ -76,14 +76,13 @@
   ],
   "sounds": [
     {
-      "title": "Parallel squashed kit",
-      "listen": "Quieter details of the kit rise under the hits.",
+      "title": "Squashed studio kit",
+      "listen": "The room swells up between the hits.",
       "set": [
-        "Threshold=-40.0 dB",
+        "Threshold=-45.0 dB",
         "Ratio=20.0:1",
         "Attack=1.00 ms",
-        "Release=100 ms",
-        "Mix=55%"
+        "Release=60.0 ms"
       ],
       "play": {
         "sound": {
@@ -98,11 +97,12 @@
     },
     {
       "title": "Evened vocal",
-      "listen": "Loud and soft words come closer in level.",
+      "listen": "Breaths and quiet words come up to the loud ones.",
       "set": [
-        "Threshold=-32.0 dB",
-        "Ratio=5.0:1",
-        "Auto release=On"
+        "Threshold=-46.0 dB",
+        "Ratio=8.0:1",
+        "Attack=2.00 ms",
+        "Release=60.0 ms"
       ],
       "play": {
         "sound": {
@@ -110,7 +110,7 @@
           "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
         },
         "from": 0,
-        "seconds": 7.5,
+        "seconds": 7,
         "credit": "Ehved (CC0)"
       }
     }

@@ -4,7 +4,7 @@
     "name": "Multi-Q",
     "maker": "Dusk Audio",
     "tagline": "One equalizer, three characters: clean digital, British console and tube.",
-    "summary": "An eight-band equalizer that switches between a precise digital mode, a console mode and a warm tube mode, with a real-time analyzer and draggable bands.",
+    "summary": "For clearing mud, adding sparkle, or holding back a band only when it jumps out. Learn one window, and switch it between precise digital, British console and warm tube modes.",
     "description": "In its digital mode Multi-Q is a modern parametric equalizer: eight coloured bands on a large graph, each with its own routing to left, right, mid or side, and dynamics per band when a static cut is too much.\n\nSwitch the mode and the same window becomes a console equalizer with two voicings or a tube equalizer with harmonic colour. It suits anyone who would rather learn one plugin well than open three.",
     "features": [
       "Digital, British and Tube modes",
@@ -82,7 +82,7 @@
     {
       "file": "more-1.webp",
       "role": "interface",
-      "alt": "A dark grey equaliser with a column of red, brown, green and blue knobs for each band.",
+      "alt": "A dark grey equalizer with a column of red, brown, green and blue knobs for each band.",
       "credit": "Dusk Audio (GPL-3.0)",
       "caption": "British mode, laid out like a mixing desk."
     },
@@ -123,11 +123,11 @@
     },
     {
       "title": "Studio drums",
-      "listen": "The low end gets bigger and the boxy middle drops back.",
+      "listen": "A heavier kick, less box and more snap.",
       "set": [
-        "Band 2 Gain=6.0",
-        "Band 4 Gain=-7.0",
-        "Band 6 Gain=5.0"
+        "Band 2 Gain=10.0",
+        "Band 4 Gain=-12.0",
+        "Band 6 Gain=8.0"
       ],
       "play": {
         "sound": {

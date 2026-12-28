@@ -97,20 +97,22 @@
       }
     },
     {
-      "title": "Warped strings",
-      "listen": "The pitch of the strings sways as the record turns.",
+      "title": "Warped guitar",
+      "listen": "The pitch bends as the warped record turns.",
       "set": [
         "Warp=100 %",
-        "Wow Depth=100 %"
+        "Wow Depth=100 %",
+        "Wow Rate=1.20 Hz",
+        "Flutter Depth=60 %"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7.flac",
-          "sha256": "4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7"
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
         },
         "from": 0,
-        "seconds": 7.5,
-        "credit": "Czech National Symphony Orchestra / Musopen; composer Edvard Grieg (public domain)"
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
       }
     }
   ]

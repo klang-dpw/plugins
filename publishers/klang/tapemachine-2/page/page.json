@@ -4,7 +4,7 @@
     "name": "TapeMachine 2",
     "maker": "Dusk Audio",
     "tagline": "Two studio tape decks, with real choices of tape and speed.",
-    "summary": "A studio tape machine with Swiss and American deck models, several tape formulations and speeds, and a front panel dominated by two large VU meters.",
+    "summary": "For drums with some drive, a mix with a tape deck’s tone, or keys that waver a little. Choose the deck, the tape and the speed as an engineer would, and watch the two large meters as you drive it.",
     "description": "TapeMachine 2 asks the questions an engineer would: which deck, which tape, what speed, which equalization standard. The Swiss deck leans precise, the American one fuller, and speeds from slow to 30 inches per second move the low-frequency bump and the top end.\n\nLink input and output to hear more drive at the same level. The advanced page opens calibration, crosstalk, head width and a four-band reproduce equalizer.",
     "features": [
       "Swiss and American deck models",
@@ -76,13 +76,15 @@
   ],
   "sounds": [
     {
-      "title": "Studio kit",
-      "listen": "The hits round off and the kit sits closer together.",
+      "title": "Driven studio kit",
+      "listen": "The hits soften and thicken as the tape is pushed.",
+      "program": "Thick Saturation",
       "set": [
         "Input Gain=12",
-        "Bias=75",
-        "Repro LF=4",
-        "Repro HF=-4"
+        "Tape Speed=0",
+        "Bias=20",
+        "Repro LF=6",
+        "Repro HF=-6"
       ],
       "play": {
         "sound": {
@@ -113,6 +115,25 @@
         "seconds": 5.33,
         "bpm": 90,
         "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Wavering piano",
+      "listen": "The held notes waver in pitch.",
+      "program": "Old Tape",
+      "set": [
+        "Wow=100",
+        "Flutter=60",
+        "Tape Speed=0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
+          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Kimiko Ishizaka (CC0)"
       }
     }
   ]

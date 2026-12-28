@@ -77,12 +77,12 @@
   "sounds": [
     {
       "title": "Studio drums",
-      "listen": "The loud hits come down and the room comes forward.",
+      "listen": "The room swells up after each hit.",
       "set": [
-        "Threshold=-32.0",
-        "Ratio=8.0 : 1",
-        "Attack=10.0 ms",
-        "Release=120 ms"
+        "Threshold=-45.0",
+        "Ratio=20 : 1",
+        "Attack=1.0 ms",
+        "Release=60.0 ms"
       ],
       "play": {
         "sound": {
@@ -97,11 +97,12 @@
     },
     {
       "title": "Steady bass",
-      "listen": "The bass notes come out more even in level.",
+      "listen": "Soft and hard notes come closer together.",
       "set": [
-        "Threshold=-32.0",
-        "Ratio=6.0 : 1",
-        "Release=200 ms"
+        "Threshold=-45.0",
+        "Ratio=12 : 1",
+        "Attack=2.0 ms",
+        "Release=80.0 ms"
       ],
       "play": {
         "sound": {

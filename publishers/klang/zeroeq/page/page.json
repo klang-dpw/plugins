@@ -3,7 +3,7 @@
   "product": {
     "name": "ZeroEQ",
     "maker": "Jun Murakami",
-    "tagline": "An equaliser with eleven fixed bands, a live spectrum and no added delay.",
+    "tagline": "An equalizer with eleven fixed bands, a live spectrum and no added delay.",
     "summary": "For shaping a mix, a voice or a live feed by dragging points on the spectrum. The bands are always in the same places, so your hands learn where everything is.",
     "description": "There are two high-pass filters, a low shelf, six bells, a high shelf and a low-pass, each with its own colour. Drag a point for pitch and gain, and scroll over it for width or slope.\n\nThe spectrum before and after is drawn behind the curve, and can be switched off. An output fader and level meters sit at the side.",
     "features": [
@@ -64,11 +64,11 @@
   "sounds": [
     {
       "title": "Curved rock mix",
-      "listen": "The bottom and top rise while the low middle clears.",
+      "listen": "More bottom, less box and a brighter top.",
       "set": [
-        "Band 3 Gain=5.0",
-        "Band 5 Gain=-6.0",
-        "Band 9 Gain=5.0"
+        "Band 3 Gain=8.0",
+        "Band 5 Gain=-10.0",
+        "Band 9 Gain=9.0"
       ],
       "play": {
         "sound": {

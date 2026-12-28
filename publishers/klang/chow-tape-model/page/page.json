@@ -4,7 +4,7 @@
     "name": "CHOW Tape Model",
     "maker": "chowdsp",
     "tagline": "A physical model of a reel-to-reel machine, from hiss to hysteresis.",
-    "summary": "A research-based model of analog tape with controls for the tape, the heads and the transport, from faint colour to a machine in need of service.",
+    "summary": "For a clean track with a little age, or a reel that sounds chewed. Set how the tape responds, then the machine around it, anywhere from faint colour to a deck in need of repair.",
     "description": "CHOW Tape Model grew out of published research on tape magnetization. Drive, saturation and bias set how the tape itself responds, while speed, gap, spacing and azimuth model the machine around it.\n\nAdd wow, flutter, dropouts or the chewed sound of a damaged reel when clean is not the goal. A mix-group function keeps several instances in step across a session.",
     "features": [
       "Physical model of tape hysteresis",
@@ -73,12 +73,13 @@
   "sounds": [
     {
       "title": "Studio drums",
-      "listen": "The hits turn rounder and the kit darker.",
+      "listen": "The drums thicken and lose their sharp top.",
       "set": [
-        "Tape Drive=0.90",
-        "Tape Saturation=0.85",
+        "Tape Drive=1.00",
+        "Tape Saturation=1.00",
         "Input Gain=6.00 dB",
-        "Tape Speed=7.50"
+        "Tape Speed=3.75",
+        "Tape Bias=0.15"
       ],
       "play": {
         "sound": {

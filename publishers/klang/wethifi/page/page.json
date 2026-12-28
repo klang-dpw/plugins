@@ -72,10 +72,10 @@
     },
     {
       "title": "Forward vocal",
-      "listen": "The voice's middle and top step forward.",
+      "listen": "The voice steps closer, with more air on top.",
       "set": [
-        "Focused Mids=8.00",
-        "Silky Highs=6.00"
+        "Focused Mids=10.00",
+        "Silky Highs=10.00"
       ],
       "play": {
         "sound": {
@@ -83,7 +83,7 @@
           "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
         },
         "from": 0,
-        "seconds": 6.5,
+        "seconds": 7,
         "credit": "Ehved (CC0)"
       }
     }

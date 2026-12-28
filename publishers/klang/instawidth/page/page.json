@@ -72,30 +72,31 @@
   ],
   "sounds": [
     {
-      "title": "Opened club mix",
-      "listen": "The sides spread out while the low end stays central.",
+      "title": "Widened brass",
+      "listen": "The orchestra spreads out to both sides.",
       "set": [
-        "Mid Width=160%",
-        "High Width=200%"
+        "Low Width=150%",
+        "Mid Width=200%",
+        "High Width=200%",
+        "Monomaker=Off"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
-          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+          "url": "https://klang-samples.dahlbom.io/files/6712f3288b4f3dda2960b3c71a5a16fbbbb6d89f6816fb5f0cd961fe09f11f4f.flac",
+          "sha256": "6712f3288b4f3dda2960b3c71a5a16fbbbb6d89f6816fb5f0cd961fe09f11f4f"
         },
         "from": 0,
-        "seconds": 7.27,
-        "bpm": 132,
-        "credit": "Software-Entwicklungskit (CC0)"
+        "seconds": 7,
+        "credit": "Musopen (public domain)"
       }
     },
     {
-      "title": "Narrowed club mix",
-      "listen": "The mix draws in toward the centre.",
+      "title": "Club mix, folded",
+      "listen": "Everything at the sides moves into the middle.",
       "set": [
         "Low Width=0%",
-        "Mid Width=20%",
-        "High Width=20%"
+        "Mid Width=0%",
+        "High Width=0%"
       ],
       "play": {
         "sound": {

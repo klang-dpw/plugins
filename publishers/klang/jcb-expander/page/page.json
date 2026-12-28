@@ -81,12 +81,12 @@
   "sounds": [
     {
       "title": "Studio drums",
-      "listen": "The room drops away between the hits.",
+      "listen": "The ringing between the hits drops away.",
       "set": [
-        "Threshold=-16.0",
-        "Ratio=10 : 1",
-        "Range=-40.0 dB",
-        "Release=90 ms"
+        "Threshold=-28.0",
+        "Ratio=4.0 : 1",
+        "Range=-18.0 dB",
+        "Release=120 ms"
       ],
       "asItIs": true,
       "play": {
@@ -101,24 +101,24 @@
       }
     },
     {
-      "title": "What gets removed",
-      "listen": "Only the sound that the expander takes away.",
+      "title": "Tighter tabla",
+      "listen": "Each stroke stands alone, with less tail behind it.",
       "set": [
-        "Threshold=-16.0",
-        "Ratio=10 : 1",
-        "Range=-40.0 dB",
-        "DELTA-LISTEN=1"
+        "Threshold=-24.0",
+        "Ratio=8.0 : 1",
+        "Range=-24.0 dB",
+        "Release=60.0 ms"
       ],
       "asItIs": true,
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
-          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+          "url": "https://klang-samples.dahlbom.io/files/91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6.flac",
+          "sha256": "91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6"
         },
-        "from": 6.79,
-        "seconds": 6.79,
-        "bpm": 106,
-        "credit": "esares (drummer Pedro Galindo) (CC0)"
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "lezaarth (CC0)"
       }
     }
   ]

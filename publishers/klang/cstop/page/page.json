@@ -91,6 +91,26 @@
         "bpm": 132,
         "credit": "Software-Entwicklungskit (CC0)"
       }
+    },
+    {
+      "title": "Beat stopping",
+      "listen": "The beat slows and sinks until it stands still.",
+      "set": [
+        "Mode=Stop",
+        "Sync=Off",
+        "Slowdown Length=5.00 s"
+      ],
+      "asItIs": true,
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70.flac",
+          "sha256": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70"
+        },
+        "from": 0,
+        "seconds": 5.45,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
     }
   ]
 }

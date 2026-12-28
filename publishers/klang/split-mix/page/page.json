@@ -101,13 +101,15 @@
       }
     },
     {
-      "title": "Drums in garage",
-      "listen": "The dry machine moves into a room.",
+      "title": "Drums in a garage",
+      "listen": "The dry beat now stands in a hard, boxy room.",
       "set": [
         "Built-in room=Garage",
         "Room send clean=100%",
-        "Room level=60%",
-        "Amp level=30%"
+        "Room level=100%",
+        "Clean level=40%",
+        "Room size=80%",
+        "Amp mute=On"
       ],
       "play": {
         "sound": {
