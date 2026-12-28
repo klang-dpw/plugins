@@ -663,6 +663,38 @@
       "why": "It comes with no samples, so it has nothing to play until you load or record some.",
       "by": "olofd",
       "until": "2027-06-26"
+    },
+    {
+      "id": "klang/dussek",
+      "check": "works.silent",
+      "about": "Dussek (CLAP), Apple silicon",
+      "why": "Its instruments lie beside it once it is installed, and the test host has only the plugin.",
+      "by": "olofd",
+      "until": "2027-06-26"
+    },
+    {
+      "id": "klang/dussek",
+      "check": "works.silent",
+      "about": "Dussek (VST3), Apple silicon",
+      "why": "Its instruments lie beside it once it is installed, and the test host has only the plugin.",
+      "by": "olofd",
+      "until": "2027-06-26"
+    },
+    {
+      "id": "klang/dussek",
+      "check": "works.silent",
+      "about": "Dussek (CLAP), Intel",
+      "why": "Its instruments lie beside it once it is installed, and the test host has only the plugin.",
+      "by": "olofd",
+      "until": "2027-06-26"
+    },
+    {
+      "id": "klang/dussek",
+      "check": "works.silent",
+      "about": "Dussek (VST3), Intel",
+      "why": "Its instruments lie beside it once it is installed, and the test host has only the plugin.",
+      "by": "olofd",
+      "until": "2027-06-26"
     }
   ]
 }
