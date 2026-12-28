@@ -1,0 +1,152 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/aether-exciter",
+  "revision": 1,
+  "product": {
+    "name": "Aether Exciter",
+    "maker": "CVA Labs",
+    "tagline": "A two channel exciter that adds bright harmonics beside your dry sound.",
+    "summary": "For bringing presence and air to dull material. It filters off the upper part of the signal, distorts it into new harmonics, holds those in check with a limiter and mixes them back with the untouched sound.",
+    "description": "Frequency sets where the new harmonics start, Drive how hard they are made, and Contour and Air shape their colour. Threshold and Release control the limiter on the added signal, and Mix sets how much of it you hear.\n\nThere are two rows of controls, one for each side. With Stereo Link on, the top row runs both. The panel is drawn like a rack unit, with a segmented output meter for each channel.",
+    "features": [
+      "Parallel harmonic exciter",
+      "Tunable filter from 20 Hz to 20 kHz",
+      "Limiter on the added harmonics",
+      "Separate or linked channels",
+      "Output meters",
+      "Bypass"
+    ],
+    "categories": [
+      "Saturation",
+      "Effects"
+    ],
+    "notes": [
+      "Stereo Link is on at first, so the lower row of knobs does nothing until you turn it off.",
+      "VST3 only."
+    ],
+    "goodFor": [
+      "Vocals that need presence without an equaliser",
+      "Dull drum loops that want some shine",
+      "An old recording that has lost its top"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cva-labs/aetherexciter"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/cva-labs/aetherexciter/blob/v1.0.0/LICENSE.md",
+      "https://github.com/cva-labs/aetherexciter/blob/v1.0.0/THIRD_PARTY_NOTICES.md",
+      "https://github.com/cva-labs/aetherexciter/blob/v1.0.0/LICENSES/JUCE.md",
+      "https://github.com/cva-labs/aetherexciter/blob/v1.0.0/LICENSES/ASIO.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "188b48515b3cb65f9a62d146869036174d589be67655f067c497ff9068c4fa2d",
+      "bytes": 56528,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 384,
+      "alt": "The Aether Exciter window: a wide black rack panel with two rows of knobs for drive, filter, limiter and mix, two segmented meters, and Stereo Link and Bypass buttons.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-08-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Aether Stereo Exciter",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Aether Stereo Exciter.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9912273,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4376616c41657468",
+            "name": "Aether Stereo Exciter",
+            "plugin": "Aether Stereo Exciter"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 4887734,
+          "sha256": "bdcbe78429fbc08c70c7aa56f9b93700d3e062348395abba9970dc01a7fbbad8",
+          "url": "https://github.com/cva-labs/aetherexciter/releases/download/v1.0.0/Aether-Stereo-Exciter-macOS-Universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Aether Stereo Exciter.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cva-labs/aetherexciter",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cva-labs/aetherexciter"
+      }
+    ]
+  }
+}
