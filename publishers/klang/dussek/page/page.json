@@ -80,7 +80,9 @@
       "title": "Warm piano chords",
       "listen": "Warm chords that ring into each other.",
       "program": "Production, warm",
-      "set": [],
+      "set": [
+        "Volume=18"
+      ],
       "play": {
         "notes": "chords-keys.mid",
         "credit": "Klang (CC0)"
@@ -90,7 +92,9 @@
       "title": "Bright piano pattern",
       "listen": "Wide chords in eighths that ring into each other.",
       "program": "Production, bright",
-      "set": [],
+      "set": [
+        "Volume=18"
+      ],
       "play": {
         "notes": "arp-slow.mid",
         "credit": "Klang (CC0)"
