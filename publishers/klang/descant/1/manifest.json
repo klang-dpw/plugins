@@ -1,0 +1,165 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/descant",
+  "revision": 1,
+  "product": {
+    "name": "Descant",
+    "maker": "Joel Taddei",
+    "tagline": "A vocoder and vocal harmoniser that sings along to the notes you play.",
+    "summary": "For singers with a keyboard at hand: your words shape a synth, while up to four harmony voices and a double sing with you in your own voice. You can play the notes, or let it follow the note you sing.",
+    "description": "Put it on the track your microphone comes in on. The vocoder has its own carrier synth, and can also use another track through the sidechain. The harmony voices can follow the chord you hold, move by steps in a key, or sing exactly the notes you play.\n\nA hold button keeps a chord after you let go, and Freeze holds a vowel so you can play it from the keys. There are 20 presets to start from, and you can save your own.",
+    "features": [
+      "Vocoder with 8 to 40 bands",
+      "Carrier from keys, your own voice or another track",
+      "Up to four harmony voices and a double",
+      "Chord, scale and exact note harmony",
+      "Vowel freeze and chord hold",
+      "20 factory presets"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "An early version, 0.1.1.",
+      "It needs a microphone, and MIDI notes routed to it unless you use the voice or sidechain carrier.",
+      "The harmony voices arrive about 10 to 25 ms after you sing.",
+      "Use headphones, or the vocoder and harmonies hear themselves through the speakers.",
+      "It comes only as VST3."
+    ],
+    "goodFor": [
+      "A lead vocal that needs backing singers",
+      "Spoken or sung lines turned into synth chords",
+      "Live singing with chords played by one hand",
+      "Drones made from a held vowel"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/taddeimania/descant/blob/v0.1.1/docs/Descant-Getting-Started.pdf",
+    "source": "https://github.com/taddeimania/descant"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/taddeimania/descant/blob/v0.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "49e8e66e43a5c25bebb32d8f76bb581d59612a80ef7b1ca5b2b69f130b2c8780",
+      "bytes": 123324,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1500,
+      "height": 940,
+      "alt": "The Descant window with input, carrier and mix controls on top, a keyboard showing the chord in the middle, the vocoder bands below, and the harmony voices and double at the bottom.",
+      "caption": "A choir preset at work, with a chord held and two harmony voices singing",
+      "credit": "Joel Taddei (AGPL-3.0)"
+    },
+    {
+      "sha256": "d0ac2508a7d7a592fc5ceaadd94988c3c48964c4357bebab6b44e44e540b316e",
+      "bytes": 98308,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 752,
+      "alt": "The Descant window: a dark panel with cream knobs, divided into Input, Carrier, Mix, Notes, Vocoder, Harmony and Double sections.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-11-12",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Descant",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Descant.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8784363,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5461646444736374",
+            "name": "Descant",
+            "plugin": "Descant"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3704606,
+          "sha256": "a5c049a4df9fe81786d5d968320ead70d7f5db9779659d14878a04921b3506ff",
+          "url": "https://github.com/taddeimania/descant/releases/download/v0.1.1/Descant-0.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Descant.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "38R2SDRD6J"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/taddeimania/descant",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/taddeimania/descant"
+      }
+    ]
+  }
+}
