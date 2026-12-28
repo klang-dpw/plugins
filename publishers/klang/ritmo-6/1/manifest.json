@@ -1,0 +1,219 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ritmo-6",
+  "revision": 1,
+  "product": {
+    "name": "Ritmo-6",
+    "maker": "Geranium",
+    "tagline": "A six-voice drum machine with an old rhythm box’s looks and loose timing.",
+    "summary": "For beats that lean and wobble a little, like early electronic drum machines. Six voices play on a sixteen-step grid, each with its own choice of sound engine, its own loop length and its own share of the effects.",
+    "description": "A voice can use one of three kinds of synthesised drum or play a WAV file of yours. Probability, repeated hits, nudge and drift keep a pattern from sounding the same every time round, and uneven loop lengths let parts cross each other.\n\nBehind the front panel are a phaser, distortion, delay and spring reverb. Sixteen patterns can be chained into a song, and each voice has a separate dry output for mixing in your DAW.",
+    "features": [
+      "Six voices, four sound engines",
+      "Sixteen patterns with chaining",
+      "Accent, probability, repeats, swing and nudge",
+      "A sample player for your own WAV files",
+      "Phaser, distortion, delay and spring reverb",
+      "Six separate outputs beside the stereo mix"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer",
+      "Synthesizer"
+    ],
+    "notes": [
+      "No Audio Unit, so Logic Pro and GarageBand can’t load it.",
+      "The maker considers it finished and plans no further major work.",
+      "If you press Download after its update check finds a newer version, it fetches that release’s files from GitHub into your Downloads folder. It does not install them."
+    ],
+    "goodFor": [
+      "Vintage rhythm box beats under a song",
+      "Polymetric patterns for ambient or experimental pieces",
+      "Turning your own one-shots into a lo-fi kit",
+      "Sketching a groove before the rest is written"
+    ]
+  },
+  "links": {
+    "website": "https://www.geraniumproduction.be/ritmo6",
+    "manual": "https://github.com/CedricLawde/RITMO-6/blob/v3.3.0/manual/user-manual-ritmo6.png",
+    "source": "https://github.com/CedricLawde/RITMO-6"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/CedricLawde/RITMO-6/blob/v3.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "9394babf61bd27a44ff362a7caaa35582f6c90db49340ffcee0b2624c7c6f445",
+      "bytes": 73076,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 735,
+      "alt": "A cream-edged drum machine with six rows of orange step buttons, pan and mute controls at the left and a narrow sound section at the right.",
+      "caption": "The front panel with a pattern on the grid.",
+      "credit": "Geranium (GPL-3.0)"
+    },
+    {
+      "sha256": "ddabed2447d800a1ecc9f0903f9ffd1ab7d227fa3c63fd655eb6aa41eb6f0c60",
+      "bytes": 70962,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 735,
+      "alt": "The same drum machine with one voice’s sample player open at the right, showing its knobs and a green waveform.",
+      "caption": "A voice playing a sample of its own.",
+      "credit": "Geranium (GPL-3.0)"
+    },
+    {
+      "sha256": "1b86ac2d773683329db6666911cd798a59f4b87a24224592e1c65da61470f2ba",
+      "bytes": 53060,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 735,
+      "alt": "Four effect strips side by side for phaser, distortion, delay and spring reverb, with the voices’ sends at the right.",
+      "caption": "The effects behind the front panel.",
+      "credit": "Geranium (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "3.3.0",
+    "tag": "v3.3.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Ritmo-6",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Ritmo-6.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 15688986,
+        "reportedVersion": "3.3.0",
+        "components": [
+          {
+            "nativeId": "com.geranium.ritmo6",
+            "name": "Ritmo-6",
+            "plugin": "Ritmo-6"
+          }
+        ]
+      },
+      {
+        "name": "Ritmo-6.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 15688986,
+        "reportedVersion": "3.3.0",
+        "components": [
+          {
+            "nativeId": "5269746d6f3652687974686d53796e31",
+            "name": "Ritmo-6",
+            "plugin": "Ritmo-6"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 37574943,
+          "sha256": "be9a3a9041c8b6d01c859822e8bd0c7919ae526df24d28cfe6404d01f8f1a2df",
+          "url": "https://github.com/CedricLawde/RITMO-6/releases/download/v3.3.0/Ritmo-6-3.3.0-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Ritmo-6.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Ritmo-6.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "3.3.0",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "It asks GitHub for the latest release only when you press the button on its About page.",
+          "details": {
+            "when": "when-asked"
+          }
+        },
+        {
+          "kind": "brings.installer",
+          "tell": "page",
+          "what": "If you press Download after its update check finds a newer version, it fetches that release’s files from GitHub into your Downloads folder. It does not install them.",
+          "details": {
+            "when": "when-asked"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/CedricLawde/RITMO-6",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/CedricLawde/RITMO-6"
+      }
+    ]
+  }
+}
