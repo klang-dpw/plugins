@@ -1,0 +1,223 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/mtyasampler",
+  "revision": 1,
+  "product": {
+    "name": "mtyaSampler",
+    "maker": "mtyas",
+    "tagline": "A sampler that turns your own recordings into an instrument you can shape.",
+    "summary": "For building playable instruments from your own sounds, or for bending a recording into pads and textures. It maps samples across the keys, plays them five ways and can record a whole instrument for you, take by take.",
+    "description": "Drop in files or folders and they are laid out by key and velocity. Play them straight, looped, sliced or as a cloud of grains, then move things with envelopes, LFOs and four macros.\n\nThe Create page tells you which note comes next, counts you in, records, trims and maps each take. It can also play a hardware synth over MIDI and sample it on its own, while you do something else.",
+    "features": [
+      "One-shot, loop, ping-pong, slice and granular playback",
+      "Layers across keys and velocities, with round robin",
+      "A recording assistant, with automatic sampling over MIDI",
+      "Filters that can ring on their own, three envelopes and four LFOs",
+      "Six effects in any order",
+      "Imports SFZ files and other common sampler formats"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Sound design"
+    ],
+    "notes": [
+      "It comes without sounds: a new instance is empty until you load or record samples.",
+      "An early version (0.3). Its maker’s own notes say parts of it have not yet been tried in a DAW.",
+      "No Audio Unit, so hosts that only load Audio Units cannot use it."
+    ],
+    "goodFor": [
+      "Turning a real instrument into one you can play from a keyboard",
+      "Sampling a hardware synth without doing it by hand",
+      "Making pads and textures out of a short recording",
+      "Cutting a drum loop into slices across the keys"
+    ]
+  },
+  "links": {
+    "website": "https://mtyas.com",
+    "manual": "https://github.com/mtyas/mtyaSampler/blob/v0.3.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/mtyaSampler"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/mtyas/mtyaSampler/blob/v0.3.0/LICENSE",
+      "https://github.com/mtyas/mtyaSampler/blob/v0.3.0/ui/fonts/Barlow-OFL.txt",
+      "https://github.com/mtyas/mtyaSampler/blob/v0.3.0/ui/fonts/JetBrainsMono-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Barlow",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "JetBrains Mono",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "955df4567e8d058604b749b3dfa4830d210a0daf3b6bbff6e7255faf26be59db",
+      "bytes": 94608,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1237,
+      "height": 889,
+      "alt": "The main page with an orange waveform and a grain region, knobs for playback and filter, envelope and LFO pictures, an effect chain and a keyboard.",
+      "caption": "A sample played as grains, with filter, envelope, LFO and effects around it.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "3fdf2eab2da4f532b777c72929fabcb65bf721c4090ce8ead7548d88ce73122e",
+      "bytes": 80606,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1237,
+      "height": 889,
+      "alt": "A grid of coloured zones over a keyboard, with a layer list below and mapping settings on the right.",
+      "caption": "Samples laid out across keys and velocities.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "34818d8dea6adb9f362a62741fec3d277f1808e129b94771615f1a66bd9536eb",
+      "bytes": 95324,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1237,
+      "height": 889,
+      "alt": "The main page with loop points marked on the waveform and a small box for finding start and end.",
+      "caption": "Finding the start, end and loop of a sample.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "decd30e3c4911805f37c7fb4ce71bca5e34d5885746446b85ebea837a36f3f68",
+      "bytes": 65048,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1237,
+      "height": 889,
+      "alt": "A dialog listing modulation sources, their targets and an amount slider for each.",
+      "caption": "The modulation matrix.",
+      "credit": "mtyas (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "v0.3.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "mtyaSampler",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "mtyaSampler.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 14898964,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "com.mtya.mtyasampler",
+            "name": "mtyaSampler",
+            "plugin": "mtyaSampler"
+          }
+        ]
+      },
+      {
+        "name": "mtyaSampler.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 14929629,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d7479614d74536d",
+            "name": "mtyaSampler",
+            "plugin": "mtyaSampler"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 17460815,
+          "sha256": "ab63ef14efb10d81f6b0b6775cb85ecd606e4c99d0c0f167f9d94dc16d5cb93a",
+          "url": "https://github.com/mtyas/mtyaSampler/releases/download/v0.3.0/mtyaSampler-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "mtyaSampler.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "mtyaSampler.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/mtyaSampler",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/mtyaSampler"
+      }
+    ]
+  }
+}
