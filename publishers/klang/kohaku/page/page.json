@@ -3,9 +3,9 @@
   "product": {
     "name": "Kohaku",
     "maker": "Osamuyuu",
-    "tagline": "A console-style compressor and limiter with an amber glow.",
+    "tagline": "A compressor and limiter that adds more colour the harder it works.",
     "summary": "For holding a mix, a drum bus or a voice together with some weight. The harder it works, the more colour it adds, and Drive pushes the transformers behind it without changing the level.",
-    "description": "Compressor and limiter each have their own release, with automatic settings that let go quickly after a peak and slowly after a long loud part. A lever takes all the added colour out and leaves only the control.\n\nMix blends in the uncompressed sound, and the two channels can be tied together or left free. Two sets of settings can be compared, and every step can be undone.",
+    "description": "Compressor and limiter each have their own release, with automatic settings that let go quickly after a peak and slowly after a long loud part. A lever takes all the added colour out and leaves only the compression and limiting.\n\nMix blends in the uncompressed sound, and the two channels can be tied together or left free. Two sets of settings can be compared, and every step can be undone.",
     "features": [
       "Compressor and limiter in one",
       "Automatic release",
@@ -80,7 +80,7 @@
       "role": "interface",
       "alt": "The same compressor in black, with amber knobs, two lit needle meters and small switches.",
       "credit": "Osamuyuu (AGPL-3.0)",
-      "caption": "It also comes in black."
+      "caption": "The same panel in black."
     }
   ],
   "sounds": [

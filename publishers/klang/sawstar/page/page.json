@@ -4,7 +4,7 @@
     "name": "SAWSTAR",
     "maker": "RobCZart82",
     "tagline": "A straightforward synthesizer for trance leads, pads and plucks.",
-    "summary": "For wide leads, soft pads and short plucks without a long study first. The signal runs left to right on one page: oscillators, mixer, filter, envelopes, effects and output.",
+    "summary": "For anyone who wants a synth they can read at a glance. The signal runs left to right on one page: oscillators, mixer, filter, envelopes, effects and output.",
     "description": "Two oscillators stack up to seven detuned layers, joined by a sub oscillator and coloured noise. There are four filter modes with drive, two LFOs and an arpeggiator.\n\nChorus, delay, reverb and stereo width are built in. The preset browser explains how a saved sound is made, which helps when you want to learn from it.",
     "features": [
       "Two oscillators with seven-layer unison",

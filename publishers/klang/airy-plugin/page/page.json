@@ -12,7 +12,7 @@
       "Built-in de-esser",
       "Width above a chosen frequency",
       "Mix and output controls",
-      "Window from 70 to 200 percent"
+      "Resizable window, from 70 to 200%"
     ],
     "categories": [
       "Vocals",
@@ -21,7 +21,7 @@
       "Stereo"
     ],
     "notes": [
-      "On a mono vocal the width needs a stereo track or bus to be heard."
+      "To hear the width on a mono vocal, put Airy on a stereo track or bus."
     ],
     "goodFor": [
       "Vocals that sound dull",

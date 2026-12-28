@@ -20,7 +20,7 @@
     ],
     "notes": [
       "Mono and stereo only.",
-      "It reports a very short delay for its lookahead."
+      "Its lookahead adds a very short delay."
     ],
     "goodFor": [
       "Evening out a track without added colour",

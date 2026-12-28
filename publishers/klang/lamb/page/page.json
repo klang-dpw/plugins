@@ -4,7 +4,7 @@
     "name": "lamb",
     "maker": "magnetophon",
     "tagline": "A smooth lookahead limiter and compressor with a moving gain graph.",
-    "summary": "For holding peaks down or levelling a mix or a track while staying clean, or getting dirty on purpose. It looks ahead, so it can ease into each peak.",
+    "summary": "For holding peaks down or levelling a track or a mix, cleanly or dirty on purpose. It looks ahead, so it can ease into each peak.",
     "description": "Set ratio and threshold, then shape how the gain falls and recovers. Release hold and adaptive release help against distortion and pumping.\n\nAt full lookahead and an infinite ratio it works as a brickwall limiter. With the shortest times it behaves as a clipper. A graph shows the gain as it moves.",
     "features": [
       "Limiter, compressor or clipper",

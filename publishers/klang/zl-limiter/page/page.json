@@ -4,8 +4,8 @@
     "name": "ZL Limiter",
     "maker": "ZL Audio",
     "tagline": "A true-peak limiter with a clear view of every peak.",
-    "summary": "For raising a master without letting a peak through. Set the ceiling, push the input, and see on a scrolling display which peaks it catches. It is a young project and still changing.",
-    "description": "ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.\n\nThe project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.",
+    "summary": "For raising a master without letting a peak through. Set the ceiling, push the input, and see on a scrolling display which peaks it catches.",
+    "description": "ZL Limiter aims to change the sound as little as possible. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.\n\nThe project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.",
     "features": [
       "True-peak limiting",
       "Oversampling up to 32x",

@@ -40,7 +40,7 @@
       },
       {
         "name": "Range",
-        "does": "Toward zero, limits how far quiet parts can drop."
+        "does": "Turned towards zero, limits how far quiet parts can drop."
       },
       {
         "name": "Attack",

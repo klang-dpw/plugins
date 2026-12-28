@@ -5,7 +5,7 @@
     "maker": "tiagolr",
     "tagline": "A filter with patterns you draw for cutoff and resonance.",
     "summary": "For turning a held chord or a flat loop into rhythm. Draw how the filter moves over the bar, draw the resonance too if you like, and let it follow the song or the playing.",
-    "description": "FILT-R turns a static sound into a rhythm. Draw the cutoff movement on a grid, choose a filter with the right attitude and let it run in sync with the host, or retrigger it from audio or MIDI.\n\nResonance has its own pattern, so peaks can land where you want them. A sequencer and a randomizer help when the grid is empty.",
+    "description": "FILT-R turns a static sound into a rhythm. Draw the cutoff movement on a grid, choose a filter type and let it run in sync with the host, or retrigger it from audio or MIDI.\n\nResonance has its own pattern, so peaks can land where you want them. A sequencer and a randomizer help when the grid is empty.",
     "features": [
       "Many filter types and slopes",
       "Separate patterns for cutoff and resonance",

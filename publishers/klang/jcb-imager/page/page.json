@@ -3,9 +3,9 @@
   "product": {
     "name": "JCBImager",
     "maker": "Coeval",
-    "tagline": "A stereo width tool that works on three frequency bands.",
+    "tagline": "Width and position in three bands, with XY and mid/side conversion.",
     "summary": "For narrowing the low end and opening up the top of a mix or a bus. Each of the three bands has its own width and position, with solo and mute to hear what you are changing.",
-    "description": "Move the two crossover points to decide where the bands meet. A goniometer, correlation and balance meters and a spectrum show what happens to the stereo image.\n\nIt can also read and write XY or mid and side signals. A dry and wet knob blends it with the original.",
+    "description": "Move the two crossover points to decide where the bands meet. A stereo scope (goniometer), correlation and balance meters and a spectrum show what happens to the stereo image.\n\nIt can also read and write XY or mid and side signals. A dry and wet knob blends it with the original.",
     "features": [
       "Three bands with adjustable crossovers",
       "Width and position per band",
