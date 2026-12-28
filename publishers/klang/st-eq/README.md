@@ -1,0 +1,82 @@
+<!-- Made by “klang-feed pages” from the manifests. Change those, never this. -->
+
+# ST EQ
+
+**A 24 band equaliser with dynamic bands and linear phase when you need it.**
+
+![The ST EQ window with a low cut, a dynamic bell and a high shelf drawn over a live spectrum, and a panel of controls for the chosen band.](<1/media/st-eq-0.webp>)
+
+*A vocal preset with a spectral band taming resonances*
+
+![The ST EQ window: a large dark frequency graph with an analyser, a preset bar on top and mode settings along the bottom.](<1/media/st-eq.webp>)
+
+For shaping anything from a single voice to a whole mix. Drag bands on a large curve over a live spectrum, and let any bell, shelf or tilt band react to the level of the music.
+
+Bands can sit on the left, right, middle or sides, and cuts go from gentle to brickwall. A spectral mode works on each frequency inside a band, which tames resonances that come and go. Run it with zero latency, natural phase or linear phase.
+
+You can sketch a curve, match the tone of a reference, and see where this track crowds others that also have ST plugins on them.
+
+## Good for
+
+- Vocals with resonances that come and go
+- Cleaning up low end rumble on any track
+- Mastering moves that call for linear phase
+- Making room between instruments that fight
+
+## What it offers
+
+- Up to 24 bands with 10 shapes
+- Dynamic and spectral bands with external sidechain
+- Zero latency, natural phase and linear phase modes
+- Stereo, left, right, mid or side per band
+- EQ sketch and EQ match
+- Spectrum analyser that shows clashes between tracks
+
+## Facts
+
+|  |  |
+| --- | --- |
+| Maker | Stokarski Studios |
+| Offered by | Klang, which has other people’s plugins |
+| Type | Effect: EQ, Dynamic EQ, Mastering, Stereo |
+| Licence | [AGPL-3.0](<https://github.com/davidstokarski/st-eq/blob/v0.2.9/LICENSE>) |
+| Parts under other terms | ST Shell: AGPL-3.0; JUCE 9: AGPL-3.0; Inter typeface: OFL-1.1 |
+| Version | 0.2.9, of 2026-12-27 |
+| Website | [www\.stokarskistudios.com](<https://www.stokarskistudios.com>) |
+| Source | [github.com/davidstokarski/st-eq](<https://github.com/davidstokarski/st-eq>) |
+| Formats | AU, VST3 |
+| Oldest macOS | 11.0 |
+| Newer versions are looked for at | [github.com/davidstokarski/st-eq](<https://github.com/davidstokarski/st-eq>) |
+| Looked at for what it does | A reviewer, version 0.2.9 |
+| Who wrote this page | An AI, and a person who answers for it |
+| Size on disk | 40 MB |
+| Package | `klang/st-eq`, revision 1 |
+
+## Before it is installed
+
+- Not signed by anyone Apple knows, and not checked by Apple.
+
+## Good to know
+
+- Looks for a new version of itself, each time it opens. You can turn this off in its settings.
+- An early version, 0.2.9.
+- Linear phase and spectral bands add latency.
+- The view of other tracks works only when the host runs the ST plugins in the same process.
+
+## Without an installer
+
+1. Download the file, and compare the digest:
+   - Apple silicon and Intel: `ST-EQ-0.2.9-macOS.zip` from [github.com/davidstokarski/st-eq/releases/download/v0.2.9/ST-EQ-0.2.9-macOS.zip](<https://github.com/davidstokarski/st-eq/releases/download/v0.2.9/ST-EQ-0.2.9-macOS.zip>), 17 MB<br>SHA-256 `77598d76e0eaa1c494a4dceadc25558ec497c8135a06936e75c99eea1d44d4bf`
+2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
+   - `ST EQ.component` to `~/Library/Audio/Plug-Ins/Components/`
+   - `ST EQ.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
+3. Start your DAW again.
+
+## What is placed
+
+| Bundle | Plug-in | Native ID | Says it is | Signed |
+| --- | --- | --- | --- | --- |
+| `ST EQ.component` | ST EQ | `61756678:53746571:53744175` | 0.2.9 | By no developer (ad-hoc) |
+| `ST EQ.vst3` | ST EQ | `abcdef019182faeb5374417553746571` | 0.2.9 | By no developer (ad-hoc) |
+
+**[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

@@ -1,0 +1,212 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/st-eq",
+  "revision": 1,
+  "product": {
+    "name": "ST EQ",
+    "maker": "Stokarski Studios",
+    "tagline": "A 24 band equaliser with dynamic bands and linear phase when you need it.",
+    "summary": "For shaping anything from a single voice to a whole mix. Drag bands on a large curve over a live spectrum, and let any bell, shelf or tilt band react to the level of the music.",
+    "description": "Bands can sit on the left, right, middle or sides, and cuts go from gentle to brickwall. A spectral mode works on each frequency inside a band, which tames resonances that come and go. Run it with zero latency, natural phase or linear phase.\n\nYou can sketch a curve, match the tone of a reference, and see where this track crowds others that also have ST plugins on them.",
+    "features": [
+      "Up to 24 bands with 10 shapes",
+      "Dynamic and spectral bands with external sidechain",
+      "Zero latency, natural phase and linear phase modes",
+      "Stereo, left, right, mid or side per band",
+      "EQ sketch and EQ match",
+      "Spectrum analyser that shows clashes between tracks"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Mastering",
+      "Stereo"
+    ],
+    "notes": [
+      "An early version, 0.2.9.",
+      "Linear phase and spectral bands add latency.",
+      "The view of other tracks works only when the host runs the ST plugins in the same process."
+    ],
+    "goodFor": [
+      "Vocals with resonances that come and go",
+      "Cleaning up low end rumble on any track",
+      "Mastering moves that call for linear phase",
+      "Making room between instruments that fight"
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-eq"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/davidstokarski/st-eq/blob/v0.2.9/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "ST Shell",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Inter typeface",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "26b110a0fd0fcaebcfeec6375a5a25b6a9ea7c88019eb2f9179bf716a82a6d29",
+      "bytes": 121346,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1192,
+      "alt": "The ST EQ window with a low cut, a dynamic bell and a high shelf drawn over a live spectrum, and a panel of controls for the chosen band.",
+      "caption": "A vocal preset with a spectral band taming resonances",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    },
+    {
+      "sha256": "b1f791e35f73200ebfeefb583dc74aad766dcc4fa8aa7bc27586e5fb661fd83f",
+      "bytes": 45686,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1040,
+      "height": 620,
+      "alt": "The ST EQ window: a large dark frequency graph with an analyser, a preset bar on top and mode settings along the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.2.9",
+    "tag": "v0.2.9",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ST EQ",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ST EQ.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 19738275,
+        "reportedVersion": "0.2.9",
+        "components": [
+          {
+            "nativeId": "61756678:53746571:53744175",
+            "name": "ST EQ",
+            "plugin": "ST EQ"
+          }
+        ]
+      },
+      {
+        "name": "ST EQ.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 19782855,
+        "reportedVersion": "0.2.9",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5374417553746571",
+            "name": "ST EQ",
+            "plugin": "ST EQ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16811697,
+          "sha256": "77598d76e0eaa1c494a4dceadc25558ec497c8135a06936e75c99eea1d44d4bf",
+          "url": "https://github.com/davidstokarski/st-eq/releases/download/v0.2.9/ST-EQ-0.2.9-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ST EQ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ST EQ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.9",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window opens it asks the maker’s website, stokarskistudios.com, for the newest version, at most every six hours, and offers a newer one at most once a day. “Check for Updates” in its settings menu turns this off for all ST plugins.",
+          "details": {
+            "off": "in-settings",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/davidstokarski/st-eq",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/davidstokarski/st-eq"
+      }
+    ]
+  }
+}
