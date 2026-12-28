@@ -1,0 +1,109 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ES 1",
+    "maker": "Claude Henchoz",
+    "tagline": "A clean two-oscillator analog-style synth with one control per job.",
+    "summary": "For basses, leads, pads and plucks without menus to dig through. The whole synth is on one orderly panel in light or dark, and it can open patch files and banks in the .sy1 format of a well-known free synth.",
+    "description": "Two oscillators and a sub go through one of five filters, with FM, ring modulation, sync and a thick detune when you want more. A scope in the header shows the shape of what you are playing.\n\nA drive, phaser and compressor section, equalizer, tempo delay, chorus and arpeggiator finish the sound. The 64 factory programs carry the names of household gadgets from the 1970s.",
+    "features": [
+      "Two oscillators, sub, FM, ring modulation and sync",
+      "Five filter types with saturation",
+      "Poly, mono and legato, up to 32 voices and unison",
+      "Effects, equalizer, delay, chorus and arpeggiator",
+      "Imports and saves .sy1 patches and banks",
+      "64 factory programs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "VST3 only.",
+      "An early version (0.4)."
+    ],
+    "goodFor": [
+      "Simple analog style basses and leads",
+      "Wide detuned pads",
+      "Learning subtractive synthesis on one panel"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff",
+        "does": "Raising it makes the sound brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the frequencies around the cutoff."
+      },
+      {
+        "name": "Sub Level",
+        "does": "Adds more of the sub oscillator."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Spreads the stacked voices further apart in pitch."
+      },
+      {
+        "name": "Amp Attack",
+        "does": "Makes each note take longer to reach full level."
+      },
+      {
+        "name": "Amp Release",
+        "does": "Lets notes ring longer after you let go."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Turning it up makes the echoes louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/claudehenchoz/es1/blob/v0.4.2/README.md",
+    "source": "https://github.com/claudehenchoz/es1"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A panel split by a diagonal into a light and a dark half, with labelled boxes for oscillators, filter, envelopes, LFOs, arpeggiator and effects and a scope on top.",
+      "credit": "Claude Henchoz (GPL-3.0)",
+      "caption": "Every control sits on one panel, in a light or a dark look."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Thick bass",
+      "listen": "A round bass made wide by detuned voices.",
+      "set": [
+        "Unison=On",
+        "Unison Voices=4",
+        "Unison Detune=18.0 ct",
+        "Sub Level=60",
+        "Cutoff=500 Hz",
+        "Delay On=Off"
+      ],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Soft pad",
+      "listen": "Chords that swell in and hang on.",
+      "set": [
+        "Unison=On",
+        "Unison Voices=6",
+        "Unison Detune=20.0 ct",
+        "Amp Attack=600 ms",
+        "Amp Release=1.50 s",
+        "Cutoff=1.80 kHz"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

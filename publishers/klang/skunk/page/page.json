@@ -1,0 +1,130 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "SKUNK",
+    "maker": "Studio Doreddo",
+    "tagline": "A guitar and bass amp simulator with a pedal board, two close mics and a room.",
+    "summary": "Nineteen built in models: guitar amps from small tweed style combos to high gain heads, bass amps and a bass preamp. Pedals go in front, cabinets behind, and it can play neural amp captures of your own.",
+    "description": "Up to 16 pedals sit in front of the amp: drives, fuzz, compressors, modulation, pitch and delay. Behind it, built in cabinets take two microphones that you move across the speaker, plus room microphones in five rooms.\n\nAuto Gain listens to your playing and sets the input level, Dual Mono keeps double tracked takes apart, and there is a tuner. You can load your own impulse responses.",
+    "features": [
+      "Guitar and bass amps from clean to high gain",
+      "Up to 16 pedals in front",
+      "Two movable microphones and a room",
+      "Loads .nam captures and impulse responses",
+      "Tuner, auto input level and dual mono",
+      "MIDI footswitch control in the standalone app"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp",
+      "Bass"
+    ],
+    "notes": [
+      "High quality mode is heavier on the processor. Eco mode in the settings uses about half.",
+      "Neural captures use more processor than the built in amps.",
+      "Recent updates changed how some amps sound at the same knob positions."
+    ],
+    "goodFor": [
+      "Recording guitar or bass without an amp",
+      "Going from clean combos to high gain",
+      "Trying microphone positions on a cabinet"
+    ],
+    "controls": [
+      {
+        "name": "Amp",
+        "does": "Chooses which of the amp models plays."
+      },
+      {
+        "name": "Cabinet",
+        "does": "Chooses the speaker cabinet behind the amp."
+      },
+      {
+        "name": "Brown 100 GAIN",
+        "does": "Adds more distortion on the Brown 100 amp."
+      },
+      {
+        "name": "Room",
+        "does": "Switches the room microphones on or off."
+      },
+      {
+        "name": "Mic A Position",
+        "does": "Moves the first microphone across the speaker."
+      },
+      {
+        "name": "Noise Gate",
+        "does": "Raising it cuts more noise between notes."
+      },
+      {
+        "name": "Output",
+        "does": "Sets how loud the plugin comes out."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://mackie1985.github.io/SKUNK/",
+    "manual": null,
+    "source": "https://github.com/mackie1985/SKUNK"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark amp panel with a row of round knobs, two small switches and a mode selector, and cabinet, input and output controls below.",
+      "credit": "Studio Doreddo (AGPL-3.0)",
+      "caption": "The amp’s knobs on top, cabinet and levels below."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "Four pedals side by side, a treble booster, a distortion, a harmonizer and an echo, over the cabinet and level controls.",
+      "credit": "Studio Doreddo (AGPL-3.0)",
+      "caption": "Pedals in front of the amp run from left to right."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "A drawn room with a speaker cabinet and room microphones at the left and controls for two close microphones at the right.",
+      "credit": "Studio Doreddo (AGPL-3.0)",
+      "caption": "Move two close microphones and the room microphones around the cabinet."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Clean combo",
+      "listen": "Clean guitar with the amp’s reverb behind it.",
+      "set": [
+        "Amp=Black 65",
+        "Cabinet=2x12 Open Back (Clean)",
+        "Black 65 REVERB=5.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "High gain",
+      "listen": "The same guitar driven hard into a closed cabinet.",
+      "set": [
+        "Amp=Brown 100",
+        "Brown 100 GAIN=8.0",
+        "Brown 100 MODE=HOT"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

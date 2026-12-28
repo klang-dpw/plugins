@@ -1,0 +1,132 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Kickback",
+    "maker": "Nyegaard",
+    "tagline": "A drum machine where every drum is a circuit, solved while it plays.",
+    "summary": "For drum patterns with the feel of classic analog machines, and a circuit behind each hit that you can open up. There are no samples; sequence it inside the plugin or play it from your keyboard.",
+    "description": "Sixteen drums, each with its own board, and for ten of them a choice of circuits from four classic 1980s machines. Program up to eight patterns of 32 steps, set how hard and how often each hit plays, or drag the pattern into your project as MIDI.\n\nClick a drum and its circuit appears. Change a part, run a wire from one drum to another so the bass drum wakes a conga, or lower the supply voltage for all of them. A pedal, echo and room can take as much of each drum as you like.",
+    "features": [
+      "16 drums solved part by part, no samples",
+      "Alternative circuits for ten of them",
+      "Eight patterns of up to 32 steps",
+      "Wires between drums and editable circuits",
+      "Separate outputs per drum",
+      "22 kits"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer",
+      "Analog"
+    ],
+    "notes": [
+      "Heavy on the processor, most of all the snare and toms of one alternative circuit set. If it crackles, raise the buffer size.",
+      "An early version. It has not been compared with the hardware it follows, and its maker says the Mac build had not been tried in a host."
+    ],
+    "goodFor": [
+      "Drum patterns with a classic analog feel",
+      "Learning how a drum circuit makes its sound",
+      "Making a beat misbehave by rewiring the drums"
+    ],
+    "controls": [
+      {
+        "name": "Tempo",
+        "does": "Sets how fast the pattern plays."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays the off steps for a looser feel."
+      },
+      {
+        "name": "Supply",
+        "does": "Sets the supply voltage that all the drum circuits run on."
+      },
+      {
+        "name": "Echo",
+        "does": "Turning it up adds more echo."
+      },
+      {
+        "name": "Room",
+        "does": "Turning it up adds more room sound."
+      },
+      {
+        "name": "Bass Drum decay",
+        "does": "Lets the bass drum ring longer."
+      },
+      {
+        "name": "Bass Drum tune",
+        "does": "Raises or lowers the pitch of the bass drum."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Nyegaard/rosin-family",
+    "manual": null,
+    "source": "https://github.com/Nyegaard/rosin-family"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A step grid with a row for each drum, pedal and space knobs at the right, and below them a drum circuit on a brown board with wires and a scope.",
+      "credit": "Nyegaard (AGPL-3.0)",
+      "caption": "The pattern grid sits above the selected drum’s circuit and its scope."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The step grid above a circuit board seen in depth, with knobs for the bass drum and a green scope at the right.",
+      "credit": "Nyegaard (AGPL-3.0)",
+      "caption": "The bass drum’s circuit shown as a board you can look at in depth."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The step grid above a dark schematic of the snare drum with a tray of parts at its left, knobs and a scope at the right.",
+      "credit": "Nyegaard (AGPL-3.0)",
+      "caption": "The snare as a schematic, with a tray of parts to change it."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Circuit beat",
+      "listen": "Kick, snare and hats, each played by its own circuit.",
+      "program": "Fresh Solder",
+      "set": [
+        "With the host=Off"
+      ],
+      "play": {
+        "notes": "drums.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Echo and room",
+      "listen": "Echo and room follow the hits.",
+      "program": "Fresh Solder",
+      "set": [
+        "With the host=Off",
+        "Echo=40%",
+        "Room=35%"
+      ],
+      "play": {
+        "notes": "drums.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Low supply",
+      "listen": "The same beat with the supply voltage turned down.",
+      "program": "Fresh Solder",
+      "set": [
+        "With the host=Off",
+        "Supply=55%"
+      ],
+      "play": {
+        "notes": "drums.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

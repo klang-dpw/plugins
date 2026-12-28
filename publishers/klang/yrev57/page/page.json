@@ -1,0 +1,110 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "YREV57",
+    "maker": "Leigh Pierce",
+    "tagline": "A digital reverb in the style of two mid 1980s studio units.",
+    "summary": "For the dense, glossy reverbs heard on many records of that decade, on drums, voices and keys. Switch between two eras and pick a program to start from.",
+    "description": "Early reflections, an extra effect, equalizers and a ducker let you shape the space further than a simple reverb allows. A character knob goes from clean to the sound of the old converters.\n\nThe programs include new ones and ones set as printed in the old owners’ manuals. Start from a program and adjust from there.",
+    "features": [
+      "Two eras with their own sound",
+      "Early reflection patterns",
+      "Extra effect slot and gate",
+      "Ducker and equalizers for the reverb",
+      "New and period style factory programs"
+    ],
+    "categories": [
+      "Reverb",
+      "Effects"
+    ],
+    "notes": [
+      "A new instance starts half wet. On a send, turn Mix all the way up."
+    ],
+    "goodFor": [
+      "Dense glossy reverb on a lead voice",
+      "Gated snares in an eighties style",
+      "Spring, plate and hall colours from one unit"
+    ],
+    "controls": [
+      {
+        "name": "Reverb Time",
+        "does": "Makes the reverb ring longer."
+      },
+      {
+        "name": "Mix",
+        "does": "Turning it up gives more reverb and less dry signal."
+      },
+      {
+        "name": "High Ratio",
+        "does": "Higher values let the highs ring longer."
+      },
+      {
+        "name": "ER / Reverb Balance",
+        "does": "Balances the early reflections against the reverb tail."
+      },
+      {
+        "name": "Character",
+        "does": "Goes from clean to the sound of old converters."
+      },
+      {
+        "name": "Era",
+        "does": "Switches between the 1985 and 1987 styles."
+      },
+      {
+        "name": "Duck Threshold",
+        "does": "Sets the level at which the reverb ducks."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/tehguitarist/YREV57/blob/v1.0.2/docs/manual.md",
+    "source": "https://github.com/tehguitarist/YREV57"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark rack unit with a green display on top, two era keys, rows of round knobs for reverb and early reflections, lit buttons and a small EQ graph.",
+      "credit": "Klang",
+      "caption": "Era keys and programs on top, reverb and early reflection knobs below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Vocal hall",
+      "listen": "The hall rings on after each phrase.",
+      "program": "Large Hall",
+      "set": [
+        "Mix=35.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Gated drums",
+      "listen": "Each hit gets a burst of room that stops short.",
+      "program": "Gated Snare",
+      "set": [
+        "Mix=40.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

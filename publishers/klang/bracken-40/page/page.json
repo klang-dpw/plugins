@@ -1,0 +1,119 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Bracken 40",
+    "maker": "teebs-12",
+    "tagline": "A rare Australian valve amp of the 1960s, rebuilt from its circuit drawings.",
+    "summary": "For warm valve guitar tones from an amp few people have heard. Volume, Treble and Bass, two inputs and three versions of the circuit, with a cabinet and a studio room to play through.",
+    "description": "The Bass input is fuller and breaks up sooner, Rhythm is leaner and brighter. Vintage is the circuit as drawn, while Cream and Modern add part changes that keep it firmer and break up more gradually.\n\nSmall neural networks trained on a full circuit simulation make it light enough to play live, and a lamp switches in the simulation itself for mixing. Load one or two cabinet impulse responses, or use the built in cab.",
+    "features": [
+      "Volume, Treble and Bass with two inputs",
+      "Three circuit versions",
+      "Optional full circuit simulation",
+      "Built in cab, or blend two impulse responses",
+      "Studio room sound and a tuner",
+      "Four skins and a resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [
+      "It is modelled from drawings, not from a real amp, and several part values are estimates. Its maker calls it an interpretation.",
+      "The full circuit lamps use four to five times the processing, so they suit mixing better than live playing.",
+      "A good cabinet impulse response makes a large difference. The built in cab is a basic one."
+    ],
+    "goodFor": [
+      "Warm valve guitar tones",
+      "Clean to breaking-up rhythm parts",
+      "Trying a rare vintage amp at home"
+    ],
+    "controls": [
+      {
+        "name": "Volume",
+        "does": "Turning it up makes the amp louder and break up more."
+      },
+      {
+        "name": "Treble",
+        "does": "Raises the high end."
+      },
+      {
+        "name": "Bass",
+        "does": "Raises the low end."
+      },
+      {
+        "name": "Input",
+        "does": "Chooses the fuller Bass input or the leaner Rhythm input."
+      },
+      {
+        "name": "Circuit",
+        "does": "Chooses the drawn circuit or one of two firmer versions."
+      },
+      {
+        "name": "Cab",
+        "does": "Switches the built-in or loaded cabinet on or off."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/teebs-12/bracken-40"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A cream control panel with three large green knobs, circuit buttons and input and output knobs, a name badge and a panel for cabinet and room files, framed by ferns.",
+      "credit": "teebs-12 (AGPL-3.0)",
+      "caption": "Volume, Treble and Bass with the circuit buttons on top."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same amp panel with all three circuit buttons showing lamps and the room slider turned fully down.",
+      "credit": "Klang",
+      "caption": "Cabinet, pickup loading, quality and room are set in the lower panel."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Fuller input",
+      "listen": "The Bass input with the volume turned well up.",
+      "set": [
+        "Volume=8.0",
+        "Input=Bass",
+        "Bass=5.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Bright rhythm",
+      "listen": "A leaner, brighter tone from the other input.",
+      "set": [
+        "Volume=5.0",
+        "Input=Rhythm",
+        "Circuit=Vintage",
+        "Treble=7.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

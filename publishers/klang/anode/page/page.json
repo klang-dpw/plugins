@@ -1,0 +1,122 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Anode",
+    "maker": "Ozda",
+    "tagline": "A wavetable synth with a modelled tube and tape stage.",
+    "summary": "For basses, leads and pads with some warmth and grit, and for quick stand-ins for real instruments. Two morphing oscillators run through a filter and then a modelled tube and tape stage that you can drive as far as you like.",
+    "description": "You can see what is moving: the wavetables are drawn in three dimensions and every modulated knob shows a ring. Drop your own audio file on an oscillator to use it as a wavetable.\n\nAlongside the synth sounds there is a set of playable instruments, from piano and violin to bağlama, ud and ney. They are modelled with wavetables, not sampled, so treat them as characterful stand-ins.",
+    "features": [
+      "Two wavetable oscillators with warp and unison, plus sub and noise",
+      "Tube and tape stage with up to 8x oversampling",
+      "Six-slot modulation matrix and two LFOs",
+      "Poly, mono and legato with 12 voices",
+      "Your own wavetables by drag and drop",
+      "118 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "Heavy patches can take about a third of one processor core, even on a recent Apple chip.",
+      "Strong warp settings and the tube stage without oversampling can alias on high notes.",
+      "Its maker says it has not yet been used at length in a DAW."
+    ],
+    "goodFor": [
+      "Basses with warmth and grit",
+      "Moving pads and leads",
+      "Quick stand-ins for real instruments"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff",
+        "does": "Raising it makes the sound brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the frequencies around the cutoff."
+      },
+      {
+        "name": "Thermion Drive",
+        "does": "Drives the tube and tape stage harder."
+      },
+      {
+        "name": "Osc A WT Pos",
+        "does": "Moves through the shapes of the first wavetable."
+      },
+      {
+        "name": "Amp Attack",
+        "does": "Makes each note take longer to reach full level."
+      },
+      {
+        "name": "Amp Release",
+        "does": "Lets notes ring longer after you let go."
+      },
+      {
+        "name": "Glide",
+        "does": "Makes the pitch slide longer from note to note."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://ozgurdenizakgun.github.io/anode/",
+    "manual": null,
+    "source": "https://github.com/ozgurdenizakgun/anode"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark panel with two orange three-dimensional wavetable views, envelope graphs, two blue LFO waves, a modulation list and filter and chorus knobs.",
+      "credit": "Ozda (AGPL-3.0)",
+      "caption": "The wavetables are drawn at the top, with modulation shown in blue."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same panel with a bass preset loaded, the second oscillator showing a flat-topped wave.",
+      "credit": "Ozda (AGPL-3.0)",
+      "caption": "Each oscillator draws the wave it is playing."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The window with the second oscillator dimmed, an empty modulation list and simple envelope and LFO shapes.",
+      "credit": "Klang",
+      "caption": "Sound sources on top, envelopes, LFOs and modulation below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Tube bass",
+      "listen": "A heavy bass that glides from note to note.",
+      "program": "Tube Reese Bass",
+      "set": [],
+      "play": {
+        "notes": "bass-glide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Warm pad",
+      "listen": "Long chords on a saw pad.",
+      "program": "Warm Saw Pad",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Glass lead",
+      "listen": "A melody with long held notes.",
+      "program": "FM Glass Lead",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

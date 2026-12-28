@@ -1,0 +1,131 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "KE-310 Organ",
+    "maker": "Yuguen Organ",
+    "tagline": "A home organ from 1979, with its drum rhythms built in.",
+    "summary": "For the small, warm sound of a living room organ. It has tone tabs for two keyboards and pedals, preset voices, a turning speaker, spring reverb and a rhythm section that can start with your left hand.",
+    "description": "The maker studied line recordings of the organ itself and rebuilt its voices in code, so no samples are played. Tabs choose the voices for the upper and lower keyboards and the pedals, and you can spread those over MIDI channels or split one keyboard.\n\nThe rhythm box has sixteen patterns from waltz to rock, with variation and break buttons, and follows the song’s tempo if you like. Separate outputs let you put the organ through a speaker or amp effect of your own.",
+    "features": [
+      "Upper, lower and pedal voices on tabs",
+      "Preset voices such as piano, banjo and marimba",
+      "Rotary speaker with two speeds, vibrato and spring reverb",
+      "Built-in rhythm box with sixteen patterns",
+      "28 registration presets",
+      "Separate outputs for the rotating and still sound"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [
+      "This is an early alpha version, and its sound and settings may still change.",
+      "The maker says the rotary speaker is an estimate, not yet measured.",
+      "The rhythm box is also offered as a plugin of its own, KE Rhythmbox, in a separate download."
+    ],
+    "goodFor": [
+      "Lounge and bossa nova backing with a home organ",
+      "Retro pop and film cues",
+      "Soft chords under a vocal",
+      "Playing a two-manual organ from two keyboards"
+    ],
+    "controls": [
+      {
+        "name": "Upper Tibia 8'",
+        "does": "Adds the 8-foot tibia voice to the upper keyboard."
+      },
+      {
+        "name": "Spring Reverb",
+        "does": "Turning it up adds more spring reverb."
+      },
+      {
+        "name": "Rotary Tremolo (Fast)",
+        "does": "Turns on the fast speed of the rotary speaker."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Switches the organ's vibrato on or off."
+      },
+      {
+        "name": "Rhythm Enable",
+        "does": "Switches the built-in rhythm box on."
+      },
+      {
+        "name": "Rhythm Volume",
+        "does": "Makes the rhythm box louder."
+      },
+      {
+        "name": "Total Volume",
+        "does": "Sets how loud the whole organ is."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://organ.yuguen.net/plugins/ke-310-organ",
+    "manual": null,
+    "source": "https://github.com/yugen-tanaka/ke-310-organ"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark organ panel with a preset name and meters on top, a row of round knobs, coloured tone tabs in two rows and square rhythm buttons with three larger knobs below.",
+      "credit": "Yuguen Organ (AGPL-3.0)",
+      "caption": "Coloured tabs choose the voices; the rhythm buttons sit along the bottom."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same organ panel, its lower third showing menus and sliders for MIDI channels, tuning, rotary speeds and the rhythm box.",
+      "credit": "Yuguen Organ (AGPL-3.0)",
+      "caption": "The settings area sets MIDI channels, tuning, rotary speeds and rhythm routing."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The organ panel with rows of coloured tabs, rhythm buttons with start and stop keys at the bottom right and a row of knobs on top.",
+      "credit": "Klang",
+      "caption": "Knobs for volumes, sustain and reverb run along the top."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Theatre organ",
+      "listen": "Full chords walk up, with a run above them.",
+      "program": "20. Theatre Organ",
+      "set": [],
+      "play": {
+        "notes": "organ-gospel.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Turning speaker",
+      "listen": "Slow voices answer each other through the fast rotary speaker.",
+      "program": "19. Full Organ",
+      "set": [
+        "Ensemble (Stationary -> Rotor)=On",
+        "Rotary Tremolo (Fast)=On"
+      ],
+      "play": {
+        "notes": "organ-hall.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Bossa organ",
+      "listen": "Soft chords with the bossa nova rhythm switched on.",
+      "program": "10. Bossa Nova",
+      "set": [
+        "Rhythm Enable=On",
+        "BOSSA NOVA=On",
+        "ROCK I=Off"
+      ],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

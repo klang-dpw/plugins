@@ -1,0 +1,130 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ST Comp",
+    "maker": "Stokarski Studios",
+    "tagline": "A compressor with thirteen styles, from clean and precise to coloured and crushed.",
+    "summary": "For levelling, gluing or pumping almost any source. Switch between modern and vintage styles with your settings in place, and watch the gain change on a level display that fills the window.",
+    "description": "The styles include clean, glue, vocal, mastering, pumping and upward compression, along with takes on FET, optical, variable mu and diode circuits. A saturation stage follows, with tube, tape and transformer colours.\n\nThe sidechain has its own filters, an external input and a listen button. Lookahead, hold, range, mix and mid and side modes are all there when you want them.",
+    "features": [
+      "Thirteen compression styles",
+      "Upward compression that leaves silence alone",
+      "Saturation after the compressor, up to 8x oversampled",
+      "Sidechain filters, external input and listen",
+      "Level and knee displays you can drag",
+      "Parallel mix, lookahead and mid/side modes"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics",
+      "Saturation"
+    ],
+    "notes": [
+      "An early version, 0.3.8.",
+      "Lookahead adds latency."
+    ],
+    "goodFor": [
+      "Gluing a drum bus together",
+      "Pumping or crushing a loop on purpose",
+      "Evening out a vocal without losing control"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Lower settings make more of the signal get compressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Higher ratios hold loud parts down harder."
+      },
+      {
+        "name": "Attack",
+        "does": "Longer times let more of each hit through."
+      },
+      {
+        "name": "Release",
+        "does": "Longer times let the gain recover more slowly."
+      },
+      {
+        "name": "Style",
+        "does": "Chooses one of thirteen compression characters."
+      },
+      {
+        "name": "Character",
+        "does": "Chooses the colour of the saturation stage."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends the compressed signal with the dry one."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-comp"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with blue traces along the top showing where quiet parts are raised, a small knee graph, a large round knob and a row of small knobs.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "The large display shows the level and how the gain moves."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same window with a side chain panel open that shows the detector’s filter curve over a spectrum.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "The side chain panel shapes what the detector hears."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "A list of tracks, each with a small compressor module showing its style, a level history and six knobs.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "Multiview lists compressors on several tracks at once."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The room rises between the hits.",
+      "set": [
+        "Threshold=-32.0 dB",
+        "Ratio=8.0:1",
+        "Attack=10.0 ms",
+        "Release=100 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Crushed groove",
+      "listen": "The hits are flattened and the quiet detail comes forward.",
+      "set": [
+        "Style=FET All",
+        "Threshold=-34.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

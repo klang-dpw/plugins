@@ -1,0 +1,108 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "OpenRig",
+    "maker": "Naveen Kashyap",
+    "tagline": "A whole guitar and bass rig in one window: pedals, amps, cabinets and studio effects.",
+    "summary": "Plug in, pick a preset and play, or drag pedals, amps, cabinets and microphones into your own chain. All the built in gear is its own design, and nothing needs to be downloaded.",
+    "description": "You can split the signal between amps, keep a clean path around them and finish with rack effects and a mixer. It also plays neural amp captures and cabinet impulse responses that you bring yourself.\n\nFor practice and the stage there is a looper, an 8 track recorder that can slow a song down, a strobe tuner and a mode for a MIDI pedalboard. Give it a recording of a lone guitar and it suggests the closest amp and cab.",
+    "features": [
+      "Pedals, amps, cabs, microphones and racks",
+      "Split rigs and a clean DI path",
+      "Loads .nam captures and impulse responses",
+      "Looper and 8 track recorder",
+      "Strobe tuner and live mode",
+      "Finds a rig close to a recorded guitar"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp",
+      "Bass"
+    ],
+    "notes": [
+      "The download is large, about 240 MB.",
+      "Matching a recording gives a starting point only. It does not match echo or reverb, and a full song throws it off.",
+      "Neural captures and impulse responses are not included, and large captures use more processor."
+    ],
+    "goodFor": [
+      "Playing guitar through a full rig without hardware",
+      "Building pedal, amp and cabinet chains",
+      "Practising with a looper and slowed-down recordings"
+    ],
+    "controls": [
+      {
+        "name": "Input Trim",
+        "does": "Raises the level going into the rig."
+      },
+      {
+        "name": "Output Level",
+        "does": "Sets how loud the rig comes out."
+      },
+      {
+        "name": "Tuner",
+        "does": "Switches the tuner on or off."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://naveenkash.github.io/openrig/",
+    "manual": null,
+    "source": "https://github.com/naveenkash/openrig"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A red-fronted amp head with seven knobs on a wooden stage, a preset bar on top and a list of pedals with small pictures at the right.",
+      "credit": "Naveen Kashyap (AGPL-3.0)",
+      "caption": "The amp fills the window, with pedals to choose at the right."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A large strobe tuner in a rack over a chain of small pedals, an amp and a cabinet, with a gear list at the right.",
+      "credit": "Naveen Kashyap (AGPL-3.0)",
+      "caption": "The tuner above the signal chain of pedals, amp and cabinet."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "A dark, almost empty screen with the plugin’s name, a thin line and a note that the rig is loading.",
+      "credit": "Klang",
+      "caption": "The screen shown while a rig is loading."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Dry guitar",
+      "listen": "The dry guitar through the rig as it opens.",
+      "set": [],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Pushed input",
+      "listen": "The same guitar with the input turned up into the rig.",
+      "set": [
+        "Input Trim=12.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

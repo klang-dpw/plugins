@@ -1,0 +1,95 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "mtyaSampler",
+    "maker": "mtyas",
+    "tagline": "A sampler that turns your own recordings into an instrument you can shape.",
+    "summary": "For building playable instruments from your own sounds, or for bending a recording into pads and textures. It maps samples across the keys, plays them five ways and can record a whole instrument for you, take by take.",
+    "description": "Drop in files or folders and they are laid out by key and velocity. Play them straight, looped, sliced or as a cloud of grains, then move things with envelopes, LFOs and four macros.\n\nThe Create page tells you which note comes next, counts you in, records, trims and maps each take. It can also play a hardware synth over MIDI and sample it on its own, while you do something else.",
+    "features": [
+      "One-shot, loop, ping-pong, slice and granular playback",
+      "Layers across keys and velocities, with round robin",
+      "A recording assistant, with automatic sampling over MIDI",
+      "Filters that can ring on their own, three envelopes and four LFOs",
+      "Six effects in any order",
+      "Imports SFZ files and other common sampler formats"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Sound design"
+    ],
+    "notes": [
+      "It comes without sounds: a new instance is empty until you load or record samples.",
+      "An early version (0.3). Its maker’s own notes say parts of it have not yet been tried in a DAW.",
+      "No Audio Unit, so hosts that only load Audio Units cannot use it."
+    ],
+    "goodFor": [
+      "Building an instrument from your own recordings",
+      "Bending one recording into pads and textures",
+      "Sampling a hardware synth while you do something else"
+    ],
+    "controls": [
+      {
+        "name": "Playback Mode",
+        "does": "Chooses one-shot, loop, ping-pong, slice or granular playback."
+      },
+      {
+        "name": "Grain Position",
+        "does": "Moves the point in the sample that grains are taken from."
+      },
+      {
+        "name": "Filter Cutoff",
+        "does": "Raising it lets more high frequencies through."
+      },
+      {
+        "name": "Env 1 (Amp) Attack",
+        "does": "Makes each note take longer to reach full level."
+      },
+      {
+        "name": "Env 1 (Amp) Release",
+        "does": "Lets notes ring longer after you let go."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Turning it up adds more reverb to the sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://mtyas.com",
+    "manual": "https://github.com/mtyas/mtyaSampler/blob/v0.3.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/mtyaSampler"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a large orange waveform, a layer list at the right, granular, filter, envelope and LFO panels, an effect chain and a keyboard.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "The waveform shows the grain region; layers are listed to its right."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A grid of orange zones over a keyboard, a table of layers below it and mapping settings in a column at the right.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "Zones show which keys and velocities play each sample."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The main page with loop points marked on the waveform and a small box for finding the start and end of a sample.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "Loop points are marked on the waveform, with a box that finds start and end."
+    },
+    {
+      "file": "window-4.webp",
+      "role": "interface",
+      "alt": "A dialog over the dimmed window that lists modulation sources, their targets and an amount slider for each.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "The modulation matrix routes envelopes, LFOs and macros to targets."
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,69 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Lithium Drums",
+    "maker": "Calamity Audio",
+    "tagline": "Acoustic drum kits recorded with many microphones, with a mixer and grooves built in.",
+    "summary": "For drum parts that should sound like a kit in a room. You download the free kits you want from inside the plugin, balance their close, overhead and room mics, and play them with keys, an electronic kit or the built-in grooves.",
+    "description": "Each hit was recorded at many strengths and more than once, so repeated notes don’t sound copied. You can swap a snare or cymbal from one kit into another, tune it, shorten it and give it its own channel.\n\nThere are effect returns for room, plate and delay, a chain on the master, and 1,150 grooves played by human drummers that follow your project’s tempo and can be dragged onto a track as MIDI.",
+    "features": [
+      "Sixteen kits from free drum libraries, downloaded as you choose",
+      "Close, overhead and room mics on a mixer",
+      "Swap drums and cymbals between kits",
+      "1,150 grooves you can drag out as MIDI",
+      "Sixteen extra stereo outputs",
+      "Support for electronic kits, with hi-hat pedal and positions"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sampler"
+    ],
+    "notes": [
+      "It is silent until you download a kit. The kits are large, up to 5.6 GB to fetch and about 9 GB on disk.",
+      "The kits are other people’s work, mostly under licences that ask you to credit them when you publish music. The plugin’s About window lists the credits.",
+      "The maker calls it early software and expects things to change."
+    ],
+    "goodFor": [
+      "Drum parts that should sound like a room",
+      "Writing beats from grooves you can drag out",
+      "Playing an electronic kit with sampled acoustic drums"
+    ]
+  },
+  "links": {
+    "website": "https://thecalamityjoe87.github.io/lithium-drums/",
+    "manual": null,
+    "source": "https://github.com/thecalamityjoe87/LithiumDrums"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A drum kit with orange shells on a dark studio floor, a card for the selected snare at the bottom left and a groove player at the bottom right.",
+      "credit": "Calamity Audio (AGPL-3.0)",
+      "caption": "Click a drum to select it; grooves play from the card at the bottom right."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A list of grooves at the left, tiles of phrases with their hits drawn in, and a note view of the selected bars below.",
+      "credit": "Calamity Audio (AGPL-3.0)",
+      "caption": "Grooves are listed at the left, with the hits of the chosen bars below."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "Knobs for velocity, pitch, tone and envelope of one snare, a drawing of its microphones at the lower left and a compressor at the lower right.",
+      "credit": "Calamity Audio (AGPL-3.0)",
+      "caption": "One drum’s tuning, envelope, microphone balance and compressor on one page."
+    },
+    {
+      "file": "window-4.webp",
+      "role": "interface",
+      "alt": "An equaliser graph at the top, pan and send knobs at the right and a row of channel strips with faders below.",
+      "credit": "Calamity Audio (AGPL-3.0)",
+      "caption": "The mixer has a channel strip for each drum and effect."
+    }
+  ],
+  "sounds": []
+}

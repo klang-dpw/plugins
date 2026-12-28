@@ -1,0 +1,124 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "asd.4op",
+    "maker": "ASD.303",
+    "tagline": "A four-operator FM synth that shows you how its sound is put together.",
+    "summary": "For basses, bells, pads and plucks made by letting four oscillators shape each other. The screen always shows how they are wired and which are sounding, so FM is easier to follow and to learn.",
+    "description": "Choose one of eleven ways to connect the operators, give each a wave or draw up to 64 harmonics, and drag the curves of its envelope. Envelopes and the LFO can run in time with the song.\n\nEach voice has a filter with drive, and a matrix lets velocity, aftertouch and the wheels move the sound. Unison makes it wide, a shaper makes it rough, and 63 presets give you places to start.",
+    "features": [
+      "Four operators in eleven algorithms",
+      "Drawn harmonics and band-limited waves",
+      "Envelopes with curves and tempo loops",
+      "Filter per voice, LFO with drawn steps, pitch envelope",
+      "Unison, shaper, spread",
+      "63 presets, each saved as a small file"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [
+      "This is a beta, so expect some bugs.",
+      "On a Mac it needs macOS 14 or newer.",
+      "The maker says the VST3 has not yet been tried by hand in a DAW."
+    ],
+    "goodFor": [
+      "Bells and glassy tones",
+      "FM basses with a sharp start",
+      "Learning how FM operators shape each other"
+    ],
+    "controls": [
+      {
+        "name": "Algorithm",
+        "does": "Changes how the four operators are wired together."
+      },
+      {
+        "name": "B Level",
+        "does": "Turning operator B up changes the tone more strongly."
+      },
+      {
+        "name": "B Coarse",
+        "does": "Sets operator B's pitch as a multiple of the note."
+      },
+      {
+        "name": "A Decay",
+        "does": "Makes each note take longer to fall to sustain."
+      },
+      {
+        "name": "A Release",
+        "does": "Lets notes ring longer after you let go."
+      },
+      {
+        "name": "Filter Frequency",
+        "does": "Moves the frequency where the filter works."
+      },
+      {
+        "name": "Unison Voices",
+        "does": "Stacks more copies of each note."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://asd303.dev",
+    "manual": "https://github.com/asd-303/asd.4op/blob/v0.1.0/docs/features.md",
+    "source": "https://github.com/asd-303/asd.4op"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black window with four round operators joined by lines at the left, a bright yellow-green envelope curve and two rows of knobs.",
+      "credit": "ASD.303 (GPL-3.0)",
+      "caption": "The wiring of the operators is at the left, the envelope at the right."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same window showing a tall repeating wave in yellow-green, with knobs for glide, time, volume, tone and spread below.",
+      "credit": "ASD.303 (GPL-3.0)",
+      "caption": "The main page shows the wave of the whole sound."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The filter page with a yellow-green envelope curve, filter type boxes and knobs for frequency, resonance and drive.",
+      "credit": "ASD.303 (GPL-3.0)",
+      "caption": "The filter has its own envelope and type choice."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "FM bells",
+      "listen": "High notes left to ring.",
+      "set": [
+        "B Coarse=x7",
+        "B Level=-8.0 dB",
+        "A Sustain=0 %",
+        "A Decay=2.50 s",
+        "A Release=2.00 s",
+        "B Sustain=0 %",
+        "B Decay=1.50 s"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "FM bass",
+      "listen": "Short bass notes with a bright start.",
+      "set": [
+        "B Coarse=x1",
+        "B Level=-3.0 dB",
+        "B Sustain=0 %",
+        "B Decay=150.0 ms"
+      ],
+      "play": {
+        "notes": "bass-growl.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}
