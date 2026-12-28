@@ -1,0 +1,198 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/blender-reverb-63",
+  "revision": 1,
+  "product": {
+    "name": "Blender Reverb 63",
+    "maker": "Vintage63",
+    "tagline": "A tube spring reverb in the style of the early sixties surf units.",
+    "summary": "For splashy, dripping spring reverb on guitar, and on anything else that wants a tank. It models an outboard tube unit with Dwell, Mixer and Tone, plus the footswitch that cuts the reverb.",
+    "description": "Dwell sets how hard the springs are driven, from gentle and quiet to dense and distorted. Mixer adds the reverb beside your dry signal and Tone runs from dark to bright. Cut-off mutes the reverb for hard stops while the springs keep ringing inside.\n\nOpen the drawer for more: decay, spring tension, drip, four tank lengths, a choice of driver tube, stereo spread and bloom. You can kick the tank to make it crash, and save your own presets.",
+    "features": [
+      "Dual spring tank model with tube driver",
+      "Dwell, Mixer, Tone and a cut-off switch",
+      "Four tank lengths and two driver tubes",
+      "12 factory presets and your own",
+      "Brown or blonde cabinet",
+      "Built in help in English and German"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb",
+      "Guitar"
+    ],
+    "notes": [
+      "Its maker says the Mac version is tested automatically but has not been tried in a host on a Mac by them."
+    ],
+    "goodFor": [
+      "Surf guitar with plenty of drip",
+      "A vocal that wants an old spring sheen",
+      "Snare and percussion splashes",
+      "Hard stops and crashes for dub"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/docs/README.txt",
+    "source": "https://github.com/warspite-ctrl/blender-reverb-63"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/LICENSE",
+      "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/docs/THIRD-PARTY-LICENSES.txt",
+      "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/design/fonts/OFL.txt",
+      "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/design/fonts/LICENSE-Yellowtail.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Oswald font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Yellowtail font",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "e9998687da8f602a3407b13d3bc0e9b148d5055154039200a6aefa2ecd4425a8",
+      "bytes": 89160,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 880,
+      "height": 700,
+      "alt": "A brown amplifier style cabinet with its knobs, a row of presets and meters, and an open drawer with tank controls above a pair of drawn springs.",
+      "caption": "The unit with its tank drawer open.",
+      "credit": "Vintage63 (GPL-3.0)"
+    },
+    {
+      "sha256": "df7013275681ac6b99eb0c500ebbcb05b89bda1b9c749edfae4c38a7c7bd9272",
+      "bytes": 81788,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 880,
+      "height": 396,
+      "alt": "A cream coloured cabinet with a black control panel, three cream knobs, a preset bar and level meters.",
+      "caption": "The blonde cabinet, drawer closed.",
+      "credit": "Vintage63 (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Blender Reverb 63",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "BlenderReverb63.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 9806660,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:46363135:56743633",
+            "name": "Blender Reverb 63",
+            "plugin": "Blender Reverb 63"
+          }
+        ]
+      },
+      {
+        "name": "BlenderReverb63.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 9910856,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c633531364633367456",
+            "name": "Blender Reverb 63",
+            "plugin": "Blender Reverb 63"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16784711,
+          "sha256": "ec6b3b673ba8032fdc283db723b1fdbe901c7a8f2f0227330cc124eed461f5ff",
+          "url": "https://github.com/warspite-ctrl/blender-reverb-63/releases/download/v1.1.1/BlenderReverb63-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "BlenderReverb63.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "BlenderReverb63.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.1.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/warspite-ctrl/blender-reverb-63",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/warspite-ctrl/blender-reverb-63"
+      }
+    ]
+  }
+}
