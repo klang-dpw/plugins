@@ -1,0 +1,257 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/openam-nl3",
+  "revision": 1,
+  "product": {
+    "name": "OpenAM-NL3",
+    "maker": "Alan Marcero",
+    "tagline": "A virtual analog and FM synth with morphing and thick unison.",
+    "summary": "For trance and electro leads, FM basses and pads that change as you play. It is modelled on a well-known red hardware synth, reads its patch dumps and comes with 256 programs in two banks.",
+    "description": "Two oscillators offer classic waves and several kinds of FM, followed by single or paired filters and distortion. Morph lets velocity, the keyboard, pressure or the wheel move many settings at once.\n\nA stereo ensemble widens a note without using more voices, and stacked unison piles up to 24 voices on it. There is also chord memory and an arpeggiator with a step mask.",
+    "features": [
+      "Analog-style waves, noise and FM in two oscillators",
+      "Single and paired filters with distortion",
+      "Four morph sources for velocity, keyboard, pressure and wheel",
+      "Ensemble and stacked unison, chord memory",
+      "Arpeggiator with a 16-step mask",
+      "256 factory programs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Analog"
+    ],
+    "notes": [
+      "An early version, and its maker calls the whole collection beta.",
+      "Filter saturation and some other behaviour were tuned by ear or estimated."
+    ],
+    "goodFor": [
+      "Huge unison leads",
+      "Sharp FM basses",
+      "Sounds that open up as you press harder",
+      "Playing patch dumps made for the hardware"
+    ]
+  },
+  "links": {
+    "website": "https://alanmarcero.com/plugins",
+    "manual": null,
+    "source": "https://github.com/alanmarcero/OpenAM-NL3"
+  },
+  "licence": {
+    "plugin": "MPL-2.0",
+    "source": "MPL-2.0",
+    "texts": [
+      "https://github.com/alanmarcero/OpenAM-NL3/blob/v0.3.7/LICENSE",
+      "https://github.com/alanmarcero/OpenAM-NL3/blob/v0.3.7/fonts/OFL-Archivo.txt",
+      "https://github.com/alanmarcero/OpenAM-NL3/blob/v0.3.7/fonts/OFL-JetBrainsMono.txt",
+      "https://github.com/alanmarcero/OpenAM-NL3/blob/v0.3.7/fonts/OFL-Jost.txt",
+      "https://github.com/alanmarcero/OpenAM-NL3/blob/v0.3.7/fonts/OFL-Michroma.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Michroma",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Archivo",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Jost",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "JetBrains Mono",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "adc0dff8a35f5d7762284cce8803aedaad682c06b389a56442c15e23b51ddd56",
+      "bytes": 172460,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1840,
+      "height": 1040,
+      "alt": "A red and grey hardware-style panel with knobs ringed by lights, a green display and a keyboard with keys lit.",
+      "caption": "The front page with morphing and unison in use.",
+      "credit": "Alan Marcero (MPL-2.0)"
+    },
+    {
+      "sha256": "68cd7e9f83a2d46c21e9ca1369cc3b9accafa13221df04e4a86defd8d64f3fb1",
+      "bytes": 128734,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1840,
+      "height": 1040,
+      "alt": "The same top section above an edit page with settings for oscillators, filter and amplifier.",
+      "caption": "Editing oscillators, filter and amplifier.",
+      "credit": "Alan Marcero (MPL-2.0)"
+    },
+    {
+      "sha256": "c3fd53deec18931bcdced3de694bd50a655fe62c4594f00a0922f960d49a9a7e",
+      "bytes": 128572,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1840,
+      "height": 1040,
+      "alt": "The edit page with a large grid of morph amounts for each source and destination.",
+      "caption": "The morph matrix.",
+      "credit": "Alan Marcero (MPL-2.0)"
+    },
+    {
+      "sha256": "26e51679715fb02481da3ca6cbe40b4e5ebb9b7ed11193ccd24e1792bfc5bb8b",
+      "bytes": 134944,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1840,
+      "height": 1040,
+      "alt": "The edit page with voice settings, an arpeggiator step mask and a small chord keyboard.",
+      "caption": "Arpeggiator and chord memory.",
+      "credit": "Alan Marcero (MPL-2.0)"
+    }
+  ],
+  "release": {
+    "version": "0.3.7",
+    "tag": "v0.3.7",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OpenAM-NL3",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OpenAM-NL3.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 16796151,
+        "reportedVersion": "0.3.7",
+        "components": [
+          {
+            "nativeId": "com.alanmarcero.openamnl3",
+            "name": "OpenAM-NL3",
+            "plugin": "OpenAM-NL3"
+          }
+        ]
+      },
+      {
+        "name": "OpenAM-NL3.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 19724588,
+        "reportedVersion": "0.3.7",
+        "components": [
+          {
+            "nativeId": "61756d75:4f6e6c33:416d7263",
+            "name": "OpenAM-NL3",
+            "plugin": "OpenAM-NL3"
+          }
+        ]
+      },
+      {
+        "name": "OpenAM-NL3.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 19718282,
+        "reportedVersion": "0.3.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb416d72634f6e6c33",
+            "name": "OpenAM-NL3",
+            "plugin": "OpenAM-NL3"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 33467998,
+          "sha256": "05f7ee59cee0ad259bbc1d70c35c4489d4565a8b0ce075bfec44931a0bf8c5e0",
+          "url": "https://github.com/alanmarcero/OpenAM-NL3/releases/download/v0.3.7/OpenAM-NL3-0.3.7-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OpenAM-NL3.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenAM-NL3.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenAM-NL3.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.7",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/alanmarcero/OpenAM-NL3",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/alanmarcero/OpenAM-NL3"
+      }
+    ]
+  }
+}
