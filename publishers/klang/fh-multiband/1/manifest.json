@@ -1,0 +1,206 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-multiband",
+  "revision": 1,
+  "product": {
+    "name": "FH Multiband",
+    "maker": "Faderhaus",
+    "tagline": "Compression or expansion in up to six bands that you place yourself.",
+    "summary": "Controls one part of the spectrum without touching the rest. Add bands where you need them, set each to compress or expand, and watch them move over a live analyzer.",
+    "description": "Each band has its own threshold, range, ratio, knee and timing, and its own slope from 6 to 48 dB per octave. It can work on left and right or on mid and side.\n\nA band can listen to itself or to an external sidechain. There is a linear phase mode for when the phase has to stay put, at the cost of delay.",
+    "features": [
+      "Up to six free bands",
+      "Compression or expansion per band",
+      "Dynamic or linear phase",
+      "Mid and side per band",
+      "External sidechain",
+      "Analyzer, presets, A and B"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics",
+      "Mastering",
+      "Dynamic EQ"
+    ],
+    "notes": [
+      "An early version, numbered below 1.0.",
+      "Linear phase and lookahead add delay.",
+      "The maker calls its Mac versions a beta."
+    ],
+    "goodFor": [
+      "A bass that booms on some notes",
+      "A mix that needs tighter lows and a calmer top",
+      "A vocal that gets harsh when it gets loud"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-multiband"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-multiband/blob/v0.1.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Source Sans 3 font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "db9713c707463d3fafe5e0deb78f78c6313029458025bc868a43a55a885e3158",
+      "bytes": 71818,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 900,
+      "alt": "A dark window with coloured bands over a spectrum analyzer, green handles for the band edges and a row of knobs for the chosen band.",
+      "caption": "Four bands over the analyzer",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "cec9e8fe71f04f70eb54f499db38ecfcf21ff0f827a61f583b7a396a02a37e73",
+      "bytes": 19314,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "The FH Multiband window: a dark panel with coloured bands over a spectrum and knobs for the selected band below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "0.1.3",
+    "tag": "v0.1.3",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Multiband",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Multiband.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22458194,
+        "reportedVersion": "0.1.3",
+        "components": [
+          {
+            "nativeId": "61756678:4d626e64:50626179",
+            "name": "FH Multiband",
+            "plugin": "FH Multiband"
+          }
+        ]
+      },
+      {
+        "name": "FH Multiband.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22840597,
+        "reportedVersion": "0.1.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb506261794d626e64",
+            "name": "FH Multiband",
+            "plugin": "FH Multiband"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9903478,
+          "sha256": "05f2935fd2a80005a0cd40473f0b0d782fa0e6d5dd8aab1e4af84bc8fd036c01",
+          "url": "https://github.com/Faderhaus-vst/fh-multiband/releases/download/v0.1.3/FHMultiband-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10096104,
+          "sha256": "4ac8cb7074ea87804ed7ea28ece07c9c2c7fbf88deb6da7c58630dfa98a1eab4",
+          "url": "https://github.com/Faderhaus-vst/fh-multiband/releases/download/v0.1.3/FHMultiband-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Multiband.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH Multiband.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-multiband",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-multiband"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}
