@@ -5,12 +5,12 @@
     "maker": "Stupid Audio",
     "tagline": "An acid bass synth with its sequencer in full view.",
     "summary": "For squelching, sliding bass lines that repeat and slowly change. Draw a pattern on the grid, mark accents and slides, and play with the filter while it runs, or trigger the patterns from a keyboard.",
-    "description": "There is one voice with a saw or a square wave, a biting filter and a control called Nasty that brings back the sharpest part of the sound, louder. Four drawn movements can be dropped on any knob.\n\nThree banks of twelve patterns are kept with the song, and they also leave as MIDI for other instruments. Nine effects can be added and put in any order, with an equalizer before and after them.",
+    "description": "There is one voice with a saw or a square wave, a biting filter and a control called Nasty that brings back the sharpest part of the sound, louder. Four drawn movements can be dropped on any knob.\n\nThree banks of twelve patterns are kept with the song, and they also leave as MIDI for other instruments. Five effects can be added and put in any order: distortion, compressor, delay, equalizer and filter.",
     "features": [
       "Step sequencer with 16 or 32 steps",
       "Accent, slide and scale lock",
       "Four drawn movements for any knob",
-      "Nine effects in any order",
+      "Five effects in any order",
       "Patterns leave as MIDI",
       "40 patches"
     ],
