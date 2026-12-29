@@ -1,0 +1,256 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/rvrse",
+  "revision": 1,
+  "product": {
+    "name": "RVRSE",
+    "maker": "SamuFL",
+    "tagline": "Turns one hit sample into a reversed reverb riser that lands on the beat.",
+    "summary": "For transitions built from your own sounds: load a drum hit, a stab or a short word and get a swell that leads into it. The riser is timed to the song’s tempo, and the original hit follows on the beat.",
+    "description": "The riser is your sample put through reverb, turned around and stretched to the length you choose, from a quarter of a beat to sixteen beats. So the build up always shares the colour of the hit it leads to.\n\nTrim the sample by its ends, set how long the riser rings on under the hit, and add a stutter you can ride with the mod wheel. Play it from a MIDI note, or export the whole move as a WAV file and drop it on a track.",
+    "features": [
+      "Builds a riser from any WAV or AIFF hit",
+      "Lengths from a quarter beat to sixteen beats, following the tempo",
+      "Trim the hit and let the riser ring on beneath it",
+      "Stutter gate on the mod wheel and expression",
+      "Exports the riser and hit as a 24-bit WAV"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Sound design",
+      "Reverb"
+    ],
+    "notes": [
+      "Silent until you load a sample of your own. The Store installs the plugin alone, without samples.",
+      "It is an instrument played by MIDI notes, not an effect on an audio track.",
+      "A project remembers where the sample file is, not the sound, so keep the file in place.",
+      "The stutter is not included in exported files, and very short trimmed hits can leave the riser tail too long."
+    ],
+    "goodFor": [
+      "Build-ups made from your own drum hit",
+      "A swell that leads into a chorus",
+      "Turning a short word into a transition"
+    ],
+    "controls": [
+      {
+        "name": "Riser Length",
+        "does": "Makes the riser last more beats before the hit."
+      },
+      {
+        "name": "Fade In",
+        "does": "Makes the riser fade in over more of its length."
+      },
+      {
+        "name": "Riser Volume",
+        "does": "Makes the reversed swell louder."
+      },
+      {
+        "name": "Hit Volume",
+        "does": "Makes the hit on the beat louder."
+      },
+      {
+        "name": "Riser Release",
+        "does": "Lets the riser ring on longer under the hit."
+      },
+      {
+        "name": "Stutter Rate",
+        "does": "Chops the riser faster with the stutter gate."
+      },
+      {
+        "name": "Stutter Depth",
+        "does": "Makes the stutter gaps cut deeper."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://samufl.com",
+    "manual": "https://github.com/SamuFL/rverse/blob/v1.1.0/RVRSE/manual/RVRSE%20manual.txt",
+    "source": "https://github.com/SamuFL/rverse",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=FOL9EDiLp4k",
+        "title": "A sample is loaded and shaped into a riser, control by control",
+        "by": "CoinxDaProducer",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/SamuFL/rverse/blob/v1.1.0/LICENSE",
+      "https://github.com/SamuFL/rverse/blob/v1.1.0/THIRD_PARTY_NOTICES.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Samuel Ferraz-Leite",
+    "thirdParty": [
+      {
+        "name": "Airwindows MatrixVerb",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "79f7338a0199ce1f628db3d053c4dc6de0526cc31438d075effd95d95a759b90",
+      "bytes": 24410,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1024,
+      "height": 620,
+      "alt": "A dark window with a yellow RVRSE title, a Load Sample button, a wide empty waveform area, riser knobs in a panel below left, hit volume in a panel at right and a volume slider at the bottom.",
+      "caption": "Load a sample at the top; riser knobs sit on the left, the hit's on the right.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-08-02",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "RVRSE",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "RVRSE.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 3656548,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "com.SamuFL.RVRSE",
+            "name": "RVRSE",
+            "plugin": "RVRSE"
+          }
+        ]
+      },
+      {
+        "name": "RVRSE.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 3485101,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:35537049:536d464c",
+            "name": "RVRSE",
+            "plugin": "RVRSE"
+          }
+        ]
+      },
+      {
+        "name": "RVRSE.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 4144340,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "f2aee70d00de4f4e536d464c35537049",
+            "name": "RVRSE",
+            "plugin": "RVRSE"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 7935641,
+          "sha256": "d6071e3e9509383cb8e132526f3925db31bab3c20bb859de016d5aa03ab7ef76",
+          "url": "https://github.com/SamuFL/rverse/releases/download/v1.1.0/RVRSE-1.1.0-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "RVRSE.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "W48TYUTFTV"
+        },
+        {
+          "bundle": "RVRSE.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "W48TYUTFTV"
+        },
+        {
+          "bundle": "RVRSE.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "W48TYUTFTV"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.1.0",
+      "found": [
+        {
+          "kind": "needs.content",
+          "tell": "page",
+          "what": "It needs a hit sample of your own to make anything. The Store installs the plugin alone, without samples.",
+          "details": {
+            "comes": "apart"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SamuFL/rverse",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SamuFL/rverse"
+      }
+    ]
+  }
+}

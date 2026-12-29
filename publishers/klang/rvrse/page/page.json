@@ -1,0 +1,87 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "RVRSE",
+    "maker": "SamuFL",
+    "tagline": "Turns one hit sample into a reversed reverb riser that lands on the beat.",
+    "summary": "For transitions built from your own sounds: load a drum hit, a stab or a short word and get a swell that leads into it. The riser is timed to the song’s tempo, and the original hit follows on the beat.",
+    "description": "The riser is your sample put through reverb, turned around and stretched to the length you choose, from a quarter of a beat to sixteen beats. So the build up always shares the colour of the hit it leads to.\n\nTrim the sample by its ends, set how long the riser rings on under the hit, and add a stutter you can ride with the mod wheel. Play it from a MIDI note, or export the whole move as a WAV file and drop it on a track.",
+    "features": [
+      "Builds a riser from any WAV or AIFF hit",
+      "Lengths from a quarter beat to sixteen beats, following the tempo",
+      "Trim the hit and let the riser ring on beneath it",
+      "Stutter gate on the mod wheel and expression",
+      "Exports the riser and hit as a 24-bit WAV"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Sound design",
+      "Reverb"
+    ],
+    "notes": [
+      "Silent until you load a sample of your own. The Store installs the plugin alone, without samples.",
+      "It is an instrument played by MIDI notes, not an effect on an audio track.",
+      "A project remembers where the sample file is, not the sound, so keep the file in place.",
+      "The stutter is not included in exported files, and very short trimmed hits can leave the riser tail too long."
+    ],
+    "goodFor": [
+      "Build-ups made from your own drum hit",
+      "A swell that leads into a chorus",
+      "Turning a short word into a transition"
+    ],
+    "controls": [
+      {
+        "name": "Riser Length",
+        "does": "Makes the riser last more beats before the hit."
+      },
+      {
+        "name": "Fade In",
+        "does": "Makes the riser fade in over more of its length."
+      },
+      {
+        "name": "Riser Volume",
+        "does": "Makes the reversed swell louder."
+      },
+      {
+        "name": "Hit Volume",
+        "does": "Makes the hit on the beat louder."
+      },
+      {
+        "name": "Riser Release",
+        "does": "Lets the riser ring on longer under the hit."
+      },
+      {
+        "name": "Stutter Rate",
+        "does": "Chops the riser faster with the stutter gate."
+      },
+      {
+        "name": "Stutter Depth",
+        "does": "Makes the stutter gaps cut deeper."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://samufl.com",
+    "manual": "https://github.com/SamuFL/rverse/blob/v1.1.0/RVRSE/manual/RVRSE%20manual.txt",
+    "source": "https://github.com/SamuFL/rverse",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=FOL9EDiLp4k",
+        "title": "A sample is loaded and shaped into a riser, control by control",
+        "by": "CoinxDaProducer",
+        "language": "en"
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a yellow RVRSE title, a Load Sample button, a wide empty waveform area, riser knobs in a panel below left, hit volume in a panel at right and a volume slider at the bottom.",
+      "credit": "Klang",
+      "caption": "Load a sample at the top; riser knobs sit on the left, the hit's on the right."
+    }
+  ],
+  "sounds": []
+}
