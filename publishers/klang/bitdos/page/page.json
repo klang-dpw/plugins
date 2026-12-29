@@ -1,0 +1,139 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "BitDOS",
+    "maker": "_astriid_",
+    "tagline": "An 8-bit distortion where you flip or silence each bit by hand.",
+    "summary": "For harsh, loud digital damage on drums, synths or anything else. Your sound is cut to eight bits, and each bit can be left alone, turned upside down or held at zero.",
+    "description": "Click a digit on the display to invert that bit, click again to hold it at zero, and once more to set it right. The digits to the left do far more damage than those to the right, and they are very loud.\n\nClick the badge for gain before and after and a blend with the clean signal. The floppy drive swaps between unsigned and signed numbers, which changes how the same bits break the sound.",
+    "features": [
+      "Eight bits, each normal, inverted or held at zero",
+      "Unsigned and signed modes",
+      "Gain before and after, shown in hex",
+      "Blend between clean and broken",
+      "A front panel drawn as an old computer case"
+    ],
+    "categories": [
+      "Distortion",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "It can be extremely loud. Turn your monitors down and lower the post gain before you flip the left-hand bits."
+    ],
+    "goodFor": [
+      "Wrecking a drum loop on purpose",
+      "Giving a synth bass coarse digital steps",
+      "Mixing digital grit under a clean part"
+    ],
+    "controls": [
+      {
+        "name": "PreGain",
+        "does": "Drives the sound harder into the eight bits."
+      },
+      {
+        "name": "Bit8",
+        "does": "Leaves the leftmost digit alone, inverts it or holds it at zero."
+      },
+      {
+        "name": "Bit1",
+        "does": "Does the same for the rightmost digit, where the damage is smallest."
+      },
+      {
+        "name": "Blend",
+        "does": "Moves from the clean signal towards the broken one."
+      },
+      {
+        "name": "PostGain",
+        "does": "Raises the level after the damage is done."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/astriiddev/BitDOS-VST"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A beige computer case front with a floppy drive, a coloured badge, a power switch and a display of eight digits in green, amber and red.",
+      "credit": "_astriid_ (AGPL-3.0)",
+      "caption": "Each digit is one bit; its colour tells whether it is normal, inverted or held at zero."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same computer case with the display showing three pairs of white characters, labelled pre gain, post gain and blend.",
+      "credit": "_astriid_ (AGPL-3.0)",
+      "caption": "A click on the badge turns the display into gain before, gain after and blend."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The front of a beige computer case with a floppy drive, a badge, a power switch and a row of eight glowing green digits.",
+      "credit": "Klang",
+      "caption": "All eight digits in green: no bit is changed yet."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Dry drums",
+      "listen": "One inverted bit covers every hit in harsh digital noise.",
+      "set": [
+        "Bit6=2",
+        "PostGain=0.500"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Synth bass",
+      "listen": "Four bits held at zero leave the bass in coarse steps.",
+      "set": [
+        "Bit1=3",
+        "Bit2=3",
+        "Bit3=3",
+        "Bit4=3",
+        "PostGain=0.700"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd.flac",
+          "sha256": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd"
+        },
+        "from": 0,
+        "seconds": 7.74,
+        "bpm": 124,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Piano",
+      "listen": "Digital grit follows the piano, with half of the clean signal kept.",
+      "set": [
+        "Bit5=2",
+        "Blend=0.500",
+        "PostGain=0.700"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/c520690ae1a1611216996c91a0d1caecb7c7e7a12453935260f301378983c4df.flac",
+          "sha256": "c520690ae1a1611216996c91a0d1caecb7c7e7a12453935260f301378983c4df"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Kimiko Ishizaka (CC0)"
+      }
+    }
+  ]
+}
