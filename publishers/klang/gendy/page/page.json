@@ -9,9 +9,9 @@
     "features": [
       "A waveform that keeps changing",
       "Several kinds of chance and chaos",
-      "Second oscillator that bends the first",
+      "Second oscillator, bending the first in seven ways",
       "Modulation grid, seven by fourteen",
-      "Drone beside eight voices",
+      "Drone beside sixteen voices",
       "Five effects"
     ],
     "categories": [
@@ -22,8 +22,7 @@
     ],
     "notes": [
       "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears.",
-      "Some music programs wall plugins off, so presets you save there may not show up in other programs.",
-      "An open window keeps drawing even when nothing plays, and costs some processor."
+      "Some music programs wall plugins off, so presets you save there may not show up in other programs."
     ],
     "goodFor": [
       "Drones that keep changing by themselves",
