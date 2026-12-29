@@ -1,0 +1,303 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/relief-eq",
+  "revision": 1,
+  "product": {
+    "name": "Relief EQ",
+    "maker": "yg331",
+    "tagline": "A clear five band EQ with a spectrum behind the curve, for everyday mixing.",
+    "summary": "For the ordinary work of a mix, from trimming low rumble on one track to shaping the master. Five bands with large, colour coded knobs sit beside a graph that shows the curve over a live spectrum.",
+    "description": "Each band can be a bell, a gentle or steeper shelf, or a low or high pass with slopes from 6 to 24 dB per octave, and can be switched off on its own. The values are written on the knobs.\n\nAt 44.1 and 48 kHz it works at twice the rate, so curves near the top keep their shape, at the cost of a very short delay. Shelves are gentle by default, which keeps broad boosts smooth.",
+    "features": [
+      "Five bands, each with a choice of seven types",
+      "Low and high pass from 6 to 24 dB per octave",
+      "Spectrum analyser behind the curve",
+      "64-bit processing",
+      "Output level and an in switch",
+      "Resizable window"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "Offered here as VST3 only, so hosts that need Audio Units cannot use it. The maker’s Audio Unit is not signed, and Apple silicon Macs refuse to load it.",
+      "Adds 17 samples of delay at 44.1 and 48 kHz.",
+      "The maker has tried the Mac version on Intel only, though it is built for Apple silicon too.",
+      "One user reports that in Reason a device reset scrambles the settings and the spectrum does not show."
+    ],
+    "goodFor": [
+      "Trimming low rumble from a single track",
+      "Broad, smooth boosts on a master",
+      "Cutting a crowded range while watching the spectrum"
+    ],
+    "controls": [
+      {
+        "name": "Band1_Type",
+        "does": "Chooses the band's shape: bell, shelf, low pass or high pass."
+      },
+      {
+        "name": "Band1_Hz",
+        "does": "Moves the first band higher up in frequency."
+      },
+      {
+        "name": "Band1_Order",
+        "does": "Makes a low or high pass on this band cut more steeply."
+      },
+      {
+        "name": "Band3_Hz",
+        "does": "Moves the third band higher up in frequency."
+      },
+      {
+        "name": "Band3_dB",
+        "does": "Boosts the third band's range more; below zero it cuts."
+      },
+      {
+        "name": "Band3_Q",
+        "does": "Narrows the third band's bell to a tighter range."
+      },
+      {
+        "name": "Level",
+        "does": "Raises the output level."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Kiriki-liszt/Relief_EQ",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=MLztYepcxMI",
+        "title": "Bands are moved while the curve and spectrum follow",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Kiriki-liszt/Relief_EQ/blob/v1.1.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "PFFFT",
+        "licence": "BSD-3-Clause"
+      },
+      {
+        "name": "VSTGUI",
+        "licence": "BSD-3-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "005b03daea0ba63584bf64934585f9e8fb4ecd04bedd7a68b0f5b75fbb789c93",
+      "bytes": 66706,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1490,
+      "height": 510,
+      "alt": "A light panel with a graph of a black EQ curve over a blue spectrum on the left and five colour coded columns of round knobs on the right.",
+      "caption": "The black curve shows the EQ over the live spectrum; each coloured column is one band.",
+      "credit": "yg331 (GPL-3.0)"
+    },
+    {
+      "sha256": "fcd471889714a42ee64c1879b3c8b2ee7dc1465def2648563d1c0d0d7c4506f1",
+      "bytes": 717707,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "59f9f07a248f112dd7946ae67a9ad6746022a88547921ab4c18ef2ea1a253dac",
+      "bytes": 772242,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "A high shelf lifts the top: cymbals and attacks come forward.",
+      "plugin": "Relief EQ",
+      "version": "1.1.7",
+      "settings": "Band5 Type High Shelf, Band5 Hz 5000, Band5 dB 8",
+      "matched": true,
+      "before": "fcd471889714a42ee64c1879b3c8b2ee7dc1465def2648563d1c0d0d7c4506f1",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "28",
+            "name": "Band5_Type",
+            "value": 0.3333333432674408,
+            "says": "High Shelf"
+          },
+          {
+            "id": "13",
+            "name": "Band5_Hz",
+            "value": 0.7240694999999999,
+            "says": "5000"
+          },
+          {
+            "id": "23",
+            "name": "Band5_dB",
+            "value": 0.833375,
+            "says": "8.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:79524551:59673331"
+      }
+    },
+    {
+      "sha256": "c9ce913b15cc278a4afd92422635b225520384e35a60c52c0ac8ce0e25a2b5ed",
+      "bytes": 317855,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "davidkyoku (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "963807f48d3d5734495725593930db3161a46a683521599bcc4acb0ec31e9c32",
+      "bytes": 337226,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Metal riff",
+      "alt": "A wide cut scoops the middle out of the guitar.",
+      "plugin": "Relief EQ",
+      "version": "1.1.7",
+      "settings": "Band3 Hz 700, Band3 Q 0.7, Band3 dB -10",
+      "matched": true,
+      "before": "c9ce913b15cc278a4afd92422635b225520384e35a60c52c0ac8ce0e25a2b5ed",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "11",
+            "name": "Band3_Hz",
+            "value": 0.46625,
+            "says": "700"
+          },
+          {
+            "id": "16",
+            "name": "Band3_Q",
+            "value": 0.35050000000000003,
+            "says": "0.7"
+          },
+          {
+            "id": "21",
+            "name": "Band3_dB",
+            "value": 0.083375,
+            "says": "-10.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:79524551:59673331"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.7",
+    "tag": "v1.1.7",
+    "publishedAt": "2024-12-03",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Relief EQ",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Relief_EQ.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 4430994,
+        "reportedVersion": "1.1.7.0",
+        "components": [
+          {
+            "nativeId": "eb8ea8e4adf058f5a94a0c179dfe6c8d",
+            "name": "Relief EQ",
+            "plugin": "Relief EQ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3324001,
+          "sha256": "5b9d8adae1e6435b4d401ef03edc391e5fa4356d337edc85ba66fa24127995c6",
+          "url": "https://github.com/Kiriki-liszt/Relief_EQ/releases/download/v1.1.7/Relief.EQ.macOS.v1.1.7.0.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Relief_EQ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.1.7",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Kiriki-liszt/Relief_EQ",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Kiriki-liszt/Relief_EQ"
+      }
+    ]
+  }
+}

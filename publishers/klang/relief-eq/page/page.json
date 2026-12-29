@@ -1,0 +1,124 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Relief EQ",
+    "maker": "yg331",
+    "tagline": "A clear five band EQ with a spectrum behind the curve, for everyday mixing.",
+    "summary": "For the ordinary work of a mix, from trimming low rumble on one track to shaping the master. Five bands with large, colour coded knobs sit beside a graph that shows the curve over a live spectrum.",
+    "description": "Each band can be a bell, a gentle or steeper shelf, or a low or high pass with slopes from 6 to 24 dB per octave, and can be switched off on its own. The values are written on the knobs.\n\nAt 44.1 and 48 kHz it works at twice the rate, so curves near the top keep their shape, at the cost of a very short delay. Shelves are gentle by default, which keeps broad boosts smooth.",
+    "features": [
+      "Five bands, each with a choice of seven types",
+      "Low and high pass from 6 to 24 dB per octave",
+      "Spectrum analyser behind the curve",
+      "64-bit processing",
+      "Output level and an in switch",
+      "Resizable window"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "Offered here as VST3 only, so hosts that need Audio Units cannot use it. The maker’s Audio Unit is not signed, and Apple silicon Macs refuse to load it.",
+      "Adds 17 samples of delay at 44.1 and 48 kHz.",
+      "The maker has tried the Mac version on Intel only, though it is built for Apple silicon too.",
+      "One user reports that in Reason a device reset scrambles the settings and the spectrum does not show."
+    ],
+    "goodFor": [
+      "Trimming low rumble from a single track",
+      "Broad, smooth boosts on a master",
+      "Cutting a crowded range while watching the spectrum"
+    ],
+    "controls": [
+      {
+        "name": "Band1_Type",
+        "does": "Chooses the band's shape: bell, shelf, low pass or high pass."
+      },
+      {
+        "name": "Band1_Hz",
+        "does": "Moves the first band higher up in frequency."
+      },
+      {
+        "name": "Band1_Order",
+        "does": "Makes a low or high pass on this band cut more steeply."
+      },
+      {
+        "name": "Band3_Hz",
+        "does": "Moves the third band higher up in frequency."
+      },
+      {
+        "name": "Band3_dB",
+        "does": "Boosts the third band's range more; below zero it cuts."
+      },
+      {
+        "name": "Band3_Q",
+        "does": "Narrows the third band's bell to a tighter range."
+      },
+      {
+        "name": "Level",
+        "does": "Raises the output level."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Kiriki-liszt/Relief_EQ",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=MLztYepcxMI",
+        "title": "Bands are moved while the curve and spectrum follow",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A light panel with a graph of a black EQ curve over a blue spectrum on the left and five colour coded columns of round knobs on the right.",
+      "credit": "yg331 (GPL-3.0)",
+      "caption": "The black curve shows the EQ over the live spectrum; each coloured column is one band."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "A high shelf lifts the top: cymbals and attacks come forward.",
+      "set": [
+        "Band5_Type=High Shelf",
+        "Band5_Hz=5000",
+        "Band5_dB=8.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Metal riff",
+      "listen": "A wide cut scoops the middle out of the guitar.",
+      "set": [
+        "Band3_Hz=700",
+        "Band3_Q=0.7",
+        "Band3_dB=-10.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144.flac",
+          "sha256": "c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "davidkyoku (CC0)"
+      }
+    }
+  ]
+}
