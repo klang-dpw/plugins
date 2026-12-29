@@ -1,0 +1,368 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/riemann-synth",
+  "revision": 1,
+  "product": {
+    "name": "Riemann Synth",
+    "maker": "Daniel Breyer",
+    "tagline": "A unison synth whose detune comes from a famous puzzle in mathematics.",
+    "summary": "For struck metal tones, odd bells, plucks and wide saw pads. Where a usual synth spreads its unison voices evenly or at random, this one tunes them by the zeros of the Riemann zeta function.",
+    "description": "One main knob, Height, moves you along the line of zeros. Low down, a note rings like a gong or a detuned church bell. Higher up the voices crowd together until they sound like a familiar supersaw.\n\nThere is a hall, an echo timed by prime numbers, and grooves that play your held notes in the host’s tempo. A Play button runs chords for you, so you can try a sound without writing a clip.",
+    "features": [
+      "16, 32 or 64 voices a note",
+      "33 presets",
+      "Stereo sides from a second set of zeros",
+      "Echo with a repeat for every prime",
+      "Stabs, Pulse and Arp grooves in tempo",
+      "Resizable window"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "Needs macOS 13 or newer, or macOS 11 or 12 with Safari 16 or newer.",
+      "At 176.4 and 192 kHz most presets are too heavy. At 88.2 and 96 kHz use a buffer of 128 samples or more.",
+      "Its first release came out in December 2026."
+    ],
+    "goodFor": [
+      "Struck metal tones and odd bells",
+      "Wide saw pads under a track",
+      "Plucks and arpeggios in the song's tempo",
+      "Trying a unison tuned by mathematics"
+    ],
+    "controls": [
+      {
+        "name": "Height",
+        "does": "Crowds the voices together, from bell through metallic to supersaw and beyond."
+      },
+      {
+        "name": "Shape",
+        "does": "Moves each voice from a sine wave toward a saw wave."
+      },
+      {
+        "name": "Brightness",
+        "does": "Lets more of the high frequencies through."
+      },
+      {
+        "name": "Phase",
+        "does": "Starts the voices more in step, so a note plucks harder."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets a note fade more slowly; at the very top it holds."
+      },
+      {
+        "name": "Width",
+        "does": "Widens the sound, starting from mono."
+      },
+      {
+        "name": "Reverb",
+        "does": "Adds more of the hall around the notes."
+      },
+      {
+        "name": "Echo",
+        "does": "Makes the echo with its prime-numbered repeats louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://brumm.club/learn/riemann-synth",
+    "manual": "https://github.com/Breysel/riemann-synth#in-a-host",
+    "source": "https://github.com/Breysel/riemann-synth"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Breysel/riemann-synth/blob/v1.0.0/LICENSE",
+      "https://github.com/Breysel/riemann-synth/blob/v1.0.0/licenses/AGPL-3.0.txt",
+      "https://github.com/Breysel/riemann-synth/blob/v1.0.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Bricolage Grotesque and Figtree fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "5c995293b83666d9522c55d3dabae00ee85d05a631837f142310338cc23ad6d0",
+      "bytes": 56334,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 988,
+      "height": 681,
+      "alt": "A lime green window with dark panels: a preset selector on top, a line of zeros with a Height slider and voice displays, a Play button, chord buttons and keys, and a row of round knobs below.",
+      "caption": "The line of zeros with its Height slider is on top, above the voices, chords, keys and knobs.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "382d33c97264e4b46a83f0df5707e1e1828f2223a986c6c599bdf9c245561963",
+      "bytes": 989810,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Low bell",
+      "alt": "Low on the line, each note rings like struck metal.",
+      "plugin": "Riemann Synth",
+      "version": "1.0.0",
+      "settings": "Glass bell, Height 22, Groove Held",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": "Glass bell",
+        "set": [
+          {
+            "id": "926454055",
+            "name": "Height",
+            "value": 0.07311464101076126,
+            "says": "22"
+          },
+          {
+            "id": "910017530",
+            "name": "Groove",
+            "value": 0,
+            "says": "Held"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:5273796e:4272736c"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "373e1181a014cf91b7e58c1ee9b5297188bdcfdca2569ee4b7a723548faa9f33",
+      "bytes": 918630,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Supersaw pad",
+      "alt": "High on the line, the voices crowd into a wide supersaw.",
+      "plugin": "Riemann Synth",
+      "version": "1.0.0",
+      "settings": "Supersaw pad",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "Supersaw pad",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:5273796e:4272736c"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "ee8d66fbf59142bd32b3ad6fc7ef357983bfa4f4edd880ab735d21e7ec7c02d6",
+      "bytes": 657778,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Held chord arp",
+      "alt": "Each held chord comes out as an arpeggio in tempo.",
+      "plugin": "Riemann Synth",
+      "version": "1.0.0",
+      "settings": "Trance arp",
+      "matched": true,
+      "before": null,
+      "notes": "b2bbdf0447c3d49ed3c6877df939bb86290440ea32a18450198178e2a51f70c5",
+      "start": {
+        "program": "Trance arp",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:5273796e:4272736c"
+      }
+    },
+    {
+      "sha256": "b2bbdf0447c3d49ed3c6877df939bb86290440ea32a18450198178e2a51f70c5",
+      "bytes": 165,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Riemann Synth",
+        "kind": "instrument",
+        "presets": {
+          "count": 33,
+          "names": [
+            "Prime cascade",
+            "Primes as an echo",
+            "Prime ladder",
+            "Prime rain",
+            "Prime pluck",
+            "Prime arp",
+            "Prime pad",
+            "Prime chime",
+            "Listen to the primes",
+            "Glass bell",
+            "Sine bell, high",
+            "Music box",
+            "Pluck",
+            "House stab",
+            "Track stabs",
+            "Pulse",
+            "Keller pulse",
+            "Stabs, scattered",
+            "Trance arp",
+            "3-3-2 arp",
+            "Gallop",
+            "Diverge",
+            "Sine arp",
+            "Slow arp, wide"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Riemann Synth.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 10592364,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d75:5273796e:4272736c",
+            "name": "Riemann Synth",
+            "plugin": "Riemann Synth"
+          }
+        ]
+      },
+      {
+        "name": "Riemann Synth.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 10677802,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4272736c5273796e",
+            "name": "Riemann Synth",
+            "plugin": "Riemann Synth"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 8687312,
+          "sha256": "0ce8c8897a4931a6a307ed135daa2e192d93c63821a28d3c399adc2baa437ae1",
+          "url": "https://github.com/Breysel/riemann-synth/releases/download/v1.0.0/Riemann-Synth-1.0.0-mac.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Riemann Synth.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "BX276TC6TT"
+        },
+        {
+          "bundle": "Riemann Synth.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "BX276TC6TT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window first opens, and once a day after that, it asks brumm.club for a new version or news and shows the message in the window. It sends nothing about you, and there is no switch to turn it off.",
+          "details": {
+            "off": "never",
+            "often": "daily",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Breysel/riemann-synth",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Breysel/riemann-synth"
+      }
+    ]
+  }
+}

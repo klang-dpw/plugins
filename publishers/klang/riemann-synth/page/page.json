@@ -1,0 +1,117 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Riemann Synth",
+    "maker": "Daniel Breyer",
+    "tagline": "A unison synth whose detune comes from a famous puzzle in mathematics.",
+    "summary": "For struck metal tones, odd bells, plucks and wide saw pads. Where a usual synth spreads its unison voices evenly or at random, this one tunes them by the zeros of the Riemann zeta function.",
+    "description": "One main knob, Height, moves you along the line of zeros. Low down, a note rings like a gong or a detuned church bell. Higher up the voices crowd together until they sound like a familiar supersaw.\n\nThere is a hall, an echo timed by prime numbers, and grooves that play your held notes in the host’s tempo. A Play button runs chords for you, so you can try a sound without writing a clip.",
+    "features": [
+      "16, 32 or 64 voices a note",
+      "33 presets",
+      "Stereo sides from a second set of zeros",
+      "Echo with a repeat for every prime",
+      "Stabs, Pulse and Arp grooves in tempo",
+      "Resizable window"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "Needs macOS 13 or newer, or macOS 11 or 12 with Safari 16 or newer.",
+      "At 176.4 and 192 kHz most presets are too heavy. At 88.2 and 96 kHz use a buffer of 128 samples or more.",
+      "Its first release came out in December 2026."
+    ],
+    "goodFor": [
+      "Struck metal tones and odd bells",
+      "Wide saw pads under a track",
+      "Plucks and arpeggios in the song's tempo",
+      "Trying a unison tuned by mathematics"
+    ],
+    "controls": [
+      {
+        "name": "Height",
+        "does": "Crowds the voices together, from bell through metallic to supersaw and beyond."
+      },
+      {
+        "name": "Shape",
+        "does": "Moves each voice from a sine wave toward a saw wave."
+      },
+      {
+        "name": "Brightness",
+        "does": "Lets more of the high frequencies through."
+      },
+      {
+        "name": "Phase",
+        "does": "Starts the voices more in step, so a note plucks harder."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets a note fade more slowly; at the very top it holds."
+      },
+      {
+        "name": "Width",
+        "does": "Widens the sound, starting from mono."
+      },
+      {
+        "name": "Reverb",
+        "does": "Adds more of the hall around the notes."
+      },
+      {
+        "name": "Echo",
+        "does": "Makes the echo with its prime-numbered repeats louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://brumm.club/learn/riemann-synth",
+    "manual": "https://github.com/Breysel/riemann-synth#in-a-host",
+    "source": "https://github.com/Breysel/riemann-synth"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A lime green window with dark panels: a preset selector on top, a line of zeros with a Height slider and voice displays, a Play button, chord buttons and keys, and a row of round knobs below.",
+      "credit": "Klang",
+      "caption": "The line of zeros with its Height slider is on top, above the voices, chords, keys and knobs."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Low bell",
+      "listen": "Low on the line, each note rings like struck metal.",
+      "program": "Glass bell",
+      "set": [
+        "Height=22",
+        "Groove=Held"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Supersaw pad",
+      "listen": "High on the line, the voices crowd into a wide supersaw.",
+      "program": "Supersaw pad",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Held chord arp",
+      "listen": "Each held chord comes out as an arpeggio in tempo.",
+      "program": "Trance arp",
+      "set": [],
+      "play": {
+        "notes": "held-chord-arp.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}
