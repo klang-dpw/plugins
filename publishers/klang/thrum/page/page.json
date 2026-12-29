@@ -4,7 +4,7 @@
     "name": "Thrum",
     "maker": "Audio Tools",
     "tagline": "An electric guitar you play from your keyboard, strumming included.",
-    "summary": "For guitar parts when there is no guitarist or no guitar at hand. Hold a chord and it strums or picks it, or play single lines with bends, slides, mutes and hammered notes.",
+    "summary": "For guitar parts when there is no guitarist or no guitar at hand. Hold a chord and it strums or picks it, or play single lines with bends, slides, mutes and hammer-ons.",
     "description": "No samples are used: the strings, pickups and hands are all calculated, so you can change the gauge, move a capo or age the strings. A virtual player picks sensible frets and shows them on the neck.\n\nBehind the six guitars stand thirteen pedals, four amps and a cabinet with two microphones. A clean direct output is there if you prefer your own amp.",
     "features": [
       "Six guitars and nine tunings",

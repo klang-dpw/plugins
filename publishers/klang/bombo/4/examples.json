@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "5772558e2508942309935cfe83493ed5075f97b6393a2667ec733353d6e82b6d",
+      "key": "88c1f946dee6461ddeba48e32750ef35ffcc17caba74db1d1d8537850ee0369a",
+      "material": {
+        "name": "kick.mid",
+        "sha256": "114d1fd313b796811491b583ab08f5074319e7fa48345bc84a39bb2f164f9aa5",
+        "from": 0,
+        "seconds": 7.619047619047619
+      },
+      "format": "AU",
+      "nativeId": "61756d75:426f6d62:48666473",
+      "processor": "arm64",
+      "gains": {
+        "before": null,
+        "example": -2.624
+      },
+      "madeWith": "klang-feed 0.2.0"
+    },
+    {
+      "sha256": "c179f69d609bf85c0a4c89b1896b859c91521d6791b218bdb4875fe5372e7b19",
+      "key": "e59c514fc436a9a6a7dc15a12aaaef39b6a9f62953f6d4527cdd366d3ea88210",
+      "material": {
+        "name": "kick.mid",
+        "sha256": "114d1fd313b796811491b583ab08f5074319e7fa48345bc84a39bb2f164f9aa5",
+        "from": 0,
+        "seconds": 7.619047619047619
+      },
+      "format": "AU",
+      "nativeId": "61756d75:426f6d62:48666473",
+      "processor": "arm64",
+      "gains": {
+        "before": null,
+        "example": -6.698
+      },
+      "madeWith": "klang-feed 0.2.0"
+    }
+  ]
+}

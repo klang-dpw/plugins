@@ -2,21 +2,17 @@
 
 # AT700
 
-**A wall of a modular synth with its own three-row sequencer.**
+**A wall-sized modular synth with its own three-row sequencer.**
 
-![A large black panel full of small sliders, with red, yellow and blue cables hanging across it.](<3/media/more-1.webp>)
+![A large black panel full of small sliders, with red, yellow and blue cables hanging across it.](<4/media/more-1.webp>)
 
 *The console with a patch: every cable can be moved.*
 
-![A wide black modular panel in two rows of cabinets, full of round sockets, small knobs and upright sliders, with two cream meters at the upper right. A dark frame surrounds it.](<3/media/window.webp>)
-
-*The console view: oscillators on the left, filters and amplifiers in the middle, two meters on the right.*
-
-![The lower part of the black panel with its cables, and the keyboard below it.](<3/media/more-2.webp>)
+![The lower part of the black panel with its cables, and the keyboard below it.](<4/media/more-2.webp>)
 
 *The keyboard has a panel of its own.*
 
-![A wide black panel with sixteen columns of knobs and red buttons, and cables at the right.](<3/media/more-3.webp>)
+![A wide black panel with sixteen columns of knobs and red buttons, and cables at the right.](<4/media/more-3.webp>)
 
 *The sequencer, with its clock at the left.*
 
@@ -28,9 +24,9 @@ The sequencer has three rows of twelve steps, or one line of thirty-six. You can
 
 ## Hear it
 
-- **Saw lead**: [listen](<3/media/saw-lead.flac>), [the notes](<3/media/saw-lead.mid>). A thick single voice plays a singing melody. Set to: Fat Saw Lead.
-- **Phased pad**: [listen](<3/media/phased-pad.flac>), [the notes](<3/media/phased-pad.mid>). The phaser moves slowly through long chords. Set to: Phaser Pad, Keyboard Voices Poly 6.
-- **Modular bass**: [listen](<3/media/modular-bass.flac>), [the notes](<3/media/modular-bass.mid>). A round bass line with room between the notes. Set to: 700 Bass.
+- **Saw lead**: [listen](<4/media/saw-lead.flac>), [the notes](<4/media/saw-lead.mid>). A thick single voice plays a singing melody. Set to: Fat Saw Lead.
+- **Phased pad**: [listen](<4/media/phased-pad.flac>), [the notes](<4/media/phased-pad.mid>). The phaser moves slowly through long chords. Set to: Phaser Pad, Keyboard Voices Poly 6.
+- **Modular bass**: [listen](<4/media/modular-bass.flac>), [the notes](<4/media/modular-bass.mid>). A round bass line with room between the notes. Set to: 700 Bass.
 
 ## Good for
 
@@ -78,7 +74,7 @@ The sequencer has three rows of twelve steps, or one line of thirty-six. You can
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/at700`, revision 3 |
+| Package | `klang/at700`, revision 4 |
 
 ## Before it is installed
 

@@ -4,17 +4,17 @@
 
 **A guitar and bass amp simulator with a pedal board, two close mics and a room.**
 
-![A dark amp panel with a row of knobs, two small switches and a mode selector, with cabinet and level controls below.](<1/media/skunk-0.webp>)
+![A dark amp panel with a row of silver knobs, two small switches and a two-way mode selector, above input, gate, output and cabinet controls.](<2/media/window.webp>)
 
-*A high gain amp*
+*The amp's knobs sit in the middle, with cabinet and levels below.*
 
-![Four pedals side by side, a treble booster, a distortion, a harmonizer and an echo.](<1/media/skunk-1.webp>)
+![Four pedals side by side: a copper treble booster, a black distortion, a cream harmonizer and a green analog delay.](<2/media/window-2.webp>)
 
-*The pedal board*
+*Pedals run from left to right into the amp.*
 
-![A drawn room with a speaker cabinet and room microphones beside the controls for two close microphones.](<1/media/skunk-2.webp>)
+![A drawn room with a speaker cabinet and room microphones, beside controls for two close microphones, a blend knob and a room level.](<2/media/window-3.webp>)
 
-*Cabinet, microphones and room*
+*Drag the cabinet or room mics; set the two close mics at the right.*
 
 Nineteen built in models: guitar amps from small tweed style combos to high gain heads, bass amps and a bass preamp. Pedals go in front, cabinets behind, and it can play neural amp captures of your own.
 
@@ -22,12 +22,18 @@ Up to 16 pedals sit in front of the amp: drives, fuzz, compressors, modulation, 
 
 Auto Gain listens to your playing and sets the input level, Dual Mono keeps double tracked takes apart, and there is a tuner. You can load your own impulse responses.
 
+## Hear it
+
+- **Clean combo guitar**: [without it](<2/media/high-gain-guitar-before.flac>), [with it](<2/media/clean-combo-guitar.flac>). An amp and its reverb behind the notes. Set to: Amp Black 65, Black 65 REVERB 6.
+- **High gain guitar**: [without it](<2/media/high-gain-guitar-before.flac>), [with it](<2/media/high-gain-guitar.flac>). The clean guitar turns heavily distorted. Set to: Amp Hot 100, Hot 100 PREAMP 7.5.
+- **Driven bass amp**: [without it](<2/media/driven-bass-amp-before.flac>), [with it](<2/media/driven-bass-amp.flac>). The direct bass through a bass amp and cabinet. Set to: Amp Bass 300, Cabinet 8x10 Bass, Bass 300 GAIN 7.
+
 ## Good for
 
-- Guitar tones from several decades in one place
-- Bass through a head or a direct box
-- Placing microphones without owning a studio
-- Double tracked rhythm parts on one stereo track
+- Recording guitar or bass without an amp
+- Clean to high gain amp tones
+- Stacking pedals in front of an amp
+- Shaping tone with two cabinet mics
 
 ## What it offers
 
@@ -37,6 +43,17 @@ Auto Gain listens to your playing and sets the input level, Dual Mono keeps doub
 - Loads .nam captures and impulse responses
 - Tuner, auto input level and dual mono
 - MIDI footswitch control in the standalone app
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Amp | Chooses which of the amp models you play through. |
+| Cabinet | Chooses the speaker cabinet behind the amp. |
+| Input | Sends a stronger signal into the pedals and amp. |
+| Noise Gate | Raises the level below which noise is silenced. |
+| Mic Blend | Fades from microphone A toward microphone B. |
+| Output | Makes the final sound louder. |
 
 ## Facts
 
@@ -56,7 +73,7 @@ Auto Gain listens to your playing and sets the input level, Dual Mono keeps doub
 | Looked at for what it does | A reviewer, version 2.2.2 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 42 MB |
-| Package | `klang/skunk`, revision 1 |
+| Package | `klang/skunk`, revision 2 |
 
 ## Before it is installed
 

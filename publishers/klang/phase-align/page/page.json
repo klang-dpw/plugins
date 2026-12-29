@@ -18,7 +18,7 @@
       "Stereo"
     ],
     "notes": [
-      "It needs the other track sent to its sidechain to measure anything.",
+      "Send the other track to its sidechain, or it has nothing to measure.",
       "The constant phase mode adds about 43 ms of delay, and the delay control about 4 ms."
     ],
     "goodFor": [

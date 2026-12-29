@@ -4,11 +4,11 @@
 
 **A studio reverb unit with many engines and a decay that means what it says.**
 
-![A dark grey rack-style window with an amber display at the top left, a very large Decay knob beside it, rows of smaller knobs in labelled groups, and level meters down both sides.](<3/media/window.webp>)
+![A dark grey rack-style window with an amber display at the top left, a very large Decay knob beside it, rows of smaller knobs in labelled groups, and level meters down both sides.](<4/media/window.webp>)
 
 *The amber display names the engine and decay time; the large Decay knob sits beside it.*
 
-An algorithmic reverb in the form of a rack unit, with engines from plates and halls to gated, reverse and shimmer, and detailed control over each.
+For a guitar in a hall, a gated snare or a long shimmer behind a voice. Pick an engine, set the decay to the length you want to hear, and let the tail duck out of the way of the singing.
 
 DuskVerb 2 gathers a rack of reverbs behind one display. Pick an engine and a preset, then shape size, pre-delay, damping, modulation and early reflections from a panel that keeps the main decay control large.
 
@@ -16,8 +16,8 @@ The decay value follows the audible tail length, which makes matching a reverb t
 
 ## Hear it
 
-- **Clean guitar**: [without it](<3/media/clean-guitar-before.flac>), [with it](<3/media/clean-guitar.flac>). A long tail rings on after the notes. Set to: Decay Time 3 s, Size 60%, Dry/Wet 40%.
-- **Dry drums**: [without it](<3/media/dry-drums-before.flac>), [with it](<3/media/dry-drums.flac>). Each hit now trails off into a large space. Set to: Decay Time 2 s, Size 45%, Pre-Delay 40 ms.
+- **Clean guitar**: [without it](<4/media/clean-guitar-before.flac>), [with it](<4/media/clean-guitar.flac>). A long tail rings on after the notes. Set to: Decay Time 3 s, Size 60%, Dry/Wet 40%.
+- **Dry drums**: [without it](<4/media/dry-drums-before.flac>), [with it](<4/media/dry-drums.flac>). Each hit now trails off into a large space. Set to: Decay Time 2 s, Size 45%, Pre-Delay 40 ms.
 
 ## Good for
 
@@ -29,7 +29,7 @@ The decay value follows the audible tail length, which makes matching a reverb t
 
 - Plates, halls, chambers, rooms, spring, gated, reverse and shimmer engines
 - Decay that follows the real tail length
-- Configurable early reflections
+- Adjustable early reflections
 - Built-in ducking
 - Filters and corrective EQ
 - Factory presets for every engine
@@ -63,7 +63,7 @@ The decay value follows the audible tail length, which makes matching a reverb t
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/duskverb-2`, revision 3 |
+| Package | `klang/duskverb-2`, revision 4 |
 
 ## Before it is installed
 

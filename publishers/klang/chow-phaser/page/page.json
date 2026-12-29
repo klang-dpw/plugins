@@ -4,13 +4,13 @@
     "name": "ChowPhaser",
     "maker": "chowdsp",
     "tagline": "A thick vintage-inspired phaser with feedback you can push too far.",
-    "summary": "A phaser loosely inspired by a classic 1970s studio unit, delivered as a mono-input and a full stereo plugin.",
+    "summary": "For a slow swirl on keys and guitars, or a squelch when you push the feedback. One version makes a mono sound wide, the other has separate controls for left and right.",
     "description": "ChowPhaser takes the swirl of an early studio phaser and opens up the parts you could not reach: number of stages, skew, feedback and several kinds of drive. Moderate settings move gently, and extreme ones squelch.\n\nThe mono plugin turns a mono source into a wide stereo result. The stereo plugin has independent controls for left and right.",
     "features": [
       "Separate mono and stereo plugins",
       "Adjustable number of stages",
       "Oscillator skew and fast mode",
-      "Feedback, drive, thrush and dirt controls",
+      "Feedback, drive, thrash and dirt controls",
       "Modulation display"
     ],
     "categories": [
@@ -43,7 +43,7 @@
       },
       {
         "name": "Skew",
-        "does": "Skews the sweep to stress different parts of each cycle."
+        "does": "Leans the sweep so that different parts of each cycle stand out."
       }
     ]
   },

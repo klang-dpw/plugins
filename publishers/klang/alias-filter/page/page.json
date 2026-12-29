@@ -60,7 +60,15 @@
   "links": {
     "website": "https://spacekidlabs.com/tools/alias-filter",
     "manual": "https://spacekidlabs.com/tools/alias-filter/manual",
-    "source": "https://github.com/SpacekidLabs/alias-filter"
+    "source": "https://github.com/SpacekidLabs/alias-filter",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=769PwPPnWOw",
+        "title": "Presets are stepped through while the ceiling moves over the spectrum",
+        "by": "SpaceKidLabs",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

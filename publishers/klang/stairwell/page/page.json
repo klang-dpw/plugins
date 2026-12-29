@@ -65,7 +65,15 @@
   "links": {
     "website": "https://fx-mechanics.com",
     "manual": null,
-    "source": "https://github.com/odoare/StairwellToHeaven"
+    "source": "https://github.com/odoare/StairwellToHeaven",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=vkWIArsaEtA",
+        "title": "The reverb steps from a small room up to shimmer",
+        "by": "Olivier Doaré",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

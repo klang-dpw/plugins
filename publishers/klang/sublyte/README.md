@@ -4,7 +4,7 @@
 
 **Rolls calm chord loops for you to play along with.**
 
-![A dark blue window with mood buttons on top, four chord cards, a Roll button with a die, four panels for chords, drone, arpeggio and melody, and a row of knobs.](<2/media/window.webp>)
+![A dark blue window with mood buttons on top, four chord cards, a Roll button with a die, four panels for chords, drone, arpeggio and melody, and a row of knobs.](<3/media/window.webp>)
 
 *The four cards show the chords of the loop; each panel below is one layer.*
 
@@ -16,8 +16,8 @@ Recordings of strings, harp, piano, erhu, zithers and a medieval lyre are blende
 
 ## Hear it
 
-- **Calm loop**: [listen](<2/media/calm-loop.flac>), [the notes](<2/media/ancient-loop.mid>). Strings, drone, harp and violin go round by themselves. Set to: Play / stop On, Tempo 96, Bars per chord 1 bar, Arpeggio speed Flowing.
-- **Ancient loop**: [listen](<2/media/ancient-loop.flac>), [the notes](<2/media/ancient-loop.mid>). A different mood with lyre and erhu in the layers. Set to: Mood Ancient, Play / stop On, Tempo 96, Bars per chord 1 bar, Arpeggio sound Medieval Lyre, Melody sound Erhu.
+- **Calm loop**: [listen](<3/media/calm-loop.flac>), [the notes](<3/media/ancient-loop.mid>). Strings, drone, harp and violin go round by themselves. Set to: Play / stop On, Tempo 96, Bars per chord 1 bar, Arpeggio speed Flowing.
+- **Ancient loop**: [listen](<3/media/ancient-loop.flac>), [the notes](<3/media/ancient-loop.mid>). A different mood with lyre and erhu in the layers. Set to: Mood Ancient, Play / stop On, Tempo 96, Bars per chord 1 bar, Arpeggio sound Medieval Lyre, Melody sound Erhu.
 
 ## Good for
 
@@ -31,7 +31,7 @@ Recordings of strings, harp, piano, erhu, zithers and a medieval lyre are blende
 - Nine moods
 - Loops of two to eight chords
 - Four layers with their own sounds
-- Locks and a way back
+- Locks, and going back to what you had
 - Chord and scale notes on screen
 - Learns your MIDI controller
 
@@ -65,7 +65,7 @@ Recordings of strings, harp, piano, erhu, zithers and a medieval lyre are blende
 | Newer versions are looked for at | [github.com/metavillain/Sublyte](<https://github.com/metavillain/Sublyte>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 67 MB |
-| Package | `klang/sublyte`, revision 2 |
+| Package | `klang/sublyte`, revision 3 |
 
 ## Before it is installed
 

@@ -1,0 +1,96 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Lithium Drums",
+    "maker": "Calamity Audio",
+    "tagline": "Acoustic drum kits recorded with many microphones, with a mixer and grooves built in.",
+    "summary": "For drum parts that should sound like a kit in a room. You download the free kits you want from inside the plugin, balance their close, overhead and room mics, and play them with keys, an electronic kit or the built-in grooves.",
+    "description": "Each hit was recorded at many strengths and more than once, so repeated notes don’t sound copied. You can swap a snare or cymbal from one kit into another, tune it, shorten it and give it its own channel.\n\nThere are effect returns for room, plate and delay, a chain on the master, and 1,150 grooves played by human drummers that follow your project’s tempo and can be dragged onto a track as MIDI.",
+    "features": [
+      "Sixteen kits from free drum libraries, downloaded as you choose",
+      "Close, overhead and room mics on a mixer",
+      "Swap drums and cymbals between kits",
+      "1,150 grooves you can drag out as MIDI",
+      "Sixteen extra stereo outputs",
+      "Support for electronic kits, with hi-hat pedal and positions"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sampler"
+    ],
+    "notes": [
+      "It is silent until you download a kit. The kits are large, up to 5.6 GB to fetch and about 9 GB on disk.",
+      "The kits are other people’s work, mostly under licences that ask you to credit them when you publish music. The plugin’s About window lists the credits.",
+      "The maker calls it early software and expects things to change."
+    ],
+    "goodFor": [
+      "Acoustic drum parts that sound in a room",
+      "Balancing close, overhead and room mics",
+      "Building tracks from played grooves",
+      "Playing kits from an electronic drum kit"
+    ],
+    "controls": [
+      {
+        "name": "Master Transient Attack",
+        "does": "Sharpens the start of each hit across the whole kit."
+      },
+      {
+        "name": "Master Glue Ratio",
+        "does": "Makes the master glue compressor squeeze harder."
+      },
+      {
+        "name": "Master Crush On",
+        "does": "Switches on the crush stage on the master."
+      },
+      {
+        "name": "Master Tape On",
+        "does": "Switches on the tape stage on the master."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://thecalamityjoe87.github.io/lithium-drums/",
+    "manual": null,
+    "source": "https://github.com/thecalamityjoe87/LithiumDrums",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Q6swGBu9GUY",
+        "title": "A walk through the drum stage, mixer, effects and grooves",
+        "by": "Isaac Joseph",
+        "language": "en"
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A drawn drum kit with orange shells and a white snare on a wooden studio floor, with a snare card bottom left and a groove player bottom right.",
+      "credit": "Calamity Audio (AGPL-3.0)",
+      "caption": "Click a drum to select it; the groove player sits at the bottom right."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A dark screen with a list of grooves at the left, tiles of four-bar phrases and a note view of hi-hat, snare and kick below.",
+      "credit": "Calamity Audio (AGPL-3.0)",
+      "caption": "Pick a groove, audition four-bar phrases and drag the notes into your project."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The snare editing page with knobs for velocity, pitch, tone and envelope, drawings of microphones around the drum and a compressor graph.",
+      "credit": "Calamity Audio (AGPL-3.0)",
+      "caption": "The drawing shows close, overhead and room microphones, each with its own level."
+    },
+    {
+      "file": "window-4.webp",
+      "role": "interface",
+      "alt": "The mixer page with an equaliser graph, pan and send knobs, and a row of coloured channel faders for drums and effects.",
+      "credit": "Calamity Audio (AGPL-3.0)",
+      "caption": "Channel faders run along the bottom, with the selected channel's equaliser above."
+    }
+  ],
+  "sounds": []
+}

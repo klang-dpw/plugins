@@ -4,7 +4,7 @@
 
 **A filter that folds the highs back instead of cutting them.**
 
-![A cream window with a wide display of thin bars in grey, red and blue, crossed by upright red and blue lines. Below are a large red knob, four smaller red knobs and a blue Floor button.](<3/media/window.webp>)
+![A cream window with a wide display of thin bars in grey, red and blue, crossed by upright red and blue lines. Below are a large red knob, four smaller red knobs and a blue Floor button.](<4/media/window.webp>)
 
 *The red and blue bars show what stayed and what was folded; Ceiling is the large knob.*
 
@@ -16,8 +16,12 @@ Reso lets the edge ring, Wide gives left and right a ceiling each, and Floor add
 
 ## Hear it
 
-- **Big beat**: [without it](<3/media/big-beat-before.flac>), [with it](<3/media/big-beat.flac>). The break turns metallic as its highs fold back down. Set to: Ceiling 1.50 kHz, Reso 30 %.
-- **Toy voice**: [without it](<3/media/toy-voice-before.flac>), [with it](<3/media/toy-voice.flac>). The voice turns strange, with a ringing edge. Set to: Ceiling 2.00 kHz, Reso 60 %, Floor On.
+- **Big beat**: [without it](<4/media/big-beat-before.flac>), [with it](<4/media/big-beat.flac>). The break turns metallic as its highs fold back down. Set to: Ceiling 1.5 kHz, Reso 30 %.
+- **Toy voice**: [without it](<4/media/toy-voice-before.flac>), [with it](<4/media/toy-voice.flac>). The voice turns strange, with a ringing edge. Set to: Ceiling 2 kHz, Reso 60 %, Floor On.
+
+## See it
+
+- [Presets are stepped through while the ceiling moves over the spectrum](<https://www.youtube.com/watch?v=769PwPPnWOw>), by SpaceKidLabs
 
 ## Good for
 
@@ -62,7 +66,7 @@ Reso lets the edge ring, Wide gives left and right a ceiling each, and Floor add
 | Newer versions are looked for at | [github.com/SpacekidLabs/alias-filter](<https://github.com/SpacekidLabs/alias-filter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/alias-filter`, revision 3 |
+| Package | `klang/alias-filter`, revision 4 |
 
 ## Good to know
 

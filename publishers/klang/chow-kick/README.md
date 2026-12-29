@@ -4,11 +4,11 @@
 
 **A kick drum synthesizer built from an old drum machine circuit.**
 
-![A blue-grey window with a pulse display on the left and a filter curve on the right, rows of grey knobs with orange rings, a level slider and a keyboard below.](<4/media/window.webp>)
+![A blue-grey window with a pulse display on the left and a filter curve on the right, rows of grey knobs with orange rings, a level slider and a keyboard below.](<5/media/window.webp>)
 
 *Watch the two displays: the pulse on the left strikes the filter on the right.*
 
-A dedicated kick drum instrument that shapes a pulse and sends it through a tuned resonant filter, the way early drum machines did.
+For kicks tuned to your song, and bass lines played with a kick drum. Shape a pulse, tune the filter that rings as the drum, and take the sound from soft to hard.
 
 ChowKick models how the circuit makes the sound. A pulse with adjustable width, decay and noise hits a resonant filter, and the filter rings as the drum. The two displays show pulse and filter as you tune them.
 
@@ -16,8 +16,8 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 
 ## Hear it
 
-- **Ringing kick**: [listen](<4/media/ringing-kick.flac>), [the notes](<4/media/bouncing-kick.mid>). A round, pitched kick on each beat. Set to: Frequency 60 Hz, Q 0.7.
-- **Bouncing kick**: [listen](<4/media/bouncing-kick.flac>), [the notes](<4/media/bouncing-kick.mid>). The same drum, with a bounce in each hit. Set to: Bouncy.
+- **Ringing kick**: [listen](<5/media/ringing-kick.flac>), [the notes](<5/media/bouncing-kick.mid>). A round, pitched kick on each beat. Set to: Frequency 60 Hz, Q 0.7.
+- **Bouncing kick**: [listen](<5/media/bouncing-kick.flac>), [the notes](<5/media/bouncing-kick.mid>). The same drum, with a bounce in each hit. Set to: Bouncy.
 
 ## See it
 
@@ -26,7 +26,7 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 
 ## Good for
 
-- Kicks built like an early drum machine
+- Kicks with the sound of an early drum machine
 - Bass lines that follow the keyboard
 - Tuning a kick to your song
 
@@ -45,7 +45,7 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 | --- | --- |
 | Frequency | Raises the pitch at which the drum rings. |
 | Q | Makes the filter ring longer and clearer. |
-| Damping | Damps the ringing of the filter more. |
+| Damping | Makes the ringing die away sooner. |
 | Tight | Tightens the hit. |
 | Bounce | Adds more bounce to the hit. |
 | Tone | Lets more of the upper end through. |
@@ -71,11 +71,11 @@ Follow the keyboard to play bass lines, or fix the pitch for a steady kick. Boun
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/ChowKick](<https://github.com/Chowdhury-DSP/ChowKick>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/chow-kick`, revision 4 |
+| Package | `klang/chow-kick`, revision 5 |
 
 ## Good to know
 
-- The publisher's installer also places a tuning library in the system Library. The plugin runs without them, and the catalog does not install them.
+- Its maker’s installer also adds a tuning library to the system Library. The plugin runs without that library, and installing from here leaves it out.
 
 ## Without an installer
 

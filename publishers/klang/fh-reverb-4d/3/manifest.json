@@ -1,0 +1,290 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-reverb-4d",
+  "revision": 3,
+  "product": {
+    "name": "FH Reverb 4D",
+    "maker": "Faderhaus",
+    "tagline": "A reverb you furnish and walk around in.",
+    "summary": "For placing a voice, a drum kit or an amp in a room you can see. Drag the source and the listener through a 3D picture, and the reverb follows where they stand.",
+    "description": "There are fifteen places, from a studio, a church and a stairwell to a car, a forest and a concert hall. Change the size, the walls, floor and ceiling, and how much furniture stands in it, and the reverb changes with it.\n\nThe source can point in a direction, and you can listen as with your own ears or through microphones. If the sound already has reverb in it, that can be taken out first.",
+    "features": [
+      "Fifteen rooms and outdoor places",
+      "Source and listener placed by hand",
+      "Walls, floor, ceiling and furniture",
+      "Several instances can share a room",
+      "Removes reverb that is already there",
+      "No added delay while reverb removal is off"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb",
+      "Sound design",
+      "Stereo"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "Removing old reverb adds about 45 ms of delay, and shortens sounds that ring for a long time."
+    ],
+    "goodFor": [
+      "Putting a dry voice in a church",
+      "Giving a drum kit a room you can see",
+      "Moving an instrument further from the listener"
+    ],
+    "controls": [
+      {
+        "name": "Room Type",
+        "does": "Chooses the place, from a studio to a forest."
+      },
+      {
+        "name": "Listener Y",
+        "does": "Moves the listener across the room."
+      },
+      {
+        "name": "Furnishing",
+        "does": "Fills the room with more furniture."
+      },
+      {
+        "name": "Length",
+        "does": "Makes the reverb last longer."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the room against the original."
+      },
+      {
+        "name": "Late",
+        "does": "Makes the later reverb tail louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-reverb-4d"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-reverb-4d/blob/v1.6.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "0cef2a156340423406308512fa7b4aa3b864cffb1507388a3ae10848c882617a",
+      "bytes": 158146,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1200,
+      "alt": "A light window with a 3D view of a furnished bar room, where a source and a listener are marked and joined by lines. Room and material tiles are on the right, sliders along the bottom.",
+      "caption": "Drag Source and Listener in the room; pick the place from the tiles at the right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "a2a036505a58553e8d5a3869ad7165d6537b76abd9284cd73e6208a3111eef13",
+      "bytes": 606188,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Church voice",
+      "alt": "The voice moves back into a large, echoing place.",
+      "plugin": "FH Reverb 4D",
+      "version": "1.6.0",
+      "settings": "Room Type Church, Listener Y 10 %, Mix 50 %",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109254796",
+            "name": "Room Type",
+            "value": 0.2142857164144516,
+            "says": "Church"
+          },
+          {
+            "id": "3322019",
+            "name": "Listener Y",
+            "value": 0.10000000149011612,
+            "says": "10 %"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.5,
+            "says": "50 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb5062617952763344"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "912753fbbf7977293521a9468c07ad224998ceaade9125b2236e3b4ee8bae40f",
+      "bytes": 636284,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Stairwell kit",
+      "alt": "The dry drums are now heard inside a stairwell.",
+      "plugin": "FH Reverb 4D",
+      "version": "1.6.0",
+      "settings": "Room Type Stairwell, Mix 45 %",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109254796",
+            "name": "Room Type",
+            "value": 0.3571428656578064,
+            "says": "Stairwell"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "45 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb5062617952763344"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.6.0",
+    "tag": "v1.6.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Reverb 4D",
+        "kind": "effect",
+        "presets": {
+          "count": 16,
+          "names": [
+            "Vocals - Vocals in the Studio",
+            "Vocals - Vocals in the Living Room",
+            "Vocals - Vocals in the Bathroom",
+            "Vocals - Choir in the Church",
+            "Drums - Drums on the Bar Stage",
+            "Drums - Drums in the Club",
+            "Drums - Drums in the Garage",
+            "Drums - Drums in the Stairwell",
+            "Guitar - Guitar Amp on Stage",
+            "Guitar - Guitar Amp in the Garage",
+            "Outdoors - Meadow",
+            "Outdoors - Forest",
+            "Outdoors - Street Canyon",
+            "Creative - Car Radio",
+            "Creative - Endless Cathedral"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Reverb 4D.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 23401424,
+        "reportedVersion": "1.6.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617952763344",
+            "name": "FH Reverb 4D",
+            "plugin": "FH Reverb 4D"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10372937,
+          "sha256": "8df310882318732f5698e15aaeb42f6f77e5217412cf15f8f291d9c94c954279",
+          "url": "https://github.com/Faderhaus-vst/fh-reverb-4d/releases/download/v1.6.0/FHReverb4D-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Reverb 4D.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-reverb-4d",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-reverb-4d"
+      }
+    ]
+  }
+}

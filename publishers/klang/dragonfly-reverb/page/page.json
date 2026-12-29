@@ -4,7 +4,7 @@
     "name": "Dragonfly Reverb",
     "maker": "Michael Willis",
     "tagline": "Four focused reverbs: hall, room, plate and early reflections.",
-    "summary": "A suite of four reverb plugins, each tuned for one kind of space, with presets, a decay display and straightforward controls.",
+    "summary": "For putting a dry sound somewhere. There is one plugin each for hall, room, plate and early reflections, which place a sound without a tail. Start from a preset.",
     "description": "Dragonfly Reverb splits reverb into four plugins instead of hiding modes in a menu. Hall is wide and long, Room places a source in a believable space, Plate is bright and dense, and Early Reflections adds placement without a tail.\n\nEvery plugin shows how the decay spreads over frequency and opens with a list of well-named presets. They are light enough to use several in one session.",
     "features": [
       "Hall, Room, Plate and Early Reflections as separate plugins",

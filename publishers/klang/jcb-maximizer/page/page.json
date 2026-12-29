@@ -5,7 +5,7 @@
     "maker": "Juan Carlos Blancas",
     "tagline": "Makes a track louder and keeps its peaks under a hard ceiling.",
     "summary": "For the end of a mix or a loud bus, where you want more level and no peaks over a set ceiling. Raise the input gain and set the ceiling.",
-    "description": "It follows either peaks or average level, with attack, a release you can set or leave automatic, and up to 5 ms of lookahead that the host compensates.\n\nDelta lets you hear what is being limited. A low cut removes rumble and offset, and a dither switch is there for a final 16-bit bounce.",
+    "description": "It follows either peaks or average level, with attack, a release you can set or leave automatic, and up to 5 ms of lookahead, a delay that your music program makes up for.\n\nDelta lets you hear what is being limited. A low cut removes rumble and offset, and a dither switch is there for a final 16-bit bounce.",
     "features": [
       "Ceiling from −60 to 0 dB",
       "Peak or RMS detection",
@@ -22,7 +22,7 @@
     ],
     "notes": [
       "The hover help starts in Spanish. A button at the bottom switches it to English.",
-      "Needs macOS 12 or later, though the maker’s page says older."
+      "It needs macOS 12 or later, although the maker’s page says an older version will do."
     ],
     "goodFor": [
       "Making a finished track louder",

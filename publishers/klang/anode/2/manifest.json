@@ -1,0 +1,341 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/anode",
+  "revision": 2,
+  "product": {
+    "name": "Anode",
+    "maker": "Ozda",
+    "tagline": "A wavetable synth with a modelled tube and tape stage.",
+    "summary": "For basses, leads and pads with some warmth and grit, and for quick stand-ins for real instruments. Two morphing oscillators run through a filter and then a modelled tube and tape stage that you can drive as far as you like.",
+    "description": "You can see what is moving: the wavetables are drawn in three dimensions and every modulated knob shows a ring. Drop your own audio file on an oscillator to use it as a wavetable.\n\nAlongside the synth sounds there is a set of playable instruments, from piano and violin to bağlama, ud and ney. They are modelled with wavetables, not sampled, so treat them as characterful stand-ins.",
+    "features": [
+      "Two wavetable oscillators with warp and unison, plus sub and noise",
+      "Tube and tape stage with up to 8x oversampling",
+      "Six-slot modulation matrix and two LFOs",
+      "Poly, mono and legato with 12 voices",
+      "Your own wavetables by drag and drop",
+      "118 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "Heavy patches can take about a third of one processor core, even on a recent Apple chip.",
+      "Strong warp settings and the tube stage without oversampling can alias on high notes.",
+      "Its maker says it has not yet been used at length in a DAW."
+    ],
+    "goodFor": [
+      "Basses with warmth and grit",
+      "Leads and pads with a driven edge",
+      "Quick stand-ins for real instruments",
+      "Turning your own audio into wavetables"
+    ],
+    "controls": [
+      {
+        "name": "Osc A WT Pos",
+        "does": "Moves oscillator A further through its wavetable, changing the tone."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and lets more highs through."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the frequencies around the filter cutoff."
+      },
+      {
+        "name": "Thermion Drive",
+        "does": "Pushes the tube stage harder for more grit."
+      },
+      {
+        "name": "Thermion Tape",
+        "does": "Adds more of the tape stage to the sound."
+      },
+      {
+        "name": "Osc A Detune",
+        "does": "Spreads the unison voices further apart in pitch."
+      },
+      {
+        "name": "Glide",
+        "does": "Makes pitch slide longer from one note to the next."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://ozgurdenizakgun.github.io/anode/",
+    "manual": null,
+    "source": "https://github.com/ozgurdenizakgun/anode"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ozgurdenizakgun/anode/blob/v1.4.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "a369e170df0872eff682acff266b621cbaeb2383357a330d9a7622df312f7ef0",
+      "bytes": 153298,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1245,
+      "alt": "A dark synth window with orange wavetables drawn in three dimensions, blue LFO waves, envelope and filter graphs, a modulation list and many round knobs.",
+      "caption": "The two large orange drawings at the top show each oscillator's wavetable.",
+      "credit": "Ozda (AGPL-3.0)"
+    },
+    {
+      "sha256": "5cc3b74f92371d341cdd08756244b47def1da685cecd290d1ef2b4e00cd576b8",
+      "bytes": 137710,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1245,
+      "alt": "The same dark synth window with a bass preset loaded; the second wavetable has a flat shape with a deep dip.",
+      "caption": "The modulation matrix at the right shows what the first LFO moves.",
+      "credit": "Ozda (AGPL-3.0)"
+    },
+    {
+      "sha256": "9928748a1bb92d80906fc227eac778518625d6ed04121ae635769d4bd086f602",
+      "bytes": 342276,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 432000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Reese bass line",
+      "alt": "The bass notes slide into each other.",
+      "plugin": "Anode",
+      "version": "1.4.0",
+      "settings": "Tube Reese Bass",
+      "matched": true,
+      "before": null,
+      "notes": "3baa4f63edeb2009c60dff6546d5572c824bc760abcb78ea5c63c62a143ee823",
+      "start": {
+        "program": "Tube Reese Bass",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:416e6465:4f7a6461"
+      }
+    },
+    {
+      "sha256": "3baa4f63edeb2009c60dff6546d5572c824bc760abcb78ea5c63c62a143ee823",
+      "bytes": 114,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "c82ad8212426d8f341a69720b284b7b89736f4eeb92e6a510b1b158ff038a339",
+      "bytes": 673919,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wide saw pad",
+      "alt": "Four long chords, each moving by a step.",
+      "plugin": "Anode",
+      "version": "1.4.0",
+      "settings": "Warm Saw Pad",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "Warm Saw Pad",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:416e6465:4f7a6461"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "c65035ea5e04d024380ef98d68e03d1c372745d21ffd8d306e619f44b3a9a31e",
+      "bytes": 905970,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Sync lead melody",
+      "alt": "A melody with long held notes.",
+      "plugin": "Anode",
+      "version": "1.4.0",
+      "settings": "Sync Lead",
+      "matched": true,
+      "before": null,
+      "notes": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "start": {
+        "program": "Sync Lead",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:416e6465:4f7a6461"
+      }
+    },
+    {
+      "sha256": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "bytes": 151,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.4.0",
+    "tag": "v1.4.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Anode",
+        "kind": "instrument",
+        "presets": {
+          "count": 118,
+          "names": [
+            "Anode Supersaw",
+            "Tube Reese Bass",
+            "Glass Keys",
+            "Vowel Pad",
+            "Sync Lead",
+            "PWM Strings",
+            "Fold Pluck",
+            "Harmonic Organ",
+            "Wobble Bass 1/8",
+            "Tape Choir",
+            "Mirror Bell",
+            "Acid Squelch",
+            "Dust Noise Sweep",
+            "Analog Brass",
+            "Thermion Drive Demo",
+            "Sub 808",
+            "Deep Sine Sub",
+            "Growl Bass",
+            "Square Pluck Bass",
+            "Rubber Bass",
+            "Thermion Screamer",
+            "Square Lead",
+            "FM Glass Lead",
+            "Vowel Lead"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Anode.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12751410,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "61756d75:416e6465:4f7a6461",
+            "name": "Anode",
+            "plugin": "Anode"
+          }
+        ]
+      },
+      {
+        "name": "Anode.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12856779,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4f7a6461416e6465",
+            "name": "Anode",
+            "plugin": "Anode"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14725712,
+          "sha256": "f56a052508b690585fc8028dcb3bd75d7cfeb7b65e6f7e2bbb2550d7b1481732",
+          "url": "https://github.com/ozgurdenizakgun/anode/releases/download/v1.4.0/Anode-v1.4.0-macOS-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Anode.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Anode.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.4.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ozgurdenizakgun/anode",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ozgurdenizakgun/anode"
+      }
+    ]
+  }
+}

@@ -2,38 +2,38 @@
 
 # Fire
 
-**Multiband distortion with deep modulation and a library of sounds.**
+**Distortion in up to four bands, each with its own shape and effects.**
 
-![A dark blue window with a frequency display across the top, tabs and four macro knobs below it, and a list of effects at left beside a large Drive knob, a waveform box and two small knobs.](<5/media/window.webp>)
+![A dark blue window with a frequency display across the top, tabs and four macro knobs below it, and a list of effects at left beside a large Drive knob, a waveform box and two small knobs.](<6/media/window.webp>)
 
 *Frequency bands show across the top; the chosen band's effect chain and Drive knob sit below.*
 
-![The window in olive and wood, with a picture of a glowing radio tube beside its Drive and Bias knobs.](<5/media/more-1.webp>)
+![The window in olive and wood, with a picture of a glowing radio tube beside its Drive and Bias knobs.](<6/media/more-1.webp>)
 
 *The Vintage look, with a warm tube as the shape.*
 
-![The window in white, with a pale spectrum, a round Drive knob and two waves.](<5/media/more-2.webp>)
+![The window in white, with a pale spectrum, a round Drive knob and two waves.](<6/media/more-2.webp>)
 
 *The Paper look is light, with the same controls.*
 
-![The window in dark blue with a page of granular knobs: Position, Size, Pitch, Density, Texture.](<5/media/more-3.webp>)
+![The window in dark blue with a page of granular knobs: Position, Size, Pitch, Density, Texture.](<6/media/more-3.webp>)
 
 *Each band can also break the sound into grains.*
 
-![A wide dark panel with a purple triangle wave, four LFOs in a list and knobs for rate, smooth and phase.](<5/media/more-4.webp>)
+![A wide dark panel with a purple triangle wave, four LFOs in a list and knobs for rate, smooth and phase.](<6/media/more-4.webp>)
 
 *Mod Forge is where the shapes that move other controls are drawn.*
 
-A multiband distortion that splits the spectrum, gives each band its own chain of effects, and lets envelopes, oscillators and macros move all of it.
+For grit on one part of a sound while the rest stays clean. Split it into up to four bands, give each its own distortion and effects, and let envelopes and oscillators move them.
 
-Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the parameters.
+Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the controls.
 
 A large preset library shows what it can do, and four macros keep a complex patch playable. Choose between several skins, from a warm wooden cabinet to plain line art.
 
 ## Hear it
 
-- **Gritty bass**: [without it](<5/media/gritty-bass-before.flac>), [with it](<5/media/gritty-bass.flac>). The clean bass picks up a rough, buzzing edge. Set to: Drive 60.
-- **Crushed beat**: [without it](<5/media/crushed-beat-before.flac>), [with it](<5/media/crushed-beat.flac>). The loop turns coarse, like a very old sampler. Set to: BitDepth 6, DownSample 8.
+- **Gritty bass**: [without it](<6/media/gritty-bass-before.flac>), [with it](<6/media/gritty-bass.flac>). The clean bass picks up a rough, buzzing edge. Set to: Drive 60.
+- **Crushed beat**: [without it](<6/media/crushed-beat-before.flac>), [with it](<6/media/crushed-beat.flac>). The loop turns coarse, like a very old sampler. Set to: BitDepth 6, DownSample 8.
 
 ## Good for
 
@@ -78,7 +78,7 @@ A large preset library shows what it can do, and four macros keep a complex patc
 | Looked at for what it does | A reviewer, version 2.1.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 85 MB |
-| Package | `klang/fire`, revision 5 |
+| Package | `klang/fire`, revision 6 |
 
 ## Before it is installed
 

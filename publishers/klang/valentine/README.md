@@ -4,11 +4,11 @@
 
 **Crushed, pumping, saturated compression that likes to be pushed.**
 
-![A pink window with a pale grey bar on top. Two outlined panels hold large black knobs: Crush, Compress and Saturate above; Ratio, Attack, Release, Output and Mix below.](<3/media/window.webp>)
+![A pink window with a pale grey bar on top. Two outlined panels hold large black knobs: Crush, Compress and Saturate above; Ratio, Attack, Release, Output and Mix below.](<4/media/window.webp>)
 
 *Crush, Compress and Saturate are on top; timing, output and mix are below.*
 
-A compressor and distortion processor for loud, dense and breathing textures, with bit crushing, saturation and a very short path from subtle to extreme.
+For drums and synths with some room around them. Turn up Compress and the space behind each hit pumps; add Crush or Saturate for dirt, and mix the clean sound back in when it is too much.
 
 Valentine is built for over-use. Turn up Compress and the signal gets louder, denser and dirtier at the same time. Add Crush for digital grit, and Saturate for a rounder kind of distortion.
 
@@ -16,8 +16,8 @@ It shines on material with some room in it: drums with ambience, or a synth thro
 
 ## Hear it
 
-- **Pumping drum room**: [without it](<3/media/pumping-drum-room-before.flac>), [with it](<3/media/pumping-drum-room.flac>). The space between hits swells up and the kit thickens. Set to: Compress 24, Ratio 12, Release 150.
-- **Crushed synth line**: [without it](<3/media/crushed-synth-line-before.flac>), [with it](<3/media/crushed-synth-line.flac>). The synth gets denser, with digital grit on it. Set to: Compress 12, Crush On, Crush 7.
+- **Pumping drum room**: [without it](<4/media/pumping-drum-room-before.flac>), [with it](<4/media/pumping-drum-room.flac>). The space between hits swells up and the kit thickens. Set to: Compress 24, Ratio 12, Release 150.
+- **Crushed synth line**: [without it](<4/media/crushed-synth-line-before.flac>), [with it](<4/media/crushed-synth-line.flac>). The synth gets denser, with digital grit on it. Set to: Compress 12, Crush On, Crush 7.
 
 ## Good for
 
@@ -61,7 +61,7 @@ It shines on material with some room in it: drums with ambience, or a synth thro
 | Newer versions are looked for at | [github.com/tote-bag-labs/valentine](<https://github.com/tote-bag-labs/valentine>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/valentine`, revision 3 |
+| Package | `klang/valentine`, revision 4 |
 
 ## Without an installer
 

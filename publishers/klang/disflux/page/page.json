@@ -5,11 +5,11 @@
     "maker": "Dimethoxy",
     "tagline": "Smears the attack of a sound into a zap, a chirp or a thicker punch.",
     "summary": "For kicks, basses and synth stabs that need a new kind of snap. It delays some frequencies more than others, which changes the shape of each hit without changing its tone much.",
-    "description": "A chain of all pass filters does the work. Amount and spread set how strong it is, while frequency and pinch say where in the range it happens.\n\nA built in scope shows the change to the waveform, and there are presets and colour themes. Small amounts add punch, large ones turn a kick into a laser.",
+    "description": "A chain of all-pass filters does the work. Amount and spread set how strong it is, while frequency and pinch say where in the range it happens.\n\nA built-in scope shows the change to the waveform, and there are presets and colour themes. Small amounts add punch, large ones turn a kick into a laser.",
     "features": [
       "Amount, spread, frequency and pinch controls",
       "Mix control",
-      "Built in oscilloscope",
+      "Built-in oscilloscope",
       "Presets",
       "Colour themes"
     ],

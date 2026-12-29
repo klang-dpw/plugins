@@ -4,9 +4,9 @@
 
 **A clean two-oscillator analog-style synth with one control per job.**
 
-![A clean window with labelled panels for oscillators, filter, envelopes, two LFOs, an arpeggiator and effects, split by a diagonal into a light and a dark half.](<1/media/es-1-0.webp>)
+![A synth panel split diagonally into light and dark halves, with labelled boxes of small knobs, switches and sliders and a waveform display on top.](<2/media/window.webp>)
 
-*Its light and dark looks in one picture; everything is on one page.*
+*Each labelled box does one job; the scope at the top shows the wave.*
 
 For basses, leads, pads and plucks without menus to dig through. The whole synth is on one orderly panel in light or dark, and it can open patch files and banks in the .sy1 format of a well-known free synth.
 
@@ -14,12 +14,18 @@ Two oscillators and a sub go through one of five filters, with FM, ring modulati
 
 A drive, phaser and compressor section, equalizer, tempo delay, chorus and arpeggiator finish the sound. The 64 factory programs carry the names of household gadgets from the 1970s.
 
+## Hear it
+
+- **Round synth bass**: [listen](<2/media/round-synth-bass.flac>), [the notes](<2/media/round-synth-bass.mid>). A low line with the sub oscillator underneath. Set to: Cutoff 350 Hz, Sub Level 70, Delay Off, Chorus Off.
+- **Detuned synth pad**: [listen](<2/media/detuned-synth-pad.flac>), [the notes](<2/media/arpeggiated-chords.mid>). Wide chords that swell in slowly. Set to: Amp Attack 600 ms, Amp Release 1.5 s, Cutoff 2.5 kHz, Unison On, Unison Detune 25 ct.
+- **Arpeggiated chords**: [listen](<2/media/arpeggiated-chords.flac>), [the notes](<2/media/arpeggiated-chords.mid>). Held chords turn into a running pattern. Set to: Arp On, Arp Beat 1/16, Arp Range 2 oct, Amp Release 200 ms, Delay Mix 30.
+
 ## Good for
 
-- Straightforward basses and leads
-- Detuned supersaw and pad sounds
-- Reusing a collection of .sy1 patches
-- Learning how a subtractive synth fits together
+- Analog style basses, leads and plucks
+- Learning subtractive synthesis on one panel
+- Opening .sy1 patches and banks
+- Arpeggios locked to your song
 
 ## What it offers
 
@@ -29,6 +35,18 @@ A drive, phaser and compressor section, equalizer, tempo delay, chorus and arpeg
 - Effects, equalizer, delay, chorus and arpeggiator
 - Imports and saves .sy1 patches and banks
 - 64 factory programs
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Cutoff | Opens the filter for a brighter sound. |
+| Resonance | Emphasises the frequencies around the filter cutoff. |
+| Osc Mix | Shifts the balance from oscillator 1 toward oscillator 2. |
+| Sub Level | Adds more of the sub oscillator underneath. |
+| Saturation | Saturates the filter for a rougher tone. |
+| Unison Detune | Spreads the unison voices further apart in pitch. |
+| Delay Mix | Makes the echoes louder. |
 
 ## Facts
 
@@ -48,7 +66,7 @@ A drive, phaser and compressor section, equalizer, tempo delay, chorus and arpeg
 | Looked at for what it does | A reviewer, version 0.4.2 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 3 MB |
-| Package | `klang/es-1`, revision 1 |
+| Package | `klang/es-1`, revision 2 |
 
 ## Before it is installed
 

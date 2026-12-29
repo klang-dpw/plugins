@@ -2,13 +2,13 @@
 
 # AIDA-X
 
-**A colourful amp-model player with a cabinet and tone section.**
+**Plays captured amps and pedals, with a cabinet and tone controls behind them.**
 
-![A purple frame around a bright green display with a large AX, two file slots at its right, and below it white knobs for input, bass, mid, treble, depth, presence and output.](<3/media/window.webp>)
+![A purple frame around a bright green display with a large AX, two file slots at its right, and below it white knobs for input, bass, mid, treble, depth, presence and output.](<4/media/window.webp>)
 
 *The loaded model and cabinet sit at the right of the display, the tone knobs below.*
 
-An amp-model player with built-in cabinet simulation, a full tone section and an included model, so it makes a sound as soon as it opens.
+For guitarists who want to try captured amps without hunting for files first. A model and a cabinet come with it, so it plays as soon as it opens, and you can load your own.
 
 AIDA-X plays neural models of amplifiers, pedals or complete chains and follows them with a cabinet impulse response. The tone section can sit before or after the model, as an amp or as a mixer would have it.
 
@@ -16,8 +16,8 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 
 ## Hear it
 
-- **Clean guitar**: [without it](<3/media/clean-guitar-before.flac>), [with it](<3/media/clean-guitar.flac>). The dry guitar takes on the sound of an amp and cabinet.
-- **Dry bass**: [without it](<3/media/dry-bass-before.flac>), [with it](<3/media/dry-bass.flac>). The bass goes into the model harder, with more low end. Set to: INPUT 9, BASS 3.
+- **Clean guitar**: [without it](<4/media/clean-guitar-before.flac>), [with it](<4/media/clean-guitar.flac>). The dry guitar takes on the sound of an amp and cabinet.
+- **Dry bass**: [without it](<4/media/dry-bass-before.flac>), [with it](<4/media/dry-bass.flac>). The bass goes into the model harder, with more low end. Set to: INPUT 9, BASS 3.
 
 ## Good for
 
@@ -41,8 +41,8 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 | BASS | Raises the low end. |
 | MID | Raises the middle of the sound. |
 | TREBLE | Raises the high end. |
-| PRESENCE | Raises the presence range in the upper part of the sound. |
-| DEPTH | Raises the depth of the low end. |
+| PRESENCE | Brings the upper part of the sound forward. |
+| DEPTH | Makes the low end deeper. |
 | OUTPUT | Makes the whole output louder. |
 
 ## Facts
@@ -62,7 +62,7 @@ It ships with a model and a cabinet, which makes it a friendly first step into c
 | Newer versions are looked for at | [github.com/AidaDSP/AIDA-X](<https://github.com/AidaDSP/AIDA-X>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/aida-x`, revision 3 |
+| Package | `klang/aida-x`, revision 4 |
 
 ## Before it is installed
 

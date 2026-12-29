@@ -1,0 +1,304 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chow-matrix",
+  "revision": 5,
+  "product": {
+    "name": "ChowMatrix",
+    "maker": "chowdsp",
+    "tagline": "A delay that grows like a tree, one branch at a time.",
+    "summary": "For echoes that turn into patterns of their own. Start with two nodes, let them branch, and give each its own time, pan, filter, pitch and dirt.",
+    "description": "ChowMatrix starts with two nodes. Give one a child and its echoes feed the next, and soon a simple tap turns into a pattern nobody would have programmed on purpose. Drag nodes to set time and position.\n\nThe insanity control makes everything move, as wildly as its name suggests, and randomize is there for when you run out of ideas. Solo and mute make sense of it afterwards.",
+    "features": [
+      "Unlimited tree of delay nodes",
+      "Time, feedback, pan, filter, distortion and pitch per node",
+      "Drag nodes on a graph",
+      "Global insanity modulation",
+      "Randomize, solo and mute"
+    ],
+    "categories": [
+      "Delay",
+      "Sound design"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Echo patterns that branch into other echoes",
+      "Turning a simple tap into a rhythm",
+      "Experimental delay textures with pitch and distortion"
+    ],
+    "controls": [
+      {
+        "name": "Wet",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Sync",
+        "does": "Switching it on ties the delay times to the song's tempo."
+      },
+      {
+        "name": "Insanity Reset",
+        "does": "Switching it on resets the insanity modulation."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://chowdsp.com/manuals/ChowMatrixManual.pdf",
+    "source": "https://github.com/Chowdhury-DSP/chowmatrix",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=1mt5DaT_akE",
+        "title": "Delay nodes are added, branched and shaped in the tree",
+        "by": "Chowdhury DSP",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=0w-NwVvWE9c",
+        "title": "A walk through the delay tree, its nodes and each node's settings",
+        "by": "Mirko ClangLab",
+        "language": "en",
+        "start": 35
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "BSD-3-Clause",
+    "source": "BSD-3-Clause",
+    "texts": [
+      "https://github.com/Chowdhury-DSP/chowmatrix/blob/v1.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2020, jatinchowdhury18",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d01ef9d6141e6d4ba6a60eb75dc8d903e98bec7932de81f0014d2d6cbf440b50",
+      "bytes": 59846,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 700,
+      "height": 700,
+      "alt": "A dark blue window with two trees of numbered purple and orange circles under soft coloured bands, an Insanity slider, and a table of settings for each node.",
+      "caption": "Each numbered circle is one delay line, and the table below lists its settings.",
+      "credit": "chowdsp (BSD-3-Clause)"
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "64b44d1e6601983a20abe1acfa7fcd6b8528acfbdbd3d4d76b2257553ba59a6b",
+      "bytes": 514453,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry groove",
+      "alt": "Echoes follow the drum hits and fill the space between them.",
+      "plugin": "ChowMatrix",
+      "version": "1.3.0",
+      "settings": "Wet -6 dB",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "141402740",
+            "name": "Wet",
+            "value": 0.75,
+            "says": "-6.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:73706733:43686f77"
+      }
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "e6daf0ec99b9efee87d8bb36b3a7c28df9cbdc2125b6498af796b647013cc44e",
+      "bytes": 282637,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Guitar echoes",
+      "alt": "Each guitar phrase is repeated behind the playing.",
+      "plugin": "ChowMatrix",
+      "version": "1.3.0",
+      "settings": "Wet -6 dB",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "141402740",
+            "name": "Wet",
+            "value": 0.75,
+            "says": "-6.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:73706733:43686f77"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "publishedAt": "2021-12-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ChowMatrix",
+        "kind": "effect",
+        "presets": {
+          "count": 7,
+          "names": [
+            "Chord",
+            "Crazy",
+            "Lush",
+            "Rhythmic",
+            "Wobble",
+            "Wonky"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ChowMatrix.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 10833820,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "61756678:73706733:43686f77",
+            "name": "ChowMatrix",
+            "plugin": "ChowMatrix"
+          }
+        ]
+      },
+      {
+        "name": "ChowMatrix.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 10901956,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f7773706733",
+            "name": "ChowMatrix",
+            "plugin": "ChowMatrix"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 17091478,
+          "sha256": "11705e4cfb023525e8b6830fb29feb046eac05688428a12a8fdad48dc9a9fdcf",
+          "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Mac-1.3.0.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ChowMatrix.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "ChowMatrix.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.3.0",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Asks GitHub for a newer version each time it is loaded. It can’t be turned off.",
+          "details": {
+            "off": "never",
+            "often": "at-start"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Chowdhury-DSP/chowmatrix",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Chowdhury-DSP/chowmatrix"
+      }
+    ]
+  }
+}

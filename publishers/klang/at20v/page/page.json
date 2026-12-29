@@ -3,7 +3,7 @@
   "product": {
     "name": "AT20V",
     "maker": "Audio Tools",
-    "tagline": "A patchable mono synth with a bite, its two filters ready to scream.",
+    "tagline": "A patchable synth with a bite, its two filters ready to scream.",
     "summary": "For snarling basses, howling leads and odd noises you wire up yourself. It recreates a semi-modular Japanese synthesizer of 1978, with two oscillators and cables you drag between the sockets.",
     "description": "Play it as it stands, then start patching: the sockets can bend pitch and filters in ways the knobs alone cannot. Both filters ring into their own tone when pushed.\n\nA signal from outside can steer it, so a voice or a guitar can drive the synth, or speak through the added vocoder. A second version works as an effect on an audio track.",
     "features": [

@@ -4,24 +4,28 @@
 
 **A true-peak limiter with a clear view of every peak.**
 
-![A dark display with a grey wave under a red line, with loudness numbers at the right.](<4/media/more-1.webp>)
+![A dark display with a grey wave under a red line, with loudness numbers at the right.](<5/media/more-1.webp>)
 
 *Red shows what the limiter catches; true peak and loudness stand at the right.*
 
-![A nearly black window with a toolbar for ceiling and oversampling, a large empty display with level lines, and a small panel of five round knobs at the lower left.](<4/media/window.webp>)
+![A nearly black window with a toolbar for ceiling and oversampling, a large empty display with level lines, and a small panel of five round knobs at the lower left.](<5/media/window.webp>)
 
 *Ceiling is set at the top; lookahead, recovery, attack and release sit at the lower left.*
 
-An early but capable limiter with true-peak control, lookahead, adaptive recovery and a scrolling display of gain reduction and loudness.
+For raising a master without letting a peak through. Set the ceiling, push the input, and see on a scrolling display which peaks it catches.
 
-ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.
+ZL Limiter aims to change the sound as little as possible. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.
 
 The project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.
 
 ## Hear it
 
-- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). Peaks are held while the quieter sounds come up. Set to: Input Gain 20.
-- **Club mix**: [without it](<4/media/club-mix-before.flac>), [with it](<4/media/club-mix.flac>). The full mix turns denser and the hits flatten. Set to: Input Gain 18, Release 30.
+- **Studio drums**: [without it](<5/media/studio-drums-before.flac>), [with it](<5/media/studio-drums.flac>). Peaks are held while the quieter sounds come up. Set to: Input Gain 20.
+- **Levelled orchestra**: [without it](<5/media/levelled-orchestra-before.flac>), [with it](<5/media/levelled-orchestra.flac>). The quiet strings come up close to the loud ones. Set to: Input Gain 24, Release 30, Recovery 20.
+
+## See it
+
+- [The level display scrolls under captions naming what the limiter does](<https://www.youtube.com/watch?v=Lego37TvBmA>), by Luyu Liu
 
 ## Good for
 
@@ -64,7 +68,7 @@ The project is young and still changing, so treat it as a promising preview and 
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLLimiter](<https://github.com/ZL-Audio/ZLLimiter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/zl-limiter`, revision 4 |
+| Package | `klang/zl-limiter`, revision 5 |
 
 ## Before it is installed
 

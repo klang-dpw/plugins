@@ -25,7 +25,7 @@
     ],
     "goodFor": [
       "Shaping a drum track in one window",
-      "Gating bleed, then compressing and equalising",
+      "Gating bleed, then compressing and equalizing",
       "Adding desk or tape colour to tracks"
     ],
     "controls": [
@@ -75,6 +75,13 @@
       "alt": "A dark blue panel with colour buttons on top, boxes of blue-ringed knobs for filters, EQ, compressor, colour and output, level meters at the right and a response curve along the bottom.",
       "credit": "Hamelatoire (GPL-3.0)",
       "caption": "Each box is one section of the strip; the curve below draws the filters and EQ."
+    },
+    {
+      "file": "advanced.webp",
+      "role": "interface",
+      "alt": "The Advanced view: seven boxes of blue-ringed knobs from input to output, now with a gate, above the equalizer’s curve.",
+      "credit": "Hamelatoire (GPL-3.0)",
+      "caption": "Advanced shows every control, the gate among them."
     }
   ],
   "sounds": [

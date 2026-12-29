@@ -2,17 +2,17 @@
 
 # Murmur
 
-**Breaks incoming sound into a cloud of tiny grains.**
+**Scatters incoming sound into grains, each one a little bird on screen.**
 
-![A dark window with a large timeline showing the recorded sound and a cluster of small white bird shapes. Round controls stand in a column on the right and a row below, with a Freeze button.](<4/media/window.webp>)
+![A dark window with a large timeline showing the recorded sound and a cluster of small white bird shapes. Round controls stand in a column on the right and a row below, with a Freeze button.](<5/media/window.webp>)
 
 *Each bird on the timeline is a grain; Size, Density and Mix are at the right.*
 
-![A dark green window with eight panels of small orange knobs.](<4/media/more-1.webp>)
+![A dark green window with eight panels of small orange knobs.](<5/media/more-1.webp>)
 
 *The Advanced page has every control for the grains, pitch and two LFOs.*
 
-![A dark graph with a flock of small birds between two lines.](<4/media/more-2.webp>)
+![A dark graph with a flock of small birds between two lines.](<5/media/more-2.webp>)
 
 *Every bird is a grain: its height is the pitch, its place the time.*
 
@@ -24,8 +24,8 @@ Random pitches can be kept to a scale or chord, and grains can follow the tempo 
 
 ## Hear it
 
-- **Scattered piano**: [without it](<4/media/scattered-piano-before.flac>), [with it](<4/media/scattered-piano.flac>). The phrase breaks into a cloud of small pieces. Set to: Spray 1 s, Density 40 /s, Mix 65 %.
-- **Climbing voice**: [without it](<4/media/climbing-voice-before.flac>), [with it](<4/media/climbing-voice.flac>). Octaves build up in a cloud behind the voice. Set to: Shimmer 60 %, Feedback 60 %, Size 400 ms, Mix 55 %.
+- **Scattered piano**: [without it](<5/media/scattered-piano-before.flac>), [with it](<5/media/scattered-piano.flac>). The phrase breaks into a cloud of small pieces. Set to: Spray 1 s, Density 40 /s, Mix 65 %.
+- **Climbing voice**: [without it](<5/media/climbing-voice-before.flac>), [with it](<5/media/climbing-voice.flac>). Octaves build up in a cloud behind the voice. Set to: Shimmer 60 %, Feedback 60 %, Size 400 ms, Mix 55 %.
 
 ## Good for
 
@@ -72,7 +72,7 @@ Random pitches can be kept to a scale or chord, and grains can follow the tempo 
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/murmur`, revision 4 |
+| Package | `klang/murmur`, revision 5 |
 
 ## Before it is installed
 

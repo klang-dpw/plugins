@@ -4,20 +4,20 @@
 
 **A whole console channel with meters, built on Airwindows sound.**
 
-![A dark blue square window with columns for console, filters, three tone bands and dynamics. It has coloured knobs, three yellow needle meters and two large faders at the lower right.](<3/media/window.webp>)
+![A dark blue square window with columns for console, filters, three tone bands and dynamics. It has coloured knobs, three yellow needle meters and two large faders at the lower right.](<4/media/window.webp>)
 
 *Each column is one section of the channel, with its own bypass button.*
 
-A channel strip that chains console drive, filters, a three-band equalizer and a compressor, with VU metering and large faders.
+For giving a dry track the whole treatment in one window. Work from top to bottom, through console colour, filters, equalizer and compressor, or use only the section you need.
 
-NineStrip puts a proven set of Airwindows algorithms behind a panel you can work quickly. Choose the console colour, set the filters, shape the tone and lean into the compressor, top to bottom, in one window.
+NineStrip puts a set of Airwindows algorithms behind a panel you can work quickly. Choose the console colour, set the filters, shape the tone and lean into the compressor, top to bottom, in one window.
 
 Each section can be bypassed on its own, so it works as a full channel or as just the part you need.
 
 ## Hear it
 
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The kit gets denser and brighter. Set to: Drive 7, Pressure 6, Low Shelf 3, High Shelf 3.
-- **Plain bass**: [without it](<3/media/plain-bass-before.flac>), [with it](<3/media/plain-bass.flac>). The bass grows thicker and more even. Set to: Drive 8, Pressure 5, Low Shelf 4.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The kit gets denser and brighter. Set to: Drive 7, Pressure 6, Low Shelf 3, High Shelf 3.
+- **Plain bass**: [without it](<4/media/plain-bass-before.flac>), [with it](<4/media/plain-bass.flac>). The bass grows thicker and more even. Set to: Drive 8, Pressure 5, Low Shelf 4.
 
 ## Good for
 
@@ -64,7 +64,7 @@ Each section can be bypassed on its own, so it works as a full channel or as jus
 | Newer versions are looked for at | [github.com/blablack/nine-strip](<https://github.com/blablack/nine-strip>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/nine-strip`, revision 3 |
+| Package | `klang/nine-strip`, revision 4 |
 
 ## Before it is installed
 

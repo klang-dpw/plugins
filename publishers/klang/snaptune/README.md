@@ -4,11 +4,9 @@
 
 **Pitch correction for vocals, from gentle to hard tune.**
 
-![A dark green window with key and scale choices on top, a tuner gauge and retune speed knob at left, a graph of sung and corrected notes at right and a row of knobs below.](<1/media/snaptune-0.webp>)
+![A dark green window with key and scale choices on top, a tuner gauge and retune knob at left, a pitch graph and a row of knobs.](<2/media/window.webp>)
 
-*Sung notes and corrected notes on the pitch graph*
-
-![The SnapTune window: a dark green panel with key and scale buttons on top, a tuner gauge and retune speed knob at left, a pitch graph at right and a row of knobs below.](<1/media/snaptune.webp>)
+*The graph draws what was sung as a dashed line and the output as solid.*
 
 For a voice that needs to sit in key, either without anyone noticing or with the robotic snap as an effect. Pick the key and how fast it pulls notes in.
 
@@ -16,11 +14,17 @@ A tuner gauge and a moving graph show what was sung and what comes out. It can s
 
 Studio mode keeps the voice’s character for mixing. Live mode answers much faster for monitoring while you record.
 
+## Hear it
+
+- **A cappella voice**: [without it](<2/media/deeper-voice-character-before.flac>), [with it](<2/media/a-cappella-voice.flac>). The voice jumps from note to note with a hard snap. Set to: Retune Speed Hard, Tracking 100 %, Key C, Scale Major Pentatonic.
+- **Deeper voice character**: [without it](<2/media/deeper-voice-character-before.flac>), [with it](<2/media/deeper-voice-character.flac>). Same notes, but the voice sounds like a bigger singer. Set to: Formant -4 st.
+
 ## Good for
 
-- A lead vocal that drifts off key
-- The stepped robot effect on a hook
-- Hearing yourself in tune while recording
+- Keeping a vocal quietly in key
+- The robotic snap as an effect
+- Monitoring tuned vocals while recording
+- Guiding notes from a MIDI keyboard
 
 ## What it offers
 
@@ -30,6 +34,17 @@ Studio mode keeps the voice’s character for mixing. Live mode answers much fas
 - Studio and Live modes
 - MIDI target notes
 - Keep or add vibrato
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Retune Speed | Slows the pull toward each note, for a gentler correction. |
+| Amount | Applies more of the pitch correction. |
+| Key | Sets the key that notes are pulled into. |
+| Scale | Chooses which notes the voice may land on. |
+| Humanize | Loosens the correction so the voice sounds less fixed. |
+| Formant | Shifts the character of the voice up without changing the notes. |
 
 ## Facts
 
@@ -51,7 +66,7 @@ Studio mode keeps the voice’s character for mixing. Live mode answers much fas
 | Looked at for what it does | A reviewer, version 2.6.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/snaptune`, revision 1 |
+| Package | `klang/snaptune`, revision 2 |
 
 ## Before it is installed
 

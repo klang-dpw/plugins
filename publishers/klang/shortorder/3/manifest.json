@@ -1,0 +1,308 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/shortorder",
+  "revision": 3,
+  "product": {
+    "name": "ShortOrder",
+    "maker": "Yacht Pockets",
+    "tagline": "Turns a guitar into a one-note synth that answers within a few milliseconds.",
+    "summary": "For playing synth leads and basses straight from a guitar without a special pickup. Each note snaps to the nearest semitone, and you can trade low range for a quicker response.",
+    "description": "A large knob sets the delay, and a picture of the neck shows which frets can be heard at that setting. Lower notes come back by dropping the voice by up to three octaves.\n\nThere are eight wave shapes, controls for how notes glide and fade, a freeze that holds recent notes into a chord, and harmony in a key you choose.",
+    "features": [
+      "Latency you set, shown in milliseconds",
+      "Fretboard view of the playable range",
+      "Eight wave shapes",
+      "Down to three octaves below",
+      "Chord freeze",
+      "Harmony in a chosen key"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Pitch"
+    ],
+    "notes": [
+      "Follows one note at a time. Use a clean, dry guitar signal tuned to A440.",
+      "A small buffer in your audio settings matters, or the host’s own delay hides the quick response.",
+      "The sound is mono, sent to both sides."
+    ],
+    "goodFor": [
+      "Synth leads played from an ordinary guitar",
+      "Synth basses without a special pickup",
+      "Holding notes as a chord to play over"
+    ],
+    "controls": [
+      {
+        "name": "Latency",
+        "does": "Answers faster, but fewer low notes can be heard."
+      },
+      {
+        "name": "Octave",
+        "does": "Sets how far the synth voice drops, up to three octaves."
+      },
+      {
+        "name": "Wave",
+        "does": "Steps through eight wave shapes for the synth voice."
+      },
+      {
+        "name": "Sustain",
+        "does": "Makes each synth note hold longer."
+      },
+      {
+        "name": "Retune",
+        "does": "Sets how quickly the pitch moves to a new note."
+      },
+      {
+        "name": "Chord",
+        "does": "Chooses single notes, a frozen chord or harmony in a key."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/duncanwold/ShortOrder"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/duncanwold/ShortOrder/blob/v1.1.1/LICENSE",
+      "https://github.com/duncanwold/ShortOrder/blob/v1.1.1/NOTICE",
+      "https://github.com/duncanwold/ShortOrder/blob/v1.1.1/THIRD-PARTY-NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Duncan Wold / Yacht Pockets",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Didact Gothic font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "dcde502d8a733423c01e004d25697a66cd84e9cc5011135c46c89a32c21586cb",
+      "bytes": 89252,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1280,
+      "alt": "A pale cream window with a large latency dial at upper left and a guitar neck of green and grey dots beside it. Below are buttons for note shape, wave shape, octave and chord.",
+      "caption": "Green dots on the neck show which frets are heard at the set latency.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5c831edeabda6df4a8aa62a8b77e767f5add5a10df43adbb3d7a135c729d3d8a",
+      "bytes": 301434,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Saw guitar lead",
+      "alt": "The guitar line comes out as a synth.",
+      "plugin": "ShortOrder",
+      "version": "1.1.1",
+      "settings": null,
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc"
+    },
+    {
+      "sha256": "55240d816e60bfc515c3c57700fb019ad489dd7e8b4ee3529b59c5befad88056",
+      "bytes": 227805,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Square wave bass",
+      "alt": "The same notes, two octaves down as a synth bass.",
+      "plugin": "ShortOrder",
+      "version": "1.1.1",
+      "settings": "Wave Square, Octave −2",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3642105",
+            "name": "Wave",
+            "value": 1,
+            "says": "Square"
+          },
+          {
+            "id": "1125333424",
+            "name": "Octave",
+            "value": 2,
+            "says": "−2"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53684f72:59706b74"
+      }
+    },
+    {
+      "sha256": "a5466bb4940d6d1b1e685b3605f4d5256141f69965ca472e02eb07229fb34d04",
+      "bytes": 215058,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Frozen chord",
+      "alt": "Recent notes hang on together as a chord.",
+      "plugin": "ShortOrder",
+      "version": "1.1.1",
+      "settings": "Chord Freeze, Wave Triangle",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1106674102",
+            "name": "Chord",
+            "value": 1,
+            "says": "Freeze"
+          },
+          {
+            "id": "3642105",
+            "name": "Wave",
+            "value": 3,
+            "says": "Triangle"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53684f72:59706b74"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-11-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ShortOrder",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ShortOrder.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 8943175,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:53684f72:59706b74",
+            "name": "ShortOrder",
+            "plugin": "ShortOrder"
+          }
+        ]
+      },
+      {
+        "name": "ShortOrder.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9020461,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb59706b7453684f72",
+            "name": "ShortOrder",
+            "plugin": "ShortOrder"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 14984516,
+          "sha256": "63dfaa167e752bfd7aef4298c8bc2a9f6cc516d9ae70bd958ebddf748bbb92dd",
+          "url": "https://github.com/duncanwold/ShortOrder/releases/download/v1.1.1/ShortOrder-1.1.1-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ShortOrder.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "HK2765M45G"
+        },
+        {
+          "bundle": "ShortOrder.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "HK2765M45G"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/duncanwold/ShortOrder",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/duncanwold/ShortOrder"
+      }
+    ]
+  }
+}

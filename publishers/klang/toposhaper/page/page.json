@@ -26,7 +26,7 @@
       "Distortion that keeps a sound's outline",
       "Gentle roundness on a synth line",
       "Turning fine detail into texture",
-      "Ruining a loop by hand-drawn curve"
+      "Wrecking a loop with a curve you draw"
     ],
     "controls": [
       {
@@ -67,27 +67,26 @@
   ],
   "sounds": [
     {
-      "title": "Analogue line",
-      "listen": "The tone changes while the line keeps its outline.",
+      "title": "Clean guitar",
+      "listen": "The clean guitar turns rough and buzzing.",
       "set": [
-        "Threshold=0.30"
+        "Threshold=0.01"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
-          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
         },
         "from": 0,
-        "seconds": 7.27,
-        "bpm": 132,
-        "credit": "Software-Entwicklungskit (CC0)"
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
       }
     },
     {
       "title": "Dry bass",
-      "listen": "New edge grows on the bass notes.",
+      "listen": "The clean bass gains a rasping edge.",
       "set": [
-        "Threshold=0.05"
+        "Threshold=0.01"
       ],
       "play": {
         "sound": {

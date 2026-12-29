@@ -4,20 +4,20 @@
 
 **A delay that grows like a tree, one branch at a time.**
 
-![A dark blue window with two trees of numbered purple and orange circles under soft coloured bands, an Insanity slider, and a table of settings for each node.](<4/media/window.webp>)
+![A dark blue window with two trees of numbered purple and orange circles under soft coloured bands, an Insanity slider, and a table of settings for each node.](<5/media/window.webp>)
 
 *Each numbered circle is one delay line, and the table below lists its settings.*
 
-A delay made from an expandable tree of delay lines, where every node has its own time, feedback, pan, filter, distortion and pitch.
+For echoes that turn into patterns of their own. Start with two nodes, let them branch, and give each its own time, pan, filter, pitch and dirt.
 
 ChowMatrix starts with two nodes. Give one a child and its echoes feed the next, and soon a simple tap turns into a pattern nobody would have programmed on purpose. Drag nodes to set time and position.
 
-The insanity control modulates everything by the amount the name suggests, and randomize is there for when you run out of ideas. Solo and mute make sense of it afterwards.
+The insanity control makes everything move, as wildly as its name suggests, and randomize is there for when you run out of ideas. Solo and mute make sense of it afterwards.
 
 ## Hear it
 
-- **Dry groove**: [without it](<4/media/dry-groove-before.flac>), [with it](<4/media/dry-groove.flac>). Echoes follow the drum hits and fill the space between them. Set to: Wet -6 dB.
-- **Guitar echoes**: [without it](<4/media/guitar-echoes-before.flac>), [with it](<4/media/guitar-echoes.flac>). Each guitar phrase is repeated behind the playing. Set to: Wet -6 dB.
+- **Dry groove**: [without it](<5/media/dry-groove-before.flac>), [with it](<5/media/dry-groove.flac>). Echoes follow the drum hits and fill the space between them. Set to: Wet -6 dB.
+- **Guitar echoes**: [without it](<5/media/guitar-echoes-before.flac>), [with it](<5/media/guitar-echoes.flac>). Each guitar phrase is repeated behind the playing. Set to: Wet -6 dB.
 
 ## See it
 
@@ -66,7 +66,7 @@ The insanity control modulates everything by the amount the name suggests, and r
 | Looked at for what it does | A reviewer, version 1.3.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/chow-matrix`, revision 4 |
+| Package | `klang/chow-matrix`, revision 5 |
 
 ## Good to know
 

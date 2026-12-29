@@ -1,0 +1,298 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chameleon",
+  "revision": 5,
+  "product": {
+    "name": "Chameleon",
+    "maker": "GuitarML",
+    "tagline": "A vintage-style amp head with clean, crunch and higher-gain channels.",
+    "summary": "For plugging a guitar straight in and getting on with it. Green is clean, gold is crunchy and red has the most gain, all with one set of the usual amp knobs.",
+    "description": "Chameleon does not ask you to pick from a collection of amp models. It offers one amp with three voices and a conventional front panel: gain, bass, middle, treble, presence and master. Choose a colour and play.\n\nAdd a cabinet after it, or load one inside the plugin, and it sits comfortably at the start of a guitar chain.",
+    "features": [
+      "Red, gold and green channels",
+      "Gain, three-band tone, presence and master",
+      "Neural network core",
+      "Cabinet impulse response support",
+      "Light on the processor"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Playing a guitar DI through an amp",
+      "Rhythm parts that need some crunch",
+      "Starting a guitar chain before a cabinet"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Drives the amp harder for more distortion."
+      },
+      {
+        "name": "Bass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Mid",
+        "does": "Brings the middle of the guitar forward."
+      },
+      {
+        "name": "Treble",
+        "does": "Makes the top end brighter."
+      },
+      {
+        "name": "Presence",
+        "does": "Adds more edge in the upper range."
+      },
+      {
+        "name": "Master",
+        "does": "Raises the amp's overall level."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://guitarml.com/",
+    "manual": null,
+    "source": "https://github.com/GuitarML/Chameleon",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=SIOZlmnDSAw",
+        "title": "A walk through the three voices, then playing through them",
+        "by": "Amner Hunter",
+        "language": "en",
+        "start": 95
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/GuitarML/Chameleon/blob/v1.2.0/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "2eca038b7436004b1f8f8ac2b634c183abaf88fbbf3557822215df1eeacd7506",
+      "bytes": 192732,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1548,
+      "height": 586,
+      "alt": "An amp head with tweed-like edges, a black control strip with a three-way switch marked red, gold and green, six black knobs, the name Chameleon, a red light and a crosshatched grille cloth below.",
+      "caption": "The switch at the left picks red, gold or green; the six knobs sit beside it.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "bytes": 266252,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ca800ac6f01f61cd93ce2b41813ec1119e16d51ff7b95e14a32ba74dc5e11aec",
+      "bytes": 508371,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Crunchy strum",
+      "alt": "The clean guitar picks up distortion from the amp.",
+      "plugin": "Chameleon",
+      "version": "1.2.0",
+      "settings": "Gain 0.8",
+      "matched": true,
+      "before": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3165055",
+            "name": "Gain",
+            "value": 0.7999999523162842,
+            "says": "0.80"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:43686d33:47744d4c"
+      }
+    },
+    {
+      "sha256": "39e332d7a8dbd76d98bb629812c5f4deab1a6ea3cc26277c8bd61cb94d14f7fe",
+      "bytes": 260901,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5075365d2f3cdc6ca4cda4928da16707bcabf68f86c49acb6d077c253518a3c8",
+      "bytes": 505436,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Bright picking",
+      "alt": "Low gain with more treble and presence.",
+      "plugin": "Chameleon",
+      "version": "1.2.0",
+      "settings": "Gain 0.25, Treble 5, Presence 4, Bass -3",
+      "matched": true,
+      "before": "39e332d7a8dbd76d98bb629812c5f4deab1a6ea3cc26277c8bd61cb94d14f7fe",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3165055",
+            "name": "Gain",
+            "value": 0.25,
+            "says": "0.25"
+          },
+          {
+            "id": "1281885780",
+            "name": "Treble",
+            "value": 0.8125,
+            "says": "5.00"
+          },
+          {
+            "id": "870817019",
+            "name": "Presence",
+            "value": 0.75,
+            "says": "4.00"
+          },
+          {
+            "id": "3016415",
+            "name": "Bass",
+            "value": 0.3125,
+            "says": "-3.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:43686d33:47744d4c"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "publishedAt": "2022-08-30",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Chameleon",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Chameleon.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 9911074,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:43686d33:47744d4c",
+            "name": "Chameleon",
+            "plugin": "Chameleon"
+          }
+        ]
+      },
+      {
+        "name": "Chameleon.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 9991515,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb47744d4c43686d33",
+            "name": "Chameleon",
+            "plugin": "Chameleon"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 14747494,
+          "sha256": "9387fb1f0d5f4efe26dcb7d179dbd0a29ec96f976643be0b551dc0a56125739e",
+          "url": "https://github.com/GuitarML/Chameleon/releases/download/v1.2.0/Install-Chameleon-v1.2-Mac.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Chameleon.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LCGWC48238"
+        },
+        {
+          "bundle": "Chameleon.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LCGWC48238"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/GuitarML/Chameleon",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/GuitarML/Chameleon"
+      }
+    ]
+  }
+}

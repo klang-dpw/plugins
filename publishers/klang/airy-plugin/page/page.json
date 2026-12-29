@@ -12,7 +12,7 @@
       "Built-in de-esser",
       "Width above a chosen frequency",
       "Mix and output controls",
-      "Window from 70 to 200 percent"
+      "Resizable window, from 70 to 200%"
     ],
     "categories": [
       "Vocals",
@@ -21,7 +21,7 @@
       "Stereo"
     ],
     "notes": [
-      "On a mono vocal the width needs a stereo track or bus to be heard."
+      "To hear the width on a mono vocal, put Airy on a stereo track or bus."
     ],
     "goodFor": [
       "Vocals that sound dull",
@@ -77,11 +77,13 @@
   "sounds": [
     {
       "title": "Solo voice",
-      "listen": "The voice comes forward with a brighter top, the esses held.",
+      "listen": "Breath and consonants come forward.",
       "set": [
-        "Air=+9.0 dB",
-        "Sparkle=60%",
-        "De-ess=55%"
+        "Air=+12.0 dB",
+        "Air Freq=8.0 kHz",
+        "Sparkle=100%",
+        "Drive=70%",
+        "De-ess=0%"
       ],
       "play": {
         "sound": {
@@ -94,23 +96,25 @@
       }
     },
     {
-      "title": "Clean guitar",
-      "listen": "Tape-style overtones add brightness to the strings.",
+      "title": "Dry groove",
+      "listen": "The hats and the snare open up at the top.",
       "set": [
-        "Saturation=Tape",
+        "Air=+12.0 dB",
+        "Air Freq=8.0 kHz",
         "Sparkle=100%",
-        "Drive=100%",
         "Focus=3.0 kHz",
-        "Air=+12.0 dB"
+        "Drive=100%",
+        "De-ess=0%"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
-          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
         },
         "from": 0,
-        "seconds": 7,
-        "credit": "loudernoises (CC0)"
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
       }
     }
   ]

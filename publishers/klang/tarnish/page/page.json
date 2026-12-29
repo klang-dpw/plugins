@@ -94,7 +94,7 @@
       "role": "interface",
       "alt": "A brown panel with a radio dial, a signal meter and a loudspeaker grille.",
       "credit": "Audio Tools (AGPL-3.0)",
-      "caption": "And an old radio."
+      "caption": "With AM radio chosen, an old radio is shown."
     }
   ],
   "sounds": [
@@ -135,22 +135,22 @@
     },
     {
       "title": "Old record",
-      "listen": "Crackle and scratches run over the drums.",
+      "listen": "Crackle and scratches lie over a duller orchestra.",
       "set": [
         "Machine=Vinyl",
         "Crackle=90.0000000",
         "Scratches=3",
-        "Wear=80.0000000"
+        "Wear=90.0000000",
+        "Wow=0.8000000"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
-          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+          "url": "https://klang-samples.dahlbom.io/files/ad9081d02a8ae8879910b386095485dd03766a117841a3a4d3d6197614b71dc3.flac",
+          "sha256": "ad9081d02a8ae8879910b386095485dd03766a117841a3a4d3d6197614b71dc3"
         },
         "from": 0,
-        "seconds": 5.33,
-        "bpm": 90,
-        "credit": "wilhelm_tranberg (CC0)"
+        "seconds": 7,
+        "credit": "Musopen (public domain)"
       }
     }
   ]

@@ -4,11 +4,9 @@
 
 **A rare Australian valve amp of the 1960s, rebuilt from its circuit drawings.**
 
-![A cream control panel with three large green knobs, circuit buttons and input and output knobs, a name badge, and a lower panel for cabinet and room files, framed by ferns.](<1/media/bracken-40-0.webp>)
+![A cream amp panel with three large dark green knobs, three circuit buttons and two small knobs, above a green cabinet panel, framed by ferns.](<2/media/window.webp>)
 
-*The amp panel with its cab and room*
-
-![The Bracken 40 window: a cream amp panel with green knobs over a woven front with ferns and a cabinet and room section.](<1/media/bracken-40.webp>)
+*The large knobs are Volume, Treble and Bass; cabinet and room files load below.*
 
 For warm valve guitar tones from an amp few people have heard. Volume, Treble and Bass, two inputs and three versions of the circuit, with a cabinet and a studio room to play through.
 
@@ -16,11 +14,17 @@ The Bass input is fuller and breaks up sooner, Rhythm is leaner and brighter. Vi
 
 Small neural networks trained on a full circuit simulation make it light enough to play live, and a lamp switches in the simulation itself for mixing. Load one or two cabinet impulse responses, or use the built in cab.
 
+## Hear it
+
+- **Driven electric guitar**: [without it](<2/media/rhythm-input-guitar-before.flac>), [with it](<2/media/driven-electric-guitar.flac>). The clean guitar breaks up through the amp. Set to: Input Bass, Circuit Vintage, Volume 8, Treble 6.5.
+- **Rhythm input guitar**: [without it](<2/media/rhythm-input-guitar-before.flac>), [with it](<2/media/rhythm-input-guitar.flac>). A leaner, brighter tone with a room around it. Set to: Input Rhythm, Volume 5, Treble 7, Room 40.
+
 ## Good for
 
-- Clean and edge of breakup electric guitar
-- A saggy, compressed lead at high volume
-- Guitar tracks that want their own cabinet impulse responses
+- Warm valve tones for electric guitar
+- Breaking up a clean direct guitar
+- Comparing three versions of one circuit
+- Playing through a cabinet and studio room
 
 ## What it offers
 
@@ -30,6 +34,17 @@ Small neural networks trained on a full circuit simulation make it light enough 
 - Built in cab, or blend two impulse responses
 - Studio room sound and a tuner
 - Four skins and a resizable window
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Volume | Drives the amp louder and further into breakup. |
+| Treble | Brings up the highs. |
+| Bass | Brings up the low end. |
+| Input | Switches between the fuller Bass input and leaner Rhythm input. |
+| Circuit | Chooses the Vintage, Cream or Modern version of the circuit. |
+| Room | Adds more of the studio room sound. |
 
 ## Facts
 
@@ -48,7 +63,7 @@ Small neural networks trained on a full circuit simulation make it light enough 
 | Looked at for what it does | A reviewer, version 0.4.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 83 MB |
-| Package | `klang/bracken-40`, revision 1 |
+| Package | `klang/bracken-40`, revision 2 |
 
 ## Before it is installed
 

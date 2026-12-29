@@ -31,11 +31,11 @@
       },
       {
         "name": "Drive",
-        "does": "Drives the pulse harder, from soft towards buzzy."
+        "does": "Pushes the pulse harder, from soft towards buzzy."
       },
       {
         "name": "Octave",
-        "does": "Moves the bass up by octaves."
+        "does": "Chooses the octave, down to two below."
       },
       {
         "name": "Glide",

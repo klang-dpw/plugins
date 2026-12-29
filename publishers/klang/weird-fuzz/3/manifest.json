@@ -1,0 +1,369 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/weird-fuzz",
+  "revision": 3,
+  "product": {
+    "name": "WEIRD FUZZ",
+    "maker": "SpaceKidLabs",
+    "tagline": "A fuzz that bends each cycle of the sound before it distorts it.",
+    "summary": "For guitars, basses and synths that should tear in an unusual way. The window is six big words, and you drag the words themselves to change the sound.",
+    "description": "First each cycle is bent in one of three ways: wound tight around one spot, restarted too early, or played forwards and then back. A light crunch with a choice of diodes comes after.\n\nThen you can run it all twice, reduce it to a single bit, or change the order of its folding and smearing. The loudness stays close to the dry sound whatever you do, so it is easy to try things.",
+    "features": [
+      "Three ways to bend a cycle",
+      "Light crunch with two diode choices",
+      "A second pass on a click",
+      "One-bit stage with its own rate",
+      "Loudness that stays put",
+      "Twelve presets and a random button"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Sound design",
+      "Guitar"
+    ],
+    "notes": [
+      "It delays the sound by about 55 ms, so don’t play through it. The host makes up for it.",
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending only the plugin’s name. To turn it off, click “Stop checking” on the notice that then appears."
+    ],
+    "goodFor": [
+      "Synth lines that should tear",
+      "Unusual fuzz on a bass",
+      "One-bit grit on a riff",
+      "Trying odd distortion at a steady loudness"
+    ],
+    "controls": [
+      {
+        "name": "Mode",
+        "does": "Picks how each cycle is bent before distorting."
+      },
+      {
+        "name": "Tight",
+        "does": "Winds each cycle tighter around one spot."
+      },
+      {
+        "name": "Crunch",
+        "does": "Adds more distortion."
+      },
+      {
+        "name": "Twice",
+        "does": "Runs the whole bend and crunch a second time."
+      },
+      {
+        "name": "1-Bit",
+        "does": "Reduces the sound to a single bit."
+      },
+      {
+        "name": "Restart Speed",
+        "does": "In Restart mode, restarts each cycle earlier."
+      },
+      {
+        "name": "Order",
+        "does": "Changes the order of the folding and smearing."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the fuzz."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/weird-fuzz",
+    "manual": "https://spacekidlabs.com/tools/weird-fuzz/manual",
+    "source": "https://github.com/SpacekidLabs/weird-fuzz",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=RYH_Si3jPO0",
+        "title": "Presets change and the wave below follows",
+        "by": "SpaceKidLabs",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/weird-fuzz/blob/v0.1.0/LICENSE",
+      "https://github.com/SpacekidLabs/weird-fuzz/blob/v0.1.0/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "2bdfb0249e462b690141a4631108cb6b9111766762f7373c8c1340a7ab9d8285",
+      "bytes": 35934,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 720,
+      "alt": "A cream window with huge black and pale grey words SPOT, CRUNCH, ×2, 1-BIT, ORDER and MIX, red handles on them, a black top bar and a red wave along the bottom.",
+      "caption": "Drag the big words themselves; the red handles show how far each is set.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "8a5786e4f8f09fdc2e1ad1c924f5a127749e7e6f736c1f09ffec1039a784b55f",
+      "bytes": 541983,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tearing synth",
+      "alt": "Each note tears into a buzzing edge.",
+      "plugin": "WEIRD FUZZ",
+      "version": "0.1.0",
+      "settings": "Crunch 16 dB",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "795678125",
+            "name": "Crunch",
+            "value": 0.8,
+            "says": "16.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:577a467a:53704b4c"
+      }
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "562ac6a76dbd4efb70f03912b598cc90721822f1900f0b60aa9c99bb9664777f",
+      "bytes": 193186,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Restarted bass",
+      "alt": "The bass takes on a new, bent tone.",
+      "plugin": "WEIRD FUZZ",
+      "version": "0.1.0",
+      "settings": "Mode Restart, Restart Speed 2.4x",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357091",
+            "name": "Mode",
+            "value": 0.99975,
+            "says": "Restart"
+          },
+          {
+            "id": "109641799",
+            "name": "Restart Speed",
+            "value": 0.683125,
+            "says": "2.40x"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:577a467a:53704b4c"
+      }
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7c9ebce6055ea2ed17335ee1704b43949cc9868a62f7e0edfbfb32b67d81b0c0",
+      "bytes": 335840,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "One-bit guitar",
+      "alt": "The guitar breaks into hard, square grit.",
+      "plugin": "WEIRD FUZZ",
+      "version": "0.1.0",
+      "settings": "1-Bit On, 1-Bit Rate 8 kHz",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "97549",
+            "name": "1-Bit",
+            "value": 0.750125,
+            "says": "On"
+          },
+          {
+            "id": "2045213549",
+            "name": "1-Bit Rate",
+            "value": 0.683125,
+            "says": "8.0 kHz"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:577a467a:53704b4c"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WEIRD FUZZ",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WEIRD FUZZ.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 9799730,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "com.spacekidlabs.weirdfuzz",
+            "name": "WEIRD FUZZ",
+            "plugin": "WEIRD FUZZ"
+          }
+        ]
+      },
+      {
+        "name": "WEIRD FUZZ.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 9800202,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:577a467a:53704b4c",
+            "name": "WEIRD FUZZ",
+            "plugin": "WEIRD FUZZ"
+          }
+        ]
+      },
+      {
+        "name": "WEIRD FUZZ.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9799730,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "53704b4c576569726446757a7a303031",
+            "name": "WEIRD FUZZ",
+            "plugin": "WEIRD FUZZ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 14460183,
+          "sha256": "d736fe292a6033d0d194ffb2870f94aba13f4a1ca832e2b0071b4f1a22713d8f",
+          "url": "https://github.com/SpacekidLabs/weird-fuzz/releases/download/v0.1.0/WEIRD-FUZZ-0.1.0-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WEIRD FUZZ.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "WEIRD FUZZ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "WEIRD FUZZ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/weird-fuzz",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/weird-fuzz"
+      }
+    ]
+  }
+}

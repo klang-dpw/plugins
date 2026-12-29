@@ -1,0 +1,313 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-distortion",
+  "revision": 4,
+  "product": {
+    "name": "JCBDistortion",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "A three-band distortion with eight shapes and a bit crusher.",
+    "summary": "For anything from mild grit to broken digital noise on drums, bass or synths. Split the sound into three bands and choose which one gets the treatment.",
+    "description": "Eight distortion shapes run from soft clipping to rectifying and fuzz, with drive, an asymmetry control, a tilt tone control and a resonant low-pass filter.\n\nA bit crusher and a downsampler add digital damage. A spectrum display with draggable band edges and a curve view show what is going on, and dry/wet keeps it in check.",
+    "features": [
+      "Eight distortion shapes",
+      "Three bands with solo",
+      "Tilt and resonant low-pass",
+      "Bit crusher and downsampler",
+      "Output ceiling and safety limiter",
+      "Spectrum and curve displays"
+    ],
+    "categories": [
+      "Effects",
+      "Distortion",
+      "Saturation",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "Drive goes to 50 times gain. Turn your monitors down before trying it.",
+      "Needs macOS 12 or later, though the maker’s page names an older version."
+    ],
+    "goodFor": [
+      "Mild grit on drums or bass",
+      "Breaking only one band of a synth",
+      "Turning a loop into broken digital noise"
+    ],
+    "controls": [
+      {
+        "name": "Band",
+        "does": "Chooses which of the three bands gets distorted."
+      },
+      {
+        "name": "Mode",
+        "does": "Steps through the eight distortion shapes."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the sound harder into the distortion."
+      },
+      {
+        "name": "Tilt",
+        "does": "Tips the tone balance of the sound."
+      },
+      {
+        "name": "Bits",
+        "does": "Keeps more bits, so the crushed sound gets less rough."
+      },
+      {
+        "name": "Downsample",
+        "does": "Makes the sound grainier by lowering its sample rate."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Brings up more of the damaged sound against the clean one."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBDistortion"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBDistortion/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "json-parser",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "3850d019adc5aaf8e91cc89b1ecef6efbbc55c0668574425e0246737d193dd74",
+      "bytes": 83634,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2520,
+      "height": 720,
+      "alt": "A wide purple and teal window with distortion knobs at the left, a spectrum graph in the middle, bit crusher knobs at the right, and level meters at both ends.",
+      "caption": "Distortion knobs are on the left, the bit crusher on the right, the spectrum between.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "9abfe3a7be4611a30da9c26668cdec965ad427972a40cea06333c31250c62545",
+      "bytes": 732023,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Gritty synth",
+      "alt": "The middle of the line turns rough.",
+      "plugin": "JCBDistortion",
+      "version": "1.0.1",
+      "settings": "Drive 12",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1713615693",
+            "name": "Drive",
+            "value": 0.22448979318141937,
+            "says": "12.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4535:436f6556"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "95a5d5f86d046d6aa79be62dab1b3769725b0ff1dee3db8bef60495fd84f87bd",
+      "bytes": 319978,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Crushed drums",
+      "alt": "The drums turn grainy and digital.",
+      "plugin": "JCBDistortion",
+      "version": "1.0.1",
+      "settings": "Bits On, Bits 5 bit, Downsample On, Downsample 20",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1236677916",
+            "name": "Bits On",
+            "value": 1,
+            "says": "1"
+          },
+          {
+            "id": "891092446",
+            "name": "Bits",
+            "value": 0.2142857164144516,
+            "says": "5 bit"
+          },
+          {
+            "id": "1675958236",
+            "name": "Downsample On",
+            "value": 1,
+            "says": "1"
+          },
+          {
+            "id": "690537438",
+            "name": "Downsample",
+            "value": 0.20000000298023224,
+            "says": "20"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4535:436f6556"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2025-11-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBDistortion",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBDistortion.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 26125971,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f4535:436f6556",
+            "name": "JCBDistortion",
+            "plugin": "JCBDistortion"
+          }
+        ]
+      },
+      {
+        "name": "JCBDistortion.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 26754358,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4535",
+            "name": "JCBDistortion",
+            "plugin": "JCBDistortion"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 35364750,
+          "sha256": "3e51dfe0e52697e7dbcf52de4f48f8724a97d5d96d0e8422e39ae2cf7b76a730",
+          "url": "https://github.com/cjitter/JCBDistortion/releases/download/v1.0.1/JCBDistortion-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBDistortion.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBDistortion.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBDistortion",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBDistortion"
+      }
+    ]
+  }
+}

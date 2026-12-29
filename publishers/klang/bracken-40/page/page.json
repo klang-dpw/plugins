@@ -1,0 +1,114 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Bracken 40",
+    "maker": "teebs-12",
+    "tagline": "A rare Australian valve amp of the 1960s, rebuilt from its circuit drawings.",
+    "summary": "For warm valve guitar tones from an amp few people have heard. Volume, Treble and Bass, two inputs and three versions of the circuit, with a cabinet and a studio room to play through.",
+    "description": "The Bass input is fuller and breaks up sooner, Rhythm is leaner and brighter. Vintage is the circuit as drawn, while Cream and Modern add part changes that keep it firmer and break up more gradually.\n\nSmall neural networks trained on a full circuit simulation make it light enough to play live, and a lamp switches in the simulation itself for mixing. Load one or two cabinet impulse responses, or use the built in cab.",
+    "features": [
+      "Volume, Treble and Bass with two inputs",
+      "Three circuit versions",
+      "Optional full circuit simulation",
+      "Built in cab, or blend two impulse responses",
+      "Studio room sound and a tuner",
+      "Four skins and a resizable window"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp"
+    ],
+    "notes": [
+      "It is modelled from drawings, not from a real amp, and several part values are estimates. Its maker calls it an interpretation.",
+      "The full circuit lamps use four to five times the processing, so they suit mixing better than live playing.",
+      "A good cabinet impulse response makes a large difference. The built in cab is a basic one."
+    ],
+    "goodFor": [
+      "Warm valve tones for electric guitar",
+      "Breaking up a clean direct guitar",
+      "Comparing three versions of one circuit",
+      "Playing through a cabinet and studio room"
+    ],
+    "controls": [
+      {
+        "name": "Volume",
+        "does": "Drives the amp louder and further into breakup."
+      },
+      {
+        "name": "Treble",
+        "does": "Brings up the highs."
+      },
+      {
+        "name": "Bass",
+        "does": "Brings up the low end."
+      },
+      {
+        "name": "Input",
+        "does": "Switches between the fuller Bass input and leaner Rhythm input."
+      },
+      {
+        "name": "Circuit",
+        "does": "Chooses the Vintage, Cream or Modern version of the circuit."
+      },
+      {
+        "name": "Room",
+        "does": "Adds more of the studio room sound."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/teebs-12/bracken-40"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A cream amp panel with three large dark green knobs, three circuit buttons and two small knobs, above a green cabinet panel, framed by ferns.",
+      "credit": "teebs-12 (AGPL-3.0)",
+      "caption": "The large knobs are Volume, Treble and Bass; cabinet and room files load below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Driven electric guitar",
+      "listen": "The clean guitar breaks up through the amp.",
+      "set": [
+        "Input=Bass",
+        "Circuit=Vintage",
+        "Volume=8.0",
+        "Treble=6.5"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Rhythm input guitar",
+      "listen": "A leaner, brighter tone with a room around it.",
+      "set": [
+        "Input=Rhythm",
+        "Volume=5.0",
+        "Treble=7.0",
+        "Room=40"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

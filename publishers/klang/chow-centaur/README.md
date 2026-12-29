@@ -2,13 +2,13 @@
 
 # ChowCentaur
 
-**A famously transparent overdrive pedal, modelled three ways.**
+**An overdrive pedal studied twice: as a circuit, and as a neural network.**
 
-![A mustard yellow window with three large grey knobs with blue arcs, labelled Gain, Tone and Level. Three buttons stand at the right and a black rectangle at the top right.](<4/media/window.webp>)
+![A mustard yellow window with three large grey knobs with blue arcs, labelled Gain, Tone and Level. Three buttons stand at the right and a black rectangle at the top right.](<5/media/window.webp>)
 
 *Gain, tone and level sit in a row; the menu at right picks the model.*
 
-An overdrive modelled on a sought-after guitar pedal, with three knobs and a switch between circuit modelling and a neural network.
+For thickening a guitar without hiding it, or turning the gain up for a smooth, mid-forward lead. Set gain, tone and level as on the pedal, and compare the two models from one menu.
 
 ChowCentaur has the three knobs of the pedal it studies: gain, tone and level. At low gain it fattens without hiding the guitar, and higher up it turns into a smooth, mid-forward drive.
 
@@ -16,8 +16,8 @@ The model began as a university project and can run as a traditional circuit sim
 
 ## Hear it
 
-- **Fattened clean guitar**: [without it](<4/media/smooth-driven-guitar-before.flac>), [with it](<4/media/fattened-clean-guitar.flac>). The notes get thicker while the picking stays clear. Set to: Gain 0.35, Treble 0.6.
-- **Smooth driven guitar**: [without it](<4/media/smooth-driven-guitar-before.flac>), [with it](<4/media/smooth-driven-guitar.flac>). With the gain right up, the notes turn into overdrive. Set to: Gain 1.
+- **Fattened clean guitar**: [without it](<5/media/smooth-driven-guitar-before.flac>), [with it](<5/media/fattened-clean-guitar.flac>). The notes get thicker while the picking stays clear. Set to: Gain 0.35, Treble 0.6.
+- **Smooth driven guitar**: [without it](<5/media/smooth-driven-guitar-before.flac>), [with it](<5/media/smooth-driven-guitar.flac>). With the gain right up, the notes turn into overdrive. Set to: Gain 1.
 
 ## See it
 
@@ -63,7 +63,7 @@ The model began as a university project and can run as a traditional circuit sim
 | Newer versions are looked for at | [github.com/jatinchowdhury18/KlonCentaur](<https://github.com/jatinchowdhury18/KlonCentaur>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/chow-centaur`, revision 4 |
+| Package | `klang/chow-centaur`, revision 5 |
 
 ## Without an installer
 

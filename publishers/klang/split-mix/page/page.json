@@ -77,6 +77,13 @@
       "alt": "A dark window with amp, room send and room controls at the left, a waveform scope on top, three tall bars in green, orange and blue and level meters at both sides.",
       "credit": "Klang",
       "caption": "The three bars in the middle blend clean, amp and room; amp and room settings sit left."
+    },
+    {
+      "file": "light.webp",
+      "role": "interface",
+      "alt": "The window in white: amp, room send and room at the left, coloured waves on top, and three bars in green, orange and blue in the middle.",
+      "credit": "Noise Meld (AGPL-3.0)",
+      "caption": "It comes in white, too."
     }
   ],
   "sounds": [
@@ -101,13 +108,15 @@
       }
     },
     {
-      "title": "Drums in garage",
-      "listen": "The dry machine moves into a room.",
+      "title": "Drums in a garage",
+      "listen": "The dry beat now stands in a hard, boxy room.",
       "set": [
         "Built-in room=Garage",
         "Room send clean=100%",
-        "Room level=60%",
-        "Amp level=30%"
+        "Room level=100%",
+        "Clean level=40%",
+        "Room size=80%",
+        "Amp mute=On"
       ],
       "play": {
         "sound": {

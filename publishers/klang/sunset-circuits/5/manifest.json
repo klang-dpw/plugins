@@ -1,0 +1,409 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/sunset-circuits",
+  "revision": 5,
+  "product": {
+    "name": "Sunset Circuits",
+    "maker": "Dusk Audio",
+    "tagline": "Six kinds of vintage synthesizer behind one panel.",
+    "summary": "For warm pads in one song and a squelching bass line in the next. Six buttons along the top each turn it into another instrument, from an early polysynth to glassy digital FM.",
+    "description": "Each of the six has its own sound engine, its own colours and the controls that made its kind special, such as a wide chorus, a patchable filter or a bass pattern with slides. The rest of the panel stays where it is, so what you learn on one helps on the others.\n\nBelow them all lie an arpeggiator, a table for routing movement from anything to anything, and drive, chorus, delay and reverb.",
+    "features": [
+      "Six engines, from subtractive to four-operator FM",
+      "Factory presets for every engine",
+      "Arpeggiator, and a pattern sequencer for bass lines",
+      "Eight free modulation routes",
+      "Drive, chorus, delay and reverb",
+      "Up to four times oversampling"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "FM"
+    ],
+    "notes": [
+      "The Chord setting of its arpeggiator still plays one note at a time.",
+      "Its VST3 and CLAP call themselves version 1.0."
+    ],
+    "goodFor": [
+      "Warm analog-style pads",
+      "Squelching bass lines with slides",
+      "Glassy digital bells",
+      "Trying several kinds of synth in one"
+    ],
+    "controls": [
+      {
+        "name": "Filter Cutoff",
+        "does": "Opens the filter and makes the sound brighter."
+      },
+      {
+        "name": "Filter Resonance",
+        "does": "Sharpens the peak at the filter's edge."
+      },
+      {
+        "name": "Filter Env Amt",
+        "does": "Lets the filter envelope move the cutoff further."
+      },
+      {
+        "name": "Amp Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Amp Release",
+        "does": "Lets notes ring longer after the keys are released."
+      },
+      {
+        "name": "Drive Amount",
+        "does": "Adds more drive and grit."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb around the sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://duskaudio.com/",
+    "manual": "https://github.com/dusk-audio/dusk-audio-plugins/blob/sunset-circuits-v1.1.0/manuals/sunset-circuits.md",
+    "source": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=067UfWx2mUE",
+        "title": "Keys played while the synthesizer types and presets change",
+        "by": "astroboy",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dusk-audio/dusk-audio-plugins/blob/sunset-circuits-v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "8265e714bce994d86bc0ae3529a59ff0b84a8427a3168486fe080b7774164c2a",
+      "bytes": 89418,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 780,
+      "alt": "A charcoal panel with six mode buttons on top, red and blue section headings, a large filter cutoff knob, a green scope, effects and a keyboard below.",
+      "caption": "The six buttons along the top turn the panel into different kinds of synthesizer.",
+      "credit": "Dusk Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "c0fca6103ca505010bd9e0964ea290ae84ce2a55548da4dc39edc93b13886e7c",
+      "bytes": 112548,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 780,
+      "alt": "The synth in dark green and turquoise, with a grid of operator knobs at the left.",
+      "caption": "Prism mode makes its sounds with FM.",
+      "credit": "Dusk Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "9249ec43b1d03a99411c374f5983744040327da14bb3345df53d7233b3eae6d0",
+      "bytes": 81374,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 780,
+      "alt": "The synth in pale grey and orange, with a pattern grid along the bottom.",
+      "caption": "Acid mode has one voice, and a pattern with slides and accents.",
+      "credit": "Dusk Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "008e3706f3241be99dbba9d6f6d668e00ad418331ad3f6a69ac5dec201552861",
+      "bytes": 53850,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1240,
+      "height": 780,
+      "alt": "A dark list of 56 presets in four columns, with coloured labels for their mode.",
+      "caption": "The preset browser: the colour tells the mode.",
+      "credit": "Dusk Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "d59271c6af09303e4146844803b4bbe1a0eb7e8d6fd9253c45e54eabda43bc62",
+      "bytes": 900546,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Analog string bed",
+      "alt": "Long chords swell and move by steps.",
+      "plugin": "Sunset Circuits",
+      "version": "1.1.0",
+      "settings": "Analog Strings",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "Analog Strings",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44735343:4475736b"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "28290334d285fc16e86739f81766615f3a10845d3589c49592f31f66e2554eca",
+      "bytes": 291777,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 365714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Squelching acid line",
+      "alt": "The filter chirps on accents and notes slide.",
+      "plugin": "Sunset Circuits",
+      "version": "1.1.0",
+      "settings": "Acid Squelch",
+      "matched": true,
+      "before": null,
+      "notes": "57a2b53959f384fde586f1585de62cde9d58d7f57b645526296f93bbd2f0303f",
+      "start": {
+        "program": "Acid Squelch",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44735343:4475736b"
+      }
+    },
+    {
+      "sha256": "57a2b53959f384fde586f1585de62cde9d58d7f57b645526296f93bbd2f0303f",
+      "bytes": 565,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "7e69e67e87985da0012a82aa0c8c1a071fdfa57c13aadf239dcfdc2f3518a04c",
+      "bytes": 1063846,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Glass chimes",
+      "alt": "High notes ring out one after another.",
+      "plugin": "Sunset Circuits",
+      "version": "1.1.0",
+      "settings": "Glass Bells",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": "Glass Bells",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44735343:4475736b"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "sunset-circuits-v1.1.0",
+    "publishedAt": "2026-11-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Sunset Circuits",
+        "kind": "instrument",
+        "presets": {
+          "count": 54,
+          "names": [
+            "Neon Nights",
+            "Glass Highway",
+            "Velvet Fog",
+            "Sunset Strip",
+            "Crystal Rain",
+            "Brass Section",
+            "Wooden Keys",
+            "Poly Mod Bells",
+            "Dark Oracle",
+            "Stab Machine",
+            "Pulsing Darkness",
+            "Acid Squelch",
+            "Screaming Lead",
+            "Sub Thunder",
+            "Sync Sweep",
+            "Upside Down",
+            "Sci-Fi Computer",
+            "Horror Drone",
+            "Voltage Ghost",
+            "Retro Sequence",
+            "Midnight Drive",
+            "Starfield",
+            "Poly Brass",
+            "Glass Bells"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "sunset-circuits.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 5959591,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "com.duskaudio.sunset-circuits",
+            "name": "Sunset Circuits",
+            "plugin": "Sunset Circuits"
+          }
+        ]
+      },
+      {
+        "name": "sunset-circuits.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 6049002,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:44735343:4475736b",
+            "name": "Sunset Circuits",
+            "plugin": "Sunset Circuits"
+          }
+        ]
+      },
+      {
+        "name": "sunset-circuits.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 6046887,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c63435373446b737544",
+            "name": "Sunset Circuits",
+            "plugin": "Sunset Circuits"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 11874583,
+          "sha256": "f90f0b1db6e858c5a94430ca09bd05d85a50df82413d806f23e87cb45446d9b3",
+          "url": "https://github.com/dusk-audio/dusk-audio-plugins/releases/download/sunset-circuits-v1.1.0/sunset-circuits-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "sunset-circuits.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "sunset-circuits.clap",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "sunset-circuits.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "sunset-circuits.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "sunset-circuits.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dusk-audio/dusk-audio-plugins",
+    "tagPrefix": "sunset-circuits-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dusk-audio/dusk-audio-plugins"
+      }
+    ]
+  }
+}

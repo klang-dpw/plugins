@@ -68,7 +68,15 @@
   "links": {
     "website": "https://spacekidlabs.com/tools/weird-fuzz",
     "manual": "https://spacekidlabs.com/tools/weird-fuzz/manual",
-    "source": "https://github.com/SpacekidLabs/weird-fuzz"
+    "source": "https://github.com/SpacekidLabs/weird-fuzz",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=RYH_Si3jPO0",
+        "title": "Presets change and the wave below follows",
+        "by": "SpaceKidLabs",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

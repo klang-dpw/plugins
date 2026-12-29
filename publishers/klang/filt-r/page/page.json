@@ -4,8 +4,8 @@
     "name": "FILT-R",
     "maker": "tiagolr",
     "tagline": "A filter with patterns you draw for cutoff and resonance.",
-    "summary": "An envelope-driven filter with many filter types and a paint-style editor for rhythmic cutoff and resonance movement.",
-    "description": "FILT-R turns a static sound into a rhythm. Draw the cutoff movement on a grid, choose a filter with the right attitude and let it run in sync with the host, or retrigger it from audio or MIDI.\n\nResonance has its own pattern, so peaks can land where you want them. A sequencer and a randomizer help when the grid is empty.",
+    "summary": "For turning a held chord or a flat loop into rhythm. Draw how the filter moves over the bar, draw the resonance too if you like, and let it follow the song or the playing.",
+    "description": "FILT-R turns a static sound into a rhythm. Draw the cutoff movement on a grid, choose a filter type and let it run in sync with the host, or retrigger it from audio or MIDI.\n\nResonance has its own pattern, so peaks can land where you want them. A sequencer and a randomizer help when the grid is empty.",
     "features": [
       "Many filter types and slopes",
       "Separate patterns for cutoff and resonance",
@@ -75,21 +75,25 @@
   ],
   "sounds": [
     {
-      "title": "Sweeping guitar",
-      "listen": "The filter opens and closes over the strumming.",
+      "title": "Sweeping arpeggio",
+      "listen": "A resonant filter opens and closes over the line.",
+      "program": "Waves 1",
       "set": [
         "Filter Type=Analog 24",
+        "Sync=Rate Hz",
+        "Rate Hz=0.52",
         "Resonance=0.5000000",
-        "Sync=1/2"
+        "Cutoff Offset=-0.12"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
-          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+          "url": "https://klang-samples.dahlbom.io/files/13767acc4bb2246d4fa49aadf94fc7264fd75dad713aa3b419b4159896c1ca3c.flac",
+          "sha256": "13767acc4bb2246d4fa49aadf94fc7264fd75dad713aa3b419b4159896c1ca3c"
         },
         "from": 0,
-        "seconds": 6.5,
-        "credit": "loudernoises (CC0)"
+        "seconds": 7.74,
+        "bpm": 124,
+        "credit": "Software-Entwicklungskit (CC0)"
       }
     },
     {

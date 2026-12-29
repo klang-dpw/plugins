@@ -4,8 +4,8 @@
     "name": "CloudReverb",
     "maker": "xunil-cloud",
     "tagline": "Huge, unusual spaces, with every stage of the reverb open to you.",
-    "summary": "An algorithmic reverb for huge and unusual spaces, with every stage of its delay network open to adjustment.",
-    "description": "CloudReverb continues an admired open algorithm for lush, modulated reverb. A multitap delay and early diffusion feed up to a dozen late delay lines, each modulated and filtered, and the route between stages is yours to change.\n\nIt rewards curiosity: small moves can turn a room into a drone. Start from a preset and change one section at a time.",
+    "summary": "For slow keys, guitars and lone notes that should bloom into a huge space, or a drone. Start from a preset and change one section at a time: the echoes, the diffusion, the late delays or the route between them.",
+    "description": "CloudReverb builds on an open algorithm for modulated reverb. A multitap delay and early diffusion feed up to a dozen late delay lines, each modulated and filtered, and the route between stages is yours to change.\n\nSmall moves can turn a room into a drone.",
     "features": [
       "Multitap delay and early diffusion",
       "Adjustable late delay lines with modulation",

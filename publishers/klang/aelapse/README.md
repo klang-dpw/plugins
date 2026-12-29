@@ -4,11 +4,11 @@
 
 **Tape echo and spring reverb, side by side in one calm window.**
 
-![A dark grey frame around a pale blue delay half and a pale pink reverb half, each with a large grey knob and several smaller ones. A drawing of coiled springs sits at the top right.](<5/media/window.webp>)
+![A dark grey frame around a pale blue delay half and a pale pink reverb half, each with a large grey knob and several smaller ones. A drawing of coiled springs sits at the top right.](<6/media/window.webp>)
 
 *Delay knobs sit on the blue side, reverb knobs on the pink, with the springs drawn at right.*
 
-A tape delay paired with a spring reverb, each with its own character controls, for anything from guitar ambience to dub-style throws.
+For guitars that need a place to sit, and for dub-style throws. Use the delay or the reverb alone, or run the echoes into the springs.
 
 Aelapse joins two old friends. The delay half has the wow, drive and gentle filtering of tape, with sync when you want it. The reverb half models a spring tank, with length, scatter and chaos for how wild the spring gets.
 
@@ -16,8 +16,8 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 
 ## Hear it
 
-- **Dub guitar echoes**: [without it](<5/media/spring-tank-guitar-before.flac>), [with it](<5/media/dub-guitar-echoes.flac>). Each phrase repeats behind itself, darker than the original. Set to: Delay Seconds 0.36, Delay Dry/Wet 40, Delay Feedback 65, Delay Lowpass 3000, Delay Drift 20, Reverb Active Off.
-- **Spring tank guitar**: [without it](<5/media/spring-tank-guitar-before.flac>), [with it](<5/media/spring-tank-guitar.flac>). The spring tail that follows the notes. Set to: Delay Dry/Wet 0, Reverb Dry/Wet 45, Reverb Decay 4.
+- **Dub guitar echoes**: [without it](<6/media/spring-tank-guitar-before.flac>), [with it](<6/media/dub-guitar-echoes.flac>). Each phrase repeats behind itself, darker than the original. Set to: Delay Seconds 0.36, Delay Dry/Wet 40, Delay Feedback 65, Delay Lowpass 3000, Delay Drift 20, Reverb Active Off.
+- **Spring tank guitar**: [without it](<6/media/spring-tank-guitar-before.flac>), [with it](<6/media/spring-tank-guitar.flac>). The spring tail that follows the notes. Set to: Delay Dry/Wet 0, Reverb Dry/Wet 45, Reverb Decay 4.
 
 ## See it
 
@@ -65,7 +65,7 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 | Newer versions are looked for at | [github.com/smiarx/aelapse](<https://github.com/smiarx/aelapse>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/aelapse`, revision 5 |
+| Package | `klang/aelapse`, revision 6 |
 
 ## Before it is installed
 
@@ -73,7 +73,7 @@ Use either half alone or run the echoes into the springs. Small amounts give a g
 
 ## Good to know
 
-- The bundles of release 1.0.1 report version 1.0.0.
+- Its files call themselves 1.0.0, though this is release 1.0.1.
 
 ## Without an installer
 

@@ -2,22 +2,22 @@
 
 # WetReverb
 
-**A grainy old style digital reverb with five spaces.**
+**A grainy old-style digital reverb with five spaces.**
 
-![A tan hardware-style panel with green level meters for input and output, the name WetReverb in large dark letters, and five square numbered buttons with the first one lit.](<3/media/window.webp>)
+![A tan hardware-style panel with green level meters for input and output, the name WetReverb in large dark letters, and five square numbered buttons with the first one lit.](<4/media/window.webp>)
 
 *The five numbered buttons choose the space; the meters on top show input and output.*
 
 For reverb with the soft, slightly rough character of early digital units. Choose a room, plate, hall, cathedral or endless space and place it on a send.
 
-Inside it runs at a lower sample rate with 12 bit resolution and a little crosstalk, which gives the tail its texture.
+Inside it runs at a lower sample rate with 12-bit resolution and a little crosstalk, which gives the tail its texture.
 
 The controls are few and easy to read, with level meters and a window you can resize. It suits drums, voices and synths that want some age on them.
 
 ## Hear it
 
-- **Grainy plate voice**: [without it](<3/media/cathedral-voice-before.flac>), [with it](<3/media/grainy-plate-voice.flac>). Reverb only, no dry voice: a grainy plate tail. Set to: Reverb Mode Plate.
-- **Cathedral voice**: [without it](<3/media/cathedral-voice-before.flac>), [with it](<3/media/cathedral-voice.flac>). Reverb only: a much larger space around the voice. Set to: Reverb Mode Cathedral.
+- **Grainy plate voice**: [without it](<4/media/cathedral-voice-before.flac>), [with it](<4/media/grainy-plate-voice.flac>). Reverb only, no dry voice: a grainy plate tail. Set to: Reverb Mode Plate.
+- **Cathedral voice**: [without it](<4/media/cathedral-voice-before.flac>), [with it](<4/media/cathedral-voice.flac>). Reverb only: a much larger space around the voice. Set to: Reverb Mode Cathedral.
 
 ## Good for
 
@@ -28,7 +28,7 @@ The controls are few and easy to read, with level meters and a window you can re
 ## What it offers
 
 - Room, Plate, Hall, Cathedral and Cosmos modes
-- 12 bit character at 24 kHz
+- 12-bit character at 24 kHz
 - Slight stereo crosstalk
 - Level meters
 - Window scales from 50 to 125 percent
@@ -56,7 +56,7 @@ The controls are few and easy to read, with level meters and a window you can re
 | Newer versions are looked for at | [github.com/yonie/WetReverb](<https://github.com/yonie/WetReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/wetreverb`, revision 3 |
+| Package | `klang/wetreverb`, revision 4 |
 
 ## Good to know
 

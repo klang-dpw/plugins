@@ -2,13 +2,13 @@
 
 # ArSonVerb
 
-**A vocal reverb in bronze and green, with four kinds of room.**
+**A vocal reverb with four kinds of room that steps back while you sing.**
 
-![A brown window with a raised gold name. Framed groups hold brushed gold knobs with green arcs, one much larger than the rest, above a green readout.](<3/media/window.webp>)
+![A brown window with a raised gold name. Framed groups hold brushed gold knobs with green arcs, one much larger than the rest, above a green readout.](<4/media/window.webp>)
 
 *The large decay knob has the reverb's length under it; tone and space controls sit right.*
 
-For placing a singer inside the music instead of washing over the words. Pick classic, plate, chamber or hall, set how long it lasts, and let the reverb step back by itself while the voice is singing.
+For singers who should sit inside the music without reverb washing over the words. Pick classic, plate, chamber or hall, set how long it lasts, and let the reverb step back by itself while the voice is singing.
 
 Early reflections and the gap before the tail are set apart from its length, so words stay clear in a long space. High and low cuts and a damping control decide how dark it becomes as it fades.
 
@@ -16,14 +16,14 @@ A slow movement inside the tail keeps it from ringing. It works on mono and ster
 
 ## Hear it
 
-- **Solo voice**: [without it](<3/media/solo-voice-before.flac>), [with it](<3/media/solo-voice.flac>). The plate steps back while the voice sings, then rises. Set to: Algorithm Plate, Mix 0.4, Decay RT60 2.8 s, Duck amount 0.7, Pre-delay 50 ms.
-- **Soft piano**: [without it](<3/media/soft-piano-before.flac>), [with it](<3/media/soft-piano.flac>). A long hall hangs behind each note. Set to: Algorithm Hall, Mix 0.4, Decay RT60 5 s, Duck amount 0.
+- **Solo voice**: [without it](<4/media/solo-voice-before.flac>), [with it](<4/media/solo-voice.flac>). The plate steps back while the voice sings, then rises. Set to: Algorithm Plate, Mix 0.4, Decay RT60 2.8 s, Duck amount 0.7, Pre-delay 50 ms.
+- **Soft piano**: [without it](<4/media/soft-piano-before.flac>), [with it](<4/media/soft-piano.flac>). A long hall hangs behind each note. Set to: Algorithm Hall, Mix 0.4, Decay RT60 5 s, Duck amount 0.
 
 ## Good for
 
 - Placing a singer inside the music
 - Long halls where words must stay clear
-- A reverb that waits while you sing
+- Keeping a sung line clear of its own reverb
 
 ## What it offers
 
@@ -63,7 +63,7 @@ A slow movement inside the tail keeps it from ringing. It works on mono and ster
 | Newer versions are looked for at | [github.com/masarray/arsonverb](<https://github.com/masarray/arsonverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 22 MB |
-| Package | `klang/arsonverb`, revision 3 |
+| Package | `klang/arsonverb`, revision 4 |
 
 ## Before it is installed
 

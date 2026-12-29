@@ -4,7 +4,7 @@
     "name": "Aelapse",
     "maker": "smiarx",
     "tagline": "Tape echo and spring reverb, side by side in one calm window.",
-    "summary": "A tape delay paired with a spring reverb, each with its own character controls, for anything from guitar ambience to dub-style throws.",
+    "summary": "For guitars that need a place to sit, and for dub-style throws. Use the delay or the reverb alone, or run the echoes into the springs.",
     "description": "Aelapse joins two old friends. The delay half has the wow, drive and gentle filtering of tape, with sync when you want it. The reverb half models a spring tank, with length, scatter and chaos for how wild the spring gets.\n\nUse either half alone or run the echoes into the springs. Small amounts give a guitar a place to sit, and large ones turn a snare into an event.",
     "features": [
       "Tape delay with drift, drive and filters",
@@ -18,7 +18,7 @@
       "Reverb"
     ],
     "notes": [
-      "The bundles of release 1.0.1 report version 1.0.0."
+      "Its files call themselves 1.0.0, though this is release 1.0.1."
     ],
     "goodFor": [
       "Guitar ambience that needs a place to sit",

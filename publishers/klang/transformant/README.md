@@ -4,11 +4,11 @@
 
 **Make any sound speak in vowels, then wreck its voice.**
 
-![A tall black window with red lettering and a thin red frame. Round arc knobs for threshold, two vowels, oscillator speeds and depths, drive and dry/wet are joined by dashed red lines.](<3/media/window.webp>)
+![A tall black window with red lettering and a thin red frame. Round arc knobs for threshold, two vowels, oscillator speeds and depths, drive and dry/wet are joined by dashed red lines.](<4/media/window.webp>)
 
 *The two vowel knobs sit near the top, their oscillators below, then drive and mix.*
 
-A stereo formant filter that moves between vowels on each side, with oscillators for movement and a distortion stage for damage.
+For giving a synth or a guitar a mouth. Pick a vowel for the left and one for the right, let them sweep, and crush or drive the result.
 
 Transformant gives a synth or guitar a mouth. Pick a vowel for the left and one for the right, let the oscillators sweep between them, and the sound starts to talk.
 
@@ -16,8 +16,12 @@ Crush or drive the result before or after the filter. It turns one held note int
 
 ## Hear it
 
-- **Talking riff**: [without it](<3/media/talking-riff-before.flac>), [with it](<3/media/talking-riff.flac>). The riff opens and closes like a mouth. Set to: Vowel L LFO rate 1.5 Hz, Vowel L LFO depth 100 %, Dry/wet mix 100 %.
-- **Crushed synth**: [without it](<3/media/crushed-synth-before.flac>), [with it](<3/media/crushed-synth.flac>). Two sides talk at different speeds, with crushed edges. Set to: Vowel Sync Off, Vowel L LFO rate 0.8 Hz, Vowel R LFO rate 2.2 Hz, Distortion Type Bitcrusher, Drive 40 %, Dry/wet mix 100 %.
+- **Talking riff**: [without it](<4/media/talking-riff-before.flac>), [with it](<4/media/talking-riff.flac>). The riff opens and closes like a mouth. Set to: Vowel L LFO rate 1.5 Hz, Vowel L LFO depth 100 %, Dry/wet mix 100 %.
+- **Crushed synth**: [without it](<4/media/crushed-synth-before.flac>), [with it](<4/media/crushed-synth.flac>). Two sides talk at different speeds, with crushed edges. Set to: Vowel Sync Off, Vowel L LFO rate 0.8 Hz, Vowel R LFO rate 2.2 Hz, Distortion Type Bitcrusher, Drive 40 %, Dry/wet mix 100 %.
+
+## See it
+
+- [Vowel, motion and distortion controls are tried one after another](<https://www.youtube.com/watch?v=b-BqeHtqRYA>), by FREE PLUGINS FREE
 
 ## Good for
 
@@ -63,11 +67,11 @@ Crush or drive the result before or after the filter. It turns one held note int
 | Newer versions are looked for at | [github.com/igorski/transformant](<https://github.com/igorski/transformant>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/transformant`, revision 3 |
+| Package | `klang/transformant`, revision 4 |
 
 ## Good to know
 
-- The Audio Unit is published only inside an AUv3 app, which the catalog does not install.
+- Its Audio Unit comes only inside a separate app, which isn’t installed from here.
 
 ## Without an installer
 

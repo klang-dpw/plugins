@@ -4,8 +4,8 @@
     "name": "The Calm",
     "maker": "BetaRabbit",
     "tagline": "A sleepy octave pedal that leaps, stutters and rings.",
-    "summary": "For guitar parts that suddenly leap an octave and come back when you let go. Hold a switch and the pitch rises, grainy and slightly broken, then make it worse with three gentle-sounding knobs.",
-    "description": "Chill adds two detuned voices, from a soft chorus to real dissonance. Order makes the pitch wander and stutter, and Sloth rings like metal, or smears into an unsteady drone when the two are used together.\n\nThe switches can go one octave up or two, held or latched, and Rise sets how long the climb takes, in seconds or in time with the song. Everything can be played from a MIDI foot controller.",
+    "summary": "For guitar parts that suddenly leap an octave and come back when you let go. Hold a switch and the pitch rises, grainy and slightly broken, then make it worse with three gently named knobs.",
+    "description": "Chill adds two detuned voices, from a soft chorus to real dissonance. Order makes the pitch wander and stutter, and Sloth rings like metal. Use the two together and they smear into an unsteady drone.\n\nThe switches can go one octave up or two, held or latched, and Rise sets how long the climb takes, in seconds or in time with the song. Everything can be played from a MIDI foot controller.",
     "features": [
       "One or two octaves up, held or latched",
       "Rise time, free or in tempo",
@@ -21,7 +21,7 @@
       "Distortion"
     ],
     "notes": [
-      "It passes the dry sound until you hold UP or WAY UP. Right-click a switch to make it stay on.",
+      "You hear only the unchanged sound until you hold UP or WAY UP. Right-click a switch to make it stay on.",
       "The Audio Unit is a music effect, so some hosts list it under MIDI-controlled effects."
     ],
     "goodFor": [

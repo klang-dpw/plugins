@@ -4,15 +4,13 @@
 
 **A whole guitar and bass rig in one window: pedals, amps, cabinets and studio effects.**
 
-![A red fronted amp head on a wooden stage, with a preset bar above and a list of pedals to the right.](<1/media/openrig-0.webp>)
+![A black amp head with a red control panel and a row of silver knobs on a wooden stage, with a preset bar above and pedals listed right.](<2/media/window.webp>)
 
-*An amp head in the rig*
+*The amp stands on the stage; pedals, amps, cabs and racks are picked at right.*
 
-![A rack strobe tuner shown large, with the signal chain of pedals, amp and cabinet below and the gear list to the right.](<1/media/openrig-1.webp>)
+![A large rack strobe tuner with green bars, above a signal chain of pedals, amp and cabinet, with the gear list at the right.](<2/media/window-2.webp>)
 
-*The strobe tuner and the signal chain*
-
-![The OpenRig window: a large amp head in a room, the signal chain below it and a list of gear to the right.](<1/media/openrig.webp>)
+*The strip below the tuner shows the signal chain from guitar to cabinet.*
 
 Plug in, pick a preset and play, or drag pedals, amps, cabinets and microphones into your own chain. All the built in gear is its own design, and nothing needs to be downloaded.
 
@@ -20,12 +18,17 @@ You can split the signal between amps, keep a clean path around them and finish 
 
 For practice and the stage there is a looper, an 8 track recorder that can slow a song down, a strobe tuner and a mode for a MIDI pedalboard. Give it a recording of a lone guitar and it suggests the closest amp and cab.
 
+## Hear it
+
+- **Clean DI guitar**: [without it](<2/media/clean-di-guitar-before.flac>), [with it](<2/media/clean-di-guitar.flac>). The dry guitar goes through the rig as it opens.
+- **Dry bass line**: [without it](<2/media/dry-bass-line-before.flac>), [with it](<2/media/dry-bass-line.flac>). The direct bass gains the sound of the rig. Set to: Input Trim 6 dB.
+
 ## Good for
 
-- A guitar or bass straight into the computer
-- Building a two amp rig
-- Practising a solo at a slower speed
-- Playing live from a MIDI pedalboard
+- Building a guitar or bass rig
+- Practising with a looper and slowed songs
+- Playing neural amp captures you bring
+- Live sets with a MIDI pedalboard
 
 ## What it offers
 
@@ -35,6 +38,14 @@ For practice and the stage there is a looper, an 8 track recorder that can slow 
 - Looper and 8 track recorder
 - Strobe tuner and live mode
 - Finds a rig close to a recorded guitar
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Input Trim | Sends a stronger signal into the rig. |
+| Output Level | Makes the whole rig louder. |
+| Tuner Mute | Silences the output while the tuner is on. |
 
 ## Facts
 
@@ -55,7 +66,7 @@ For practice and the stage there is a looper, an 8 track recorder that can slow 
 | Looked at for what it does | A reviewer, version 1.0.3 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 229 MB |
-| Package | `klang/openrig`, revision 1 |
+| Package | `klang/openrig`, revision 2 |
 
 ## Before it is installed
 

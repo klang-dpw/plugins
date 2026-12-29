@@ -4,9 +4,13 @@
 
 **Moves the notes of a finished sound into your key.**
 
-![A light window with a large colour wheel of the twelve notes at the left, the key in its centre. At the right are two big rings, In Key and Color, small round knobs, a rainbow range bar and two level knobs.](<3/media/window.webp>)
+![A dark window with a large colour wheel of the twelve notes at the left, the key in its centre. At the right are two big rings, In Key and Color, small round knobs, a rainbow range bar and two level knobs.](<4/media/window.webp>)
 
 *Coloured notes on the wheel belong to the key; click them to build your own scale.*
+
+![A dark window: coloured blocks fill the wheel around C minor, with the In Key ring at 100 % and the Color ring at 45 %.](<4/media/colour.webp>)
+
+*With Color turned up, the blocks in the wheel show which notes ring.*
 
 For samples, chords and loops that don’t fit the key of your song. It listens to every semitone on its own and shifts only the notes that are outside the key.
 
@@ -16,8 +20,8 @@ Color lets the key ring along like strings, from a soft shine to noise that beco
 
 ## Hear it
 
-- **Piano aria**: [without it](<3/media/piano-aria-before.flac>), [with it](<3/media/piano-aria.flac>). The major-key piece is moved towards minor. Set to: Key G, Scale Minor, Snap 50 %.
-- **Ringing guitar**: [without it](<3/media/ringing-guitar-before.flac>), [with it](<3/media/ringing-guitar.flac>). Notes of the key ring on behind the playing. Set to: Color 65 %, Decay 2.5 s ms.
+- **Piano aria**: [without it](<4/media/piano-aria-before.flac>), [with it](<4/media/piano-aria.flac>). The major-key piece is moved towards minor. Set to: Key G, Scale Minor, Snap 50 %.
+- **Ringing guitar**: [without it](<4/media/ringing-guitar-before.flac>), [with it](<4/media/ringing-guitar.flac>). Notes of the key ring on behind the playing. Set to: Color 65 %, Decay 2.5 s ms.
 
 ## Good for
 
@@ -30,9 +34,9 @@ Color lets the key ring along like strings, from a soft shine to noise that beco
 
 - Works on chords and whole samples
 - Build a scale by clicking the wheel
-- Moves notes up, down or to the nearest
+- Moves notes up, down or to the nearest one in the key
 - The key can ring along as colour
-- Limits itself to a range of frequencies
+- Can be limited to a range of frequencies
 - Quality settings from no delay to 85 ms
 
 ## Its main controls
@@ -63,7 +67,7 @@ Color lets the key ring along like strings, from a soft shine to noise that beco
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-hue](<https://github.com/Faderhaus-vst/fh-hue>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 23 MB |
-| Package | `klang/fh-hue`, revision 3 |
+| Package | `klang/fh-hue`, revision 4 |
 
 ## Before it is installed
 

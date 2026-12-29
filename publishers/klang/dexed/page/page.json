@@ -4,7 +4,7 @@
     "name": "Dexed",
     "maker": "Digital Suburban",
     "tagline": "The digital sound of the 1980s, six operators at a time.",
-    "summary": "A faithful six-operator FM synthesizer that loads the original cartridge format, and can act as an editor for the hardware.",
+    "summary": "For electric pianos, basses and bells with a digital edge. It opens the original cartridge files, shows all six operators at once, and can edit sounds on the original hardware over MIDI.",
     "description": "Dexed recreates the FM synthesizer behind countless electric pianos, basses and bells. All six operators are visible on one panel, with their envelopes, levels and ratios, so you can finally see what a patch is doing.\n\nIt loads the classic cartridge files, and there are tens of thousands of them. Owners of the hardware can use it to edit and store sounds.",
     "features": [
       "Six-operator FM with all 32 algorithms",

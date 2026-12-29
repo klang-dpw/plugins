@@ -4,11 +4,11 @@
 
 **Convolution reverb with a drawable envelope on the send and the tail.**
 
-![A black window with blue-violet accents: a small impulse response view at the upper left, two rows of knobs beside it, and a large graph below with a rising white curve over the waveform.](<5/media/window.webp>)
+![A black window with blue-violet accents: a small impulse response view at the upper left, two rows of knobs beside it, and a large graph below with a rising white curve over the waveform.](<6/media/window.webp>)
 
 *The large curve is the drawn pattern; the small view at left shows the impulse response.*
 
-A convolution reverb with patterns you draw: gate the input, duck the tail or swell it in time with the song.
+For a tail that ducks under the kick, a swell that leads into a vocal, or a gate that keeps time. Load an impulse response of your own, and draw what goes into the reverb and what comes out.
 
 REEV-R loads impulse responses and lets you stretch, trim, reverse and equalize them. What sets it apart is the pattern editor. One envelope controls what reaches the reverb and another controls what comes out.
 
@@ -16,8 +16,8 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 
 ## Hear it
 
-- **Room on drums**: [without it](<5/media/stretched-drum-space-before.flac>), [with it](<5/media/room-on-drums.flac>). A room tail follows each drum hit. Set to: DryWet Mix 0.35.
-- **Stretched drum space**: [without it](<5/media/stretched-drum-space-before.flac>), [with it](<5/media/stretched-drum-space.flac>). The same impulse stretched, so the space lasts longer. Set to: DryWet Mix 0.4, IR Stretch 0.6.
+- **Room on drums**: [without it](<6/media/stretched-drum-space-before.flac>), [with it](<6/media/room-on-drums.flac>). A room tail follows each drum hit. Set to: DryWet Mix 0.35.
+- **Stretched drum space**: [without it](<6/media/stretched-drum-space-before.flac>), [with it](<6/media/stretched-drum-space.flac>). The same impulse stretched, so the space lasts longer. Set to: DryWet Mix 0.4, IR Stretch 0.6.
 
 ## See it
 
@@ -28,7 +28,7 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 
 - Ducking a reverb tail under the kick
 - Reverse swells leading into a vocal
-- Rhythmic gated reverb in time with songs
+- Rhythmic gated reverb in time with the song
 - Using your own impulse responses
 
 ## What it offers
@@ -66,7 +66,7 @@ Draw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. 
 | Newer versions are looked for at | [github.com/tiagolr/reevr](<https://github.com/tiagolr/reevr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/reev-r`, revision 5 |
+| Package | `klang/reev-r`, revision 6 |
 
 ## Before it is installed
 

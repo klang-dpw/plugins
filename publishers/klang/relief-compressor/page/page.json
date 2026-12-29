@@ -3,12 +3,12 @@
   "product": {
     "name": "Relief Compressor",
     "maker": "yg331",
-    "tagline": "Clean compression with a sidechain equaliser you can shape.",
-    "summary": "For everyday compression on tracks and buses. Choose how it listens, shape what it listens to with a small sidechain equaliser, and watch the curve and gain reduction as you set it.",
+    "tagline": "Clean compression with a sidechain equalizer you can shape.",
+    "summary": "For everyday compression on tracks and buses. Choose how it listens, shape what it listens to with a small sidechain equalizer, and watch the curve and gain reduction as you set it.",
     "description": "The detector can follow peaks or average level, work in linear or decibel terms, and optionally use a mode that lowers distortion on bass. A short lookahead can be switched on.\n\nThreshold, ratio, knee, attack and release are all there, with makeup, mix, input and output. A second page filters the sidechain so a kick does not pull everything down.",
     "features": [
       "Peak or RMS detection",
-      "Sidechain equaliser with listen",
+      "Sidechain equalizer with listen",
       "Optional short lookahead",
       "Soft knee and dry mix",
       "Curve and gain reduction meters"
@@ -20,7 +20,7 @@
     ],
     "notes": [
       "Mono and stereo only.",
-      "It reports a very short delay for its lookahead."
+      "Its lookahead adds a very short delay."
     ],
     "goodFor": [
       "Evening out a track without added colour",
@@ -83,10 +83,13 @@
   "sounds": [
     {
       "title": "Studio drums",
-      "listen": "The loud hits are held closer to the quiet ones.",
+      "listen": "The room swells up between the hits.",
       "set": [
-        "Threshold=-30.0 dB",
-        "Ratio=8.0"
+        "Threshold=-36.0 dB",
+        "Ratio=20.0",
+        "Attack=1.0 ms",
+        "Release=60.0 ms",
+        "Makeup=20.0 dB"
       ],
       "play": {
         "sound": {
@@ -101,12 +104,13 @@
     },
     {
       "title": "Even bass",
-      "listen": "The notes come out more even in level.",
+      "listen": "Soft and hard notes come closer together.",
       "set": [
-        "Detector Type=RMS",
-        "Threshold=-28.0 dB",
-        "Ratio=6.0",
-        "Attack=30.0 ms"
+        "Threshold=-36.0 dB",
+        "Ratio=12.0",
+        "Attack=2.0 ms",
+        "Release=80.0 ms",
+        "Makeup=20.0 dB"
       ],
       "play": {
         "sound": {

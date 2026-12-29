@@ -2,22 +2,22 @@
 
 # Lost & Found Piano
 
-**Two well-loved free pianos from the early 2000s, acoustic and electric, revived.**
+**Two free pianos from the early 2000s, acoustic and electric, revived.**
 
-![A dark grey window with Acoustic and Electric tabs on top, two rows of round dark knobs in labelled groups, and a keyboard along the bottom.](<3/media/window.webp>)
+![A dark grey window with Acoustic and Electric tabs on top, two rows of round dark knobs in labelled groups, and a keyboard along the bottom.](<4/media/window.webp>)
 
 *Pick Acoustic or Electric at the top; tuning, tone, hammers and reverb are all below.*
 
-An acoustic and an electric piano in one light plugin, with the plain, familiar tone of the originals. Switch between the two, shape the hammers and decay, and add a room reverb.
+For a plain, familiar piano: an acoustic and an electric in one light plugin, with the tone of the originals. Switch between the two, shape the hammers and decay, and add a room reverb.
 
 Both instruments and the reverb come from a set of free plugins made by Paul Kellett, here given a new window and made to run on current computers.
 
-The author says it may not be the finest piano around, but it is fun to play. Tuning, touch and tone controls are all on one page.
+The maker says it may not be the finest piano around, but it is fun to play. Tuning, touch and tone controls are all on one page.
 
 ## Hear it
 
-- **Worn upright tune**: [listen](<3/media/worn-upright-tune.flac>), [the notes](<3/media/worn-upright-tune.mid>). A slow tune, its notes slightly out of tune. Set to: Random Detuning 14 ¢, Mix 50 %.
-- **Electric evening**: [listen](<3/media/electric-evening.flac>), [the notes](<3/media/electric-evening.mid>). Warm chords that wobble gently in level. Set to: Instrument Electric, Modulation Trem 40, Mix 40 %.
+- **Worn upright tune**: [listen](<4/media/worn-upright-tune.flac>), [the notes](<4/media/worn-upright-tune.mid>). A slow tune, its notes slightly out of tune. Set to: Random Detuning 14 ¢, Mix 50 %.
+- **Electric evening**: [listen](<4/media/electric-evening.flac>), [the notes](<4/media/electric-evening.mid>). Warm chords that wobble gently in level. Set to: Instrument Electric, Modulation Trem 40, Mix 40 %.
 
 ## Good for
 
@@ -65,7 +65,7 @@ The author says it may not be the finest piano around, but it is fun to play. Tu
 | Newer versions are looked for at | [github.com/hollance/lost-and-found-piano](<https://github.com/hollance/lost-and-found-piano>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/lost-and-found-piano`, revision 3 |
+| Package | `klang/lost-and-found-piano`, revision 4 |
 
 ## Good to know
 

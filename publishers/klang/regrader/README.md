@@ -4,20 +4,20 @@
 
 **A delay whose repeats fall apart in a different way each time.**
 
-![A green on black window in the style of an old terminal, with five boxes of sliders for echoes, bit crushing, rate, filter and wobble, and a short note at the lower right.](<3/media/window.webp>)
+![A green on black window in the style of an old terminal, with five boxes of sliders for echoes, bit crushing, rate, filter and wobble, and a short note at the lower right.](<4/media/window.webp>)
 
 *Each box of sliders is one kind of damage done to the echoes.*
 
-A degenerating delay: every repeat can lose resolution, drift in rate, pass a moving filter and wobble, until little of the original is left.
+For wrecking a part that sounded finished. Every repeat can lose detail, drift, pass a moving filter and wobble, until little of the original is left.
 
-Regrader gives echoes a fate. Reduce bit depth and sample rate as repeats continue, sweep a filter across them or let a flanger pull them out of tune. The green terminal interface says what to expect.
+Regrader gives echoes a fate. Reduce bit depth and sample rate as repeats continue, sweep a filter across them or let a flanger pull them out of tune. Its green, terminal-style window tells you what to expect.
 
 Sync it to the beat and automate the damage. It is most useful on the sounds you already thought were finished.
 
 ## Hear it
 
-- **Crumbling drums**: [without it](<3/media/crumbling-drums-before.flac>), [with it](<3/media/crumbling-drums.flac>). The repeats turn grainy behind the clean hits. Set to: Delay feedback 0.6, Bit resolution 0.25 0 - 16, Decimator resolution 0.3 1 - 32, Decimator rate 0.4 %.
-- **Wobbling synth**: [without it](<3/media/wobbling-synth-before.flac>), [with it](<3/media/wobbling-synth.flac>). The echoes sweep and warble while the line plays. Set to: Delay feedback 0.6, Flanger LFO rate 1.5 Hz, Flanger width 0.7 %, Flanger feedback 0.6 %, Filter LFO rate 1 Hz.
+- **Crumbling drums**: [without it](<4/media/crumbling-drums-before.flac>), [with it](<4/media/crumbling-drums.flac>). The repeats turn grainy behind the clean hits. Set to: Delay feedback 0.6, Bit resolution 0.25 0 - 16, Decimator resolution 0.3 1 - 32, Decimator rate 0.4 %.
+- **Wobbling synth**: [without it](<4/media/wobbling-synth-before.flac>), [with it](<4/media/wobbling-synth.flac>). The echoes sweep and warble while the line plays. Set to: Delay feedback 0.6, Flanger LFO rate 1.5 Hz, Flanger width 0.7 %, Flanger feedback 0.6 %, Filter LFO rate 1 Hz.
 
 ## Good for
 
@@ -62,11 +62,11 @@ Sync it to the beat and automate the damage. It is most useful on the sounds you
 | Newer versions are looked for at | [github.com/igorski/regrader](<https://github.com/igorski/regrader>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/regrader`, revision 3 |
+| Package | `klang/regrader`, revision 4 |
 
 ## Good to know
 
-- The Audio Unit is published only inside an AUv3 app, which the catalog does not install.
+- Its Audio Unit comes only inside a separate app, which isn’t installed from here.
 
 ## Without an installer
 

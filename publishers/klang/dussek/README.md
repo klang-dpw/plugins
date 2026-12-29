@@ -4,9 +4,9 @@
 
 **Pianos, harpsichords, harps and tuned percussion, all computed rather than sampled.**
 
-![A dark window with drawings of where the microphones stand, tabs of sound sliders, coloured vibrating strings across the middle and a piano keyboard below.](<1/media/dussek-0.webp>)
+![A dark window with two drawings of microphone placement, sliders at the top right, coloured vibrating strings across the middle and a keyboard below.](<2/media/window.webp>)
 
-*A grand piano with its strings moving.*
+*The coloured strings show what is moving while you play.*
 
 For anyone who wants a piano or an old keyboard instrument that responds smoothly under the fingers. It plays grands, uprights, harpsichords, clavichord, harps, guitars, zithers and mallets.
 
@@ -16,10 +16,10 @@ You can voice the hammers across the keyboard, move the microphones, change tuni
 
 ## Good for
 
-- A piano part that needs a wide range of touch
-- Early keyboard music on harpsichord or clavichord
-- Morphing two pianos into one of your own
-- Kalimba and mallet colours for film cues
+- Pianos that follow your touch closely
+- Harpsichord, clavichord and harp parts
+- Mallet parts on marimba or vibraphone
+- Shaping wear, tuning and microphone placement
 
 ## What it offers
 
@@ -29,6 +29,18 @@ You can voice the hammers across the keyboard, move the microphones, change tuni
 - Movable microphones and morphing between instruments
 - Custom tuning files and MIDI learn
 - Harps, mbiras, marimba, vibraphone and more
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Hammer hardness | Makes the hammers harder, changing the attack of each note. |
+| Sustain | Lets the notes ring longer. |
+| Mic distance | Moves the microphones further from the instrument. |
+| Room | Raises the level of the room. |
+| Lid | Opens the lid further. |
+| Sympathetic resonance | Makes other strings ring along more strongly. |
+| Condition | Adds more wear to the instrument. |
 
 ## Facts
 
@@ -51,7 +63,7 @@ You can voice the hammers across the keyboard, move the microphones, change tuni
 | Looked at for what it does | A reviewer, version 0.6.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 66 MB |
-| Package | `klang/dussek`, revision 1 |
+| Package | `klang/dussek`, revision 2 |
 
 ## Before it is installed
 

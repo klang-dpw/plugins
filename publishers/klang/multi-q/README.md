@@ -4,23 +4,23 @@
 
 **One equalizer, three characters: clean digital, British console and tube.**
 
-![A black window with a large graph of coloured curves and numbered band points under a white sum curve, level meters at both sides, a row of band frequencies and a strip of knobs at the bottom.](<5/media/window.webp>)
+![A black window with a large graph of coloured curves and numbered band points under a white sum curve, level meters at both sides, a row of band frequencies and a strip of knobs at the bottom.](<6/media/window.webp>)
 
 *Drag the numbered points; the white line shows what all the bands do together.*
 
-![A dark grey equaliser with a column of red, brown, green and blue knobs for each band.](<5/media/more-1.webp>)
+![A dark grey equalizer with a column of red, brown, green and blue knobs for each band.](<6/media/more-1.webp>)
 
 *British mode, laid out like a mixing desk.*
 
-![A blue-green panel with black knobs for boosting and cutting lows and highs.](<5/media/more-2.webp>)
+![A blue-green panel with black knobs for boosting and cutting lows and highs.](<6/media/more-2.webp>)
 
 *Tube mode can boost and cut the same low end at once.*
 
-![A dark graph with a yellow curve that dips over a spectrum, and knobs for one band below.](<5/media/more-3.webp>)
+![A dark graph with a yellow curve that dips over a spectrum, and knobs for one band below.](<6/media/more-3.webp>)
 
 *A dynamic band dips only when the sound asks for it.*
 
-An eight-band equalizer that switches between a precise digital mode, a console mode and a warm tube mode, with a real-time analyzer and draggable bands.
+For clearing mud, adding sparkle, or holding back a band only when it jumps out. Learn one window, and switch it between precise digital, British console and warm tube modes.
 
 In its digital mode Multi-Q is a modern parametric equalizer: eight coloured bands on a large graph, each with its own routing to left, right, mid or side, and dynamics per band when a static cut is too much.
 
@@ -28,8 +28,8 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 
 ## Hear it
 
-- **Clean guitar**: [without it](<5/media/clean-guitar-before.flac>), [with it](<5/media/clean-guitar.flac>). Less mud low down and more sparkle on top. Set to: Band 3 Gain -8, Band 3 Frequency 300, Band 6 Gain 8, Band 6 Frequency 5000.
-- **Studio drums**: [without it](<5/media/studio-drums-before.flac>), [with it](<5/media/studio-drums.flac>). The low end gets bigger and the boxy middle drops back. Set to: Band 2 Gain 6, Band 4 Gain -7, Band 6 Gain 5.
+- **Clean guitar**: [without it](<6/media/clean-guitar-before.flac>), [with it](<6/media/clean-guitar.flac>). Less mud low down and more sparkle on top. Set to: Band 3 Gain -8, Band 3 Frequency 300, Band 6 Gain 8, Band 6 Frequency 5000.
+- **Studio drums**: [without it](<6/media/studio-drums-before.flac>), [with it](<6/media/studio-drums.flac>). A heavier kick, less box and more snap. Set to: Band 2 Gain 10, Band 4 Gain -12, Band 6 Gain 8.
 
 ## See it
 
@@ -80,7 +80,7 @@ Switch the mode and the same window becomes a console equalizer with two voicing
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/multi-q`, revision 5 |
+| Package | `klang/multi-q`, revision 6 |
 
 ## Before it is installed
 

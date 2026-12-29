@@ -5,7 +5,7 @@
     "maker": "Matthijs Hollemans",
     "tagline": "A low-pass filter that adds grit as you turn it up.",
     "summary": "For roughing up drums, loops or a synth that sounds too clean. One large knob does the work, and a little of it is often enough.",
-    "description": "The filter underneath changes how much it filters as the signal moves, and that movement adds harmonics of its own. Turning Krunch higher filters more, but some crunch is there even at low settings.\n\nIt works well with part of the dry sound mixed back in, to keep the top end. The output slider makes up any level lost, and oversampling can be switched on for a cleaner result.",
+    "description": "The amount of filtering underneath shifts as the signal moves, and that movement adds harmonics of its own. Turning Krunch higher filters more, but some crunch is there even at low settings.\n\nIt works well with part of the dry sound mixed back in, to keep the top end. The output slider makes up any level lost, and oversampling can be switched on for a cleaner result.",
     "features": [
       "One main knob",
       "Dry and wet mix",

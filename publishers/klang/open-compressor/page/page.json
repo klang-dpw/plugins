@@ -3,7 +3,7 @@
   "product": {
     "name": "Open Compressor",
     "maker": "Hamelatoire",
-    "tagline": "Even out a track, and watch the level being turned down.",
+    "tagline": "A compressor with two views and a history of what it turns down.",
     "summary": "For evening out vocals, gluing drums or blending in a squashed copy. A few knobs cover most jobs, and the curve and history show how much the level is being turned down.",
     "description": "An advanced view adds knee, detection, stereo link, lookahead and an external sidechain with its own filter. The simple view tells you if a hidden setting is changed.\n\nIt works in mono or stereo, has factory presets to start from, and lets you save your own.",
     "features": [
@@ -76,14 +76,14 @@
   ],
   "sounds": [
     {
-      "title": "Parallel squashed kit",
-      "listen": "Quieter details of the kit rise under the hits.",
+      "title": "Squashed studio kit",
+      "listen": "The room swells up between the hits.",
       "set": [
         "Threshold=-40.0 dB",
         "Ratio=20.0:1",
         "Attack=1.00 ms",
-        "Release=100 ms",
-        "Mix=55%"
+        "Release=60.0 ms",
+        "Makeup=22.0 dB"
       ],
       "play": {
         "sound": {
@@ -98,11 +98,13 @@
     },
     {
       "title": "Evened vocal",
-      "listen": "Loud and soft words come closer in level.",
+      "listen": "Breaths and quiet words come up to the loud ones.",
       "set": [
-        "Threshold=-32.0 dB",
-        "Ratio=5.0:1",
-        "Auto release=On"
+        "Threshold=-40.0 dB",
+        "Ratio=8.0:1",
+        "Attack=2.00 ms",
+        "Release=60.0 ms",
+        "Makeup=22.0 dB"
       ],
       "play": {
         "sound": {
@@ -110,7 +112,7 @@
           "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
         },
         "from": 0,
-        "seconds": 7.5,
+        "seconds": 7,
         "credit": "Ehved (CC0)"
       }
     }

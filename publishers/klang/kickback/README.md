@@ -4,17 +4,17 @@
 
 **A drum machine where every drum is a circuit, solved while it plays.**
 
-![A step grid with a row for each drum, knobs at the right, and below them the circuit of the bass drum with wires to other drums and a scope.](<1/media/kickback-0.webp>)
+![A dark green drum machine with a coloured step grid, knobs at the right, a lit circuit board for the bass drum and a green scope.](<2/media/window.webp>)
 
-*A pattern playing, with wires from drum to drum.*
+*Below the step grid is the bass drum's circuit, with wires to other drums.*
 
-![The drum machine with its step grid above a circuit board seen in depth, knobs for the bass drum and a scope.](<1/media/kickback-1.webp>)
+![The drum machine with its step grid above a circuit board seen at an angle in depth, knobs for the bass drum and a scope.](<2/media/window-2.webp>)
 
-*The bass drum’s board in 3D.*
+*The selected drum's circuit board can be viewed in depth.*
 
-![The drum machine with its step grid above the snare drum’s schematic, a tray of parts, knobs and a scope.](<1/media/kickback-2.webp>)
+![The drum machine with its step grid above a dark schematic of the snare drum, a tray of part symbols, knobs and a scope.](<2/media/window-3.webp>)
 
-*A drum as a schematic you can edit.*
+*The snare's schematic sits beside a tray of parts for changing it.*
 
 For drum patterns with the feel of classic analog machines, and a circuit behind each hit that you can open up. There are no samples; sequence it inside the plugin or play it from your keyboard.
 
@@ -22,11 +22,16 @@ Sixteen drums, each with its own board, and for ten of them a choice of circuits
 
 Click a drum and its circuit appears. Change a part, run a wire from one drum to another so the bass drum wakes a conga, or lower the supply voltage for all of them. A pedal, echo and room can take as much of each drum as you like.
 
+## Hear it
+
+- **Machine kit beat**: [listen](<2/media/machine-kit-beat.flac>), [the notes](<2/media/fuzz-pedal-drums.mid>). Kick, snare and hats straight from the circuits. Set to: Volume +18 dB.
+- **Fuzz pedal drums**: [listen](<2/media/fuzz-pedal-drums.flac>), [the notes](<2/media/fuzz-pedal-drums.mid>). The drums turn rough through the fuzz pedal. Set to: Volume +12 dB, Pedal Fuzz, Pedal amount 80%.
+
 ## Good for
 
-- Drum machine patterns with a circuit behind every hit
-- Bass drums you can retune by changing a capacitor
-- Odd rhythms from drums wired into each other
+- Drum patterns in an analog machine style
+- Editing the circuit behind each drum
+- Dragging step patterns into your project
 - Separate drum outputs for mixing
 
 ## What it offers
@@ -37,6 +42,18 @@ Click a drum and its circuit appears. Change a part, run a wire from one drum to
 - Wires between drums and editable circuits
 - Separate outputs per drum
 - 22 kits
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Bass Drum decay | Makes the bass drum ring longer. |
+| Snare Drum tune | Raises the pitch of the snare. |
+| Swing | Delays the off-beat steps for a looser feel. |
+| Supply | Raises the supply voltage of every drum circuit. |
+| Echo | Adds more echo. |
+| Room | Adds more room around the drums. |
+| Accent | Makes accented hits stand out more. |
 
 ## Facts
 
@@ -57,7 +74,7 @@ Click a drum and its circuit appears. Change a part, run a wire from one drum to
 | Looked at for what it does | A reviewer, version 0.2.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 47 MB |
-| Package | `klang/kickback`, revision 1 |
+| Package | `klang/kickback`, revision 2 |
 
 ## Before it is installed
 

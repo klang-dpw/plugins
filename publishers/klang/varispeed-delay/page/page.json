@@ -5,7 +5,7 @@
     "maker": "Valentine Silvansky",
     "tagline": "A delay where every echo plays back at another tape speed.",
     "summary": "For echoes that climb, sink or smear away from the note that made them. Each repeat is replayed faster or slower, so its pitch and length change together.",
-    "description": "Set the time freely or to your tempo, and the speed from a quarter to four times, with shortcuts for octaves, fourths and fifths. Speed can build up with each repeat or happen only once.\n\nA seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading shows when the echoes will stop dying away, and every control explains itself when you hover over it.",
+    "description": "Set the time freely or to your tempo, and the speed from a quarter to four times, with shortcuts for octaves, fourths and fifths. Speed can build up with each repeat or happen only once.\n\nA seven-band EQ and a soft clipper sit in the repeat path. A loop gain reading shows when the echoes will no longer die away, and every control explains itself when you hover over it.",
     "features": [
       "Speed from 1/4x to 4x",
       "Free or tempo-synced time, tap tempo",
@@ -60,7 +60,15 @@
   "links": {
     "website": null,
     "manual": "https://github.com/silvansky/VarispeedDelay/blob/v0.4.0/USAGE.md",
-    "source": "https://github.com/silvansky/VarispeedDelay"
+    "source": "https://github.com/silvansky/VarispeedDelay",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=MTJbedOc2To",
+        "title": "Several delay settings are shown in turn on the parts of a short song",
+        "by": "Valentine Silvansky",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {
@@ -69,6 +77,13 @@
       "alt": "A dark blue window with delay, speed and feedback knobs across the top, a seven-band equalizer at the lower left, and a clip knob with dry and wet faders at the lower right.",
       "credit": "Klang",
       "caption": "Delay, speed and feedback are on top; the equalizer below shapes the repeats."
+    },
+    {
+      "file": "at-work.webp",
+      "role": "interface",
+      "alt": "The dark blue window with the speed at 2, the delay at 1.02 seconds, and some bands of the equalizer moved.",
+      "credit": "Valentine Silvansky (AGPL-3.0)",
+      "caption": "At double speed, the echoes come back an octave higher."
     }
   ],
   "sounds": [

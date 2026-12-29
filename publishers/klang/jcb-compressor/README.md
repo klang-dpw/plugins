@@ -2,9 +2,9 @@
 
 # JCBCompressor
 
-**A detailed compressor with sidechain, lookahead and a live graph.**
+**A compressor that shows what it turns down, on a curve and a waveform.**
 
-![A wide purple and teal window with round knobs on both sides, a graph with a white curve over a blue waveform in the middle and level faders at the edges.](<3/media/window.webp>)
+![A wide purple and teal window with round knobs on both sides, a graph with a white curve over a blue waveform in the middle and level faders at the edges.](<4/media/window.webp>)
 
 *The middle graph draws the transfer curve over the moving waveform.*
 
@@ -16,8 +16,8 @@ The sidechain can listen to the input or another track, with high and low cuts. 
 
 ## Hear it
 
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The loud hits come down and the room comes forward. Set to: Threshold -32, Ratio 8 : 1, Attack 10 ms, Release 120 ms.
-- **Steady bass**: [without it](<3/media/steady-bass-before.flac>), [with it](<3/media/steady-bass.flac>). The bass notes come out more even in level. Set to: Threshold -32, Ratio 6 : 1, Release 200 ms.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The room swells up after each hit. Set to: Threshold -36, Ratio 20 : 1, Attack 1 ms, Release 60 ms, Makeup Gain 12.
+- **Steady bass**: [without it](<4/media/steady-bass-before.flac>), [with it](<4/media/steady-bass.flac>). Soft and hard notes come closer together. Set to: Threshold -34, Ratio 12 : 1, Attack 2 ms, Release 80 ms, Makeup Gain 12.
 
 ## Good for
 
@@ -64,12 +64,12 @@ The sidechain can listen to the input or another track, with high and low cuts. 
 | Newer versions are looked for at | [github.com/cjitter/JCBCompressor](<https://github.com/cjitter/JCBCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/jcb-compressor`, revision 3 |
+| Package | `klang/jcb-compressor`, revision 4 |
 
 ## Good to know
 
 - The hover help starts in Spanish. A button at the bottom switches it to English.
-- Needs macOS 12 or later, though the maker’s page says older.
+- It needs macOS 12 or later, although the maker’s page says an older version will do.
 
 ## Without an installer
 

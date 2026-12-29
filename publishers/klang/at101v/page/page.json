@@ -3,7 +3,7 @@
   "product": {
     "name": "AT101V",
     "maker": "Audio Tools",
-    "tagline": "Rubbery bass lines and running sequences from one lively voice.",
+    "tagline": "Rubbery bass lines and running sequences from a lively little synth.",
     "summary": "For bass that bounces, leads that whistle and patterns that keep going while you turn the filter. It recreates a small Japanese mono synth of 1982, with its arpeggiator and step sequencer.",
     "description": "Everything is on the front as faders, so a sound takes a minute to shape. One oscillator gives saw, pulse and a sub an octave or two down, into a filter that can sing by itself.\n\nThe sequencer can be loaded from the keys as on the old machine, or drawn step by step with accents, slides and chance, then saved as a MIDI file.",
     "features": [
@@ -53,7 +53,7 @@
       },
       {
         "name": "Drive",
-        "does": "Adds more drive to the sound."
+        "does": "Pushes the sound harder, towards distortion."
       }
     ]
   },
@@ -89,7 +89,7 @@
       "role": "interface",
       "alt": "A grey page of sliders for voices, expression, clock, chorus, delay and reverb.",
       "credit": "Audio Tools (AGPL-3.0)",
-      "caption": "What the keyboard's front has no room for: more voices, chorus, delay and reverb."
+      "caption": "Extras that don't fit on the front: more voices, chorus, delay and reverb."
     }
   ],
   "sounds": [

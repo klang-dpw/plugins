@@ -1,0 +1,335 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/devicenti-v",
+  "revision": 3,
+  "product": {
+    "name": "DeviceNTI V",
+    "maker": "Audio Tools",
+    "tagline": "A four-track FM groovebox for slow, smoky grooves.",
+    "summary": "For sketching a whole downtempo, trip hop or dark ambient track inside one window: bass, keys, pads and drums. Each of four tracks is an FM synth, an FM drum kit or a MIDI output.",
+    "description": "A 64-step sequencer does the arranging. Single steps can hold their own settings, play only sometimes or ratchet, and patterns chain into a song. Chord mode remembers up to eight chords you play.\n\nTape wear, dub-style echoes, reverbs and a bus compressor give the loops their haze. Knobs can be learned to a controller.",
+    "features": [
+      "Four tracks of four-operator FM",
+      "Eight-lane FM drum machine per track",
+      "64 steps, with their own settings and chance of playing",
+      "Chord memory, strum and arpeggiator",
+      "Delay and reverb sends, tape on the master",
+      "82 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Drums"
+    ],
+    "notes": [
+      "Version 1.0.0 was called DeVicenti. If you installed it by hand, remove it so your host does not list the plugin twice."
+    ],
+    "goodFor": [
+      "Sketching a downtempo track in one window",
+      "Smoky bass and keys for trip hop",
+      "Dark ambient pads that loop",
+      "Slow drum grooves with tape haze"
+    ],
+    "controls": [
+      {
+        "name": "Tempo",
+        "does": "Makes the sequencer run faster."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays the off-beats further, for a lazier groove."
+      },
+      {
+        "name": "Tape",
+        "does": "Adds more tape wear to the whole mix."
+      },
+      {
+        "name": "Delay feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Reverb decay",
+        "does": "Makes the reverb tail ring longer."
+      },
+      {
+        "name": "Glue",
+        "does": "Presses the mix together harder with the bus compressor."
+      },
+      {
+        "name": "Duck",
+        "does": "Makes the ducking deeper."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/devicenti/",
+    "manual": "https://audiotools.com.ar/devicenti/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/devicenti-v1.0.2/LICENSE",
+      "https://github.com/palmereta/audio_tools/blob/devicenti-v1.0.2/plugins/devicenti/assets/fonts/Archivo-OFL.txt",
+      "https://github.com/palmereta/audio_tools/blob/devicenti-v1.0.2/plugins/devicenti/assets/fonts/Yellowtail-LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Archivo font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Yellowtail font",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "74765fe8372e7f8903d3256c24f0bb4dde6c4e7402188fdcddc691ca234067e4",
+      "bytes": 261996,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2240,
+      "height": 1660,
+      "alt": "An orange and cream desktop instrument seen at an angle on a dark background. Yellow and orange blocks of black knobs for four operators, a blue panel on top and a row of sixteen step keys below.",
+      "caption": "Four coloured blocks hold the four operators, with sixteen step keys along the front.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "59685ac81482b3b71b3f444ae71d4a6cbfd2f435ca21754b23ed175f959d80a4",
+      "bytes": 1034413,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 470204,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Fretless walk",
+      "alt": "A slow bass line with space around each note.",
+      "plugin": "Audio Tools DeviceNTI V",
+      "version": "1.0.2",
+      "settings": "Round Fretless",
+      "matched": true,
+      "before": null,
+      "notes": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "start": {
+        "program": "Round Fretless",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44766374:41746c73"
+      }
+    },
+    {
+      "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "bytes": 240,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "24e33c76f1a4081ad56ef0d36ab37b5ac67f2485dd59ca805467072053857f14",
+      "bytes": 581250,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Velvet keys",
+      "alt": "Soft and hard strikes on warm seventh chords.",
+      "plugin": "Audio Tools DeviceNTI V",
+      "version": "1.0.2",
+      "settings": "Velvet Tine",
+      "matched": true,
+      "before": null,
+      "notes": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "start": {
+        "program": "Velvet Tine",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44766374:41746c73"
+      }
+    },
+    {
+      "sha256": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "bytes": 329,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "c035261035f65de4334d73093bf58c9bcd1cff99be94ed5e9798abb0da625685",
+      "bytes": 556278,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Sleepy drums",
+      "alt": "A lazy drum groove from one of the FM kits.",
+      "plugin": "Audio Tools DeviceNTI V",
+      "version": "1.0.2",
+      "settings": "Sleepwalk Kit",
+      "matched": true,
+      "before": null,
+      "notes": "11e8a2f1682e8246a91488a0b0ac8e0274e301c2878ca8b2d0f8b8b06647cc8d",
+      "start": {
+        "program": "Sleepwalk Kit",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44766374:41746c73"
+      }
+    },
+    {
+      "sha256": "11e8a2f1682e8246a91488a0b0ac8e0274e301c2878ca8b2d0f8b8b06647cc8d",
+      "bytes": 329,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "devicenti-v1.0.2",
+    "publishedAt": "2026-10-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools DeviceNTI V",
+        "kind": "instrument",
+        "presets": {
+          "count": 82,
+          "names": [
+            "MIDI Out",
+            "Basement Boom",
+            "Damp Hum",
+            "Slow Sag",
+            "Tine Haze",
+            "Velvet Tine",
+            "Dust Strings",
+            "Thin Voice",
+            "Bristol Kit",
+            "Sleepwalk Kit",
+            "Cracked Vinyl Kit",
+            "Murk Pad",
+            "Rainy Pluck",
+            "Rolling Under",
+            "Warm Floor",
+            "Round Walk",
+            "Soft Vapor",
+            "Long Porch",
+            "Glass Pluck",
+            "Bamboo",
+            "Slow Choir",
+            "Soft Keys",
+            "Sunday Kit",
+            "Round Kit"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "DeviceNTI V.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 21961730,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756d75:44766374:41746c73",
+            "name": "Audio Tools DeviceNTI V",
+            "plugin": "Audio Tools DeviceNTI V"
+          }
+        ]
+      },
+      {
+        "name": "DeviceNTI V.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22022226,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7344766374",
+            "name": "Audio Tools DeviceNTI V",
+            "plugin": "Audio Tools DeviceNTI V"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 44439486,
+          "sha256": "eca84ab2243dae70ccd5bf192046255e929acb7adfd86af8b3c2dbff59548a98",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/devicenti-v1.0.2/DeviceNTI-V-1.0.2-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "DeviceNTI V.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "DeviceNTI V.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "devicenti-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}

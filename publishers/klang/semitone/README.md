@@ -4,9 +4,13 @@
 
 **A pitch shifter that keeps drum hits tight and the stereo picture whole.**
 
-![A cream window with a tall fader at the left, a green display reading plus 7 and perfect fifth up, and buttons and small sliders below it.](<3/media/window.webp>)
+![A cream window with a tall fader at the left, a green display reading plus 7 and perfect fifth up, and buttons and small sliders below it.](<4/media/window.webp>)
 
 *The tall fader sets the interval and the green display names it.*
+
+![The fader pulled below the middle; the display reads minus 5 and perfect fourth down, with Tight lit.](<4/media/down.webp>)
+
+*Tight is the mode for drums and percussion.*
 
 For moving a voice, a loop or a whole mix up or down by as much as an octave, right on the track. Set the interval with one big fader and read it as semitones, as a ratio or by its musical name.
 
@@ -16,8 +20,8 @@ Attack Lock keeps the start of each hit and note from smearing. A fine control m
 
 ## Hear it
 
-- **Lowered big beat**: [without it](<3/media/lowered-big-beat-before.flac>), [with it](<3/media/lowered-big-beat.flac>). The loop drops in pitch while the hits stay tight. Set to: Semitones -5, Mode Tight.
-- **Voice in fifths**: [without it](<3/media/voice-in-fifths-before.flac>), [with it](<3/media/voice-in-fifths.flac>). A second voice sings a fifth above. Set to: Semitones +7, Mix 50.
+- **Lowered big beat**: [without it](<4/media/lowered-big-beat-before.flac>), [with it](<4/media/lowered-big-beat.flac>). The loop drops in pitch while the hits stay tight. Set to: Semitones -5, Mode Tight.
+- **Voice in fifths**: [without it](<4/media/voice-in-fifths-before.flac>), [with it](<4/media/voice-in-fifths.flac>). A second voice sings a fifth above. Set to: Semitones +7, Mix 50.
 
 ## Good for
 
@@ -61,7 +65,7 @@ Attack Lock keeps the start of each hit and note from smearing. A fine control m
 | Newer versions are looked for at | [github.com/pedroseibel/semitone](<https://github.com/pedroseibel/semitone>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/semitone`, revision 3 |
+| Package | `klang/semitone`, revision 4 |
 
 ## Before it is installed
 

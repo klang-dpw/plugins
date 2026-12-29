@@ -4,24 +4,24 @@
 
 **A transparent, visual compressor that also expands and shapes.**
 
-![A dark display with a white wave, a pink line for the reduction, an orange curve and knobs along the bottom.](<5/media/more-1.webp>)
+![A dark display with a white wave, a pink line for the reduction, an orange curve and knobs along the bottom.](<6/media/more-1.webp>)
 
 *At work: pink shows how much it turns down, over the curve it follows.*
 
-![A near-black window with an orange transfer curve over faint level lines. Small icons run down the left edge and a strip of dark round knobs and buttons lies along the bottom.](<5/media/window.webp>)
+![A near-black window with an orange transfer curve over faint level lines. Small icons run down the left edge and a strip of dark round knobs and buttons lies along the bottom.](<6/media/window.webp>)
 
 *The orange curve shows the response; the main knobs run along the bottom.*
 
-A precise dynamics processor with four compression styles, four processing directions and a live display of what it does to the signal.
+For control without colour, set by eye as well as by ear. The signal, its level and the gain change share one scrolling display, and the same controls compress, inflate, expand or shape.
 
-ZL Compressor shows the signal, its level and the gain change on one scrolling display, so you set it by eye as well as by ear. Compress downwards, inflate upwards, expand or shape: the same controls cover all four directions.
+ZL Compressor is built around one scrolling display. Compress downwards, inflate upwards, expand or shape: the same controls cover all four directions.
 
-A side-chain equalizer with eight bands decides what the detector hears, and lookahead and oversampling keep fast settings clean. It is a good first choice when you want control without colour.
+A side-chain equalizer with eight bands decides what the detector hears, and lookahead and oversampling keep fast settings clean. Use it when you want control without colour.
 
 ## Hear it
 
-- **Rising drum room**: [without it](<5/media/rising-drum-room-before.flac>), [with it](<5/media/rising-drum-room.flac>). The room rises after each hit. Set to: Threshold -42 dB, Ratio 10, Attack 5, Release 120.
-- **Tightened kit**: [without it](<5/media/tightened-kit-before.flac>), [with it](<5/media/tightened-kit.flac>). Expanding: the quiet ringing between hits drops back. Set to: Compression Direction Expand, Threshold -34 dB, Ratio 2, Attack 1, Release 120.
+- **Rising drum room**: [without it](<6/media/rising-drum-room-before.flac>), [with it](<6/media/rising-drum-room.flac>). The room rises after each hit. Set to: Threshold -42 dB, Ratio 10, Attack 5, Release 120.
+- **Tightened kit**: [without it](<6/media/tightened-kit-before.flac>), [with it](<6/media/tightened-kit.flac>). Expanding: the quiet ringing between hits drops back. Set to: Compression Direction Expand, Threshold -34 dB, Ratio 2, Attack 1, Release 120.
 
 ## See it
 
@@ -74,7 +74,7 @@ A side-chain equalizer with eight bands decides what the detector hears, and loo
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLCompressor](<https://github.com/ZL-Audio/ZLCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/zl-compressor`, revision 5 |
+| Package | `klang/zl-compressor`, revision 6 |
 
 ## Before it is installed
 

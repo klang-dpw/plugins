@@ -5,7 +5,7 @@
     "maker": "Hamelatoire",
     "tagline": "A tempo delay with ping-pong, tape wear and ducking.",
     "summary": "For slapbacks, dotted eighths and long dubby trails that stay in time with the song. The echoes are drawn on screen, so you can see where each one will land.",
-    "description": "Echoes can run in stereo, bounce from side to side or keep separate left and right times. Filters in the feedback path make every repeat thinner and darker.\n\nWow, drive and a darker chip style voicing add age, and ducking clears space while you play.",
+    "description": "Echoes can run in stereo, bounce from side to side or keep separate left and right times. Filters in the feedback path make every repeat thinner and darker.\n\nWow, drive and a darker chip-style voicing add age, and ducking clears space while you play.",
     "features": [
       "Stereo, ping-pong and dual modes",
       "Tempo sync or free time up to 4 s",
@@ -71,6 +71,13 @@
       "alt": "A dark window with a large drawing of echoes as blue bars above the middle line and orange bars below, level meters at the right and three panels of knobs.",
       "credit": "Hamelatoire (GPL-3.0)",
       "caption": "Blue bars show the left echoes and orange bars the right ones, placed in time."
+    },
+    {
+      "file": "advanced.webp",
+      "role": "interface",
+      "alt": "The Advanced view: echoes as blue and orange bars that fade out, above boxes for time, feedback, tape, modulation and output.",
+      "credit": "Hamelatoire (GPL-3.0)",
+      "caption": "Advanced adds the tape, modulation and ducking controls."
     }
   ],
   "sounds": [

@@ -4,21 +4,21 @@
 
 **A sampler that turns your own recordings into an instrument you can shape.**
 
-![The main page with an orange waveform and a grain region, knobs for playback and filter, envelope and LFO pictures, an effect chain and a keyboard.](<1/media/mtyasampler-0.webp>)
+![A dark sampler window with an orange waveform and a marked grain region, knobs, filter, envelope and LFO graphs, an effect chain and a keyboard.](<2/media/window.webp>)
 
-*A sample played as grains, with filter, envelope, LFO and effects around it.*
+*The waveform marks where grains are taken; effects run in a chain below.*
 
-![A grid of coloured zones over a keyboard, with a layer list below and mapping settings on the right.](<1/media/mtyasampler-1.webp>)
+![A grid of orange zones by key and velocity over a keyboard, with a layer table below and mapping settings at the right.](<2/media/window-2.webp>)
 
-*Samples laid out across keys and velocities.*
+*Each orange block is a sample layer placed by key range and velocity.*
 
-![The main page with loop points marked on the waveform and a small box for finding start and end.](<1/media/mtyasampler-2.webp>)
+![The main sampler window with loop points marked on the waveform and a small box for finding start and end.](<2/media/window-3.webp>)
 
-*Finding the start, end and loop of a sample.*
+*Loop markers sit on the waveform, beside a tool that finds start and end.*
 
-![A dialog listing modulation sources, their targets and an amount slider for each.](<1/media/mtyasampler-3.webp>)
+![A dark dialog over the sampler listing modulation sources, their targets and an amount slider for each.](<2/media/window-4.webp>)
 
-*The modulation matrix.*
+*Each row sends one source to one target by an adjustable amount.*
 
 For building playable instruments from your own sounds, or for bending a recording into pads and textures. It maps samples across the keys, plays them five ways and can record a whole instrument for you, take by take.
 
@@ -28,10 +28,10 @@ The Create page tells you which note comes next, counts you in, records, trims a
 
 ## Good for
 
-- Turning a real instrument into one you can play from a keyboard
-- Sampling a hardware synth without doing it by hand
-- Making pads and textures out of a short recording
-- Cutting a drum loop into slices across the keys
+- Playable instruments from your own recordings
+- Bending a sample into pads and textures
+- Sampling a hardware synth over MIDI
+- Recording and mapping an instrument take by take
 
 ## What it offers
 
@@ -41,6 +41,18 @@ The Create page tells you which note comes next, counts you in, records, trims a
 - Filters that can ring on their own, three envelopes and four LFOs
 - Six effects in any order
 - Imports SFZ files and other common sampler formats
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Playback Mode | Chooses one-shot, loop, ping-pong, slice or granular playback. |
+| Grain Position | Moves the grains later into the sample. |
+| Grain Size | Makes each grain longer. |
+| Grain Spray | Scatters the grains more widely around their position. |
+| Filter Cutoff | Opens the filter and lets more highs through. |
+| Env 1 (Amp) Attack | Makes each note fade in more slowly. |
+| Tape Wow | Adds more slow pitch wavering from the tape effect. |
 
 ## Facts
 
@@ -62,7 +74,7 @@ The Create page tells you which note comes next, counts you in, records, trims a
 | Looked at for what it does | A reviewer, version 0.3.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/mtyasampler`, revision 1 |
+| Package | `klang/mtyasampler`, revision 2 |
 
 ## Before it is installed
 

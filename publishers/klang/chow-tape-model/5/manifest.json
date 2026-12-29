@@ -1,0 +1,362 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chow-tape-model",
+  "revision": 5,
+  "product": {
+    "name": "CHOW Tape Model",
+    "maker": "chowdsp",
+    "tagline": "A physical model of a reel-to-reel machine, from hiss to hysteresis.",
+    "summary": "For giving a clean track a little age, or the sound of a chewed reel. Set how the tape responds, then the machine around it, anywhere from faint colour to a deck in need of repair.",
+    "description": "CHOW Tape Model grew out of published research on tape magnetization. Drive, saturation and bias set how the tape itself responds, while speed, gap, spacing and azimuth model the machine around it.\n\nAdd wow, flutter, dropouts or the chewed sound of a damaged reel when clean is not the goal. A mix-group function keeps several instances in step across a session.",
+    "features": [
+      "Physical model of tape hysteresis",
+      "Playback losses: speed, gap, thickness, spacing and azimuth",
+      "Wow, flutter, degrade and chew",
+      "Oversampling up to high quality settings",
+      "Mix groups that link instances",
+      "Factory presets for many machine types"
+    ],
+    "categories": [
+      "Saturation",
+      "Tape"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Drums that need rounder, softer hits",
+      "Giving a clean track faint tape colour",
+      "Wobbly pitch for an old recording feel",
+      "The sound of a damaged, chewed reel"
+    ],
+    "controls": [
+      {
+        "name": "Tape Drive",
+        "does": "Pushes the tape harder, so it colours the sound more."
+      },
+      {
+        "name": "Tape Saturation",
+        "does": "Makes the tape saturate more."
+      },
+      {
+        "name": "Tape Speed",
+        "does": "Runs the tape faster, which changes what playback loses."
+      },
+      {
+        "name": "Wow Depth",
+        "does": "Makes the slow drifting of pitch wider."
+      },
+      {
+        "name": "Flutter Depth",
+        "does": "Makes the fast wavering of pitch stronger."
+      },
+      {
+        "name": "Chew Depth",
+        "does": "Makes the damaged, chewed reel effect stronger."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more of the tape sound over the original."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://chowdsp.com/products.html",
+    "manual": "https://chowdsp.com/manuals/ChowTapeManual.pdf",
+    "source": "https://github.com/jatinchowdhury18/AnalogTapeModel"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/jatinchowdhury18/AnalogTapeModel/blob/v2.11.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "4eb3f2b0fc3c7cfd1a09d764c804764c048dcd7959898c8865430c32c7d4fabc",
+      "bytes": 85100,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 1240,
+      "alt": "A dark red window with four grey panels side by side: gain knobs, tape knobs, loss sliders and flutter knobs. A bar along the bottom holds oversampling, mode, mix group and preset choices.",
+      "caption": "Four panels run from gain through tape and playback losses to flutter, each with tabs above.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "d268bccd36084a0a46cfe950f5ff4834ca03826c6488dbf2da86e13ae5b59c90",
+      "bytes": 683308,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The drums thicken and lose their sharp top.",
+      "plugin": "CHOW Tape Model",
+      "version": "2.11.4",
+      "settings": "Tape Drive 1, Tape Saturation 1, Input Gain 6 dB, Tape Speed 3.75, Tape Bias 0.15",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "95852938",
+            "name": "Tape Drive",
+            "value": 1,
+            "says": "1.00"
+          },
+          {
+            "id": "113638",
+            "name": "Tape Saturation",
+            "value": 1,
+            "says": "1.00"
+          },
+          {
+            "id": "963329572",
+            "name": "Input Gain",
+            "value": 1,
+            "says": "6.00 dB"
+          },
+          {
+            "id": "109641799",
+            "name": "Tape Speed",
+            "value": 0.20319069921970367,
+            "says": "3.75"
+          },
+          {
+            "id": "113126854",
+            "name": "Tape Bias",
+            "value": 0.15000000596046448,
+            "says": "0.15"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4a646f78:43686f77"
+      }
+    },
+    {
+      "sha256": "2f6be73a19b4a29be26654e69a24a2254babfcaa9e081b75e28a03b886f63bef",
+      "bytes": 499030,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "dae602e405e370f8ef0330f1c7e42774ed1f35eb11a011aa254323c085e43b45",
+      "bytes": 470202,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Worn piano",
+      "alt": "The pitch of the notes drifts and wavers.",
+      "plugin": "CHOW Tape Model",
+      "version": "2.11.4",
+      "settings": "Wow Depth 0.9, Flutter Depth 0.6, Tape Speed 3.75",
+      "matched": true,
+      "before": "2f6be73a19b4a29be26654e69a24a2254babfcaa9e081b75e28a03b886f63bef",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "893699875",
+            "name": "Wow Depth",
+            "value": 0.8999999761581421,
+            "says": "0.90"
+          },
+          {
+            "id": "95472323",
+            "name": "Flutter Depth",
+            "value": 0.6000000238418579,
+            "says": "0.60"
+          },
+          {
+            "id": "109641799",
+            "name": "Tape Speed",
+            "value": 0.20319069921970367,
+            "says": "3.75"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4a646f78:43686f77"
+      }
+    }
+  ],
+  "release": {
+    "version": "2.11.4",
+    "tag": "v2.11.4",
+    "publishedAt": "2023-11-05",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "AAX",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "CHOW Tape Model",
+        "kind": "effect",
+        "presets": {
+          "count": 94,
+          "names": [
+            "TC-260",
+            "LoFi",
+            "Woozy Chorus",
+            "Old Tape",
+            "Underbiased",
+            "Bass Pusher I",
+            "Chorus II",
+            "Chorus III",
+            "Chorus IV",
+            "Clean Fat",
+            "Fat II",
+            "Gritty",
+            "Gritty II",
+            "LoFi",
+            "Slightly Wobbly",
+            "Disintegrated Memories",
+            "Funk That 1987",
+            "Hello Hangover",
+            "I Have A Radio",
+            "Warehouse 1997",
+            "Bad Tape Good Player",
+            "Cozy Unstable",
+            "Fast Wobble",
+            "Found Tape Player"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "CHOWTapeModel.component",
+        "format": "AU",
+        "minimumMacos": "10.9",
+        "bytes": 13514476,
+        "reportedVersion": "2.11.4",
+        "components": [
+          {
+            "nativeId": "61756678:4a646f78:43686f77",
+            "name": "CHOWTapeModel",
+            "plugin": "CHOW Tape Model"
+          }
+        ]
+      },
+      {
+        "name": "CHOWTapeModel.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.9",
+        "bytes": 13616932,
+        "reportedVersion": "2.11.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb43686f774a646f78",
+            "name": "CHOWTapeModel",
+            "plugin": "CHOW Tape Model"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 28745196,
+          "sha256": "9b37e2b6cb6c0a839ee9c65e1a958834ca647b3edfc4bd144115c483b4d64f82",
+          "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Mac-2.11.4.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "CHOWTapeModel.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        },
+        {
+          "bundle": "CHOWTapeModel.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "46MK76T24B"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "2.11.4",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Asks GitHub for a newer version each time it is loaded. It can’t be turned off.",
+          "details": {
+            "off": "never",
+            "often": "at-start"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/jatinchowdhury18/AnalogTapeModel",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/jatinchowdhury18/AnalogTapeModel"
+      }
+    ]
+  }
+}

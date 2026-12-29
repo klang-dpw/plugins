@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "65a4685668581c929a286c0a349cf4e857ae87020ea889e9f932cf49bed515fa",
+      "key": "5e3e0dce76c18108331a2cdfae643b08ae7b8eb49fd33dc38e8c5ec0b64b2e9c",
+      "material": {
+        "name": "parlour-flutes.mid",
+        "sha256": "7319b2210a87088143aedeb5a61db6b2677697412ddc7f3ee21fa6355262860f",
+        "from": 0,
+        "seconds": 8.571428571428571
+      },
+      "format": "AU",
+      "nativeId": "61756d75:4554354d:59674f72",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -0.27
+      },
+      "madeWith": "klang-feed 0.1.5"
+    },
+    {
+      "sha256": "73c01b5365e0283da21bff97e1530af3f6e2ec3581109a3bd17ab49a034f2a0c",
+      "key": "909507316f35f00ba8cbb17e1b023a0ef96457dc97753cdd9b058de8518aacc9",
+      "material": {
+        "name": "reedy-vibrato.mid",
+        "sha256": "abb84cc5857239044a8dfef48eef0cb8fe4b5d11a0594c2f0e32bb93fa68d56a",
+        "from": 0,
+        "seconds": 10
+      },
+      "format": "AU",
+      "nativeId": "61756d75:4554354d:59674f72",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 1.655
+      },
+      "madeWith": "klang-feed 0.1.5"
+    }
+  ]
+}

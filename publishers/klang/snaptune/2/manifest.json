@@ -1,0 +1,326 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/snaptune",
+  "revision": 2,
+  "product": {
+    "name": "SnapTune",
+    "maker": "Nico Fernandez",
+    "tagline": "Pitch correction for vocals, from gentle to hard tune.",
+    "summary": "For a voice that needs to sit in key, either without anyone noticing or with the robotic snap as an effect. Pick the key and how fast it pulls notes in.",
+    "description": "A tuner gauge and a moving graph show what was sung and what comes out. It can suggest the key after hearing you sing, or follow notes you play over MIDI.\n\nStudio mode keeps the voice’s character for mixing. Live mode answers much faster for monitoring while you record.",
+    "features": [
+      "13 scales and custom notes",
+      "Key detection",
+      "Formant shift",
+      "Studio and Live modes",
+      "MIDI target notes",
+      "Keep or add vibrato"
+    ],
+    "categories": [
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "Sends its maker an anonymous usage note once per session: version, system, processor type, music program, plugin format, a random install number and sessions that ended badly. Only a hidden file turns this off, not its settings.",
+      "To stop it, make an empty file named no-telemetry in the folder Library/Application Support/SnapTune. This also stops the version check.",
+      "Its maker can show a short notice with a link to their website in the plugin window.",
+      "Studio mode delays the voice by about 62 ms, which your host makes up for. Use Live mode while you record."
+    ],
+    "goodFor": [
+      "Keeping a vocal quietly in key",
+      "The robotic snap as an effect",
+      "Monitoring tuned vocals while recording",
+      "Guiding notes from a MIDI keyboard"
+    ],
+    "controls": [
+      {
+        "name": "Retune Speed",
+        "does": "Slows the pull toward each note, for a gentler correction."
+      },
+      {
+        "name": "Amount",
+        "does": "Applies more of the pitch correction."
+      },
+      {
+        "name": "Key",
+        "does": "Sets the key that notes are pulled into."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses which notes the voice may land on."
+      },
+      {
+        "name": "Humanize",
+        "does": "Loosens the correction so the voice sounds less fixed."
+      },
+      {
+        "name": "Formant",
+        "does": "Shifts the character of the voice up without changing the notes."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://getsnaptune.com",
+    "manual": "https://github.com/NicoFerni/snaptune/blob/v2.6.1/README.md",
+    "source": "https://github.com/NicoFerni/snaptune"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/NicoFerni/snaptune/blob/v2.6.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Literata and Rokkitt fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "2c251c45c59c24721d059cbf037e861b7c54d028bdad860a3fa39d6d0e837b81",
+      "bytes": 72874,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1344,
+      "alt": "A dark green window with key and scale choices on top, a tuner gauge and retune knob at left, a pitch graph and a row of knobs.",
+      "caption": "The graph draws what was sung as a dashed line and the output as solid.",
+      "credit": "Nico Fernandez (AGPL-3.0)"
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "f2914041093a3ef8d2606f65c8ec969fbcccba3bec2046e2d413a5fc6753ac4a",
+      "bytes": 393065,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "A cappella voice",
+      "alt": "The voice jumps from note to note with a hard snap.",
+      "plugin": "SnapTune",
+      "version": "2.6.1",
+      "settings": "Retune Speed Hard, Tracking 100 %, Key C, Scale Major Pentatonic",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1213086891",
+            "name": "Retune Speed",
+            "value": 0,
+            "says": "Hard"
+          },
+          {
+            "id": "1270488759",
+            "name": "Tracking",
+            "value": 1,
+            "says": "100 %"
+          },
+          {
+            "id": "106079",
+            "name": "Key",
+            "value": 0,
+            "says": "C"
+          },
+          {
+            "id": "109250890",
+            "name": "Scale",
+            "value": 5,
+            "says": "Major Pentatonic"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:536e7074:4e63667a"
+      }
+    },
+    {
+      "sha256": "bc940c6ba86146f2e687514be2a144f9931875bc104958e65e4ffae9f8f1cede",
+      "bytes": 365781,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Deeper voice character",
+      "alt": "Same notes, but the voice sounds like a bigger singer.",
+      "plugin": "SnapTune",
+      "version": "2.6.1",
+      "settings": "Formant -4 st",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1470039715",
+            "name": "Formant",
+            "value": 0.10000000149011612,
+            "says": "-4.0 st"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:536e7074:4e63667a"
+      }
+    }
+  ],
+  "release": {
+    "version": "2.6.1",
+    "tag": "v2.6.1",
+    "publishedAt": "2026-12-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SnapTune",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "SnapTune.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 13981500,
+        "reportedVersion": "2.6.1",
+        "components": [
+          {
+            "nativeId": "61756d66:536e7074:4e63667a",
+            "name": "SnapTune",
+            "plugin": "SnapTune"
+          }
+        ]
+      },
+      {
+        "name": "SnapTune.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 14042371,
+        "reportedVersion": "2.6.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4e63667a536e7074",
+            "name": "SnapTune",
+            "plugin": "SnapTune"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 17802868,
+          "sha256": "628552f795f1c6e4c53c861da8828f5812db219f1ddc1360e6837eda70926425",
+          "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.6.1/SnapTune-2.6.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "SnapTune.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "SnapTune.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "2.6.1",
+      "found": [
+        {
+          "kind": "sends.usage",
+          "tell": "before-installing",
+          "what": "Sends its maker an anonymous usage note once per session: version, system, processor type, music program, plugin format, a random install number and sessions that ended badly. Only a hidden file turns this off, not its settings.",
+          "details": {
+            "as": "anonymous",
+            "off": "hidden",
+            "often": "at-start",
+            "to": "its maker",
+            "when": "by-default"
+          }
+        },
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Asks its maker’s website for a new version about once a day, when its window opens. Only a hidden file turns this off.",
+          "details": {
+            "off": "hidden",
+            "often": "daily",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/NicoFerni/snaptune",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/NicoFerni/snaptune"
+      }
+    ]
+  }
+}

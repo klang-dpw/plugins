@@ -2,22 +2,22 @@
 
 # Room Reverb
 
-**A natural-sounding room, with every control on one page.**
+**Early reflections and late reverb on one page, with a lock for each control.**
 
-![A dark grey window with three panels, Output, Early Reflections and Late Reverb, filled with horizontal red sliders, each with a value box and a small padlock.](<4/media/window.webp>)
+![A dark grey window with three panels, Output, Early Reflections and Late Reverb, filled with horizontal red sliders, each with a value box and a small padlock.](<5/media/window.webp>)
 
 *Output and early reflections are on the left, the late reverb on the right.*
 
-A clear algorithmic reverb for mono and stereo sources, with separate early and late sections and a generous set of presets.
+For a close recording that needs a room around it, and for learning what a reverb does. Early reflections, late tail and levels are all in sight, and you can lock what you want to keep.
 
 Room Reverb lays its whole signal flow on one page: output levels, early reflections and the late reverb, each with labelled sliders and a lock for settings you want to keep while you browse presets.
 
-It is an easy recommendation for someone learning reverb, and quick enough for someone who is not. A and B slots make comparisons simple.
+It suits someone learning reverb, and is quick enough for someone who is not. A and B slots make comparisons simple.
 
 ## Hear it
 
-- **Close kit**: [without it](<4/media/close-kit-before.flac>), [with it](<4/media/close-kit.flac>). A room now surrounds the dry drums. Set to: Decay 1.4, Late Reverb Level 55, Early Reflections Level 30.
-- **Soft piano**: [without it](<4/media/soft-piano-before.flac>), [with it](<4/media/soft-piano.flac>). A long tail carries on behind the piano. Set to: Decay 4, Late Reverb Level 50, Predelay 30.
+- **Close kit**: [without it](<5/media/close-kit-before.flac>), [with it](<5/media/close-kit.flac>). A room now surrounds the dry drums. Set to: Decay 1.4, Late Reverb Level 55, Early Reflections Level 30.
+- **Soft piano**: [without it](<5/media/soft-piano-before.flac>), [with it](<5/media/soft-piano.flac>). A long tail carries on behind the piano. Set to: Decay 4, Late Reverb Level 50, Predelay 30.
 
 ## See it
 
@@ -66,7 +66,7 @@ It is an easy recommendation for someone learning reverb, and quick enough for s
 | Newer versions are looked for at | [github.com/cvde/RoomReverb](<https://github.com/cvde/RoomReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/room-reverb`, revision 4 |
+| Package | `klang/room-reverb`, revision 5 |
 
 ## Without an installer
 

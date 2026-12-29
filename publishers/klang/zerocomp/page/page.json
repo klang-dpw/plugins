@@ -58,7 +58,15 @@
   "links": {
     "website": "https://jun-murakami.web.app/apps/zerocomp",
     "manual": null,
-    "source": "https://github.com/Jun-Murakami/ZeroComp"
+    "source": "https://github.com/Jun-Murakami/ZeroComp",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=vbJGJZzm1Ww",
+        "title": "Threshold, ratio and modes move as the gain reduction follows",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

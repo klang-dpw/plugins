@@ -4,19 +4,24 @@
 
 **Drop in one sound and play it, with nothing in the way.**
 
-![A light window with a large black waveform of drum hits on pale yellow, a small overview strip under it, and a top row with tuning, attack, release, playback, loop and volume controls.](<3/media/window.webp>)
+![A light window with a large black waveform of drum hits on pale yellow, a small overview strip under it, and a top row with tuning, attack, release, playback, loop and volume controls.](<4/media/window.webp>)
 
 *The large waveform shows the loaded sound, with tuning, envelope and loop controls above it.*
 
-![A pale yellow window with a black wave and the word Recording in the middle.](<3/media/more-1.webp>)
+![A pale yellow window with a black wave and the word Recording in the middle.](<4/media/more-1.webp>)
 
 *It can record a sample straight into itself.*
 
 For turning any recording into an instrument in seconds. Zoom in as far as you like, set where it starts, ends and loops, and play.
 
-Pitch can follow the speed as on a tape, or Bungee can keep the two apart, down to a hundredth of the speed. Make the selection very short and the sample becomes a waveform you can play like a synthesizer.
+Pitch can follow the speed as on a tape, or the two can be kept apart, down to a hundredth of the speed. Make the selection very short and the sample becomes a waveform you can play like a synthesizer.
 
 Reverb, distortion, EQ and chorus can be put in any order, and you can record straight into it. The sample is saved inside your project unless you ask it to refer to the file.
+
+## See it
+
+- [A quick tour of pitch detection, playback and effects](<https://www.youtube.com/watch?v=P7dgOe_frXw>), by Binyamin Friedman
+- [Samples are loaded, looped and shaped with the effects](<https://www.youtube.com/watch?v=JX-O2LBpenQ>), by Elektronick Musick
 
 ## Good for
 
@@ -64,7 +69,7 @@ Reverb, distortion, EQ and chorus can be put in any order, and you can record st
 | Newer versions are looked for at | [github.com/BOBONA/Just-a-Sample](<https://github.com/BOBONA/Just-a-Sample>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 37 MB |
-| Package | `klang/just-a-sample`, revision 3 |
+| Package | `klang/just-a-sample`, revision 4 |
 
 ## Before it is installed
 

@@ -10,7 +10,7 @@
       "Tails from 1.5 seconds to two minutes",
       "Slow swell of up to six seconds",
       "Octave shimmer up, down or both",
-      "Star glints in octaves, fifths, fourths or thirds",
+      "Twinkle notes in octaves, fifths, fourths or thirds",
       "Freeze",
       "Movement that leaves the pitch alone"
     ],
@@ -66,8 +66,15 @@
       "file": "window.webp",
       "role": "interface",
       "alt": "A dark starry sky with small galaxies. Five large round knobs with coloured arcs stand in a row, with a snowflake button at lower left and a framed panel of smaller pink-marked knobs beside it.",
+      "credit": "Klang",
+      "caption": "The five large knobs shape the tail; the framed panel below is for the Twinkle notes."
+    },
+    {
+      "file": "all-on.webp",
+      "role": "interface",
+      "alt": "A dark starry sky with small galaxies. Five large round knobs with coloured arcs stand in a row, with a snowflake button at lower left and a framed panel of smaller pink-marked knobs beside it.",
       "credit": "EtherLiminal (MIT)",
-      "caption": "The five large knobs shape the tail; the framed panel below is for the Twinkle glints."
+      "caption": "With Shimmer and Twinkle turned up as well."
     }
   ],
   "sounds": [

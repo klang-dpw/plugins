@@ -74,14 +74,15 @@
   "sounds": [
     {
       "title": "Full mix colour",
-      "listen": "The mix gets weight, shine and wider sides.",
+      "listen": "The mix turns denser, brighter and wider.",
       "plugin": "Fenix Bus",
       "set": [
-        "Drive Drive=12.0 dB",
-        "Shelf EQ Low=3.0 dB",
-        "Shelf EQ High=4.0 dB",
-        "Width Width=150 %",
-        "Iron Amount=75 %"
+        "Drive Drive=20.0 dB",
+        "Drive Density=80 %",
+        "Shelf EQ Low=6.0 dB",
+        "Shelf EQ High=8.0 dB",
+        "Shelf EQ High Freq=8 kHz",
+        "Width Width=190 %"
       ],
       "play": {
         "sound": {

@@ -3,8 +3,8 @@
   "product": {
     "name": "NeuralNote",
     "maker": "Damien Ronssin",
-    "tagline": "Turns recorded music into MIDI notes.",
-    "summary": "Record or drop in a piece of audio, and get its notes back in a piano roll, sorted by instrument. Drag them onto a track, or save them as a MIDI file.",
+    "tagline": "Turns a recording of several instruments into MIDI, on your own Mac.",
+    "summary": "For getting the notes out of a recording. Record or drop in audio, and see them in a piano roll, sorted by instrument. Drag them onto a track, or save them as a MIDI file.",
     "description": "NeuralNote listens to a recording and writes down what is played, also when several instruments play at once. You can hear the result beside the original while it is still being worked out, with a level, mute and solo for each instrument.\n\nThe work is done on your own Mac, on its graphics processor where there is one that suits, and the audio never leaves it. How long it takes depends on the size of the model you choose and on the machine.",
     "features": [
       "Transcribes several instruments at once",

@@ -1,0 +1,330 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/bombo",
+  "revision": 4,
+  "product": {
+    "name": "Bombo",
+    "maker": "Hyperfocus DSP",
+    "tagline": "A kick drum and the rumble behind it, in one unruly machine.",
+    "summary": "For kicks that carry a whole track, from a short thump to a long, dark rumble. Shape the hit and its tail together, so the two never fight.",
+    "description": "Two voices make the kick: a deep one with a falling pitch, and a second that is a synthesizer or a sample of yours. After them come drive, a filter, a delay and a reverb, which you can put in another order.\n\nThe effects can duck out of the way of each hit, which gives the rolling bass of hard techno. If that is too many knobs, turn the six that each change several things at once.",
+    "features": [
+      "Two voices, one of them a synth or your sample",
+      "Drive, filter, delay and reverb in any order",
+      "Ducking for a rolling bass",
+      "Six knobs that each change several things",
+      "Bounces the kick to a WAV or AIFF file",
+      "Ten factory presets and seven looks"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Synthesizer"
+    ],
+    "notes": [
+      "It needs macOS 14 or later.",
+      "Its labels are small. Drag the corner to make the window larger.",
+      "While its window is in front, it can take keys that you meant for your DAW."
+    ],
+    "goodFor": [
+      "Kicks that carry a whole track",
+      "Long, dark rumbles for hard techno",
+      "Layering a sample with a synth kick"
+    ],
+    "controls": [
+      {
+        "name": "Pitch Start",
+        "does": "Starts each hit at a higher pitch."
+      },
+      {
+        "name": "Pitch Decay",
+        "does": "Makes the pitch take longer to fall."
+      },
+      {
+        "name": "Amp Decay",
+        "does": "Makes each kick ring longer."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the kick harder into distortion."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb behind the hit."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Adds more echoes after the hit."
+      },
+      {
+        "name": "Duck Depth",
+        "does": "Pulls the effects down further under each hit."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hyperfocusdsp.com",
+    "manual": null,
+    "source": "https://github.com/hyperfocusdsp/bombo"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/hyperfocusdsp/bombo/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "566ea12e866a215a66b45d2c7e32f56af66aedcd15b9ecb915f8e05b46f3518b",
+      "bytes": 219888,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1112,
+      "height": 1898,
+      "alt": "A rusty, bomb-shaped panel with a green scope on top, columns of knobs on coloured stripes in the middle and six larger knobs on the orange nose.",
+      "caption": "Each coloured column is one stage, from the two voices to ducking.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "5772558e2508942309935cfe83493ed5075f97b6393a2667ec733353d6e82b6d",
+      "bytes": 256403,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 365714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Short thump",
+      "alt": "A tight, dry hit on each beat.",
+      "plugin": "Bombo",
+      "version": "1.0.1",
+      "settings": "Delay Mix 0, Reverb Mix 0, Amp Decay 300 ms",
+      "matched": true,
+      "before": null,
+      "notes": "114d1fd313b796811491b583ab08f5074319e7fa48345bc84a39bb2f164f9aa5",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1678710176",
+            "name": "Delay Mix",
+            "value": 0,
+            "says": "0.00"
+          },
+          {
+            "id": "1349420655",
+            "name": "Reverb Mix",
+            "value": 0,
+            "says": "0.00"
+          },
+          {
+            "id": "894767487",
+            "name": "Amp Decay",
+            "value": 0.30292415618896484,
+            "says": "300 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:426f6d62:48666473"
+      }
+    },
+    {
+      "sha256": "114d1fd313b796811491b583ab08f5074319e7fa48345bc84a39bb2f164f9aa5",
+      "bytes": 202,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "c179f69d609bf85c0a4c89b1896b859c91521d6791b218bdb4875fe5372e7b19",
+      "bytes": 300530,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 365714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Rolling rumble",
+      "alt": "A dark tail swells back between the kicks.",
+      "plugin": "Bombo",
+      "version": "1.0.1",
+      "settings": "Reverb Mix 0.45, Reverb Decay 0.75, Duck Routing AB, Duck Depth 0.9, Duck Rel 180 ms",
+      "matched": true,
+      "before": null,
+      "notes": "114d1fd313b796811491b583ab08f5074319e7fa48345bc84a39bb2f164f9aa5",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1349420655",
+            "name": "Reverb Mix",
+            "value": 0.45000001788139343,
+            "says": "0.45"
+          },
+          {
+            "id": "1852161805",
+            "name": "Reverb Decay",
+            "value": 0.7500000596046448,
+            "says": "0.75"
+          },
+          {
+            "id": "1578268480",
+            "name": "Duck Routing",
+            "value": 3,
+            "says": "AB"
+          },
+          {
+            "id": "538130365",
+            "name": "Duck Depth",
+            "value": 0.9000000357627869,
+            "says": "0.90"
+          },
+          {
+            "id": "1882135571",
+            "name": "Duck Rel",
+            "value": 0.6547886729240417,
+            "says": "180 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:426f6d62:48666473"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2026-05-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Bombo",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Bombo.clap",
+        "format": "CLAP",
+        "minimumMacos": "14.0",
+        "bytes": 35136677,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "com.hyperfocusdsp.bombo",
+            "name": "Bombo",
+            "plugin": "Bombo"
+          }
+        ]
+      },
+      {
+        "name": "Bombo.component",
+        "format": "AU",
+        "minimumMacos": "14.0",
+        "bytes": 35159289,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756d75:426f6d62:48666473",
+            "name": "Bombo",
+            "plugin": "Bombo"
+          }
+        ]
+      },
+      {
+        "name": "Bombo.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.0",
+        "bytes": 35777994,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb48666473426f6d62",
+            "name": "Bombo",
+            "plugin": "Bombo"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 72421163,
+          "sha256": "f37606f751eaf59f880913cb90db8fff45befca6f9aea88bf806724ea6f65dff",
+          "url": "https://github.com/hyperfocusdsp/bombo/releases/download/v1.0.1/bombo-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Bombo.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "GFZ6686AWT"
+        },
+        {
+          "bundle": "Bombo.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "GFZ6686AWT"
+        },
+        {
+          "bundle": "Bombo.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "GFZ6686AWT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hyperfocusdsp/bombo",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hyperfocusdsp/bombo"
+      }
+    ]
+  }
+}

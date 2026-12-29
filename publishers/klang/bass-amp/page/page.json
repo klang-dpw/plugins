@@ -77,6 +77,13 @@
       "alt": "A gold-brown window of dark panels. Coloured pedals run along the top and lower right, a silver amp head with glowing tubes sits in the middle, with a green tuner, level meters, an equalizer and a bottom strip for player, looper and metronome.",
       "credit": "Klang",
       "caption": "The amp head sits in the middle, with pedals above and below and the tuner at left."
+    },
+    {
+      "file": "dark.webp",
+      "role": "interface",
+      "alt": "The window in dark grey: a row of coloured pedals on top, the silver amp head in the middle, an equalizer and four more pedals below, and a player, looper and metronome along the bottom.",
+      "credit": "Nicolas Samier (AGPL-3.0)",
+      "caption": "In dark grey, with the player, looper and metronome along the bottom."
     }
   ],
   "sounds": [

@@ -1,0 +1,356 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/openvoxtuner",
+  "revision": 4,
+  "product": {
+    "name": "OpenVoxTuner",
+    "maker": "EiffelBS",
+    "tagline": "Pitch correction with curves you can draw and a helper that finds the key.",
+    "summary": "For vocals that need to land on the note, or to jump there on purpose. Choose a key and a scale, set speed and amount, and watch the voice and its correction as two lines.",
+    "description": "The curve editor lets you draw the pitch yourself where the automatic correction isn’t what you want. Humanize and Vibrato keep a singer sounding like one.\n\nIt can add up to four harmony voices made from the voice itself, and has a gate, a compressor, formant control and a reverb. OpenVoxKey comes with it: put it on the accompaniment and it tells OpenVoxTuner the key.",
+    "features": [
+      "Automatic correction to a key and scale",
+      "Pitch curves drawn by hand",
+      "Up to four harmony voices",
+      "Formant control",
+      "Key detection, also from another track",
+      "Keeps vibrato if you want it"
+    ],
+    "categories": [
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "It is young: this is version 0.1, and its maker releases often.",
+      "It looks for a newer version on GitHub when its window opens.",
+      "Its maker says some of the code was written with AI and reviewed by people.",
+      "Its correction delays the sound by 12 ms at the default settings, which your program makes up for in playback."
+    ],
+    "goodFor": [
+      "Bringing a vocal onto the note",
+      "A hard, robotic snap on purpose",
+      "Drawing a pitch line by hand",
+      "Adding harmony voices from one singer"
+    ],
+    "controls": [
+      {
+        "name": "Group",
+        "does": "Picks the group on which OpenVoxKey shares the detected key."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://openvoxtuner.eiffelbs.ovh/",
+    "manual": null,
+    "source": "https://github.com/EiffelBS/OpenVoxTuner"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/EiffelBS/OpenVoxTuner/blob/v0.1.71/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c208bd634f9cd3914f08a2409c0ea19f4b788de3615350b14f452181b3574d59",
+      "bytes": 74312,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2200,
+      "height": 1300,
+      "alt": "A dark window with blue accents: a piano keyboard beside a wide pitch graph, and below it panels with Speed and Amount knobs, a key and scale picker and harmony controls.",
+      "caption": "Speed and Amount are at the lower left, key and scale in the middle, under the pitch graph.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "9d1ac195e3e392058b5143ef9895cdb8213634fed39630100217593849e9354c",
+      "bytes": 17964,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 640,
+      "height": 400,
+      "alt": "A small dark window titled OpenVoxKey with a short instruction, a Group menu, a Send button and the words No signal in large grey letters.",
+      "caption": "OpenVoxKey goes on the accompaniment and shows the key it detects.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "05d0ba50bb234b55da0be71cce044bca8d0259fbe5dfc28a00fff33716a282ed",
+      "bytes": 44258,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1144,
+      "height": 750,
+      "alt": "The tuner with a melody drawn in green over a keyboard, two blue lines around it, and harmony settings switched on at the lower right.",
+      "caption": "The green line is the voice after tuning, with harmonies above and below it.",
+      "credit": "EiffelBS (AGPL-3.0)"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "40ad18470e52ffdd58829267df9f407258b1c79e45fec2d3a04720a051efdb04",
+      "bytes": 338342,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Snapped voice",
+      "alt": "Every slide becomes a hard step from note to note.",
+      "plugin": "OpenVoxTuner",
+      "version": "0.1.71",
+      "settings": "Speed 0, Humanize 0, Vibrato Preserve 0, Scale Minor Pentatonic",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109641799",
+            "name": "Speed",
+            "value": 0,
+            "says": "0"
+          },
+          {
+            "id": "540937479",
+            "name": "Humanize",
+            "value": 0,
+            "says": "0"
+          },
+          {
+            "id": "143688274",
+            "name": "Vibrato Preserve",
+            "value": 0,
+            "says": "0.00"
+          },
+          {
+            "id": "109250890",
+            "name": "Scale",
+            "value": 6,
+            "says": "Minor Pentatonic"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:4f767450:45696666"
+      }
+    },
+    {
+      "sha256": "21e996b41f191f9d898c987b6db69e0f9eee740740b965a19466372735e2c433",
+      "bytes": 518861,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Second voice",
+      "alt": "A second voice sings along below the first.",
+      "plugin": "OpenVoxTuner",
+      "version": "0.1.71",
+      "settings": "Harmony Enable On, Harmony Type 3rd Below, Scale Major",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "49166044",
+            "name": "Harmony Enable",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "237380307",
+            "name": "Harmony Type",
+            "value": 1,
+            "says": "3rd Below"
+          },
+          {
+            "id": "109250890",
+            "name": "Scale",
+            "value": 1,
+            "says": "Major"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:4f767450:45696666"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.71",
+    "tag": "v0.1.71",
+    "publishedAt": "2026-08-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OpenVoxKey",
+        "kind": "effect"
+      },
+      {
+        "name": "OpenVoxTuner",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OpenVoxKey.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 16969848,
+        "reportedVersion": "0.1.71",
+        "components": [
+          {
+            "nativeId": "61756678:4f76744b:45696666",
+            "name": "OpenVoxKey",
+            "plugin": "OpenVoxKey"
+          }
+        ]
+      },
+      {
+        "name": "OpenVoxKey.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 17578678,
+        "reportedVersion": "0.1.71",
+        "components": [
+          {
+            "nativeId": "5653544f76744b6f70656e766f786b65",
+            "name": "OpenVoxKey",
+            "plugin": "OpenVoxKey"
+          }
+        ]
+      },
+      {
+        "name": "OpenVoxTuner.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 24251156,
+        "reportedVersion": "0.1.71",
+        "components": [
+          {
+            "nativeId": "61756d66:4f767450:45696666",
+            "name": "OpenVoxTuner",
+            "plugin": "OpenVoxTuner"
+          }
+        ]
+      },
+      {
+        "name": "OpenVoxTuner.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 24895499,
+        "reportedVersion": "0.1.71",
+        "components": [
+          {
+            "nativeId": "5653544f7674506f70656e766f787475",
+            "name": "OpenVoxTuner",
+            "plugin": "OpenVoxTuner"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 38501800,
+          "sha256": "06b3a4456793f3201cff648a020d877e6c7273a8deeed6b3788206c375c1e159",
+          "url": "https://github.com/EiffelBS/OpenVoxTuner/releases/download/v0.1.71/OpenVoxTuner-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OpenVoxKey.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XXBTBG8N7M"
+        },
+        {
+          "bundle": "OpenVoxKey.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XXBTBG8N7M"
+        },
+        {
+          "bundle": "OpenVoxTuner.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XXBTBG8N7M"
+        },
+        {
+          "bundle": "OpenVoxTuner.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "XXBTBG8N7M"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/EiffelBS/OpenVoxTuner",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/EiffelBS/OpenVoxTuner"
+      },
+      {
+        "title": "Its website",
+        "url": "https://openvoxtuner.eiffelbs.ovh/"
+      }
+    ]
+  }
+}

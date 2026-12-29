@@ -7,7 +7,7 @@
     "summary": "For music that should seem to come off a record, from a hint of crackle to a worn shellac disc. Pick a decade, a turntable and a cartridge, and the rest follows.",
     "description": "It imitates the way from the cutting lathe to the needle: the curve used when cutting, bass kept in mono, the limits of each decade, and the difference between a lacquer and a pressed copy.\n\nNoise, crackle, clicks, scratches, wow, flutter and three kinds of warp have knobs of their own. The place and wear of the needle change the sound too. A stop button slows the record down, in seconds or in bars.",
     "features": [
-      "Six decades, from 1930 to 2000",
+      "Six eras to choose from, 1930 to 2000",
       "Studio or DJ turntable, three cartridges",
       "33, 45 or 78 turns a minute",
       "Separate noise, crackle, clicks and scratches",
@@ -97,20 +97,22 @@
       }
     },
     {
-      "title": "Warped strings",
-      "listen": "The pitch of the strings sways as the record turns.",
+      "title": "Warped guitar",
+      "listen": "The pitch bends as the warped record turns.",
       "set": [
         "Warp=100 %",
-        "Wow Depth=100 %"
+        "Wow Depth=100 %",
+        "Wow Rate=1.20 Hz",
+        "Flutter Depth=60 %"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7.flac",
-          "sha256": "4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7"
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
         },
         "from": 0,
-        "seconds": 7.5,
-        "credit": "Czech National Symphony Orchestra / Musopen; composer Edvard Grieg (public domain)"
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
       }
     }
   ]

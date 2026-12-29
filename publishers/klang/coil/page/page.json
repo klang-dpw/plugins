@@ -5,7 +5,7 @@
     "maker": "SpaceKidLabs",
     "tagline": "A synth whose harmonics wind up and spring back.",
     "summary": "For plucks that snap into place, bells, and pads that shimmer as if they were turning. Instead of a filter, the main control twists the harmonics of a note against each other.",
-    "description": "Holding a twist changes little; moving it pushes the high harmonics off their place and lets them return, and that is the sound. An envelope, a slow wave, velocity and the wheel can all do the twisting, and Spin keeps it turning for as long as you hold a key.\n\nYou can also choose which harmonics exist, squeeze or stretch them, and carve vowel-like peaks across them. A rack takes up to five of six effects.",
+    "description": "Holding a twist changes little; moving it pushes the high harmonics off their place and lets them return, and that is the sound. An envelope, a slow wave, velocity and the wheel can all do the twisting, and Spin keeps it turning for as long as you hold a key.\n\nYou can also choose which harmonics exist, squeeze or stretch them, and carve vowel-like peaks across them. A rack holds up to five effects, chosen from six.",
     "features": [
       "Twist and spin for each note",
       "Three sets of harmonics to choose from",
@@ -43,7 +43,7 @@
       },
       {
         "name": "Spin",
-        "does": "Away from zero, keeps the twist turning faster while a key is held."
+        "does": "The further from zero, the faster the twist keeps turning while a key is held."
       },
       {
         "name": "Bright",
@@ -62,7 +62,15 @@
   "links": {
     "website": "https://spacekidlabs.com/tools/coil",
     "manual": "https://spacekidlabs.com/tools/coil/manual",
-    "source": "https://github.com/SpacekidLabs/coil"
+    "source": "https://github.com/SpacekidLabs/coil",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=mNnNXXkCGFY",
+        "title": "Sliders move and the sixteen waves bend, with a note on each step",
+        "by": "SpaceKidLabs",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

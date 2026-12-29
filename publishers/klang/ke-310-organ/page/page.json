@@ -1,0 +1,121 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "KE-310 Organ",
+    "maker": "Yuguen Organ",
+    "tagline": "A home organ from 1979, with its drum rhythms built in.",
+    "summary": "For the small, warm sound of a living room organ. It has tone tabs for two keyboards and pedals, preset voices, a turning speaker, spring reverb and a rhythm section that can start with your left hand.",
+    "description": "The maker studied line recordings of the organ itself and rebuilt its voices in code, so no samples are played. Tabs choose the voices for the upper and lower keyboards and the pedals, and you can spread those over MIDI channels or split one keyboard.\n\nThe rhythm box has sixteen patterns from waltz to rock, with variation and break buttons, and follows the song’s tempo if you like. Separate outputs let you put the organ through a speaker or amp effect of your own.",
+    "features": [
+      "Upper, lower and pedal voices on tabs",
+      "Preset voices such as piano, banjo and marimba",
+      "Rotary speaker with two speeds, vibrato and spring reverb",
+      "Built-in rhythm box with sixteen patterns",
+      "28 registration presets",
+      "Separate outputs for the rotating and still sound"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [
+      "This is an early alpha version, and its sound and settings may still change.",
+      "The maker says the rotary speaker is an estimate, not yet measured.",
+      "The rhythm box is also offered as a plugin of its own, KE Rhythmbox, in a separate download."
+    ],
+    "goodFor": [
+      "Small, warm living room organ parts",
+      "Playing along to built-in drum rhythms",
+      "Splitting one keyboard into manuals and pedals",
+      "Sending the organ through your own effects"
+    ],
+    "controls": [
+      {
+        "name": "Rotary Tremolo (Fast)",
+        "does": "Switches the turning speaker to its fast speed."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Adds a regular wavering in pitch."
+      },
+      {
+        "name": "Spring Reverb",
+        "does": "Adds more spring reverb around the organ."
+      },
+      {
+        "name": "Rhythm Enable",
+        "does": "Starts the built-in rhythm box."
+      },
+      {
+        "name": "Tempo (BPM)",
+        "does": "Speeds up the rhythm box."
+      },
+      {
+        "name": "Rhythm Volume",
+        "does": "Makes the rhythm box louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://organ.yuguen.net/plugins/ke-310-organ",
+    "manual": null,
+    "source": "https://github.com/yugen-tanaka/ke-310-organ"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A cream and black organ panel with a row of knobs, white, yellow, red, green and blue tone tabs, and rhythm buttons along the bottom.",
+      "credit": "Yuguen Organ (AGPL-3.0)",
+      "caption": "Coloured tabs choose the voices; the rhythm buttons sit along the bottom."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same organ panel with its bottom part showing menus and sliders for MIDI channels, tuning, rotary speeds and the rhythm box.",
+      "credit": "Yuguen Organ (AGPL-3.0)",
+      "caption": "The settings at the bottom cover MIDI channels, tuning and rotary speeds."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Theatre organ chords",
+      "listen": "Full chords with the turning speaker running fast.",
+      "program": "20. Theatre Organ",
+      "set": [
+        "Rotary Tremolo (Fast)=On"
+      ],
+      "play": {
+        "notes": "organ-gospel.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Full organ voices",
+      "listen": "Three voices answer each other slowly.",
+      "program": "19. Full Organ",
+      "set": [
+        "Spring Reverb=0.450"
+      ],
+      "play": {
+        "notes": "organ-hall.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Bossa rhythm box",
+      "listen": "The built-in drums play along with the chords.",
+      "program": "10. Bossa Nova",
+      "set": [
+        "Rhythm Enable=On",
+        "ROCK I=Off",
+        "BOSSA NOVA=On"
+      ],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

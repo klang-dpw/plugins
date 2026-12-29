@@ -1,0 +1,116 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Anode",
+    "maker": "Ozda",
+    "tagline": "A wavetable synth with a modelled tube and tape stage.",
+    "summary": "For basses, leads and pads with some warmth and grit, and for quick stand-ins for real instruments. Two morphing oscillators run through a filter and then a modelled tube and tape stage that you can drive as far as you like.",
+    "description": "You can see what is moving: the wavetables are drawn in three dimensions and every modulated knob shows a ring. Drop your own audio file on an oscillator to use it as a wavetable.\n\nAlongside the synth sounds there is a set of playable instruments, from piano and violin to bağlama, ud and ney. They are modelled with wavetables, not sampled, so treat them as characterful stand-ins.",
+    "features": [
+      "Two wavetable oscillators with warp and unison, plus sub and noise",
+      "Tube and tape stage with up to 8x oversampling",
+      "Six-slot modulation matrix and two LFOs",
+      "Poly, mono and legato with 12 voices",
+      "Your own wavetables by drag and drop",
+      "118 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "Heavy patches can take about a third of one processor core, even on a recent Apple chip.",
+      "Strong warp settings and the tube stage without oversampling can alias on high notes.",
+      "Its maker says it has not yet been used at length in a DAW."
+    ],
+    "goodFor": [
+      "Basses with warmth and grit",
+      "Leads and pads with a driven edge",
+      "Quick stand-ins for real instruments",
+      "Turning your own audio into wavetables"
+    ],
+    "controls": [
+      {
+        "name": "Osc A WT Pos",
+        "does": "Moves oscillator A further through its wavetable, changing the tone."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and lets more highs through."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the frequencies around the filter cutoff."
+      },
+      {
+        "name": "Thermion Drive",
+        "does": "Pushes the tube stage harder for more grit."
+      },
+      {
+        "name": "Thermion Tape",
+        "does": "Adds more of the tape stage to the sound."
+      },
+      {
+        "name": "Osc A Detune",
+        "does": "Spreads the unison voices further apart in pitch."
+      },
+      {
+        "name": "Glide",
+        "does": "Makes pitch slide longer from one note to the next."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://ozgurdenizakgun.github.io/anode/",
+    "manual": null,
+    "source": "https://github.com/ozgurdenizakgun/anode"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark synth window with orange wavetables drawn in three dimensions, blue LFO waves, envelope and filter graphs, a modulation list and many round knobs.",
+      "credit": "Ozda (AGPL-3.0)",
+      "caption": "The two large orange drawings at the top show each oscillator's wavetable."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same dark synth window with a bass preset loaded; the second wavetable has a flat shape with a deep dip.",
+      "credit": "Ozda (AGPL-3.0)",
+      "caption": "The modulation matrix at the right shows what the first LFO moves."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Reese bass line",
+      "listen": "The bass notes slide into each other.",
+      "program": "Tube Reese Bass",
+      "set": [],
+      "play": {
+        "notes": "bass-glide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Wide saw pad",
+      "listen": "Four long chords, each moving by a step.",
+      "program": "Warm Saw Pad",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Sync lead melody",
+      "listen": "A melody with long held notes.",
+      "program": "Sync Lead",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

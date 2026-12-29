@@ -4,7 +4,7 @@
 
 **A step sequencer for effects that you draw in time with the song.**
 
-![A dark window with six coloured lanes of effect blocks labelled Freeze, Gater, Grain, Delay, Dist and Filter, three round knobs at the top right, the chosen lane's settings below them and lane mixers at the bottom.](<3/media/window.webp>)
+![A dark window with six coloured lanes of effect blocks labelled Freeze, Gater, Grain, Delay, Dist and Filter, three round knobs at the top right, the chosen lane's settings below them and lane mixers at the bottom.](<4/media/window.webp>)
 
 *Each coloured lane is one effect; its blocks show the steps where it is on.*
 
@@ -13,6 +13,11 @@ For turning a loop or a held chord into something that moves. Draw blocks on up 
 Gates, grains, delays, distortion, filter sweeps, freezes and more each get their own lane, and lanes can run in series or side by side on separate buses.
 
 Random choices follow a seed, so a pattern you like plays the same way every time. You can draw something simple in a minute.
+
+## See it
+
+- [Eight effect lanes are sequenced and switched as the pattern runs](<https://www.youtube.com/watch?v=Jsm9x_oHtCg>), by Olivier Doaré
+- [A pattern is built lane by lane from an empty sequencer](<https://www.youtube.com/watch?v=AdjKamlrQMo>), by Elektronick Musick
 
 ## Good for
 
@@ -54,7 +59,7 @@ Random choices follow a seed, so a pattern you like plays the same way every tim
 | Newer versions are looked for at | [github.com/odoare/Mango](<https://github.com/odoare/Mango>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/mango`, revision 3 |
+| Package | `klang/mango`, revision 4 |
 
 ## Before it is installed
 

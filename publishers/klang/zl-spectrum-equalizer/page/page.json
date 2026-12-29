@@ -4,8 +4,8 @@
     "name": "ZL Spectrum Equalizer",
     "maker": "ZL Audio",
     "tagline": "A dynamic equalizer that reacts frequency by frequency.",
-    "summary": "A linear-phase equalizer whose dynamic bands work inside the spectrum, taming resonances where they appear instead of turning down the whole band.",
-    "description": "ZL Spectrum Equalizer looks like its sibling, but its dynamics run in the frequency domain. A dynamic band follows each part of the spectrum on its own, so a harsh note can be controlled while its neighbours stay untouched.\n\nUse it on bright vocals, ringing drums and dense mixes. Resolution, smoothing and tilt decide how surgical it is and how much latency it adds.",
+    "summary": "For a voice, a drum or a dense mix with notes that stick out. A band turns down only the part of the spectrum that gets too loud, and leaves its neighbours alone.",
+    "description": "ZL Spectrum Equalizer works its dynamics frequency by frequency. A dynamic band follows each part of the spectrum on its own, so a harsh note can be controlled while its neighbours stay untouched.\n\nUse it on bright vocals, ringing drums and dense mixes. Resolution, smoothing and tilt decide how surgical it is and how much latency it adds.",
     "features": [
       "Up to 24 linear-phase bands",
       "Per-frequency dynamics with threshold, attack and release",
@@ -25,7 +25,7 @@
       "Taming harsh notes on bright vocals",
       "Controlling ringing on drums",
       "Calming resonances in a dense mix",
-      "Precise linear-phase tone shaping"
+      "Shaping tone without shifting its phase"
     ],
     "controls": [
       {

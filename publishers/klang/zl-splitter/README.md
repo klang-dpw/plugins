@@ -2,17 +2,13 @@
 
 # ZL Splitter
 
-**Split one track into two parts you can process separately.**
+**Split a track by frequency, attack, sides or channels, and treat each part.**
 
-![A dark display with an orange wave of sharp hits inside a larger blue wave.](<3/media/more-1.webp>)
+![A dark display with an orange wave of sharp hits inside a larger blue wave.](<4/media/more-1.webp>)
 
 *Split into hits, in orange, and what rings on, in blue.*
 
-![A very dark window with an empty frequency grid and a row of small icons and view names along the top.](<3/media/window.webp>)
-
-*Choose the kind of split with the icons along the top.*
-
-A utility that separates audio into left and right, mid and side, low and high, or transient and steady parts, and sends each to its own output.
+For processing one part of a sound apart from the rest. Split drums into hits and body, or a synth into lows and highs, send each half to its own output, and add them back together.
 
 ZL Splitter is the plumbing behind many mixing tricks. Split a drum loop into attacks and body, or a synth into lows and highs, then process the two outputs on separate tracks and add them back together.
 
@@ -61,7 +57,7 @@ Frequency splits can use matched analog-style or linear-phase filters, and a spe
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLSplitter](<https://github.com/ZL-Audio/ZLSplitter>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/zl-splitter`, revision 3 |
+| Package | `klang/zl-splitter`, revision 4 |
 
 ## Before it is installed
 

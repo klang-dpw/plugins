@@ -4,8 +4,8 @@
     "name": "Surge XT",
     "maker": "Surge Synth Team",
     "tagline": "A deep hybrid synthesizer with thousands of sounds, and its effects too.",
-    "summary": "A full-scale hybrid synthesizer with many oscillator types, filters, effects and modulators, plus a second plugin that offers its effects for any track.",
-    "description": "Surge XT is one of the most complete open instruments available. Two scenes, three oscillators each, a dozen synthesis methods, a wide choice of filters and an effects section that could be a product on its own. Modulation is assigned by dragging.\n\nIt comes with a huge library of patches and wavetables and supports microtuning and expressive controllers. Surge XT Effects puts the effects into a separate plugin.",
+    "summary": "For designing a sound from the ground up, or picking one from a huge library. Layer or split two scenes, drag modulation where you want it, and use its effects on other tracks with a separate plugin.",
+    "description": "Surge XT has two scenes with three oscillators each, a dozen synthesis methods, a wide choice of filters and a full effects section. Modulation is assigned by dragging.\n\nIt comes with a huge library of patches and wavetables and supports microtuning and expressive controllers. Surge XT Effects puts the effects into a separate plugin.",
     "features": [
       "Classic, wavetable, FM, string and other oscillator types",
       "Two scenes for layers and splits",

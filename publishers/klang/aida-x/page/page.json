@@ -3,8 +3,8 @@
   "product": {
     "name": "AIDA-X",
     "maker": "Aida DSP",
-    "tagline": "A colourful amp-model player with a cabinet and tone section.",
-    "summary": "An amp-model player with built-in cabinet simulation, a full tone section and an included model, so it makes a sound as soon as it opens.",
+    "tagline": "Plays captured amps and pedals, with a cabinet and tone controls behind them.",
+    "summary": "For guitarists who want to try captured amps without hunting for files first. A model and a cabinet come with it, so it plays as soon as it opens, and you can load your own.",
     "description": "AIDA-X plays neural models of amplifiers, pedals or complete chains and follows them with a cabinet impulse response. The tone section can sit before or after the model, as an amp or as a mixer would have it.\n\nIt ships with a model and a cabinet, which makes it a friendly first step into captured amps.",
     "features": [
       "Loads trained amp, pedal and chain models",
@@ -42,11 +42,11 @@
       },
       {
         "name": "PRESENCE",
-        "does": "Raises the presence range in the upper part of the sound."
+        "does": "Brings the upper part of the sound forward."
       },
       {
         "name": "DEPTH",
-        "does": "Raises the depth of the low end."
+        "does": "Makes the low end deeper."
       },
       {
         "name": "OUTPUT",

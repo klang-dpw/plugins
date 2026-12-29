@@ -4,19 +4,19 @@
 
 **A synthesizer of six sine waves that modulate one another.**
 
-![A dark window with six orange ratios on top, a triangle of small knobs with one lit in orange, a mixer beside it, and an envelope with sliders at the right.](<6/media/window.webp>)
+![A dark window with six orange ratios on top, a triangle of small knobs with one lit in orange, a mixer beside it, and an envelope with sliders at the right.](<7/media/window.webp>)
 
 *Choose a knob in the triangle, and its envelope and movement open at the right.*
 
-![A black window with glowing purple and orange lines above and a spectrum in yellow below.](<6/media/more-1.webp>)
+![A black window with glowing purple and orange lines above and a spectrum in yellow below.](<7/media/more-1.webp>)
 
 *A built-in analyser shows the partials that the operators make.*
 
-A compact synthesizer that explores phase, frequency and amplitude modulation between six operators, laid out as a matrix you can see.
+For glassy keys, metallic tones and learning how FM works. Each operator, and each link between two of them, has its own envelope and modulation, and a matrix shows who modulates whom.
 
 Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.
 
-It is small, fast and expressive, with solid support for modern controllers. A second version sends the operators to separate outputs.
+It supports modern expressive controllers. A second version sends the operators to separate outputs.
 
 ## See it
 
@@ -59,11 +59,11 @@ It is small, fast and expressive, with solid support for modern controllers. A s
 | Newer versions are looked for at | [github.com/baconpaul/six-sines](<https://github.com/baconpaul/six-sines>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 128 MB |
-| Package | `klang/six-sines`, revision 6 |
+| Package | `klang/six-sines`, revision 7 |
 
 ## Good to know
 
-- The bundles of release 1.2.1 report version 1.2.0.
+- Its files call themselves 1.2.0, though this is release 1.2.1.
 
 ## Without an installer
 

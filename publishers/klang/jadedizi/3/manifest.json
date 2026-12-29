@@ -1,0 +1,285 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jadedizi",
+  "revision": 3,
+  "product": {
+    "name": "Jade Dizi",
+    "maker": "lipd",
+    "tagline": "A Chinese bamboo flute, modelled from breath, bamboo and membrane.",
+    "summary": "For melodies on a dizi, with its buzzing skin and lively ornaments, without a single recording. Choose one of 25 flutes and 12 sounds, and play it from a keyboard, a wind controller or the letters on your computer.",
+    "description": "Trills, turns, flutter tonguing, slides and other ways of playing are picked with a click, a number key or silent low keys on the keyboard. Knobs set the breath, the tightness of the membrane, the tonguing and how much each phrase varies.\n\nA drawing of the flute shows which holes are closed, and you can click them to play. A small hall can be added, and one preset leaves it off so you can use your own reverb.",
+    "features": [
+      "25 flute keys",
+      "12 sounds",
+      "24 playing techniques",
+      "Computed, no samples",
+      "Key switches and controllers",
+      "English, Chinese, Japanese and Korean"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": [
+      "It plays one note at a time. Use one copy for each melody.",
+      "The language you choose in the plugin lasts only while its window is open; otherwise it follows your system.",
+      "A few extra presets come only with the maker’s own installer. The 12 sounds are all here."
+    ],
+    "goodFor": [
+      "Melodies for a Chinese bamboo flute",
+      "Ornamented lines with trills and slides",
+      "Playing a flute part from a wind controller"
+    ],
+    "controls": [
+      {
+        "name": "Breath",
+        "does": "Blows harder into the flute."
+      },
+      {
+        "name": "Membrane",
+        "does": "Brings out more of the membrane's buzz."
+      },
+      {
+        "name": "Air noise",
+        "does": "Adds more breath noise."
+      },
+      {
+        "name": "Tongue",
+        "does": "Makes the tonguing at each note stronger."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Deepens the vibrato."
+      },
+      {
+        "name": "Humanize",
+        "does": "Varies each phrase more."
+      },
+      {
+        "name": "Room",
+        "does": "Adds more of the small hall."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/lipd/JadeDizi",
+    "manual": "https://github.com/lipd/JadeDizi/blob/v1.1.0/docs/i18n/README.en.md",
+    "source": "https://github.com/lipd/JadeDizi"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/lipd/JadeDizi/blob/v1.1.0/LICENSE",
+      "https://github.com/lipd/JadeDizi/blob/v1.1.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 lipd",
+    "thirdParty": [
+      {
+        "name": "VST3 interfaces",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "278b4be19df141fe2aa850c483bdf12a6306d52c3e64c66a9c04dcd334604dc5",
+      "bytes": 130020,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1896,
+      "height": 1218,
+      "alt": "A dark green window with a drawing of a bamboo flute at the top, a row of round knobs, two rows of playing technique buttons and a piano keyboard.",
+      "caption": "The flute drawing shows which holes are closed; the technique buttons sit above the keys.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "e1e9f098d4992f55b6aae2e5bf772f2067b0f0bfb801fca74ac5f478e5576ded",
+      "bytes": 753463,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 423529,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Breathing tune",
+      "alt": "One line with the membrane's buzz in its tone.",
+      "plugin": "Jade Dizi",
+      "version": "1.1.0",
+      "settings": "01  Natural - D Qudi",
+      "matched": true,
+      "before": null,
+      "notes": "f49f98647f09bbf28c012a31452469b9818635c79d957e20a256d4f8e013ef39",
+      "start": {
+        "program": "01  Natural - D Qudi",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:4a645232:4a616465"
+      }
+    },
+    {
+      "sha256": "f49f98647f09bbf28c012a31452469b9818635c79d957e20a256d4f8e013ef39",
+      "bytes": 133,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "6d8a0478cd8d99d52f72c9797d1d9352cde199f9ed4529caea46814607901319",
+      "bytes": 732723,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 387692,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Quick tongue",
+      "alt": "Fast repeated notes, each tongued twice.",
+      "plugin": "Jade Dizi",
+      "version": "1.1.0",
+      "settings": "05  Fast Double Tongue - G Bangdi",
+      "matched": true,
+      "before": null,
+      "notes": "762a512e10af93b37064f6f672070c37e632028706d6e8a3c7d3e1b57c391b7a",
+      "start": {
+        "program": "05  Fast Double Tongue - G Bangdi",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:4a645232:4a616465"
+      }
+    },
+    {
+      "sha256": "762a512e10af93b37064f6f672070c37e632028706d6e8a3c7d3e1b57c391b7a",
+      "bytes": 206,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Jade Dizi",
+        "kind": "instrument",
+        "presets": {
+          "count": 12,
+          "names": [
+            "01  Natural - D Qudi",
+            "02  Bright and Crisp - G Bangdi",
+            "03  Deep and Rich - Low G",
+            "04  Dry - D Qudi",
+            "05  Fast Double Tongue - G Bangdi",
+            "06  Soft and Airy - D Qudi",
+            "07  Round and Full - C Qudi",
+            "08  Crisp Attack - G Bangdi",
+            "09  Soft and Clear - G Bangdi",
+            "10  Strong Membrane - C Qudi",
+            "11  Warm and Lyrical - C Qudi",
+            "12  Projecting - G Bangdi"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Jade Dizi.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 776181,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4a645232:4a616465",
+            "name": "Jade Dizi",
+            "plugin": "Jade Dizi"
+          }
+        ]
+      },
+      {
+        "name": "Jade Dizi.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 1241146,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "efafffa1ba2950ada016043a0c4e2ffc",
+            "name": "Jade Dizi",
+            "plugin": "Jade Dizi"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 2332053,
+          "sha256": "6ea8fa7a4dee577919a069e01dc329642c8b23e0a1ae7ebab917517e7adaf5a0",
+          "url": "https://github.com/lipd/JadeDizi/releases/download/v1.1.0/JadeDizi-1.1.0-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Jade Dizi.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "ZLQT8Y5J46"
+        },
+        {
+          "bundle": "Jade Dizi.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "ZLQT8Y5J46"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/lipd/JadeDizi",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/lipd/JadeDizi"
+      }
+    ]
+  }
+}

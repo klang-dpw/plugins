@@ -4,20 +4,20 @@
 
 **A sleepy octave pedal that leaps, stutters and rings.**
 
-![A cream pedal with a sleeping rabbit among flowers, a green, a blue and an orange knob above it, a small display, and two metal foot switches at the bottom.](<3/media/window.webp>)
+![A cream pedal with a sleeping rabbit among flowers, a green, a blue and an orange knob above it, a small display, and two metal foot switches at the bottom.](<4/media/window.webp>)
 
 *The two foot switches, UP and WAY UP, make the pitch leap.*
 
-For guitar parts that suddenly leap an octave and come back when you let go. Hold a switch and the pitch rises, grainy and slightly broken, then make it worse with three gentle-sounding knobs.
+For guitar parts that suddenly leap an octave and come back when you let go. Hold a switch and the pitch rises, grainy and slightly broken, then make it worse with three gently named knobs.
 
-Chill adds two detuned voices, from a soft chorus to real dissonance. Order makes the pitch wander and stutter, and Sloth rings like metal, or smears into an unsteady drone when the two are used together.
+Chill adds two detuned voices, from a soft chorus to real dissonance. Order makes the pitch wander and stutter, and Sloth rings like metal. Use the two together and they smear into an unsteady drone.
 
 The switches can go one octave up or two, held or latched, and Rise sets how long the climb takes, in seconds or in time with the song. Everything can be played from a MIDI foot controller.
 
 ## Hear it
 
-- **Octave guitar**: [without it](<3/media/octave-guitar-before.flac>), [with it](<3/media/octave-guitar.flac>). The guitar jumps an octave up, grainy and unsteady. Set to: Up On, Up Latch On.
-- **Wild guitar**: [without it](<3/media/wild-guitar-before.flac>), [with it](<3/media/wild-guitar.flac>). Two octaves up, stuttering and ringing like metal. Set to: Way Up On, Way Up Latch On, Order 75%, Sloth 75%.
+- **Octave guitar**: [without it](<4/media/octave-guitar-before.flac>), [with it](<4/media/octave-guitar.flac>). The guitar jumps an octave up, grainy and unsteady. Set to: Up On, Up Latch On.
+- **Wild guitar**: [without it](<4/media/wild-guitar-before.flac>), [with it](<4/media/wild-guitar.flac>). Two octaves up, stuttering and ringing like metal. Set to: Way Up On, Way Up Latch On, Order 75%, Sloth 75%.
 
 ## Good for
 
@@ -62,7 +62,7 @@ The switches can go one octave up or two, held or latched, and Rise sets how lon
 | Newer versions are looked for at | [github.com/wn6134/the-calm](<https://github.com/wn6134/the-calm>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/the-calm`, revision 3 |
+| Package | `klang/the-calm`, revision 4 |
 
 ## Before it is installed
 
@@ -70,7 +70,7 @@ The switches can go one octave up or two, held or latched, and Rise sets how lon
 
 ## Good to know
 
-- It passes the dry sound until you hold UP or WAY UP. Right-click a switch to make it stay on.
+- You hear only the unchanged sound until you hold UP or WAY UP. Right-click a switch to make it stay on.
 - The Audio Unit is a music effect, so some hosts list it under MIDI-controlled effects.
 
 ## Without an installer

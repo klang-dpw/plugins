@@ -3,9 +3,9 @@
   "product": {
     "name": "JCBImager",
     "maker": "Coeval",
-    "tagline": "A stereo width tool that works on three frequency bands.",
+    "tagline": "Width and position in three bands, with XY and mid/side conversion.",
     "summary": "For narrowing the low end and opening up the top of a mix or a bus. Each of the three bands has its own width and position, with solo and mute to hear what you are changing.",
-    "description": "Move the two crossover points to decide where the bands meet. A goniometer, correlation and balance meters and a spectrum show what happens to the stereo image.\n\nIt can also read and write XY or mid and side signals. A dry and wet knob blends it with the original.",
+    "description": "Move the two crossover points to decide where the bands meet. A stereo scope (goniometer), correlation and balance meters and a spectrum show what happens to the stereo image.\n\nIt can also read and write XY or mid and side signals. A dry and wet knob blends it with the original.",
     "features": [
       "Three bands with adjustable crossovers",
       "Width and position per band",
@@ -92,9 +92,10 @@
     },
     {
       "title": "Hall orchestra",
-      "listen": "The orchestra spreads further to the sides.",
+      "listen": "The sides grow until the hall surrounds the brass.",
       "set": [
-        "Mid Width=1.80",
+        "Low Width=1.60",
+        "Mid Width=2.00",
         "High Width=2.00"
       ],
       "play": {
@@ -105,6 +106,25 @@
         "from": 0,
         "seconds": 7,
         "credit": "Musopen (public domain)"
+      }
+    },
+    {
+      "title": "Club mix, folded",
+      "listen": "Everything at the sides moves into the middle.",
+      "set": [
+        "Low Width=0.00",
+        "Mid Width=0.00",
+        "High Width=0.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
       }
     }
   ]

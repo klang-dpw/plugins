@@ -4,7 +4,7 @@
 
 **Rounds a sound’s peaks into soft, warm dirt with one knob.**
 
-![A small dark window with a plum title bar, a large blue knob marked Smthr, a grey switch marked Lmtr in the middle and a green Mix knob.](<4/media/window.webp>)
+![A small dark window with a plum title bar, a large blue knob marked Smthr, a grey switch marked Lmtr in the middle and a green Mix knob.](<5/media/window.webp>)
 
 *Smthr adds the dirt, Mix blends it in, and the switch between them is the limiter.*
 
@@ -16,7 +16,7 @@ A built-in limiter can be switched on to keep the result close to the level that
 
 ## Hear it
 
-- **Synth bass**: [without it](<4/media/synth-bass-before.flac>), [with it](<4/media/synth-bass.flac>). A soft grit grows around the bass notes. Set to: Smthr 8, Mix 80.
+- **Synth bass**: [without it](<5/media/synth-bass-before.flac>), [with it](<5/media/synth-bass.flac>). The smooth bass gains a warm layer of dirt. Set to: Smthr 13.37, Mix 100.
 
 ## Good for
 
@@ -58,7 +58,7 @@ A built-in limiter can be switched on to keep the result close to the level that
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-smthr](<https://github.com/Wasted-Audio/wstd-smthr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-smthr`, revision 4 |
+| Package | `klang/wstd-smthr`, revision 5 |
 
 ## Good to know
 

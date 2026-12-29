@@ -1,0 +1,327 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ripplerx",
+  "revision": 4,
+  "product": {
+    "name": "RipplerX",
+    "maker": "tiagolr",
+    "tagline": "Mallets, strings and bells from two modelled resonators.",
+    "summary": "For marimbas, bells and strings that never quite existed. Choose what strikes and what rings, set the material, and add a second resonator for body. A drum loop can play it, too.",
+    "description": "RipplerX makes sound the way real objects do. A mallet or a burst of noise excites a resonator, and its material, tone and damping decide whether you hear a marimba, a glass bowl or something that never existed.\n\nAdd a second resonator in series or parallel for body and complexity. It can also process audio, turning a drum loop into tuned metal.",
+    "features": [
+      "Two resonators in series or parallel",
+      "Nine models, including strings, bars, plates, drumheads and tubes",
+      "Mallet and noise exciters",
+      "Material, inharmonicity, ratio and tone controls",
+      "Up to 64 partials per resonator",
+      "Audio input as exciter"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Marimba and mallet lines",
+      "Bell and glass tones",
+      "Plucked strings that never quite existed",
+      "Turning a drum loop into tuned metal"
+    ],
+    "controls": [
+      {
+        "name": "A Model",
+        "does": "Chooses what rings: string, bar, plate, drumhead, tube and more."
+      },
+      {
+        "name": "A Decay",
+        "does": "Lets the struck object ring longer."
+      },
+      {
+        "name": "A Material",
+        "does": "Changes what the object seems to be made of."
+      },
+      {
+        "name": "A Inharmonic",
+        "does": "Pushes the overtones out of tune, toward metal."
+      },
+      {
+        "name": "Mallet Stiffness",
+        "does": "Makes the mallet harder."
+      },
+      {
+        "name": "Noise Mix",
+        "does": "Adds more noise to excite the resonator, as if blowing."
+      },
+      {
+        "name": "B ON",
+        "does": "Adds the second resonator for body and complexity."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/ripplerx",
+    "manual": null,
+    "source": "https://github.com/tiagolr/ripplerx",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=1CDofyplHVY",
+        "title": "Presets played one after another on the two resonators",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/ripplerx/blob/v1.5.20/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "5f5ea198965b7f99515a4e391f43a3f7f7a1f066984a1a6c40784260886217a1",
+      "bytes": 63580,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1300,
+      "height": 970,
+      "alt": "A white window with round knobs and teal highlights: noise and mallet at the left, two resonators in the middle, the mix at the right and a keyboard below.",
+      "caption": "Noise and mallet strike at the left; the two resonators that ring are in the middle.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "dbe1b0d421d006698ef0d1316c642d827d9621f5afc456f7f4ab5773ece5f769",
+      "bytes": 569987,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 426667,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wooden mallets",
+      "alt": "Short struck notes with a wooden ring.",
+      "plugin": "RipplerX",
+      "version": "1.5.20",
+      "settings": "Marimba",
+      "matched": true,
+      "before": null,
+      "notes": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "start": {
+        "program": "Marimba",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:52697078:54696c72"
+      }
+    },
+    {
+      "sha256": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "bytes": 301,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "61b0a4f62a752ae1984626d026d48c5e59c87da68921ff196468f5038cb3af16",
+      "bytes": 466832,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tower bells",
+      "alt": "Each high note rings on after the strike.",
+      "plugin": "RipplerX",
+      "version": "1.5.20",
+      "settings": "Bells",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": "Bells",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:52697078:54696c72"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "bc4afd99726f22f9a45fc0f820cee5fa34382f4d50fc5b121a18ad6b71ec7768",
+      "bytes": 654562,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 460800,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Calm harp",
+      "alt": "Overlapping plucked notes over wide chords.",
+      "plugin": "RipplerX",
+      "version": "1.5.20",
+      "settings": "Harp",
+      "matched": true,
+      "before": null,
+      "notes": "b64bd591490cd97c323a63d5929306daf999844e02ed9ccb90f3b1365568bb01",
+      "start": {
+        "program": "Harp",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:52697078:54696c72"
+      }
+    },
+    {
+      "sha256": "b64bd591490cd97c323a63d5929306daf999844e02ed9ccb90f3b1365568bb01",
+      "bytes": 321,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.5.20",
+    "tag": "v1.5.20",
+    "publishedAt": "2026-12-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "RipplerX",
+        "kind": "instrument",
+        "presets": {
+          "count": 28,
+          "names": [
+            "Harpsi",
+            "Harp",
+            "Sankyo",
+            "Tubes",
+            "Stars",
+            "DoorBell",
+            "Bells",
+            "Bells2",
+            "KeyRing",
+            "Sink",
+            "Cans",
+            "Gong",
+            "Bong",
+            "Marimba",
+            "Fight",
+            "Tabla",
+            "Tabla2",
+            "Strings",
+            "OldClock",
+            "Crystal",
+            "Ride",
+            "Ride2",
+            "Crash",
+            "Vibes"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "RipplerX.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14074792,
+        "reportedVersion": "1.5.20",
+        "components": [
+          {
+            "nativeId": "61756d75:52697078:54696c72",
+            "name": "RipplerX",
+            "plugin": "RipplerX"
+          }
+        ]
+      },
+      {
+        "name": "RipplerX.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 14108053,
+        "reportedVersion": "1.5.20",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7252697078",
+            "name": "RipplerX",
+            "plugin": "RipplerX"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15866589,
+          "sha256": "e4c10effa1fa4ea0eec26c1a0931c2ceca9100c6fffbdc93713e8502d2b7c15a",
+          "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-macos-v1.5.20.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "RipplerX.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "RipplerX.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/ripplerx",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/ripplerx"
+      }
+    ]
+  }
+}

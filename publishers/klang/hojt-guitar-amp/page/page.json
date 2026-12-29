@@ -24,7 +24,7 @@
       "Saved presets and your cabinet files live in a Hojt Audio folder inside Documents.",
       "Comes as VST3 and CLAP. There is no Audio Unit.",
       "The maker says the Mac build has not yet been tried in a DAW.",
-      "Asks GitHub for a newer version when its window opens, about once a day. The OFF switch appears only on the line announcing a new version, and applies to that saved instance."
+      "Asks GitHub for a newer version when its window opens, about once a day. To stop this, click OFF on the line that announces a new version. It counts only for that saved copy of the plugin."
     ],
     "goodFor": [
       "Plugging in a guitar and finding a sound",

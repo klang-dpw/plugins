@@ -4,7 +4,9 @@
 
 **A digital reverb in the style of two mid 1980s studio units.**
 
-![The YREV57 window: a dark rack unit panel with a green display, two era keys and rows of knobs for reverb, early reflections, effects and EQ.](<1/media/yrev57.webp>)
+![A black rack unit with a green text display, two era keys, rows of knobs for reverb and effects, reflection buttons and an equaliser graph.](<2/media/window.webp>)
+
+*The green display names the program; reverb knobs sit at the left.*
 
 For the dense, glossy reverbs heard on many records of that decade, on drums, voices and keys. Switch between two eras and pick a program to start from.
 
@@ -12,12 +14,18 @@ Early reflections, an extra effect, equalizers and a ducker let you shape the sp
 
 The programs include new ones and ones set as printed in the old owners’ manuals. Start from a program and adjust from there.
 
+## Hear it
+
+- **Vocal plate**: [without it](<2/media/vocal-plate-before.flac>), [with it](<2/media/vocal-plate.flac>). A plate tail follows each sung phrase. Set to: Vocal Plate, Mix 40.
+- **Gated studio snare**: [without it](<2/media/gated-studio-snare-before.flac>), [with it](<2/media/gated-studio-snare.flac>). Each hit gets a burst of reverb that cuts off. Set to: Gated Snare, Mix 45.
+- **Large hall guitar**: [without it](<2/media/large-hall-guitar-before.flac>), [with it](<2/media/large-hall-guitar.flac>). A long tail hangs behind the guitar notes. Set to: Large Hall, Mix 45.
+
 ## Good for
 
-- Snare and drum rooms with an 80s shine
-- Long halls behind a singer
-- Gated and reverse effects on percussion
-- Keys and guitars that need a wide space
+- Dense, glossy reverb in an eighties style
+- Gated snares and big drum ambience
+- Plates and halls for voices and keys
+- Keeping reverb out of the way by ducking
 
 ## What it offers
 
@@ -26,6 +34,17 @@ The programs include new ones and ones set as printed in the old owners’ manua
 - Extra effect slot and gate
 - Ducker and equalizers for the reverb
 - New and period style factory programs
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Reverb Time | Makes the reverb tail last longer. |
+| Pre-delay | Puts a longer gap before the reverb. |
+| Mix | Raises the reverb against the dry sound. |
+| Room Size | Makes the early reflections suggest a larger space. |
+| Era | Switches between the two eras, each with its own sound. |
+| Character | Moves from clean toward the sound of the old converters. |
 
 ## Facts
 
@@ -46,7 +65,7 @@ The programs include new ones and ones set as printed in the old owners’ manua
 | Looked at for what it does | A reviewer, version 1.0.2 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/yrev57`, revision 1 |
+| Package | `klang/yrev57`, revision 2 |
 
 ## Good to know
 

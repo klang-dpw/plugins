@@ -4,11 +4,11 @@
 
 **See your sound as a waveform, a stereo field or a spectrum.**
 
-![A black window with a tangle of bright green lines around the centre of two crossing axes, marked left and right at the corners, with thin meters along the right and bottom edges.](<3/media/window.webp>)
+![A black window with a tangle of bright green lines around the centre of two crossing axes, marked left and right at the corners, with thin meters along the right and bottom edges.](<4/media/window.webp>)
 
 *The stereo scope draws the signal: the corners mark left and right.*
 
-For finding out what you hear. An oscilloscope, a stereo scope and a spectrum analyser share one window and leave the sound alone.
+For looking closely at what you hear. An oscilloscope, a stereo scope and a spectrum analyser share one window and leave the sound alone.
 
 The oscilloscope can lock on to a note, so that a bass line stands still while you look at it. The spectrum shows a line graph or a spectrogram over time, and lets you choose how it trades detail in pitch for detail in time.
 
@@ -51,7 +51,7 @@ Every view can be zoomed, coloured and set up closely, and the settings saved as
 | --- | --- |
 | Maker | Janus Lynggaard Thorborg |
 | Offered by | Klang, which has other people’s plugins |
-| Type | Effect: Utility, Analyser |
+| Type | Effect: Utility, Metering |
 | Licence | [GPL-3.0](<https://github.com/jthorborg/signalizer/blob/v0.5.0/Make/Skeleton/licenses/LICENSE.txt>) |
 | Copyright | Copyright (C) 2016 Janus Lynggaard Thorborg |
 | Parts under other terms | PFFFT: LicenseRef-FFTPACK; DustFFT: LicenseRef-DustFFT |
@@ -64,7 +64,7 @@ Every view can be zoomed, coloured and set up closely, and the settings saved as
 | Newer versions are looked for at | [github.com/jthorborg/signalizer](<https://github.com/jthorborg/signalizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/signalizer`, revision 3 |
+| Package | `klang/signalizer`, revision 4 |
 
 ## Before it is installed
 

@@ -1,0 +1,23 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "f0b578bfe6a400cbf355e70283f4f10f2b9a77f53d90204d6f636a7a7781199a",
+      "key": "2b322ad6191c961535dba2f1023663735f668826348f7ca4ea290dd8abc9b6eb",
+      "material": {
+        "name": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+        "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983",
+        "from": 0,
+        "seconds": 5.45
+      },
+      "format": "AU",
+      "nativeId": "61756678:4373746f:43616c67",
+      "processor": "arm64",
+      "gains": {
+        "before": 2.007,
+        "example": 2.007
+      },
+      "madeWith": "klang-feed 0.2.1"
+    }
+  ]
+}

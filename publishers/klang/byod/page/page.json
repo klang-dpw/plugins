@@ -4,7 +4,7 @@
     "name": "BYOD",
     "maker": "chowdsp",
     "tagline": "Build your own distortion by wiring circuits on a board.",
-    "summary": "A modular board for distortion: place drives, filters, amps and utilities, wire them in any order and save the result as your own pedal.",
+    "summary": "For making a drive pedal of your own instead of choosing one. Place drives, filters, amps and utilities, wire them in any order, and save the result.",
     "description": "BYOD opens with an input, an output and an empty board between them. Add modules, from modelled analog circuits to purely digital shapes, and patch them in series, in parallel or around a crossover.\n\nIt is a pedalboard for people who like to take pedals apart. Presets show useful starting points, and each module has an information page that credits its source.",
     "features": [
       "Free wiring between modules",

@@ -4,7 +4,7 @@
 
 **A three-band distortion with eight shapes and a bit crusher.**
 
-![A wide purple and teal window with distortion knobs at the left, a spectrum graph in the middle, bit crusher knobs at the right, and level meters at both ends.](<3/media/window.webp>)
+![A wide purple and teal window with distortion knobs at the left, a spectrum graph in the middle, bit crusher knobs at the right, and level meters at both ends.](<4/media/window.webp>)
 
 *Distortion knobs are on the left, the bit crusher on the right, the spectrum between.*
 
@@ -16,8 +16,8 @@ A bit crusher and a downsampler add digital damage. A spectrum display with drag
 
 ## Hear it
 
-- **Gritty synth**: [without it](<3/media/gritty-synth-before.flac>), [with it](<3/media/gritty-synth.flac>). The middle of the line turns rough. Set to: Drive 12.
-- **Crushed drums**: [without it](<3/media/crushed-drums-before.flac>), [with it](<3/media/crushed-drums.flac>). The drums turn grainy and digital. Set to: Bits On, Bits 5 bit, Downsample On, Downsample 20.
+- **Gritty synth**: [without it](<4/media/gritty-synth-before.flac>), [with it](<4/media/gritty-synth.flac>). The middle of the line turns rough. Set to: Drive 12.
+- **Crushed drums**: [without it](<4/media/crushed-drums-before.flac>), [with it](<4/media/crushed-drums.flac>). The drums turn grainy and digital. Set to: Bits On, Bits 5 bit, Downsample On, Downsample 20.
 
 ## Good for
 
@@ -63,13 +63,13 @@ A bit crusher and a downsampler add digital damage. A spectrum display with drag
 | Newer versions are looked for at | [github.com/cjitter/JCBDistortion](<https://github.com/cjitter/JCBDistortion>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/jcb-distortion`, revision 3 |
+| Package | `klang/jcb-distortion`, revision 4 |
 
 ## Good to know
 
 - The hover help starts in Spanish. A button at the bottom switches it to English.
 - Drive goes to 50 times gain. Turn your monitors down before trying it.
-- Needs macOS 12 or later, though the maker’s page says older.
+- Needs macOS 12 or later, though the maker’s page names an older version.
 
 ## Without an installer
 

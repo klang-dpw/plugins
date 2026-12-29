@@ -1,0 +1,289 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/et-5m-organ",
+  "revision": 3,
+  "product": {
+    "name": "ET-5M Organ",
+    "maker": "Yuguen Organ (ゆうげんオルガン)",
+    "tagline": "A home organ from 1965, with two keyboards and pedals.",
+    "summary": "For the warm, slightly reedy organ of an old living room or a small chapel. Tilt a few stop tabs, add tremolo or spring reverb, and play it with one keyboard or three.",
+    "description": "The circuits are modelled part by part, from the tone makers to the reverb spring. The upper keyboard, the lower one and the pedals have their own stops, and listen to their own MIDI channels or share one keyboard, split into parts.\n\nNotes can ring on after you let go, on the upper keyboard and the pedals. A knee lever and an expression pedal answer to MIDI.",
+    "features": [
+      "44 upper keys, 44 lower keys and 13 pedals",
+      "Ten stops in all",
+      "Tremolo and vibrato",
+      "Built-in spring reverb",
+      "Split for a single keyboard",
+      "Five presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Analog"
+    ],
+    "notes": [
+      "You hear the organ’s direct signal. The amplifier and cabinet of older versions were taken out, so add your own if you miss them.",
+      "The two keyboards and the pedals can each listen to their own MIDI channel. With one keyboard, switch to Split."
+    ],
+    "goodFor": [
+      "The warm organ of an old living room",
+      "Hymns and ballads for a small chapel",
+      "Vintage keyboard parts with spring reverb",
+      "Playing both keyboards and the pedals separately"
+    ],
+    "controls": [
+      {
+        "name": "Tremolo",
+        "does": "Switches the tremolo on."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Switches the vibrato on."
+      },
+      {
+        "name": "Upper Flute",
+        "does": "Adds the flute stop to the upper keyboard."
+      },
+      {
+        "name": "Manual Balance",
+        "does": "Shifts the balance between the upper and lower keyboards."
+      },
+      {
+        "name": "Hall Tone",
+        "does": "Changes the character of the spring reverb."
+      },
+      {
+        "name": "Upper Sustain",
+        "does": "Lets upper keyboard notes ring on after you let go."
+      },
+      {
+        "name": "MIDI Mode",
+        "does": "Chooses three MIDI channels or one keyboard split into parts."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://organ.yuguen.net/plugins/et-5m-organ",
+    "manual": null,
+    "source": "https://github.com/yugen-tanaka/et-5m-organ"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/yugen-tanaka/et-5m-organ/blob/v0.3.0/LICENSE",
+      "https://github.com/yugen-tanaka/et-5m-organ/blob/v0.3.0/THIRD_PARTY_LICENSES.md",
+      "https://github.com/yugen-tanaka/et-5m-organ/blob/v0.3.0/LICENSES/Apache-2.0.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "4975c58d5d366eca156d77e1f731c326a2c34284181563bc750c51c191e3666e",
+      "bytes": 110598,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1840,
+      "height": 1240,
+      "alt": "A dark red-brown console with three groups of tall cream tabs on top, a row of cream pointer knobs and two sustain tabs below, and a routing panel over a striped grille.",
+      "caption": "Stop tabs run along the top, volume and sustain in the middle, keyboard routing below.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "65a4685668581c929a286c0a349cf4e857ae87020ea889e9f932cf49bed515fa",
+      "bytes": 331575,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Parlour flutes",
+      "alt": "Pedal bass, chords and a flute melody from one split keyboard.",
+      "plugin": "ET-5M Organ",
+      "version": "0.3.0",
+      "settings": "02. Mellow Flute & Diapason, MIDI Mode Single-Keyboard Split",
+      "matched": true,
+      "before": null,
+      "notes": "7319b2210a87088143aedeb5a61db6b2677697412ddc7f3ee21fa6355262860f",
+      "start": {
+        "program": "02. Mellow Flute & Diapason",
+        "set": [
+          {
+            "id": "520657921",
+            "name": "MIDI Mode",
+            "value": 1,
+            "says": "Single-Keyboard Split"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4554354d:59674f72"
+      }
+    },
+    {
+      "sha256": "7319b2210a87088143aedeb5a61db6b2677697412ddc7f3ee21fa6355262860f",
+      "bytes": 254,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "73c01b5365e0283da21bff97e1530af3f6e2ec3581109a3bd17ab49a034f2a0c",
+      "bytes": 731299,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Reedy vibrato",
+      "alt": "Strings and oboe stops waver on a slow tune.",
+      "plugin": "ET-5M Organ",
+      "version": "0.3.0",
+      "settings": "03. Strings & Oboe Vibrato, MIDI Mode Single-Keyboard Split",
+      "matched": true,
+      "before": null,
+      "notes": "abb84cc5857239044a8dfef48eef0cb8fe4b5d11a0594c2f0e32bb93fa68d56a",
+      "start": {
+        "program": "03. Strings & Oboe Vibrato",
+        "set": [
+          {
+            "id": "520657921",
+            "name": "MIDI Mode",
+            "value": 1,
+            "says": "Single-Keyboard Split"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4554354d:59674f72"
+      }
+    },
+    {
+      "sha256": "abb84cc5857239044a8dfef48eef0cb8fe4b5d11a0594c2f0e32bb93fa68d56a",
+      "bytes": 202,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "v0.3.0",
+    "publishedAt": "2026-12-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ET-5M Organ",
+        "kind": "instrument",
+        "presets": {
+          "count": 5,
+          "names": [
+            "01. Full 1965 Console",
+            "02. Mellow Flute & Diapason",
+            "03. Strings & Oboe Vibrato",
+            "04. Brassy Trumpet & Horn",
+            "05. Ballad Sustain & Hall"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ET-5M Organ.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 17715505,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4554354d:59674f72",
+            "name": "ET-5M Organ",
+            "plugin": "ET-5M Organ"
+          }
+        ]
+      },
+      {
+        "name": "ET-5M Organ.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 18271624,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb59674f724554354d",
+            "name": "ET-5M Organ",
+            "plugin": "ET-5M Organ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 21089744,
+          "sha256": "c94e38920311f579f1c488981cec9b4a50c41d37fe6d6dc8c6ea6884a37abf29",
+          "url": "https://github.com/yugen-tanaka/et-5m-organ/releases/download/v0.3.0/ET-5M-Organ-macOS-Universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ET-5M Organ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ET-5M Organ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yugen-tanaka/et-5m-organ",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yugen-tanaka/et-5m-organ"
+      }
+    ]
+  }
+}

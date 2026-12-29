@@ -1,0 +1,305 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-hue",
+  "revision": 4,
+  "product": {
+    "name": "FH Hue",
+    "maker": "Faderhaus",
+    "tagline": "Moves the notes of a finished sound into your key.",
+    "summary": "For samples, chords and loops that don’t fit the key of your song. It listens to every semitone on its own and shifts only the notes that are outside the key.",
+    "description": "Pick one of 21 scales and chords, or click the notes in the colour wheel to build your own. You choose how much is moved, in which direction, and whether each note lands exactly on pitch. Attacks can be kept crisp.\n\nColor lets the key ring along like strings, from a soft shine to noise that becomes a chord. Three quality settings trade a cleaner sound against delay.",
+    "features": [
+      "Works on chords and whole samples",
+      "Build a scale by clicking the wheel",
+      "Moves notes up, down or to the nearest one in the key",
+      "The key can ring along as colour",
+      "Can be limited to a range of frequencies",
+      "Quality settings from no delay to 85 ms"
+    ],
+    "categories": [
+      "Effects",
+      "Pitch",
+      "Spectral",
+      "Sound design"
+    ],
+    "notes": [
+      "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
+      "VST3 only. There is no Audio Unit or CLAP version.",
+      "The two better quality settings add 43 or 85 ms of delay, too much for playing live.",
+      "Following the key of the song needs the maker’s separate FH Key Finder plugin."
+    ],
+    "goodFor": [
+      "A sample that clashes with your key",
+      "Turning major chords into minor ones",
+      "Fitting a finished loop to a song",
+      "Letting the key ring on like strings"
+    ],
+    "controls": [
+      {
+        "name": "Key",
+        "does": "Chooses the root note of the key to move into."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses which scale or chord the notes are moved into."
+      },
+      {
+        "name": "Direction",
+        "does": "Sets whether stray notes move up, down or to the nearest."
+      },
+      {
+        "name": "In Key",
+        "does": "Moves more of the stray notes into the key."
+      },
+      {
+        "name": "Snap",
+        "does": "Pulls each note more exactly onto pitch."
+      },
+      {
+        "name": "Punch",
+        "does": "Keeps the attacks crisper."
+      },
+      {
+        "name": "Color",
+        "does": "Lets the notes of the key ring along more."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the shifted sound over the original."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-hue"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-hue/blob/v0.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "493d31736e99e0b47a7b0912eddce22a07a2a1e8160248dbc2a39c354b66ba0f",
+      "bytes": 99146,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1200,
+      "alt": "A dark window with a large colour wheel of the twelve notes at the left, the key in its centre. At the right are two big rings, In Key and Color, small round knobs, a rainbow range bar and two level knobs.",
+      "caption": "Coloured notes on the wheel belong to the key; click them to build your own scale.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "72e0d8156ffdd530473f9f67923e7f1ce546c99df4d194c24b638a42023458e5",
+      "bytes": 85776,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 900,
+      "alt": "A dark window: coloured blocks fill the wheel around C minor, with the In Key ring at 100 % and the Color ring at 45 %.",
+      "caption": "With Color turned up, the blocks in the wheel show which notes ring.",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "7aef7220f4c05f9d2737b931c369e50290e7bed0cbc5a0eee1de9bc5896ccb5e",
+      "bytes": 477752,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Kimiko Ishizaka (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1eb208178c1bfe7e479bc7e7a209e725ef2ffe62f5c7c9414bd56dd03b19f03f",
+      "bytes": 482410,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Piano aria",
+      "alt": "The major-key piece is moved towards minor.",
+      "plugin": "FH Hue",
+      "version": "0.1.0",
+      "settings": "Key G, Scale Minor, Snap 50 %",
+      "matched": true,
+      "before": "7aef7220f4c05f9d2737b931c369e50290e7bed0cbc5a0eee1de9bc5896ccb5e",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "106079",
+            "name": "Key",
+            "value": 0.6363636255264282,
+            "says": "G"
+          },
+          {
+            "id": "109250890",
+            "name": "Scale",
+            "value": 0.10000000149011612,
+            "says": "Minor"
+          },
+          {
+            "id": "3534794",
+            "name": "Snap",
+            "value": 0.5,
+            "says": "50 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb5062617948756531"
+      }
+    },
+    {
+      "sha256": "46de971c7969de15beaf19b3bd2e535b51325a42f840f28ea21b4272c7a2adbe",
+      "bytes": 305266,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "54815544f1f3fef233820cc2264548b11a77a4e7e77e9c22ae2e7c9aaf4e37c1",
+      "bytes": 388343,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Ringing guitar",
+      "alt": "Notes of the key ring on behind the playing.",
+      "plugin": "FH Hue",
+      "version": "0.1.0",
+      "settings": "Color 65 %, Decay 2.5 s ms",
+      "matched": true,
+      "before": "46de971c7969de15beaf19b3bd2e535b51325a42f840f28ea21b4272c7a2adbe",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "94842723",
+            "name": "Color",
+            "value": 0.6499999761581421,
+            "says": "65 %"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay",
+            "value": 0.7805,
+            "says": "2.50 s ms"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb5062617948756531"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Hue",
+        "kind": "effect",
+        "presets": {
+          "count": 10,
+          "names": [
+            "In Key - Gentle Key Fix",
+            "In Key - Pads and Chords",
+            "In Key - Sample to Key",
+            "In Key - Live, No Latency",
+            "Color - Color Bass",
+            "Color - Growl to Chord",
+            "Color - Wide Shine",
+            "Color - Noise Becomes Chord",
+            "Color - Tonal Drums"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Hue.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22643281,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617948756531",
+            "name": "FH Hue",
+            "plugin": "FH Hue"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10003825,
+          "sha256": "b2cae04a6494c4f1b9e934eaafb4d98f0121cced0134ce607696197a12bd87cd",
+          "url": "https://github.com/Faderhaus-vst/fh-hue/releases/download/v0.1.0/FHHue-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Hue.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-hue",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-hue"
+      }
+    ]
+  }
+}

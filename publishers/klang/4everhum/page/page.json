@@ -4,7 +4,7 @@
     "name": "4EVERHUM",
     "maker": "4EVERTOOLS",
     "tagline": "Hum a melody and drag it out as notes.",
-    "summary": "For the tune in your head that you can sing but not play. Record yourself humming or whistling over the beat, and drag the notes onto any instrument, in the right bar.",
+    "summary": "For the tune in your head that you can sing but not play. Record yourself humming or whistling over the beat, and drag the notes onto any instrument.",
     "description": "It listens to the take, works out the notes and the key, and moves them to the scale and the grid of your song. If something came out wrong, turn a knob and it is worked out again at once, with no need to sing it twice.\n\nYou can also move, stretch, add and delete notes by hand. The voice itself passes through unchanged.",
     "features": [
       "Notes and key found from your voice",
@@ -75,11 +75,11 @@
       "caption": "What you hummed, as notes: drag them into your song with the black button."
     },
     {
-      "file": "window.webp",
+      "file": "themes.webp",
       "role": "interface",
-      "alt": "A window with a black header, a red record button and a sheet of speckled paper. Knobs, menus and octave buttons fill the lower part of the sheet.",
-      "credit": "Klang",
-      "caption": "Record with the red button; your notes appear on the paper, above the settings."
+      "alt": "The same window in five colours: cream and red, dark and violet, purple, white and black, and black and green.",
+      "credit": "4EVERTOOLS (AGPL-3.0)",
+      "caption": "Five colour themes come with it."
     }
   ],
   "sounds": []

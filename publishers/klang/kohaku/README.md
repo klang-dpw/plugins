@@ -2,26 +2,26 @@
 
 # Kohaku
 
-**A console-style compressor and limiter with an amber glow.**
+**A compressor and limiter that adds more colour the harder it works.**
 
-![A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.](<3/media/window.webp>)
+![A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.](<4/media/window.webp>)
 
 *The left needle shows gain reduction; compressor knobs sit lower left and limiter knobs beside them.*
 
-![The same compressor in black, with amber knobs, two lit needle meters and small switches.](<3/media/maker.webp>)
+![The same compressor in black, with amber knobs, two lit needle meters and small switches.](<4/media/maker.webp>)
 
-*It also comes in black.*
+*The same panel in black.*
 
 For holding a mix, a drum bus or a voice together with some weight. The harder it works, the more colour it adds, and Drive pushes the transformers behind it without changing the level.
 
-Compressor and limiter each have their own release, with automatic settings that let go quickly after a peak and slowly after a long loud part. A lever takes all the added colour out and leaves only the control.
+Compressor and limiter each have their own release, with automatic settings that let go quickly after a peak and slowly after a long loud part. A lever takes all the added colour out and leaves only the compression and limiting.
 
 Mix blends in the uncompressed sound, and the two channels can be tied together or left free. Two sets of settings can be compared, and every step can be undone.
 
 ## Hear it
 
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The kit sits closer together and gains colour. Set to: Comp Threshold -30 dBFS, Comp Ratio 4:1, Comp Gain +8 dB, Drive +6 dB.
-- **Steady voice**: [without it](<3/media/steady-voice-before.flac>), [with it](<3/media/steady-voice.flac>). Quiet and loud words come closer in level. Set to: Comp Threshold -34 dBFS, Comp Ratio 3:1, Comp Gain +8 dB.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The hits thicken and the room comes up. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +12 dB, Drive +10 dB.
+- **Steady voice**: [without it](<4/media/steady-voice-before.flac>), [with it](<4/media/steady-voice.flac>). Quiet words and breaths come up to the loud ones. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +10 dB, Drive +6 dB.
 
 ## Good for
 
@@ -67,7 +67,7 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 | Newer versions are looked for at | [github.com/Osamuyuu/kohaku](<https://github.com/Osamuyuu/kohaku>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 54 MB |
-| Package | `klang/kohaku`, revision 3 |
+| Package | `klang/kohaku`, revision 4 |
 
 ## Before it is installed
 

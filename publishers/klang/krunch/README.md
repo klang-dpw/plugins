@@ -4,20 +4,20 @@
 
 **A low-pass filter that adds grit as you turn it up.**
 
-![A small dark panel with a large arc knob labelled Krunch, coloured pink to orange, two short blue sliders for mix and output above it and two small buttons inside it.](<2/media/window.webp>)
+![A small dark panel with a large arc knob labelled Krunch, coloured pink to orange, two short blue sliders for mix and output above it and two small buttons inside it.](<3/media/window.webp>)
 
 *The big arc is the one main control, with mix and output above it.*
 
 For roughing up drums, loops or a synth that sounds too clean. One large knob does the work, and a little of it is often enough.
 
-The filter underneath changes how much it filters as the signal moves, and that movement adds harmonics of its own. Turning Krunch higher filters more, but some crunch is there even at low settings.
+The amount of filtering underneath shifts as the signal moves, and that movement adds harmonics of its own. Turning Krunch higher filters more, but some crunch is there even at low settings.
 
 It works well with part of the dry sound mixed back in, to keep the top end. The output slider makes up any level lost, and oversampling can be switched on for a cleaner result.
 
 ## Hear it
 
-- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The kit turns darker and grittier. Set to: Krunch 80 %.
-- **Synth bass**: [without it](<2/media/synth-bass-before.flac>), [with it](<2/media/synth-bass.flac>). Grit on the bass, with dry top mixed back. Set to: Krunch 90 %, Mix 70 %.
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The kit turns darker and grittier. Set to: Krunch 80 %.
+- **Synth bass**: [without it](<3/media/synth-bass-before.flac>), [with it](<3/media/synth-bass.flac>). Grit on the bass, with dry top mixed back. Set to: Krunch 90 %, Mix 70 %.
 
 ## Good for
 
@@ -59,7 +59,7 @@ It works well with part of the dry sound mixed back in, to keep the top end. The
 | Newer versions are looked for at | [github.com/hollance/krunch](<https://github.com/hollance/krunch>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/krunch`, revision 2 |
+| Package | `klang/krunch`, revision 3 |
 
 ## Good to know
 

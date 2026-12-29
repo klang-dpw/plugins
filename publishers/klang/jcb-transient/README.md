@@ -4,7 +4,7 @@
 
 **Shape the attack and the sustain of a sound separately.**
 
-![A wide, low window shading from purple to blue. Round knobs sit on both sides of a central graph with a grey waveform, filter knobs sit above it and level meters stand at the edges.](<3/media/window.webp>)
+![A wide, low window shading from purple to blue. Round knobs sit on both sides of a central graph with a grey waveform, filter knobs sit above it and level meters stand at the edges.](<4/media/window.webp>)
 
 *Attack and sustain controls are at the left, the graph in the middle, timing at the right.*
 
@@ -16,8 +16,8 @@ A filtered or external sidechain decides what it reacts to, lookahead keeps fast
 
 ## Hear it
 
-- **Snappy dry drums**: [without it](<3/media/snappy-dry-drums-before.flac>), [with it](<3/media/snappy-dry-drums.flac>). Each hit snaps harder and rings less. Set to: Attack Gain 10, Sustain Gain -10.
-- **Softened guitar**: [without it](<3/media/softened-guitar-before.flac>), [with it](<3/media/softened-guitar.flac>). The pick attacks fall back and the notes ring longer. Set to: Attack Gain -10, Sustain Gain 8.
+- **Snappy dry drums**: [without it](<4/media/snappy-dry-drums-before.flac>), [with it](<4/media/snappy-dry-drums.flac>). Each hit snaps harder and rings less. Set to: Attack Gain 10, Sustain Gain -10.
+- **Softened guitar**: [without it](<4/media/softened-guitar-before.flac>), [with it](<4/media/softened-guitar.flac>). The pick attacks fall back and the notes ring longer. Set to: Attack Gain -10, Sustain Gain 8.
 
 ## Good for
 
@@ -63,13 +63,13 @@ A filtered or external sidechain decides what it reacts to, lookahead keeps fast
 | Newer versions are looked for at | [github.com/cjitter/JCBTransient](<https://github.com/cjitter/JCBTransient>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 46 MB |
-| Package | `klang/jcb-transient`, revision 3 |
+| Package | `klang/jcb-transient`, revision 4 |
 
 ## Good to know
 
 - The hover help starts in Spanish. A button at the bottom switches it to English.
 - Made for stereo, with both sides always linked.
-- Needs macOS 12 or later, though the maker’s page says older.
+- Needs macOS 12 or later, although the maker’s page names an older version.
 
 ## Without an installer
 

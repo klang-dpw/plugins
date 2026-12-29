@@ -1,0 +1,70 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ST Sample",
+    "maker": "Stokarski Studios",
+    "tagline": "A drum sampler that blends four sounds on every pad.",
+    "summary": "For building your own kicks and snares out of layers. Load up to four samples on a pad, then drag one dot between them until the mix is right, and play the pad from whichever MIDI note you choose.",
+    "description": "Each layer has its own gain, pitch, start, length and phase switch, and you can listen to it alone. Arrows step through the other files in a folder, so trying a row of snares is quick.\n\nSixteen pads have level, pan, choke groups and one-shot or gate playing. A few synthesised sounds and three kits mean it makes noise as soon as you load it, and undo and A/B let you try things without losing your way.",
+    "features": [
+      "16 pads with four blended layers each",
+      "Gain, pitch, start, length and phase per layer",
+      "Map notes by menu, dragging or Learn",
+      "19 synthesised sounds and three kits",
+      "Undo, A/B and presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sampler"
+    ],
+    "notes": [
+      "Your own samples are not copied into the project: it remembers where each file is, so keep them in place.",
+      "An early version, before 1.0.",
+      "All pads come out of one output."
+    ],
+    "goodFor": [
+      "Building kicks and snares from layers",
+      "Auditioning a folder of drum samples",
+      "Playing a kit as soon as it loads",
+      "Mapping pads to any MIDI note"
+    ],
+    "controls": [
+      {
+        "name": "Pad 1 Blend X",
+        "does": "Moves pad 1's blend toward the right-hand layers."
+      },
+      {
+        "name": "Pad 1 Blend Y",
+        "does": "Moves pad 1's blend toward the lower layers."
+      },
+      {
+        "name": "Pad 1 A Pitch",
+        "does": "Raises the pitch of layer A on pad 1."
+      },
+      {
+        "name": "Pad 1 A Start",
+        "does": "Starts layer A further into its sample."
+      },
+      {
+        "name": "Pad 1 Pan",
+        "does": "Moves pad 1 toward the right."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-sample"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a list of pads at left, four coloured waveforms, a square blend pad with a dot, layer knobs and a keyboard.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "Drag the dot in the coloured square to blend the pad's four layers."
+    }
+  ],
+  "sounds": []
+}

@@ -1,0 +1,409 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/at20v",
+  "revision": 4,
+  "product": {
+    "name": "AT20V",
+    "maker": "Audio Tools",
+    "tagline": "A patchable synth with a bite, its two filters ready to scream.",
+    "summary": "For snarling basses, howling leads and odd noises you wire up yourself. It recreates a semi-modular Japanese synthesizer of 1978, with two oscillators and cables you drag between the sockets.",
+    "description": "Play it as it stands, then start patching: the sockets can bend pitch and filters in ways the knobs alone cannot. Both filters ring into their own tone when pushed.\n\nA signal from outside can steer it, so a voice or a guitar can drive the synth, or speak through the added vocoder. A second version works as an effect on an audio track.",
+    "features": [
+      "Two oscillators, high-pass and low-pass filters",
+      "35 sockets with cables you drag",
+      "Vocoder with 8 to 20 bands",
+      "Up to 12 voices, with unison",
+      "Effect version for audio tracks",
+      "Delay and plate reverb"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [
+      "With many voices at the highest quality setting it is heavy on the processor.",
+      "Presets marked Audio In stay quiet until you route a sound into its side input."
+    ],
+    "goodFor": [
+      "Snarling bass lines that need an edge",
+      "Howling lead melodies",
+      "Odd noises you wire up yourself",
+      "Playing a synth from a voice or guitar"
+    ],
+    "controls": [
+      {
+        "name": "LPF Cutoff",
+        "does": "Opens the low-pass filter, letting more highs through."
+      },
+      {
+        "name": "LPF Peak",
+        "does": "Sharpens the low-pass filter until it rings on its own."
+      },
+      {
+        "name": "HPF Cutoff",
+        "does": "Cuts away more of the low end."
+      },
+      {
+        "name": "HPF Peak",
+        "does": "Sharpens the high-pass filter until it rings on its own."
+      },
+      {
+        "name": "Portamento",
+        "does": "Makes the pitch slide longer from note to note."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Spreads stacked voices further out of tune with each other."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder against the dry sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://audiotools.com.ar/at20v/",
+    "manual": "https://audiotools.com.ar/at20v/manual/",
+    "source": "https://github.com/palmereta/audio_tools"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/palmereta/audio_tools/blob/at20v-v1.0.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "bc175a394d2f369903a0011c57dddacd6fc9acb93309fa4bfa295101b6097c27",
+      "bytes": 253668,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2638,
+      "height": 1502,
+      "alt": "A black synthesizer panel with rows of black knobs on the left and a field of patch sockets on the right, joined by a red cable. A keyboard fills the lower half.",
+      "caption": "The knobs sit on the left, the patch sockets and cable on the right, the preset bar on top.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "9f028f839326b51c663ff04c2f68996b0a0ce1446a2ca71f6c1b5e97dd5a3819",
+      "bytes": 156984,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 911,
+      "alt": "A black synth with blue, green, yellow and red cables in its patch bay, above a keyboard.",
+      "caption": "Patched by hand: drag a cable from one socket to another.",
+      "credit": "Audio Tools (AGPL-3.0)"
+    },
+    {
+      "sha256": "0e48ec1aac1e50d11bcb1e4b61965b7446405739832fbc20c1e2f8d1660db567",
+      "bytes": 83424,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 911,
+      "alt": "The black synth with a second panel of knobs for vocoder, polyphony, delay, reverb and system.",
+      "caption": "The Extensions page adds a vocoder, more voices, delay and reverb.",
+      "credit": "Audio Tools (AGPL-3.0)"
+    },
+    {
+      "sha256": "26e35b4f2c6231c328dd8f72eefa85a6a11408ae3c4199b0ef76010a121bb5ac",
+      "bytes": 52788,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1462,
+      "height": 404,
+      "alt": "A close view of large black knobs and metal sockets with a red, a yellow and a green cable.",
+      "caption": "The external signal processor lets another sound play the synth.",
+      "credit": "Audio Tools (AGPL-3.0)"
+    },
+    {
+      "sha256": "107ceff6b8f65b0369fcbef5fcce160153aea9fd59531788a26a74ec93ea60ed",
+      "bytes": 223298,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 365714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Acid line",
+      "alt": "Accented notes and slides from a single bass voice.",
+      "plugin": "Audio Tools AT20V",
+      "version": "1.0.7",
+      "settings": "Acid Bass",
+      "matched": true,
+      "before": null,
+      "notes": "57a2b53959f384fde586f1585de62cde9d58d7f57b645526296f93bbd2f0303f",
+      "start": {
+        "program": "Acid Bass",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:41743276:41746c73"
+      }
+    },
+    {
+      "sha256": "57a2b53959f384fde586f1585de62cde9d58d7f57b645526296f93bbd2f0303f",
+      "bytes": 565,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "3fcf920e66155a5130dfcbb7d14207c96adef05da8863ef90416069ce73be22f",
+      "bytes": 381443,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Screaming lead",
+      "alt": "A singing melody with long notes on the lead preset.",
+      "plugin": "Audio Tools AT20V",
+      "version": "1.0.7",
+      "settings": "Scream Lead",
+      "matched": true,
+      "before": null,
+      "notes": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "start": {
+        "program": "Scream Lead",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:41743276:41746c73"
+      }
+    },
+    {
+      "sha256": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "bytes": 151,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "6fe8403ba4e41938d67e7d6f1e939568f63f675eb9d44fc9b0beeb4f01bbed06",
+      "bytes": 376209,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Bubbling swamp",
+      "alt": "One held low note turns into shifting noises.",
+      "plugin": "Audio Tools AT20V",
+      "version": "1.0.7",
+      "settings": "Bubbling Swamp",
+      "matched": true,
+      "before": null,
+      "notes": "c19d330bd8ab8ab2f3575a184fe2e8f73afe1252ca013ad43534a60c230c4514",
+      "start": {
+        "program": "Bubbling Swamp",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:41743276:41746c73"
+      }
+    },
+    {
+      "sha256": "c19d330bd8ab8ab2f3575a184fe2e8f73afe1252ca013ad43534a60c230c4514",
+      "bytes": 43,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.7",
+    "tag": "at20v-v1.0.7",
+    "publishedAt": "2026-10-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Audio Tools AT20V FX",
+        "kind": "effect"
+      },
+      {
+        "name": "Audio Tools AT20V",
+        "kind": "instrument",
+        "presets": {
+          "count": 55,
+          "names": [
+            "Synthe Bass",
+            "Hammond Organ",
+            "Parallel Fifths",
+            "Voice",
+            "Pitch Bend",
+            "Steam Locomotive",
+            "UFO",
+            "Horn",
+            "Violin",
+            "Sample & Hold",
+            "Guitar Synth I (Audio In)",
+            "Guitar Synth II (Audio In)",
+            "Trumpet",
+            "Clarinet",
+            "Acid Bass",
+            "Fat Saw Bass",
+            "Hoover Square",
+            "Scream Lead",
+            "Reso Pluck",
+            "Delayed Vibrato Lead",
+            "Ring Bells",
+            "MS Kick",
+            "MS Snare",
+            "MS Hi-Hat"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "AT20V FX.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 37456845,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "61756d66:41743266:41746c73",
+            "name": "Audio Tools AT20V FX",
+            "plugin": "Audio Tools AT20V FX"
+          }
+        ]
+      },
+      {
+        "name": "AT20V FX.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 37564541,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341743266",
+            "name": "Audio Tools AT20V FX",
+            "plugin": "Audio Tools AT20V FX"
+          }
+        ]
+      },
+      {
+        "name": "AT20V.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 37422633,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "61756d75:41743276:41746c73",
+            "name": "Audio Tools AT20V",
+            "plugin": "Audio Tools AT20V"
+          }
+        ]
+      },
+      {
+        "name": "AT20V.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 37546761,
+        "reportedVersion": "1.0.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb41746c7341743276",
+            "name": "Audio Tools AT20V",
+            "plugin": "Audio Tools AT20V"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 182199559,
+          "sha256": "3e1428ecb4cf95e33317db0a37a03e8551e3e48eb6cb3c234dcd5785ad7eb633",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "AT20V FX.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT20V FX.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT20V.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "AT20V.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/palmereta/audio_tools",
+    "tagPrefix": "at20v-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/palmereta/audio_tools"
+      }
+    ]
+  }
+}

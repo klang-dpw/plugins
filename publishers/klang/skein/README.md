@@ -4,11 +4,9 @@
 
 **Bowed, struck and plucked strings with twelve more ringing behind them.**
 
-![A dark window with a preset name, twelve labelled strings with some glowing, knobs for bow, material and space, and a keyboard.](<1/media/skein-0.webp>)
+![A dark brown window with twelve labelled strings, some glowing, knobs for exciter, material and space, and a small keyboard below.](<2/media/window.webp>)
 
-*A bowed glass sound, with the sympathetic strings ringing.*
-
-![The Skein window: twelve horizontal strings above knobs for the exciter, material and sympathy, with a keyboard along the bottom.](<1/media/skein.webp>)
+*The twelve strings in the middle are the ones that ring along behind your notes.*
 
 For string tones that hum on after you play, from wooden and warm to glassy and strange. Blend a bow, a felt hammer and a pick, and let a second set of strings answer in your key.
 
@@ -18,10 +16,10 @@ Behind the played notes sit twelve sympathetic strings. Choose their key, octave
 
 ## Good for
 
-- Slow bowed pads for ambient pieces
-- Plucked and struck lines with a long halo
-- Drones under a folk or film cue
-- Glassy tones that no real string makes
+- String tones that hum on after playing
+- Blending bowed, struck and plucked sounds
+- Drones held under other parts
+- Strange tones from glass or stone materials
 
 ## What it offers
 
@@ -49,7 +47,7 @@ Behind the played notes sit twelve sympathetic strings. Choose their key, octave
 | Looked at for what it does | A reviewer, version 0.3.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/skein`, revision 1 |
+| Package | `klang/skein`, revision 2 |
 
 ## Before it is installed
 

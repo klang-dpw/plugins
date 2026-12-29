@@ -64,7 +64,22 @@
   "links": {
     "website": "https://the-kiss-of-shame.vercel.app",
     "manual": null,
-    "source": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2"
+    "source": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=PWO9IvaoiRU",
+        "title": "A short run of the tape machine on a full mix",
+        "by": "Shameless Plugs",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Vd3Z1sgbfXA",
+        "title": "A walk through the tape types, knobs and environments",
+        "by": "Mr Cru2 (Mr_Cru2)",
+        "language": "en",
+        "start": 20
+      }
+    ]
   },
   "pictures": [
     {

@@ -3,8 +3,8 @@
   "product": {
     "name": "ChowMultiTool",
     "maker": "chowdsp",
-    "tagline": "Equalisers, a waveshaper and test tones, behind one menu.",
-    "summary": "A set of practical tools in one plugin: equalizers, a signal generator, a waveshaper, a band splitter and several precise filters.",
+    "tagline": "Equalizers, a waveshaper and test tones, behind one menu.",
+    "summary": "For the small jobs that rarely get a plugin of their own. Pick a tool from the menu: an equalizer, a waveshaper you draw, a band splitter, a signal generator or a precise filter.",
     "description": "ChowMultiTool collects the small things that rarely justify their own plugin. Select a tool from the menu and the window becomes an equalizer, a drawable waveshaper, a test-tone generator or a band splitter.\n\nIt opens on its title page with no tool selected, so it does nothing until you ask. Presets are stored per tool.",
     "features": [
       "Digital and analog-style equalizers",
@@ -63,13 +63,13 @@
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=QqK7k7NHpsw",
-        "title": "A curve is drawn by hand and the equaliser bands fit themselves to it",
+        "title": "A curve is drawn by hand and the equalizer bands fit themselves to it",
         "by": "Chowdhury DSP",
         "language": "en"
       },
       {
         "url": "https://www.youtube.com/watch?v=42MhWM9lICQ",
-        "title": "A silent tour of the equalisers, the waveshaper and the band splitter",
+        "title": "A silent tour of the equalizers, the waveshaper and the band splitter",
         "by": "FREE PLUGINS FREE",
         "language": null
       }
@@ -101,14 +101,14 @@
   "sounds": [
     {
       "title": "Dry groove",
-      "listen": "Lows and highs are both lifted.",
+      "listen": "The equalizer lifts the kick and opens the hats.",
       "set": [
         "Tool=EQ",
         "EQ Band 2 On/Off=On",
-        "EQ Band 2 Type=Low-Shelf",
-        "EQ Band 2 Gain=7.00 dB",
+        "EQ Band 2 Gain=12.00 dB",
         "EQ Band 6 On/Off=On",
-        "EQ Band 6 Type=High-Shelf"
+        "EQ Band 6 Type=High-Shelf",
+        "EQ Band 6 Gain=12.00 dB"
       ],
       "play": {
         "sound": {

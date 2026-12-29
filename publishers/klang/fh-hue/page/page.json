@@ -9,9 +9,9 @@
     "features": [
       "Works on chords and whole samples",
       "Build a scale by clicking the wheel",
-      "Moves notes up, down or to the nearest",
+      "Moves notes up, down or to the nearest one in the key",
       "The key can ring along as colour",
-      "Limits itself to a range of frequencies",
+      "Can be limited to a range of frequencies",
       "Quality settings from no delay to 85 ms"
     ],
     "categories": [
@@ -76,9 +76,16 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A light window with a large colour wheel of the twelve notes at the left, the key in its centre. At the right are two big rings, In Key and Color, small round knobs, a rainbow range bar and two level knobs.",
+      "alt": "A dark window with a large colour wheel of the twelve notes at the left, the key in its centre. At the right are two big rings, In Key and Color, small round knobs, a rainbow range bar and two level knobs.",
       "credit": "Klang",
       "caption": "Coloured notes on the wheel belong to the key; click them to build your own scale."
+    },
+    {
+      "file": "colour.webp",
+      "role": "interface",
+      "alt": "A dark window: coloured blocks fill the wheel around C minor, with the In Key ring at 100 % and the Color ring at 45 %.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "With Color turned up, the blocks in the wheel show which notes ring."
     }
   ],
   "sounds": [

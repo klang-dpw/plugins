@@ -4,7 +4,7 @@
 
 **A guitar amp and a whole pedal board in one window.**
 
-![A studio scene with an amp head marked ROAR and a four-speaker cabinet on a wooden shelf, a red strip with meters and presets on top, and a row of coloured pedals along the bottom joined by cables.](<3/media/window.webp>)
+![A studio scene with an amp head marked ROAR and a four-speaker cabinet on a wooden shelf, a red strip with meters and presets on top, and a row of coloured pedals along the bottom joined by cables.](<4/media/window.webp>)
 
 *The amp and cabinet stand in the middle, with the pedals in a row along the bottom.*
 
@@ -16,9 +16,9 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 
 ## Hear it
 
-- **Crunch rhythm**: [without it](<3/media/crunch-rhythm-before.flac>), [with it](<3/media/crunch-rhythm.flac>). The dry guitar comes out of an amp with crunch. Set to: Gain 7.
-- **Clean and spacious**: [without it](<3/media/clean-and-spacious-before.flac>), [with it](<3/media/clean-and-spacious.flac>). A clean amp with chorus and a reverb tail. Set to: Amp Clear, Chorus On, Reverb On, Reverb Mix 35 %.
-- **Fuzz lead**: [without it](<3/media/fuzz-lead-before.flac>), [with it](<3/media/fuzz-lead.flac>). The fuzz pedal turns the picking thick and distorted. Set to: Fuzz On, Fuzz Amount 7.
+- **Crunch rhythm**: [without it](<4/media/crunch-rhythm-before.flac>), [with it](<4/media/crunch-rhythm.flac>). The dry guitar comes out of an amp with crunch. Set to: Gain 7.
+- **Clean and spacious**: [without it](<4/media/clean-and-spacious-before.flac>), [with it](<4/media/clean-and-spacious.flac>). A clean amp with chorus and a reverb tail. Set to: Amp Clear, Chorus On, Reverb On, Reverb Mix 35 %.
+- **Fuzz lead**: [without it](<4/media/fuzz-lead-before.flac>), [with it](<4/media/fuzz-lead.flac>). The fuzz pedal turns the picking thick and distorted. Set to: Fuzz On, Fuzz Amount 7.
 
 ## Good for
 
@@ -66,7 +66,7 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 | Newer versions are looked for at | [github.com/FrankDrebin893/hojte-audio](<https://github.com/FrankDrebin893/hojte-audio>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 189 MB |
-| Package | `klang/hojt-guitar-amp`, revision 3 |
+| Package | `klang/hojt-guitar-amp`, revision 4 |
 
 ## Before it is installed
 
@@ -77,7 +77,7 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 - Saved presets and your cabinet files live in a Hojt Audio folder inside Documents.
 - Comes as VST3 and CLAP. There is no Audio Unit.
 - The maker says the Mac build has not yet been tried in a DAW.
-- Asks GitHub for a newer version when its window opens, about once a day. The OFF switch appears only on the line announcing a new version, and applies to that saved instance.
+- Asks GitHub for a newer version when its window opens, about once a day. To stop this, click OFF on the line that announces a new version. It counts only for that saved copy of the plugin.
 
 ## Without an installer
 

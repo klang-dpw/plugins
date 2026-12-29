@@ -3,9 +3,9 @@
   "product": {
     "name": "Chameleon",
     "maker": "GuitarML",
-    "tagline": "One vintage-style amp head with three distinct voices.",
-    "summary": "A neural model of a vintage-style guitar head with three channels: clean green, crunchy gold and high-gain red.",
-    "description": "Chameleon is the opposite of a model library. It offers one amp with three voices and a conventional front panel: gain, bass, middle, treble, presence and master. Choose a colour and play.\n\nAdd a cabinet after it, or load one inside the plugin, and it sits comfortably at the start of a guitar chain.",
+    "tagline": "A vintage-style amp head with clean, crunch and higher-gain channels.",
+    "summary": "For plugging a guitar straight in and getting on with it. Green is clean, gold is crunchy and red has the most gain, all with one set of the usual amp knobs.",
+    "description": "Chameleon does not ask you to pick from a collection of amp models. It offers one amp with three voices and a conventional front panel: gain, bass, middle, treble, presence and master. Choose a colour and play.\n\nAdd a cabinet after it, or load one inside the plugin, and it sits comfortably at the start of a guitar chain.",
     "features": [
       "Red, gold and green channels",
       "Gain, three-band tone, presence and master",

@@ -4,21 +4,21 @@
 
 **Acoustic drum kits recorded with many microphones, with a mixer and grooves built in.**
 
-![A drum kit with orange shells on a studio floor, with a card for the selected snare at the bottom left and a groove player at the bottom right.](<1/media/lithium-drums-0.webp>)
+![A drawn drum kit with orange shells and a white snare on a wooden studio floor, with a snare card bottom left and a groove player bottom right.](<2/media/window.webp>)
 
-*The kit on its stage, where a click plays a drum.*
+*Click a drum to select it; the groove player sits at the bottom right.*
 
-![A list of grooves at the left, tiles of phrases and fills with their hits drawn in, and the notes of the selected bars below.](<1/media/lithium-drums-1.webp>)
+![A dark screen with a list of grooves at the left, tiles of four-bar phrases and a note view of hi-hat, snare and kick below.](<2/media/window-2.webp>)
 
-*Grooves cut into phrases and fills.*
+*Pick a groove, audition four-bar phrases and drag the notes into your project.*
 
-![Knobs for velocity, pitch, tone and envelope of one snare, its microphones drawn around it, and a compressor.](<1/media/lithium-drums-2.webp>)
+![The snare editing page with knobs for velocity, pitch, tone and envelope, drawings of microphones around the drum and a compressor graph.](<2/media/window-3.webp>)
 
-*Shaping one drum and its mics.*
+*The drawing shows close, overhead and room microphones, each with its own level.*
 
-![An equaliser over a spectrum, pan and send knobs, and a row of channel strips for each drum and effect.](<1/media/lithium-drums-3.webp>)
+![The mixer page with an equaliser graph, pan and send knobs, and a row of coloured channel faders for drums and effects.](<2/media/window-4.webp>)
 
-*The mixer.*
+*Channel faders run along the bottom, with the selected channel's equaliser above.*
 
 For drum parts that should sound like a kit in a room. You download the free kits you want from inside the plugin, balance their close, overhead and room mics, and play them with keys, an electronic kit or the built-in grooves.
 
@@ -26,12 +26,16 @@ Each hit was recorded at many strengths and more than once, so repeated notes do
 
 There are effect returns for room, plate and delay, a chain on the master, and 1,150 grooves played by human drummers that follow your project’s tempo and can be dragged onto a track as MIDI.
 
+## See it
+
+- [A walk through the drum stage, mixer, effects and grooves](<https://www.youtube.com/watch?v=Q6swGBu9GUY>), by Isaac Joseph
+
 ## Good for
 
-- A rock or jazz song that needs a drummer
-- Metal parts that call for a double kick
-- Practising or recording with an electronic kit
-- Trying beat ideas before a drummer is booked
+- Acoustic drum parts that sound in a room
+- Balancing close, overhead and room mics
+- Building tracks from played grooves
+- Playing kits from an electronic drum kit
 
 ## What it offers
 
@@ -41,6 +45,15 @@ There are effect returns for room, plate and delay, a chain on the master, and 1
 - 1,150 grooves you can drag out as MIDI
 - Sixteen extra stereo outputs
 - Support for electronic kits, with hi-hat pedal and positions
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Master Transient Attack | Sharpens the start of each hit across the whole kit. |
+| Master Glue Ratio | Makes the master glue compressor squeeze harder. |
+| Master Crush On | Switches on the crush stage on the master. |
+| Master Tape On | Switches on the tape stage on the master. |
 
 ## Facts
 
@@ -61,7 +74,7 @@ There are effect returns for room, plate and delay, a chain on the master, and 1
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 144 MB |
-| Package | `klang/lithium-drums`, revision 1 |
+| Package | `klang/lithium-drums`, revision 2 |
 
 ## Before it is installed
 

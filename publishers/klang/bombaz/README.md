@@ -4,7 +4,7 @@
 
 **A simple bass synth with one big pad to shape the sound.**
 
-![A grey textured window with a large square pad holding a pink dot, its axes marked Drive and Width. An octave button and two white knobs, Tuning and Glide, stand at the right.](<3/media/window.webp>)
+![A grey textured window with a large square pad holding a pink dot, its axes marked Drive and Width. An octave button and two white knobs, Tuning and Glide, stand at the right.](<4/media/window.webp>)
 
 *Drag the pink dot: up and down for Drive, side to side for Width.*
 
@@ -16,8 +16,8 @@ Octave, fine tune, glide and pitch bend are there for playing it, and little els
 
 ## Hear it
 
-- **Soft floor**: [listen](<3/media/soft-floor.flac>), [the notes](<3/media/soft-floor.mid>). A soft, low bass that leaves room around it. Set to: Octave 0, Drive 8, Width 50.
-- **Buzzing bass**: [listen](<3/media/buzzing-bass.flac>), [the notes](<3/media/buzzing-bass.mid>). The same bass, harder and with a buzz on every note. Set to: Octave 0, Drive 85, Width 18.
+- **Soft floor**: [listen](<4/media/soft-floor.flac>), [the notes](<4/media/soft-floor.mid>). A soft, low bass that leaves room around it. Set to: Octave 0, Drive 8, Width 50.
+- **Buzzing bass**: [listen](<4/media/buzzing-bass.flac>), [the notes](<4/media/buzzing-bass.mid>). The same bass, harder and with a buzz on every note. Set to: Octave 0, Drive 85, Width 18.
 
 ## Good for
 
@@ -38,8 +38,8 @@ Octave, fine tune, glide and pitch bend are there for playing it, and little els
 | Control | What it does |
 | --- | --- |
 | Width | Changes how wide each pulse of the wave is. |
-| Drive | Drives the pulse harder, from soft towards buzzy. |
-| Octave | Moves the bass up by octaves. |
+| Drive | Pushes the pulse harder, from soft towards buzzy. |
+| Octave | Chooses the octave, down to two below. |
 | Glide | Slides longer from one note to the next. |
 | Tune | Raises the pitch in fine steps. |
 
@@ -61,7 +61,7 @@ Octave, fine tune, glide and pitch bend are there for playing it, and little els
 | Newer versions are looked for at | [github.com/hollance/bombaz](<https://github.com/hollance/bombaz>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/bombaz`, revision 3 |
+| Package | `klang/bombaz`, revision 4 |
 
 ## Without an installer
 

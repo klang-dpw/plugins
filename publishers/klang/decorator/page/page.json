@@ -51,6 +51,13 @@
       "alt": "A tall brushed metal pedal with a large Saturation knob, a smaller Volume knob, the name Decorator, a red light and a round footswitch.",
       "credit": "Alex Zarco (GPL-3.0)",
       "caption": "Two knobs and a footswitch: that is all of it."
+    },
+    {
+      "file": "settings.webp",
+      "role": "interface",
+      "alt": "Five of the metal pedals in a row, with the Saturation and Volume knobs turned to different places; the first has its light off.",
+      "credit": "Alex Zarco (GPL-3.0)",
+      "caption": "Two knobs are all there is; a red light says that it is on."
     }
   ],
   "sounds": [

@@ -3,7 +3,7 @@
   "product": {
     "name": "Murmur",
     "maker": "Audio Tools",
-    "tagline": "Breaks incoming sound into a cloud of tiny grains.",
+    "tagline": "Scatters incoming sound into grains, each one a little bird on screen.",
     "summary": "For turning a held note, a voice or a piano phrase into a moving texture. It records what comes in and plays small pieces of it back, scattered in time and pitch.",
     "description": "Press freeze to hold the last seconds and drift through them slowly, without the pitch changing. Feed the grains back with octaves added and the cloud climbs.\n\nRandom pitches can be kept to a scale or chord, and grains can follow the tempo or a MIDI keyboard. Each one appears on screen as a little bird.",
     "features": [

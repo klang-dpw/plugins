@@ -4,15 +4,15 @@
 
 **Saturation in up to six bands, each with a character of its own.**
 
-![A dark window with an orange spectrum split into numbered bands across the top. Below are a panel for each of three bands with drive knobs, and a narrow modulation strip.](<4/media/window.webp>)
+![A dark window with an orange spectrum split into numbered bands across the top. Below are a panel for each of three bands with drive knobs, and a narrow modulation strip.](<5/media/window.webp>)
 
 *Drag the dividers in the spectrum to set the bands; each band's controls sit below.*
 
-![A black and orange window with an orange spectrum split into five bands, each with a large Drive knob.](<4/media/more-1.webp>)
+![A black and orange window with an orange spectrum split into five bands, each with a large Drive knob.](<5/media/more-1.webp>)
 
 *Five bands, each with its own kind of distortion and drive.*
 
-For warming the low end with tape, biting the mids with an amp and leaving the air alone, all in one place. Use one band for a gentle colour, or six to take a drum loop apart.
+For warming the low end with tape, giving the mids bite with an amp and leaving the air alone, all in one place. Use one band for a gentle colour, or six to take a drum loop apart.
 
 Nineteen styles run from clean tubes and tape through transformer and guitar amp to folding and crushed bits. They are matched in level, so changing style changes the sound and not the volume.
 
@@ -20,8 +20,8 @@ Each band has drive, mix, tone, width, feedback and a control that either tighte
 
 ## Hear it
 
-- **Big beat**: [without it](<4/media/big-beat-before.flac>), [with it](<4/media/big-beat.flac>). The low and middle of the beat grow thicker and rougher. Set to: Band 1 Style Broken Tube, Band 1 Drive 30, Band 2 Style Crunch, Band 2 Drive 36.
-- **Synth line**: [without it](<4/media/synth-line-before.flac>), [with it](<4/media/synth-line.flac>). The middle of the line gains bite. Set to: Band 2 Style Crunch, Band 2 Drive 38.
+- **Big beat**: [without it](<5/media/big-beat-before.flac>), [with it](<5/media/big-beat.flac>). The low and middle of the beat grow thicker and rougher. Set to: Band 1 Style Broken Tube, Band 1 Drive 30, Band 2 Style Crunch, Band 2 Drive 36.
+- **Synth line**: [without it](<5/media/synth-line-before.flac>), [with it](<5/media/synth-line.flac>). The middle of the line gains bite. Set to: Band 2 Style Crunch, Band 2 Drive 38.
 
 ## Good for
 
@@ -67,7 +67,7 @@ Each band has drive, mix, tone, width, feedback and a control that either tighte
 | Newer versions are looked for at | [github.com/DJNURK/ember](<https://github.com/DJNURK/ember>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/ember`, revision 4 |
+| Package | `klang/ember`, revision 5 |
 
 ## Before it is installed
 

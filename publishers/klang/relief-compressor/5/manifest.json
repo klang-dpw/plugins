@@ -1,0 +1,322 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/relief-compressor",
+  "revision": 5,
+  "product": {
+    "name": "Relief Compressor",
+    "maker": "yg331",
+    "tagline": "Clean compression with a sidechain equalizer you can shape.",
+    "summary": "For everyday compression on tracks and buses. Choose how it listens, shape what it listens to with a small sidechain equalizer, and watch the curve and gain reduction as you set it.",
+    "description": "The detector can follow peaks or average level, work in linear or decibel terms, and optionally use a mode that lowers distortion on bass. A short lookahead can be switched on.\n\nThreshold, ratio, knee, attack and release are all there, with makeup, mix, input and output. A second page filters the sidechain so a kick does not pull everything down.",
+    "features": [
+      "Peak or RMS detection",
+      "Sidechain equalizer with listen",
+      "Optional short lookahead",
+      "Soft knee and dry mix",
+      "Curve and gain reduction meters"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics",
+      "Mastering"
+    ],
+    "notes": [
+      "Mono and stereo only.",
+      "Its lookahead adds a very short delay."
+    ],
+    "goodFor": [
+      "Evening out a track without added colour",
+      "Holding a drum bus together",
+      "Stopping a kick from pulling everything down",
+      "Learning compression by watching the curve"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raises the level where compression starts, so less gets compressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds down more of what rises above the threshold."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before the compressor reacts."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after a loud moment."
+      },
+      {
+        "name": "Knee",
+        "does": "Makes compression set in more gradually around the threshold."
+      },
+      {
+        "name": "Makeup",
+        "does": "Raises the level after compression."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings up more of the compressed sound against the dry one."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Kiriki-liszt/Relief_Compressor"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Kiriki-liszt/Relief_Compressor/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "VST 3 SDK",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "VSTGUI",
+        "licence": "BSD-3-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "e6463ce5eb47a655dccb924e86acd0e7537fbe3f7fe9ba950ba62741cf885931",
+      "bytes": 66134,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1560,
+      "height": 600,
+      "alt": "A pale green window with a transfer curve and level meters on the left, a gain reduction meter beside it, and yellow, green and grey knobs with detector buttons on the right.",
+      "caption": "The curve and the GR meter at the left show what the compressor is doing.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "3148edacb6e434041fa4dda560488a1f3daf86e48b6b2929c4e381d7fabaa3df",
+      "bytes": 53292,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1560,
+      "height": 600,
+      "alt": "A pale green window on its Sidechain EQ page, with a curve and blue and green knobs.",
+      "caption": "The Sidechain EQ page decides what the compressor listens to.",
+      "credit": "yg331 (GPL-3.0)"
+    },
+    {
+      "sha256": "d5426aec0b1412419668aad4aa26f6fa7c3a62d7939e2e2f2f7b6af19cc94810",
+      "bytes": 721706,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "cedf1b67a8f04cbd12f6f30cf8d45b460b8e441892e470472e7416c846f4cad0",
+      "bytes": 830766,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The room swells up between the hits.",
+      "plugin": "Relief Compressor",
+      "version": "1.0.0",
+      "settings": "Threshold -36 dB, Ratio 20, Attack 1 ms, Release 60 ms, Makeup 20 dB",
+      "matched": true,
+      "before": "d5426aec0b1412419668aad4aa26f6fa7c3a62d7939e2e2f2f7b6af19cc94810",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "18",
+            "name": "Threshold",
+            "value": 0.1,
+            "says": "-36.0 dB"
+          },
+          {
+            "id": "19",
+            "name": "Ratio",
+            "value": 1,
+            "says": "20.0 "
+          },
+          {
+            "id": "16",
+            "name": "Attack",
+            "value": 0.14026655943145866,
+            "says": "1.0 ms"
+          },
+          {
+            "id": "17",
+            "name": "Release",
+            "value": 0.23856062735983122,
+            "says": "60.0 ms"
+          },
+          {
+            "id": "21",
+            "name": "Makeup",
+            "value": 0.8333333333333334,
+            "says": "20.0 dB"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "c7aa80bf71b65a2a887bcce96ce488a7"
+      }
+    },
+    {
+      "sha256": "3ce2787d0cc80075bbc6d8e6c5e0fdcb5b16a169dde0db185abf48d1c13f1c8a",
+      "bytes": 159977,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ff2a6c8297cd8f5445bc9cb8a2a5bd734b8f8816bc98224b24d43a879b72c1b5",
+      "bytes": 183848,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Even bass",
+      "alt": "Soft and hard notes come closer together.",
+      "plugin": "Relief Compressor",
+      "version": "1.0.0",
+      "settings": "Threshold -36 dB, Ratio 12, Attack 2 ms, Release 80 ms, Makeup 20 dB",
+      "matched": true,
+      "before": "3ce2787d0cc80075bbc6d8e6c5e0fdcb5b16a169dde0db185abf48d1c13f1c8a",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "18",
+            "name": "Threshold",
+            "value": 0.1,
+            "says": "-36.0 dB"
+          },
+          {
+            "id": "19",
+            "name": "Ratio",
+            "value": 0.829482217661603,
+            "says": "12.0 "
+          },
+          {
+            "id": "16",
+            "name": "Attack",
+            "value": 0.2805331188629173,
+            "says": "2.0 ms"
+          },
+          {
+            "id": "17",
+            "name": "Release",
+            "value": 0.30102999566398114,
+            "says": "80.0 ms"
+          },
+          {
+            "id": "21",
+            "name": "Makeup",
+            "value": 0.8333333333333334,
+            "says": "20.0 dB"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "c7aa80bf71b65a2a887bcce96ce488a7"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2024-10-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Relief Compressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Relief_Compressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 4377971,
+        "reportedVersion": "1.0.0.0",
+        "components": [
+          {
+            "nativeId": "c7aa80bf71b65a2a887bcce96ce488a7",
+            "name": "Relief Compressor",
+            "plugin": "Relief Compressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3342886,
+          "sha256": "d59cf67050f5c9223ae9140e435d969dee3febaeb7c334c29996d211a9c75eba",
+          "url": "https://github.com/Kiriki-liszt/Relief_Compressor/releases/download/v1.0.0/Relief.Compressor.macOS.v1.0.0.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Relief_Compressor.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Kiriki-liszt/Relief_Compressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Kiriki-liszt/Relief_Compressor"
+      }
+    ]
+  }
+}

@@ -12,7 +12,7 @@
       "Walls, floor, ceiling and furniture",
       "Several instances can share a room",
       "Removes reverb that is already there",
-      "No latency while that is off"
+      "No added delay while reverb removal is off"
     ],
     "categories": [
       "Effects",
@@ -23,7 +23,7 @@
     "notes": [
       "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
       "VST3 only. There is no Audio Unit or CLAP version.",
-      "Removing old reverb adds about 45 ms of delay, and shortens sounds that ring for long."
+      "Removing old reverb adds about 45 ms of delay, and shortens sounds that ring for a long time."
     ],
     "goodFor": [
       "Putting a dry voice in a church",

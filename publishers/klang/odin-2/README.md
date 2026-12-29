@@ -2,23 +2,23 @@
 
 # Odin 2
 
-**A semi-modular powerhouse with a wooden frame and endless routing.**
+**A semi-modular synth where every oscillator and filter is yours to choose.**
 
-![A grey synthesizer window with wooden sides: blue oscillator and filter panels, empty slots for more, envelope sliders at left, an effect panel and a modulation table at lower right.](<4/media/window.webp>)
+![A grey synthesizer window with wooden sides: blue oscillator and filter panels, empty slots for more, envelope sliders at left, an effect panel and a modulation table at lower right.](<5/media/window.webp>)
 
 *Oscillators and filters are on top, envelopes and LFOs left, the modulation table lower right.*
 
-A 24-voice synthesizer with three flexible oscillators, modelled filters, effects and a large modulation matrix.
+For arpeggios, basses, pads and sounds you haven’t met yet. Choose three oscillators, from analog to hand-drawn, route them through the filters as you like, and let the matrix move nearly everything.
 
 Odin 2 invites exploration. Each of its three oscillators can be analog, wavetable, vector, FM, chip-style or drawn by hand, and two filters per voice can be routed in series or parallel before a global one.
 
-The modulation matrix reaches nearly everything, and an arpeggiator and step sequencer add movement. It looks and sounds like far more than a free instrument.
+The modulation matrix reaches nearly everything, and an arpeggiator and step sequencer add movement.
 
 ## Hear it
 
-- **Moving arpeggio**: [listen](<4/media/moving-arpeggio.flac>), [the notes](<4/media/moving-arpeggio.mid>). Held chords break into a running pattern with echoes. Set to: Arpeggiator On, Delay On, Filter1 Frequency 3500, Filter1 Resonance 0.3, AmpEnv Release 0.2.
-- **Filter bass**: [listen](<4/media/filter-bass.flac>), [the notes](<4/media/filter-bass.mid>). Short notes with the filter snapping shut after each. Set to: Filter1 Frequency 300, Filter1 Resonance 0.5, Filter1 Envelope Amount 0.6, FilterEnv Decay 0.3.
-- **Slow pad**: [listen](<4/media/slow-pad.flac>), [the notes](<4/media/slow-pad.mid>). Chords swell in and trail off in reverb. Set to: AmpEnv Attack 0.6, AmpEnv Release 1.5, Filter1 Frequency 2500, Chorus On, Reverb On.
+- **Moving arpeggio**: [listen](<5/media/moving-arpeggio.flac>), [the notes](<5/media/moving-arpeggio.mid>). Held chords break into a running pattern with echoes. Set to: Arpeggiator On, Delay On, Filter1 Frequency 3500, Filter1 Resonance 0.3, AmpEnv Release 0.2.
+- **Filter bass**: [listen](<5/media/filter-bass.flac>), [the notes](<5/media/filter-bass.mid>). Short notes with the filter snapping shut after each. Set to: Filter1 Frequency 300, Filter1 Resonance 0.5, Filter1 Envelope Amount 0.6, FilterEnv Decay 0.3.
+- **Slow pad**: [listen](<5/media/slow-pad.flac>), [the notes](<5/media/slow-pad.mid>). Chords swell in and trail off in reverb. Set to: AmpEnv Attack 0.6, AmpEnv Release 1.5, Filter1 Frequency 2500, Chorus On, Reverb On.
 
 ## See it
 
@@ -72,7 +72,7 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 | Newer versions are looked for at | [github.com/TheWaveWarden/odin2](<https://github.com/TheWaveWarden/odin2>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 155 MB |
-| Package | `klang/odin-2`, revision 4 |
+| Package | `klang/odin-2`, revision 5 |
 
 ## Before it is installed
 
@@ -80,7 +80,7 @@ The modulation matrix reaches nearly everything, and an arpeggiator and step seq
 
 ## Good to know
 
-- The publisher's installer creates a folder for user patches in the system Library. Saving patches there needs that folder.
+- Saving your own patches in the system Library needs a folder that only the publisher’s installer creates.
 
 ## Without an installer
 

@@ -1,0 +1,359 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/open-channel-strip",
+  "revision": 4,
+  "product": {
+    "name": "Open Channel Strip",
+    "maker": "Hamelatoire",
+    "tagline": "Filters, gate, EQ, compressor and colour in one channel strip.",
+    "summary": "For shaping a track from start to finish in one window, the way you would on a mixing desk. Each section can be switched off, and six colours range from clean to tape.",
+    "description": "The EQ has two shelves and two sweepable mids and can sit before or after the compressor. A graph draws the filters and EQ together.\n\nA simple view keeps the common knobs in front, and presets give you places to start from. You can also save presets of your own.",
+    "features": [
+      "High and low pass filters",
+      "Gate and four band EQ",
+      "Compressor with blend",
+      "Six saturation colours",
+      "Swappable EQ and compressor order",
+      "Stereo width and balance"
+    ],
+    "categories": [
+      "Effects",
+      "EQ",
+      "Compressor",
+      "Saturation"
+    ],
+    "notes": [
+      "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ],
+    "goodFor": [
+      "Shaping a drum track in one window",
+      "Gating bleed, then compressing and equalizing",
+      "Adding desk or tape colour to tracks"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raising it lets more of the signal pass uncompressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Compresses the loud parts more strongly."
+      },
+      {
+        "name": "Low shelf gain",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Low mid gain",
+        "does": "Boosts the low mids."
+      },
+      {
+        "name": "High shelf gain",
+        "does": "Makes the top brighter."
+      },
+      {
+        "name": "Colour",
+        "does": "Chooses one of six saturation flavours, from clean to tape."
+      },
+      {
+        "name": "Colour amount",
+        "does": "Adds more of the chosen saturation."
+      },
+      {
+        "name": "Gate threshold",
+        "does": "Sets a higher level a sound must reach to open the gate."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-channel-strip/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-channel-strip"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hamelatoire-plugins/open-channel-strip/blob/v0.6.0/COPYING"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "8fc9d8b1fb5442c6f2222f15e7b8e6f68192f18ba572a4ffff50b88ca7494ed9",
+      "bytes": 78918,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2360,
+      "height": 1280,
+      "alt": "A dark blue panel with colour buttons on top, boxes of blue-ringed knobs for filters, EQ, compressor, colour and output, level meters at the right and a response curve along the bottom.",
+      "caption": "Each box is one section of the strip; the curve below draws the filters and EQ.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    },
+    {
+      "sha256": "438043af04df9c98f22a4ac636ab8a256b21e692fdabb2fce835c400f66256cb",
+      "bytes": 113436,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2360,
+      "height": 1280,
+      "alt": "The Advanced view: seven boxes of blue-ringed knobs from input to output, now with a gate, above the equalizer’s curve.",
+      "caption": "Advanced shows every control, the gate among them.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    },
+    {
+      "sha256": "556caf1bc4a6dbcde0aa455ea78b78b3c5322d1d021e08d01372db3bb00ac85b",
+      "bytes": 659772,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "9f82e9b24e5f99ad7bceb1f78139891a5a5920c8e8d799fbc1e927f26a17cbeb",
+      "bytes": 714121,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tight kit",
+      "alt": "The kit is gated, compressed and brighter, with less box.",
+      "plugin": "Open Channel Strip",
+      "version": "0.6.0",
+      "settings": "Gate On, Gate threshold -32 dB, Threshold -30 dB, Makeup 6 dB, Low mid gain -6 dB, High shelf gain 5 dB",
+      "matched": true,
+      "before": "556caf1bc4a6dbcde0aa455ea78b78b3c5322d1d021e08d01372db3bb00ac85b",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1958342099",
+            "name": "Gate on",
+            "value": 0.750125,
+            "says": "On"
+          },
+          {
+            "id": "1170074103",
+            "name": "Gate threshold",
+            "value": 0.6,
+            "says": "-32.0 dB"
+          },
+          {
+            "id": "2036942651",
+            "name": "Threshold",
+            "value": 0.5,
+            "says": "-30.0 dB"
+          },
+          {
+            "id": "1961451577",
+            "name": "Makeup",
+            "value": 0.5,
+            "says": "6.0 dB"
+          },
+          {
+            "id": "209681529",
+            "name": "Low mid gain",
+            "value": 0.3,
+            "says": "-6.0 dB"
+          },
+          {
+            "id": "822175264",
+            "name": "High shelf gain",
+            "value": 0.666625,
+            "says": "5.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:43687374:486d6c74"
+      }
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5aebaf55a1daf42cafd912234971284fe33953169d3f16e7e509d4da6554779a",
+      "bytes": 177058,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tape bass",
+      "alt": "Tape colour thickens the bass notes.",
+      "plugin": "Open Channel Strip",
+      "version": "0.6.0",
+      "settings": "Colour Tape, Colour amount 80%, Low shelf gain 3 dB",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "792640972",
+            "name": "Colour",
+            "value": 4.75,
+            "says": "Tape"
+          },
+          {
+            "id": "566014507",
+            "name": "Colour amount",
+            "value": 0.8,
+            "says": "80%"
+          },
+          {
+            "id": "77222692",
+            "name": "Low shelf gain",
+            "value": 0.6,
+            "says": "3.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:43687374:486d6c74"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.6.0",
+    "tag": "v0.6.0",
+    "publishedAt": "2026-12-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Open Channel Strip",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ChannelStrip.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 21157483,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.hamelatoire.channel-strip",
+            "name": "Open Channel Strip",
+            "plugin": "Open Channel Strip"
+          }
+        ]
+      },
+      {
+        "name": "ChannelStrip.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22023168,
+        "reportedVersion": "0.6.0",
+        "components": [
+          {
+            "nativeId": "61756678:43687374:486d6c74",
+            "name": "Open Channel Strip",
+            "plugin": "Open Channel Strip"
+          }
+        ]
+      },
+      {
+        "name": "ChannelStrip.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 21157483,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "48616d656c61746f697265436873745f",
+            "name": "Open Channel Strip",
+            "plugin": "Open Channel Strip"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 38744466,
+          "sha256": "0ca6f06726173c3bc5cbf9774692a33371173826ede342a255db5aae8c5391b2",
+          "url": "https://github.com/hamelatoire-plugins/open-channel-strip/releases/download/v0.6.0/open-channel-strip-plugins-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ChannelStrip.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ChannelStrip.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ChannelStrip.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hamelatoire-plugins/open-channel-strip",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hamelatoire-plugins/open-channel-strip"
+      }
+    ]
+  }
+}

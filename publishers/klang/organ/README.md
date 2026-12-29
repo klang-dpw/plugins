@@ -4,7 +4,7 @@
 
 **A tonewheel organ with drawbars, two manuals and pedals.**
 
-![A black window with three keyboards, narrow drawbars between rows of switches at the top, and round knobs for character, reverb and volume below.](<3/media/window.webp>)
+![A black window with three keyboards, narrow drawbars between rows of switches at the top, and round knobs for character, reverb and volume below.](<4/media/window.webp>)
 
 *Drawbars sit at the top, percussion switches at the right, the speaker switch lower left.*
 
@@ -16,8 +16,8 @@ Play it from one keyboard with the keys split between the parts, or from several
 
 ## Hear it
 
-- **Gospel walk**: [listen](<3/media/gospel-walk.flac>), [the notes](<3/media/gospel-walk.mid>). Full chords walking up with the speaker turning fast. Set to: Leslie Fast, Vibrato Upper On, Vib & Chrs C3.
-- **Driven stabs**: [listen](<3/media/driven-stabs.flac>), [the notes](<3/media/driven-stabs.mid>). Short off-beat chords pushed into overdrive. Set to: Overdrive On, Character 60%, Perc Decay Fast, Leslie Slow.
+- **Gospel walk**: [listen](<4/media/gospel-walk.flac>), [the notes](<4/media/gospel-walk.mid>). Full chords walking up with the speaker turning fast. Set to: Leslie Fast, Vibrato Upper On, Vib & Chrs C3.
+- **Driven stabs**: [listen](<4/media/driven-stabs.flac>), [the notes](<4/media/driven-stabs.mid>). Short off-beat chords pushed into overdrive. Set to: Overdrive On, Character 60%, Perc Decay Fast, Leslie Slow.
 
 ## Good for
 
@@ -64,12 +64,13 @@ Play it from one keyboard with the keys split between the parts, or from several
 | Looked at for what it does | A reviewer, version 1.0.14 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 73 MB |
-| Package | `klang/organ`, revision 3 |
+| Package | `klang/organ`, revision 4 |
 
 ## Good to know
 
 - Looks for a new version of itself, once a day. It can’t be turned off.
 - It comes with a single preset, so the drawbars are where you begin.
+- It asks its maker’s server for a newer version and for news about once a day, and says which version, system and music program you have. It can’t be turned off.
 
 ## Without an installer
 

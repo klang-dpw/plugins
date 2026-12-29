@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "6d2747fd247c19a7c0f9594220731486ed1cf895ecf7935f36cfe50c1b55fc89",
+      "key": "b8bbc39faabe2d55a89a96aa749826a82767b3fe265ebf9b163856014e44e635",
+      "material": {
+        "name": "one-finger-stabs.mid",
+        "sha256": "2f8cb355646c70c7eb89a21725bbc92f5da239681371ee4df7197e5916e776fd",
+        "from": 0,
+        "seconds": 7.164179104477612
+      },
+      "format": "VST3",
+      "nativeId": "e76fa8024122d37cf0ebebea069c7a55",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -0.956
+      },
+      "madeWith": "klang-feed 0.1.5"
+    },
+    {
+      "sha256": "73606130317e9af88703652db7f0ca9a419dc7102ac1ae137af623ea4bbca6a2",
+      "key": "0e6ab8390b2dde30a6f69412ec0f88d6e49920febdc3f41bb56dd2c7278cc69d",
+      "material": {
+        "name": "pitched-down.mid",
+        "sha256": "da0afcc8609d902cbe1216e89875555ec6fc5e4bb76ce0ac133629171c862683",
+        "from": 0,
+        "seconds": 7.5
+      },
+      "format": "VST3",
+      "nativeId": "e76fa8024122d37cf0ebebea069c7a55",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -1.366
+      },
+      "madeWith": "klang-feed 0.1.5"
+    }
+  ]
+}

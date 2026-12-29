@@ -3,9 +3,9 @@
   "product": {
     "name": "Flyball",
     "maker": "FX-Mechanics",
-    "tagline": "An eight band dynamic equalizer that reacts to what it hears.",
+    "tagline": "An eight-band dynamic equalizer that can compress, expand or lift each band.",
     "summary": "For taming a harsh spot only when it shows up, or making room for a voice or a kick only when it plays. Each of eight bands can stay still or move with the level.",
-    "description": "Bands can cut, boost or expand, listen to the track or to a sidechain, and work on the middle, the sides or one channel.\n\nYou can choose how quickly and in what manner each band follows, with oversampling for the cleanest result. Factory presets give you common starting points.",
+    "description": "Bands can cut, boost or expand, listen to the track or to a sidechain, and work on the middle, the sides or one channel.\n\nYou can choose how each band follows the level, and how quickly, with oversampling for the cleanest result. Factory presets give you common starting points.",
     "features": [
       "Eight bands, static or dynamic",
       "Bell, shelf and cut filters",

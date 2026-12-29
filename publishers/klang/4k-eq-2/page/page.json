@@ -3,8 +3,8 @@
   "product": {
     "name": "4K EQ 2",
     "maker": "Dusk Audio",
-    "tagline": "British console EQ with the weight and bite of a large-format desk.",
-    "summary": "A four-band console equalizer with high-pass and low-pass filters, two desk voicings and modelled analog saturation, drawn as a clean hardware panel with a live response curve.",
+    "tagline": "British console EQ with Brown and Black voicings and a saturation knob.",
+    "summary": "For drums that need weight, a bass that sounds thin, or a whole mix to shape as on a desk. Four colour-coded bands and two filters do the work, and a saturation knob adds harmonics when you want them.",
     "description": "4K EQ 2 brings the familiar layout of a British mixing desk to a single window: low, low-mid, high-mid and high bands with colour-coded knobs, and filters at both ends. Two voicings, Brown and Black, change how the bands interact and how broad the curves feel.\n\nDrive the saturation for harmonics, or leave it low and use it as a musical tone shaper. The graph above the panel shows the resulting curve while you turn the knobs.",
     "features": [
       "Four bands with colour-coded controls",
@@ -68,13 +68,14 @@
   "sounds": [
     {
       "title": "Studio drums",
-      "listen": "The kick gains weight, the boxiness drops and the cymbals brighten.",
+      "listen": "A heavier kick, less box and more snap.",
       "set": [
-        "LF Gain=7",
-        "LF Frequency=70",
-        "LM Gain=-7",
-        "LM Frequency=450",
-        "HF Gain=6"
+        "LF Gain=12",
+        "LF Frequency=80",
+        "LM Gain=-12",
+        "LM Frequency=500",
+        "HF Gain=11",
+        "HF Frequency=7000"
       ],
       "play": {
         "sound": {
@@ -88,23 +89,24 @@
       }
     },
     {
-      "title": "Driven bass",
-      "listen": "Saturation adds harmonics on top of the bass notes.",
+      "title": "Open vocal",
+      "listen": "The low murmur goes and the words come forward.",
       "set": [
-        "Saturation=100",
-        "Input Gain=12",
-        "LF Gain=4",
-        "LF Frequency=90"
+        "HPF Enabled=1",
+        "HPF Frequency=180",
+        "LM Gain=-8",
+        "LM Frequency=400",
+        "HM Gain=8",
+        "HF Gain=11"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
-          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
         },
         "from": 0,
-        "seconds": 5.33,
-        "bpm": 90,
-        "credit": "SimpleSamplesBass (CC0)"
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
       }
     }
   ]

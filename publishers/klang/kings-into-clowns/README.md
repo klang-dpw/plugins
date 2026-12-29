@@ -4,15 +4,15 @@
 
 **Breath, ringing strings and glass that dissolve into a haze.**
 
-![A night-blue window. A large picture shows an orange ring, a green ring and a blue waveform; below are three panels of dials and a strip of modulators.](<3/media/window.webp>)
+![A night-blue window. A large picture shows an orange ring, a green ring and a blue waveform; below are three panels of dials and a strip of modulators.](<4/media/window.webp>)
 
-*Across the top the sound travels from breath to body to sky, with the dials for each below.*
+*Across the top the sound travels from breath to body to cloud, with the dials for each below.*
 
-![A dark blue window with rows of round knobs, a pattern of dots, and a square pad with two patches on it.](<3/media/more-1.webp>)
+![A dark blue window with rows of round knobs, a pattern of dots, and a square pad with two patches on it.](<4/media/more-1.webp>)
 
 *The Workshop view has a pattern that plays itself and a pad that blends two patches.*
 
-For bowed strings, glass and bells that dissolve into a haze. One part makes a breath or a strike, the next rings like a string or a plate, and the last catches a few seconds and scatters them.
+For slow textures that keep changing. One part makes a breath or a strike, the next rings like a string or a plate, and the last catches a few seconds and scatters them.
 
 Nearly every dial can be moved by three slow waves, three envelopes and a small melody maker that repeats itself with changes. A large living picture shows the sound, and you can strum it or drag through time in it.
 
@@ -20,8 +20,8 @@ It can also take a track’s own sound and let that ring the body and the cloud.
 
 ## Hear it
 
-- **Glass cathedral**: [listen](<3/media/glass-cathedral.flac>), [the notes](<3/media/glass-cathedral.mid>). Each struck note rings on and drifts into a haze. Set to: II. Cathedral of Glass & Iron.
-- **Frozen cello**: [listen](<3/media/frozen-cello.flac>), [the notes](<3/media/frozen-cello.mid>). The bowed line leaves a fog behind it. Set to: IV. Bowed Cello in Subzero Fog.
+- **Glass cathedral**: [listen](<4/media/glass-cathedral.flac>), [the notes](<4/media/glass-cathedral.mid>). Each struck note rings on and drifts into a haze. Set to: II. Cathedral of Glass & Iron.
+- **Frozen cello**: [listen](<4/media/frozen-cello.flac>), [the notes](<4/media/frozen-cello.mid>). The bowed line leaves a fog behind it. Set to: IV. Bowed Cello in Subzero Fog.
 
 ## Good for
 
@@ -71,7 +71,7 @@ It can also take a track’s own sound and let that ring the body and the cloud.
 | Newer versions are looked for at | [github.com/mtyas/Kings-into-Clowns](<https://github.com/mtyas/Kings-into-Clowns>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 67 MB |
-| Package | `klang/kings-into-clowns`, revision 3 |
+| Package | `klang/kings-into-clowns`, revision 4 |
 
 ## Before it is installed
 

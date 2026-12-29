@@ -2,17 +2,13 @@
 
 # Oi, Grandad!
 
-**A granular synthesizer for turning any recording into something else.**
+**Four recordings played as clouds of grains, with dice for new ideas.**
 
-![A blue-grey and cream window with a purple wave on top, small round knobs, a table of links and four drawn shapes on the right.](<3/media/more-1.webp>)
+![A blue-grey and cream window with a purple wave on top, small round knobs, a table of links and four drawn shapes on the right.](<4/media/more-1.webp>)
 
 *A sample loaded: grains are taken from the purple wave, and the shapes on the right move the knobs.*
 
-![A blue-grey window with coloured tabs for four voices, an empty recording area, cream panels with round coloured knobs, a modulation matrix below and four modulator shapes at the right.](<3/media/window.webp>)
-
-*Drop a recording in the dark area on top; the grain knobs sit under it.*
-
-Drop in a sound, a voice, a chord or a door, and play it as clouds of tiny pieces. It suits textures, drones and happy accidents more than tunes.
+For textures, drones and happy accidents more than tunes. Drop in a voice, a chord or a door, and play it as clouds of tiny pieces.
 
 Four voices each hold a recording of their own. For each you choose where in it to play, how large the grains are, how far they scatter and which way they run, and the voices can take turns or fade into each other.
 
@@ -57,7 +53,7 @@ Twelve modulators can be started one by one and sent to nearly everything. When 
 | Newer versions are looked for at | [github.com/publicsamples/Oi-Grandad](<https://github.com/publicsamples/Oi-Grandad>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 130 MB |
-| Package | `klang/oi-grandad`, revision 3 |
+| Package | `klang/oi-grandad`, revision 4 |
 
 ## Good to know
 

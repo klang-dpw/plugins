@@ -4,11 +4,11 @@
 
 **A groovebox for hard, hypnotic techno, with every sound made on the spot.**
 
-![A very dark window with eight voice strips and their knobs at left and right, a green step grid in the middle, two samplers and a master section along the bottom.](<3/media/window.webp>)
+![A very dark window with eight voice strips and their knobs at left and right, a green step grid in the middle, two samplers and a master section along the bottom.](<4/media/window.webp>)
 
 *The green grid in the middle holds the steps of the voice you have selected.*
 
-![The window in blue and orange, with drum channels at both sides and a running pattern of orange steps in the middle.](<3/media/more-1.webp>)
+![The window in blue and orange, with drum channels at both sides and a running pattern of orange steps in the middle.](<4/media/more-1.webp>)
 
 *Another of its colour themes, with a pattern running.*
 
@@ -65,13 +65,13 @@ Two small samplers sit beside the voices, and a master section glues everything 
 | Newer versions are looked for at | [github.com/fabriziosalmi/oldschoolbox](<https://github.com/fabriziosalmi/oldschoolbox>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/oldschoolbox`, revision 3 |
+| Package | `klang/oldschoolbox`, revision 4 |
 
 ## Good to know
 
 - It needs macOS 15 or later.
 - Its patterns start with your song, or with Play in its window. Notes play it too: channels 1 and 2 are the two basses, and any other channel but 16 is the drums.
-- It opens with only the kick to be heard. Turn off the S beside Kick for the rest.
+- It opens with only the kick playing. To hear the rest, turn off the S button beside Kick.
 - It is made for loud music. Turn it down before the first beat.
 - It asks GitHub for a newer version when its window opens.
 

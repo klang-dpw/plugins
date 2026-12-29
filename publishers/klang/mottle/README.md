@@ -4,7 +4,7 @@
 
 **Twenty small effects for colour, movement, space and wear.**
 
-![A dark grey window with a chain of four named boxes on top, four columns of effect buttons and large cream knobs in the middle, and Trace and Loop sections along the bottom.](<2/media/window.webp>)
+![A dark grey window with a chain of four named boxes on top, four columns of effect buttons and large cream knobs in the middle, and Trace and Loop sections along the bottom.](<3/media/window.webp>)
 
 *The chain on top shows the order; each column below is one box and its knobs.*
 
@@ -12,12 +12,12 @@ For guitars, synths and samples that need character. Pick one effect in each of 
 
 The boxes are Shape for drive and fuzz, Move for vibrato, phaser and pitch, Space for echoes and reverb, and Wear for filters, worn cassette and broken radio. Most of them have a control that makes them unsteady.
 
-Trace remembers how you turned a knob and repeats it, every knob at its own length. Loop holds a phrase, or a short touch as a pad, while you play over it.
+Trace remembers how you turned a knob and repeats it, every knob at its own length. Loop holds a phrase, or turns a short touch into a pad, while you play over it.
 
 ## Hear it
 
-- **Worn synth**: [without it](<2/media/worn-synth-before.flac>), [with it](<2/media/worn-synth.flac>). Drive, phaser, tape echo and worn cassette stack up. Set to: Shape Effect DRIVE, Move Effect PHASER, Space Effect TAPE, Wear Effect DECK, Shape Amount 55%, Space Amount 35%.
-- **Radio guitar**: [without it](<2/media/radio-guitar-before.flac>), [with it](<2/media/radio-guitar.flac>). The guitar wavers, sounds like a broken radio, in a room. Set to: Move Effect VIBRATO, Move Depth 60%, Wear Effect RADIO, Space Amount 40%.
+- **Worn synth**: [without it](<3/media/worn-synth-before.flac>), [with it](<3/media/worn-synth.flac>). Drive, phaser, tape echo and worn cassette stack up. Set to: Shape Effect DRIVE, Move Effect PHASER, Space Effect TAPE, Wear Effect DECK, Shape Amount 55%, Space Amount 35%.
+- **Radio guitar**: [without it](<3/media/radio-guitar-before.flac>), [with it](<3/media/radio-guitar.flac>). The guitar wavers, sounds like a broken radio, in a room. Set to: Move Effect VIBRATO, Move Depth 60%, Wear Effect RADIO, Space Amount 40%.
 
 ## Good for
 
@@ -63,7 +63,7 @@ Trace remembers how you turned a knob and repeats it, every knob at its own leng
 | Newer versions are looked for at | [github.com/taddeimania/mottle](<https://github.com/taddeimania/mottle>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 9 MB |
-| Package | `klang/mottle`, revision 2 |
+| Package | `klang/mottle`, revision 3 |
 
 ## Good to know
 

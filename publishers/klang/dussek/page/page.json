@@ -1,0 +1,79 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Dussek",
+    "maker": "Christian F. Coors",
+    "tagline": "Pianos, harpsichords, harps and tuned percussion, all computed rather than sampled.",
+    "summary": "For anyone who wants a piano or an old keyboard instrument that responds smoothly under the fingers. It plays grands, uprights, harpsichords, clavichord, harps, guitars, zithers and mallets.",
+    "description": "No recording is played back. Hammers, strings, soundboard, dampers and pedals are worked out live, using numbers measured from freely licensed recordings of real instruments.\n\nYou can voice the hammers across the keyboard, move the microphones, change tuning and wear, and morph between instruments. Keys pressed very softly can be set to ring along silently, and a view shows the strings moving as you play.",
+    "features": [
+      "Nine grands, four uprights, six harpsichords",
+      "Half pedaling and sympathetic resonance",
+      "Voicing for bass, middle and treble",
+      "Movable microphones and morphing between instruments",
+      "Custom tuning files and MIDI learn",
+      "Harps, mbiras, marimba, vibraphone and more"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling"
+    ],
+    "notes": [
+      "The maker suggests using CLAP or LV2 over VST3 where your host allows it.",
+      "On a Mac it needs macOS 13.3 or newer.",
+      "Its maker’s installer also has Weidinger, a preview of a second plugin for winds. That one isn’t installed from here."
+    ],
+    "goodFor": [
+      "Pianos that follow your touch closely",
+      "Harpsichord, clavichord and harp parts",
+      "Mallet parts on marimba or vibraphone",
+      "Shaping wear, tuning and microphone placement"
+    ],
+    "controls": [
+      {
+        "name": "Hammer hardness",
+        "does": "Makes the hammers harder, changing the attack of each note."
+      },
+      {
+        "name": "Sustain",
+        "does": "Lets the notes ring longer."
+      },
+      {
+        "name": "Mic distance",
+        "does": "Moves the microphones further from the instrument."
+      },
+      {
+        "name": "Room",
+        "does": "Raises the level of the room."
+      },
+      {
+        "name": "Lid",
+        "does": "Opens the lid further."
+      },
+      {
+        "name": "Sympathetic resonance",
+        "does": "Makes other strings ring along more strongly."
+      },
+      {
+        "name": "Condition",
+        "does": "Adds more wear to the instrument."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://ccoors.github.io/dussek/",
+    "manual": "https://github.com/ccoors/dussek/blob/v0.6.0/docs/plugin.md",
+    "source": "https://github.com/ccoors/dussek"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with two drawings of microphone placement, sliders at the top right, coloured vibrating strings across the middle and a keyboard below.",
+      "credit": "Christian F. Coors (AGPL-3.0)",
+      "caption": "The coloured strings show what is moving while you play."
+    }
+  ],
+  "sounds": []
+}

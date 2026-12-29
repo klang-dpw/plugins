@@ -3,7 +3,7 @@
   "product": {
     "name": "AT700",
     "maker": "Audio Tools",
-    "tagline": "A wall of a modular synth with its own three-row sequencer.",
+    "tagline": "A wall-sized modular synth with its own three-row sequencer.",
     "summary": "For patching your own voice from the ground up and letting a sequencer play it for minutes on end. It recreates the main console and sequencer of a large Japanese modular system of 1976.",
     "description": "Cables run between oscillators, filters, amplifiers, a spring reverb and a phaser, much of it already connected inside so a sound comes without patching. The keyboard can play two notes at once.\n\nThe sequencer has three rows of twelve steps, or one line of thirty-six. You can zoom to one cabinet or see them all.",
     "features": [
@@ -72,13 +72,6 @@
       "alt": "A large black panel full of small sliders, with red, yellow and blue cables hanging across it.",
       "credit": "Audio Tools (AGPL-3.0)",
       "caption": "The console with a patch: every cable can be moved."
-    },
-    {
-      "file": "window.webp",
-      "role": "interface",
-      "alt": "A wide black modular panel in two rows of cabinets, full of round sockets, small knobs and upright sliders, with two cream meters at the upper right. A dark frame surrounds it.",
-      "credit": "Klang",
-      "caption": "The console view: oscillators on the left, filters and amplifiers in the middle, two meters on the right."
     },
     {
       "file": "more-2.webp",

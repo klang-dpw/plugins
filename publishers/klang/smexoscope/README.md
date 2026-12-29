@@ -2,9 +2,9 @@
 
 # s(M)exoscope
 
-**An oscilloscope that lets you look closely at a waveform.**
+**An oscilloscope that holds a waveform still and leaves the sound alone.**
 
-![An orange oscilloscope screen with a dense grey waveform across its middle, and a light grey column of small knobs and switches on the right.](<2/media/window.webp>)
+![An orange oscilloscope screen with a dense grey waveform across its middle, and a light grey column of small knobs and switches on the right.](<3/media/window.webp>)
 
 *The screen draws the waveform; time, level, trigger and freeze controls are on the right.*
 
@@ -12,7 +12,11 @@ For seeing what a sound is really doing: the shape of a kick, a click at an edit
 
 Zoom in time and level, freeze the picture, or have it start each sweep at the same point so a steady tone stands still.
 
-It is a new version of a well loved old plugin, keeping its look and its handful of knobs. Handy while you design sounds or check an edit.
+It is a new version of an old plugin, keeping its look and its handful of knobs. Handy while you design sounds or check an edit.
+
+## See it
+
+- [Drum hits scroll by as the time and trigger settings change](<https://www.youtube.com/watch?v=uREAhewcKqI>), by UPROAR 24
 
 ## Good for
 
@@ -48,11 +52,11 @@ It is a new version of a well loved old plugin, keeping its look and its handful
 | Newer versions are looked for at | [github.com/hollance/sMexoscope](<https://github.com/hollance/sMexoscope>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 14 MB |
-| Package | `klang/smexoscope`, revision 2 |
+| Package | `klang/smexoscope`, revision 3 |
 
 ## Good to know
 
-- The external trigger mode is not implemented.
+- The external trigger mode does not work.
 
 ## Without an installer
 

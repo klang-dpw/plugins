@@ -1,0 +1,228 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/nam-on-steroids",
+  "revision": 3,
+  "product": {
+    "name": "NAM On Steroids",
+    "maker": "The Tone Scientist",
+    "tagline": "A neural amp model player with oversampling and stereo.",
+    "summary": "For playing guitar or bass through captured amps and pedals, with more control than a plain player. Load a model and a cabinet response, and run it at a higher rate to reduce harsh artefacts.",
+    "description": "Input, gate, three tone controls and output surround the model. The tone section can be one of many circuit styles, placed before or after the model, with low and high cuts to finish.\n\nIn stereo you can load a different model and cabinet on each side. Oversampling goes up to 32 times and can use several processor cores. No models or cabinets are included.",
+    "features": [
+      "Loads neural amp models and cabinet responses",
+      "Oversampling up to 32x",
+      "Two chains for stereo",
+      "Many styles of tone controls, before or after the model",
+      "Tuner and noise gate",
+      "Presets with MIDI control"
+    ],
+    "categories": [
+      "Amp",
+      "Guitar",
+      "Bass",
+      "Distortion"
+    ],
+    "notes": [
+      "It has no amp sound until you load a model, which you have to get yourself.",
+      "High oversampling takes a lot of processor power.",
+      "It asks GitHub for a newer version when its window opens, and there is no switch to turn that off."
+    ],
+    "goodFor": [
+      "Playing guitar or bass through captured amps",
+      "Running two different amps in stereo",
+      "Taming harsh highs with more oversampling"
+    ],
+    "controls": [
+      {
+        "name": "Input",
+        "does": "Drives the loaded model harder."
+      },
+      {
+        "name": "Threshold",
+        "does": "Raises the level a sound needs to open the noise gate."
+      },
+      {
+        "name": "Bass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "Middle",
+        "does": "Brings the mids forward."
+      },
+      {
+        "name": "Treble",
+        "does": "Adds more top end."
+      },
+      {
+        "name": "Oversampling",
+        "does": "Runs the model at a higher rate, using more processor power."
+      },
+      {
+        "name": "Low Cut",
+        "does": "Removes more of the low end."
+      },
+      {
+        "name": "Output",
+        "does": "Raises the final level."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/DLC86/NAM-Oversampler",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=-2hG_MEqobk",
+        "title": "The maker goes through every control and plays guitar through it",
+        "by": "The Tone Scientist",
+        "language": "it",
+        "start": 208
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/DLC86/NAM-Oversampler/blob/v2.3.6/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2022 Steven Atkinson",
+    "thirdParty": [
+      {
+        "name": "iPlug2",
+        "licence": "Zlib"
+      },
+      {
+        "name": "NeuralAmpModelerCore",
+        "licence": "MIT"
+      },
+      {
+        "name": "Eigen",
+        "licence": "MPL-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "27c0cd8577947e21d0130fcb31673cbab13b8e8bbad4781a29535b226fc1ad3b",
+      "bytes": 61002,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 800,
+      "alt": "A dark panel with red accents: six round knobs in a row, switches and a tone stack picker beneath, level meters at both sides and two file rows at the bottom.",
+      "caption": "Load a model and a cabinet response in the two rows at the bottom.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "2.3.6",
+    "tag": "v2.3.6",
+    "publishedAt": "2026-12-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "NAM On Steroids",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "NAM On Steroids.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 5587433,
+        "reportedVersion": "2.3.6",
+        "components": [
+          {
+            "nativeId": "61756d66:3159456f:54545363",
+            "name": "NAM On Steroids",
+            "plugin": "NAM On Steroids"
+          }
+        ]
+      },
+      {
+        "name": "NAM On Steroids.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 5817094,
+        "reportedVersion": "2.3.6",
+        "components": [
+          {
+            "nativeId": "f2aee70d00de4f4e545453633159456f",
+            "name": "NAM On Steroids",
+            "plugin": "NAM On Steroids"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 11433736,
+          "sha256": "75c602dadd535c2a3925803d8dcec71b27b272b76ae1db29787768a4690cb990",
+          "url": "https://github.com/DLC86/NAM-On-Steroids/releases/download/v2.3.6/NAM.On.Steroids-v2.3.6-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "NAM On Steroids.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "NAM On Steroids.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/DLC86/NAM-On-Steroids",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/DLC86/NAM-Oversampler"
+      }
+    ]
+  }
+}

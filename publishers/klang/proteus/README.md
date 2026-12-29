@@ -2,13 +2,13 @@
 
 # Proteus
 
-**Capture an amp or pedal, then play it from a blue stompbox.**
+**Play captured amps and pedals, with a gain knob that still works.**
 
-![A blue-grey pedal on a picture of dark sea waves, with a large Gain knob, four small knobs, a switch and a drawing of a bearded figure with a trident. A Load Model button is above.](<2/media/window.webp>)
+![A blue-grey pedal on a picture of dark sea waves, with a large Gain knob, four small knobs, a switch and a drawing of a bearded figure with a trident. A Load Model button is above.](<3/media/window.webp>)
 
 *Load a capture with the button at the top, then set gain and tone on the pedal.*
 
-A player for captured amps and pedals, including captures where the gain knob still works, with a companion workflow for making your own.
+For playing through an amp or pedal that you or somebody else captured. Where a capture was trained across the drive knob, the gain here still works as it did on the gear.
 
 Proteus goes a step beyond a snapshot. A model can be trained across the range of a drive knob, so turning the gain in the plugin behaves like turning it on the pedal.
 
@@ -17,7 +17,7 @@ A free training workflow turns a recording of your own equipment into a model, a
 ## Good for
 
 - Playing guitar through captured amps and pedals
-- Captures whose drive knob still responds
+- Turning up the gain as you would on the real pedal
 - Using captures of your own equipment
 
 ## What it offers
@@ -55,7 +55,7 @@ A free training workflow turns a recording of your own equipment into a model, a
 | Newer versions are looked for at | [github.com/GuitarML/Proteus](<https://github.com/GuitarML/Proteus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 39 MB |
-| Package | `klang/proteus`, revision 2 |
+| Package | `klang/proteus`, revision 3 |
 
 ## Without an installer
 

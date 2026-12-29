@@ -20,7 +20,7 @@
       "Pitch"
     ],
     "notes": [
-      "For one voice at a time, without reverb or backing.",
+      "Give it one voice at a time, with no reverb or backing music.",
       "The recording is saved in your project, about 14 MB for each minute.",
       "If you move the clip or change the tempo, capture it again.",
       "No Audio Unit, so Logic Pro and GarageBand can’t load it."

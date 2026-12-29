@@ -4,11 +4,11 @@
 
 **Wire hundreds of strange sound transformations together, and play the result.**
 
-![A bright green desktop with a white menu bar in black pixel letters. Two white windows sit on it, Source at the left and Output at the right with a Run button.](<2/media/window.webp>)
+![A bright green desktop with a white menu bar in black pixel letters. Two white windows sit on it, Source at the left and Output at the right with a Run button.](<3/media/window.webp>)
 
 *Load or generate a sound in the Source box, then press Run in the Output box.*
 
-For sounds nobody has a preset for. Load a recording or generate a tone, send it through a chain of small windows, and play what comes out from the keyboard.
+For sounds nobody has a preset for. Load a recording or generate a tone, send it through a chain of small boxes, and play what comes out from the keyboard.
 
 It puts a well-known collection of experimental sound programs, decades in the making, into one friendly window. Each program is a box with its own settings; draw a cable from one to the next, press Run, and see and hear the outcome.
 
@@ -59,7 +59,7 @@ It works on sound files rather than live, so there is no hurry: a transformation
 | Newer versions are looked for at | [github.com/cdp-wasm-suite/cdp-plugin](<https://github.com/cdp-wasm-suite/cdp-plugin>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 78 MB |
-| Package | `klang/cdp-plugin`, revision 2 |
+| Package | `klang/cdp-plugin`, revision 3 |
 
 ## Good to know
 

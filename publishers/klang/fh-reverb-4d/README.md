@@ -4,7 +4,7 @@
 
 **A reverb you furnish and walk around in.**
 
-![A light window with a 3D view of a furnished bar room, where a source and a listener are marked and joined by lines. Room and material tiles are on the right, sliders along the bottom.](<2/media/window.webp>)
+![A light window with a 3D view of a furnished bar room, where a source and a listener are marked and joined by lines. Room and material tiles are on the right, sliders along the bottom.](<3/media/window.webp>)
 
 *Drag Source and Listener in the room; pick the place from the tiles at the right.*
 
@@ -16,8 +16,8 @@ The source can point in a direction, and you can listen as with your own ears or
 
 ## Hear it
 
-- **Church voice**: [without it](<2/media/church-voice-before.flac>), [with it](<2/media/church-voice.flac>). The voice moves back into a large, echoing place. Set to: Room Type Church, Listener Y 10 %, Mix 50 %.
-- **Stairwell kit**: [without it](<2/media/stairwell-kit-before.flac>), [with it](<2/media/stairwell-kit.flac>). The dry drums are now heard inside a stairwell. Set to: Room Type Stairwell, Mix 45 %.
+- **Church voice**: [without it](<3/media/church-voice-before.flac>), [with it](<3/media/church-voice.flac>). The voice moves back into a large, echoing place. Set to: Room Type Church, Listener Y 10 %, Mix 50 %.
+- **Stairwell kit**: [without it](<3/media/stairwell-kit-before.flac>), [with it](<3/media/stairwell-kit.flac>). The dry drums are now heard inside a stairwell. Set to: Room Type Stairwell, Mix 45 %.
 
 ## Good for
 
@@ -32,7 +32,7 @@ The source can point in a direction, and you can listen as with your own ears or
 - Walls, floor, ceiling and furniture
 - Several instances can share a room
 - Removes reverb that is already there
-- No latency while that is off
+- No added delay while reverb removal is off
 
 ## Its main controls
 
@@ -60,7 +60,7 @@ The source can point in a direction, and you can listen as with your own ears or
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-reverb-4d](<https://github.com/Faderhaus-vst/fh-reverb-4d>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 23 MB |
-| Package | `klang/fh-reverb-4d`, revision 2 |
+| Package | `klang/fh-reverb-4d`, revision 3 |
 
 ## Before it is installed
 
@@ -70,7 +70,7 @@ The source can point in a direction, and you can listen as with your own ears or
 
 - The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.
 - VST3 only. There is no Audio Unit or CLAP version.
-- Removing old reverb adds about 45 ms of delay, and shortens sounds that ring for long.
+- Removing old reverb adds about 45 ms of delay, and shortens sounds that ring for a long time.
 
 ## Without an installer
 

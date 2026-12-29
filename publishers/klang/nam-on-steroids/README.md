@@ -4,7 +4,7 @@
 
 **A neural amp model player with oversampling and stereo.**
 
-![A dark panel with red accents: six round knobs in a row, switches and a tone stack picker beneath, level meters at both sides and two file rows at the bottom.](<2/media/window.webp>)
+![A dark panel with red accents: six round knobs in a row, switches and a tone stack picker beneath, level meters at both sides and two file rows at the bottom.](<3/media/window.webp>)
 
 *Load a model and a cabinet response in the two rows at the bottom.*
 
@@ -13,6 +13,10 @@ For playing guitar or bass through captured amps and pedals, with more control t
 Input, gate, three tone controls and output surround the model. The tone section can be one of many circuit styles, placed before or after the model, with low and high cuts to finish.
 
 In stereo you can load a different model and cabinet on each side. Oversampling goes up to 32 times and can use several processor cores. No models or cabinets are included.
+
+## See it
+
+- [The maker goes through every control and plays guitar through it](<https://www.youtube.com/watch?v=-2hG_MEqobk>), by The Tone Scientist
 
 ## Good for
 
@@ -25,7 +29,7 @@ In stereo you can load a different model and cabinet on each side. Oversampling 
 - Loads neural amp models and cabinet responses
 - Oversampling up to 32x
 - Two chains for stereo
-- Many tone stack types, before or after the model
+- Many styles of tone controls, before or after the model
 - Tuner and noise gate
 - Presets with MIDI control
 
@@ -60,7 +64,7 @@ In stereo you can load a different model and cabinet on each side. Oversampling 
 | Newer versions are looked for at | [github.com/DLC86/NAM-On-Steroids](<https://github.com/DLC86/NAM-On-Steroids>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 11 MB |
-| Package | `klang/nam-on-steroids`, revision 2 |
+| Package | `klang/nam-on-steroids`, revision 3 |
 
 ## Before it is installed
 
@@ -68,7 +72,7 @@ In stereo you can load a different model and cabinet on each side. Oversampling 
 
 ## Good to know
 
-- Silent of any amp character until you load a model, which you get yourself.
+- It has no amp sound until you load a model, which you have to get yourself.
 - High oversampling takes a lot of processor power.
 - It asks GitHub for a newer version when its window opens, and there is no switch to turn that off.
 

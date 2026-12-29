@@ -4,7 +4,7 @@
     "name": "TIME-12",
     "maker": "tiagolr",
     "tagline": "Bend time with a drawn curve: scratches, stutters and half-speed.",
-    "summary": "A delay whose time follows a pattern you draw, for tape stops, scratches, repeats and half-time effects.",
+    "summary": "For tape stops, scratches, stutters and half-time breakdowns without editing any audio. Draw a curve that moves the playback, and switch between twelve patterns from the keyboard.",
     "description": "TIME-12 moves the playback position along a curve. A rising line repeats, a falling one speeds up, and steps stutter. It is an easy way to add fills to a loop without editing audio.\n\nPatterns follow the beat, MIDI or transients, and twelve of them can be switched from the keyboard.",
     "features": [
       "Drawable time envelope",

@@ -4,11 +4,11 @@
 
 **A piano wrapped in tape, rain and dust, that can also play by itself.**
 
-![A dim painted room with an old piano and a sunlit window at top left, a coloured song map at top right, and dark blue panels of knobs above a long keyboard.](<3/media/window.webp>)
+![A dim painted room with an old piano and a sunlit window at top left, a coloured song map at top right, and dark blue panels of knobs above a long keyboard.](<4/media/window.webp>)
 
 *The slider under the room goes from Present to Memory; the song map sits beside it.*
 
-![A dark blue window with a long list of preset names, moods on the left and tags along the bottom.](<3/media/more-1.webp>)
+![A dark blue window with a long list of preset names, moods on the left and tags along the bottom.](<4/media/more-1.webp>)
 
 *Its presets can be searched by mood, category and tag.*
 
@@ -16,13 +16,17 @@ For lo-fi beats, sad film scenes and late evenings. One slider takes the piano f
 
 The piano is calculated and not sampled, and it can also be an upright, a music box, a vibraphone or an electric piano. Half pedalling works, and strings you don’t strike ring along.
 
-If you don’t play, let the hands do it. They write a whole song in one of twenty styles, and you can drag it into your music program as MIDI or as sound.
+If you don’t play, let the self-playing hands do it. They write a whole song in one of twenty styles, and you can drag it into your music program as MIDI or as sound.
 
 ## Hear it
 
-- **Clear piano**: [listen](<3/media/clear-piano.flac>), [the notes](<3/media/attic-and-rain.mid>). A slow tune on the piano without age or background. Set to: Memory 0, Tape 0, Vinyl 0, Hands Off.
-- **Attic and rain**: [listen](<3/media/attic-and-rain.flac>), [the notes](<3/media/attic-and-rain.mid>). The same tune, now aged, with rain behind it. Set to: Memory 0.8, Tape 0.6, World Rain, World Level 0.5, Hands Off.
-- **Music box**: [listen](<3/media/music-box.flac>), [the notes](<3/media/music-box.mid>). High single notes, each left to ring. Set to: Piano Music Box, Hands Off.
+- **Clear piano**: [listen](<4/media/clear-piano.flac>), [the notes](<4/media/attic-and-rain.mid>). A slow tune on the piano without age or background. Set to: Memory 0, Tape 0, Vinyl 0, Hands Off.
+- **Attic and rain**: [listen](<4/media/attic-and-rain.flac>), [the notes](<4/media/attic-and-rain.mid>). The same tune, now aged, with rain behind it. Set to: Memory 0.8, Tape 0.6, World Rain, World Level 0.5, Hands Off.
+- **Music box**: [listen](<4/media/music-box.flac>), [the notes](<4/media/music-box.mid>). High single notes, each left to ring. Set to: Piano Music Box, Hands Off.
+
+## See it
+
+- [The piano plays by itself while the room and settings change](<https://www.youtube.com/watch?v=ArPeOLJwNGY>), by DSK Music - Free VST
 
 ## Good for
 
@@ -70,7 +74,7 @@ If you don’t play, let the hands do it. They write a whole song in one of twen
 | Newer versions are looked for at | [github.com/dskmusic/memoria-by-dsk](<https://github.com/dskmusic/memoria-by-dsk>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/memoria-by-dsk`, revision 3 |
+| Package | `klang/memoria-by-dsk`, revision 4 |
 
 ## Before it is installed
 

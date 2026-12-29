@@ -4,8 +4,8 @@
     "name": "ZL Limiter",
     "maker": "ZL Audio",
     "tagline": "A true-peak limiter with a clear view of every peak.",
-    "summary": "An early but capable limiter with true-peak control, lookahead, adaptive recovery and a scrolling display of gain reduction and loudness.",
-    "description": "ZL Limiter focuses on transparency. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.\n\nThe project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.",
+    "summary": "For raising a master without letting a peak through. Set the ceiling, push the input, and see on a scrolling display which peaks it catches.",
+    "description": "ZL Limiter aims to change the sound as little as possible. Set the ceiling, raise the input and watch the waveform display to see which peaks it catches. Attack, release and recovery can be tuned when the defaults are audible.\n\nThe project is young and still changing, so treat it as a promising preview and bounce important masters with a fixed version.",
     "features": [
       "True-peak limiting",
       "Oversampling up to 32x",
@@ -52,7 +52,15 @@
   "links": {
     "website": "https://zl-audio.github.io/plugins/zllimiter/",
     "manual": "https://zl-audio.github.io/plugins/zllimiter/manual/",
-    "source": "https://github.com/ZL-Audio/ZLLimiter"
+    "source": "https://github.com/ZL-Audio/ZLLimiter",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Lego37TvBmA",
+        "title": "The level display scrolls under captions naming what the limiter does",
+        "by": "Luyu Liu",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {
@@ -89,21 +97,21 @@
       }
     },
     {
-      "title": "Club mix",
-      "listen": "The full mix turns denser and the hits flatten.",
+      "title": "Levelled orchestra",
+      "listen": "The quiet strings come up close to the loud ones.",
       "set": [
-        "Input Gain=18.00",
-        "Release=30.00"
+        "Input Gain=24.00",
+        "Release=30.00",
+        "Recovery=20.00"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
-          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+          "url": "https://klang-samples.dahlbom.io/files/7fa6ac39da10ac73ff5f5619bd54c860986ed9551e3c2f3fa6f3a3dfe7232dc0.flac",
+          "sha256": "7fa6ac39da10ac73ff5f5619bd54c860986ed9551e3c2f3fa6f3a3dfe7232dc0"
         },
         "from": 0,
-        "seconds": 7.27,
-        "bpm": 132,
-        "credit": "Software-Entwicklungskit (CC0)"
+        "seconds": 7,
+        "credit": "Musopen (public domain)"
       }
     }
   ]

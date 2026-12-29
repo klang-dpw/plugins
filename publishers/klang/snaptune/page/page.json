@@ -1,0 +1,111 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "SnapTune",
+    "maker": "Nico Fernandez",
+    "tagline": "Pitch correction for vocals, from gentle to hard tune.",
+    "summary": "For a voice that needs to sit in key, either without anyone noticing or with the robotic snap as an effect. Pick the key and how fast it pulls notes in.",
+    "description": "A tuner gauge and a moving graph show what was sung and what comes out. It can suggest the key after hearing you sing, or follow notes you play over MIDI.\n\nStudio mode keeps the voice’s character for mixing. Live mode answers much faster for monitoring while you record.",
+    "features": [
+      "13 scales and custom notes",
+      "Key detection",
+      "Formant shift",
+      "Studio and Live modes",
+      "MIDI target notes",
+      "Keep or add vibrato"
+    ],
+    "categories": [
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "Sends its maker an anonymous usage note once per session: version, system, processor type, music program, plugin format, a random install number and sessions that ended badly. Only a hidden file turns this off, not its settings.",
+      "To stop it, make an empty file named no-telemetry in the folder Library/Application Support/SnapTune. This also stops the version check.",
+      "Its maker can show a short notice with a link to their website in the plugin window.",
+      "Studio mode delays the voice by about 62 ms, which your host makes up for. Use Live mode while you record."
+    ],
+    "goodFor": [
+      "Keeping a vocal quietly in key",
+      "The robotic snap as an effect",
+      "Monitoring tuned vocals while recording",
+      "Guiding notes from a MIDI keyboard"
+    ],
+    "controls": [
+      {
+        "name": "Retune Speed",
+        "does": "Slows the pull toward each note, for a gentler correction."
+      },
+      {
+        "name": "Amount",
+        "does": "Applies more of the pitch correction."
+      },
+      {
+        "name": "Key",
+        "does": "Sets the key that notes are pulled into."
+      },
+      {
+        "name": "Scale",
+        "does": "Chooses which notes the voice may land on."
+      },
+      {
+        "name": "Humanize",
+        "does": "Loosens the correction so the voice sounds less fixed."
+      },
+      {
+        "name": "Formant",
+        "does": "Shifts the character of the voice up without changing the notes."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://getsnaptune.com",
+    "manual": "https://github.com/NicoFerni/snaptune/blob/v2.6.1/README.md",
+    "source": "https://github.com/NicoFerni/snaptune"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark green window with key and scale choices on top, a tuner gauge and retune knob at left, a pitch graph and a row of knobs.",
+      "credit": "Nico Fernandez (AGPL-3.0)",
+      "caption": "The graph draws what was sung as a dashed line and the output as solid."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "A cappella voice",
+      "listen": "The voice jumps from note to note with a hard snap.",
+      "set": [
+        "Retune Speed=Hard",
+        "Tracking=100 %",
+        "Key=C",
+        "Scale=Major Pentatonic"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Deeper voice character",
+      "listen": "Same notes, but the voice sounds like a bigger singer.",
+      "set": [
+        "Formant=-4.0 st"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/skunk",
+  "revision": 2,
+  "product": {
+    "name": "SKUNK",
+    "maker": "Studio Doreddo",
+    "tagline": "A guitar and bass amp simulator with a pedal board, two close mics and a room.",
+    "summary": "Nineteen built in models: guitar amps from small tweed style combos to high gain heads, bass amps and a bass preamp. Pedals go in front, cabinets behind, and it can play neural amp captures of your own.",
+    "description": "Up to 16 pedals sit in front of the amp: drives, fuzz, compressors, modulation, pitch and delay. Behind it, built in cabinets take two microphones that you move across the speaker, plus room microphones in five rooms.\n\nAuto Gain listens to your playing and sets the input level, Dual Mono keeps double tracked takes apart, and there is a tuner. You can load your own impulse responses.",
+    "features": [
+      "Guitar and bass amps from clean to high gain",
+      "Up to 16 pedals in front",
+      "Two movable microphones and a room",
+      "Loads .nam captures and impulse responses",
+      "Tuner, auto input level and dual mono",
+      "MIDI footswitch control in the standalone app"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp",
+      "Bass"
+    ],
+    "notes": [
+      "High quality mode is heavier on the processor. Eco mode in the settings uses about half.",
+      "Neural captures use more processor than the built in amps.",
+      "Recent updates changed how some amps sound at the same knob positions."
+    ],
+    "goodFor": [
+      "Recording guitar or bass without an amp",
+      "Clean to high gain amp tones",
+      "Stacking pedals in front of an amp",
+      "Shaping tone with two cabinet mics"
+    ],
+    "controls": [
+      {
+        "name": "Amp",
+        "does": "Chooses which of the amp models you play through."
+      },
+      {
+        "name": "Cabinet",
+        "does": "Chooses the speaker cabinet behind the amp."
+      },
+      {
+        "name": "Input",
+        "does": "Sends a stronger signal into the pedals and amp."
+      },
+      {
+        "name": "Noise Gate",
+        "does": "Raises the level below which noise is silenced."
+      },
+      {
+        "name": "Mic Blend",
+        "does": "Fades from microphone A toward microphone B."
+      },
+      {
+        "name": "Output",
+        "does": "Makes the final sound louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://mackie1985.github.io/SKUNK/",
+    "manual": null,
+    "source": "https://github.com/mackie1985/SKUNK"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/mackie1985/SKUNK/blob/v2.2.2/LICENSE.md",
+      "https://github.com/mackie1985/SKUNK/blob/v2.2.2/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "05cc561d39a288305b0cc0f53ff45f8b4a0a19784453b64b5bb9056bf26e8109",
+      "bytes": 97426,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 982,
+      "alt": "A dark amp panel with a row of silver knobs, two small switches and a two-way mode selector, above input, gate, output and cabinet controls.",
+      "caption": "The amp's knobs sit in the middle, with cabinet and levels below.",
+      "credit": "Studio Doreddo (AGPL-3.0)"
+    },
+    {
+      "sha256": "2141567bc951e43a03dc80173abc8486fa830c1169dbbf037d732b0922c3d208",
+      "bytes": 108074,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 982,
+      "alt": "Four pedals side by side: a copper treble booster, a black distortion, a cream harmonizer and a green analog delay.",
+      "caption": "Pedals run from left to right into the amp.",
+      "credit": "Studio Doreddo (AGPL-3.0)"
+    },
+    {
+      "sha256": "12fc5adc1d581e2304d4f562435d08f2c0258926ce13d9fec862dd75ed812a16",
+      "bytes": 76322,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 982,
+      "alt": "A drawn room with a speaker cabinet and room microphones, beside controls for two close microphones, a blend knob and a room level.",
+      "caption": "Drag the cabinet or room mics; set the two close mics at the right.",
+      "credit": "Studio Doreddo (AGPL-3.0)"
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "9bff471b1970b0969135b4f432e0194733a32b3a97390b76a53fe9762cd73870",
+      "bytes": 311499,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean combo guitar",
+      "alt": "An amp and its reverb behind the notes.",
+      "plugin": "SKUNK",
+      "version": "2.2.2",
+      "settings": "Amp Black 65, Black 65 REVERB 6",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "96708",
+            "name": "Amp",
+            "value": 0,
+            "says": "Black 65"
+          },
+          {
+            "id": "1096565442",
+            "name": "Black 65 REVERB",
+            "value": 0.6000000238418579,
+            "says": "6.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:536b3235:536b6e6b"
+      }
+    },
+    {
+      "sha256": "3225444622c9daaa11096e994b26d8c448841d9701870bc07535d81d168cac56",
+      "bytes": 390703,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "High gain guitar",
+      "alt": "The clean guitar turns heavily distorted.",
+      "plugin": "SKUNK",
+      "version": "2.2.2",
+      "settings": "Amp Hot 100, Hot 100 PREAMP 7.5",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "96708",
+            "name": "Amp",
+            "value": 8,
+            "says": "Hot 100"
+          },
+          {
+            "id": "49381099",
+            "name": "Hot 100 PREAMP",
+            "value": 0.75,
+            "says": "7.5"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:536b3235:536b6e6b"
+      }
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5dcf6b53fa17fff974ba59c122d7de3fc882c2c7442f2acf854eafdabcc11420",
+      "bytes": 175337,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Driven bass amp",
+      "alt": "The direct bass through a bass amp and cabinet.",
+      "plugin": "SKUNK",
+      "version": "2.2.2",
+      "settings": "Amp Bass 300, Cabinet 8x10 Bass, Bass 300 GAIN 7",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "96708",
+            "name": "Amp",
+            "value": 11,
+            "says": "Bass 300"
+          },
+          {
+            "id": "98244",
+            "name": "Cabinet",
+            "value": 10,
+            "says": "8x10 Bass"
+          },
+          {
+            "id": "638379769",
+            "name": "Bass 300 GAIN",
+            "value": 0.699999988079071,
+            "says": "7.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:536b3235:536b6e6b"
+      }
+    }
+  ],
+  "release": {
+    "version": "2.2.2",
+    "tag": "v2.2.2",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SKUNK",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "SKUNK.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 21136676,
+        "reportedVersion": "2.2.2",
+        "components": [
+          {
+            "nativeId": "61756678:536b3235:536b6e6b",
+            "name": "SKUNK",
+            "plugin": "SKUNK"
+          }
+        ]
+      },
+      {
+        "name": "SKUNK.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 21350728,
+        "reportedVersion": "2.2.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb536b6e6b536b3235",
+            "name": "SKUNK",
+            "plugin": "SKUNK"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26192277,
+          "sha256": "0bc1f0733e0ad5ee5ac0f718d0325e14b2f5518a671d15a4f8b5b4475dcab5dd",
+          "url": "https://github.com/mackie1985/SKUNK/releases/download/v2.2.2/SKUNK-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "SKUNK.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "SKUNK.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "SKUNK.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "2.2.2",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Once a day it asks GitHub for the number of its latest release and offers a link if there is a newer one. It sends nothing about you, and you can turn it off from the gear button.",
+          "details": {
+            "off": "in-settings",
+            "often": "daily",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mackie1985/SKUNK",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mackie1985/SKUNK"
+      }
+    ]
+  }
+}
