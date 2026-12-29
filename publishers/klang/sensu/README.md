@@ -4,11 +4,11 @@
 
 **A stereo widener that also sharpens hits in the centre.**
 
-![A pale pink rack panel with a half-open paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.](<4/media/window.webp>)
+![A pale pink rack panel with a half-open paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.](<5/media/window.webp>)
 
 *The fan in the middle opens with the width, between the Width and Attack knobs.*
 
-![The same window in black and gold, with the fan in the middle drawn in blue and gold between two large knobs.](<4/media/maker.webp>)
+![The same window in black and gold, with the fan in the middle drawn in blue and gold between two large knobs.](<5/media/maker.webp>)
 
 *It also comes in black.*
 
@@ -20,8 +20,8 @@ What you hear in mono does not change with the width. Since louder always seems 
 
 ## Hear it
 
-- **Wider rock**: [without it](<4/media/wider-rock-before.flac>), [with it](<4/media/wider-rock.flac>). The sides open out and the centre hits sharpen. Set to: Width +6 dB, Attack +6 dB.
-- **Punchier club beat**: [without it](<4/media/punchier-club-beat-before.flac>), [with it](<4/media/punchier-club-beat.flac>). The hits in the middle jump forward. Set to: Attack +10 dB, Low Mono 120 Hz.
+- **Wider rock**: [without it](<5/media/wider-rock-before.flac>), [with it](<5/media/wider-rock.flac>). The sides open out and the centre hits sharpen. Set to: Width +6 dB, Attack +6 dB. Recorded with version 1.0.0.
+- **Punchier club beat**: [without it](<5/media/punchier-club-beat-before.flac>), [with it](<5/media/punchier-club-beat.flac>). The hits in the middle jump forward. Set to: Attack +10 dB, Low Mono 120 Hz. Recorded with version 1.0.0.
 
 ## Good for
 
@@ -55,16 +55,16 @@ What you hear in mono does not change with the width. Since louder always seems 
 | Maker | Osamuyuu |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Stereo, Dynamics, Mastering |
-| Licence | [AGPL-3.0](<https://github.com/Osamuyuu/sensu/blob/v1.0.0/LICENSE>) |
-| Version | 1.0.0, of 2026-12-25 |
+| Licence | [AGPL-3.0](<https://github.com/Osamuyuu/sensu/blob/v1.1.0/LICENSE>) |
+| Version | 1.1.0, of 2026-12-27 |
 | Website | [github.com/Osamuyuu/sensu](<https://github.com/Osamuyuu/sensu>) |
 | Source | [github.com/Osamuyuu/sensu](<https://github.com/Osamuyuu/sensu>) |
 | Formats | AU, VST3 |
 | Oldest macOS | 10.15 |
 | Newer versions are looked for at | [github.com/Osamuyuu/sensu](<https://github.com/Osamuyuu/sensu>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 53 MB |
-| Package | `klang/sensu`, revision 4 |
+| Size on disk | 54 MB |
+| Package | `klang/sensu`, revision 5 |
 
 ## Before it is installed
 
@@ -80,7 +80,7 @@ What you hear in mono does not change with the width. Since louder always seems 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `Sensu-mac.zip` from [github.com/Osamuyuu/sensu/releases/download/v1.0.0/Sensu-mac.zip](<https://github.com/Osamuyuu/sensu/releases/download/v1.0.0/Sensu-mac.zip>), 20 MB<br>SHA-256 `f6fe845fd4d6320dd9b935b983eedc933ae4c52ee1a4d827c90baa8abb2514a3`
+   - Apple silicon and Intel: `Sensu-mac.zip` from [github.com/Osamuyuu/sensu/releases/download/v1.1.0/Sensu-mac.zip](<https://github.com/Osamuyuu/sensu/releases/download/v1.1.0/Sensu-mac.zip>), 20 MB<br>SHA-256 `bd842c7d1aa7db9d7be385b43b1650a2951096109a36b93e2a686e8a622d1b7e`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Sensu.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Sensu.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
@@ -90,7 +90,7 @@ What you hear in mono does not change with the width. Since louder always seems 
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Sensu.component` | Sensu | `61756678:536e7331:52706c79` | 1.0.0 | By no developer (ad-hoc) |
-| `Sensu.vst3` | Sensu | `abcdef019182faeb52706c79536e7331` | 1.0.0 | By no developer (ad-hoc) |
+| `Sensu.component` | Sensu | `61756678:536e7331:52706c79` | 1.1.0 | By no developer (ad-hoc) |
+| `Sensu.vst3` | Sensu | `abcdef019182faeb52706c79536e7331` | 1.1.0 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
