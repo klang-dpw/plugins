@@ -1,0 +1,120 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Chorale",
+    "maker": "Rithul Kamesh",
+    "tagline": "Sing one line and get up to eight harmony voices around it.",
+    "summary": "A vocal harmonizer for one singer at a time. Choose how each of the eight voices follows you, by scale step, a held note or chords from a keyboard, and it builds the backing stack while you sing.",
+    "description": "Use it for duets, pop stacks, drones or whole choirs. It can find the key by itself or use the one you set, and the lead can be left alone, gently corrected or snapped to the scale.\n\nPlace voices on a stage view or mix them as channel strips. An effects canvas lets you wire EQ, compression, saturation, echo and reverb to any voice. Separate modes favour quick response for singing live or steadier changes for mixing.",
+    "features": [
+      "Eight harmony voices by scale, fixed note or MIDI",
+      "Finds the key or follows the one you choose",
+      "Optional gentle or hard pitch correction on the lead",
+      "Patchable effects for each voice and the master",
+      "33 starting presets, your own presets and A/B",
+      "Optional separate output for every voice"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "Made for a single voice in mono. It is not for chords or a full mix.",
+      "It adds delay, from about 23 ms in the live mode to about 400 ms with lookahead. The host compensates for it on playback.",
+      "If a newer version exists, a button appears in the window; clicking it downloads that version’s zip file from GitHub into your Downloads folder. Nothing installs by itself."
+    ],
+    "goodFor": [
+      "Turning one sung line into a duet",
+      "Stacking backing vocals without more singers",
+      "Live singing that needs harmonies",
+      "Choir textures under a lead voice"
+    ],
+    "controls": [
+      {
+        "name": "Voice 1 Interval",
+        "does": "Moves the first harmony voice to a higher step from your note."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings the harmony voices forward against the dry signal."
+      },
+      {
+        "name": "Correct",
+        "does": "Past Off, pulls the lead towards the scale, gently or hard."
+      },
+      {
+        "name": "Humanize",
+        "does": "Lets the harmony voices drift more in pitch and level."
+      },
+      {
+        "name": "Width",
+        "does": "Spreads the harmony sound wider across the stereo field."
+      },
+      {
+        "name": "Tone",
+        "does": "Lets more high frequencies through on the harmony sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/rithulkamesh/chorale",
+    "manual": null,
+    "source": "https://github.com/rithulkamesh/chorale"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black window with a preset menu and key settings on top, the settings of one voice on the left, and round voice markers placed around a white Lead circle on a ringed stage.",
+      "credit": "Rithul Kamesh (AGPL-3.0)",
+      "caption": "Each circle is a voice placed on the stage around the lead; the selected voice's settings are at left."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A black mixer with eight voice strips, each with two menus, detune and pan knobs and a level fader; the last two strips are greyed out.",
+      "credit": "Rithul Kamesh (AGPL-3.0)",
+      "caption": "Each strip sets one voice's mode, interval, detune, pan and level."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Vocal duet",
+      "listen": "One harmony voice follows the singer a third above.",
+      "set": [
+        "Voice 2 Mode=Off",
+        "Mix=0.6000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Stacked voices",
+      "listen": "Harmonies above and an octave below turn one singer into a group.",
+      "set": [
+        "Voice 3 Mode=Scale",
+        "Voice 3 Interval=Oct Down",
+        "Voice 4 Mode=Scale",
+        "Voice 4 Interval=Oct Up",
+        "Mix=0.6000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 6.5,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

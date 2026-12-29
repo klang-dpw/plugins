@@ -1,0 +1,355 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chorale",
+  "revision": 1,
+  "product": {
+    "name": "Chorale",
+    "maker": "Rithul Kamesh",
+    "tagline": "Sing one line and get up to eight harmony voices around it.",
+    "summary": "A vocal harmonizer for one singer at a time. Choose how each of the eight voices follows you, by scale step, a held note or chords from a keyboard, and it builds the backing stack while you sing.",
+    "description": "Use it for duets, pop stacks, drones or whole choirs. It can find the key by itself or use the one you set, and the lead can be left alone, gently corrected or snapped to the scale.\n\nPlace voices on a stage view or mix them as channel strips. An effects canvas lets you wire EQ, compression, saturation, echo and reverb to any voice. Separate modes favour quick response for singing live or steadier changes for mixing.",
+    "features": [
+      "Eight harmony voices by scale, fixed note or MIDI",
+      "Finds the key or follows the one you choose",
+      "Optional gentle or hard pitch correction on the lead",
+      "Patchable effects for each voice and the master",
+      "33 starting presets, your own presets and A/B",
+      "Optional separate output for every voice"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "Made for a single voice in mono. It is not for chords or a full mix.",
+      "It adds delay, from about 23 ms in the live mode to about 400 ms with lookahead. The host compensates for it on playback.",
+      "If a newer version exists, a button appears in the window; clicking it downloads that version’s zip file from GitHub into your Downloads folder. Nothing installs by itself."
+    ],
+    "goodFor": [
+      "Turning one sung line into a duet",
+      "Stacking backing vocals without more singers",
+      "Live singing that needs harmonies",
+      "Choir textures under a lead voice"
+    ],
+    "controls": [
+      {
+        "name": "Voice 1 Interval",
+        "does": "Moves the first harmony voice to a higher step from your note."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings the harmony voices forward against the dry signal."
+      },
+      {
+        "name": "Correct",
+        "does": "Past Off, pulls the lead towards the scale, gently or hard."
+      },
+      {
+        "name": "Humanize",
+        "does": "Lets the harmony voices drift more in pitch and level."
+      },
+      {
+        "name": "Width",
+        "does": "Spreads the harmony sound wider across the stereo field."
+      },
+      {
+        "name": "Tone",
+        "does": "Lets more high frequencies through on the harmony sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/rithulkamesh/chorale",
+    "manual": null,
+    "source": "https://github.com/rithulkamesh/chorale"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/rithulkamesh/chorale/blob/v1.3.0/LICENSE",
+      "https://github.com/rithulkamesh/chorale/blob/v1.3.0/assets/fonts/OFL-LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "IBM Plex fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "628ca9f08236ac5a2a1c8c0704f1a9269e8ac86b8be0d58f704befd20260bdfa",
+      "bytes": 34164,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 954,
+      "alt": "A black window with a preset menu and key settings on top, the settings of one voice on the left, and round voice markers placed around a white Lead circle on a ringed stage.",
+      "caption": "Each circle is a voice placed on the stage around the lead; the selected voice's settings are at left.",
+      "credit": "Rithul Kamesh (AGPL-3.0)"
+    },
+    {
+      "sha256": "7f62e0244939274ef4b8cf112bab4959fbda94cbe7517fd7ccc6dc66839b98d1",
+      "bytes": 53262,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 954,
+      "alt": "A black mixer with eight voice strips, each with two menus, detune and pan knobs and a level fader; the last two strips are greyed out.",
+      "caption": "Each strip sets one voice's mode, interval, detune, pan and level.",
+      "credit": "Rithul Kamesh (AGPL-3.0)"
+    },
+    {
+      "sha256": "f32c8803aed470201ac4ed99aca351283286a9a939f143f6de283f4a860b4a58",
+      "bytes": 360073,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5f12a7391256f1f41c5718655f76068731b91a4d0617afeb4df2a55070ec68df",
+      "bytes": 525360,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Vocal duet",
+      "alt": "One harmony voice follows the singer a third above.",
+      "plugin": "Chorale",
+      "version": "1.3.0",
+      "settings": "Voice 2 Mode Off, Mix 0.6",
+      "matched": true,
+      "before": "f32c8803aed470201ac4ed99aca351283286a9a939f143f6de283f4a860b4a58",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1279335999",
+            "name": "Voice 2 Mode",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "824404411",
+            "name": "Mix",
+            "value": 0.6000000238418579,
+            "says": "0.6000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:43686f72:4368726c"
+      }
+    },
+    {
+      "sha256": "5289e5d89ee4fe0787ea6e110f6abbe800842c07c14f2ae337c1ddefe6d59002",
+      "bytes": 384607,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c430a1889461485b4d2e8518fd5134717e15b5d27dc0e554ce458894dfbb4e81",
+      "bytes": 591404,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Stacked voices",
+      "alt": "Harmonies above and an octave below turn one singer into a group.",
+      "plugin": "Chorale",
+      "version": "1.3.0",
+      "settings": "Voice 3 Mode Scale, Voice 3 Interval Oct Down, Voice 4 Mode Scale, Voice 4 Interval Oct Up, Mix 0.6",
+      "matched": true,
+      "before": "5289e5d89ee4fe0787ea6e110f6abbe800842c07c14f2ae337c1ddefe6d59002",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1280259520",
+            "name": "Voice 3 Mode",
+            "value": 1,
+            "says": "Scale"
+          },
+          {
+            "id": "1701959593",
+            "name": "Voice 3 Interval",
+            "value": 0,
+            "says": "Oct Down"
+          },
+          {
+            "id": "1281183041",
+            "name": "Voice 4 Mode",
+            "value": 1,
+            "says": "Scale"
+          },
+          {
+            "id": "441979626",
+            "name": "Voice 4 Interval",
+            "value": 14,
+            "says": "Oct Up"
+          },
+          {
+            "id": "824404411",
+            "name": "Mix",
+            "value": 0.6000000238418579,
+            "says": "0.6000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:43686f72:4368726c"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "publishedAt": "2026-10-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Chorale",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Chorale.component",
+        "format": "AU",
+        "minimumMacos": "26.0",
+        "bytes": 10090821,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "61756d66:43686f72:4368726c",
+            "name": "Chorale",
+            "plugin": "Chorale"
+          }
+        ]
+      },
+      {
+        "name": "Chorale.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 10183849,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4368726c43686f72",
+            "name": "Chorale",
+            "plugin": "Chorale"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 12526732,
+          "sha256": "2f0b4ae2986bea217d93ce5c5b329550aa2ca1745c1ae4dc036f5ac27d569924",
+          "url": "https://github.com/rithulkamesh/chorale/releases/download/v1.3.0/Chorale-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Chorale.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Chorale.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.3.0",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window first opens, it asks GitHub whether a newer version has been released. There is no setting to turn this off.",
+          "details": {
+            "off": "never",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        },
+        {
+          "kind": "brings.installer",
+          "tell": "page",
+          "what": "If a newer version exists, a button appears in the window; clicking it downloads that version’s zip file from GitHub into your Downloads folder. Nothing installs by itself.",
+          "details": {
+            "when": "when-asked"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/rithulkamesh/chorale",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/rithulkamesh/chorale"
+      }
+    ]
+  }
+}
