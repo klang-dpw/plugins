@@ -4,19 +4,19 @@
 
 **Spectrum, spectrogram, stereo scope, loudness meter, tuner and note wheel for the Mac.**
 
-![Kathos Suite in amber with a spectrogram and a spectrum curve on top, a vectorscope and level meter at the right, and a tuner with its history and a note wheel below.](<1/media/kathos-0.webp>)
+![Kathos Suite in amber with a spectrogram and a spectrum curve on top, a vectorscope and level meter at the right, and a tuner with its history and a note wheel below.](<2/media/window.webp>)
 
 *All panels of the suite together*
 
-![Kathos Suite in green with a spectrogram above spectrum bars, and a vectorscope above peak and loudness meters.](<1/media/kathos-1.webp>)
+![Kathos Suite in green with a spectrogram above spectrum bars, and a vectorscope above peak and loudness meters.](<2/media/window-2.webp>)
 
-*The layout a new suite starts with*
+*The suite in green, with four of its panels*
 
-![Kathos Analyzer with a blue spectrum curve, a faint peak hold line and a readout giving frequency, note and level under the mouse.](<1/media/kathos-2.webp>)
+![Kathos Analyzer with a blue spectrum curve, a faint peak hold line and a readout giving frequency, note and level under the mouse.](<2/media/window-3.webp>)
 
 *The analyzer on its own, with its readout*
 
-![Kathos Spectrogram showing music as bright lines over time on a dark background, with a frequency scale and colour bar at the right.](<1/media/kathos-3.webp>)
+![Kathos Spectrogram showing music as bright lines over time on a dark background, with a frequency scale and colour bar at the right.](<2/media/window-4.webp>)
 
 *The spectrogram on its own*
 
@@ -42,6 +42,12 @@ Panels can be moved, resized and hidden, and there are colour themes and presets
 - Tuner with pitch history, and Compass for notes and chords
 - Zero latency, sound left untouched
 
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Freeze | Switched on, holds the display still so you can read it. |
+
 ## Facts
 
 |  |  |
@@ -63,7 +69,7 @@ Panels can be moved, resized and hidden, and there are colour themes and presets
 | Looked at for what it does | A reviewer, version 0.3.3 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 74 MB |
-| Package | `klang/kathos`, revision 1 |
+| Package | `klang/kathos`, revision 2 |
 
 ## Good to know
 

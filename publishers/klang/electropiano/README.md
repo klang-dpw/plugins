@@ -4,27 +4,33 @@
 
 **Electric pianos computed from their parts, with hybrids you put together yourself.**
 
-![A dark panel with six instrument buttons, knobs for hammers and pickup, a waveform with its overtones, amp and effect rows and a keyboard.](<1/media/electropiano-0.webp>)
+![A dark window with orange accents: six instrument buttons on top, knobs for hammers and pickup, a waveform with its overtones, amp and effect rows and a keyboard with keys lit.](<2/media/window.webp>)
 
-*The tine piano, with a picture of one note and its overtones.*
+*Choose one of six instruments on top; the waveform shows what the pickup makes of it.*
 
-![The effects page with a drive pedal, envelope filter, phaser and chorus, each with a small curve.](<1/media/electropiano-1.webp>)
+![The effects page with four stacked rows for drive pedal, envelope filter, phaser and chorus, each with orange knobs and a small curve, above a keyboard.](<2/media/window-2.webp>)
 
-*Pedals and modulation.*
+*Each effect has its own row, with a curve showing what it does.*
 
-![The hybrid instrument selected, with a choice of tine or reed, pickup type and amp.](<1/media/electropiano-2.webp>)
+![The hybrid instrument selected: switches for tine or reed, magnetic or electrostatic pickup and two amps, with orange knobs, a waveform and a keyboard.](<2/media/window-3.webp>)
 
-*A hybrid: one instrument’s resonator into another’s amp.*
+*In Hybrid you pick the resonator, pickup and amp separately.*
 
-![The play page with a tuning scale drawn as bars and settings for polyphony and wear.](<1/media/electropiano-3.webp>)
+![The play page with a tuning scale drawn as orange bars for the twelve notes, knobs for condition, sympathetic resonance and key spread, and a keyboard below.](<2/media/window-4.webp>)
 
-*Tunings and how the keys behave.*
+*Drag the bars to retune each note; wear and resonance knobs are at the right.*
 
 For warm tine and reed keys, funky struck strings and the odd instrument that never existed. Every note is calculated from hammer, string or reed, pickup and amp, so no recordings are played back.
 
 Pick one of six instruments and the window shows only what that one has. Play harder and the tone barks, strike a ringing note again and it keeps ringing, and add wear so that no two keys are quite alike.
 
 You can also mix the parts: a tine into the other amp, or a reed on a magnetic pickup. Pedals, phaser, chorus, tape echo, reverb, EQ and a compressor are built in, so a finished keyboard sound needs nothing after it.
+
+## Hear it
+
+- **Glassy tines**: [listen](<2/media/glassy-tines.flac>), [the notes](<2/media/glassy-tines.mid>). Soft and hard strikes change the tone of each chord. Set to: Glass Tine.
+- **Ambient keys**: [listen](<2/media/ambient-keys.flac>), [the notes](<2/media/ambient-keys.mid>). Long chords hang and blend into one another. Set to: Ambient Tine Pad.
+- **Dub stabs**: [listen](<2/media/dub-stabs.flac>), [the notes](<2/media/dub-stabs.mid>). Short chords trail off in repeating echoes. Set to: Dub Echo Chamber.
 
 ## Good for
 
@@ -41,6 +47,19 @@ You can also mix the parts: a tine into the other amp, or a reed on a magnetic p
 - Cabinets with a movable microphone, or your own impulse response
 - Custom tunings and per-note expression
 - 51 factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Hardness | Makes the hammers harder, for a sharper attack. |
+| Drive | Pushes the amp harder, so the tone barks more. |
+| Decay | Lets notes ring longer. |
+| Trem Depth | Makes the tremolo pulse more deeply. |
+| Phaser | Brings in more of the sweeping phaser. |
+| Chorus | Brings in more chorus. |
+| Reverb Mix | Adds more room around the notes. |
+| Condition | Adds wear, so that no two keys are quite alike. |
 
 ## Facts
 
@@ -60,7 +79,7 @@ You can also mix the parts: a tine into the other amp, or a reed on a magnetic p
 | Looked at for what it does | A reviewer, version 0.86 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/electropiano`, revision 1 |
+| Package | `klang/electropiano`, revision 2 |
 
 ## Before it is installed
 
@@ -68,7 +87,7 @@ You can also mix the parts: a tine into the other amp, or a reed on a magnetic p
 
 ## Good to know
 
-- Its version number is still below 1.0.
+- An early version, not yet at 1.0.
 
 ## Without an installer
 

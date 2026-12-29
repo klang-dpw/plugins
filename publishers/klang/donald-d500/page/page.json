@@ -1,0 +1,134 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Donald D500",
+    "maker": "Michi71",
+    "tagline": "A synth in the late 80s style: a short sampled attack on top of synthesised sound.",
+    "summary": "For glassy bells, airy pads, digital brass and keys with the character of late 80s synthesizers. Each sound mixes short recorded attacks and loops with simple synth waves that can also ring against each other.",
+    "description": "A patch has two tones, which you can stack or split across the keyboard, and each tone has two partials joined in one of seven ways. Every partial can have its own filter and envelopes.\n\nChorus, rotary speaker, equalizer, delay, reverb and an old converter stage finish the sound. There are 101 factory presets, and you can add your own recordings as samples.",
+    "features": [
+      "Two tones of two partials, up to 32 voices",
+      "105 built-in attacks and loops",
+      "Ring modulation between partials",
+      "101 factory presets",
+      "Your own WAV, AIFF or FLAC samples",
+      "MIDI Learn on the controls"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sampler"
+    ],
+    "notes": [
+      "Your own samples are read when the plugin starts, so reopen it after adding files.",
+      "Its version number is still below 1.0."
+    ],
+    "goodFor": [
+      "Bell and glass keys that cut through a mix",
+      "Wide pads under a song",
+      "Digital brass and plucks for an 80s sound",
+      "Split sounds for playing live"
+    ],
+    "controls": [
+      {
+        "name": "Upper Structure",
+        "does": "Chooses how the two partials are built and joined."
+      },
+      {
+        "name": "Upper P1 Cutoff",
+        "does": "Opens the filter of the first partial and brightens it."
+      },
+      {
+        "name": "Upper Partial Balance",
+        "does": "Shifts the level between the two partials of the upper tone."
+      },
+      {
+        "name": "Chorus Mode",
+        "does": "Chooses chorus, ensemble, dimension or rotary speaker movement."
+      },
+      {
+        "name": "Chorus Mix",
+        "does": "Makes the chorus stronger."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Places the sound further into the reverb."
+      },
+      {
+        "name": "80s DAC",
+        "does": "Switches on the old converter stage."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/Michi71/Donald_D500/blob/v0.6.6/README.md",
+    "source": "https://github.com/Michi71/Donald_D500",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=ZT19Esbig98",
+        "title": "Patches played one after another, from organs to strings and plucks",
+        "by": "Mack Beats Studio",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark synthesizer panel with blue lettering, a joystick, a green display naming a brass patch, red buttons, a row of black faders for the oscillator, an envelope curve and a piano keyboard.",
+      "credit": "Michi71 (AGPL-3.0-or-later)",
+      "caption": "The green display names the patch; tabs below open oscillator, filter, amplifier and effects."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same dark synthesizer panel on its keyboard page, with faders for key mode, voices, bend range and vibrato, an envelope curve and a piano keyboard below.",
+      "credit": "Klang",
+      "caption": "The Perform tab gathers keyboard, vibrato and output settings above the envelope curve."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Glass mallets",
+      "listen": "A sampled strike sits on top of each synth note.",
+      "set": [
+        "Upper Structure=3: P+S",
+        "Reverb Mix=35 %",
+        "Reverb Decay=3.50 s"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Airy pad",
+      "listen": "Slow chords of looped strings swell in and ring on.",
+      "set": [
+        "Upper Structure=6: P+P",
+        "Upper P2 TVA T1=600 ms",
+        "Chorus Mode=Ensemble",
+        "Chorus Mix=60 %",
+        "Reverb Mix=35 %"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Synth fanfare",
+      "listen": "Full chords from the simple synth waves.",
+      "set": [
+        "Chorus Mix=55 %",
+        "Reverb Mix=25 %"
+      ],
+      "play": {
+        "notes": "brass.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

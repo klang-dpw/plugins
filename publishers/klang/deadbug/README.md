@@ -4,23 +4,29 @@
 
 **An eight-voice synth whose circuits you can solder and cut while you play.**
 
-![The synth window with a circuit board seen in depth, a scope and filter curve at the right, rows of knobs and a keyboard below.](<1/media/deadbug-0.webp>)
+![A dark teal synth window with a copper circuit board seen in depth, glowing joints and a yellow probe. A green scope and an orange filter curve stand at the right, rows of knobs and a keyboard below.](<2/media/window.webp>)
 
-*A filter board seen in 3D while it plays.*
+*The board in depth, with the scope and the filter curve at the right and knobs below.*
 
-![The synth window showing a flat bench of parts and coloured wires on copper, with a scope, knobs for modulation and effects and a keyboard.](<1/media/deadbug-1.webp>)
+![A flat view of a brown circuit board with parts and red, yellow and green wires across it, a green scope and filter curve at the right, knobs for modulation and effects and a keyboard.](<2/media/window-2.webp>)
 
-*The flat bench, with wires soldered in.*
+*Coloured wires added across the bench change the circuit; effect knobs sit below.*
 
-![The synth window showing a circuit as a schematic with a tray of parts at the left and a keyboard below.](<1/media/deadbug-2.webp>)
+![A black schematic of resistors, diodes, amplifiers and transistors in green and grey lines, a tray of part symbols at the left and a keyboard along the bottom.](<2/media/window-3.webp>)
 
-*The same kind of board as an editable schematic.*
+*The schematic view, with a tray of parts at the left to build with.*
 
 For leads, basses and strange noises from circuits you can take apart. The filter, mixer and amplifier are worked out part by part, so moving or removing a resistor changes what you hear.
 
 Pick a filter board, play, and then get your hands in it. Drag a part to change its value, join two points with a new part, swap a transistor for another or cut something out. One button puts it all back as it was drawn.
 
-You can watch the circuit as a bench, in depth or as a schematic. There are boards of its own, boards that follow classic synths, four pedals, and a board you can write yourself as text. Supply voltage, temperature and part tolerance are controls too.
+You can watch the circuit as a flat bench, in 3D or as a schematic. There are boards of its own, boards that follow classic synths, four pedals, and a board you can write yourself as text. Supply voltage, temperature and part tolerance are controls too.
+
+## Hear it
+
+- **Copper bass**: [listen](<2/media/copper-bass.flac>), [the notes](<2/media/copper-bass.mid>). A bass line shaped by the circuit's filter. Set to: Copper Bass.
+- **Solder lead**: [listen](<2/media/solder-lead.flac>), [the notes](<2/media/solder-lead.mid>). A melody played on a singing lead sound. Set to: Solder Lead.
+- **Slow dawn**: [listen](<2/media/slow-dawn.flac>), [the notes](<2/media/slow-dawn.mid>). Long chords, held one after another. Set to: Slow Dawn.
 
 ## Good for
 
@@ -37,6 +43,18 @@ You can watch the circuit as a bench, in depth or as a schematic. There are boar
 - Write your own circuit as text
 - 75 sounds and your own presets
 - Oscillators, envelopes, chorus, echo and room
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Circuit | Swaps the filter board the sound runs through. |
+| Cutoff | Opens the filter and makes the sound brighter. |
+| Resonance | Makes the filter ring more strongly around its cutoff. |
+| Drive | Pushes the signal harder into the circuit. |
+| Envelope to cutoff | Sets how far each note's envelope moves the filter. |
+| Supply | Raises the voltage that feeds the circuit. |
+| Pedal | Puts one of four effect pedals after the synth. |
 
 ## Facts
 
@@ -57,7 +75,7 @@ You can watch the circuit as a bench, in depth or as a schematic. There are boar
 | Looked at for what it does | A reviewer, version 0.2.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/deadbug`, revision 1 |
+| Package | `klang/deadbug`, revision 2 |
 
 ## Before it is installed
 

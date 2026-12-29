@@ -2,19 +2,22 @@
 
 # Kern-Q
 
-**A clean parametric equaliser with up to 24 bands, each able to turn dynamic.**
+**A clean parametric equalizer with up to 24 bands, each able to turn dynamic.**
 
-![The Kern-Q window with a low cut, a low boost, a dynamic dip and high bands drawn over a spectrum, and a panel of knobs for the chosen band.](<1/media/kern-q-0.webp>)
+![The Kern-Q window with a low cut, a low boost, a dynamic dip and high bands drawn over a spectrum, and a panel of knobs for the chosen band.](<2/media/window.webp>)
 
-*A dynamic band dipping in the upper mids*
-
-![The Kern-Q window: a large frequency graph with a level scale, and output, gain scale and auto gain along the bottom.](<1/media/kern-q.webp>)
+*A dynamic band dips in the upper mids; its own knobs lie on the card below.*
 
 For precise tone work on single tracks and on the mix. Double-click to add a band, drag it on the curve, and make any band with gain react to the level of the music when a fixed cut is too much.
 
 Bands come as bells, shelves, cuts, notch, band pass and tilt, with slopes up to brickwall, and can work on stereo, left, right, mid or side. It adds no latency.
 
 Dynamic bands have a fixed or automatic threshold and can listen to the sidechain. You can hold a speaker button to hear only what one band touches, and drag to hunt for trouble.
+
+## Hear it
+
+- **Brighter drums**: [without it](<2/media/brighter-drums-before.flac>), [with it](<2/media/brighter-drums.flac>). The cymbals and snare come forward. Set to: Band 1 Used On, Band 1 Frequency 5 kHz, Band 1 Gain 9 dB, Band 1 Q 0.5.
+- **Ducking band**: [without it](<2/media/ducking-band-before.flac>), [with it](<2/media/ducking-band.flac>). The voice's upper range is held back on louder notes. Set to: Band 1 Used On, Band 1 Frequency 2 kHz, Band 1 Q 0.5, Band 1 Dynamics On, Band 1 Dynamic Range -18 dB.
 
 ## Good for
 
@@ -32,6 +35,16 @@ Dynamic bands have a fixed or automatic threshold and can listen to the sidechai
 - Band listening and spectrum analyser
 - Gain scale and auto gain
 
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band 1 Frequency | Moves the first band higher up the spectrum. |
+| Band 1 Gain | Boosts the range around the first band. |
+| Band 1 Q | Narrows the first band. |
+| Gain Scale | Makes every band's boost or cut stronger. |
+| Output | Raises the level after the equalizer. |
+
 ## Facts
 
 |  |  |
@@ -48,7 +61,7 @@ Dynamic bands have a fixed or automatic threshold and can listen to the sidechai
 | Looked at for what it does | A reviewer, version 1.0.3 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 29 MB |
-| Package | `klang/kern-q`, revision 1 |
+| Package | `klang/kern-q`, revision 2 |
 
 ## Before it is installed
 

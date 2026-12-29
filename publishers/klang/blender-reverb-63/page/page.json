@@ -1,0 +1,118 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Blender Reverb 63",
+    "maker": "Vintage63",
+    "tagline": "A tube spring reverb in the style of the early sixties surf units.",
+    "summary": "For splashy, dripping spring reverb on guitar, and on anything else that wants a tank. It models an outboard tube unit with Dwell, Mixer and Tone, plus the footswitch that cuts the reverb.",
+    "description": "Dwell sets how hard the springs are driven, from gentle and quiet to dense and distorted. Mixer adds the reverb beside your dry signal and Tone runs from dark to bright. Cut-off mutes the reverb for hard stops while the springs keep ringing inside.\n\nOpen the drawer for more: decay, spring tension, drip, four tank lengths, a choice of driver tube, stereo spread and bloom. You can kick the tank to make it crash, and save your own presets.",
+    "features": [
+      "Dual spring tank model with tube driver",
+      "Dwell, Mixer, Tone and a cut-off switch",
+      "Four tank lengths and two driver tubes",
+      "12 factory presets and your own",
+      "Brown or blonde cabinet",
+      "Built in help in English and German"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb",
+      "Guitar"
+    ],
+    "notes": [
+      "Its maker says the Mac version is tested automatically but has not been tried in a host on a Mac by them."
+    ],
+    "goodFor": [
+      "Surf guitar with plenty of drip",
+      "A vocal that wants an old spring sheen",
+      "Snare and percussion splashes",
+      "Hard stops and crashes for dub"
+    ],
+    "controls": [
+      {
+        "name": "Dwell",
+        "does": "Drives the springs harder, from gentle to dense and distorted."
+      },
+      {
+        "name": "Mixer",
+        "does": "Adds more reverb beside your dry signal."
+      },
+      {
+        "name": "Tone",
+        "does": "Turns the reverb from dark to bright."
+      },
+      {
+        "name": "Cut-Off",
+        "does": "Mutes the reverb for hard stops while the springs keep ringing."
+      },
+      {
+        "name": "Drip",
+        "does": "Brings out more of the spring drip."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets the reverb tail ring for longer."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/docs/README.txt",
+    "source": "https://github.com/warspite-ctrl/blender-reverb-63"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A brown amplifier style cabinet with its knobs, a row of presets and meters, and an open drawer with tank controls above a pair of drawn springs.",
+      "credit": "Vintage63 (GPL-3.0)",
+      "caption": "The unit with its tank drawer open."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A cream coloured cabinet with a black control panel, three cream knobs, a preset bar and level meters.",
+      "credit": "Vintage63 (GPL-3.0)",
+      "caption": "The blonde cabinet, drawer closed."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Clean guitar",
+      "listen": "A dripping spring tail follows the guitar.",
+      "set": [
+        "Dwell=7",
+        "Mixer=5",
+        "Drip=8"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Dry drums",
+      "listen": "Each hit goes into a driven spring tank.",
+      "set": [
+        "Dwell=8",
+        "Mixer=5",
+        "Tone=5"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

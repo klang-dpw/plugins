@@ -4,11 +4,13 @@
 
 **A whole vocal chain in one plugin, from noise removal to limiter.**
 
-![A dark window with a row of eleven module tiles on top and the pitch correction module open below, with a tuning meter, knobs and a small keyboard.](<1/media/fh-vocal-strip-0.webp>)
+![A dark window with a row of eleven module tiles on top and the pitch correction module open below, with a tuning meter, knobs and a small keyboard.](<2/media/window.webp>)
 
 *The chain, with pitch correction open.*
 
-![The FH Vocal Strip window: a row of module tiles above the controls of the selected module.](<1/media/fh-vocal-strip.webp>)
+![The FH Vocal Strip window: a row of module tiles above the controls of the selected module.](<2/media/window-2.webp>)
+
+*Its light colours, with the modules in a row*
 
 For getting a voice to sit right without building a chain by hand. Eleven modules run in a fixed order, and presets for rap, pop, rock and speech set all of them at once.
 
@@ -16,9 +18,15 @@ The chain holds denoise, gate, pitch correction, EQ, de-esser, compressor, satur
 
 A single switch moves between Live, with low latency for singing, and Recording, with better quality for mixing. Your sound stays the same either way.
 
+## Hear it
+
+- **Tuned voice**: [without it](<2/media/tuned-voice-before.flac>), [with it](<2/media/tuned-voice.flac>). Each sung note snaps to the B flat minor scale. Set to: Tune On, Tune Key Bb, Tune Scale Minor, Tune Speed 0 ms.
+- **Voice with space**: [without it](<2/media/voice-with-space-before.flac>), [with it](<2/media/voice-with-space.flac>). A plate reverb trails after each phrase. Set to: Reverb 2 On, Reverb 2 Room Type Plate, Reverb 2 Mix 40 %, Reverb 2 Decay 3 s.
+- **Many voices**: [without it](<2/media/many-voices-before.flac>), [with it](<2/media/many-voices.flac>). The single singer is spread into several detuned voices. Set to: Ensemble On, Ensemble Voices 8, Ensemble Detune 70 %.
+
 ## Good for
 
-- A rap or pop vocal that needs a finished sound quickly
+- A rap or pop vocal finished in one place
 - A podcast voice with room noise and uneven level
 - Singing through effects while you record
 
@@ -29,6 +37,18 @@ A single switch moves between Live, with low latency for singing, and Recording,
 - Presets for rap, pop, rock and speech
 - Live and Recording modes
 - Total latency shown and reported to the host
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Vocal Denoise Strength | Removes more of the noise behind the voice. |
+| Vocal Gate Threshold | Raises the level the voice must reach to open the gate. |
+| Tune Speed | Pulls notes into tune more slowly and gently. |
+| De-Esser Range | Lets the de-esser turn sharp s sounds down further. |
+| Vocal Compressor Ratio | Holds loud notes down harder. |
+| Reverb 2 Mix | Adds more reverb around the voice. |
+| Vocal Limiter Gain | Pushes the voice harder into the limiter for more level. |
 
 ## Facts
 
@@ -47,7 +67,7 @@ A single switch moves between Live, with low latency for singing, and Recording,
 | Looked at for what it does | A reviewer, version 1.0.4 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 50 MB |
-| Package | `klang/fh-vocal-strip`, revision 1 |
+| Package | `klang/fh-vocal-strip`, revision 2 |
 
 ## Before it is installed
 

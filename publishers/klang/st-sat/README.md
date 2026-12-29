@@ -4,17 +4,25 @@
 
 **Saturation in up to six bands, with dynamics, reverb and modulation for each.**
 
-![The ST Sat window with three coloured bands on a spectrum, a control panel for the middle band and an LFO, envelope and macro below.](<1/media/st-sat-0.webp>)
+![The ST Sat window with three coloured bands on a spectrum, a control panel for the middle band and an LFO, envelope and macro below.](<2/media/window.webp>)
 
 *Three bands on drums, with an LFO moving the drive*
 
-![The ST Sat window: a dark spectrum with band handles across it and a preset bar on top.](<1/media/st-sat.webp>)
+![The ST Sat window: a dark spectrum with one band’s handle on a line across it, a panel of knobs below and a preset bar on top.](<2/media/window-2.webp>)
+
+*One band with its drive in the middle, and the spectrum behind it.*
 
 For warmth, grit or outright destruction, placed only where you want it. Split the sound into bands on the spectrum and give each one its own style, drive, tone and movement.
 
-There are 27 styles across tube, tape, saturation, amp, clipping and effects, with automatic gain to keep levels comparable. Each band has upward and downward dynamics, a resonant feedback loop, a four point tone curve and its own reverb.
+There are 27 styles across tube, tape, saturation, amp, clipping and effects, with automatic gain to keep levels comparable. Each band has upward and downward dynamics, a resonant feedback loop, a four-point tone curve and its own reverb.
 
 LFOs, envelope followers and macros can be dragged onto the knobs, and oversampling goes up to 8x.
+
+## Hear it
+
+- **Dry bass**: [without it](<2/media/dry-bass-before.flac>), [with it](<2/media/dry-bass.flac>). The bass gains grit and extra overtones. Set to: Band 1 Style Pushed Valve, Band 1 Drive +24 dB.
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The drum hits get thicker and rougher. Set to: Band 1 Style Hot Tape, Band 1 Drive +24 dB.
+- **Amp guitar**: [without it](<2/media/amp-guitar-before.flac>), [with it](<2/media/amp-guitar.flac>). The clean guitar turns into a crunchy one. Set to: Band 1 Style Crunch Stack, Band 1 Drive +24 dB.
 
 ## Good for
 
@@ -31,6 +39,16 @@ LFOs, envelope followers and macros can be dragged onto the knobs, and oversampl
 - A reverb per band with eight sounds
 - LFOs, envelope followers and macros
 - Mid, side, left or right processing per band
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band 1 Drive | Pushes the band harder into its saturation style. |
+| Band 1 Mix | Raises the share of saturated sound in the band. |
+| Band 1 Feedback | Feeds more of the band back into a resonant loop. |
+| Band 1 Level | Makes the band louder. |
+| Mix | Raises the share of processed sound against the dry one. |
 
 ## Facts
 
@@ -50,7 +68,7 @@ LFOs, envelope followers and macros can be dragged onto the knobs, and oversampl
 | Looked at for what it does | A reviewer, version 0.3.8 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 41 MB |
-| Package | `klang/st-sat`, revision 1 |
+| Package | `klang/st-sat`, revision 2 |
 
 ## Before it is installed
 

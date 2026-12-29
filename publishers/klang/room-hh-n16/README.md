@@ -4,21 +4,24 @@
 
 **A true stereo room reverb that shows you its reflections and decay.**
 
-![A dark window with a decay envelope graph and stereo meters on top, and four coloured groups of knobs for space, stereo and mix, absorption, and filter and modulation.](<1/media/room-hh-n16-0.webp>)
+![A dark window with a decay envelope graph and stereo meters on top, and four coloured groups of knobs for space, stereo and mix, absorption, and filter and modulation.](<2/media/window.webp>)
 
-*The envelope view of a jazz club preset.*
+*How the lows, mids and highs of the room die away, over the knobs that shape it.*
 
-![The same window showing decay time across frequencies as a curve with crossover markers.](<1/media/room-hh-n16-1.webp>)
+![The same window showing decay time across frequencies as a curve with crossover markers.](<2/media/window-2.webp>)
 
-*The decay time view, low to high.*
-
-![The Room HH-N16 window: a preset menu and a decay graph with output meters above four groups of coloured knobs.](<1/media/room-hh-n16.webp>)
+*The other view: how long each frequency takes to decay.*
 
 For putting a voice or instrument into a believable space, from a close booth to a cathedral or an open courtyard. Left and right keep their places, and two views show how the room rings.
 
 Pick one of twelve shapes for the early reflections, set size, pre-delay and decay, and decide how much of the early sound you hear against the tail. Decay goes up to 70 seconds for long, unreal spaces.
 
 The lows and highs have their own decay times, filters trim what goes into the room, and a little movement keeps the tail smooth. Lock the mix and step through the presets on a reverb send.
+
+## Hear it
+
+- **Drum room**: [without it](<2/media/drum-room-before.flac>), [with it](<2/media/drum-room.flac>). A short room surrounds the dry kit. Set to: Rooms & Booths / Tight Drum Room, Mix 45 %.
+- **Cathedral singer**: [without it](<2/media/cathedral-singer-before.flac>), [with it](<2/media/cathedral-singer.flac>). A long tail carries on between the phrases. Set to: Halls & Spaces / Grand Cathedral, Mix 45 %.
 
 ## Good for
 
@@ -35,6 +38,18 @@ The lows and highs have their own decay times, filters trim what goes into the r
 - Envelope and decay time views
 - 28 factory presets and your own
 - Mix lock
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Room Size | Makes the room bigger. |
+| Pre-Delay | Leaves a longer gap before the reverb starts. |
+| Decay | Lets the tail ring longer. |
+| ER / Late | Shifts the balance from early reflections toward the tail. |
+| Bass Mult | Makes the lows ring longer. |
+| High Cut | Lets more highs into the room. |
+| Mix | Brings in more reverb against the dry sound. |
 
 ## Facts
 
@@ -55,7 +70,7 @@ The lows and highs have their own decay times, filters trim what goes into the r
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 25 MB |
-| Package | `klang/room-hh-n16`, revision 1 |
+| Package | `klang/room-hh-n16`, revision 2 |
 
 ## Before it is installed
 

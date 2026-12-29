@@ -1,0 +1,71 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Sampler",
+    "maker": "Faderhaus",
+    "tagline": "Slices a song or loop onto pads, finds its key and tempo and splits out stems.",
+    "summary": "For turning a song or loop into something you can play. It finds the key and tempo, cuts the file into 16 or 32 pads for MIDI, and can split it into vocals, melody, bass and drums.",
+    "description": "Slices can follow the hits, a grid, distinct sounds or chance, and you can drag every cut by hand. Each pad has its own level, filter, envelope, pitch, tempo and reverse.\n\nThe whole kit can be transposed and locked to your project’s tempo. A pad can be dragged out as a WAV file into your project.",
+    "features": [
+      "Key and tempo detection you can correct",
+      "Four ways of slicing, 16 or 32 pads",
+      "Time stretch or tape style speed per pad",
+      "Stem buttons for vocals, melody, bass and drums",
+      "Drag a pad out as WAV"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Drums"
+    ],
+    "notes": [
+      "It is silent until you load a sound file.",
+      "The first click on a stem button downloads a model of about 84 MB. A quick separation without it works right away.",
+      "The better separation needs a processor with AVX2, so on Apple silicon expect only the quick one.",
+      "A project remembers where your file is, not the audio itself. Separated stems are kept in a cache of up to 3 GB.",
+      "The maker calls its Mac versions a beta."
+    ],
+    "goodFor": [
+      "A loop chopped up into a new beat",
+      "A song whose vocal you want to play in pieces",
+      "A break retuned to fit your track"
+    ],
+    "controls": [
+      {
+        "name": "Pads",
+        "does": "Cuts the file into 32 slices instead of 16."
+      },
+      {
+        "name": "Key",
+        "does": "Transposes the whole kit up by semitones."
+      },
+      {
+        "name": "Detune",
+        "does": "Tunes the kit upward in fine steps."
+      },
+      {
+        "name": "Tempo Sync",
+        "does": "Switched on, locks the kit to your project's tempo."
+      },
+      {
+        "name": "Play Mode",
+        "does": "Chooses whether a slice plays while held, once through, or onward."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-sampler"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark sampler window with a coloured waveform cut into sixteen numbered slices, knobs for the chosen pad and two rows of coloured pads.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "A loop sliced across sixteen pads"
+    }
+  ],
+  "sounds": []
+}

@@ -4,17 +4,25 @@
 
 **Saturation in up to six frequency bands, each with its own style and tone.**
 
-![A dark window with three coloured frequency bands on top, the middle tape band selected, and its drive, tone knobs and curve below.](<1/media/fh-saturation-2-0.webp>)
+![A dark window with red accents: three frequency bands labelled tube, tape and transistor, the middle one selected, with a large drive knob, smaller knobs and a transfer curve below.](<2/media/window.webp>)
 
-*Three bands: tube, tape and transistor.*
+*Click a band above to set its style, drive and tone below.*
 
-![The FH Saturation 2 window: frequency bands above the red drive knob and curve of the selected band.](<1/media/fh-saturation-2.webp>)
+![A light window with three frequency bands on top, a red drive knob, small knobs for dynamics, feedback and tone, and the transfer curve at the right.](<2/media/window-2.webp>)
+
+*The curve at the bottom right shows how the chosen style bends the signal.*
 
 For warmth, density or outright dirt exactly where you want it. You split the sound into bands, give each a style such as tube, tape or fuzz-like folding, and drive the mids hard while the bass stays clean.
 
 Every band has its own drive, mix, level, pan and a small tone section. A dynamics control gives back some of the punch that saturation takes away, or squeezes further, and a tuned feedback loop can make a band howl.
 
 Auto gain keeps the loudness in check so you can judge the colour. It works in left and right or mid and side, with optional oversampling.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The hits turn thicker and dirtier. Set to: Bands 1, Band 1 Style Tape, Band 1 Drive 80 %.
+- **Dry bass**: [without it](<2/media/dry-bass-before.flac>), [with it](<2/media/dry-bass.flac>). The clean bass gains a gritty edge. Set to: Bands 1, Band 1 Style Transistor, Band 1 Drive 75 %.
+- **Folded synth**: [without it](<2/media/folded-synth-before.flac>), [with it](<2/media/folded-synth.flac>). The wave is folded, for a dirt close to fuzz. Set to: Bands 1, Band 1 Style Fold, Band 1 Drive 65 %.
 
 ## Good for
 
@@ -31,6 +39,18 @@ Auto gain keeps the loudness in check so you can judge the colour. It works in l
 - Tone controls for each band
 - Left and right or mid and side
 - Auto gain and oversampling up to 4x
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band 1 Drive | Saturates the first band harder. |
+| Band 1 Style | Chooses the colour: tube, tape, transistor, diode, fold or clip. |
+| Bands | Splits the sound into more frequency bands. |
+| Crossover 1 | Moves the split between the first two bands higher. |
+| Band 1 Dynamics | Gives back punch one way, squeezes further the other. |
+| Band 1 Feedback | Makes the band ring until it can howl. |
+| Mix | Brings in more of the saturated sound over the clean one. |
 
 ## Facts
 
@@ -49,7 +69,7 @@ Auto gain keeps the loudness in check so you can judge the colour. It works in l
 | Looked at for what it does | A reviewer, version 1.1.2 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 45 MB |
-| Package | `klang/fh-saturation-2`, revision 1 |
+| Package | `klang/fh-saturation-2`, revision 2 |
 
 ## Before it is installed
 

@@ -1,0 +1,357 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/voxwave-haze",
+  "revision": 2,
+  "product": {
+    "name": "VoxWave Haze",
+    "maker": "VoxWave",
+    "tagline": "Fills the quiet spots of a beat with grainy, moving texture.",
+    "summary": "For beats that feel empty between the hits. Haze listens for the gaps and lays vinyl, rain, tape, chopped echoes of your own beat or your own sample into them, then steps back when the beat plays.",
+    "description": "Turn Fill until you would miss the texture if it were gone. Blend moves from grains cut out of your own beat to the made materials, and Duck decides how far they give way to the kick and snare. Your dry signal is left exactly as it was.\n\nThe materials are generated live, ten of them, from vinyl and wind to shaker and metal. A small delay and reverb, a tone control and stereo width act on the texture only, and the display shows where it is filling in.",
+    "features": [
+      "One main Fill knob",
+      "Ten generated materials, or your own sample",
+      "Grains from your own beat",
+      "Ducks under the beat and stays out of the bass",
+      "32 presets and your own",
+      "Dark and light window"
+    ],
+    "categories": [
+      "Sound design",
+      "Lo-fi",
+      "Ambient",
+      "Effects"
+    ],
+    "notes": [
+      "The texture only plays while the host’s transport is running."
+    ],
+    "goodFor": [
+      "A sparse trap or drill beat that needs air",
+      "A lo-fi loop that wants dust and rain",
+      "A melody bus with long quiet spaces",
+      "Texture that stays between the hits"
+    ],
+    "controls": [
+      {
+        "name": "Fill",
+        "does": "Lays more texture into the gaps."
+      },
+      {
+        "name": "Blend",
+        "does": "Moves from grains of your beat to the made materials."
+      },
+      {
+        "name": "Duck",
+        "does": "Makes the texture give way more to kick and snare."
+      },
+      {
+        "name": "Tone",
+        "does": "Makes the texture brighter."
+      },
+      {
+        "name": "Space",
+        "does": "Adds more space to the texture only."
+      },
+      {
+        "name": "Width",
+        "does": "Spreads the texture wider in stereo."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/j7723938-web/voxwave-haze"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/j7723938-web/voxwave-haze/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 VoxWave",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "2299547ee67ab6191a5a362d57556af0703c491b0e3a88202e0304c24d50d584",
+      "bytes": 62038,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1720,
+      "height": 1040,
+      "alt": "A dark window with a large Fill knob, a Blend knob set to rain, duck, tone, space and width knobs, material settings and a strip comparing beat and texture.",
+      "caption": "Rain filling the gaps in a night preset.",
+      "credit": "VoxWave (MIT)"
+    },
+    {
+      "sha256": "b0b502f317a4256b92fd5e1e93f45326e29272fb2775489e4dcc9855a68d21e4",
+      "bytes": 63514,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1720,
+      "height": 1040,
+      "alt": "The same window in its light colours with vinyl chosen as the material.",
+      "caption": "The light look, with vinyl as the material.",
+      "credit": "VoxWave (MIT)"
+    },
+    {
+      "sha256": "416c2235149ada18127acbe3219704b6c2af92fc3fcc7fb48bb787b2cb9c5f8c",
+      "bytes": 28572,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 860,
+      "height": 520,
+      "alt": "The VoxWave Haze window: a preset bar above large Fill and Blend knobs, shape and space knobs, a row of detail settings and a beat and texture display.",
+      "caption": "The page for echoes cut from the beat itself",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "e2f7f56e7c7a161b0e94af69faa0488eb9788a932adee7ce22cd43a21f8299f0",
+      "bytes": 568829,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Rainy groove",
+      "alt": "Rain fills the spaces between the hits.",
+      "plugin": "VoxWave Haze",
+      "version": "1.0.0",
+      "settings": "Fill 100 %, Density 85 %, Duck 20 %, Blend 100 %, Material Rain",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3143043",
+            "name": "Fill",
+            "value": 1,
+            "says": "100 %"
+          },
+          {
+            "id": "1552717032",
+            "name": "Density",
+            "value": 0.8500000238418579,
+            "says": "85 %"
+          },
+          {
+            "id": "3094713",
+            "name": "Duck",
+            "value": 0.20000000298023224,
+            "says": "20 %"
+          },
+          {
+            "id": "93823057",
+            "name": "Blend",
+            "value": 1,
+            "says": "100 %"
+          },
+          {
+            "id": "299066663",
+            "name": "Material",
+            "value": 2,
+            "says": "Rain"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:5668617a:56787776"
+      }
+    },
+    {
+      "sha256": "32014af35758fbc26e7f7c126ebf7a53699c39c08824bfe3c5224775f7f579ac",
+      "bytes": 534808,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "e468fd04223e472a808ede73287d8015436b6255330574f6c36bdc552a8d593b",
+      "bytes": 604985,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Chopped echoes",
+      "alt": "Bits of the beat itself return in the gaps.",
+      "plugin": "VoxWave Haze",
+      "version": "1.0.0",
+      "settings": "Fill 100 %, Density 85 %, Duck 20 %, Blend 0 %, Echo Pitch Mix",
+      "matched": true,
+      "before": "32014af35758fbc26e7f7c126ebf7a53699c39c08824bfe3c5224775f7f579ac",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3143043",
+            "name": "Fill",
+            "value": 1,
+            "says": "100 %"
+          },
+          {
+            "id": "1552717032",
+            "name": "Density",
+            "value": 0.8500000238418579,
+            "says": "85 %"
+          },
+          {
+            "id": "3094713",
+            "name": "Duck",
+            "value": 0.20000000298023224,
+            "says": "20 %"
+          },
+          {
+            "id": "93823057",
+            "name": "Blend",
+            "value": 0,
+            "says": "0 %"
+          },
+          {
+            "id": "1818355771",
+            "name": "Echo Pitch",
+            "value": 3,
+            "says": "Mix"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:5668617a:56787776"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "VoxWave Haze",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "VoxWave Haze.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 12661746,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:5668617a:56787776",
+            "name": "VoxWave Haze",
+            "plugin": "VoxWave Haze"
+          }
+        ]
+      },
+      {
+        "name": "VoxWave Haze.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 12741821,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb567877765668617a",
+            "name": "VoxWave Haze",
+            "plugin": "VoxWave Haze"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9491310,
+          "sha256": "41abd09234d15590363040188644691b67311d05c9e8142c067d6f19345d3f53",
+          "url": "https://github.com/j7723938-web/voxwave-haze/releases/download/v1.0.0/VoxWave-Haze-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "VoxWave Haze.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "VoxWave Haze.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/j7723938-web/voxwave-haze",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/j7723938-web/voxwave-haze"
+      }
+    ]
+  }
+}

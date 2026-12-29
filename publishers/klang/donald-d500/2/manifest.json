@@ -1,0 +1,451 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/donald-d500",
+  "revision": 2,
+  "product": {
+    "name": "Donald D500",
+    "maker": "Michi71",
+    "tagline": "A synth in the late 80s style: a short sampled attack on top of synthesised sound.",
+    "summary": "For glassy bells, airy pads, digital brass and keys with the character of late 80s synthesizers. Each sound mixes short recorded attacks and loops with simple synth waves that can also ring against each other.",
+    "description": "A patch has two tones, which you can stack or split across the keyboard, and each tone has two partials joined in one of seven ways. Every partial can have its own filter and envelopes.\n\nChorus, rotary speaker, equalizer, delay, reverb and an old converter stage finish the sound. There are 101 factory presets, and you can add your own recordings as samples.",
+    "features": [
+      "Two tones of two partials, up to 32 voices",
+      "105 built-in attacks and loops",
+      "Ring modulation between partials",
+      "101 factory presets",
+      "Your own WAV, AIFF or FLAC samples",
+      "MIDI Learn on the controls"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sampler"
+    ],
+    "notes": [
+      "Your own samples are read when the plugin starts, so reopen it after adding files.",
+      "Its version number is still below 1.0."
+    ],
+    "goodFor": [
+      "Bell and glass keys that cut through a mix",
+      "Wide pads under a song",
+      "Digital brass and plucks for an 80s sound",
+      "Split sounds for playing live"
+    ],
+    "controls": [
+      {
+        "name": "Upper Structure",
+        "does": "Chooses how the two partials are built and joined."
+      },
+      {
+        "name": "Upper P1 Cutoff",
+        "does": "Opens the filter of the first partial and brightens it."
+      },
+      {
+        "name": "Upper Partial Balance",
+        "does": "Shifts the level between the two partials of the upper tone."
+      },
+      {
+        "name": "Chorus Mode",
+        "does": "Chooses chorus, ensemble, dimension or rotary speaker movement."
+      },
+      {
+        "name": "Chorus Mix",
+        "does": "Makes the chorus stronger."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Places the sound further into the reverb."
+      },
+      {
+        "name": "80s DAC",
+        "does": "Switches on the old converter stage."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/Michi71/Donald_D500/blob/v0.6.6/README.md",
+    "source": "https://github.com/Michi71/Donald_D500",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=ZT19Esbig98",
+        "title": "Patches played one after another, from organs to strings and plucks",
+        "by": "Mack Beats Studio",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "AGPL-3.0-or-later",
+    "source": "AGPL-3.0-or-later",
+    "texts": [
+      "https://github.com/Michi71/Donald_D500/blob/v0.6.6/LICENSE",
+      "https://github.com/Michi71/Donald_D500/blob/v0.6.6/THIRD_PARTY.md",
+      "https://github.com/Michi71/Donald_D500/blob/v0.6.6/assets/samples/musescore_general/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "MuseScore_General samples (FluidR3 lineage)",
+        "licence": "MIT"
+      },
+      {
+        "name": "Roboto Condensed font",
+        "licence": "Apache-2.0"
+      },
+      {
+        "name": "Roboto Mono font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "7bf3ea757fc60803d30d6fb4f981255e16f5d69bd2292f47650a8cc7a472bd2c",
+      "bytes": 51488,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1330,
+      "height": 846,
+      "alt": "A dark synthesizer panel with blue lettering, a joystick, a green display naming a brass patch, red buttons, a row of black faders for the oscillator, an envelope curve and a piano keyboard.",
+      "caption": "The green display names the patch; tabs below open oscillator, filter, amplifier and effects.",
+      "credit": "Michi71 (AGPL-3.0-or-later)"
+    },
+    {
+      "sha256": "4773cbfac0f60dc543244239ffd67a11dcc42c2d6892935c893f45a24f32f3ca",
+      "bytes": 56834,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1330,
+      "height": 846,
+      "alt": "The same dark synthesizer panel on its keyboard page, with faders for key mode, voices, bend range and vibrato, an envelope curve and a piano keyboard below.",
+      "caption": "The Perform tab gathers keyboard, vibrato and output settings above the envelope curve.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "cf2c354b66a43704f2c3de3f0bac124b8067d26b1e8ac7d52b40d06b2b0f768a",
+      "bytes": 860365,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Glass mallets",
+      "alt": "A sampled strike sits on top of each synth note.",
+      "plugin": "Donald D500",
+      "version": "0.6.6",
+      "settings": "Upper Structure 3: P+S, Reverb Mix 35 %, Reverb Decay 3.5 s",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1013176873",
+            "name": "Upper Structure",
+            "value": 0.3333333432674408,
+            "says": "3: P+S"
+          },
+          {
+            "id": "389880618",
+            "name": "Reverb Mix",
+            "value": 0.35000000000000003,
+            "says": "35 %"
+          },
+          {
+            "id": "1004671240",
+            "name": "Reverb Decay",
+            "value": 0.561631977558136,
+            "says": "3.50 s"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:44643568:4d693731"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "d77f8e978bfc41d48b82ea1718a40222f44f097651034d235dfe327aa25af42b",
+      "bytes": 585256,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Airy pad",
+      "alt": "Slow chords of looped strings swell in and ring on.",
+      "plugin": "Donald D500",
+      "version": "0.6.6",
+      "settings": "Upper Structure 6: P+P, Upper P2 TVA T1 600 ms, Chorus Mode Ensemble, Chorus Mix 60 %, Reverb Mix 35 %",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1013176873",
+            "name": "Upper Structure",
+            "value": 0.8333333134651184,
+            "says": "6: P+P"
+          },
+          {
+            "id": "455556233",
+            "name": "Upper P2 TVA T1",
+            "value": 0.645875,
+            "says": "600 ms"
+          },
+          {
+            "id": "461171817",
+            "name": "Chorus Mode",
+            "value": 2,
+            "says": "Ensemble"
+          },
+          {
+            "id": "1123254998",
+            "name": "Chorus Mix",
+            "value": 0.6,
+            "says": "60 %"
+          },
+          {
+            "id": "389880618",
+            "name": "Reverb Mix",
+            "value": 0.35000000000000003,
+            "says": "35 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:44643568:4d693731"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "f8bb637d5498b0fb8ecc4c8a33cbcf857b3f904daf70e4f7ac2db0555be9da02",
+      "bytes": 808086,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 443077,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Synth fanfare",
+      "alt": "Full chords from the simple synth waves.",
+      "plugin": "Donald D500",
+      "version": "0.6.6",
+      "settings": "Chorus Mix 55 %, Reverb Mix 25 %",
+      "matched": true,
+      "before": null,
+      "notes": "c9a829b24e259b22ca59a3f39a6ad31d6bbaf384ef6ba6714517445ea4cceddf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1123254998",
+            "name": "Chorus Mix",
+            "value": 0.55,
+            "says": "55 %"
+          },
+          {
+            "id": "389880618",
+            "name": "Reverb Mix",
+            "value": 0.25,
+            "says": "25 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:44643568:4d693731"
+      }
+    },
+    {
+      "sha256": "c9a829b24e259b22ca59a3f39a6ad31d6bbaf384ef6ba6714517445ea4cceddf",
+      "bytes": 453,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.6.6",
+    "tag": "v0.6.6",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Donald D500",
+        "kind": "instrument",
+        "presets": {
+          "count": 101,
+          "names": [
+            "Atmos: Crystal Canopy",
+            "Atmos: Distant Voices",
+            "Atmos: Frozen Breath",
+            "Atmos: Glass Horizon",
+            "Atmos: Night Ferry",
+            "Atmos: Silk Road Dusk",
+            "Bass: Fingered LA Bass",
+            "Bass: Fretless Glide",
+            "Bass: Picked LA Bass",
+            "Bass: Pop Bass",
+            "Bass: Pulse Bass",
+            "Bass: Ring Bass",
+            "Bass: Saw Bass",
+            "Bass: Slap Synth Bass",
+            "Bass: Sub Pluck",
+            "Bass: Taiko Bass",
+            "Bass: Upright Bass",
+            "Bells: Crystal Vibes",
+            "Bells: Glass Marimba",
+            "Bells: Glass Staccato",
+            "Bells: Glocken Halo",
+            "Bells: Kalimba Drops",
+            "Bells: Kalimba Ring",
+            "Bells: Music Box Ring"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Donald D500.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 38265663,
+        "reportedVersion": "0.6.6",
+        "components": [
+          {
+            "nativeId": "de.michi71.donaldd500",
+            "name": "Donald D500",
+            "plugin": "Donald D500"
+          }
+        ]
+      },
+      {
+        "name": "Donald D500.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 38458951,
+        "reportedVersion": "0.6.6",
+        "components": [
+          {
+            "nativeId": "61756d75:44643568:4d693731",
+            "name": "Donald D500",
+            "plugin": "Donald D500"
+          }
+        ]
+      },
+      {
+        "name": "Donald D500.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 38565198,
+        "reportedVersion": "0.6.6",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d69373144643568",
+            "name": "Donald D500",
+            "plugin": "Donald D500"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 87005874,
+          "sha256": "0ddef9f91ae08e9f787e50274026120664725dc74ecb18bd97d336ca70e8811f",
+          "url": "https://github.com/Michi71/Donald_D500/releases/download/v0.6.6/DonaldD500-0.6.6-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Donald D500.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        },
+        {
+          "bundle": "Donald D500.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        },
+        {
+          "bundle": "Donald D500.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.6.6",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Michi71/Donald_D500",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Michi71/Donald_D500"
+      }
+    ]
+  }
+}

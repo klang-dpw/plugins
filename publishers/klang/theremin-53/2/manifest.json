@@ -1,0 +1,350 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/theremin-53",
+  "revision": 2,
+  "product": {
+    "name": "Theremin 53",
+    "maker": "Vintage63",
+    "tagline": "A theremin you can play with notes, automation or the mouse.",
+    "summary": "For gliding, singing lines, from the concert hall to the flying saucer. MIDI notes set the pitch, or draw pitch and volume as automation, or drag across the chart.",
+    "description": "One voice that slides from note to note, with pitch bend, vibrato from the mod wheel and loudness from expression. Snap pulls the pitch into a key and scale when you want to stay in tune, or leave it free like the real instrument.\n\nShape the tone with wave, voice, sub and tube drive, then add a filter, delay and reverb. A small laboratory section brings noise, drift, a second transmitter and a drone for eerie and broken sounds.",
+    "features": [
+      "MIDI, automation and mouse playing",
+      "Snap to key and scale, or free pitch",
+      "25 presets and your own sounds",
+      "Tube drive, singing voice body and sub octave",
+      "Tempo synced delay and reverb",
+      "Resizable window with hints in English and German"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "Plays one note at a time.",
+      "Its maker says the Mac version is tested automatically but has not been tried by hand on a Mac.",
+      "Showing itself on one family of controller keyboards works on Windows only."
+    ],
+    "goodFor": [
+      "Melodies that slide instead of stepping",
+      "Ghostly lines for film and horror scenes",
+      "Science fiction effects and sirens",
+      "A soft, voice like lead over pads"
+    ],
+    "controls": [
+      {
+        "name": "Glide",
+        "does": "Slides more slowly from one note to the next."
+      },
+      {
+        "name": "Vibrato Depth",
+        "does": "Makes the vibrato wider."
+      },
+      {
+        "name": "Pitch Snap",
+        "does": "Pulls the pitch more towards the key and scale."
+      },
+      {
+        "name": "Wave",
+        "does": "Changes the shape of the raw tone."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more tube drive."
+      },
+      {
+        "name": "Filter Cutoff",
+        "does": "Opens the filter and lets more highs through."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Adds more of the echo."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb around the voice."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/warspite-ctrl/theremin-53/blob/v1.1.1/docs/README.txt",
+    "source": "https://github.com/warspite-ctrl/theremin-53"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/warspite-ctrl/theremin-53/blob/v1.1.1/LICENSE",
+      "https://github.com/warspite-ctrl/theremin-53/blob/v1.1.1/docs/THIRD-PARTY-LICENSES.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Jost font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "b9734a6005806172695fa208934551d264a15c9503edd40aac595bde227bc0d9",
+      "bytes": 123250,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1650,
+      "height": 1080,
+      "alt": "A green valve radio style case with glowing tubes, a round scope, a pale chart with a curve drawn on it and two rows of knobs.",
+      "caption": "A note drawn on the pitch chart, with the scope running.",
+      "credit": "Vintage63 (GPL-3.0)"
+    },
+    {
+      "sha256": "32697eb67fc863befe674ccfe179f501ea415bd45531c3bfa5896c30278a2079",
+      "bytes": 114466,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1650,
+      "height": 1080,
+      "alt": "The same instrument with its preset list open, grouped into classic, science fiction, vocal, ambient, horror, dark and experimental sounds.",
+      "caption": "The preset list.",
+      "credit": "Vintage63 (GPL-3.0)"
+    },
+    {
+      "sha256": "7d216c5bcf18fd954d4a908805a18b7ead52970a9de3e886e9ed7ec9241653f3",
+      "bytes": 550953,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Concert hall",
+      "alt": "One voice slides from note to note.",
+      "plugin": "Theremin 53",
+      "version": "1.1.1",
+      "settings": "Concert Hall 1930",
+      "matched": true,
+      "before": null,
+      "notes": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "start": {
+        "program": "Concert Hall 1930",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:546d3533:56743633"
+      }
+    },
+    {
+      "sha256": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "bytes": 151,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "e82dd6df971d22990519dfe1ef70ce5031cd5588b9428f6feb0cfe98c7f37263",
+      "bytes": 512638,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 432000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Flying saucer",
+      "alt": "Wide leaps turn into long swoops.",
+      "plugin": "Theremin 53",
+      "version": "1.1.1",
+      "settings": "Flying Saucer",
+      "matched": true,
+      "before": null,
+      "notes": "b348f69f447520dc5cfaa2e63089cac6b826da6de90e70a684d727c2fd0af646",
+      "start": {
+        "program": "Flying Saucer",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:546d3533:56743633"
+      }
+    },
+    {
+      "sha256": "b348f69f447520dc5cfaa2e63089cac6b826da6de90e70a684d727c2fd0af646",
+      "bytes": 93,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "ce4f69801407c5d568d7809631633ec39c26a26031b08b7b7d11f9a6b627bb44",
+      "bytes": 534093,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 423529,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Soprano line",
+      "alt": "A breathing line in a soprano-like voice.",
+      "plugin": "Theremin 53",
+      "version": "1.1.1",
+      "settings": "Warm Soprano",
+      "matched": true,
+      "before": null,
+      "notes": "f49f98647f09bbf28c012a31452469b9818635c79d957e20a256d4f8e013ef39",
+      "start": {
+        "program": "Warm Soprano",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:546d3533:56743633"
+      }
+    },
+    {
+      "sha256": "f49f98647f09bbf28c012a31452469b9818635c79d957e20a256d4f8e013ef39",
+      "bytes": 133,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-12-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Theremin 53",
+        "kind": "instrument",
+        "presets": {
+          "count": 25,
+          "names": [
+            "Concert Hall 1930",
+            "Musical Saw",
+            "Radio Play",
+            "Surf Lead",
+            "Flying Saucer",
+            "Martian Lead",
+            "Ray Gun",
+            "Space Station",
+            "Warm Soprano",
+            "Baritone Hum",
+            "Cathedral Pad",
+            "Glass Bowl",
+            "Arctic Wind",
+            "Haunted Manor",
+            "Noir Detective",
+            "Knife Edge",
+            "Spooky Surf",
+            "Doom Siren",
+            "Chainsaw",
+            "Swamp Creature",
+            "Crypt Choir",
+            "Shortwave",
+            "Broken Lab",
+            "Substation"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Theremin53.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 5755866,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756d75:546d3533:56743633",
+            "name": "Theremin 53",
+            "plugin": "Theremin 53"
+          }
+        ]
+      },
+      {
+        "name": "Theremin53.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 5860270,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c6333356d5433367456",
+            "name": "Theremin 53",
+            "plugin": "Theremin 53"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8667940,
+          "sha256": "cf26f1cd36027c2443b5f6af48c78db4eafa3d52151e94a09e6128672b1a8285",
+          "url": "https://github.com/warspite-ctrl/theremin-53/releases/download/v1.1.1/Theremin53-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Theremin53.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Theremin53.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.1.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/warspite-ctrl/theremin-53",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/warspite-ctrl/theremin-53"
+      }
+    ]
+  }
+}

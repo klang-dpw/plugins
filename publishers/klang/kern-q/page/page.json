@@ -1,0 +1,110 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Kern-Q",
+    "maker": "Kernlab",
+    "tagline": "A clean parametric equalizer with up to 24 bands, each able to turn dynamic.",
+    "summary": "For precise tone work on single tracks and on the mix. Double-click to add a band, drag it on the curve, and make any band with gain react to the level of the music when a fixed cut is too much.",
+    "description": "Bands come as bells, shelves, cuts, notch, band pass and tilt, with slopes up to brickwall, and can work on stereo, left, right, mid or side. It adds no latency.\n\nDynamic bands have a fixed or automatic threshold and can listen to the sidechain. You can hold a speaker button to hear only what one band touches, and drag to hunt for trouble.",
+    "features": [
+      "Up to 24 bands with slopes from 6 dB per octave to brickwall",
+      "Dynamic bands with automatic threshold and sidechain",
+      "Stereo, left, right, mid or side per band",
+      "Zero latency",
+      "Band listening and spectrum analyser",
+      "Gain scale and auto gain"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "It has no preset list of its own. Save settings with your host’s presets."
+    ],
+    "goodFor": [
+      "Harsh spots that only jump out now and then",
+      "Cuts and boosts on any track in a mix",
+      "Gentle mid and side moves on a master",
+      "Hunting down a ringing frequency by ear"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Frequency",
+        "does": "Moves the first band higher up the spectrum."
+      },
+      {
+        "name": "Band 1 Gain",
+        "does": "Boosts the range around the first band."
+      },
+      {
+        "name": "Band 1 Q",
+        "does": "Narrows the first band."
+      },
+      {
+        "name": "Gain Scale",
+        "does": "Makes every band's boost or cut stronger."
+      },
+      {
+        "name": "Output",
+        "does": "Raises the level after the equalizer."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Zhekich123/Kern-Q"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Kern-Q window with a low cut, a low boost, a dynamic dip and high bands drawn over a spectrum, and a panel of knobs for the chosen band.",
+      "credit": "Kernlab (AGPL-3.0)",
+      "caption": "A dynamic band dips in the upper mids; its own knobs lie on the card below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Brighter drums",
+      "listen": "The cymbals and snare come forward.",
+      "set": [
+        "Band 1 Used=On",
+        "Band 1 Frequency=5.00 kHz",
+        "Band 1 Gain=9.00 dB",
+        "Band 1 Q=0.50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Ducking band",
+      "listen": "The voice's upper range is held back on louder notes.",
+      "set": [
+        "Band 1 Used=On",
+        "Band 1 Frequency=2.00 kHz",
+        "Band 1 Q=0.50",
+        "Band 1 Dynamics=On",
+        "Band 1 Dynamic Range=-18.00 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "OCompressor",
+    "maker": "Oleg Sharonov",
+    "tagline": "A compressor with drive, EQ and a sidechain you can play from MIDI notes.",
+    "summary": "For shaping dynamics and tone in one place: compress, colour with drive, adjust a three band EQ and limit the peaks. MIDI notes can drive the gain, so you get pumping without a kick track.",
+    "description": "It began as a plugin from 2007 to 2013 and has been written anew for current formats, with its old presets. The detector listens to RMS or peaks and can lean towards the highs, and the gain can move in an exponential or straight line.\n\nA crossover keeps the lows out of the compression, and there is stereo width, a dry signal for parallel work and a choice of limiter shapes.",
+    "features": [
+      "Compressor with knee, range and peak or RMS detection",
+      "MIDI notes as a sidechain",
+      "20 drive characters, before or after",
+      "Three band EQ for the sound or the detector",
+      "Crossover, stereo width and limiter",
+      "74 presets"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics",
+      "Distortion",
+      "EQ"
+    ],
+    "notes": [
+      "The sidechain takes MIDI or the track itself, not another audio track.",
+      "Some hosts send no notes to an Audio Unit effect, so the MIDI sidechain may need the VST3 or CLAP.",
+      "The detector adds left and right together, so a mono track needs a threshold about 6 dB lower than a stereo one."
+    ],
+    "goodFor": [
+      "Drum loops that need push and grit",
+      "Pumping pads and bass without a kick",
+      "Bass compressed above the lows only",
+      "Parallel compression on a drum bus"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raises the level where compression begins, so less gets compressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds down what passes the threshold harder."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before compression takes hold."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after a loud moment."
+      },
+      {
+        "name": "Crossover",
+        "does": "Keeps more of the low end out of the compression."
+      },
+      {
+        "name": "Drive Amount",
+        "does": "Drives the chosen drive character harder."
+      },
+      {
+        "name": "Dry Gain",
+        "does": "Blends in more of the uncompressed sound."
+      },
+      {
+        "name": "Audio / MIDI",
+        "does": "Hands control of the gain over from audio to MIDI notes."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://sample.cloud/ocompressor",
+    "manual": null,
+    "source": "https://github.com/agorka2000-droid/ocompressor"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The OCompressor window with input and threshold faders, a compression curve, levels over time and gain reduction on top, and knobs, an EQ and drive below.",
+      "credit": "Oleg Sharonov (MIT)",
+      "caption": "At work, with the EQ and valve drive on"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Squeezed drums",
+      "listen": "The hits are held down and the quieter details rise.",
+      "set": [
+        "Threshold=-32.0 dB",
+        "Ratio=1:8.0",
+        "Attack=3.00 ms",
+        "Release=90.0 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Driven bass",
+      "listen": "The clean bass gains added grit.",
+      "set": [
+        "Drive=After",
+        "Drive Type=Crunch",
+        "Drive Amount=+18.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
+}

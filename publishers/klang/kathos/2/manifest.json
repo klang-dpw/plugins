@@ -1,0 +1,705 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kathos",
+  "revision": 2,
+  "product": {
+    "name": "Kathos",
+    "maker": "Scannou",
+    "tagline": "Spectrum, spectrogram, stereo scope, loudness meter, tuner and note wheel for the Mac.",
+    "summary": "A set of seven analysers for watching a mix, a master or an instrument. Use them together in one window you can arrange, or open only the one you need. The sound passes through untouched.",
+    "description": "The installer holds Kathos Suite, which puts the panels in one window, and Kathos Analyzer, Vectorscope, Spectrogram, Meter, Tuner and Compass on their own. The meter shows peaks, true peaks and loudness, or analog style needles. The tuner draws your pitch over time, and Compass names the chord it hears on a wheel of twelve notes.\n\nPanels can be moved, resized and hidden, and there are colour themes and presets, down to a thin strip for the top of the screen.",
+    "features": [
+      "Kathos Suite: all the panels in one window",
+      "Analyzer and Spectrogram for the frequency content",
+      "Vectorscope with correlation for stereo width",
+      "Meter with true peak and loudness, or VU needles",
+      "Tuner with pitch history, and Compass for notes and chords",
+      "Zero latency, sound left untouched"
+    ],
+    "categories": [
+      "Metering",
+      "Utility",
+      "Mastering",
+      "Stereo"
+    ],
+    "notes": [
+      "An early version, 0.3.3.",
+      "It needs macOS 12 or later.",
+      "The standalone apps can listen to everything the Mac plays, from macOS 14.2; macOS asks for your permission first."
+    ],
+    "goodFor": [
+      "A mix bus where loudness and peaks need watching",
+      "Finding muddy or harsh areas in a track",
+      "Checking stereo width and phase before release",
+      "Tuning a bass or guitar and seeing how notes settle"
+    ],
+    "controls": [
+      {
+        "name": "Freeze",
+        "does": "Switched on, holds the display still so you can read it."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://scannou.github.io/kathos/",
+    "manual": null,
+    "source": "https://github.com/Scannou/kathos"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/Scannou/kathos/blob/v0.3.3/LICENSE",
+      "https://github.com/Scannou/kathos/blob/v0.3.3/THIRD_PARTY_NOTICES.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Scannou",
+    "thirdParty": [
+      {
+        "name": "fb2k-components-mac-suite (code ported from it)",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "7e396f654dfcdbe4ffb88cdc677e34f8054cb1db62e78019e59017d11c6f7683",
+      "bytes": 226176,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1129,
+      "alt": "Kathos Suite in amber with a spectrogram and a spectrum curve on top, a vectorscope and level meter at the right, and a tuner with its history and a note wheel below.",
+      "caption": "All panels of the suite together",
+      "credit": "Scannou (MIT)"
+    },
+    {
+      "sha256": "a5149269a8afb30640c72887ea6537239e25a0f00954dcaf7d8bf81019b6761c",
+      "bytes": 223048,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1601,
+      "height": 871,
+      "alt": "Kathos Suite in green with a spectrogram above spectrum bars, and a vectorscope above peak and loudness meters.",
+      "caption": "The suite in green, with four of its panels",
+      "credit": "Scannou (MIT)"
+    },
+    {
+      "sha256": "dfffa5fcf91d1e7feb13b97581419ab84922084ecc8cd38d5a0425a803b0ca68",
+      "bytes": 31094,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 961,
+      "height": 540,
+      "alt": "Kathos Analyzer with a blue spectrum curve, a faint peak hold line and a readout giving frequency, note and level under the mouse.",
+      "caption": "The analyzer on its own, with its readout",
+      "credit": "Scannou (MIT)"
+    },
+    {
+      "sha256": "8eed6e3eab3ed2abfa78eb930ee3542d11671330f2b1edefbeea527d429a2670",
+      "bytes": 102916,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 859,
+      "height": 487,
+      "alt": "Kathos Spectrogram showing music as bright lines over time on a dark background, with a frequency scale and colour bar at the right.",
+      "caption": "The spectrogram on its own",
+      "credit": "Scannou (MIT)"
+    }
+  ],
+  "release": {
+    "version": "0.3.3",
+    "tag": "v0.3.3",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Kathos Analyzer",
+        "kind": "effect"
+      },
+      {
+        "name": "Kathos Compass",
+        "kind": "effect"
+      },
+      {
+        "name": "Kathos Meter",
+        "kind": "effect"
+      },
+      {
+        "name": "Kathos Spectrogram",
+        "kind": "effect"
+      },
+      {
+        "name": "Kathos Suite",
+        "kind": "effect"
+      },
+      {
+        "name": "Kathos Tuner",
+        "kind": "effect"
+      },
+      {
+        "name": "Kathos Vectorscope",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Kathos Analyzer.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.0",
+        "bytes": 2742320,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "com.scannou.kathos.analyzer",
+            "name": "Kathos Analyzer",
+            "plugin": "Kathos Analyzer"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Analyzer.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 3451229,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "61756678:4b746841:53636e75",
+            "name": "Kathos Analyzer",
+            "plugin": "Kathos Analyzer"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Analyzer.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 3996192,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "853e2361e9c25aba83340e0af1b72346",
+            "name": "Kathos Analyzer",
+            "plugin": "Kathos Analyzer"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Compass.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.0",
+        "bytes": 1944525,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "com.scannou.kathos.compass",
+            "name": "Kathos Compass",
+            "plugin": "Kathos Compass"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Compass.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 2636872,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "61756678:4b746843:53636e75",
+            "name": "Kathos Compass",
+            "plugin": "Kathos Compass"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Compass.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 3198525,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "a1c6fa6c460652fa88741f861cf2402e",
+            "name": "Kathos Compass",
+            "plugin": "Kathos Compass"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Meter.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.0",
+        "bytes": 2364743,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "com.scannou.kathos.meter",
+            "name": "Kathos Meter",
+            "plugin": "Kathos Meter"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Meter.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 3073006,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "61756678:4b74684d:53636e75",
+            "name": "Kathos Meter",
+            "plugin": "Kathos Meter"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Meter.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 3634663,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "57e56b77d3ed50bb9b6a2241d6981d8c",
+            "name": "Kathos Meter",
+            "plugin": "Kathos Meter"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Spectrogram.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.0",
+        "bytes": 2209225,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "com.scannou.kathos.spectrogram",
+            "name": "Kathos Spectrogram",
+            "plugin": "Kathos Spectrogram"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Spectrogram.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 2918140,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "61756678:4b746847:53636e75",
+            "name": "Kathos Spectrogram",
+            "plugin": "Kathos Spectrogram"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Spectrogram.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 3463081,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "30ab731b2f0553ee8e9fded4499ae483",
+            "name": "Kathos Spectrogram",
+            "plugin": "Kathos Spectrogram"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Suite.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.0",
+        "bytes": 6653415,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "com.scannou.kathos.suite",
+            "name": "Kathos Suite",
+            "plugin": "Kathos Suite"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Suite.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 7361470,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "61756678:4b746855:53636e75",
+            "name": "Kathos Suite",
+            "plugin": "Kathos Suite"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Suite.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 7906615,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "b21eaed8155a5a3d906f86206458dfad",
+            "name": "Kathos Suite",
+            "plugin": "Kathos Suite"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Tuner.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.0",
+        "bytes": 2058487,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "com.scannou.kathos.tuner",
+            "name": "Kathos Tuner",
+            "plugin": "Kathos Tuner"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Tuner.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 2767038,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "61756678:4b746854:53636e75",
+            "name": "Kathos Tuner",
+            "plugin": "Kathos Tuner"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Tuner.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 3312247,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "20ed64fcfeaf562c84b30c6c15e0631b",
+            "name": "Kathos Tuner",
+            "plugin": "Kathos Tuner"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Vectorscope.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.0",
+        "bytes": 2068889,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "com.scannou.kathos.vectorscope",
+            "name": "Kathos Vectorscope",
+            "plugin": "Kathos Vectorscope"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Vectorscope.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 2761516,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "61756678:4b746856:53636e75",
+            "name": "Kathos Vectorscope",
+            "plugin": "Kathos Vectorscope"
+          }
+        ]
+      },
+      {
+        "name": "Kathos Vectorscope.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 3339417,
+        "reportedVersion": "0.3.3",
+        "components": [
+          {
+            "nativeId": "a7bedb7cf754553baea8564218f1c5f5",
+            "name": "Kathos Vectorscope",
+            "plugin": "Kathos Vectorscope"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 30886403,
+          "sha256": "17fb4628a783394a03448a6ce96b9487dcd3fa4d9d1fbbe5c006619e84b187da",
+          "url": "https://github.com/Scannou/kathos/releases/download/v0.3.3/Kathos-Plugins-0.3.3.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Kathos Analyzer.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Analyzer.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Analyzer.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Compass.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Compass.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Compass.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Meter.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Meter.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Meter.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Spectrogram.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Spectrogram.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Spectrogram.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Suite.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Suite.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Suite.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Tuner.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Tuner.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Tuner.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Vectorscope.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Vectorscope.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        },
+        {
+          "bundle": "Kathos Vectorscope.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "LXFU9AF94D"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Scannou/kathos",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Scannou/kathos"
+      }
+    ]
+  }
+}

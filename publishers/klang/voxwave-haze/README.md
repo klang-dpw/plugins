@@ -4,15 +4,17 @@
 
 **Fills the quiet spots of a beat with grainy, moving texture.**
 
-![A dark window with a large Fill knob, a Blend knob set to rain, duck, tone, space and width knobs, material settings and a strip comparing beat and texture.](<1/media/voxwave-haze-0.webp>)
+![A dark window with a large Fill knob, a Blend knob set to rain, duck, tone, space and width knobs, material settings and a strip comparing beat and texture.](<2/media/window.webp>)
 
 *Rain filling the gaps in a night preset.*
 
-![The same window in its light colours with vinyl chosen as the material.](<1/media/voxwave-haze-1.webp>)
+![The same window in its light colours with vinyl chosen as the material.](<2/media/window-2.webp>)
 
 *The light look, with vinyl as the material.*
 
-![The VoxWave Haze window: a preset bar above large Fill and Blend knobs, shape and space knobs, a row of detail settings and a beat and texture display.](<1/media/voxwave-haze.webp>)
+![The VoxWave Haze window: a preset bar above large Fill and Blend knobs, shape and space knobs, a row of detail settings and a beat and texture display.](<2/media/window-3.webp>)
+
+*The page for echoes cut from the beat itself*
 
 For beats that feel empty between the hits. Haze listens for the gaps and lays vinyl, rain, tape, chopped echoes of your own beat or your own sample into them, then steps back when the beat plays.
 
@@ -20,12 +22,17 @@ Turn Fill until you would miss the texture if it were gone. Blend moves from gra
 
 The materials are generated live, ten of them, from vinyl and wind to shaker and metal. A small delay and reverb, a tone control and stereo width act on the texture only, and the display shows where it is filling in.
 
+## Hear it
+
+- **Rainy groove**: [without it](<2/media/rainy-groove-before.flac>), [with it](<2/media/rainy-groove.flac>). Rain fills the spaces between the hits. Set to: Fill 100 %, Density 85 %, Duck 20 %, Blend 100 %, Material Rain.
+- **Chopped echoes**: [without it](<2/media/chopped-echoes-before.flac>), [with it](<2/media/chopped-echoes.flac>). Bits of the beat itself return in the gaps. Set to: Fill 100 %, Density 85 %, Duck 20 %, Blend 0 %, Echo Pitch Mix.
+
 ## Good for
 
 - A sparse trap or drill beat that needs air
 - A lo-fi loop that wants dust and rain
 - A melody bus with long quiet spaces
-- Ambient tails after the beat stops
+- Texture that stays between the hits
 
 ## What it offers
 
@@ -35,6 +42,17 @@ The materials are generated live, ten of them, from vinyl and wind to shaker and
 - Ducks under the beat and stays out of the bass
 - 32 presets and your own
 - Dark and light window
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Fill | Lays more texture into the gaps. |
+| Blend | Moves from grains of your beat to the made materials. |
+| Duck | Makes the texture give way more to kick and snare. |
+| Tone | Makes the texture brighter. |
+| Space | Adds more space to the texture only. |
+| Width | Spreads the texture wider in stereo. |
 
 ## Facts
 
@@ -54,7 +72,7 @@ The materials are generated live, ten of them, from vinyl and wind to shaker and
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 25 MB |
-| Package | `klang/voxwave-haze`, revision 1 |
+| Package | `klang/voxwave-haze`, revision 2 |
 
 ## Before it is installed
 

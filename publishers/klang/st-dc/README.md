@@ -4,21 +4,24 @@
 
 **A drum compressor that changes its engine to suit each part of the kit.**
 
-![The ST DC window set to snare, with a level history showing gain reduction, a ring of drum part buttons and a row of knobs.](<1/media/st-dc-0.webp>)
+![The ST DC window set to snare, with a level history showing gain reduction, a ring of drum part buttons and a row of knobs.](<2/media/window.webp>)
 
-*The snare engine at work*
+*The snare engine at work: the purple shows how far each hit is turned down.*
 
-![The drum view listing the bus, kick, snare, tom and overhead tracks, each with its compressor’s knobs and history.](<1/media/st-dc-1.webp>)
+![The drum view listing the bus, kick, snare, tom and overhead tracks, each with its compressor’s knobs and history.](<2/media/window-2.webp>)
 
-*All the drum compressors on one screen*
-
-![The ST DC window: a level history with meters at the right, drum part buttons around the threshold knob and controls along the bottom.](<1/media/st-dc.webp>)
+*The drum view, with the compressor of every track on one screen.*
 
 Tell it whether the track is a kick, snare, tom, cymbals, room, reverb or the whole drum bus, and it loads a fitting compressor with a starting point. From there you adjust to taste.
 
 The engines cover a clean bus design for the whole kit, a punchy one for kick, fast and aggressive ones for snare, toms and room, a slow optical one for cymbals and a soft tube style one for reverb returns. Any engine can be used on any part.
 
 A saturation stage, parallel mix and sidechain filter are built in, and a drum view shows every track that has ST DC on it.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The kit's hits are held down and pulled together. Set to: Threshold -32 dB, Ratio 6:1, Attack 20 ms, Release 120 ms, Auto Gain On.
+- **Room drums**: [without it](<2/media/room-drums-before.flac>), [with it](<2/media/room-drums.flac>). The quiet sound between hits rises. Set to: Drum Part Room, Threshold -36 dB, Ratio 10:1, Drive 40%, Auto Gain On.
 
 ## Good for
 
@@ -35,6 +38,18 @@ A saturation stage, parallel mix and sidechain filter are built in, and a drum v
 - Sidechain high-pass and external input
 - Level, knee and spectrum displays
 - A view of all drum tracks together
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Raising it leaves more of the signal uncompressed. |
+| Ratio | Holds back peaks above the threshold more firmly. |
+| Attack | Lets more of each hit through before compressing. |
+| Release | Takes longer to let go after each hit. |
+| Drive | Adds more tube, tape or transformer saturation. |
+| Mix | Raises the share of compressed signal against the dry one. |
+| Side-Chain High-Pass | Makes the detector ignore more of the low end. |
 
 ## Facts
 
@@ -54,7 +69,7 @@ A saturation stage, parallel mix and sidechain filter are built in, and a drum v
 | Looked at for what it does | A reviewer, version 0.3.8 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 37 MB |
-| Package | `klang/st-dc`, revision 1 |
+| Package | `klang/st-dc`, revision 2 |
 
 ## Before it is installed
 

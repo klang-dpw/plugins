@@ -1,0 +1,118 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ToneWerk",
+    "maker": "Michi71",
+    "tagline": "Eighteen electric and acoustic keyboards in one instrument, with effects and reverb.",
+    "summary": "For electric piano chords, funky keyboard riffs and grand or upright piano parts from one place. Some instruments are computed from how hammers and strings move, others start from free piano recordings.",
+    "description": "There are six tine pianos, two reed pianos, a funky struck-string keyboard, two grands and an upright, five fully computed grands and a late 80s digital piano. Voicing controls work like a technician’s adjustments.\n\nA chain with drive, equalizer, auto pan, compressor, chorus, phaser and delay follows, then a reverb. Factory presets and MIDI Learn are there, and you can save your own.",
+    "features": [
+      "18 instruments from five sound engines",
+      "Voicing controls for each kind of keyboard",
+      "Effect chain and reverb",
+      "Humanize and velocity curve",
+      "MIDI Learn and your own presets",
+      "Two built-in demo songs"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling"
+    ],
+    "notes": [
+      "The five fully computed grands are heavy on the processor. If the CPU light comes on, lower their quality setting or limit the voices.",
+      "The electric pianos sound in mono until the effects or reverb spread them.",
+      "Changing a voicing control rebuilds the instrument, so the new sound arrives a moment later."
+    ],
+    "goodFor": [
+      "Soul and funk chords on electric piano",
+      "Clipped keyboard riffs for a rhythm section",
+      "Piano parts for songs and sketches",
+      "Trying how hammer and pickup settings change a tone"
+    ],
+    "controls": [
+      {
+        "name": "Hardness",
+        "does": "Makes the hammers harder."
+      },
+      {
+        "name": "Pickup Gap",
+        "does": "Moves the pickup further away."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets the notes ring for longer."
+      },
+      {
+        "name": "Drive",
+        "does": "Drives the preamp harder."
+      },
+      {
+        "name": "Humanize",
+        "does": "Adds more variation from one strike to the next."
+      },
+      {
+        "name": "Treble",
+        "does": "Boosts the highs."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb around the keys."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/Michi71/ToneWerk/blob/v0.7.0/README.md",
+    "source": "https://github.com/Michi71/ToneWerk"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A light window with a list of 18 keyboards at the left, voicing knobs and an effect chain in the middle over a photo of a piano, and a keyboard along the bottom.",
+      "credit": "Michi71 (AGPL-3.0-or-later)",
+      "caption": "A tine piano with its voicing controls and effects"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Tine chords",
+      "listen": "Seventh chords on a tine piano, with chorus and reverb.",
+      "set": [
+        "FX On=On",
+        "Chorus On=On",
+        "Reverb On=On"
+      ],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Concert grand",
+      "listen": "A computed grand plays wide, overlapping chords.",
+      "set": [
+        "Instrument=Concert Grand",
+        "Reverb On=On"
+      ],
+      "play": {
+        "notes": "arp-slow.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Felt piano",
+      "listen": "High notes ring out on a soft felt grand.",
+      "set": [
+        "Instrument=Soft Felt Grand",
+        "Reverb On=On",
+        "Reverb Mix=35 %"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

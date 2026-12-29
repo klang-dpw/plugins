@@ -1,0 +1,117 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "SKIFT",
+    "maker": "Hellquist Music",
+    "tagline": "A large synth with one step sequencer for effects and another for notes.",
+    "summary": "For basses, leads, pads and patterns that move by themselves. Three oscillators feed two filters, and sequencers can chop, filter and echo the sound step by step while you hold a key.",
+    "description": "Each oscillator can be a classic wave, a wavetable, FM, noise, a sub or a sample, including your own audio file. There are 37 filter models, six envelopes, two LFOs, and you can drag a modulation straight onto a knob.\n\nBeside the effect sequencer there is a note sequencer with a piano roll and an arpeggiator. An effects rack, macros, chord mode, microtuning and 185 factory sounds round it out.",
+    "features": [
+      "Three oscillators with six kinds of source",
+      "Two filters with 37 models",
+      "Step sequencer for effects, note sequencer and arpeggiator",
+      "Drag modulation onto knobs",
+      "Eight-slot effects rack",
+      "185 factory presets and microtuning"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sequencer",
+      "Sound design"
+    ],
+    "notes": [
+      "The first public release.",
+      "The distortion has no anti-aliasing yet, so hard settings on high notes can add unwanted tones.",
+      "From 1 December to 15 January it switches to a Christmas look by itself."
+    ],
+    "goodFor": [
+      "Rolling basses for techno and trance",
+      "Rhythmic textures from a single held key",
+      "Evolving pads and drones",
+      "Sound design with your own samples"
+    ],
+    "controls": [
+      {
+        "name": "Osc 1 WT Position",
+        "does": "Moves further through the first oscillator's wavetable."
+      },
+      {
+        "name": "Filter Env Depth",
+        "does": "Makes the envelope open the filter further on each note."
+      },
+      {
+        "name": "Filter Attack",
+        "does": "Makes the filter take longer to open."
+      },
+      {
+        "name": "Amp Decay",
+        "does": "Makes each note fall more slowly from its peak."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Pulls stacked voices further apart in pitch."
+      },
+      {
+        "name": "Master Stereo Width",
+        "does": "Spreads the sound wider across left and right."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://skift.hellquist.org",
+    "manual": "https://github.com/hellquist413/SKIFT/blob/v1.0.0/docs/MANUAL.md",
+    "source": "https://github.com/hellquist413/SKIFT"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark blue synth window with three oscillators, two filters, an envelope, a step sequencer with coloured lanes, macros and a row of scopes at the bottom.",
+      "credit": "Hellquist Music (AGPL-3.0)",
+      "caption": "The synth page with the effect sequencer and scopes."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Round bassline",
+      "listen": "A bassline on the sound the synth opens with.",
+      "set": [],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Held key",
+      "listen": "One held key plays a pattern of four notes.",
+      "set": [
+        "Pattern Sequencer On=On",
+        "Pattern Steps=4",
+        "Pattern Note 2=7",
+        "Pattern Note 3=12",
+        "Pattern Note 4=10",
+        "Filter Cutoff=1200"
+      ],
+      "play": {
+        "notes": "held-key.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Slow pad",
+      "listen": "Stacked voices fade in slowly on each chord.",
+      "set": [
+        "Osc 1 Unison Voices=7",
+        "Osc 1 Unison Detune=18.00",
+        "Amp Attack=0.600",
+        "Amp Release=1.500",
+        "Filter Cutoff=1800"
+      ],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

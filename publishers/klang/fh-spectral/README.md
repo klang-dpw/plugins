@@ -4,17 +4,24 @@
 
 **A spectral compressor that tames harsh spots band by band.**
 
-![A dark window with a spectrum and two thresholds, green bars showing the cut in each band, two small EQ curves and a row of knobs.](<1/media/fh-spectral-0.webp>)
+![A dark window with green accents: a spectrum with two dashed thresholds and region edges, green bars for the cut in each band, two small EQ curves and knobs below.](<2/media/window.webp>)
 
-*Cutting resonances in 64 bands.*
+*The green bars under the spectrum show how far each band is turned down.*
 
-![The FH Spectral window: a spectrum with thresholds and gain bars above two small EQs and green knobs.](<1/media/fh-spectral.webp>)
+![A light window with a green spectrum and two dashed thresholds, gain change bars, a green sidechain EQ and blue output EQ, and ringed knobs below.](<2/media/window-2.webp>)
+
+*The two small EQs set where it listens hardest and how the result is balanced.*
 
 For smoothing a sharp vocal, a ringing snare or a crowded mix without turning the whole thing down. It listens in up to 64 bands and lowers only the ones that poke out.
 
 It can react to level, like a compressor, or to resonances that stand above their neighbours. It can also lift quiet detail from below, and two small EQs set where it listens hardest and how the result is balanced.
 
 You can limit it to one part of the spectrum, let it learn that part by listening, and press Delta to hear only what it takes away.
+
+## Hear it
+
+- **Levelled voice**: [without it](<2/media/levelled-voice-before.flac>), [with it](<2/media/levelled-voice.flac>). Loud tones sink and quiet ones rise until they lie closer together. Set to: Creative - Spectral Flatten, Mix 50 %.
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). Quiet detail between the hits is lifted. Set to: Drums - Open Up Drums, Up Ratio 3 :1, Max Boost 18 dB.
 
 ## Good for
 
@@ -31,6 +38,18 @@ You can limit it to one part of the spectrum, let it learn that part by listenin
 - Sidechain EQ and output EQ
 - Stereo, mid and side modes
 - Delta, solo and Learn
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Down Threshold | Turning it up means only stronger peaks are lowered. |
+| Down Ratio | Lowers the bands that poke out more firmly. |
+| Max Cut | Allows each band to be lowered further. |
+| Detection | Chooses reacting to level or to resonances above their neighbours. |
+| Up Ratio | Lifts quiet detail from below more strongly. |
+| Delta | Lets you hear only what is taken away. |
+| Mix | Brings in more of the processed sound. |
 
 ## Facts
 
@@ -49,7 +68,7 @@ You can limit it to one part of the spectrum, let it learn that part by listenin
 | Looked at for what it does | A reviewer, version 0.1.3 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 45 MB |
-| Package | `klang/fh-spectral`, revision 1 |
+| Package | `klang/fh-spectral`, revision 2 |
 
 ## Before it is installed
 

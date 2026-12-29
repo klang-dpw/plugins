@@ -4,17 +4,25 @@
 
 **A friendly chiptune synth with the old console tricks on simple knobs.**
 
-![A colourful pixel-style panel with numbered boxes for sound, envelope, chords, movement, crunch, filter, game sounds and a keyboard.](<1/media/bitbuddy-0.webp>)
+![A dark blue window in a pixel font with numbered, coloured boxes for wave, envelope, arpeggiator, movement, crunch, filter, game sounds, voice and MIDI songs, a green scope at the top right and a keyboard along the bottom.](<2/media/window.webp>)
 
-*A lead preset, with the wave on the small screen.*
+*Follow the numbered boxes; the green screen at the top right draws the wave you hear.*
 
-![The BitBuddy window: numbered, coloured boxes of controls in a pixel font, a small green scope screen and a keyboard at the bottom.](<1/media/bitbuddy.webp>)
+![The same pixel-style window with the square wave chosen: a row of wave buttons, round knobs in coloured boxes, a green scope showing a square wave and a keyboard at the bottom.](<2/media/window-2.webp>)
+
+*Pick a wave at the top left, then shape it with the knobs in the coloured boxes.*
 
 For 8-bit melodies, basses, drums and game sound effects, even if you have never made music before. Hold one key and it plays the classic fast chord arpeggio, or lock a scale so that every note fits.
 
 Pick a wave, shape it, and add movement, crunch and echo in numbered steps, with a plain explanation under the pointer. Modes copy the limits of old sound chips when you want it to sound truly of its time.
 
-One tap makes a coin, jump or laser sound that you can save as a file. You can draw your own wave, turn a recording of your voice into an instrument, or open a MIDI file and hear it chiptune style.
+One tap makes a coin, jump or laser sound that you can save as a file. You can draw your own wave, turn a recording of your voice into an instrument, or open a MIDI file and hear it played as chiptune.
+
+## Hear it
+
+- **Heroic lead**: [listen](<2/media/heroic-lead.flac>), [the notes](<2/media/heroic-lead.mid>). A thin, nasal lead with vibrato on the long notes. Set to: Hero Lead.
+- **One-key chords**: [listen](<2/media/one-key-chords.flac>), [the notes](<2/media/one-key-chords.mid>). Each single held key turns into a racing arpeggio. Set to: Smart Chords.
+- **Chip drums**: [listen](<2/media/chip-drums.flac>), [the notes](<2/media/chip-drums.mid>). A drum beat made from chip sounds. Set to: Drum Kit.
 
 ## Good for
 
@@ -30,6 +38,19 @@ One tap makes a coin, jump or laser sound that you can save as a file. You can d
 - Modes with the limits of classic game consoles
 - Random game sound effects and jingles, saved as WAV
 - 31 presets, your own presets and share codes
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Wave | Picks the chip wave, from square and triangle to noise and drums. |
+| Arp Mode | Turns held keys or single notes into fast arpeggios. |
+| Arp Speed | Sets how fast the arpeggio steps through its notes. |
+| Decay | Makes each note take longer to fall to its held level. |
+| Vibrato | Makes the pitch wobble more widely. |
+| Sweep | Sets how far and which way the pitch slides. |
+| Bits | Turning it down makes the sound rougher and crunchier. |
+| Echo | Makes the repeats of each note louder. |
 
 ## Facts
 
@@ -50,7 +71,7 @@ One tap makes a coin, jump or laser sound that you can save as a file. You can d
 | Looked at for what it does | A reviewer, version 1.2.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/bitbuddy`, revision 1 |
+| Package | `klang/bitbuddy`, revision 2 |
 
 ## Before it is installed
 

@@ -4,11 +4,11 @@
 
 **A tube spring reverb in the style of the early sixties surf units.**
 
-![A brown amplifier style cabinet with its knobs, a row of presets and meters, and an open drawer with tank controls above a pair of drawn springs.](<1/media/blender-reverb-63-0.webp>)
+![A brown amplifier style cabinet with its knobs, a row of presets and meters, and an open drawer with tank controls above a pair of drawn springs.](<2/media/window.webp>)
 
 *The unit with its tank drawer open.*
 
-![A cream coloured cabinet with a black control panel, three cream knobs, a preset bar and level meters.](<1/media/blender-reverb-63-1.webp>)
+![A cream coloured cabinet with a black control panel, three cream knobs, a preset bar and level meters.](<2/media/window-2.webp>)
 
 *The blonde cabinet, drawer closed.*
 
@@ -17,6 +17,11 @@ For splashy, dripping spring reverb on guitar, and on anything else that wants a
 Dwell sets how hard the springs are driven, from gentle and quiet to dense and distorted. Mixer adds the reverb beside your dry signal and Tone runs from dark to bright. Cut-off mutes the reverb for hard stops while the springs keep ringing inside.
 
 Open the drawer for more: decay, spring tension, drip, four tank lengths, a choice of driver tube, stereo spread and bloom. You can kick the tank to make it crash, and save your own presets.
+
+## Hear it
+
+- **Clean guitar**: [without it](<2/media/clean-guitar-before.flac>), [with it](<2/media/clean-guitar.flac>). A dripping spring tail follows the guitar. Set to: Dwell 7, Mixer 5, Drip 8.
+- **Dry drums**: [without it](<2/media/dry-drums-before.flac>), [with it](<2/media/dry-drums.flac>). Each hit goes into a driven spring tank. Set to: Dwell 8, Mixer 5, Tone 5.
 
 ## Good for
 
@@ -33,6 +38,17 @@ Open the drawer for more: decay, spring tension, drip, four tank lengths, a choi
 - 12 factory presets and your own
 - Brown or blonde cabinet
 - Built in help in English and German
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Dwell | Drives the springs harder, from gentle to dense and distorted. |
+| Mixer | Adds more reverb beside your dry signal. |
+| Tone | Turns the reverb from dark to bright. |
+| Cut-Off | Mutes the reverb for hard stops while the springs keep ringing. |
+| Drip | Brings out more of the spring drip. |
+| Decay | Lets the reverb tail ring for longer. |
 
 ## Facts
 
@@ -52,7 +68,7 @@ Open the drawer for more: decay, spring tension, drip, four tank lengths, a choi
 | Looked at for what it does | A reviewer, version 1.1.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/blender-reverb-63`, revision 1 |
+| Package | `klang/blender-reverb-63`, revision 2 |
 
 ## Before it is installed
 

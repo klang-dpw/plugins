@@ -4,17 +4,24 @@
 
 **A steady, early 80s style room reverb that can place players front to back.**
 
-![A dark rack style window with red numeric displays for pre-delay, room size and decay, a decay curve, and rows of knobs between input and output meters.](<1/media/modenfeld-82-0.webp>)
+![A dark rack style window with red numeric displays for pre-delay, room size and decay, a decay curve, and rows of knobs between input and output meters.](<2/media/window.webp>)
 
 *A studio plate preset with the displays and decay curve.*
 
-![The Modenfeld 82 window: a dark rack panel with three red numeric displays, a decay curve, a preset menu and rows of knobs between two level meters.](<1/media/modenfeld-82.webp>)
+![The Modenfeld 82 window: a dark rack panel with three red numeric displays, a decay curve, a preset menu and rows of knobs between two level meters.](<2/media/window-2.webp>)
+
+*A concert hall, on a preset*
 
 A reverb for giving instruments a room without any pitch wobble, from a small wooden box to a vast hangar. It can also place up to four stereo groups at different depths inside the same room.
 
 Set the room size and decay, shape how long the lows and highs ring, and balance the early reflections against the tail. A vintage mode adds the narrower, grainier sound of early converters, and a modern mode keeps the full range. Freeze holds the tail for as long as you like.
 
 For orchestral work, send sections to four stereo inputs and turn up depth: the farther ones arrive softer, darker and with more reverb. On an ordinary stereo track it simply works as a room.
+
+## Hear it
+
+- **Live room drums**: [without it](<2/media/live-room-drums-before.flac>), [with it](<2/media/live-room-drums.flac>). A room opens up around the dry kit. Set to: Rooms & Booths / Drum Live Room, Dry / Wet 45 %.
+- **Cathedral voice**: [without it](<2/media/cathedral-voice-before.flac>), [with it](<2/media/cathedral-voice.flac>). A very large space rings on between the phrases. Set to: Halls & Cathedrals / Cathedral 65k, Dry / Wet 45 %.
 
 ## Good for
 
@@ -31,6 +38,18 @@ For orchestral work, send sections to four stereo inputs and turn up depth: the 
 - Freeze
 - Four stereo depth inputs
 - 17 factory presets and your own
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Room Size | Makes the room bigger. |
+| Decay Time | Lets the reverb ring longer. |
+| Pre-Delay | Leaves a longer gap before the reverb starts. |
+| Low Multiply | Makes the lows ring longer than the rest. |
+| High Multiply | Lets the highs ring longer. |
+| Stage Depth | Pushes the depth inputs further back in the room. |
+| Dry / Wet | Brings in more reverb against the dry sound. |
 
 ## Facts
 
@@ -51,7 +70,7 @@ For orchestral work, send sections to four stereo inputs and turn up depth: the 
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 25 MB |
-| Package | `klang/modenfeld-82`, revision 1 |
+| Package | `klang/modenfeld-82`, revision 2 |
 
 ## Before it is installed
 

@@ -4,11 +4,9 @@
 
 **Four tape loops of different lengths that drift apart and slowly wear out.**
 
-![A cream window with four tape reels ringed by recorded sound, length, level and pan sliders under each, a varispeed lever and knobs for the tape’s condition.](<1/media/spool-0.webp>)
+![A cream window with four tape reels ringed by recorded sound, length, level and pan sliders under each, a varispeed lever and knobs for the tape’s condition.](<2/media/window.webp>)
 
 *Four loops recording at different lengths.*
-
-![The Spool window: four tape reels in a row with sliders beneath, a varispeed lever at the right and knobs for wear and mix along the bottom.](<1/media/spool.webp>)
 
 For building slow clouds from a guitar, viola, voice or synth. Each of four loops has its own length, so they never line up the same way twice, and every pass leaves the tape a little more worn.
 
@@ -16,11 +14,16 @@ Play into the reels and watch each ring fill with what is on its tape. Lengths r
 
 Pull the varispeed lever to drop or raise what is already recorded and play over it at normal pitch. Run the old tape backwards, stop the motor, or hold the loops so nothing new goes on and nothing fades.
 
+## Hear it
+
+- **Guitar cloud**: [without it](<2/media/guitar-cloud-before.flac>), [with it](<2/media/guitar-cloud.flac>). Earlier notes keep coming round under what is played now. Set to: Feedback 0.9, Mix 0.5.
+- **Worn voice**: [without it](<2/media/worn-voice-before.flac>), [with it](<2/media/worn-voice.flac>). The looped voice wavers, drops out and wears. Set to: Wear 0.8, Flutter 0.65, Dropouts 0.5, Mix 0.5, Feedback 0.85.
+
 ## Good for
 
 - Ambient guitar layers that slowly decay
 - Voice or viola stacked into a choir
-- A synth chord ridden into a half speed cloud
+- A synth chord slowed into a half-speed cloud
 - Broken tape textures from short loops
 
 ## What it offers
@@ -31,6 +34,19 @@ Pull the varispeed lever to drop or raise what is already recorded and play over
 - Tape stop and Hold, also from a sustain pedal
 - Level, pan, mute and record for each loop
 - Room and mix controls
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Feedback | Lets more of each loop survive every pass. |
+| Wear | Wears the tape further with every pass. |
+| Flutter | Adds more of an old machine's flutter. |
+| Dropouts | Adds more gaps where the old tape drops out. |
+| Bleed | Lets more sound leak between the reels. |
+| Varispeed | Raises the pitch of what is already on tape. |
+| Room | Adds more room around the loops. |
+| Mix | Brings up the loops against your dry signal. |
 
 ## Facts
 
@@ -50,7 +66,7 @@ Pull the varispeed lever to drop or raise what is already recorded and play over
 | Looked at for what it does | A reviewer, version 0.1.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/spool`, revision 1 |
+| Package | `klang/spool`, revision 2 |
 
 ## Before it is installed
 

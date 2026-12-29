@@ -1,0 +1,136 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ST Vox",
+    "maker": "Stokarski Studios",
+    "tagline": "A whole vocal chain in one window, from pitch correction to harmonies and echoes.",
+    "summary": "For getting a voice ready without stacking a row of plugins. Tune it, clean it, shape it, compress it, then add harmony voices that follow the song’s key or a MIDI keyboard.",
+    "description": "Correction covers tuning, a gate, an automatic tone EQ, a de-esser, an EQ, a compressor and saturation, in the order you choose with tuning first. Four pairs of harmony voices can follow the key or the notes you play.\n\nBehind them are delay, reverb, modulation and a doubler. A tracking mode lowers the delay while you record, and a short listen can find the key for you.",
+    "features": [
+      "Pitch correction with key detection",
+      "Gate, tone match, de-esser, EQ, compressor and saturation",
+      "Eight harmony voices by key or MIDI",
+      "Delay, reverb, modulation and doubler",
+      "Tracking and mixing latency modes",
+      "A picture for every module that you can work in"
+    ],
+    "categories": [
+      "Vocals",
+      "Pitch",
+      "Effects",
+      "Dynamics"
+    ],
+    "notes": [
+      "An early version, 0.3.9.",
+      "Mixing mode adds about 70 ms of latency at 48 kHz. Switch to Tracking while you record.",
+      "In an Audio Unit host, playing the harmonies from MIDI needs the second entry, ST Vox (MIDI)."
+    ],
+    "goodFor": [
+      "A lead vocal that needs one finished chain",
+      "Quick backing harmonies for a demo",
+      "Gentle or hard tuning on a sung take",
+      "Spoken voice that needs cleaning and levelling"
+    ],
+    "controls": [
+      {
+        "name": "Tune Attack",
+        "does": "Corrects the pitch more firmly."
+      },
+      {
+        "name": "Shape Amount",
+        "does": "Applies more of the automatic tone shaping."
+      },
+      {
+        "name": "Saturation Drive",
+        "does": "Adds more saturation to the voice."
+      },
+      {
+        "name": "Harmonies Level",
+        "does": "Makes the harmony voices louder."
+      },
+      {
+        "name": "Delay Feedback",
+        "does": "Adds more repeats to the echo."
+      },
+      {
+        "name": "Reverb Decay",
+        "does": "Lets the reverb ring for longer."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-vox"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ST Vox window showing the sung notes on a pitch grid, with cards for tuning, gate, tone shaping, de-esser and EQ below.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "Pitch correction at work on a sung line"
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The harmonies page with a lead voice in the middle and four pairs of voices spread from left to right.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "Placing the harmony voices"
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The effects page with delay, reverb, modulation and doubler cards side by side.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "Delay and reverb behind the voice"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Sung harmonies",
+      "listen": "Two more voices sing a third and a fifth above, in key.",
+      "plugin": "ST Vox",
+      "set": [
+        "Root=A#",
+        "Scale=Natural Minor",
+        "Harmony 1L On=On",
+        "Harmony 1R On=On",
+        "Harmony 1L Interval=+2",
+        "Harmony 1R Interval=+4",
+        "Harmony 1L Level=-5.0 dB",
+        "Harmony 1R Level=-5.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Echoing voice",
+      "listen": "Echoes and reverb trail behind each phrase.",
+      "plugin": "ST Vox",
+      "set": [
+        "Delay=On",
+        "Delay Feedback=40%",
+        "Delay Main Vocal Mix=35%",
+        "Reverb=On",
+        "Reverb Decay=2.50 s"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

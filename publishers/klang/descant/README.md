@@ -2,19 +2,27 @@
 
 # Descant
 
-**A vocoder and vocal harmoniser that sings along to the notes you play.**
+**A vocoder and vocal harmonizer that sings along to the notes you play.**
 
-![The Descant window with input, carrier and mix controls on top, a keyboard showing the chord in the middle, the vocoder bands below, and the harmony voices and double at the bottom.](<1/media/descant-0.webp>)
+![A dark grey window with cream knobs and orange lettering: input and carrier on top, mix at the right, a keyboard with marked notes, orange vocoder band bars, four harmony voices and a double section.](<2/media/window.webp>)
 
-*A choir preset at work, with a chord held and two harmony voices singing*
+*The keyboard in the middle shows your note and the harmonies, above the vocoder's orange bands.*
 
-![The Descant window: a dark panel with cream knobs, divided into Input, Carrier, Mix, Notes, Vocoder, Harmony and Double sections.](<1/media/descant.webp>)
+![The same dark panel with cream knobs, divided into Input, Carrier, Mix, Notes, Vocoder, Harmony and Double sections, with a preset bar on top.](<2/media/window-2.webp>)
+
+*Each section is boxed and labelled, from input at the top left to double at the bottom right.*
 
 For singers with a keyboard at hand: your words shape a synth, while up to four harmony voices and a double sing with you in your own voice. You can play the notes, or let it follow the note you sing.
 
 Put it on the track your microphone comes in on. The vocoder has its own carrier synth, and can also use another track through the sidechain. The harmony voices can follow the chord you hold, move by steps in a key, or sing exactly the notes you play.
 
 A hold button keeps a chord after you let go, and Freeze holds a vowel so you can play it from the keys. There are 20 presets to start from, and you can save your own.
+
+## Hear it
+
+- **Sung harmonies**: [without it](<2/media/sung-harmonies-before.flac>), [with it](<2/media/sung-harmonies.flac>). Extra voices in the key sing along with the singer. Set to: Harmony Mode SCALE, Key A#, Scale MINOR, Voice 1 Interval UP 2, Voice 1 Level 85%, Voice 2 Level 70%, Vocoder OFF, Dry 0 dB.
+- **Voice as synth**: [without it](<2/media/voice-as-synth-before.flac>), [with it](<2/media/voice-as-synth.flac>). The words come out of a synth that follows the voice. Set to: Carrier VOICE, Bands 32, Consonants 65%.
+- **Doubled vocal**: [without it](<2/media/doubled-vocal-before.flac>), [with it](<2/media/doubled-vocal.flac>). One voice spreads into several takes, left and right. Set to: Vocoder OFF, Dry 0 dB, Double 100%, Double Loose 60%, Double Width 100%.
 
 ## Good for
 
@@ -31,6 +39,19 @@ A hold button keeps a chord after you let go, and Freeze holds a vowel so you ca
 - Chord, scale and exact note harmony
 - Vowel freeze and chord hold
 - 20 factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Vocoder | Makes the synth that speaks your words louder. |
+| Harmony | Makes the harmony voices louder. |
+| Voice 1 Level | Brings the first harmony voice in louder. |
+| Carrier | Chooses whether keys, your voice or another track carries the words. |
+| Formant | Changes who seems to be singing without changing the notes. |
+| Bands | More bands make the vocoded words clearer. |
+| Double | Adds two late, slightly detuned copies of your voice. |
+| Dry | Brings your own unprocessed voice into the mix. |
 
 ## Facts
 
@@ -49,14 +70,14 @@ A hold button keeps a chord after you let go, and Freeze holds a vowel so you ca
 | Looked at for what it does | A reviewer, version 0.1.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 9 MB |
-| Package | `klang/descant`, revision 1 |
+| Package | `klang/descant`, revision 2 |
 
 ## Good to know
 
 - An early version, 0.1.1.
-- It needs a microphone, and MIDI notes routed to it unless you use the voice or sidechain carrier.
+- It needs a microphone. Route MIDI notes to it too, unless the carrier is your own voice or the sidechain.
 - The harmony voices arrive about 10 to 25 ms after you sing.
-- Use headphones, or the vocoder and harmonies hear themselves through the speakers.
+- Use headphones, or the microphone picks up the vocoder and harmonies from your speakers.
 - It comes only as VST3.
 
 ## Without an installer

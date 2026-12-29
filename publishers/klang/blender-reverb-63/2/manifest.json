@@ -1,0 +1,345 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/blender-reverb-63",
+  "revision": 2,
+  "product": {
+    "name": "Blender Reverb 63",
+    "maker": "Vintage63",
+    "tagline": "A tube spring reverb in the style of the early sixties surf units.",
+    "summary": "For splashy, dripping spring reverb on guitar, and on anything else that wants a tank. It models an outboard tube unit with Dwell, Mixer and Tone, plus the footswitch that cuts the reverb.",
+    "description": "Dwell sets how hard the springs are driven, from gentle and quiet to dense and distorted. Mixer adds the reverb beside your dry signal and Tone runs from dark to bright. Cut-off mutes the reverb for hard stops while the springs keep ringing inside.\n\nOpen the drawer for more: decay, spring tension, drip, four tank lengths, a choice of driver tube, stereo spread and bloom. You can kick the tank to make it crash, and save your own presets.",
+    "features": [
+      "Dual spring tank model with tube driver",
+      "Dwell, Mixer, Tone and a cut-off switch",
+      "Four tank lengths and two driver tubes",
+      "12 factory presets and your own",
+      "Brown or blonde cabinet",
+      "Built in help in English and German"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb",
+      "Guitar"
+    ],
+    "notes": [
+      "Its maker says the Mac version is tested automatically but has not been tried in a host on a Mac by them."
+    ],
+    "goodFor": [
+      "Surf guitar with plenty of drip",
+      "A vocal that wants an old spring sheen",
+      "Snare and percussion splashes",
+      "Hard stops and crashes for dub"
+    ],
+    "controls": [
+      {
+        "name": "Dwell",
+        "does": "Drives the springs harder, from gentle to dense and distorted."
+      },
+      {
+        "name": "Mixer",
+        "does": "Adds more reverb beside your dry signal."
+      },
+      {
+        "name": "Tone",
+        "does": "Turns the reverb from dark to bright."
+      },
+      {
+        "name": "Cut-Off",
+        "does": "Mutes the reverb for hard stops while the springs keep ringing."
+      },
+      {
+        "name": "Drip",
+        "does": "Brings out more of the spring drip."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets the reverb tail ring for longer."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/docs/README.txt",
+    "source": "https://github.com/warspite-ctrl/blender-reverb-63"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/LICENSE",
+      "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/docs/THIRD-PARTY-LICENSES.txt",
+      "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/design/fonts/OFL.txt",
+      "https://github.com/warspite-ctrl/blender-reverb-63/blob/v1.1.1/design/fonts/LICENSE-Yellowtail.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Oswald font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Yellowtail font",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "e9998687da8f602a3407b13d3bc0e9b148d5055154039200a6aefa2ecd4425a8",
+      "bytes": 89160,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 880,
+      "height": 700,
+      "alt": "A brown amplifier style cabinet with its knobs, a row of presets and meters, and an open drawer with tank controls above a pair of drawn springs.",
+      "caption": "The unit with its tank drawer open.",
+      "credit": "Vintage63 (GPL-3.0)"
+    },
+    {
+      "sha256": "df7013275681ac6b99eb0c500ebbcb05b89bda1b9c749edfae4c38a7c7bd9272",
+      "bytes": 81788,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 880,
+      "height": 396,
+      "alt": "A cream coloured cabinet with a black control panel, three cream knobs, a preset bar and level meters.",
+      "caption": "The blonde cabinet, drawer closed.",
+      "credit": "Vintage63 (GPL-3.0)"
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "9d53a33a1a00ab03856488592b0a1b4bcddc160f02bb71a9a12389d1779e2089",
+      "bytes": 280003,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean guitar",
+      "alt": "A dripping spring tail follows the guitar.",
+      "plugin": "Blender Reverb 63",
+      "version": "1.1.1",
+      "settings": "Dwell 7, Mixer 5, Drip 8",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1",
+            "name": "Dwell",
+            "value": 7,
+            "says": "7"
+          },
+          {
+            "id": "2",
+            "name": "Mixer",
+            "value": 5,
+            "says": "5"
+          },
+          {
+            "id": "12",
+            "name": "Drip",
+            "value": 8,
+            "says": "8"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:46363135:56743633"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "95363115bcfd693e421a6eb5d02268e05e63ef0005df40d0f363789b0a7d1603",
+      "bytes": 506067,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry drums",
+      "alt": "Each hit goes into a driven spring tank.",
+      "plugin": "Blender Reverb 63",
+      "version": "1.1.1",
+      "settings": "Dwell 8, Mixer 5, Tone 5",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1",
+            "name": "Dwell",
+            "value": 8,
+            "says": "8"
+          },
+          {
+            "id": "2",
+            "name": "Mixer",
+            "value": 5,
+            "says": "5"
+          },
+          {
+            "id": "3",
+            "name": "Tone",
+            "value": 5,
+            "says": "5"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:46363135:56743633"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Blender Reverb 63",
+        "kind": "effect",
+        "presets": {
+          "count": 12,
+          "names": [
+            "Stock '63 6G15",
+            "Miserlou '63 Drip",
+            "King of the Surf",
+            "Studio Stereo Spring",
+            "6V6 Vintage Cream",
+            "Spaghetti Western",
+            "Tight Combo Slap",
+            "Kingston Dub Tank",
+            "Wide Ambient Bloom",
+            "Garage Trash Splash",
+            "Dark Noir Shadow",
+            "Subtle Vocal Sheen"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "BlenderReverb63.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 9806660,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:46363135:56743633",
+            "name": "Blender Reverb 63",
+            "plugin": "Blender Reverb 63"
+          }
+        ]
+      },
+      {
+        "name": "BlenderReverb63.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 9910856,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c633531364633367456",
+            "name": "Blender Reverb 63",
+            "plugin": "Blender Reverb 63"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16784711,
+          "sha256": "ec6b3b673ba8032fdc283db723b1fdbe901c7a8f2f0227330cc124eed461f5ff",
+          "url": "https://github.com/warspite-ctrl/blender-reverb-63/releases/download/v1.1.1/BlenderReverb63-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "BlenderReverb63.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "BlenderReverb63.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.1.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/warspite-ctrl/blender-reverb-63",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/warspite-ctrl/blender-reverb-63"
+      }
+    ]
+  }
+}

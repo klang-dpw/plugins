@@ -4,19 +4,25 @@
 
 **A tape effect you hold in your hand: stop it, scrub it and let it go.**
 
-![A murky green tank with a glass orb holding a red creature, a specimen label with the name, the tape speed at the top right and gesture hints below.](<1/media/formalin-0.webp>)
+![A murky green tank with a glass orb holding a red creature, a specimen label with the name, the tape speed at the top right and gesture hints below.](<2/media/window.webp>)
 
-*The orb that stands for the tape.*
+*The orb is the tape: hold it to stop the sound, and pull it to scrub.*
 
-![The same tank with a white panel over its lower half, holding sliders for pitch, wobble, tape, reverb, transport and output.](<1/media/formalin-1.webp>)
+![The same tank with a white panel over its lower half, holding sliders for pitch, wobble, tape, reverb, transport and output.](<2/media/window-2.webp>)
 
-*The service panel with every setting.*
+*The service panel, with every setting in plain controls.*
 
 For tape stops, scratches and seasick wobble that you perform on a glass orb. Behind it sit wow and flutter, saturation, pitch shifting and a smeared reverb.
 
 Hold the orb to drag the sound to a halt, pull sideways to scrub or play backwards, and let go to watch it spin back up and catch up with live. The orb writes the Speed control, so your project can record what you did.
 
 A plain service panel holds every setting: pitch before or after the tape, wobble, drive and age, reverb smear and decay, stop time and output. The picture moves with the sound, slowing, clouding and yellowing as the tape does.
+
+## Hear it
+
+- **Sunken voice**: [without it](<2/media/sunken-voice-before.flac>), [with it](<2/media/sunken-voice.flac>). The voice drops by five semitones and wavers. Set to: Pitch -5 st, Wow 70 %.
+- **Seasick piano**: [without it](<2/media/seasick-piano-before.flac>), [with it](<2/media/seasick-piano.flac>). The piano's pitch wavers and trembles. Set to: Wow 90 %, Flutter 60 %, Age 60 %.
+- **Smeared guitar**: [without it](<2/media/smeared-guitar-before.flac>), [with it](<2/media/smeared-guitar.flac>). A long smeared reverb hangs behind the guitar. Set to: Reverb Mix 45 %, Smear 85 %, Decay 8 s.
 
 ## Good for
 
@@ -32,6 +38,19 @@ A plain service panel holds every setting: pitch before or after the tape, wobbl
 - Pitch shift of up to 12 semitones
 - Smeared reverb with its own wet and dry
 - Automatable speed
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Speed | Runs the tape faster; below zero it plays backwards. |
+| Stop Time | Makes the tape take longer to drag to a halt. |
+| Wow | Adds more slow wavering to the pitch. |
+| Flutter | Adds more fast trembling to the pitch. |
+| Drive | Pushes the tape harder into saturation. |
+| Pitch | Shifts the sound up by as much as 12 semitones. |
+| Smear | Smears the reverb more. |
+| Reverb Mix | Brings in more of the smeared reverb. |
 
 ## Facts
 
@@ -51,7 +70,7 @@ A plain service panel holds every setting: pitch before or after the tape, wobbl
 | Looked at for what it does | A reviewer, version 0.1.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/formalin`, revision 1 |
+| Package | `klang/formalin`, revision 2 |
 
 ## Before it is installed
 

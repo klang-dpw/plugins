@@ -4,7 +4,7 @@
 
 **A stereo enhancer that lifts quiet detail and adds colour band by band.**
 
-![A dark window with two columns, one teal and one orange, each with sliders for four bands, signal paths between them and four knobs below.](<1/media/overglint-0.webp>)
+![A dark window with two columns, one teal and one orange, each with sliders for four bands, signal paths between them and four knobs below.](<2/media/window.webp>)
 
 *Lift on the left, saturation on the right*
 
@@ -13,6 +13,11 @@ Brings up quiet detail, adds saturation that reacts to level and adds upper harm
 Four bands run from the lows to the air. On the left you lift what is quiet, on the right you add saturation, and the middle of each row shows which of the two you are hearing and in what order.
 
 Three knobs set how much of each comes through, and a fourth sets the output. Left and right are detected on their own.
+
+## Hear it
+
+- **Solo voice**: [without it](<2/media/solo-voice-before.flac>), [with it](<2/media/solo-voice.flac>). Added harmonics sit on top of the voice. Set to: Exciter 110.
+- **Coloured drums**: [without it](<2/media/coloured-drums-before.flac>), [with it](<2/media/coloured-drums.flac>). Saturation is added to the kit as it hits. Set to: Dyno amount 90, Dyno master threshold -40.
 
 ## Good for
 
@@ -27,6 +32,15 @@ Three knobs set how much of each comes through, and a fourth sets the output. Le
 - Exciter that adds 2nd, 3rd and 4th harmonics
 - Saturation before, after or beside the lift
 - No added latency
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Exciter | Adds more 2nd, 3rd and 4th harmonics. |
+| Dyno amount | Brings in more of the level-dependent saturation. |
+| Mix | Brings in more of the lift and exciter. |
+| Output | Raises the output level. |
 
 ## Facts
 
@@ -46,7 +60,7 @@ Three knobs set how much of each comes through, and a fourth sets the output. Le
 | Looked at for what it does | A reviewer, version 1.2.1-ui.2 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 3 MB |
-| Package | `klang/overglint`, revision 1 |
+| Package | `klang/overglint`, revision 2 |
 
 ## Before it is installed
 

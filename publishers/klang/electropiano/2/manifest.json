@@ -1,0 +1,391 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/electropiano",
+  "revision": 2,
+  "product": {
+    "name": "electropiano",
+    "maker": "mtyas",
+    "tagline": "Electric pianos computed from their parts, with hybrids you put together yourself.",
+    "summary": "For warm tine and reed keys, funky struck strings and the odd instrument that never existed. Every note is calculated from hammer, string or reed, pickup and amp, so no recordings are played back.",
+    "description": "Pick one of six instruments and the window shows only what that one has. Play harder and the tone barks, strike a ringing note again and it keeps ringing, and add wear so that no two keys are quite alike.\n\nYou can also mix the parts: a tine into the other amp, or a reed on a magnetic pickup. Pedals, phaser, chorus, tape echo, reverb, EQ and a compressor are built in, so a finished keyboard sound needs nothing after it.",
+    "features": [
+      "Six instruments, one of them a hybrid of the others",
+      "No samples: tines, reeds, strings, pickups and amps are modelled",
+      "Pedals, modulation, echo, reverb, EQ and compressor",
+      "Cabinets with a movable microphone, or your own impulse response",
+      "Custom tunings and per-note expression",
+      "51 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling"
+    ],
+    "notes": [
+      "An early version, not yet at 1.0."
+    ],
+    "goodFor": [
+      "Soul and neo-soul chords with some bark",
+      "Funk rhythm parts on struck strings",
+      "Soft, wobbling keys for late-night ballads",
+      "Inventing keyboard instruments that do not exist"
+    ],
+    "controls": [
+      {
+        "name": "Hardness",
+        "does": "Makes the hammers harder, for a sharper attack."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the amp harder, so the tone barks more."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets notes ring longer."
+      },
+      {
+        "name": "Trem Depth",
+        "does": "Makes the tremolo pulse more deeply."
+      },
+      {
+        "name": "Phaser",
+        "does": "Brings in more of the sweeping phaser."
+      },
+      {
+        "name": "Chorus",
+        "does": "Brings in more chorus."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more room around the notes."
+      },
+      {
+        "name": "Condition",
+        "does": "Adds wear, so that no two keys are quite alike."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/mtyas/electropiano/blob/v0.86/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/electropiano"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/mtyas/electropiano/blob/v0.86/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "26f7c114cb78ddf2a14219023ac74b8130bbdc730e18ff10ce93e746eefd0708",
+      "bytes": 145916,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1552,
+      "alt": "A dark window with orange accents: six instrument buttons on top, knobs for hammers and pickup, a waveform with its overtones, amp and effect rows and a keyboard with keys lit.",
+      "caption": "Choose one of six instruments on top; the waveform shows what the pickup makes of it.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "4472e8d7bd545a9294d925d51602b1fb3f8ad40c34dd5ebab7ab2de0b9920585",
+      "bytes": 143860,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1552,
+      "alt": "The effects page with four stacked rows for drive pedal, envelope filter, phaser and chorus, each with orange knobs and a small curve, above a keyboard.",
+      "caption": "Each effect has its own row, with a curve showing what it does.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "2f18f1d85b99d7dd3c1f03bd7595cb84c99e62b3967393c0ce1a81337d12e093",
+      "bytes": 151256,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1552,
+      "alt": "The hybrid instrument selected: switches for tine or reed, magnetic or electrostatic pickup and two amps, with orange knobs, a waveform and a keyboard.",
+      "caption": "In Hybrid you pick the resonator, pickup and amp separately.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "290f0af0b66ba4400693113173e57b9307b88554230941d4b48002b4ac9a1c71",
+      "bytes": 125286,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1552,
+      "alt": "The play page with a tuning scale drawn as orange bars for the twelve notes, knobs for condition, sympathetic resonance and key spread, and a keyboard below.",
+      "caption": "Drag the bars to retune each note; wear and resonance knobs are at the right.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "11527f966e532ef8e0daf2a7143c246f49e647cf892ca3025a70b3ee8f2cbb52",
+      "bytes": 374871,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Glassy tines",
+      "alt": "Soft and hard strikes change the tone of each chord.",
+      "plugin": "electropiano",
+      "version": "0.86",
+      "settings": "Glass Tine",
+      "matched": true,
+      "before": null,
+      "notes": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "start": {
+        "program": "Glass Tine",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:65506e6f:4d747961"
+      }
+    },
+    {
+      "sha256": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "bytes": 329,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "19dc2d06862a9b7f971e84c0ca78a6758eb4a44044a9b26b27504eff75afc04e",
+      "bytes": 402129,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Ambient keys",
+      "alt": "Long chords hang and blend into one another.",
+      "plugin": "electropiano",
+      "version": "0.86",
+      "settings": "Ambient Tine Pad",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "Ambient Tine Pad",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:65506e6f:4d747961"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "6e66f22568457741ab83d9b7e7c2642312cff76ba19610918cc41bbcd0e1b8df",
+      "bytes": 300182,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 343881,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dub stabs",
+      "alt": "Short chords trail off in repeating echoes.",
+      "plugin": "electropiano",
+      "version": "0.86",
+      "settings": "Dub Echo Chamber",
+      "matched": true,
+      "before": null,
+      "notes": "9b839853e95645cc1deb2762fab038e7a2a2d362664fbfb330462a9f12d97017",
+      "start": {
+        "program": "Dub Echo Chamber",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:65506e6f:4d747961"
+      }
+    },
+    {
+      "sha256": "9b839853e95645cc1deb2762fab038e7a2a2d362664fbfb330462a9f12d97017",
+      "bytes": 713,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.86",
+    "tag": "v0.86",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "electropiano",
+        "kind": "instrument",
+        "presets": {
+          "count": 51,
+          "names": [
+            "1973 Suitcase Mk I",
+            "1977 Stage Mk I (DI)",
+            "Silver Top '71 Sparkle",
+            "Mellow Ballad Mk I",
+            "Barking Mk I Overdrive",
+            "Bell Octave Tine",
+            "Herbie Funk Wah-Pan",
+            "Phase-90 Stage Funk",
+            "200A Factory (OpenWurli)",
+            "200A Supertramp Stage",
+            "200A Dry Session",
+            "200A Cranked Bark",
+            "200A Vibrato Lounge",
+            "200A Tape Echo",
+            "200A Psychedelic Phase",
+            "Dyno-My-Piano LA Bell",
+            "80s Ballad Chorus EP",
+            "Dyno Tine Shimmer",
+            "Glass Tine",
+            "Hybrid: Tine into 200A",
+            "Hybrid: Reed into Suitcase",
+            "Reed on Magnetic, 200A Amp",
+            "Tine on Comb, Suitcase",
+            "Mu-Tron Funk Machine"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "electropiano.clap",
+        "format": "CLAP",
+        "minimumMacos": "15.0",
+        "bytes": 4946206,
+        "reportedVersion": "0.86",
+        "components": [
+          {
+            "nativeId": "com.mtyas.electropiano",
+            "name": "electropiano",
+            "plugin": "electropiano"
+          }
+        ]
+      },
+      {
+        "name": "electropiano.component",
+        "format": "AU",
+        "minimumMacos": "15.0",
+        "bytes": 4945455,
+        "reportedVersion": "0.86",
+        "components": [
+          {
+            "nativeId": "61756d75:65506e6f:4d747961",
+            "name": "electropiano",
+            "plugin": "electropiano"
+          }
+        ]
+      },
+      {
+        "name": "electropiano.vst3",
+        "format": "VST3",
+        "minimumMacos": "15.0",
+        "bytes": 4986830,
+        "reportedVersion": "0.86",
+        "components": [
+          {
+            "nativeId": "5079504853456c65635069616e6f3031",
+            "name": "electropiano",
+            "plugin": "electropiano"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 15356873,
+          "sha256": "1b51120286106a3e713e164b564a2fd238cf35b088847b5aa91a424ae37ae857",
+          "url": "https://github.com/mtyas/electropiano/releases/download/v0.86/electropiano-v0.86-macOS-Universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "electropiano.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "electropiano.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "electropiano.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.86",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/electropiano",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/electropiano"
+      }
+    ]
+  }
+}

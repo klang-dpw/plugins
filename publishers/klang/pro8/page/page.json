@@ -1,0 +1,64 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "PRO8",
+    "maker": "mtzvfilm",
+    "tagline": "A polysynth modelled on real hardware, with a control for how worn it sounds.",
+    "summary": "For pads, drones, leads and arpeggios with the slight unevenness of an analogue synth. Two oscillators per voice run into a resonant filter, with a front panel where every control is in view.",
+    "description": "The maker measured a hardware synth and modelled its oscillators, filter, envelopes and drift. A Vintage control goes from eight identical voices to a well-worn instrument, and unison can stack voices for one note or for each note you play.\n\nChorus, delay and reverb are saved with each sound, and there is an arpeggiator that follows your DAW. It comes with 100 sounds of its own and reads .syx banks from the hardware.",
+    "features": [
+      "8 voices, up to 64",
+      "Two oscillators per voice with sync and poly-mod",
+      "Resonant filter that can sing on its own",
+      "Arpeggiator synced to the DAW",
+      "Chorus, delay and reverb stored in each sound",
+      "100 factory sounds and 26 banks"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Slow pads that drift and move",
+      "Drones and ambient beds",
+      "Leads with glide and vibrato",
+      "Arpeggios locked to the song"
+    ]
+  },
+  "links": {
+    "website": "https://mtzvfilm.github.io/PRO8/",
+    "manual": null,
+    "source": "https://github.com/mtzvfilm/PRO8"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The PRO8 window: a black panel with white knobs, red lights and a red preset display.",
+      "credit": "Klang",
+      "caption": "Two oscillators on top, then the modulation, the filter and the arpeggiator below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Slow chords",
+      "listen": "Chords on the sound the synth opens with.",
+      "set": [],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Singing melody",
+      "listen": "A single line with long held notes.",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

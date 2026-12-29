@@ -1,0 +1,121 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Theremin 53",
+    "maker": "Vintage63",
+    "tagline": "A theremin you can play with notes, automation or the mouse.",
+    "summary": "For gliding, singing lines, from the concert hall to the flying saucer. MIDI notes set the pitch, or draw pitch and volume as automation, or drag across the chart.",
+    "description": "One voice that slides from note to note, with pitch bend, vibrato from the mod wheel and loudness from expression. Snap pulls the pitch into a key and scale when you want to stay in tune, or leave it free like the real instrument.\n\nShape the tone with wave, voice, sub and tube drive, then add a filter, delay and reverb. A small laboratory section brings noise, drift, a second transmitter and a drone for eerie and broken sounds.",
+    "features": [
+      "MIDI, automation and mouse playing",
+      "Snap to key and scale, or free pitch",
+      "25 presets and your own sounds",
+      "Tube drive, singing voice body and sub octave",
+      "Tempo synced delay and reverb",
+      "Resizable window with hints in English and German"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sound design"
+    ],
+    "notes": [
+      "Plays one note at a time.",
+      "Its maker says the Mac version is tested automatically but has not been tried by hand on a Mac.",
+      "Showing itself on one family of controller keyboards works on Windows only."
+    ],
+    "goodFor": [
+      "Melodies that slide instead of stepping",
+      "Ghostly lines for film and horror scenes",
+      "Science fiction effects and sirens",
+      "A soft, voice like lead over pads"
+    ],
+    "controls": [
+      {
+        "name": "Glide",
+        "does": "Slides more slowly from one note to the next."
+      },
+      {
+        "name": "Vibrato Depth",
+        "does": "Makes the vibrato wider."
+      },
+      {
+        "name": "Pitch Snap",
+        "does": "Pulls the pitch more towards the key and scale."
+      },
+      {
+        "name": "Wave",
+        "does": "Changes the shape of the raw tone."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more tube drive."
+      },
+      {
+        "name": "Filter Cutoff",
+        "does": "Opens the filter and lets more highs through."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Adds more of the echo."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb around the voice."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/warspite-ctrl/theremin-53/blob/v1.1.1/docs/README.txt",
+    "source": "https://github.com/warspite-ctrl/theremin-53"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A green valve radio style case with glowing tubes, a round scope, a pale chart with a curve drawn on it and two rows of knobs.",
+      "credit": "Vintage63 (GPL-3.0)",
+      "caption": "A note drawn on the pitch chart, with the scope running."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same instrument with its preset list open, grouped into classic, science fiction, vocal, ambient, horror, dark and experimental sounds.",
+      "credit": "Vintage63 (GPL-3.0)",
+      "caption": "The preset list."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Concert hall",
+      "listen": "One voice slides from note to note.",
+      "program": "Concert Hall 1930",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Flying saucer",
+      "listen": "Wide leaps turn into long swoops.",
+      "program": "Flying Saucer",
+      "set": [],
+      "play": {
+        "notes": "flying-saucer.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Soprano line",
+      "listen": "A breathing line in a soprano-like voice.",
+      "program": "Warm Soprano",
+      "set": [],
+      "play": {
+        "notes": "flute.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

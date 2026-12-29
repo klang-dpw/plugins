@@ -1,0 +1,383 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/formalin",
+  "revision": 2,
+  "product": {
+    "name": "Formalin",
+    "maker": "Coleman",
+    "tagline": "A tape effect you hold in your hand: stop it, scrub it and let it go.",
+    "summary": "For tape stops, scratches and seasick wobble that you perform on a glass orb. Behind it sit wow and flutter, saturation, pitch shifting and a smeared reverb.",
+    "description": "Hold the orb to drag the sound to a halt, pull sideways to scrub or play backwards, and let go to watch it spin back up and catch up with live. The orb writes the Speed control, so your project can record what you did.\n\nA plain service panel holds every setting: pitch before or after the tape, wobble, drive and age, reverb smear and decay, stop time and output. The picture moves with the sound, slowing, clouding and yellowing as the tape does.",
+    "features": [
+      "Tape stop, scrub and reverse by hand",
+      "Wow, flutter, drive and age",
+      "Pitch shift of up to 12 semitones",
+      "Smeared reverb with its own wet and dry",
+      "Automatable speed"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Lo-fi",
+      "Pitch"
+    ],
+    "notes": [
+      "An early version, VST3 and CLAP only, so Logic and GarageBand cannot load it.",
+      "Its maker says the Mac build has not been tried in a host.",
+      "Stereo only. Wet-dry blends the reverb alone, not the whole effect."
+    ],
+    "goodFor": [
+      "Tape stops and drops before a chorus",
+      "Scratched and reversed moments on a vocal",
+      "Warbling, aged keys and guitar",
+      "Pitched reverb clouds behind a pad"
+    ],
+    "controls": [
+      {
+        "name": "Speed",
+        "does": "Runs the tape faster; below zero it plays backwards."
+      },
+      {
+        "name": "Stop Time",
+        "does": "Makes the tape take longer to drag to a halt."
+      },
+      {
+        "name": "Wow",
+        "does": "Adds more slow wavering to the pitch."
+      },
+      {
+        "name": "Flutter",
+        "does": "Adds more fast trembling to the pitch."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the tape harder into saturation."
+      },
+      {
+        "name": "Pitch",
+        "does": "Shifts the sound up by as much as 12 semitones."
+      },
+      {
+        "name": "Smear",
+        "does": "Smears the reverb more."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Brings in more of the smeared reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/ColemanSWE/formalin",
+    "manual": null,
+    "source": "https://github.com/ColemanSWE/formalin"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/ColemanSWE/formalin/blob/v0.1.0/LICENSE",
+      "https://github.com/ColemanSWE/formalin/blob/v0.1.0/assets/fonts/PirataOne-OFL.txt",
+      "https://github.com/ColemanSWE/formalin/blob/v0.1.0/assets/fonts/NotoSansSymbols-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Pirata One font",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Noto Sans Symbols font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "02544adea0b91eebcf5938591d8162a991c09b9b4b55eef7e274ac3f2c07e946",
+      "bytes": 49770,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 800,
+      "height": 450,
+      "alt": "A murky green tank with a glass orb holding a red creature, a specimen label with the name, the tape speed at the top right and gesture hints below.",
+      "caption": "The orb is the tape: hold it to stop the sound, and pull it to scrub.",
+      "credit": "Coleman (GPL-3.0)"
+    },
+    {
+      "sha256": "ce1ea9e787e695de1e3031c9067403256b3070e27773b2293c295b96cd0cc5e3",
+      "bytes": 41450,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 800,
+      "height": 450,
+      "alt": "The same tank with a white panel over its lower half, holding sliders for pitch, wobble, tape, reverb, transport and output.",
+      "caption": "The service panel, with every setting in plain controls.",
+      "credit": "Coleman (GPL-3.0)"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "63d4d9e1bc2eb40ed67a65acf5642d23b2a16a3c3dfd6930db0d0aec193fa766",
+      "bytes": 464486,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Sunken voice",
+      "alt": "The voice drops by five semitones and wavers.",
+      "plugin": "Formalin",
+      "version": "0.1.0",
+      "settings": "Pitch -5 st, Wow 70 %",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "106677056",
+            "name": "Pitch",
+            "value": 0.291625,
+            "says": "-5.00  st"
+          },
+          {
+            "id": "117919",
+            "name": "Wow",
+            "value": 0.699999988079071,
+            "says": "70 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "466f726d616c696e5461706546783031"
+      }
+    },
+    {
+      "sha256": "0b35b8aa8cc5e2650ae6f736c002c3d8037b297f88c9406cc3f0bb6bc6af550e",
+      "bytes": 445955,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Kimiko Ishizaka (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ddc2015b288fcfdfba8347cd581a3cd600eeff3eb0a965a3ccec175a22095b28",
+      "bytes": 384695,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Seasick piano",
+      "alt": "The piano's pitch wavers and trembles.",
+      "plugin": "Formalin",
+      "version": "0.1.0",
+      "settings": "Wow 90 %, Flutter 60 %, Age 60 %",
+      "matched": true,
+      "before": "0b35b8aa8cc5e2650ae6f736c002c3d8037b297f88c9406cc3f0bb6bc6af550e",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "117919",
+            "name": "Wow",
+            "value": 0.8999999761581421,
+            "says": "90 %"
+          },
+          {
+            "id": "1387149340",
+            "name": "Flutter",
+            "value": 0.6000000238418579,
+            "says": "60 %"
+          },
+          {
+            "id": "96511",
+            "name": "Age",
+            "value": 0.6000000238418579,
+            "says": "60 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "466f726d616c696e5461706546783031"
+      }
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "17a5508968449604ed76171fdbcf4d70bed6cfa66396b2b448b83b036ee1731a",
+      "bytes": 384731,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Smeared guitar",
+      "alt": "A long smeared reverb hangs behind the guitar.",
+      "plugin": "Formalin",
+      "version": "0.1.0",
+      "settings": "Reverb Mix 45 %, Smear 85 %, Decay 8 s",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "351105245",
+            "name": "Reverb Mix",
+            "value": 0.44999998807907104,
+            "says": "45 %"
+          },
+          {
+            "id": "109552316",
+            "name": "Smear",
+            "value": 0.8500000238418579,
+            "says": "85 %"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay",
+            "value": 0.7956330180168152,
+            "says": "8.00  s"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "466f726d616c696e5461706546783031"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-11-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Formalin",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Formalin.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 8289241,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "audio.formalin.tape",
+            "name": "Formalin",
+            "plugin": "Formalin"
+          }
+        ]
+      },
+      {
+        "name": "Formalin.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 8289241,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "466f726d616c696e5461706546783031",
+            "name": "Formalin",
+            "plugin": "Formalin"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8255144,
+          "sha256": "145a8ea1701f8ae1392901ada9280234604b0b368ab10d2bcfe5970e2236e4aa",
+          "url": "https://github.com/ColemanSWE/formalin/releases/download/v0.1.0/Formalin-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Formalin.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Formalin.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ColemanSWE/formalin",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ColemanSWE/formalin"
+      }
+    ]
+  }
+}

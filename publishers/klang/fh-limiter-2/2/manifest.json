@@ -1,0 +1,363 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-limiter-2",
+  "revision": 2,
+  "product": {
+    "name": "FH Limiter 2",
+    "maker": "Faderhaus",
+    "tagline": "A mastering limiter with six styles, true peak limiting and loudness metering.",
+    "summary": "For the last step on a mix, or for catching peaks on drums, bass and voice. You raise the gain, set the ceiling, and watch the loudness meter and a scrolling picture of what is being turned down.",
+    "description": "Six styles change how the limiter lets go, from clean to forceful. Before it you can lift quiet passages, bring out drum hits or round off peaks with a soft clipper, and a Learn button listens to the input and sets the gain for a target loudness.\n\nTrue peak limiting watches the peaks between samples. Oversampling, dither and a listen mode at matched level are there for the final export.",
+    "features": [
+      "Six limiting styles",
+      "True peak limiting and oversampling up to 8x",
+      "LUFS metering with a target and Learn",
+      "Upward compression, transient boost and soft clip",
+      "Dither with noise shaping",
+      "Unity listen to hear only what limiting changes"
+    ],
+    "categories": [
+      "Limiter",
+      "Mastering",
+      "Dynamics",
+      "Metering"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "An early version, numbered 0.1.",
+      "The limiter looks ahead and so adds latency; it is meant for mixing and mastering more than for playing live."
+    ],
+    "goodFor": [
+      "A master that needs to reach a streaming loudness",
+      "A drum bus with peaks that stick out",
+      "A vocal whose loudest words jump",
+      "A final export that needs dither"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Drives the sound harder into the limiter, making it louder."
+      },
+      {
+        "name": "Ceiling",
+        "does": "Raises the highest level the output may reach."
+      },
+      {
+        "name": "Style",
+        "does": "Changes how the limiter lets go, from clean to forceful."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the limiter take longer to let go."
+      },
+      {
+        "name": "Upward",
+        "does": "Lifts the quiet passages."
+      },
+      {
+        "name": "Transients",
+        "does": "Brings out drum hits."
+      },
+      {
+        "name": "Soft Clip",
+        "does": "Rounds off peaks before the limiter."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-limiter-2"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-limiter-2/blob/v0.1.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Source Sans 3",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "25c80e9a6087b204009e78e2ef8de6a685a83a3b26ab7a2a9a8618a0c28203c4",
+      "bytes": 79052,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 900,
+      "alt": "A dark window with red accents: a scrolling level history with red gain reduction, a round loudness meter at the right, a large Gain knob and a row of smaller knobs.",
+      "caption": "Red dips in the history show what is turned down; the loudness meter is at the right.",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "437377c71e2899ab2237fdaf6dc364687fbbf57a0a58eca26363cbfcfbbb81c9",
+      "bytes": 38928,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "A light window with a white level history, a red-ringed loudness meter at the right and red knobs in a row below.",
+      "caption": "Set a target under the loudness meter and press Learn to find the gain.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "69913b5f34942cc8521727cd1baa8b59e0111a829eda3c4a450b40f75dc8eb2b",
+      "bytes": 765160,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The peaks are held down, and what lies between them gets louder.",
+      "plugin": "FH Limiter 2",
+      "version": "0.1.2",
+      "settings": "Gain 15 dB, Style Aggressive, Release 80 ms",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3165055",
+            "name": "Gain",
+            "value": 0.5,
+            "says": "15.0 dB"
+          },
+          {
+            "id": "109780401",
+            "name": "Style",
+            "value": 3,
+            "says": "Aggressive"
+          },
+          {
+            "id": "1090594823",
+            "name": "Release",
+            "value": 0.5102506279945374,
+            "says": "80 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4c6d7432:50626179"
+      }
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "2e7b0865ee18f9dee527931ff61b7017d536c5540eab7a1cc62ecbd08f337401",
+      "bytes": 394594,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Solo voice",
+      "alt": "The quiet words come up towards the loud ones.",
+      "plugin": "FH Limiter 2",
+      "version": "0.1.2",
+      "settings": "Gain 18 dB, Upward 10 dB, Style Dynamic",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3165055",
+            "name": "Gain",
+            "value": 0.6000000238418579,
+            "says": "18.0 dB"
+          },
+          {
+            "id": "1309203351",
+            "name": "Upward",
+            "value": 1,
+            "says": "10.0 dB"
+          },
+          {
+            "id": "109780401",
+            "name": "Style",
+            "value": 2,
+            "says": "Dynamic"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4c6d7432:50626179"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.2",
+    "tag": "v0.1.2",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Limiter 2",
+        "kind": "effect",
+        "presets": {
+          "count": 17,
+          "names": [
+            "Master - Last Peaks",
+            "Master - Gentle Master",
+            "Master - Master Allround",
+            "Master - Master Punch",
+            "Master - Dense Master",
+            "Master - Loud Master",
+            "Master - Very Loud Master",
+            "Mixing - Vocal Peaks",
+            "Mixing - Bass Peaks",
+            "Mixing - Drum Bus Punch",
+            "Mixing - Dense Drum Bus",
+            "Export - Podcast",
+            "Export - Streaming",
+            "Export - CD 16 Bit",
+            "Creative - Warm Clipped",
+            "Creative - Crushed"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Limiter 2.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22277121,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "61756678:4c6d7432:50626179",
+            "name": "FH Limiter 2",
+            "plugin": "FH Limiter 2"
+          }
+        ]
+      },
+      {
+        "name": "FH Limiter 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22659380,
+        "reportedVersion": "0.1.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb506261794c6d7432",
+            "name": "FH Limiter 2",
+            "plugin": "FH Limiter 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9817335,
+          "sha256": "d97ca59ceb3ebae182f0318bafff54b298535c4f43d2bca792373bf210f567dc",
+          "url": "https://github.com/Faderhaus-vst/fh-limiter-2/releases/download/v0.1.2/FHLimiter2-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10011791,
+          "sha256": "e21c38ea811b015ce972bb04893cd8f1c2746e144838733970fd8a663e44e143",
+          "url": "https://github.com/Faderhaus-vst/fh-limiter-2/releases/download/v0.1.2/FHLimiter2-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Limiter 2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH Limiter 2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.2",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-limiter-2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-limiter-2"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}

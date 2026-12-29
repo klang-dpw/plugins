@@ -1,0 +1,112 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Oszillo",
+    "maker": "Faderhaus",
+    "tagline": "A wavetable synth with three oscillators and modulation you patch by dragging.",
+    "summary": "For pads, basses, leads and keys that move. Three wavetable oscillators go through two filters, and envelopes, drawable LFOs and macros can be dragged onto any knob.",
+    "description": "Each oscillator has two warps and up to 16 unison voices, with a sub and noise beside them. The 60 wavetables are computed by the synth itself.\n\nThere are two effect buses and a main chain, a preset browser with tags and ratings, and preset packs that you can drop onto the window.",
+    "features": [
+      "3 wavetable oscillators plus sub and noise",
+      "60 wavetables and 36 filter types",
+      "4 envelopes, 10 drawable LFOs, 8 macros",
+      "15 effects in three chains",
+      "21 factory presets and preset packs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Modulation"
+    ],
+    "notes": [
+      "Some controls are visible but greyed out because they are not built yet, among them the sampler and granular oscillators, the arpeggiator and MPE.",
+      "The maker calls its Mac versions a beta."
+    ],
+    "goodFor": [
+      "Wide pads that slowly change",
+      "Basses with movement in them",
+      "Plucks and keys for electronic tracks"
+    ],
+    "controls": [
+      {
+        "name": "Osc A Position",
+        "does": "Moves further through the wavetable, changing the tone."
+      },
+      {
+        "name": "Osc A Unison",
+        "does": "Stacks more voices for a thicker sound."
+      },
+      {
+        "name": "Osc A Detune",
+        "does": "Spreads the stacked voices further apart in pitch."
+      },
+      {
+        "name": "Env 1 Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Env 1 Release",
+        "does": "Lets notes ring longer after the keys are released."
+      },
+      {
+        "name": "Macro 1",
+        "does": "Turns up everything that has been dragged onto the first macro."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-oszillo"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A brushed silver synth window with red sides: three wavetable displays and a filter curve on top, a yellow envelope and a teal LFO drawn below, red macro knobs and a keyboard.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "Three wavetables and a filter on top; drag the points of the envelope and LFO below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Glass pad",
+      "listen": "Slow chords fade in and shift as they hold.",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Short plucks",
+      "listen": "The same oscillators, cut to short plucked notes.",
+      "set": [
+        "Env 1 Attack=1.0 ms",
+        "Env 1 Decay=400 ms",
+        "Env 1 Sustain=0 %",
+        "Env 1 Release=400 ms"
+      ],
+      "play": {
+        "notes": "pluck.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Round bass",
+      "listen": "A low, tight bass line from the same synth.",
+      "set": [
+        "Env 1 Attack=2.0 ms",
+        "Env 1 Decay=600 ms",
+        "Env 1 Sustain=50 %",
+        "Env 1 Release=150 ms",
+        "Osc A Octave=-1",
+        "Osc B On=Off"
+      ],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

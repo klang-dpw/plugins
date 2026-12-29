@@ -1,0 +1,144 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Formalin",
+    "maker": "Coleman",
+    "tagline": "A tape effect you hold in your hand: stop it, scrub it and let it go.",
+    "summary": "For tape stops, scratches and seasick wobble that you perform on a glass orb. Behind it sit wow and flutter, saturation, pitch shifting and a smeared reverb.",
+    "description": "Hold the orb to drag the sound to a halt, pull sideways to scrub or play backwards, and let go to watch it spin back up and catch up with live. The orb writes the Speed control, so your project can record what you did.\n\nA plain service panel holds every setting: pitch before or after the tape, wobble, drive and age, reverb smear and decay, stop time and output. The picture moves with the sound, slowing, clouding and yellowing as the tape does.",
+    "features": [
+      "Tape stop, scrub and reverse by hand",
+      "Wow, flutter, drive and age",
+      "Pitch shift of up to 12 semitones",
+      "Smeared reverb with its own wet and dry",
+      "Automatable speed"
+    ],
+    "categories": [
+      "Effects",
+      "Tape",
+      "Lo-fi",
+      "Pitch"
+    ],
+    "notes": [
+      "An early version, VST3 and CLAP only, so Logic and GarageBand cannot load it.",
+      "Its maker says the Mac build has not been tried in a host.",
+      "Stereo only. Wet-dry blends the reverb alone, not the whole effect."
+    ],
+    "goodFor": [
+      "Tape stops and drops before a chorus",
+      "Scratched and reversed moments on a vocal",
+      "Warbling, aged keys and guitar",
+      "Pitched reverb clouds behind a pad"
+    ],
+    "controls": [
+      {
+        "name": "Speed",
+        "does": "Runs the tape faster; below zero it plays backwards."
+      },
+      {
+        "name": "Stop Time",
+        "does": "Makes the tape take longer to drag to a halt."
+      },
+      {
+        "name": "Wow",
+        "does": "Adds more slow wavering to the pitch."
+      },
+      {
+        "name": "Flutter",
+        "does": "Adds more fast trembling to the pitch."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the tape harder into saturation."
+      },
+      {
+        "name": "Pitch",
+        "does": "Shifts the sound up by as much as 12 semitones."
+      },
+      {
+        "name": "Smear",
+        "does": "Smears the reverb more."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Brings in more of the smeared reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/ColemanSWE/formalin",
+    "manual": null,
+    "source": "https://github.com/ColemanSWE/formalin"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A murky green tank with a glass orb holding a red creature, a specimen label with the name, the tape speed at the top right and gesture hints below.",
+      "credit": "Coleman (GPL-3.0)",
+      "caption": "The orb is the tape: hold it to stop the sound, and pull it to scrub."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same tank with a white panel over its lower half, holding sliders for pitch, wobble, tape, reverb, transport and output.",
+      "credit": "Coleman (GPL-3.0)",
+      "caption": "The service panel, with every setting in plain controls."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Sunken voice",
+      "listen": "The voice drops by five semitones and wavers.",
+      "set": [
+        "Pitch=-5.00  st",
+        "Wow=70 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Seasick piano",
+      "listen": "The piano's pitch wavers and trembles.",
+      "set": [
+        "Wow=90 %",
+        "Flutter=60 %",
+        "Age=60 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
+          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Kimiko Ishizaka (CC0)"
+      }
+    },
+    {
+      "title": "Smeared guitar",
+      "listen": "A long smeared reverb hangs behind the guitar.",
+      "set": [
+        "Reverb Mix=45 %",
+        "Smear=85 %",
+        "Decay=8.00 s"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

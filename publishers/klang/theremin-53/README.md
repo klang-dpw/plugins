@@ -4,23 +4,29 @@
 
 **A theremin you can play with notes, automation or the mouse.**
 
-![A green valve radio style case with glowing tubes, a round scope, a pale chart with a curve drawn on it and two rows of knobs.](<1/media/theremin-53-0.webp>)
+![A green valve radio style case with glowing tubes, a round scope, a pale chart with a curve drawn on it and two rows of knobs.](<2/media/window.webp>)
 
 *A note drawn on the pitch chart, with the scope running.*
 
-![The same instrument with its preset list open, grouped into classic, science fiction, vocal, ambient, horror, dark and experimental sounds.](<1/media/theremin-53-1.webp>)
+![The same instrument with its preset list open, grouped into classic, science fiction, vocal, ambient, horror, dark and experimental sounds.](<2/media/window-2.webp>)
 
 *The preset list.*
 
-For gliding, singing lines from concert hall to flying saucer. Play it with MIDI notes, draw pitch and volume as automation, or drag across the chart with the mouse.
+For gliding, singing lines, from the concert hall to the flying saucer. MIDI notes set the pitch, or draw pitch and volume as automation, or drag across the chart.
 
 One voice that slides from note to note, with pitch bend, vibrato from the mod wheel and loudness from expression. Snap pulls the pitch into a key and scale when you want to stay in tune, or leave it free like the real instrument.
 
 Shape the tone with wave, voice, sub and tube drive, then add a filter, delay and reverb. A small laboratory section brings noise, drift, a second transmitter and a drone for eerie and broken sounds.
 
+## Hear it
+
+- **Concert hall**: [listen](<2/media/concert-hall.flac>), [the notes](<2/media/concert-hall.mid>). One voice slides from note to note. Set to: Concert Hall 1930.
+- **Flying saucer**: [listen](<2/media/flying-saucer.flac>), [the notes](<2/media/flying-saucer.mid>). Wide leaps turn into long swoops. Set to: Flying Saucer.
+- **Soprano line**: [listen](<2/media/soprano-line.flac>), [the notes](<2/media/soprano-line.mid>). A breathing line in a soprano-like voice. Set to: Warm Soprano.
+
 ## Good for
 
-- Surf guitar style melodies that wail
+- Melodies that slide instead of stepping
 - Ghostly lines for film and horror scenes
 - Science fiction effects and sirens
 - A soft, voice like lead over pads
@@ -33,6 +39,19 @@ Shape the tone with wave, voice, sub and tube drive, then add a filter, delay an
 - Tube drive, singing voice body and sub octave
 - Tempo synced delay and reverb
 - Resizable window with hints in English and German
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Glide | Slides more slowly from one note to the next. |
+| Vibrato Depth | Makes the vibrato wider. |
+| Pitch Snap | Pulls the pitch more towards the key and scale. |
+| Wave | Changes the shape of the raw tone. |
+| Drive | Adds more tube drive. |
+| Filter Cutoff | Opens the filter and lets more highs through. |
+| Delay Mix | Adds more of the echo. |
+| Reverb Mix | Adds more reverb around the voice. |
 
 ## Facts
 
@@ -52,7 +71,7 @@ Shape the tone with wave, voice, sub and tube drive, then add a filter, delay an
 | Looked at for what it does | A reviewer, version 1.1.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/theremin-53`, revision 1 |
+| Package | `klang/theremin-53`, revision 2 |
 
 ## Before it is installed
 

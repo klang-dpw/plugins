@@ -4,21 +4,29 @@
 
 **A reverb made of piano strings that ring only on the notes you choose.**
 
-![A dark brown panel with an 88-key strip showing open strings in amber, a chord lane and rows of knobs with graphs for blur, tone and compression.](<1/media/resonance-verb-0.webp>)
+![A dark brown panel with an 88-key strip showing open strings in amber, a chord lane and rows of knobs with graphs for blur, tone and compression.](<2/media/window.webp>)
 
 *A C major scale opened, with the strings ringing.*
 
-![The preset browser listing factory presets by name, category and author, with a description on the right.](<1/media/resonance-verb-1.webp>)
+![The preset browser listing factory presets by name, category and author, with a description on the right.](<2/media/window-2.webp>)
 
 *The preset browser.*
 
-![The Resonance Verb window: an 88-key strip and chord lane above panels for performance, input, strings, character, tuning, blur, tone, dynamics and output.](<1/media/resonance-verb.webp>)
+![The Resonance Verb window: an 88-key strip and chord lane above panels for performance, input, strings, character, tuning, blur, tone, dynamics and output.](<2/media/window-3.webp>)
 
-For a tail that stays in key. Play any audio into it and only the open strings answer, which you choose by holding a chord on MIDI, picking a scale or letting the plugin listen to the music and follow it.
+*The lit key is the string that rings; below it is the lane for chords.*
+
+For a tail that stays in key. Play any audio into it and only the open strings answer. You open them by holding a chord on MIDI, picking a scale or letting the plugin follow the music.
 
 Think of shouting into a grand piano with some of the dampers lifted. The sound that matches those strings blooms and the rest dies away, so a vocal or a drum loop picks up a halo in the right harmony.
 
 A chord lane can open strings in time with the song. You can swap the piano for harp, sitar, dulcimer, vibraphone or chime strings, prepare them with bolts and screws, or keep them singing.
+
+## Hear it
+
+- **Drum halo**: [without it](<2/media/drum-halo-before.flac>), [with it](<2/media/drum-halo.flac>). Tuned strings ring on after the hits. Set to: Drum Halo (A Minor Pent.), Dry/Wet 50 %.
+- **Voice and strings**: [without it](<2/media/voice-and-strings-before.flac>), [with it](<2/media/voice-and-strings.flac>). Strings in B flat minor ring behind the voice. Set to: Open Grand (C Major), Scale Root A#, Scale Natural Minor, Dry/Wet 55 %.
+- **Sitar tabla**: [without it](<2/media/sitar-tabla-before.flac>), [with it](<2/media/sitar-tabla.flac>). Sitar strings tuned to D answer the tabla. Set to: Sitar Strings (D), Dry/Wet 55 %.
 
 ## Good for
 
@@ -35,6 +43,18 @@ A chord lane can open strings in time with the song. You can swap the piano for 
 - Blur, tone, ducking and compression
 - A second output with the reverb alone
 - 22 factory presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Decay | Lets the strings ring longer. |
+| Dry/Wet | Brings in more of the ringing strings. |
+| Brightness | Makes the strings brighter. |
+| Blur Amount | Blurs the tail more. |
+| Duck | Turns the strings down further while the input plays. |
+| E-Bow | Keeps the strings singing on their own. |
+| Prepared | Adds more of the bolts and screws to the strings. |
 
 ## Facts
 
@@ -54,7 +74,7 @@ A chord lane can open strings in time with the song. You can swap the piano for 
 | Looked at for what it does | A reviewer, version 0.11.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/resonance-verb`, revision 1 |
+| Package | `klang/resonance-verb`, revision 2 |
 
 ## Before it is installed
 

@@ -1,0 +1,332 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/room-hh-n16",
+  "revision": 2,
+  "product": {
+    "name": "Room HH-N16",
+    "maker": "Haba the Jut",
+    "tagline": "A true stereo room reverb that shows you its reflections and decay.",
+    "summary": "For putting a voice or instrument into a believable space, from a close booth to a cathedral or an open courtyard. Left and right keep their places, and two views show how the room rings.",
+    "description": "Pick one of twelve shapes for the early reflections, set size, pre-delay and decay, and decide how much of the early sound you hear against the tail. Decay goes up to 70 seconds for long, unreal spaces.\n\nThe lows and highs have their own decay times, filters trim what goes into the room, and a little movement keeps the tail smooth. Lock the mix and step through the presets on a reverb send.",
+    "features": [
+      "Twelve early reflection shapes",
+      "True stereo processing",
+      "Separate low and high decay",
+      "Envelope and decay time views",
+      "28 factory presets and your own",
+      "Mix lock"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Stereo",
+      "Effects"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Vocals that need a room around them",
+      "A drum room that was never recorded",
+      "Guitars in a small club or a large hall",
+      "Very long tails for ambient music"
+    ],
+    "controls": [
+      {
+        "name": "Room Size",
+        "does": "Makes the room bigger."
+      },
+      {
+        "name": "Pre-Delay",
+        "does": "Leaves a longer gap before the reverb starts."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets the tail ring longer."
+      },
+      {
+        "name": "ER / Late",
+        "does": "Shifts the balance from early reflections toward the tail."
+      },
+      {
+        "name": "Bass Mult",
+        "does": "Makes the lows ring longer."
+      },
+      {
+        "name": "High Cut",
+        "does": "Lets more highs into the room."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more reverb against the dry sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hagenbarz.de",
+    "manual": null,
+    "source": "https://github.com/HagenBarz/Room-HH-N16"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/HagenBarz/Room-HH-N16/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1d6b4200ca3886c43ed05faab879d56142c24e3d8298a8570abe52099e252b45",
+      "bytes": 46862,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 992,
+      "height": 609,
+      "alt": "A dark window with a decay envelope graph and stereo meters on top, and four coloured groups of knobs for space, stereo and mix, absorption, and filter and modulation.",
+      "caption": "How the lows, mids and highs of the room die away, over the knobs that shape it.",
+      "credit": "Haba the Jut (GPL-3.0)"
+    },
+    {
+      "sha256": "a18536c60a7822966d29fd12adb28b428dce90f069a68e616d2fea30cd82d6af",
+      "bytes": 47092,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 992,
+      "height": 609,
+      "alt": "The same window showing decay time across frequencies as a curve with crossover markers.",
+      "caption": "The other view: how long each frequency takes to decay.",
+      "credit": "Haba the Jut (GPL-3.0)"
+    },
+    {
+      "sha256": "ccc22816d270ec620e67b34a18f046d41aa2c5b13a7584085d9143aead72270a",
+      "bytes": 538261,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "3df40e967374fe816ea01836789deb5500ce50e7f18b282b48e896b5ac97acd1",
+      "bytes": 548889,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Drum room",
+      "alt": "A short room surrounds the dry kit.",
+      "plugin": "Room HH-N16",
+      "version": "1.0.0",
+      "settings": "Rooms & Booths / Tight Drum Room, Mix 45 %",
+      "matched": true,
+      "before": "ccc22816d270ec620e67b34a18f046d41aa2c5b13a7584085d9143aead72270a",
+      "start": {
+        "program": "Rooms & Booths / Tight Drum Room",
+        "set": [
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "45 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:41783535:4862544a"
+      }
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "2f375a93e191426ff18d6b3d1ee565111221bd4cb0242b94b11a63497cc029d8",
+      "bytes": 614652,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Cathedral singer",
+      "alt": "A long tail carries on between the phrases.",
+      "plugin": "Room HH-N16",
+      "version": "1.0.0",
+      "settings": "Halls & Spaces / Grand Cathedral, Mix 45 %",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": "Halls & Spaces / Grand Cathedral",
+        "set": [
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "45 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:41783535:4862544a"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Room HH-N16",
+        "kind": "effect",
+        "presets": {
+          "count": 28,
+          "names": [
+            "Chambers & Plates / Bright Studio Chamber",
+            "Chambers & Plates / Dark Vintage Plate",
+            "Chambers & Plates / True-Stereo Gold Plate",
+            "Chambers & Plates / Vocal Silk Plate",
+            "Chambers & Plates / Warm Analog Chamber",
+            "Creative & Ambient / Concrete Parking Garage",
+            "Creative & Ambient / Infinite Stone Drift",
+            "Creative & Ambient / Lush Ambient Bloom",
+            "Creative & Ambient / Pure ER Stage",
+            "Creative & Ambient / Wide True-Stereo Cloud",
+            "Halls & Spaces / Classic Concert Hall",
+            "Halls & Spaces / Film Scoring Stage",
+            "Halls & Spaces / Grand Cathedral",
+            "Halls & Spaces / Open Stone Courtyard",
+            "Halls & Spaces / Opera House",
+            "Halls & Spaces / Stone Abbey",
+            "Halls & Spaces / Symphonic Shoebox",
+            "Instruments & Vocals / Acoustic Guitar Space",
+            "Instruments & Vocals / Lead Vocal Air",
+            "Instruments & Vocals / Piano Recital Hall",
+            "Instruments & Vocals / Snare Smash Room",
+            "Instruments & Vocals / Strings Lush Stage",
+            "Rooms & Booths / Intimate Jazz Club",
+            "Rooms & Booths / Intimate Vocal Booth"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Room HH-N16.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12279813,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:41783535:4862544a",
+            "name": "Room HH-N16",
+            "plugin": "Room HH-N16"
+          }
+        ]
+      },
+      {
+        "name": "Room HH-N16.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12398994,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4862544a41783535",
+            "name": "Room HH-N16",
+            "plugin": "Room HH-N16"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20223778,
+          "sha256": "dcebb12e40dcd09a5bcd1cb3dbf77a2374925717fc5be52469dedff29887658b",
+          "url": "https://github.com/HagenBarz/Room-HH-N16/releases/download/v1.0.0/Room-HH-N16-v1.0.0-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Room HH-N16.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Room HH-N16.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/HagenBarz/Room-HH-N16",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/HagenBarz/Room-HH-N16"
+      }
+    ]
+  }
+}

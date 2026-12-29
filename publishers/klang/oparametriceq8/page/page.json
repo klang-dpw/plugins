@@ -1,0 +1,105 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "OParametricEQ8",
+    "maker": "Oleg Sharonov",
+    "tagline": "An eight band equalizer with snapshots and one fader for the depth of it all.",
+    "summary": "For direct, hands-on tone shaping on any track. Each of eight bands can be a pass, shelf, peak or notch, with its knobs always in view under the curve and the spectrum.",
+    "description": "It began as a plugin from 2006 to 2011 and has been written anew for current formats, and opens presets made for the old one. The Depth fader scales every band’s gain at once, through flat and on to the opposite of your curve.\n\nEight snapshots hold complete settings to compare and copy, and there are separate or linked output faders for left and right. It adds no latency.",
+    "features": [
+      "Eight bands of six filter types",
+      "Pass filters from 12 to 60 dB per octave",
+      "Depth from 200 percent to minus 200 percent",
+      "Eight snapshots to compare",
+      "Spectrum before or after the EQ",
+      "No latency"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "The maker says the window has not been tried by hand on macOS yet, only on Windows."
+    ],
+    "goodFor": [
+      "Surgical notches on a ringing drum",
+      "Comparing several curves on a vocal",
+      "Easing a whole EQ setting up or down",
+      "Broad tone shaping on synths and guitars"
+    ],
+    "controls": [
+      {
+        "name": "A1 Freq",
+        "does": "Moves the first band higher up the spectrum."
+      },
+      {
+        "name": "A1 Gain",
+        "does": "Boosts the range around the first band."
+      },
+      {
+        "name": "A1 Q",
+        "does": "Narrows the first band."
+      },
+      {
+        "name": "A Depth",
+        "does": "Makes every band's boost or cut stronger."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://sample.cloud/oparametriceq8",
+    "manual": null,
+    "source": "https://github.com/agorka2000-droid/oparametriceq8"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The OParametricEQ8 window with eight numbered points on a curve over a spectrum, a column of knobs for each band, a depth fader at the left and output faders at the right.",
+      "credit": "Oleg Sharonov (MIT)",
+      "caption": "All eight bands over a live spectrum"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Brighter drums",
+      "listen": "The top of the kit is lifted.",
+      "set": [
+        "A2 Type=High shelf",
+        "A2 Freq=3.00 kHz",
+        "A2 Gain=+10.0 dB",
+        "A2 Q=0.70"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Narrowed mix",
+      "listen": "The low end and top fall away, leaving the middle.",
+      "set": [
+        "A1 Type=High-pass",
+        "A1 Freq=180 Hz",
+        "A2 Type=Low-pass",
+        "A2 Freq=4.50 kHz"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

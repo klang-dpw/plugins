@@ -4,17 +4,21 @@
 
 **A wavetable synth with three oscillators and modulation you patch by dragging.**
 
-![A silver synthesizer window with three wavetable displays and a filter on top, an envelope and an LFO drawn below, red macro knobs and a keyboard.](<1/media/fh-oszillo-0.webp>)
+![A brushed silver synth window with red sides: three wavetable displays and a filter curve on top, a yellow envelope and a teal LFO drawn below, red macro knobs and a keyboard.](<2/media/window.webp>)
 
-*The oscillator page with a preset loaded*
-
-![The FH Oszillo window: a brushed metal synthesizer with waveform screens, an envelope, an LFO, macro knobs and a keyboard.](<1/media/fh-oszillo.webp>)
+*Three wavetables and a filter on top; drag the points of the envelope and LFO below.*
 
 For pads, basses, leads and keys that move. Three wavetable oscillators go through two filters, and envelopes, drawable LFOs and macros can be dragged onto any knob.
 
 Each oscillator has two warps and up to 16 unison voices, with a sub and noise beside them. The 60 wavetables are computed by the synth itself.
 
 There are two effect buses and a main chain, a preset browser with tags and ratings, and preset packs that you can drop onto the window.
+
+## Hear it
+
+- **Glass pad**: [listen](<2/media/glass-pad.flac>), [the notes](<2/media/glass-pad.mid>). Slow chords fade in and shift as they hold.
+- **Short plucks**: [listen](<2/media/short-plucks.flac>), [the notes](<2/media/short-plucks.mid>). The same oscillators, cut to short plucked notes. Set to: Env 1 Attack 1 ms, Env 1 Decay 400 ms, Env 1 Sustain 0 %, Env 1 Release 400 ms.
+- **Round bass**: [listen](<2/media/round-bass.flac>), [the notes](<2/media/round-bass.mid>). A low, tight bass line from the same synth. Set to: Env 1 Attack 2 ms, Env 1 Decay 600 ms, Env 1 Sustain 50 %, Env 1 Release 150 ms, Osc A Octave -1, Osc B Off.
 
 ## Good for
 
@@ -29,6 +33,17 @@ There are two effect buses and a main chain, a preset browser with tags and rati
 - 4 envelopes, 10 drawable LFOs, 8 macros
 - 15 effects in three chains
 - 21 factory presets and preset packs
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Osc A Position | Moves further through the wavetable, changing the tone. |
+| Osc A Unison | Stacks more voices for a thicker sound. |
+| Osc A Detune | Spreads the stacked voices further apart in pitch. |
+| Env 1 Attack | Makes each note fade in more slowly. |
+| Env 1 Release | Lets notes ring longer after the keys are released. |
+| Macro 1 | Turns up everything that has been dragged onto the first macro. |
 
 ## Facts
 
@@ -47,7 +62,7 @@ There are two effect buses and a main chain, a preset browser with tags and rati
 | Looked at for what it does | A reviewer, version 1.1.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 46 MB |
-| Package | `klang/fh-oszillo`, revision 1 |
+| Package | `klang/fh-oszillo`, revision 2 |
 
 ## Before it is installed
 

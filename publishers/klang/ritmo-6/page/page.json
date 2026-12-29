@@ -1,0 +1,125 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Ritmo-6",
+    "maker": "Geranium",
+    "tagline": "A six-voice drum machine with the looks and loose timing of an old rhythm box.",
+    "summary": "For beats that lean and wobble a little, like early electronic drum machines. Six voices play on a sixteen-step grid, each with its own choice of sound engine, its own loop length and its own share of the effects.",
+    "description": "A voice can use one of three kinds of synthesized drum or play a WAV file of yours. Probability, repeated hits, nudge and drift keep a pattern from sounding the same every time round, and uneven loop lengths let parts cross each other.\n\nBehind the front panel are a phaser, distortion, delay and spring reverb. Sixteen patterns can be chained into a song, and each voice has a separate dry output for mixing in your DAW.",
+    "features": [
+      "Six voices, four sound engines",
+      "Sixteen patterns with chaining",
+      "Accent, probability, repeats, swing and nudge",
+      "A sample player for your own WAV files",
+      "Phaser, distortion, delay and spring reverb",
+      "Six separate outputs beside the stereo mix"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer",
+      "Synthesizer"
+    ],
+    "notes": [
+      "No Audio Unit, so Logic Pro and GarageBand can’t load it.",
+      "The maker considers it finished and plans no further major work.",
+      "If you press Download after its update check finds a newer version, it fetches that release’s files from GitHub into your Downloads folder. It does not install them."
+    ],
+    "goodFor": [
+      "Vintage rhythm box beats under a song",
+      "Polymetric patterns for ambient or experimental pieces",
+      "Playing your own one-shots as a drum kit",
+      "Sketching a groove before the rest is written"
+    ],
+    "controls": [
+      {
+        "name": "A Tone Tune",
+        "does": "Raises the pitch of voice A's tone."
+      },
+      {
+        "name": "A Tone Decay",
+        "does": "Lets voice A's tone ring longer."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays the off-beats for a looser groove."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented hits stand out louder."
+      },
+      {
+        "name": "Sound Drift",
+        "does": "Lets the sound vary more from hit to hit."
+      },
+      {
+        "name": "B Spring Send",
+        "does": "Sends more of voice B into the spring reverb."
+      },
+      {
+        "name": "B Delay Send",
+        "does": "Sends more of voice B into the delay."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.geraniumproduction.be/ritmo6",
+    "manual": "https://github.com/CedricLawde/RITMO-6/blob/v3.3.0/manual/user-manual-ritmo6.png",
+    "source": "https://github.com/CedricLawde/RITMO-6",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Ap910K6B0HQ",
+        "title": "Drum rows of different lengths run against each other, with notes",
+        "by": "Geranium Production",
+        "language": "en"
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A cream-edged drum machine with six rows of orange step buttons, pan and mute controls at the left and a narrow sound section at the right.",
+      "credit": "Geranium (GPL-3.0)",
+      "caption": "The front panel with a pattern on the grid."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same drum machine with one voice’s sample player open at the right, showing its knobs and a green waveform.",
+      "credit": "Geranium (GPL-3.0)",
+      "caption": "A voice playing a sample of its own."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "Four effect strips side by side for phaser, distortion, delay and spring reverb, with the voices’ sends at the right.",
+      "credit": "Geranium (GPL-3.0)",
+      "caption": "The effects behind the front panel."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Dry beat",
+      "listen": "The six voices played as a simple beat.",
+      "set": [],
+      "play": {
+        "notes": "dry-beat.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Echoed backbeat",
+      "listen": "One voice trails off into delay and spring reverb.",
+      "set": [
+        "B Spring Send=80%",
+        "B Delay Send=70%",
+        "Delay Feedback=60%"
+      ],
+      "play": {
+        "notes": "echoed-backbeat.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

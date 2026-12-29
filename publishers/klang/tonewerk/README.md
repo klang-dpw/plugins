@@ -4,17 +4,21 @@
 
 **Eighteen electric and acoustic keyboards in one instrument, with effects and reverb.**
 
-![A light window with a list of 18 keyboards at the left, voicing knobs and an effect chain in the middle over a photo of a piano, and a keyboard along the bottom.](<1/media/tonewerk-0.webp>)
+![A light window with a list of 18 keyboards at the left, voicing knobs and an effect chain in the middle over a photo of a piano, and a keyboard along the bottom.](<2/media/window.webp>)
 
 *A tine piano with its voicing controls and effects*
-
-![The ToneWerk window: an instrument list at the left, the chosen keyboard’s name, voicing knobs, effect tiles and performance settings, and a piano keyboard along the bottom.](<1/media/tonewerk.webp>)
 
 For electric piano chords, funky keyboard riffs and grand or upright piano parts from one place. Some instruments are computed from how hammers and strings move, others start from free piano recordings.
 
 There are six tine pianos, two reed pianos, a funky struck-string keyboard, two grands and an upright, five fully computed grands and a late 80s digital piano. Voicing controls work like a technician’s adjustments.
 
 A chain with drive, equalizer, auto pan, compressor, chorus, phaser and delay follows, then a reverb. Factory presets and MIDI Learn are there, and you can save your own.
+
+## Hear it
+
+- **Tine chords**: [listen](<2/media/tine-chords.flac>), [the notes](<2/media/tine-chords.mid>). Seventh chords on a tine piano, with chorus and reverb. Set to: FX On, Chorus On, Reverb On.
+- **Concert grand**: [listen](<2/media/concert-grand.flac>), [the notes](<2/media/concert-grand.mid>). A computed grand plays wide, overlapping chords. Set to: Instrument Concert Grand, Reverb On.
+- **Felt piano**: [listen](<2/media/felt-piano.flac>), [the notes](<2/media/felt-piano.mid>). High notes ring out on a soft felt grand. Set to: Instrument Soft Felt Grand, Reverb On, Reverb Mix 35 %.
 
 ## Good for
 
@@ -31,6 +35,18 @@ A chain with drive, equalizer, auto pan, compressor, chorus, phaser and delay fo
 - Humanize and velocity curve
 - MIDI Learn and your own presets
 - Two built-in demo songs
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Hardness | Makes the hammers harder. |
+| Pickup Gap | Moves the pickup further away. |
+| Decay | Lets the notes ring for longer. |
+| Drive | Drives the preamp harder. |
+| Humanize | Adds more variation from one strike to the next. |
+| Treble | Boosts the highs. |
+| Reverb Mix | Adds more reverb around the keys. |
 
 ## Facts
 
@@ -51,7 +67,7 @@ A chain with drive, equalizer, auto pan, compressor, chorus, phaser and delay fo
 | Looked at for what it does | A reviewer, version 0.7.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 293 MB |
-| Package | `klang/tonewerk`, revision 1 |
+| Package | `klang/tonewerk`, revision 2 |
 
 ## Good to know
 

@@ -1,0 +1,119 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "BitBuddy",
+    "maker": "BitBuddy Labs",
+    "tagline": "A friendly chiptune synth with the old console tricks on simple knobs.",
+    "summary": "For 8-bit melodies, basses, drums and game sound effects, even if you have never made music before. Hold one key and it plays the classic fast chord arpeggio, or lock a scale so that every note fits.",
+    "description": "Pick a wave, shape it, and add movement, crunch and echo in numbered steps, with a plain explanation under the pointer. Modes copy the limits of old sound chips when you want it to sound truly of its time.\n\nOne tap makes a coin, jump or laser sound that you can save as a file. You can draw your own wave, turn a recording of your voice into an instrument, or open a MIDI file and hear it played as chiptune.",
+    "features": [
+      "Ten chip sounds, including drums and a wave you draw",
+      "One-key chords and arpeggios, with scale lock",
+      "Modes with the limits of classic game consoles",
+      "Random game sound effects and jingles, saved as WAV",
+      "31 presets, your own presets and share codes"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "Recording your voice, humming a tune and the backing band work only in the standalone app."
+    ],
+    "goodFor": [
+      "Chiptune leads and bouncing basses",
+      "Sound effects for a small game",
+      "A first synth for a curious beginner or child",
+      "Hearing a MIDI song in 8-bit style"
+    ],
+    "controls": [
+      {
+        "name": "Wave",
+        "does": "Picks the chip wave, from square and triangle to noise and drums."
+      },
+      {
+        "name": "Arp Mode",
+        "does": "Turns held keys or single notes into fast arpeggios."
+      },
+      {
+        "name": "Arp Speed",
+        "does": "Sets how fast the arpeggio steps through its notes."
+      },
+      {
+        "name": "Decay",
+        "does": "Makes each note take longer to fall to its held level."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Makes the pitch wobble more widely."
+      },
+      {
+        "name": "Sweep",
+        "does": "Sets how far and which way the pitch slides."
+      },
+      {
+        "name": "Bits",
+        "does": "Turning it down makes the sound rougher and crunchier."
+      },
+      {
+        "name": "Echo",
+        "does": "Makes the repeats of each note louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/metavillain/BitBuddy/blob/v1.2.1/docs/BEGINNERS-GUIDE.md",
+    "source": "https://github.com/metavillain/BitBuddy"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark blue window in a pixel font with numbered, coloured boxes for wave, envelope, arpeggiator, movement, crunch, filter, game sounds, voice and MIDI songs, a green scope at the top right and a keyboard along the bottom.",
+      "credit": "BitBuddy Labs (AGPL-3.0)",
+      "caption": "Follow the numbered boxes; the green screen at the top right draws the wave you hear."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same pixel-style window with the square wave chosen: a row of wave buttons, round knobs in coloured boxes, a green scope showing a square wave and a keyboard at the bottom.",
+      "credit": "Klang",
+      "caption": "Pick a wave at the top left, then shape it with the knobs in the coloured boxes."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Heroic lead",
+      "listen": "A thin, nasal lead with vibrato on the long notes.",
+      "program": "Hero Lead",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "One-key chords",
+      "listen": "Each single held key turns into a racing arpeggio.",
+      "program": "Smart Chords",
+      "set": [],
+      "play": {
+        "notes": "one-key-chords.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Chip drums",
+      "listen": "A drum beat made from chip sounds.",
+      "program": "Drum Kit",
+      "set": [],
+      "play": {
+        "notes": "drums.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

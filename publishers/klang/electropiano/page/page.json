@@ -1,0 +1,133 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "electropiano",
+    "maker": "mtyas",
+    "tagline": "Electric pianos computed from their parts, with hybrids you put together yourself.",
+    "summary": "For warm tine and reed keys, funky struck strings and the odd instrument that never existed. Every note is calculated from hammer, string or reed, pickup and amp, so no recordings are played back.",
+    "description": "Pick one of six instruments and the window shows only what that one has. Play harder and the tone barks, strike a ringing note again and it keeps ringing, and add wear so that no two keys are quite alike.\n\nYou can also mix the parts: a tine into the other amp, or a reed on a magnetic pickup. Pedals, phaser, chorus, tape echo, reverb, EQ and a compressor are built in, so a finished keyboard sound needs nothing after it.",
+    "features": [
+      "Six instruments, one of them a hybrid of the others",
+      "No samples: tines, reeds, strings, pickups and amps are modelled",
+      "Pedals, modulation, echo, reverb, EQ and compressor",
+      "Cabinets with a movable microphone, or your own impulse response",
+      "Custom tunings and per-note expression",
+      "51 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling"
+    ],
+    "notes": [
+      "An early version, not yet at 1.0."
+    ],
+    "goodFor": [
+      "Soul and neo-soul chords with some bark",
+      "Funk rhythm parts on struck strings",
+      "Soft, wobbling keys for late-night ballads",
+      "Inventing keyboard instruments that do not exist"
+    ],
+    "controls": [
+      {
+        "name": "Hardness",
+        "does": "Makes the hammers harder, for a sharper attack."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the amp harder, so the tone barks more."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets notes ring longer."
+      },
+      {
+        "name": "Trem Depth",
+        "does": "Makes the tremolo pulse more deeply."
+      },
+      {
+        "name": "Phaser",
+        "does": "Brings in more of the sweeping phaser."
+      },
+      {
+        "name": "Chorus",
+        "does": "Brings in more chorus."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more room around the notes."
+      },
+      {
+        "name": "Condition",
+        "does": "Adds wear, so that no two keys are quite alike."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/mtyas/electropiano/blob/v0.86/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/electropiano"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with orange accents: six instrument buttons on top, knobs for hammers and pickup, a waveform with its overtones, amp and effect rows and a keyboard with keys lit.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "Choose one of six instruments on top; the waveform shows what the pickup makes of it."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The effects page with four stacked rows for drive pedal, envelope filter, phaser and chorus, each with orange knobs and a small curve, above a keyboard.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "Each effect has its own row, with a curve showing what it does."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The hybrid instrument selected: switches for tine or reed, magnetic or electrostatic pickup and two amps, with orange knobs, a waveform and a keyboard.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "In Hybrid you pick the resonator, pickup and amp separately."
+    },
+    {
+      "file": "window-4.webp",
+      "role": "interface",
+      "alt": "The play page with a tuning scale drawn as orange bars for the twelve notes, knobs for condition, sympathetic resonance and key spread, and a keyboard below.",
+      "credit": "mtyas (GPL-3.0)",
+      "caption": "Drag the bars to retune each note; wear and resonance knobs are at the right."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Glassy tines",
+      "listen": "Soft and hard strikes change the tone of each chord.",
+      "program": "Glass Tine",
+      "set": [],
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Ambient keys",
+      "listen": "Long chords hang and blend into one another.",
+      "program": "Ambient Tine Pad",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Dub stabs",
+      "listen": "Short chords trail off in repeating echoes.",
+      "program": "Dub Echo Chamber",
+      "set": [],
+      "play": {
+        "notes": "stabs.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "6df22bfda42c6811f6b38fc6aec96c96eaf0d92dae940f822d42be49a8633b37",
+      "key": "e9f54503f19dee64e98a63638b5637294d39e24f884ec10823f2bce78687b8d5",
+      "material": {
+        "name": "dry-beat.mid",
+        "sha256": "369785025c49674cc26358a1f155a86c467a67a9946a0d32b7f720aa964b0289",
+        "from": 0,
+        "seconds": 9.6
+      },
+      "format": "VST3",
+      "nativeId": "5269746d6f3652687974686d53796e31",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 4.426
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "eafa181b7c25d6f7c267d3a6f1cecb30edd1623a5dfb20afb225b2ec75556123",
+      "key": "14bf4e5abce8e6acfd8decbc9773d4f130717658bb5691592f580e1d258304b9",
+      "material": {
+        "name": "echoed-backbeat.mid",
+        "sha256": "e98b2a72093b9afa88ed86ba517d6b97baa43d0c6b41f6e2936212fdd216a3c9",
+        "from": 0,
+        "seconds": 7.826086956521739
+      },
+      "format": "VST3",
+      "nativeId": "5269746d6f3652687974686d53796e31",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 7.395
+      },
+      "madeWith": "klang-feed 0.3.0"
+    }
+  ]
+}

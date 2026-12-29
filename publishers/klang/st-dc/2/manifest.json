@@ -1,0 +1,370 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/st-dc",
+  "revision": 2,
+  "product": {
+    "name": "ST DC",
+    "maker": "Stokarski Studios",
+    "tagline": "A drum compressor that changes its engine to suit each part of the kit.",
+    "summary": "Tell it whether the track is a kick, snare, tom, cymbals, room, reverb or the whole drum bus, and it loads a fitting compressor with a starting point. From there you adjust to taste.",
+    "description": "The engines cover a clean bus design for the whole kit, a punchy one for kick, fast and aggressive ones for snare, toms and room, a slow optical one for cymbals and a soft tube style one for reverb returns. Any engine can be used on any part.\n\nA saturation stage, parallel mix and sidechain filter are built in, and a drum view shows every track that has ST DC on it.",
+    "features": [
+      "Engines for seven parts of the kit",
+      "Tube, tape and transformer drive",
+      "Parallel mix and auto gain",
+      "Sidechain high-pass and external input",
+      "Level, knee and spectrum displays",
+      "A view of all drum tracks together"
+    ],
+    "categories": [
+      "Compressor",
+      "Drums",
+      "Dynamics",
+      "Saturation"
+    ],
+    "notes": [
+      "An early version, 0.3.8.",
+      "The drum view works only when the host runs the ST plugins in the same process."
+    ],
+    "goodFor": [
+      "A drum bus that needs glue",
+      "A kick or snare that needs more snap",
+      "A room mic crushed for size",
+      "Overheads that should stay smooth"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raising it leaves more of the signal uncompressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds back peaks above the threshold more firmly."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before compressing."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after each hit."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more tube, tape or transformer saturation."
+      },
+      {
+        "name": "Mix",
+        "does": "Raises the share of compressed signal against the dry one."
+      },
+      {
+        "name": "Side-Chain High-Pass",
+        "does": "Makes the detector ignore more of the low end."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-dc"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/davidstokarski/st-dc/blob/v0.3.8/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "ST Shell",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Inter typeface",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9ddc99bf637cf494e7d1c30fe87d7b742dfe1bd8aca2042d1e0c7a7f5a874417",
+      "bytes": 162784,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1327,
+      "alt": "The ST DC window set to snare, with a level history showing gain reduction, a ring of drum part buttons and a row of knobs.",
+      "caption": "The snare engine at work: the purple shows how far each hit is turned down.",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    },
+    {
+      "sha256": "fcabd3339fac24b0408e97a788be5c1b946676f90e4fa8bd3c1e1fbb6a27b308",
+      "bytes": 106684,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1327,
+      "alt": "The drum view listing the bus, kick, snare, tom and overhead tracks, each with its compressor’s knobs and history.",
+      "caption": "The drum view, with the compressor of every track on one screen.",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    },
+    {
+      "sha256": "10d134914ca2c1b7f2d6e54b459b679ab2b5da15ec97da9f54bcfec631f00170",
+      "bytes": 657869,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "03378b89bfd33de70cffd1c50e326616a6616cf205434c035e1765f9d0dd1614",
+      "bytes": 678400,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The kit's hits are held down and pulled together.",
+      "plugin": "ST DC",
+      "version": "0.3.8",
+      "settings": "Threshold -32 dB, Ratio 6:1, Attack 20 ms, Release 120 ms, Auto Gain On",
+      "matched": true,
+      "before": "10d134914ca2c1b7f2d6e54b459b679ab2b5da15ec97da9f54bcfec631f00170",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "602006635",
+            "name": "Threshold",
+            "value": 0.46666666865348816,
+            "says": "-32.0 dB"
+          },
+          {
+            "id": "108285963",
+            "name": "Ratio",
+            "value": 0.5,
+            "says": "6.0:1"
+          },
+          {
+            "id": "740224584",
+            "name": "Attack",
+            "value": 0.6393953561782837,
+            "says": "20.0 ms"
+          },
+          {
+            "id": "1090594823",
+            "name": "Release",
+            "value": 0.4725477397441864,
+            "says": "120 ms"
+          },
+          {
+            "id": "1660902415",
+            "name": "Auto Gain",
+            "value": 1,
+            "says": "On"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53746463:53744175"
+      }
+    },
+    {
+      "sha256": "737695fc6a44e273c8fa2d888f9cfee53b438bf14a5c85417c51be23b3c11c82",
+      "bytes": 508338,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "beb4d44400163cbc093bdd9bd3df013e3bcfcaa4919d23a5a47f35b83a126b9f",
+      "bytes": 542444,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Room drums",
+      "alt": "The quiet sound between hits rises.",
+      "plugin": "ST DC",
+      "version": "0.3.8",
+      "settings": "Drum Part Room, Threshold -36 dB, Ratio 10:1, Drive 40%, Auto Gain On",
+      "matched": true,
+      "before": "737695fc6a44e273c8fa2d888f9cfee53b438bf14a5c85417c51be23b3c11c82",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3506294",
+            "name": "Drum Part",
+            "value": 5,
+            "says": "Room"
+          },
+          {
+            "id": "602006635",
+            "name": "Threshold",
+            "value": 0.4000000059604645,
+            "says": "-36.0 dB"
+          },
+          {
+            "id": "108285963",
+            "name": "Ratio",
+            "value": 0.5731038451194763,
+            "says": "10:1"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.4000000059604645,
+            "says": "40%"
+          },
+          {
+            "id": "1660902415",
+            "name": "Auto Gain",
+            "value": 1,
+            "says": "On"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53746463:53744175"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.3.8",
+    "tag": "v0.3.8",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ST DC",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ST DC.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 18582227,
+        "reportedVersion": "0.3.8",
+        "components": [
+          {
+            "nativeId": "61756678:53746463:53744175",
+            "name": "ST DC",
+            "plugin": "ST DC"
+          }
+        ]
+      },
+      {
+        "name": "ST DC.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 18676135,
+        "reportedVersion": "0.3.8",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5374417553746463",
+            "name": "ST DC",
+            "plugin": "ST DC"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16050691,
+          "sha256": "95e9c7281b9d2a163d78ab07c3020fa7d703ff3c0fbf15da66fdcb22d7b31960",
+          "url": "https://github.com/davidstokarski/st-dc/releases/download/v0.3.8/ST-DC-0.3.8-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ST DC.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ST DC.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.8",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window opens it asks the maker’s website, stokarskistudios.com, for the newest version, at most every six hours, and offers a newer one at most once a day. “Check for Updates” in its settings menu turns this off for all ST plugins.",
+          "details": {
+            "off": "in-settings",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/davidstokarski/st-dc",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/davidstokarski/st-dc"
+      }
+    ]
+  }
+}

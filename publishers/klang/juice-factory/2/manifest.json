@@ -1,0 +1,418 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/juice-factory",
+  "revision": 2,
+  "product": {
+    "name": "Juice Factory",
+    "maker": "Nucleon FX",
+    "tagline": "A guitar rack of detune, delay and two reverbs, each on one big knob.",
+    "summary": "For giving a guitar width and space quickly. Four effects with fruit names sit side by side, each with one large knob for how much you hear, and they run one after the other or in parallel.",
+    "description": "Lemon Twist widens with two detuned voices, Cherry Echo goes from dirty tape repeats to clean ones, in time with the song or free, Blueberry Hall is a room up to a cathedral, and Grape Escape hangs a long moving pad with optional shimmer behind your playing.\n\nClick the middle of a knob to switch an effect on or off, or hold it to open its settings on a small display with a number pad. Eight presets get you started, and you can save your own.",
+    "features": [
+      "Four effects in one window",
+      "Series or parallel",
+      "Delay with ping-pong and ducking modes",
+      "Shimmer on the ambient reverb",
+      "Eight factory presets and your own",
+      "Two window shapes, resizable"
+    ],
+    "categories": [
+      "Guitar",
+      "Delay",
+      "Reverb",
+      "Modulation"
+    ],
+    "notes": [
+      "Meant to sit after the amp and cabinet. The maker tested version 1.0 on Windows; the Mac build passes its tests but was not tried the same way."
+    ],
+    "goodFor": [
+      "Clean guitar that needs width and room",
+      "Lead lines with repeats that stay out of the way",
+      "Long pads behind slow chords"
+    ],
+    "controls": [
+      {
+        "name": "Lemon Mix",
+        "does": "Brings in more of the two detuned voices."
+      },
+      {
+        "name": "Cherry Mix",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Cherry Feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Blueberry Mix",
+        "does": "Brings in more of the hall reverb."
+      },
+      {
+        "name": "Blueberry Decay",
+        "does": "Lets the hall ring longer."
+      },
+      {
+        "name": "Grape Mix",
+        "does": "Brings the long moving pad further forward."
+      },
+      {
+        "name": "Grape Shimmer",
+        "does": "Adds more shimmer to the pad."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://nucleonfx.github.io",
+    "manual": "https://github.com/nucleonfx/JuiceFactory/blob/v1.0/docs/JuiceFactory_Manual.pdf",
+    "source": "https://github.com/nucleonfx/JuiceFactory"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/nucleonfx/JuiceFactory/blob/v1.0/LICENSE",
+      "https://github.com/nucleonfx/JuiceFactory/blob/v1.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "TeX Gyre Adventor",
+        "licence": "LPPL-1.3c"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "fb6fb717565c164670efeff5177ec893086f6fd86dac30f79c80f9c282cf905a",
+      "bytes": 44378,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1648,
+      "height": 309,
+      "alt": "A wide rack panel with four large knobs outlined in yellow, red, blue and purple and a Juice Factory logo with a preset display at the right.",
+      "caption": "The low shape with the first preset.",
+      "credit": "Nucleon FX (AGPL-3.0)"
+    },
+    {
+      "sha256": "56b305eb2847f3d83b0e2d60a41b61eae7cf55440c22baa5bb314eb7f6ccb892",
+      "bytes": 37864,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 354,
+      "alt": "The taller shape with a preset display and buttons above four large coloured knobs, all four effects on.",
+      "caption": "The tall shape, all four effects running in parallel.",
+      "credit": "Nucleon FX (AGPL-3.0)"
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "96ff4d8a26b58467a08b93f6101a93355b9773ac6d3df6e526bbb4097f02c526",
+      "bytes": 396352,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wide guitar",
+      "alt": "The guitar spreads out to both sides.",
+      "plugin": "Juice Factory",
+      "version": "1.0",
+      "settings": "Lemon Mix 80 %, Lemon Pitch L +22 ct, Lemon Pitch R -22 ct, Cherry Off, Blueberry Off",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1816940263",
+            "name": "Lemon Mix",
+            "value": 0.800000011920929,
+            "says": "80 %"
+          },
+          {
+            "id": "1227893921",
+            "name": "Lemon Pitch L",
+            "value": 0.7200000286102295,
+            "says": "+22 ct"
+          },
+          {
+            "id": "1227893927",
+            "name": "Lemon Pitch R",
+            "value": 0.2800000011920929,
+            "says": "-22 ct"
+          },
+          {
+            "id": "816115242",
+            "name": "Cherry On",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "2047402951",
+            "name": "Blueberry On",
+            "value": 0,
+            "says": "Off"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4a754661:4e756678"
+      }
+    },
+    {
+      "sha256": "882b46d927ba8f57c0272dc5c288f01a69147c8a0fa752fabd51cddb80e24611",
+      "bytes": 404094,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Bouncing echoes",
+      "alt": "Repeats bounce from side to side after the notes.",
+      "plugin": "Juice Factory",
+      "version": "1.0",
+      "settings": "Cherry Mix 45 %, Cherry Mode Ping-Pong, Cherry Feedback 55 %, Lemon Off, Blueberry Off",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1677250417",
+            "name": "Cherry Mix",
+            "value": 0.45000001788139343,
+            "says": "45 %"
+          },
+          {
+            "id": "455160622",
+            "name": "Cherry Mode",
+            "value": 1,
+            "says": "Ping-Pong"
+          },
+          {
+            "id": "226895760",
+            "name": "Cherry Feedback",
+            "value": 0.6111111044883728,
+            "says": "55 %"
+          },
+          {
+            "id": "751347700",
+            "name": "Lemon On",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "2047402951",
+            "name": "Blueberry On",
+            "value": 0,
+            "says": "Off"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4a754661:4e756678"
+      }
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "34bdaf32cb3699649caefdbbc1b0ae8471d74d109ed40de4b787449403289e93",
+      "bytes": 639952,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Shimmer pad",
+      "alt": "A long shimmering pad grows behind the playing.",
+      "plugin": "Juice Factory",
+      "version": "1.0",
+      "settings": "Grape On, Grape Mix 50 %, Grape Shimmer 60 %, Lemon Off, Cherry Off, Blueberry Off",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1513464053",
+            "name": "Grape On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1820227078",
+            "name": "Grape Mix",
+            "value": 0.5,
+            "says": "50 %"
+          },
+          {
+            "id": "934829995",
+            "name": "Grape Shimmer",
+            "value": 0.6000000238418579,
+            "says": "60 %"
+          },
+          {
+            "id": "751347700",
+            "name": "Lemon On",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "816115242",
+            "name": "Cherry On",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "2047402951",
+            "name": "Blueberry On",
+            "value": 0,
+            "says": "Off"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4a754661:4e756678"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0",
+    "tag": "v1.0",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Juice Factory",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Juice Factory.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 28283291,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:4a754661:4e756678",
+            "name": "Juice Factory",
+            "plugin": "Juice Factory"
+          }
+        ]
+      },
+      {
+        "name": "Juice Factory.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 28995355,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4e7566784a754661",
+            "name": "Juice Factory",
+            "plugin": "Juice Factory"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26971400,
+          "sha256": "625b60e385b360d3903fba910c4cf5113cb9fc4ce3465674a20a8fc77b8d13a9",
+          "url": "https://github.com/nucleonfx/JuiceFactory/releases/download/v1.0/JuiceFactory-v1.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Juice Factory.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Juice Factory.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Juice Factory.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/nucleonfx/JuiceFactory",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/nucleonfx/JuiceFactory"
+      }
+    ]
+  }
+}

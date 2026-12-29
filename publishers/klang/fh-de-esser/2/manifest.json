@@ -1,0 +1,368 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-de-esser",
+  "revision": 2,
+  "product": {
+    "name": "FH De-Esser",
+    "maker": "Faderhaus",
+    "tagline": "Softens sharp S sounds without making a singer lisp.",
+    "summary": "A de-esser for single voices and for whole mixes. You see the level of the hissing range and how much it is turned down, and drag the threshold right on that picture.",
+    "description": "Drag two handles to say which range counts as hiss. It can turn down the whole signal for a moment, or only the upper band.\n\nVocal mode judges the hiss against the rest of the voice, and the other mode suits groups and mixes. You can listen to what the detector hears and add a short lookahead.",
+    "features": [
+      "Vocal and allround modes",
+      "Full band or split processing",
+      "Detection range you drag over the spectrum",
+      "Lookahead up to 10 ms",
+      "Factory presets, A and B, undo"
+    ],
+    "categories": [
+      "Dynamics",
+      "Vocals",
+      "Mastering"
+    ],
+    "notes": [
+      "An early version, numbered below 1.0.",
+      "The maker calls its Mac versions a beta."
+    ],
+    "goodFor": [
+      "A lead vocal with piercing esses",
+      "A rap vocal that sits up front",
+      "Cymbals that need smoothing",
+      "A mix with too much hiss in the top"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Turning it up means only stronger hiss gets turned down."
+      },
+      {
+        "name": "Range",
+        "does": "Allows the hiss to be turned down further."
+      },
+      {
+        "name": "High-Pass",
+        "does": "Raises the lowest frequency that counts as hiss."
+      },
+      {
+        "name": "Low-Pass",
+        "does": "Raises the highest frequency that counts as hiss."
+      },
+      {
+        "name": "Process",
+        "does": "Chooses whether the whole signal or only the upper band ducks."
+      },
+      {
+        "name": "Listen",
+        "does": "Lets you hear what the detector hears."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-de-esser"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-de-esser/blob/v0.1.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Source Sans 3 font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "bf9e2d229d2992c893074dc927d1fd94ed5c41abad57040daeeaa718929d3dc9",
+      "bytes": 61886,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 900,
+      "alt": "A dark window with green accents: a moving history of hiss level with green reduction bars and a dashed threshold line, a spectrum with a highlighted range, and knobs below.",
+      "caption": "Green bars show how much is turned down; drag the dashed line to set the threshold.",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "771644219969ca71cbd4a0fe406ddf0503bfb4a94700913d13010d4dd6eca881",
+      "bytes": 32264,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 960,
+      "height": 600,
+      "alt": "A light window with a white level history and dashed green threshold line on top, a green detection curve over grey bars in the middle and green-ringed knobs below.",
+      "caption": "Drag the HP and LP handles to say which range counts as hiss.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "6418c0302abf4365c825a830b6d7729238159232ac6a82f48aa28127f2b00858",
+      "bytes": 345000,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Solo voice",
+      "alt": "The sharp S sounds are held back.",
+      "plugin": "FH De-Esser",
+      "version": "0.1.3",
+      "settings": "Threshold -60 dB, Range 14 dB, High-Pass 4 kHz, Process Split",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "602006635",
+            "name": "Threshold",
+            "value": 0,
+            "says": "-60.0 dB"
+          },
+          {
+            "id": "108280125",
+            "name": "Range",
+            "value": 0.5833333134651184,
+            "says": "14.0 dB"
+          },
+          {
+            "id": "3336",
+            "name": "High-Pass",
+            "value": 0.36612500000000003,
+            "says": "4.00 kHz"
+          },
+          {
+            "id": "3016245",
+            "name": "Process",
+            "value": 1,
+            "says": "Split"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44657373:50626179"
+      }
+    },
+    {
+      "sha256": "4602c3110e2261179f03054cc59e665a978f0c57e193c8b2396c1cbf5477446d",
+      "bytes": 719139,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b3fab82a820cab8af0948a51bda19cff92c79a7ee0d475164351a6f0cf5655f8",
+      "bytes": 634325,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio cymbals",
+      "alt": "The hiss of the cymbals dips while the drums carry on.",
+      "plugin": "FH De-Esser",
+      "version": "0.1.3",
+      "settings": "Mode Allround, Process Split, High-Pass 6 kHz, Threshold -45 dB, Range 18 dB",
+      "matched": true,
+      "before": "4602c3110e2261179f03054cc59e665a978f0c57e193c8b2396c1cbf5477446d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357091",
+            "name": "Mode",
+            "value": 1,
+            "says": "Allround"
+          },
+          {
+            "id": "3016245",
+            "name": "Process",
+            "value": 1,
+            "says": "Split"
+          },
+          {
+            "id": "3336",
+            "name": "High-Pass",
+            "value": 0.52375,
+            "says": "6.00 kHz"
+          },
+          {
+            "id": "602006635",
+            "name": "Threshold",
+            "value": 0.25,
+            "says": "-45.0 dB"
+          },
+          {
+            "id": "108280125",
+            "name": "Range",
+            "value": 0.75,
+            "says": "18.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44657373:50626179"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.3",
+    "tag": "v0.1.3",
+    "publishedAt": "2026-12-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH De-Esser",
+        "kind": "effect",
+        "presets": {
+          "count": 11,
+          "names": [
+            "Vocals - Female Vocal Gentle",
+            "Vocals - Female Vocal",
+            "Vocals - Male Vocal Gentle",
+            "Vocals - Male Vocal",
+            "Vocals - Rap Upfront",
+            "Vocals - Harsh Mic Hard",
+            "Instruments - Smooth Cymbals",
+            "Instruments - Guitar String Squeak",
+            "Bus - Light Mix Sibilance",
+            "Bus - Tame Master Highs"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH De-Esser.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22194682,
+        "reportedVersion": "0.1.3",
+        "components": [
+          {
+            "nativeId": "61756678:44657373:50626179",
+            "name": "FH De-Esser",
+            "plugin": "FH De-Esser"
+          }
+        ]
+      },
+      {
+        "name": "FH De-Esser.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22576957,
+        "reportedVersion": "0.1.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617944657373",
+            "name": "FH De-Esser",
+            "plugin": "FH De-Esser"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9778894,
+          "sha256": "27f4aacbf691a0cacba14b6a03f7ae1badb3d0878e65dd1334a9e7c0281228aa",
+          "url": "https://github.com/Faderhaus-vst/fh-de-esser/releases/download/v0.1.3/FHDe-Esser-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9972427,
+          "sha256": "365a898735129d6067d5ff7446499925af78813f3679646240c4c8d763be378e",
+          "url": "https://github.com/Faderhaus-vst/fh-de-esser/releases/download/v0.1.3/FHDe-Esser-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH De-Esser.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH De-Esser.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-de-esser",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-de-esser"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}

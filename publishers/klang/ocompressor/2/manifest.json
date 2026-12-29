@@ -1,0 +1,353 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ocompressor",
+  "revision": 2,
+  "product": {
+    "name": "OCompressor",
+    "maker": "Oleg Sharonov",
+    "tagline": "A compressor with drive, EQ and a sidechain you can play from MIDI notes.",
+    "summary": "For shaping dynamics and tone in one place: compress, colour with drive, adjust a three band EQ and limit the peaks. MIDI notes can drive the gain, so you get pumping without a kick track.",
+    "description": "It began as a plugin from 2007 to 2013 and has been written anew for current formats, with its old presets. The detector listens to RMS or peaks and can lean towards the highs, and the gain can move in an exponential or straight line.\n\nA crossover keeps the lows out of the compression, and there is stereo width, a dry signal for parallel work and a choice of limiter shapes.",
+    "features": [
+      "Compressor with knee, range and peak or RMS detection",
+      "MIDI notes as a sidechain",
+      "20 drive characters, before or after",
+      "Three band EQ for the sound or the detector",
+      "Crossover, stereo width and limiter",
+      "74 presets"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics",
+      "Distortion",
+      "EQ"
+    ],
+    "notes": [
+      "The sidechain takes MIDI or the track itself, not another audio track.",
+      "Some hosts send no notes to an Audio Unit effect, so the MIDI sidechain may need the VST3 or CLAP.",
+      "The detector adds left and right together, so a mono track needs a threshold about 6 dB lower than a stereo one."
+    ],
+    "goodFor": [
+      "Drum loops that need push and grit",
+      "Pumping pads and bass without a kick",
+      "Bass compressed above the lows only",
+      "Parallel compression on a drum bus"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raises the level where compression begins, so less gets compressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds down what passes the threshold harder."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before compression takes hold."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after a loud moment."
+      },
+      {
+        "name": "Crossover",
+        "does": "Keeps more of the low end out of the compression."
+      },
+      {
+        "name": "Drive Amount",
+        "does": "Drives the chosen drive character harder."
+      },
+      {
+        "name": "Dry Gain",
+        "does": "Blends in more of the uncompressed sound."
+      },
+      {
+        "name": "Audio / MIDI",
+        "does": "Hands control of the gain over from audio to MIDI notes."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://sample.cloud/ocompressor",
+    "manual": null,
+    "source": "https://github.com/agorka2000-droid/ocompressor"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/agorka2000-droid/ocompressor/blob/v1.0.0/LICENSE",
+      "https://github.com/agorka2000-droid/ocompressor/blob/v1.0.0/THIRD_PARTY_NOTICES.md",
+      "https://github.com/agorka2000-droid/ocompressor/blob/v1.0.0/resources/fonts/OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Oleg Sharonov",
+    "thirdParty": [
+      {
+        "name": "IBM Plex Sans Condensed",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "baa757c7d2e3b633b191d3c7a382d89e93e09e1992108b01c7cf1c493e0d0513",
+      "bytes": 80732,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1620,
+      "height": 1020,
+      "alt": "The OCompressor window with input and threshold faders, a compression curve, levels over time and gain reduction on top, and knobs, an EQ and drive below.",
+      "caption": "At work, with the EQ and valve drive on",
+      "credit": "Oleg Sharonov (MIT)"
+    },
+    {
+      "sha256": "9a1f7b57b83920ed48fe5906cf601f9ac097bd8ce66a5910e38314d6f259b40a",
+      "bytes": 662505,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "524a0ebbc3d8ec89e8c0af3990b672b882bfcb07652d60decabb5e4b19dc4ad2",
+      "bytes": 727794,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Squeezed drums",
+      "alt": "The hits are held down and the quieter details rise.",
+      "plugin": "OCompressor",
+      "version": "1.0.0",
+      "settings": "Threshold -32 dB, Ratio 1:8, Attack 3 ms, Release 90 ms",
+      "matched": true,
+      "before": "9a1f7b57b83920ed48fe5906cf601f9ac097bd8ce66a5910e38314d6f259b40a",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "6",
+            "name": "Threshold",
+            "value": -31.995,
+            "says": "-32.0 dB"
+          },
+          {
+            "id": "3",
+            "name": "Ratio",
+            "value": 0.5915,
+            "says": "1:8.0"
+          },
+          {
+            "id": "4",
+            "name": "Attack",
+            "value": 0.22325,
+            "says": "3.00 ms"
+          },
+          {
+            "id": "5",
+            "name": "Release",
+            "value": 0.228892625,
+            "says": "90.0 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4f636d70:4f6c7368"
+      }
+    },
+    {
+      "sha256": "7aac74b51caf070820eaa1e8a255b1d2984a2bc5420918dffaec8515e808558a",
+      "bytes": 184218,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c50efd5fc996c63e1953ee2ac5955231371577a444cb325cd20083035659909b",
+      "bytes": 194223,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Driven bass",
+      "alt": "The clean bass gains added grit.",
+      "plugin": "OCompressor",
+      "version": "1.0.0",
+      "settings": "Drive After, Drive Type Crunch, Drive Amount +18 dB",
+      "matched": true,
+      "before": "7aac74b51caf070820eaa1e8a255b1d2984a2bc5420918dffaec8515e808558a",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "26",
+            "name": "Drive",
+            "value": 1.75,
+            "says": "After"
+          },
+          {
+            "id": "28",
+            "name": "Drive Type",
+            "value": 6.999125,
+            "says": "Crunch"
+          },
+          {
+            "id": "27",
+            "name": "Drive Amount",
+            "value": 0.694375,
+            "says": "+18.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4f636d70:4f6c7368"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OCompressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OCompressor.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 2940700,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.olegsharonov.ocompressor",
+            "name": "OCompressor",
+            "plugin": "OCompressor"
+          }
+        ]
+      },
+      {
+        "name": "OCompressor.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 3662674,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:4f636d70:4f6c7368",
+            "name": "OCompressor",
+            "plugin": "OCompressor"
+          }
+        ]
+      },
+      {
+        "name": "OCompressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 4282652,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "ba6292e6aec259efbae0dbd0ce0cf877",
+            "name": "OCompressor",
+            "plugin": "OCompressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 4813179,
+          "sha256": "a22f611baa46b0db0bdc1be2437868e93ad2125c08cbaed1e7b8154d9dd7f854",
+          "url": "https://github.com/agorka2000-droid/ocompressor/releases/download/v1.0.0/OCompressor-1.0.0-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OCompressor.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OCompressor.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OCompressor.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/agorka2000-droid/ocompressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/agorka2000-droid/ocompressor"
+      }
+    ]
+  }
+}

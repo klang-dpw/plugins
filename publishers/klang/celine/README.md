@@ -4,11 +4,11 @@
 
 **Draw a preamp or pedal circuit, and play your sound through it.**
 
-![A dark drawing sheet with a white list of parts at the left, a small circuit of a resistor, two diodes and a volume pot in the middle, shortcut help at the right and knobs along the bottom.](<3/media/window.webp>)
+![A dark drawing sheet with a white list of parts at the left, a small circuit of a resistor, two diodes and a volume pot in the middle, shortcut help at the right and knobs along the bottom.](<4/media/window.webp>)
 
 *Pick parts at the left, wire them on the sheet, and play your knobs along the bottom.*
 
-![A dark drawing board with a small diode circuit, a list of parts on the left, and a scope with two waves below.](<3/media/more-1.webp>)
+![A dark drawing board with a small diode circuit, a list of parts on the left, and a scope with two waves below.](<4/media/more-1.webp>)
 
 *Probes on the circuit show the wave going in and coming out.*
 
@@ -17,6 +17,11 @@ For everyone who has wondered what another capacitor would do. Put parts on a sh
 Pick resistors, transistors, valves and op-amps from a list, connect them, and press Rebuild. The circuit is then worked out live for every sample that passes, and each knob you drew becomes a real one along the bottom of the window.
 
 Probes show the voltage anywhere in the drawing while you play. It is a fine way to learn how a circuit works, and a finished one can be taken to a program for circuit boards.
+
+## Hear it
+
+- **The circuit it opens with**: [without it](<4/media/the-same-circuit-pushed-before.flac>), [with it](<4/media/the-circuit-it-opens-with.flac>). Two diodes clip a clean guitar and add grit on top. Set to: Its own first circuit, two clipping diodes; Input +14 dB.
+- **The same circuit, pushed**: [without it](<4/media/the-same-circuit-pushed-before.flac>), [with it](<4/media/the-same-circuit-pushed.flac>). Far more level into the diodes: thick, flat and buzzing. Set to: Its own first circuit, two clipping diodes; Input +28 dB.
 
 ## Good for
 
@@ -58,7 +63,7 @@ Probes show the voltage anywhere in the drawing while you play. It is a fine way
 | Newer versions are looked for at | [github.com/Celine-audio/Celine](<https://github.com/Celine-audio/Celine>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 62 MB |
-| Package | `klang/celine`, revision 3 |
+| Package | `klang/celine`, revision 4 |
 
 ## Before it is installed
 

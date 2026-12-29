@@ -1,0 +1,158 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "DDD-1020",
+    "maker": "Nucleon FX",
+    "tagline": "Two digital delays in one, with a gritty 80s character or a clean one.",
+    "summary": "A dual delay for slapback, echo, chorus, flanging and long ping-pong patterns. Switch between a vintage sound with the grain of an 80s rack delay and a modern one with the same controls and no added noise.",
+    "description": "Each side runs from half a millisecond to just over a second, with tap tempo or host sync, feedback that can flip polarity, one filter knob and its own modulation. Run the two side by side, in series, crossed, or as one long loop.\n\nThe vintage sound was fitted to recordings of a real unit: companded 12-bit memory, softened attacks, limited top end and warm overload. A ducking control turns the echoes down while you play.",
+    "features": [
+      "Vintage and modern characters",
+      "Two delays with four routings",
+      "Modulation separate, in phase or out of phase",
+      "Tap tempo and tempo sync",
+      "Ducking of the echoes",
+      "23 factory presets and your own"
+    ],
+    "categories": [
+      "Delay",
+      "Modulation",
+      "Chorus",
+      "Effects"
+    ],
+    "notes": [
+      "In vintage mode hot signals distort, from about -18 dBFS. Turn the input level down until the top lamp only just lights.",
+      "The maker tested version 1.1 on Windows; earlier versions ran on a Mac."
+    ],
+    "goodFor": [
+      "Guitar slapback and dotted echoes",
+      "Wide chorus and flanging on keys",
+      "Ping-pong repeats on a vocal",
+      "Long loops that build on each other"
+    ],
+    "controls": [
+      {
+        "name": "Character",
+        "does": "Switches between a gritty vintage sound and a clean modern one."
+      },
+      {
+        "name": "Routing",
+        "does": "Chooses whether the two delays run side by side, in series or crossed."
+      },
+      {
+        "name": "A Delay Factor",
+        "does": "Makes delay A's echo time longer."
+      },
+      {
+        "name": "A Feedback",
+        "does": "Adds more repeats; below zero it flips their polarity."
+      },
+      {
+        "name": "A Effect Level",
+        "does": "Makes the echoes of delay A louder."
+      },
+      {
+        "name": "A Filter (low cut - high cut)",
+        "does": "Cuts lows to one side of centre and highs to the other."
+      },
+      {
+        "name": "A Mod Intensity",
+        "does": "Makes the delayed sound waver more deeply."
+      },
+      {
+        "name": "Dynamics Amount",
+        "does": "Turns the echoes down further while you play."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/nucleonfx/DDD-1020/blob/v1.1/docs/DDD-1020_Manual.pdf",
+    "source": "https://github.com/nucleonfx/DDD-1020"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A worn black rack panel with an orange title. Two rows of small cream-capped dials for delay A and delay B, a routing diagram with orange lines at the top right, and ducking dials below it.",
+      "credit": "Nucleon FX (AGPL-3.0)",
+      "caption": "Delay A and B have a row each; the diagram at the right shows how they are wired."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A dark blue panel with a teal title and teal ring knobs with value boxes: two rows for delay A and delay B, a teal routing diagram and dynamic delay knobs on the right.",
+      "credit": "Nucleon FX (AGPL-3.0)",
+      "caption": "The Modern character turns the panel blue and teal, with the same controls in the same places."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Slapback voice",
+      "listen": "One quick echo follows right behind each word.",
+      "set": [
+        "A Delay Factor=x0.25",
+        "B Delay Factor=x0.25",
+        "A Feedback=0.0",
+        "B Feedback=0.0",
+        "A Effect Level=8.0",
+        "B Effect Level=8.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Clean guitar echoes",
+      "listen": "Echoes bounce from side to side between the notes.",
+      "set": [
+        "B Delay Factor=x1.00",
+        "A Feedback=6.0",
+        "B Feedback=6.0",
+        "A Effect Level=7.5",
+        "B Effect Level=7.5"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Flanged synth",
+      "listen": "A sweeping flange moves through the line.",
+      "set": [
+        "Character=Modern",
+        "Routing=Parallel",
+        "A Delay Range (ms)=8",
+        "B Delay Range (ms)=8",
+        "A Feedback=-8.0",
+        "B Feedback=-8.0",
+        "A Effect Level=10.0",
+        "B Effect Level=10.0",
+        "A Mod Intensity=8.0",
+        "B Mod Intensity=8.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/oparametriceq8",
+  "revision": 2,
+  "product": {
+    "name": "OParametricEQ8",
+    "maker": "Oleg Sharonov",
+    "tagline": "An eight band equalizer with snapshots and one fader for the depth of it all.",
+    "summary": "For direct, hands-on tone shaping on any track. Each of eight bands can be a pass, shelf, peak or notch, with its knobs always in view under the curve and the spectrum.",
+    "description": "It began as a plugin from 2006 to 2011 and has been written anew for current formats, and opens presets made for the old one. The Depth fader scales every band’s gain at once, through flat and on to the opposite of your curve.\n\nEight snapshots hold complete settings to compare and copy, and there are separate or linked output faders for left and right. It adds no latency.",
+    "features": [
+      "Eight bands of six filter types",
+      "Pass filters from 12 to 60 dB per octave",
+      "Depth from 200 percent to minus 200 percent",
+      "Eight snapshots to compare",
+      "Spectrum before or after the EQ",
+      "No latency"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "The maker says the window has not been tried by hand on macOS yet, only on Windows."
+    ],
+    "goodFor": [
+      "Surgical notches on a ringing drum",
+      "Comparing several curves on a vocal",
+      "Easing a whole EQ setting up or down",
+      "Broad tone shaping on synths and guitars"
+    ],
+    "controls": [
+      {
+        "name": "A1 Freq",
+        "does": "Moves the first band higher up the spectrum."
+      },
+      {
+        "name": "A1 Gain",
+        "does": "Boosts the range around the first band."
+      },
+      {
+        "name": "A1 Q",
+        "does": "Narrows the first band."
+      },
+      {
+        "name": "A Depth",
+        "does": "Makes every band's boost or cut stronger."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://sample.cloud/oparametriceq8",
+    "manual": null,
+    "source": "https://github.com/agorka2000-droid/oparametriceq8"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/agorka2000-droid/oparametriceq8/blob/v1.0.0/LICENSE",
+      "https://github.com/agorka2000-droid/oparametriceq8/blob/v1.0.0/THIRD_PARTY_NOTICES.md",
+      "https://github.com/agorka2000-droid/oparametriceq8/blob/v1.0.0/resources/fonts/OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Oleg Sharonov",
+    "thirdParty": [
+      {
+        "name": "IBM Plex Sans Condensed",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "e651210f22e75bd2a2c90783abf7d88d1b16cff409401c8dcb053d2ea119679f",
+      "bytes": 101336,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1240,
+      "alt": "The OParametricEQ8 window with eight numbered points on a curve over a spectrum, a column of knobs for each band, a depth fader at the left and output faders at the right.",
+      "caption": "All eight bands over a live spectrum",
+      "credit": "Oleg Sharonov (MIT)"
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "73802742edac434d2048db5fffc9b0d81840cd254a40ebde269e7c31d8b05cc4",
+      "bytes": 573026,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Brighter drums",
+      "alt": "The top of the kit is lifted.",
+      "plugin": "OParametricEQ8",
+      "version": "1.0.0",
+      "settings": "A2 Type High shelf, A2 Freq 3 kHz, A2 Gain +10 dB, A2 Q 0.7",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "17",
+            "name": "A2 Type",
+            "value": 3.999375,
+            "says": "High shelf"
+          },
+          {
+            "id": "13",
+            "name": "A2 Freq",
+            "value": 0.725375,
+            "says": "3.00 kHz"
+          },
+          {
+            "id": "14",
+            "name": "A2 Gain",
+            "value": 9.998999999999999,
+            "says": "+10.0 dB"
+          },
+          {
+            "id": "15",
+            "name": "A2 Q",
+            "value": 0.128625,
+            "says": "0.70"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4f707138:4f6c7368"
+      }
+    },
+    {
+      "sha256": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "bytes": 751426,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "a72bd5f3369d27ed1051ad7659e9ca2a5a0bf0dde749661fe8d6ebedbc6e790d",
+      "bytes": 490192,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Narrowed mix",
+      "alt": "The low end and top fall away, leaving the middle.",
+      "plugin": "OParametricEQ8",
+      "version": "1.0.0",
+      "settings": "A1 Type High-pass, A1 Freq 180 Hz, A2 Type Low-pass, A2 Freq 4.5 kHz",
+      "matched": true,
+      "before": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "12",
+            "name": "A1 Type",
+            "value": 0.249375,
+            "says": "High-pass"
+          },
+          {
+            "id": "8",
+            "name": "A1 Freq",
+            "value": 0.318,
+            "says": "180 Hz"
+          },
+          {
+            "id": "17",
+            "name": "A2 Type",
+            "value": 4.75,
+            "says": "Low-pass"
+          },
+          {
+            "id": "13",
+            "name": "A2 Freq",
+            "value": 0.784,
+            "says": "4.50 kHz"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4f707138:4f6c7368"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OParametricEQ8",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OParametricEQ8.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 2853884,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.olegsharonov.oparametriceq8",
+            "name": "OParametricEQ8",
+            "plugin": "OParametricEQ8"
+          }
+        ]
+      },
+      {
+        "name": "OParametricEQ8.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 3575832,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:4f707138:4f6c7368",
+            "name": "OParametricEQ8",
+            "plugin": "OParametricEQ8"
+          }
+        ]
+      },
+      {
+        "name": "OParametricEQ8.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 4211980,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "60e428bb3e7c56828005cb66ab90c9b9",
+            "name": "OParametricEQ8",
+            "plugin": "OParametricEQ8"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 4709060,
+          "sha256": "5683f0bb6e31da1d188122cc1c2937c0689a72add14c9913ad6d0fa8d2312fb6",
+          "url": "https://github.com/agorka2000-droid/oparametriceq8/releases/download/v1.0.0/OParametricEQ8-1.0.0-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OParametricEQ8.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OParametricEQ8.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OParametricEQ8.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/agorka2000-droid/oparametriceq8",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/agorka2000-droid/oparametriceq8"
+      }
+    ]
+  }
+}

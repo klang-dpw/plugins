@@ -1,0 +1,131 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "VoxWave Haze",
+    "maker": "VoxWave",
+    "tagline": "Fills the quiet spots of a beat with grainy, moving texture.",
+    "summary": "For beats that feel empty between the hits. Haze listens for the gaps and lays vinyl, rain, tape, chopped echoes of your own beat or your own sample into them, then steps back when the beat plays.",
+    "description": "Turn Fill until you would miss the texture if it were gone. Blend moves from grains cut out of your own beat to the made materials, and Duck decides how far they give way to the kick and snare. Your dry signal is left exactly as it was.\n\nThe materials are generated live, ten of them, from vinyl and wind to shaker and metal. A small delay and reverb, a tone control and stereo width act on the texture only, and the display shows where it is filling in.",
+    "features": [
+      "One main Fill knob",
+      "Ten generated materials, or your own sample",
+      "Grains from your own beat",
+      "Ducks under the beat and stays out of the bass",
+      "32 presets and your own",
+      "Dark and light window"
+    ],
+    "categories": [
+      "Sound design",
+      "Lo-fi",
+      "Ambient",
+      "Effects"
+    ],
+    "notes": [
+      "The texture only plays while the host’s transport is running."
+    ],
+    "goodFor": [
+      "A sparse trap or drill beat that needs air",
+      "A lo-fi loop that wants dust and rain",
+      "A melody bus with long quiet spaces",
+      "Texture that stays between the hits"
+    ],
+    "controls": [
+      {
+        "name": "Fill",
+        "does": "Lays more texture into the gaps."
+      },
+      {
+        "name": "Blend",
+        "does": "Moves from grains of your beat to the made materials."
+      },
+      {
+        "name": "Duck",
+        "does": "Makes the texture give way more to kick and snare."
+      },
+      {
+        "name": "Tone",
+        "does": "Makes the texture brighter."
+      },
+      {
+        "name": "Space",
+        "does": "Adds more space to the texture only."
+      },
+      {
+        "name": "Width",
+        "does": "Spreads the texture wider in stereo."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/j7723938-web/voxwave-haze"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a large Fill knob, a Blend knob set to rain, duck, tone, space and width knobs, material settings and a strip comparing beat and texture.",
+      "credit": "VoxWave (MIT)",
+      "caption": "Rain filling the gaps in a night preset."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same window in its light colours with vinyl chosen as the material.",
+      "credit": "VoxWave (MIT)",
+      "caption": "The light look, with vinyl as the material."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The VoxWave Haze window: a preset bar above large Fill and Blend knobs, shape and space knobs, a row of detail settings and a beat and texture display.",
+      "credit": "Klang",
+      "caption": "The page for echoes cut from the beat itself"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Rainy groove",
+      "listen": "Rain fills the spaces between the hits.",
+      "set": [
+        "Fill=100 %",
+        "Density=85 %",
+        "Duck=20 %",
+        "Blend=100 %",
+        "Material=Rain"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Chopped echoes",
+      "listen": "Bits of the beat itself return in the gaps.",
+      "set": [
+        "Fill=100 %",
+        "Density=85 %",
+        "Duck=20 %",
+        "Blend=0 %",
+        "Echo Pitch=Mix"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH De-Esser",
+    "maker": "Faderhaus",
+    "tagline": "Softens sharp S sounds without making a singer lisp.",
+    "summary": "A de-esser for single voices and for whole mixes. You see the level of the hissing range and how much it is turned down, and drag the threshold right on that picture.",
+    "description": "Drag two handles to say which range counts as hiss. It can turn down the whole signal for a moment, or only the upper band.\n\nVocal mode judges the hiss against the rest of the voice, and the other mode suits groups and mixes. You can listen to what the detector hears and add a short lookahead.",
+    "features": [
+      "Vocal and allround modes",
+      "Full band or split processing",
+      "Detection range you drag over the spectrum",
+      "Lookahead up to 10 ms",
+      "Factory presets, A and B, undo"
+    ],
+    "categories": [
+      "Dynamics",
+      "Vocals",
+      "Mastering"
+    ],
+    "notes": [
+      "An early version, numbered below 1.0.",
+      "The maker calls its Mac versions a beta."
+    ],
+    "goodFor": [
+      "A lead vocal with piercing esses",
+      "A rap vocal that sits up front",
+      "Cymbals that need smoothing",
+      "A mix with too much hiss in the top"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Turning it up means only stronger hiss gets turned down."
+      },
+      {
+        "name": "Range",
+        "does": "Allows the hiss to be turned down further."
+      },
+      {
+        "name": "High-Pass",
+        "does": "Raises the lowest frequency that counts as hiss."
+      },
+      {
+        "name": "Low-Pass",
+        "does": "Raises the highest frequency that counts as hiss."
+      },
+      {
+        "name": "Process",
+        "does": "Chooses whether the whole signal or only the upper band ducks."
+      },
+      {
+        "name": "Listen",
+        "does": "Lets you hear what the detector hears."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-de-esser"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with green accents: a moving history of hiss level with green reduction bars and a dashed threshold line, a spectrum with a highlighted range, and knobs below.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "Green bars show how much is turned down; drag the dashed line to set the threshold."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A light window with a white level history and dashed green threshold line on top, a green detection curve over grey bars in the middle and green-ringed knobs below.",
+      "credit": "Klang",
+      "caption": "Drag the HP and LP handles to say which range counts as hiss."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Solo voice",
+      "listen": "The sharp S sounds are held back.",
+      "set": [
+        "Threshold=-60.0 dB",
+        "Range=14.0 dB",
+        "High-Pass=4.00 kHz",
+        "Process=Split"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Studio cymbals",
+      "listen": "The hiss of the cymbals dips while the drums carry on.",
+      "set": [
+        "Mode=Allround",
+        "Process=Split",
+        "High-Pass=6.00 kHz",
+        "Threshold=-45.0 dB",
+        "Range=18.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
+}

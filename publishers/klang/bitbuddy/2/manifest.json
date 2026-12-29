@@ -1,0 +1,350 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/bitbuddy",
+  "revision": 2,
+  "product": {
+    "name": "BitBuddy",
+    "maker": "BitBuddy Labs",
+    "tagline": "A friendly chiptune synth with the old console tricks on simple knobs.",
+    "summary": "For 8-bit melodies, basses, drums and game sound effects, even if you have never made music before. Hold one key and it plays the classic fast chord arpeggio, or lock a scale so that every note fits.",
+    "description": "Pick a wave, shape it, and add movement, crunch and echo in numbered steps, with a plain explanation under the pointer. Modes copy the limits of old sound chips when you want it to sound truly of its time.\n\nOne tap makes a coin, jump or laser sound that you can save as a file. You can draw your own wave, turn a recording of your voice into an instrument, or open a MIDI file and hear it played as chiptune.",
+    "features": [
+      "Ten chip sounds, including drums and a wave you draw",
+      "One-key chords and arpeggios, with scale lock",
+      "Modes with the limits of classic game consoles",
+      "Random game sound effects and jingles, saved as WAV",
+      "31 presets, your own presets and share codes"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "Recording your voice, humming a tune and the backing band work only in the standalone app."
+    ],
+    "goodFor": [
+      "Chiptune leads and bouncing basses",
+      "Sound effects for a small game",
+      "A first synth for a curious beginner or child",
+      "Hearing a MIDI song in 8-bit style"
+    ],
+    "controls": [
+      {
+        "name": "Wave",
+        "does": "Picks the chip wave, from square and triangle to noise and drums."
+      },
+      {
+        "name": "Arp Mode",
+        "does": "Turns held keys or single notes into fast arpeggios."
+      },
+      {
+        "name": "Arp Speed",
+        "does": "Sets how fast the arpeggio steps through its notes."
+      },
+      {
+        "name": "Decay",
+        "does": "Makes each note take longer to fall to its held level."
+      },
+      {
+        "name": "Vibrato",
+        "does": "Makes the pitch wobble more widely."
+      },
+      {
+        "name": "Sweep",
+        "does": "Sets how far and which way the pitch slides."
+      },
+      {
+        "name": "Bits",
+        "does": "Turning it down makes the sound rougher and crunchier."
+      },
+      {
+        "name": "Echo",
+        "does": "Makes the repeats of each note louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/metavillain/BitBuddy/blob/v1.2.1/docs/BEGINNERS-GUIDE.md",
+    "source": "https://github.com/metavillain/BitBuddy"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/metavillain/BitBuddy/blob/v1.2.1/LICENSE",
+      "https://github.com/metavillain/BitBuddy/blob/v1.2.1/assets/PressStart2P-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Press Start 2P",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "fff1746f0579f7093429e14ab5e4df775a62eb58ae82317723e29cb401d8064e",
+      "bytes": 121436,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 970,
+      "alt": "A dark blue window in a pixel font with numbered, coloured boxes for wave, envelope, arpeggiator, movement, crunch, filter, game sounds, voice and MIDI songs, a green scope at the top right and a keyboard along the bottom.",
+      "caption": "Follow the numbered boxes; the green screen at the top right draws the wave you hear.",
+      "credit": "BitBuddy Labs (AGPL-3.0)"
+    },
+    {
+      "sha256": "c6ec2ba8de977df7885ea98dc70f9075ed1c08cda1fb7fc5bdb8dc577ae88d5d",
+      "bytes": 117266,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 968,
+      "height": 873,
+      "alt": "The same pixel-style window with the square wave chosen: a row of wave buttons, round knobs in coloured boxes, a green scope showing a square wave and a keyboard at the bottom.",
+      "caption": "Pick a wave at the top left, then shape it with the knobs in the coloured boxes.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "df98f3b681df57f0d13a76b5a098aeab2d27416bf5b4e9083505321e861010e7",
+      "bytes": 1057769,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Heroic lead",
+      "alt": "A thin, nasal lead with vibrato on the long notes.",
+      "plugin": "BitBuddy",
+      "version": "1.2.1",
+      "settings": "Hero Lead",
+      "matched": true,
+      "before": null,
+      "notes": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "start": {
+        "program": "Hero Lead",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:42626431:4262646c"
+      }
+    },
+    {
+      "sha256": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "bytes": 151,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "7f9403b80f6ac6b063e0efbc58b1f3b0ab761897a61f62ab8e340be437a68eea",
+      "bytes": 839799,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 418909,
+      "credit": "Klang",
+      "role": "example",
+      "title": "One-key chords",
+      "alt": "Each single held key turns into a racing arpeggio.",
+      "plugin": "BitBuddy",
+      "version": "1.2.1",
+      "settings": "Smart Chords",
+      "matched": true,
+      "before": null,
+      "notes": "b055005755fd6fd98cae03090dc94d7929dbf0d08536b96177bc7af69d248837",
+      "start": {
+        "program": "Smart Chords",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:42626431:4262646c"
+      }
+    },
+    {
+      "sha256": "b055005755fd6fd98cae03090dc94d7929dbf0d08536b96177bc7af69d248837",
+      "bytes": 83,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "2648410574e3448516008335a9464c624047e04ac1bbcdc31f77cea738ebbb7d",
+      "bytes": 706363,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 490213,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Chip drums",
+      "alt": "A drum beat made from chip sounds.",
+      "plugin": "BitBuddy",
+      "version": "1.2.1",
+      "settings": "Drum Kit",
+      "matched": true,
+      "before": null,
+      "notes": "32fe8aaf6fc93d96c3d84beafe797effc2733d0560af0a9fdbb5345cec7da42d",
+      "start": {
+        "program": "Drum Kit",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:42626431:4262646c"
+      }
+    },
+    {
+      "sha256": "32fe8aaf6fc93d96c3d84beafe797effc2733d0560af0a9fdbb5345cec7da42d",
+      "bytes": 545,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "publishedAt": "2026-11-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "BitBuddy",
+        "kind": "instrument",
+        "presets": {
+          "count": 31,
+          "names": [
+            "Classic Square",
+            "Hero Lead",
+            "Real NES Lead",
+            "Thin Lead",
+            "Trill Lead",
+            "Triangle Bass",
+            "Punchy Bass",
+            "C64 Squelch Bass",
+            "Major Chord Arp",
+            "Minor Chord Arp",
+            "Smart Chords",
+            "Macro Chord Blip",
+            "Macro Stutter Lead",
+            "Power Arp",
+            "Stereo Arp",
+            "Note Arpeggiator",
+            "PWM Strings",
+            "Game Boy Wave",
+            "Spooky Triangle",
+            "Metal Bells",
+            "Lo-Fi Saw Buzz",
+            "Drum Kit",
+            "Crunchy Drums",
+            "Coin Pickup"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "BitBuddy.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 12018040,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "61756d75:42626431:4262646c",
+            "name": "BitBuddy",
+            "plugin": "BitBuddy"
+          }
+        ]
+      },
+      {
+        "name": "BitBuddy.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 12107521,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4262646c42626431",
+            "name": "BitBuddy",
+            "plugin": "BitBuddy"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 19592377,
+          "sha256": "2d6ac71a1f66a4cdc586cc2ee8b18c50ad7d6db1ea6ef0ff2e771a97e19b50b9",
+          "url": "https://github.com/metavillain/BitBuddy/releases/download/v1.2.1/BitBuddy-1.2.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "BitBuddy.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "BitBuddy.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/metavillain/BitBuddy",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/metavillain/BitBuddy"
+      }
+    ]
+  }
+}

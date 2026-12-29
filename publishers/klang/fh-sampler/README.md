@@ -2,13 +2,13 @@
 
 # FH Sampler
 
-**Drop in a song or loop and play its slices from pads.**
+**Slices a song or loop onto pads, finds its key and tempo and splits out stems.**
 
-![A dark sampler window with a coloured waveform cut into sixteen numbered slices, knobs for the chosen pad and two rows of coloured pads.](<1/media/fh-sampler-0.webp>)
+![A dark sampler window with a coloured waveform cut into sixteen numbered slices, knobs for the chosen pad and two rows of coloured pads.](<2/media/window.webp>)
 
 *A loop sliced across sixteen pads*
 
-Finds the key and tempo of a file, cuts it into 16 or 32 pads and lets you play them over MIDI. It can also split the file into vocals, melody, bass and drums.
+For turning a song or loop into something you can play. It finds the key and tempo, cuts the file into 16 or 32 pads for MIDI, and can split it into vocals, melody, bass and drums.
 
 Slices can follow the hits, a grid, distinct sounds or chance, and you can drag every cut by hand. Each pad has its own level, filter, envelope, pitch, tempo and reverse.
 
@@ -28,6 +28,16 @@ The whole kit can be transposed and locked to your project’s tempo. A pad can 
 - Stem buttons for vocals, melody, bass and drums
 - Drag a pad out as WAV
 
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Pads | Cuts the file into 32 slices instead of 16. |
+| Key | Transposes the whole kit up by semitones. |
+| Detune | Tunes the kit upward in fine steps. |
+| Tempo Sync | Switched on, locks the kit to your project's tempo. |
+| Play Mode | Chooses whether a slice plays while held, once through, or onward. |
+
 ## Facts
 
 |  |  |
@@ -45,7 +55,7 @@ The whole kit can be transposed and locked to your project’s tempo. A pad can 
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/fh-sampler`, revision 1 |
+| Package | `klang/fh-sampler`, revision 2 |
 
 ## Before it is installed
 
@@ -56,7 +66,7 @@ The whole kit can be transposed and locked to your project’s tempo. A pad can 
 - Needs a separate sound library, 84 MB, which it downloads itself.
 - It is silent until you load a sound file.
 - The first click on a stem button downloads a model of about 84 MB. A quick separation without it works right away.
-- The better separation needs a processor with AVX2, which Apple silicon does not report, so expect only the quick one there.
+- The better separation needs a processor with AVX2, so on Apple silicon expect only the quick one.
 - A project remembers where your file is, not the audio itself. Separated stems are kept in a cache of up to 3 GB.
 - The maker calls its Mac versions a beta.
 

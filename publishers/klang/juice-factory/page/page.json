@@ -1,0 +1,146 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Juice Factory",
+    "maker": "Nucleon FX",
+    "tagline": "A guitar rack of detune, delay and two reverbs, each on one big knob.",
+    "summary": "For giving a guitar width and space quickly. Four effects with fruit names sit side by side, each with one large knob for how much you hear, and they run one after the other or in parallel.",
+    "description": "Lemon Twist widens with two detuned voices, Cherry Echo goes from dirty tape repeats to clean ones, in time with the song or free, Blueberry Hall is a room up to a cathedral, and Grape Escape hangs a long moving pad with optional shimmer behind your playing.\n\nClick the middle of a knob to switch an effect on or off, or hold it to open its settings on a small display with a number pad. Eight presets get you started, and you can save your own.",
+    "features": [
+      "Four effects in one window",
+      "Series or parallel",
+      "Delay with ping-pong and ducking modes",
+      "Shimmer on the ambient reverb",
+      "Eight factory presets and your own",
+      "Two window shapes, resizable"
+    ],
+    "categories": [
+      "Guitar",
+      "Delay",
+      "Reverb",
+      "Modulation"
+    ],
+    "notes": [
+      "Meant to sit after the amp and cabinet. The maker tested version 1.0 on Windows; the Mac build passes its tests but was not tried the same way."
+    ],
+    "goodFor": [
+      "Clean guitar that needs width and room",
+      "Lead lines with repeats that stay out of the way",
+      "Long pads behind slow chords"
+    ],
+    "controls": [
+      {
+        "name": "Lemon Mix",
+        "does": "Brings in more of the two detuned voices."
+      },
+      {
+        "name": "Cherry Mix",
+        "does": "Makes the echoes louder."
+      },
+      {
+        "name": "Cherry Feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Blueberry Mix",
+        "does": "Brings in more of the hall reverb."
+      },
+      {
+        "name": "Blueberry Decay",
+        "does": "Lets the hall ring longer."
+      },
+      {
+        "name": "Grape Mix",
+        "does": "Brings the long moving pad further forward."
+      },
+      {
+        "name": "Grape Shimmer",
+        "does": "Adds more shimmer to the pad."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://nucleonfx.github.io",
+    "manual": "https://github.com/nucleonfx/JuiceFactory/blob/v1.0/docs/JuiceFactory_Manual.pdf",
+    "source": "https://github.com/nucleonfx/JuiceFactory"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A wide rack panel with four large knobs outlined in yellow, red, blue and purple and a Juice Factory logo with a preset display at the right.",
+      "credit": "Nucleon FX (AGPL-3.0)",
+      "caption": "The low shape with the first preset."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The taller shape with a preset display and buttons above four large coloured knobs, all four effects on.",
+      "credit": "Nucleon FX (AGPL-3.0)",
+      "caption": "The tall shape, all four effects running in parallel."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Wide guitar",
+      "listen": "The guitar spreads out to both sides.",
+      "set": [
+        "Lemon Mix=80 %",
+        "Lemon Pitch L=+22 ct",
+        "Lemon Pitch R=-22 ct",
+        "Cherry On=Off",
+        "Blueberry On=Off"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Bouncing echoes",
+      "listen": "Repeats bounce from side to side after the notes.",
+      "set": [
+        "Cherry Mix=45 %",
+        "Cherry Mode=Ping-Pong",
+        "Cherry Feedback=55 %",
+        "Lemon On=Off",
+        "Blueberry On=Off"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Shimmer pad",
+      "listen": "A long shimmering pad grows behind the playing.",
+      "set": [
+        "Grape On=On",
+        "Grape Mix=50 %",
+        "Grape Shimmer=60 %",
+        "Lemon On=Off",
+        "Cherry On=Off",
+        "Blueberry On=Off"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

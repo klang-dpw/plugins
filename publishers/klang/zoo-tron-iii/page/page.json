@@ -1,0 +1,142 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Zoo-Tron III",
+    "maker": "Anthony Coffey",
+    "tagline": "A vintage-style envelope filter that opens and closes with how hard you play.",
+    "summary": "For funky, vocal quacks on guitar, bass or keys. It is built from the circuit of a mid-1970s filter pedal, with a few extras the pedal never had, such as an LFO and a manual sweep.",
+    "description": "Gain drives the filter and its sweep together, Peak sets how sharp the quack is, and you pick low, band or high pass, a low or high range, and a sweep that goes up or down.\n\nInstead of your playing, you can let a knob move the filter, or an LFO in step with the song. A display shows the filter curve moving over the spectrum of your sound.",
+    "features": [
+      "Modelled stage by stage from the pedal’s circuit",
+      "Low, band and high pass",
+      "Sweeps up or down",
+      "LFO with tempo sync, or manual sweep",
+      "Stereo width and dry mix",
+      "12 factory presets and your own"
+    ],
+    "categories": [
+      "Effects",
+      "Filter",
+      "Modulation",
+      "Guitar"
+    ],
+    "notes": [
+      "Nothing limits the output, so high Gain and Peak can get very loud. Turn Output down.",
+      "It was not matched to a real pedal, and parts of the sweep were tuned by ear.",
+      "An early version: its maker says it has not been tried in a DAW since it was rebuilt."
+    ],
+    "goodFor": [
+      "Funk bass with a rubbery quack",
+      "Rhythm guitar that answers your picking",
+      "Keys and synths with a slow synced sweep"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Drives the filter and makes it sweep further."
+      },
+      {
+        "name": "Peak",
+        "does": "Makes the quack sharper."
+      },
+      {
+        "name": "LFO Rate",
+        "does": "Sweeps the filter faster when the LFO drives it."
+      },
+      {
+        "name": "Width",
+        "does": "Widens the stereo image."
+      },
+      {
+        "name": "Mix",
+        "does": "Raises the share of filtered sound against the dry one."
+      },
+      {
+        "name": "Output",
+        "does": "Raises the level after the filter."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/anthonycoffey/zoo-tron"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A purple pedal shaped window with a filter curve display, the pedal’s two knobs and three switches, a strip of extra controls and an engage footswitch.",
+      "credit": "Anthony Coffey (AGPL-3.0)",
+      "caption": "The filter curve with its peak, above the Gain and Peak knobs."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The Zoo-Tron III window: a purple pedal face with a filter curve display, knobs, switches and a footswitch.",
+      "credit": "Klang",
+      "caption": "The peak in the display is the filter, which moves with how hard you play."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Funk guitar",
+      "listen": "The filter opens with how hard each note is played.",
+      "set": [
+        "Gain=6.50",
+        "Peak=8.00",
+        "Output=-6.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Quacking bass",
+      "listen": "Each bass note sweeps the filter.",
+      "set": [
+        "Mode=Band Pass",
+        "Range=Low",
+        "Gain=7.00",
+        "Peak=7.50",
+        "Output=-6.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Sweeping synth",
+      "listen": "An LFO moves the filter on its own.",
+      "set": [
+        "Source=LFO",
+        "LFO Rate=1.00",
+        "Peak=7.50",
+        "Output=-6.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 5.45,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

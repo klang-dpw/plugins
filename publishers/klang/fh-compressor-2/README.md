@@ -4,17 +4,24 @@
 
 **A compressor with six styles, added colour and a sidechain EQ you can drag.**
 
-![A dark window with orange accents: a gain reduction history, a transfer curve with a draggable point and rows of knobs and small sliders.](<1/media/fh-compressor-2-0.webp>)
+![A dark window with orange accents: a gain reduction history, a transfer curve with a draggable point and rows of knobs and small sliders.](<2/media/window.webp>)
 
 *Compressing, with the curve beside the history*
 
-![The FH Compressor 2 window: a dark panel with a level history, a compression curve and orange knobs.](<1/media/fh-compressor-2.webp>)
+![The FH Compressor 2 window in light colours: a level history, a compression curve and white knobs with orange rings.](<2/media/window-2.webp>)
+
+*Its light colours, at work*
 
 One compressor for tracks, buses and pumping effects. A moving history and a curve you can drag show what it does while you set it.
 
 Choose between Clean, Opto, Vocal, Punch, Bus and Pumping, then add tube, tape or transistor colour if you like.
 
 A high pass, a low pass and a bell shape what the detector hears, or an external sidechain can drive it. There is lookahead, hold, auto release and a dry and wet control for parallel compression.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The hits are held down and the ringing comes up. Set to: Style Punch, Threshold -32 dB, Ratio 8 :1, Attack 15 ms, Release 120 ms.
+- **Solo voice**: [without it](<2/media/solo-voice-before.flac>), [with it](<2/media/solo-voice.flac>). Loud and quiet words move closer together. Set to: Style Vocal, Threshold -42 dB, Ratio 8 :1, Attack 3 ms, Release 80 ms.
 
 ## Good for
 
@@ -30,6 +37,18 @@ A high pass, a low pass and a bell shape what the detector hears, or an external
 - External sidechain
 - Lookahead up to 20 ms
 - Auto gain, presets, A and B
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Raising it leaves more of the signal uncompressed. |
+| Ratio | Holds back peaks above the threshold more firmly. |
+| Attack | Lets more of each hit through before compressing. |
+| Release | Takes longer to let go after each peak. |
+| Makeup | Raises the level after compression. |
+| Drive | Pushes the chosen colour harder. |
+| Dry/Wet | Raises the share of compressed signal against the dry one. |
 
 ## Facts
 
@@ -48,7 +67,7 @@ A high pass, a low pass and a bell shape what the detector hears, or an external
 | Looked at for what it does | A reviewer, version 0.1.2 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 45 MB |
-| Package | `klang/fh-compressor-2`, revision 1 |
+| Package | `klang/fh-compressor-2`, revision 2 |
 
 ## Before it is installed
 

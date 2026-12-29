@@ -1,0 +1,100 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Overglint",
+    "maker": "Plugarikehitys",
+    "tagline": "A stereo enhancer that lifts quiet detail and adds colour band by band.",
+    "summary": "Brings up quiet detail, adds saturation that reacts to level and adds upper harmonics. All three are mixed in beside the dry sound, with no added delay.",
+    "description": "Four bands run from the lows to the air. On the left you lift what is quiet, on the right you add saturation, and the middle of each row shows which of the two you are hearing and in what order.\n\nThree knobs set how much of each comes through, and a fourth sets the output. Left and right are detected on their own.",
+    "features": [
+      "Upward compression in four bands",
+      "Level dependent saturation in the same bands",
+      "Exciter that adds 2nd, 3rd and 4th harmonics",
+      "Saturation before, after or beside the lift",
+      "No added latency"
+    ],
+    "categories": [
+      "Dynamics",
+      "Saturation",
+      "Compressor"
+    ],
+    "notes": [
+      "Its maker calls it an experimental project with limited testing. Start with your monitors turned down.",
+      "Strong exciter settings can push the output above full scale.",
+      "The Audio Unit works on stereo channels."
+    ],
+    "goodFor": [
+      "A dull vocal that needs air and presence",
+      "An acoustic guitar where the small details get lost",
+      "A drum bus that needs more bite"
+    ],
+    "controls": [
+      {
+        "name": "Exciter",
+        "does": "Adds more 2nd, 3rd and 4th harmonics."
+      },
+      {
+        "name": "Dyno amount",
+        "does": "Brings in more of the level-dependent saturation."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the lift and exciter."
+      },
+      {
+        "name": "Output",
+        "does": "Raises the output level."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/awkinnunen/Overglint"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with two columns, one teal and one orange, each with sliders for four bands, signal paths between them and four knobs below.",
+      "credit": "Plugarikehitys (GPL-3.0)",
+      "caption": "Lift on the left, saturation on the right"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Solo voice",
+      "listen": "Added harmonics sit on top of the voice.",
+      "set": [
+        "Exciter=110"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Coloured drums",
+      "listen": "Saturation is added to the kit as it hits.",
+      "set": [
+        "Dyno amount=90",
+        "Dyno master threshold=-40"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

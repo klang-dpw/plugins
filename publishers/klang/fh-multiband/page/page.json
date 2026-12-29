@@ -1,0 +1,124 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Multiband",
+    "maker": "Faderhaus",
+    "tagline": "Compression or expansion in up to six bands that you place yourself.",
+    "summary": "Controls one part of the spectrum without touching the rest. Add bands where you need them, set each to compress or expand, and watch them move over a live analyzer.",
+    "description": "Each band has its own threshold, range, ratio, knee and timing, and its own slope from 6 to 48 dB per octave. It can work on left and right or on mid and side.\n\nA band can listen to itself or to an external sidechain. There is a linear phase mode for when the phase has to stay put, at the cost of delay.",
+    "features": [
+      "Up to six free bands",
+      "Compression or expansion per band",
+      "Dynamic or linear phase",
+      "Mid and side per band",
+      "External sidechain",
+      "Analyzer, presets, A and B"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics",
+      "Mastering",
+      "Dynamic EQ"
+    ],
+    "notes": [
+      "An early version, numbered below 1.0.",
+      "Linear phase and lookahead add delay.",
+      "The maker calls its Mac versions a beta."
+    ],
+    "goodFor": [
+      "A bass that booms on some notes",
+      "A mix that needs tighter lows and a calmer top",
+      "A vocal that gets harsh when it gets loud"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Threshold",
+        "does": "Turning it up means only louder peaks move the band."
+      },
+      {
+        "name": "Band 1 Range",
+        "does": "Sets how far, and which way, the band may move."
+      },
+      {
+        "name": "Band 1 Ratio",
+        "does": "Makes the band react more firmly past the threshold."
+      },
+      {
+        "name": "Band 1 Low",
+        "does": "Moves the band's lower edge up."
+      },
+      {
+        "name": "Band 1 High",
+        "does": "Moves the band's upper edge up."
+      },
+      {
+        "name": "Band 1 Attack",
+        "does": "Makes the band react more slowly."
+      },
+      {
+        "name": "Band 1 Release",
+        "does": "Makes the band take longer to recover."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-multiband"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with orange, green, blue and purple bands drawn over a spectrum, dashed edge handles for the chosen band, and a large threshold knob with smaller knobs below.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "Each coloured shape is one band; drag its edges and set its knobs below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Deep drum lows",
+      "listen": "The boom of the kick is held back; the cymbals stay.",
+      "set": [
+        "Band 1 Active=On",
+        "Band 1 Low=20 Hz",
+        "Band 1 High=200 Hz",
+        "Band 1 Threshold=-45.0 dB",
+        "Band 1 Ratio=10.0 : 1",
+        "Band 1 Range=-18.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Rock band mids",
+      "listen": "The upper mids step back when the band gets loud.",
+      "set": [
+        "Band 1 Active=On",
+        "Band 1 Low=1.50 kHz",
+        "Band 1 High=6.00 kHz",
+        "Band 1 Threshold=-45.0 dB",
+        "Band 1 Ratio=8.0 : 1",
+        "Band 1 Range=-15.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 6,
+        "seconds": 7,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
+    }
+  ]
+}

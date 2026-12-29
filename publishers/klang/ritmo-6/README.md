@@ -2,31 +2,40 @@
 
 # Ritmo-6
 
-**A six-voice drum machine with an old rhythm box’s looks and loose timing.**
+**A six-voice drum machine with the looks and loose timing of an old rhythm box.**
 
-![A cream-edged drum machine with six rows of orange step buttons, pan and mute controls at the left and a narrow sound section at the right.](<1/media/ritmo-6-0.webp>)
+![A cream-edged drum machine with six rows of orange step buttons, pan and mute controls at the left and a narrow sound section at the right.](<2/media/window.webp>)
 
 *The front panel with a pattern on the grid.*
 
-![The same drum machine with one voice’s sample player open at the right, showing its knobs and a green waveform.](<1/media/ritmo-6-1.webp>)
+![The same drum machine with one voice’s sample player open at the right, showing its knobs and a green waveform.](<2/media/window-2.webp>)
 
 *A voice playing a sample of its own.*
 
-![Four effect strips side by side for phaser, distortion, delay and spring reverb, with the voices’ sends at the right.](<1/media/ritmo-6-2.webp>)
+![Four effect strips side by side for phaser, distortion, delay and spring reverb, with the voices’ sends at the right.](<2/media/window-3.webp>)
 
 *The effects behind the front panel.*
 
 For beats that lean and wobble a little, like early electronic drum machines. Six voices play on a sixteen-step grid, each with its own choice of sound engine, its own loop length and its own share of the effects.
 
-A voice can use one of three kinds of synthesised drum or play a WAV file of yours. Probability, repeated hits, nudge and drift keep a pattern from sounding the same every time round, and uneven loop lengths let parts cross each other.
+A voice can use one of three kinds of synthesized drum or play a WAV file of yours. Probability, repeated hits, nudge and drift keep a pattern from sounding the same every time round, and uneven loop lengths let parts cross each other.
 
 Behind the front panel are a phaser, distortion, delay and spring reverb. Sixteen patterns can be chained into a song, and each voice has a separate dry output for mixing in your DAW.
+
+## Hear it
+
+- **Dry beat**: [listen](<2/media/dry-beat.flac>), [the notes](<2/media/dry-beat.mid>). The six voices played as a simple beat.
+- **Echoed backbeat**: [listen](<2/media/echoed-backbeat.flac>), [the notes](<2/media/echoed-backbeat.mid>). One voice trails off into delay and spring reverb. Set to: B Spring Send 80%, B Delay Send 70%, Delay Feedback 60%.
+
+## See it
+
+- [Drum rows of different lengths run against each other, with notes](<https://www.youtube.com/watch?v=Ap910K6B0HQ>), by Geranium Production
 
 ## Good for
 
 - Vintage rhythm box beats under a song
 - Polymetric patterns for ambient or experimental pieces
-- Turning your own one-shots into a lo-fi kit
+- Playing your own one-shots as a drum kit
 - Sketching a groove before the rest is written
 
 ## What it offers
@@ -37,6 +46,18 @@ Behind the front panel are a phaser, distortion, delay and spring reverb. Sixtee
 - A sample player for your own WAV files
 - Phaser, distortion, delay and spring reverb
 - Six separate outputs beside the stereo mix
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| A Tone Tune | Raises the pitch of voice A's tone. |
+| A Tone Decay | Lets voice A's tone ring longer. |
+| Swing | Delays the off-beats for a looser groove. |
+| Accent | Makes accented hits stand out louder. |
+| Sound Drift | Lets the sound vary more from hit to hit. |
+| B Spring Send | Sends more of voice B into the spring reverb. |
+| B Delay Send | Sends more of voice B into the delay. |
 
 ## Facts
 
@@ -57,7 +78,7 @@ Behind the front panel are a phaser, distortion, delay and spring reverb. Sixtee
 | Looked at for what it does | A reviewer, version 3.3.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/ritmo-6`, revision 1 |
+| Package | `klang/ritmo-6`, revision 2 |
 
 ## Before it is installed
 

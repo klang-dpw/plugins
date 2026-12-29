@@ -1,0 +1,127 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Compressor 2",
+    "maker": "Faderhaus",
+    "tagline": "A compressor with six styles, added colour and a sidechain EQ you can drag.",
+    "summary": "One compressor for tracks, buses and pumping effects. A moving history and a curve you can drag show what it does while you set it.",
+    "description": "Choose between Clean, Opto, Vocal, Punch, Bus and Pumping, then add tube, tape or transistor colour if you like.\n\nA high pass, a low pass and a bell shape what the detector hears, or an external sidechain can drive it. There is lookahead, hold, auto release and a dry and wet control for parallel compression.",
+    "features": [
+      "Six compression styles",
+      "Tube, tape and transistor colour",
+      "Draggable curve and sidechain EQ",
+      "External sidechain",
+      "Lookahead up to 20 ms",
+      "Auto gain, presets, A and B"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics",
+      "Saturation"
+    ],
+    "notes": [
+      "An early version, numbered below 1.0.",
+      "Auto gain is on when you first load it. Keep that in mind when you set the makeup gain.",
+      "The maker calls its Mac versions a beta."
+    ],
+    "goodFor": [
+      "A vocal that needs to stay in front",
+      "A drum bus with more punch",
+      "A bass or pad that ducks under the kick"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raising it leaves more of the signal uncompressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds back peaks above the threshold more firmly."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before compressing."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after each peak."
+      },
+      {
+        "name": "Makeup",
+        "does": "Raises the level after compression."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the chosen colour harder."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Raises the share of compressed signal against the dry one."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-compressor-2"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with orange accents: a gain reduction history, a transfer curve with a draggable point and rows of knobs and small sliders.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "Compressing, with the curve beside the history"
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The FH Compressor 2 window in light colours: a level history, a compression curve and white knobs with orange rings.",
+      "credit": "Klang",
+      "caption": "Its light colours, at work"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The hits are held down and the ringing comes up.",
+      "set": [
+        "Style=Punch",
+        "Threshold=-32.0 dB",
+        "Ratio=8.0 :1",
+        "Attack=15.0 ms",
+        "Release=120 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Solo voice",
+      "listen": "Loud and quiet words move closer together.",
+      "set": [
+        "Style=Vocal",
+        "Threshold=-42.0 dB",
+        "Ratio=8.0 :1",
+        "Attack=3.0 ms",
+        "Release=80 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

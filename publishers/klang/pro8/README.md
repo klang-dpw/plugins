@@ -2,15 +2,22 @@
 
 # PRO8
 
-**An eight-voice analog-style polysynth modelled on a real hardware unit.**
+**A polysynth modelled on real hardware, with a control for how worn it sounds.**
 
-![The PRO8 window: a black panel with white knobs, red lights and a red preset display.](<1/media/pro8.webp>)
+![The PRO8 window: a black panel with white knobs, red lights and a red preset display.](<2/media/window.webp>)
 
-For pads, drones, leads and arpeggios with the slight unevenness of an analog synth. Two oscillators per voice run into a resonant filter, with a front panel where every control is in view.
+*Two oscillators on top, then the modulation, the filter and the arpeggiator below.*
 
-The maker measured a hardware synth and modelled its oscillators, filter, envelopes and drift. A Vintage control goes from eight identical voices to a well worn instrument, and unison can stack voices for one note or for each note you play.
+For pads, drones, leads and arpeggios with the slight unevenness of an analogue synth. Two oscillators per voice run into a resonant filter, with a front panel where every control is in view.
+
+The maker measured a hardware synth and modelled its oscillators, filter, envelopes and drift. A Vintage control goes from eight identical voices to a well-worn instrument, and unison can stack voices for one note or for each note you play.
 
 Chorus, delay and reverb are saved with each sound, and there is an arpeggiator that follows your DAW. It comes with 100 sounds of its own and reads .syx banks from the hardware.
+
+## Hear it
+
+- **Slow chords**: [listen](<2/media/slow-chords.flac>), [the notes](<2/media/slow-chords.mid>). Chords on the sound the synth opens with.
+- **Singing melody**: [listen](<2/media/singing-melody.flac>), [the notes](<2/media/singing-melody.mid>). A single line with long held notes.
 
 ## Good for
 
@@ -46,7 +53,7 @@ Chorus, delay and reverb are saved with each sound, and there is an arpeggiator 
 | Looked at for what it does | A reviewer, version 1.0.4 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 4 MB |
-| Package | `klang/pro8`, revision 1 |
+| Package | `klang/pro8`, revision 2 |
 
 ## Before it is installed
 

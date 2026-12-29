@@ -4,17 +4,20 @@
 
 **Compression or expansion in up to six bands that you place yourself.**
 
-![A dark window with coloured bands over a spectrum analyzer, green handles for the band edges and a row of knobs for the chosen band.](<1/media/fh-multiband-0.webp>)
+![A dark window with orange, green, blue and purple bands drawn over a spectrum, dashed edge handles for the chosen band, and a large threshold knob with smaller knobs below.](<2/media/window.webp>)
 
-*Four bands over the analyzer*
-
-![The FH Multiband window: a dark panel with coloured bands over a spectrum and knobs for the selected band below.](<1/media/fh-multiband.webp>)
+*Each coloured shape is one band; drag its edges and set its knobs below.*
 
 Controls one part of the spectrum without touching the rest. Add bands where you need them, set each to compress or expand, and watch them move over a live analyzer.
 
 Each band has its own threshold, range, ratio, knee and timing, and its own slope from 6 to 48 dB per octave. It can work on left and right or on mid and side.
 
 A band can listen to itself or to an external sidechain. There is a linear phase mode for when the phase has to stay put, at the cost of delay.
+
+## Hear it
+
+- **Deep drum lows**: [without it](<2/media/deep-drum-lows-before.flac>), [with it](<2/media/deep-drum-lows.flac>). The boom of the kick is held back; the cymbals stay. Set to: Band 1 Active On, Band 1 Low 20 Hz, Band 1 High 200 Hz, Band 1 Threshold -45 dB, Band 1 Ratio 10 : 1, Band 1 Range -18 dB.
+- **Rock band mids**: [without it](<2/media/rock-band-mids-before.flac>), [with it](<2/media/rock-band-mids.flac>). The upper mids step back when the band gets loud. Set to: Band 1 Active On, Band 1 Low 1.5 kHz, Band 1 High 6 kHz, Band 1 Threshold -45 dB, Band 1 Ratio 8 : 1, Band 1 Range -15 dB.
 
 ## Good for
 
@@ -30,6 +33,18 @@ A band can listen to itself or to an external sidechain. There is a linear phase
 - Mid and side per band
 - External sidechain
 - Analyzer, presets, A and B
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band 1 Threshold | Turning it up means only louder peaks move the band. |
+| Band 1 Range | Sets how far, and which way, the band may move. |
+| Band 1 Ratio | Makes the band react more firmly past the threshold. |
+| Band 1 Low | Moves the band's lower edge up. |
+| Band 1 High | Moves the band's upper edge up. |
+| Band 1 Attack | Makes the band react more slowly. |
+| Band 1 Release | Makes the band take longer to recover. |
 
 ## Facts
 
@@ -48,7 +63,7 @@ A band can listen to itself or to an external sidechain. There is a linear phase
 | Looked at for what it does | A reviewer, version 0.1.3 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 45 MB |
-| Package | `klang/fh-multiband`, revision 1 |
+| Package | `klang/fh-multiband`, revision 2 |
 
 ## Before it is installed
 

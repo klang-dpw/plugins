@@ -4,21 +4,25 @@
 
 **Two digital delays in one, with a gritty 80s character or a clean one.**
 
-![A worn black rack panel with two rows of dial controls for delay A and delay B, a routing diagram and a dynamic delay section.](<1/media/ddd-1020-0.webp>)
+![A worn black rack panel with an orange title. Two rows of small cream-capped dials for delay A and delay B, a routing diagram with orange lines at the top right, and ducking dials below it.](<2/media/window.webp>)
 
-*The vintage character, with the two delays crossed.*
+*Delay A and B have a row each; the diagram at the right shows how they are wired.*
 
-![The same layout in dark blue with teal ring knobs and value boxes.](<1/media/ddd-1020-1.webp>)
+![A dark blue panel with a teal title and teal ring knobs with value boxes: two rows for delay A and delay B, a teal routing diagram and dynamic delay knobs on the right.](<2/media/window-2.webp>)
 
-*The modern character has its own look.*
-
-![The DDD-1020 window: two rows of controls for delay A and delay B, with a routing diagram and ducking knobs on the right and a preset bar on top.](<1/media/ddd-1020-dual-delay.webp>)
+*The Modern character turns the panel blue and teal, with the same controls in the same places.*
 
 A dual delay for slapback, echo, chorus, flanging and long ping-pong patterns. Switch between a vintage sound with the grain of an 80s rack delay and a modern one with the same controls and no added noise.
 
 Each side runs from half a millisecond to just over a second, with tap tempo or host sync, feedback that can flip polarity, one filter knob and its own modulation. Run the two side by side, in series, crossed, or as one long loop.
 
 The vintage sound was fitted to recordings of a real unit: companded 12-bit memory, softened attacks, limited top end and warm overload. A ducking control turns the echoes down while you play.
+
+## Hear it
+
+- **Slapback voice**: [without it](<2/media/slapback-voice-before.flac>), [with it](<2/media/slapback-voice.flac>). One quick echo follows right behind each word. Set to: A Delay Factor x0.25, B Delay Factor x0.25, A Feedback 0, B Feedback 0, A Effect Level 8, B Effect Level 8.
+- **Clean guitar echoes**: [without it](<2/media/clean-guitar-echoes-before.flac>), [with it](<2/media/clean-guitar-echoes.flac>). Echoes bounce from side to side between the notes. Set to: B Delay Factor x1, A Feedback 6, B Feedback 6, A Effect Level 7.5, B Effect Level 7.5.
+- **Flanged synth**: [without it](<2/media/flanged-synth-before.flac>), [with it](<2/media/flanged-synth.flac>). A sweeping flange moves through the line. Set to: Character Modern, Routing Parallel, A Delay Range 8 ms, B Delay Range 8 ms, A Feedback -8, B Feedback -8, A Effect Level 10, B Effect Level 10, A Mod Intensity 8, B Mod Intensity 8.
 
 ## Good for
 
@@ -35,6 +39,19 @@ The vintage sound was fitted to recordings of a real unit: companded 12-bit memo
 - Tap tempo and tempo sync
 - Ducking of the echoes
 - 23 factory presets and your own
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Character | Switches between a gritty vintage sound and a clean modern one. |
+| Routing | Chooses whether the two delays run side by side, in series or crossed. |
+| A Delay Factor | Makes delay A's echo time longer. |
+| A Feedback | Adds more repeats; below zero it flips their polarity. |
+| A Effect Level | Makes the echoes of delay A louder. |
+| A Filter (low cut - high cut) | Cuts lows to one side of centre and highs to the other. |
+| A Mod Intensity | Makes the delayed sound waver more deeply. |
+| Dynamics Amount | Turns the echoes down further while you play. |
 
 ## Facts
 
@@ -53,7 +70,7 @@ The vintage sound was fitted to recordings of a real unit: companded 12-bit memo
 | Looked at for what it does | A reviewer, version 1.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 40 MB |
-| Package | `klang/ddd-1020`, revision 1 |
+| Package | `klang/ddd-1020`, revision 2 |
 
 ## Before it is installed
 

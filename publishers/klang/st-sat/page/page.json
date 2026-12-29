@@ -1,0 +1,132 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ST Sat",
+    "maker": "Stokarski Studios",
+    "tagline": "Saturation in up to six bands, with dynamics, reverb and modulation for each.",
+    "summary": "For warmth, grit or outright destruction, placed only where you want it. Split the sound into bands on the spectrum and give each one its own style, drive, tone and movement.",
+    "description": "There are 27 styles across tube, tape, saturation, amp, clipping and effects, with automatic gain to keep levels comparable. Each band has upward and downward dynamics, a resonant feedback loop, a four-point tone curve and its own reverb.\n\nLFOs, envelope followers and macros can be dragged onto the knobs, and oversampling goes up to 8x.",
+    "features": [
+      "Up to six bands with adjustable crossovers",
+      "27 saturation styles",
+      "Upward and downward dynamics per band",
+      "A reverb per band with eight sounds",
+      "LFOs, envelope followers and macros",
+      "Mid, side, left or right processing per band"
+    ],
+    "categories": [
+      "Saturation",
+      "Distortion",
+      "Dynamics",
+      "Sound design"
+    ],
+    "notes": [
+      "An early version, 0.3.8.",
+      "Many bands with high oversampling ask more of the processor."
+    ],
+    "goodFor": [
+      "Drums that need weight and crunch",
+      "Bass that has to be heard on small speakers",
+      "A touch of tape on the top of a mix",
+      "Moving, broken textures for sound design"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Drive",
+        "does": "Pushes the band harder into its saturation style."
+      },
+      {
+        "name": "Band 1 Mix",
+        "does": "Raises the share of saturated sound in the band."
+      },
+      {
+        "name": "Band 1 Feedback",
+        "does": "Feeds more of the band back into a resonant loop."
+      },
+      {
+        "name": "Band 1 Level",
+        "does": "Makes the band louder."
+      },
+      {
+        "name": "Mix",
+        "does": "Raises the share of processed sound against the dry one."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-sat"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ST Sat window with three coloured bands on a spectrum, a control panel for the middle band and an LFO, envelope and macro below.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "Three bands on drums, with an LFO moving the drive"
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The ST Sat window: a dark spectrum with one band’s handle on a line across it, a panel of knobs below and a preset bar on top.",
+      "credit": "Klang",
+      "caption": "One band with its drive in the middle, and the spectrum behind it."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Dry bass",
+      "listen": "The bass gains grit and extra overtones.",
+      "set": [
+        "Band 1 Style=Pushed Valve",
+        "Band 1 Drive=+24.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Studio drums",
+      "listen": "The drum hits get thicker and rougher.",
+      "set": [
+        "Band 1 Style=Hot Tape",
+        "Band 1 Drive=+24.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Amp guitar",
+      "listen": "The clean guitar turns into a crunchy one.",
+      "set": [
+        "Band 1 Style=Crunch Stack",
+        "Band 1 Drive=+24.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

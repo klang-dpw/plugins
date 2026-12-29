@@ -4,11 +4,9 @@
 
 **A parametric EQ with up to 12 bands you drag on the spectrum, static or dynamic.**
 
-![A dark EQ window with a spectrum, a turquoise curve with four numbered bands, a note ruler above and the knobs and dynamic settings of one band below.](<1/media/fh-eq-2-0.webp>)
+![A dark window with a spectrum and a turquoise curve with four numbered points, a note ruler above, and large knobs with dynamic settings for the chosen band below.](<2/media/window.webp>)
 
-*Four bands, one of them dynamic.*
-
-![The FH EQ 2 window: a large spectrum with a turquoise EQ curve over the controls of the selected band.](<1/media/fh-eq-2.webp>)
+*Drag the numbered points on the curve; the chosen band's knobs and dynamics are below.*
 
 For cleaning up and shaping a voice, a drum bus or a whole mix. You place bands straight on the display, and any bell or shelf can be made to move only when the music gets loud or quiet in that range.
 
@@ -16,9 +14,14 @@ Each band can work on both channels, the middle or the sides, so you can brighte
 
 There is a mode without delay for tracking and a linear phase mode for mixing. A large analyzer with freeze, a heatmap and a note ruler shows where the sound sits.
 
+## Hear it
+
+- **Dry drum groove**: [without it](<2/media/dry-drum-groove-before.flac>), [with it](<2/media/dry-drum-groove.flac>). The top of the kit opens up. Set to: Band 1 Used On, Band 1 Type High Shelf, Band 1 Freq 4 kHz, Band 1 Gain +9 dB.
+- **Small speaker voice**: [without it](<2/media/small-speaker-voice-before.flac>), [with it](<2/media/small-speaker-voice.flac>). Lows and highs fall away, leaving a narrow voice. Set to: Band 1 Used On, Band 1 Type Low Cut, Band 1 Freq 500 Hz, Band 2 Used On, Band 2 Type High Cut, Band 2 Freq 2.8 kHz.
+
 ## Good for
 
-- A vocal that needs harshness held back only when it shows
+- A vocal that turns harsh only now and then
 - A bass that should step aside for the kick
 - A mix bus with mud in the low mids
 - Wider highs by lifting only the sides
@@ -31,6 +34,18 @@ There is a mode without delay for tracking and a linear phase mode for mixing. A
 - No latency or linear phase
 - Analyzer with freeze, heatmap and note ruler
 - Auto gain, solo and A/B
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band 1 Freq | Moves the first band higher in pitch. |
+| Band 1 Gain | Boosts the range around the first band; turned down, cuts it. |
+| Band 1 Q | Makes the first band narrower. |
+| Band 1 Type | Chooses bell, shelf, cut, notch or bandpass. |
+| Band 1 Channel | Sets the band to work on stereo, middle or sides. |
+| Scale | Makes all the boosts and cuts stronger. |
+| Output | Makes the result louder. |
 
 ## Facts
 
@@ -49,7 +64,7 @@ There is a mode without delay for tracking and a linear phase mode for mixing. A
 | Looked at for what it does | A reviewer, version 1.2.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 45 MB |
-| Package | `klang/fh-eq-2`, revision 1 |
+| Package | `klang/fh-eq-2`, revision 2 |
 
 ## Before it is installed
 

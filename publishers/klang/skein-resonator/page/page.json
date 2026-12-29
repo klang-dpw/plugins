@@ -1,0 +1,119 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Skein Resonator",
+    "maker": "Dawn Cairn Studio",
+    "tagline": "A harp of sympathetic strings that rings behind whatever you play into it.",
+    "summary": "For giving a guitar, viola, harmonica or voice a halo of ringing strings tuned to your key. Freeze holds a chord so you can play over it, and Catch crossfades to the next one.",
+    "description": "Your sound sets twelve strings ringing. Pick their key, octave and one of ten tunings, or let them follow what you play, then choose whether they are made of wood, wire, glass or stone.\n\nSensitivity, body, brightness and decay shape how they answer, and Mix sets how far they stand behind you. A sustain pedal works Freeze and Catch while your hands are busy.",
+    "features": [
+      "Twelve sympathetic strings, no samples",
+      "Ten tunings in any of 12 keys, or follow your playing",
+      "Material from wood to wire, glass and stone",
+      "Freeze and Catch, also from a sustain pedal",
+      "16 presets and your own"
+    ],
+    "categories": [
+      "Effects",
+      "Physical modelling",
+      "Ambient",
+      "Guitar"
+    ],
+    "notes": [
+      "Apple silicon only, on macOS 13 or later.",
+      "An early version.",
+      "In Logic and GarageBand, look for it among the MIDI-controlled effects, not the ordinary ones."
+    ],
+    "goodFor": [
+      "An acoustic guitar that wants a drone behind it",
+      "Solo viola or voice with a ringing halo",
+      "Harmonica blues with strings tuned to the key",
+      "Held chords to improvise over"
+    ],
+    "controls": [
+      {
+        "name": "Sensitivity",
+        "does": "Makes the strings answer your playing more readily."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets the strings ring longer."
+      },
+      {
+        "name": "Brightness",
+        "does": "Makes the strings brighter."
+      },
+      {
+        "name": "Body",
+        "does": "Brings in more of the instrument body around the strings."
+      },
+      {
+        "name": "Material",
+        "does": "Moves the strings from wood through wire and glass to stone."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings the strings further forward."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://dawncairn.studio/plugins/",
+    "manual": null,
+    "source": "https://github.com/willworth/dawn-cairn-plugins"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with twelve labelled strings, some lit, knobs for input, material and mix, and buttons to freeze and catch.",
+      "credit": "Dawn Cairn Studio (AGPL-3.0)",
+      "caption": "A blues tuning answering the input."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The Skein Resonator window: twelve horizontal strings above knobs for input and body, a material dial, and sympathy and mix controls.",
+      "credit": "Klang",
+      "caption": "The strings that ring along light up; the large dial goes from wood and wire to glass and stone."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Guitar halo",
+      "listen": "A second set of strings rings behind the guitar.",
+      "program": "Guitar Open D Halo",
+      "set": [
+        "Mix=0.600"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Glass voice",
+      "listen": "Strings in B flat minor ring around the singing.",
+      "program": "Vocal Cathedral Glass",
+      "set": [
+        "Harp Key=Bb",
+        "Harp Tuning=Natural Minor",
+        "Mix=0.600"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

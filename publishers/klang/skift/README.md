@@ -2,9 +2,9 @@
 
 # SKIFT
 
-**A large synth with step sequencers for effects and notes built in.**
+**A large synth with one step sequencer for effects and another for notes.**
 
-![A dark blue synth window with three oscillators, two filters, an envelope, a step sequencer with coloured lanes, macros and a row of scopes at the bottom.](<1/media/skift-0.webp>)
+![A dark blue synth window with three oscillators, two filters, an envelope, a step sequencer with coloured lanes, macros and a row of scopes at the bottom.](<2/media/window.webp>)
 
 *The synth page with the effect sequencer and scopes.*
 
@@ -13,6 +13,12 @@ For basses, leads, pads and patterns that move by themselves. Three oscillators 
 Each oscillator can be a classic wave, a wavetable, FM, noise, a sub or a sample, including your own audio file. There are 37 filter models, six envelopes, two LFOs, and you can drag a modulation straight onto a knob.
 
 Beside the effect sequencer there is a note sequencer with a piano roll and an arpeggiator. An effects rack, macros, chord mode, microtuning and 185 factory sounds round it out.
+
+## Hear it
+
+- **Round bassline**: [listen](<2/media/round-bassline.flac>), [the notes](<2/media/round-bassline.mid>). A bassline on the sound the synth opens with.
+- **Held key**: [listen](<2/media/held-key.flac>), [the notes](<2/media/held-key.mid>). One held key plays a pattern of four notes. Set to: Pattern Sequencer On, Pattern Steps 4, Pattern Note 2 7, Pattern Note 3 12, Pattern Note 4 10, Filter Cutoff 1200.
+- **Slow pad**: [listen](<2/media/slow-pad.flac>), [the notes](<2/media/slow-pad.mid>). Stacked voices fade in slowly on each chord. Set to: Osc 1 Unison Voices 7, Osc 1 Unison Detune 18, Amp Attack 0.6, Amp Release 1.5, Filter Cutoff 1800.
 
 ## Good for
 
@@ -29,6 +35,17 @@ Beside the effect sequencer there is a note sequencer with a piano roll and an a
 - Drag modulation onto knobs
 - Eight-slot effects rack
 - 185 factory presets and microtuning
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Osc 1 WT Position | Moves further through the first oscillator's wavetable. |
+| Filter Env Depth | Makes the envelope open the filter further on each note. |
+| Filter Attack | Makes the filter take longer to open. |
+| Amp Decay | Makes each note fall more slowly from its peak. |
+| Unison Detune | Pulls stacked voices further apart in pitch. |
+| Master Stereo Width | Spreads the sound wider across left and right. |
 
 ## Facts
 
@@ -50,7 +67,7 @@ Beside the effect sequencer there is a note sequencer with a piano roll and an a
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 74 MB |
-| Package | `klang/skift`, revision 1 |
+| Package | `klang/skift`, revision 2 |
 
 ## Before it is installed
 

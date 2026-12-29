@@ -1,0 +1,148 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Resonance Verb",
+    "maker": "mtyas",
+    "tagline": "A reverb made of piano strings that ring only on the notes you choose.",
+    "summary": "For a tail that stays in key. Play any audio into it and only the open strings answer. You open them by holding a chord on MIDI, picking a scale or letting the plugin follow the music.",
+    "description": "Think of shouting into a grand piano with some of the dampers lifted. The sound that matches those strings blooms and the rest dies away, so a vocal or a drum loop picks up a halo in the right harmony.\n\nA chord lane can open strings in time with the song. You can swap the piano for harp, sitar, dulcimer, vibraphone or chime strings, prepare them with bolts and screws, or keep them singing.",
+    "features": [
+      "Up to 64 modelled strings with stiffness and unisons",
+      "Open strings by MIDI, scale, chord lane or by following the input",
+      "Six string sets",
+      "Blur, tone, ducking and compression",
+      "A second output with the reverb alone",
+      "22 factory presets"
+    ],
+    "categories": [
+      "Effects",
+      "Reverb",
+      "Physical modelling"
+    ],
+    "notes": [
+      "The default preset waits for MIDI notes: hold a chord, or pick a scale or a Scale mode preset, to hear the strings.",
+      "An early version (0.11)."
+    ],
+    "goodFor": [
+      "A vocal halo that stays in the song’s key",
+      "Drums that ring out a chord",
+      "Turning noise or percussion into a pad",
+      "A guitar or synth with strings answering behind it"
+    ],
+    "controls": [
+      {
+        "name": "Decay",
+        "does": "Lets the strings ring longer."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more of the ringing strings."
+      },
+      {
+        "name": "Brightness",
+        "does": "Makes the strings brighter."
+      },
+      {
+        "name": "Blur Amount",
+        "does": "Blurs the tail more."
+      },
+      {
+        "name": "Duck",
+        "does": "Turns the strings down further while the input plays."
+      },
+      {
+        "name": "E-Bow",
+        "does": "Keeps the strings singing on their own."
+      },
+      {
+        "name": "Prepared",
+        "does": "Adds more of the bolts and screws to the strings."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/mtyas/resonance-verb/blob/v0.11.0/docs/USER_GUIDE.md",
+    "source": "https://github.com/mtyas/resonance-verb"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark brown panel with an 88-key strip showing open strings in amber, a chord lane and rows of knobs with graphs for blur, tone and compression.",
+      "credit": "mtyas (AGPL-3.0)",
+      "caption": "A C major scale opened, with the strings ringing."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The preset browser listing factory presets by name, category and author, with a description on the right.",
+      "credit": "mtyas (AGPL-3.0)",
+      "caption": "The preset browser."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The Resonance Verb window: an 88-key strip and chord lane above panels for performance, input, strings, character, tuning, blur, tone, dynamics and output.",
+      "credit": "Klang",
+      "caption": "The lit key is the string that rings; below it is the lane for chords."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Drum halo",
+      "listen": "Tuned strings ring on after the hits.",
+      "program": "Drum Halo (A Minor Pent.)",
+      "set": [
+        "Dry/Wet=50 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Voice and strings",
+      "listen": "Strings in B flat minor ring behind the voice.",
+      "program": "Open Grand (C Major)",
+      "set": [
+        "Scale Root=A#",
+        "Scale=Natural Minor",
+        "Dry/Wet=55 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Sitar tabla",
+      "listen": "Sitar strings tuned to D answer the tabla.",
+      "program": "Sitar Strings (D)",
+      "set": [
+        "Dry/Wet=55 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6.flac",
+          "sha256": "91f24823998100eb655938dd56bd1d83545fafde9977b92362104c6f820895f6"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "lezaarth (CC0)"
+      }
+    }
+  ]
+}

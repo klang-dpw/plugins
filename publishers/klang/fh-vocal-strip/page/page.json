@@ -1,0 +1,142 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Vocal Strip",
+    "maker": "Faderhaus",
+    "tagline": "A whole vocal chain in one plugin, from noise removal to limiter.",
+    "summary": "For getting a voice to sit right without building a chain by hand. Eleven modules run in a fixed order, and presets for rap, pop, rock and speech set all of them at once.",
+    "description": "The chain holds denoise, gate, pitch correction, EQ, de-esser, compressor, saturation, ensemble, delay, reverb and limiter. Each is a full plugin of its own: click its tile to open its controls, or switch it off.\n\nA single switch moves between Live, with low latency for singing, and Recording, with better quality for mixing. Your sound stays the same either way.",
+    "features": [
+      "Eleven modules in one window",
+      "Includes pitch correction, EQ and reverb",
+      "Presets for rap, pop, rock and speech",
+      "Live and Recording modes",
+      "Total latency shown and reported to the host"
+    ],
+    "categories": [
+      "Vocals",
+      "Effects",
+      "Pitch",
+      "Dynamics"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "Even in Live mode, pitch correction adds about 20 ms of latency. Switch it off if that bothers you while singing.",
+      "The order of the modules is fixed."
+    ],
+    "goodFor": [
+      "A rap or pop vocal finished in one place",
+      "A podcast voice with room noise and uneven level",
+      "Singing through effects while you record"
+    ],
+    "controls": [
+      {
+        "name": "Vocal Denoise Strength",
+        "does": "Removes more of the noise behind the voice."
+      },
+      {
+        "name": "Vocal Gate Threshold",
+        "does": "Raises the level the voice must reach to open the gate."
+      },
+      {
+        "name": "Tune Speed",
+        "does": "Pulls notes into tune more slowly and gently."
+      },
+      {
+        "name": "De-Esser Range",
+        "does": "Lets the de-esser turn sharp s sounds down further."
+      },
+      {
+        "name": "Vocal Compressor Ratio",
+        "does": "Holds loud notes down harder."
+      },
+      {
+        "name": "Reverb 2 Mix",
+        "does": "Adds more reverb around the voice."
+      },
+      {
+        "name": "Vocal Limiter Gain",
+        "does": "Pushes the voice harder into the limiter for more level."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-vocal-strip"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a row of eleven module tiles on top and the pitch correction module open below, with a tuning meter, knobs and a small keyboard.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "The chain, with pitch correction open."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The FH Vocal Strip window: a row of module tiles above the controls of the selected module.",
+      "credit": "Klang",
+      "caption": "Its light colours, with the modules in a row"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Tuned voice",
+      "listen": "Each sung note snaps to the B flat minor scale.",
+      "set": [
+        "Tune On=On",
+        "Tune Key=Bb",
+        "Tune Scale=Minor",
+        "Tune Speed=0 ms"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Voice with space",
+      "listen": "A plate reverb trails after each phrase.",
+      "set": [
+        "Reverb 2 On=On",
+        "Reverb 2 Room Type=Plate",
+        "Reverb 2 Mix=40 %",
+        "Reverb 2 Decay=3.00 s"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 3,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Many voices",
+      "listen": "The single singer is spread into several detuned voices.",
+      "set": [
+        "Ensemble On=On",
+        "Ensemble Voices=8",
+        "Ensemble Detune=70 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 6,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

@@ -4,17 +4,24 @@
 
 **A mastering limiter with six styles, true peak limiting and loudness metering.**
 
-![A dark limiter window with a red scrolling level history, a round loudness meter at the right and a row of knobs with a large Gain knob below.](<1/media/fh-limiter-2-0.webp>)
+![A dark window with red accents: a scrolling level history with red gain reduction, a round loudness meter at the right, a large Gain knob and a row of smaller knobs.](<2/media/window.webp>)
 
-*Level history and loudness meter at work.*
+*Red dips in the history show what is turned down; the loudness meter is at the right.*
 
-![The FH Limiter 2 window: a scrolling level history and a round loudness meter above red knobs.](<1/media/fh-limiter-2.webp>)
+![A light window with a white level history, a red-ringed loudness meter at the right and red knobs in a row below.](<2/media/window-2.webp>)
+
+*Set a target under the loudness meter and press Learn to find the gain.*
 
 For the last step on a mix, or for catching peaks on drums, bass and voice. You raise the gain, set the ceiling, and watch the loudness meter and a scrolling picture of what is being turned down.
 
 Six styles change how the limiter lets go, from clean to forceful. Before it you can lift quiet passages, bring out drum hits or round off peaks with a soft clipper, and a Learn button listens to the input and sets the gain for a target loudness.
 
 True peak limiting watches the peaks between samples. Oversampling, dither and a listen mode at matched level are there for the final export.
+
+## Hear it
+
+- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The peaks are held down, and what lies between them gets louder. Set to: Gain 15 dB, Style Aggressive, Release 80 ms.
+- **Solo voice**: [without it](<2/media/solo-voice-before.flac>), [with it](<2/media/solo-voice.flac>). The quiet words come up towards the loud ones. Set to: Gain 18 dB, Upward 10 dB, Style Dynamic.
 
 ## Good for
 
@@ -31,6 +38,18 @@ True peak limiting watches the peaks between samples. Oversampling, dither and a
 - Upward compression, transient boost and soft clip
 - Dither with noise shaping
 - Unity listen to hear only what limiting changes
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Gain | Drives the sound harder into the limiter, making it louder. |
+| Ceiling | Raises the highest level the output may reach. |
+| Style | Changes how the limiter lets go, from clean to forceful. |
+| Release | Makes the limiter take longer to let go. |
+| Upward | Lifts the quiet passages. |
+| Transients | Brings out drum hits. |
+| Soft Clip | Rounds off peaks before the limiter. |
 
 ## Facts
 
@@ -49,7 +68,7 @@ True peak limiting watches the peaks between samples. Oversampling, dither and a
 | Looked at for what it does | A reviewer, version 0.1.2 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 45 MB |
-| Package | `klang/fh-limiter-2`, revision 1 |
+| Package | `klang/fh-limiter-2`, revision 2 |
 
 ## Before it is installed
 

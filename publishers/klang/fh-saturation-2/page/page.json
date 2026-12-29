@@ -1,0 +1,142 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Saturation 2",
+    "maker": "Faderhaus",
+    "tagline": "Saturation in up to six frequency bands, each with its own style and tone.",
+    "summary": "For warmth, density or outright dirt exactly where you want it. You split the sound into bands, give each a style such as tube, tape or fuzz-like folding, and drive the mids hard while the bass stays clean.",
+    "description": "Every band has its own drive, mix, level, pan and a small tone section. A dynamics control gives back some of the punch that saturation takes away, or squeezes further, and a tuned feedback loop can make a band howl.\n\nAuto gain keeps the loudness in check so you can judge the colour. It works in left and right or mid and side, with optional oversampling.",
+    "features": [
+      "Up to six bands with adjustable crossovers",
+      "Tube, tape, transistor, diode, fold and clip",
+      "Dynamics and tuned feedback for each band",
+      "Tone controls for each band",
+      "Left and right or mid and side",
+      "Auto gain and oversampling up to 4x"
+    ],
+    "categories": [
+      "Saturation",
+      "Distortion"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "With much feedback a band can get loud quickly. Raise it slowly."
+    ],
+    "goodFor": [
+      "Bass that has to be heard on small speakers",
+      "A drum bus that needs to sound thicker",
+      "A vocal that wants some warmth and presence",
+      "A synth line to be broken up on purpose"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Drive",
+        "does": "Saturates the first band harder."
+      },
+      {
+        "name": "Band 1 Style",
+        "does": "Chooses the colour: tube, tape, transistor, diode, fold or clip."
+      },
+      {
+        "name": "Bands",
+        "does": "Splits the sound into more frequency bands."
+      },
+      {
+        "name": "Crossover 1",
+        "does": "Moves the split between the first two bands higher."
+      },
+      {
+        "name": "Band 1 Dynamics",
+        "does": "Gives back punch one way, squeezes further the other."
+      },
+      {
+        "name": "Band 1 Feedback",
+        "does": "Makes the band ring until it can howl."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the saturated sound over the clean one."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-saturation-2"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with red accents: three frequency bands labelled tube, tape and transistor, the middle one selected, with a large drive knob, smaller knobs and a transfer curve below.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "Click a band above to set its style, drive and tone below."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A light window with three frequency bands on top, a red drive knob, small knobs for dynamics, feedback and tone, and the transfer curve at the right.",
+      "credit": "Klang",
+      "caption": "The curve at the bottom right shows how the chosen style bends the signal."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The hits turn thicker and dirtier.",
+      "set": [
+        "Bands=1",
+        "Band 1 Style=Tape",
+        "Band 1 Drive=80 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Dry bass",
+      "listen": "The clean bass gains a gritty edge.",
+      "set": [
+        "Bands=1",
+        "Band 1 Style=Transistor",
+        "Band 1 Drive=75 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Folded synth",
+      "listen": "The wave is folded, for a dirt close to fuzz.",
+      "set": [
+        "Bands=1",
+        "Band 1 Style=Fold",
+        "Band 1 Drive=65 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 5.45,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

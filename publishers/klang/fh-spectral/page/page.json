@@ -1,0 +1,123 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH Spectral",
+    "maker": "Faderhaus",
+    "tagline": "A spectral compressor that tames harsh spots band by band.",
+    "summary": "For smoothing a sharp vocal, a ringing snare or a crowded mix without turning the whole thing down. It listens in up to 64 bands and lowers only the ones that poke out.",
+    "description": "It can react to level, like a compressor, or to resonances that stand above their neighbours. It can also lift quiet detail from below, and two small EQs set where it listens hardest and how the result is balanced.\n\nYou can limit it to one part of the spectrum, let it learn that part by listening, and press Delta to hear only what it takes away.",
+    "features": [
+      "Up to 64 bands, with no phase shift",
+      "Downward and upward compression",
+      "Level or resonance detection",
+      "Sidechain EQ and output EQ",
+      "Stereo, mid and side modes",
+      "Delta, solo and Learn"
+    ],
+    "categories": [
+      "Spectral",
+      "Compressor",
+      "Dynamics"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "An early version, numbered 0.1.",
+      "It adds about 43 ms of latency at 48 kHz, so it is for mixing and not for playing live."
+    ],
+    "goodFor": [
+      "A vocal with sharp, piercing moments",
+      "Cymbals or guitars that ring in one spot",
+      "A mix where quiet detail gets buried",
+      "A dull recording with a few loud resonances"
+    ],
+    "controls": [
+      {
+        "name": "Down Threshold",
+        "does": "Turning it up means only stronger peaks are lowered."
+      },
+      {
+        "name": "Down Ratio",
+        "does": "Lowers the bands that poke out more firmly."
+      },
+      {
+        "name": "Max Cut",
+        "does": "Allows each band to be lowered further."
+      },
+      {
+        "name": "Detection",
+        "does": "Chooses reacting to level or to resonances above their neighbours."
+      },
+      {
+        "name": "Up Ratio",
+        "does": "Lifts quiet detail from below more strongly."
+      },
+      {
+        "name": "Delta",
+        "does": "Lets you hear only what is taken away."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the processed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-spectral"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with green accents: a spectrum with two dashed thresholds and region edges, green bars for the cut in each band, two small EQ curves and knobs below.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "The green bars under the spectrum show how far each band is turned down."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A light window with a green spectrum and two dashed thresholds, gain change bars, a green sidechain EQ and blue output EQ, and ringed knobs below.",
+      "credit": "Klang",
+      "caption": "The two small EQs set where it listens hardest and how the result is balanced."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Levelled voice",
+      "listen": "Loud tones sink and quiet ones rise until they lie closer together.",
+      "program": "Creative - Spectral Flatten",
+      "set": [
+        "Mix=50 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Studio drums",
+      "listen": "Quiet detail between the hits is lifted.",
+      "program": "Drums - Open Up Drums",
+      "set": [
+        "Up Ratio=3.00 :1",
+        "Max Boost=18.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
+}

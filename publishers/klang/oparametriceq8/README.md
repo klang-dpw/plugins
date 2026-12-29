@@ -2,13 +2,11 @@
 
 # OParametricEQ8
 
-**An eight band equaliser with snapshots and one fader for the depth of it all.**
+**An eight band equalizer with snapshots and one fader for the depth of it all.**
 
-![The OParametricEQ8 window with eight numbered points on a curve over a spectrum, a column of knobs for each band, a depth fader at the left and output faders at the right.](<1/media/oparametriceq8-0.webp>)
+![The OParametricEQ8 window with eight numbered points on a curve over a spectrum, a column of knobs for each band, a depth fader at the left and output faders at the right.](<2/media/window.webp>)
 
 *All eight bands over a live spectrum*
-
-![The OParametricEQ8 window: a dark response graph in a light grey panel, with eight band columns below it.](<1/media/oparametriceq8.webp>)
 
 For direct, hands-on tone shaping on any track. Each of eight bands can be a pass, shelf, peak or notch, with its knobs always in view under the curve and the spectrum.
 
@@ -16,11 +14,16 @@ It began as a plugin from 2006 to 2011 and has been written anew for current for
 
 Eight snapshots hold complete settings to compare and copy, and there are separate or linked output faders for left and right. It adds no latency.
 
+## Hear it
+
+- **Brighter drums**: [without it](<2/media/brighter-drums-before.flac>), [with it](<2/media/brighter-drums.flac>). The top of the kit is lifted. Set to: A2 Type High shelf, A2 Freq 3 kHz, A2 Gain +10 dB, A2 Q 0.7.
+- **Narrowed mix**: [without it](<2/media/narrowed-mix-before.flac>), [with it](<2/media/narrowed-mix.flac>). The low end and top fall away, leaving the middle. Set to: A1 Type High-pass, A1 Freq 180 Hz, A2 Type Low-pass, A2 Freq 4.5 kHz.
+
 ## Good for
 
 - Surgical notches on a ringing drum
 - Comparing several curves on a vocal
-- Easing a whole EQ setting up or down in a mix
+- Easing a whole EQ setting up or down
 - Broad tone shaping on synths and guitars
 
 ## What it offers
@@ -31,6 +34,15 @@ Eight snapshots hold complete settings to compare and copy, and there are separa
 - Eight snapshots to compare
 - Spectrum before or after the EQ
 - No latency
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| A1 Freq | Moves the first band higher up the spectrum. |
+| A1 Gain | Boosts the range around the first band. |
+| A1 Q | Narrows the first band. |
+| A Depth | Makes every band's boost or cut stronger. |
 
 ## Facts
 
@@ -51,7 +63,7 @@ Eight snapshots hold complete settings to compare and copy, and there are separa
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 11 MB |
-| Package | `klang/oparametriceq8`, revision 1 |
+| Package | `klang/oparametriceq8`, revision 2 |
 
 ## Before it is installed
 

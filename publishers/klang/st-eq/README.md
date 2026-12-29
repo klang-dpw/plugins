@@ -2,19 +2,22 @@
 
 # ST EQ
 
-**A 24 band equaliser with dynamic bands and linear phase when you need it.**
+**A 24 band equalizer with dynamic bands and linear phase when you need it.**
 
-![The ST EQ window with a low cut, a dynamic bell and a high shelf drawn over a live spectrum, and a panel of controls for the chosen band.](<1/media/st-eq-0.webp>)
+![The ST EQ window with a low cut, a dynamic bell and a high shelf drawn over a live spectrum, and a panel of controls for the chosen band.](<2/media/window.webp>)
 
 *A vocal preset with a spectral band taming resonances*
-
-![The ST EQ window: a large dark frequency graph with an analyser, a preset bar on top and mode settings along the bottom.](<1/media/st-eq.webp>)
 
 For shaping anything from a single voice to a whole mix. Drag bands on a large curve over a live spectrum, and let any bell, shelf or tilt band react to the level of the music.
 
 Bands can sit on the left, right, middle or sides, and cuts go from gentle to brickwall. A spectral mode works on each frequency inside a band, which tames resonances that come and go. Run it with zero latency, natural phase or linear phase.
 
 You can sketch a curve, match the tone of a reference, and see where this track crowds others that also have ST plugins on them.
+
+## Hear it
+
+- **Rock mix**: [without it](<2/media/rock-mix-before.flac>), [with it](<2/media/rock-mix.flac>). More weight down low and more top. Set to: Band 1 Used On, Band 1 Frequency 90 Hz, Band 1 Gain +10 dB, Band 1 Q 0.7, Band 2 Used On, Band 2 Frequency 6 kHz, Band 2 Gain +10 dB, Band 2 Q 0.5.
+- **Sung voice**: [without it](<2/media/sung-voice-before.flac>), [with it](<2/media/sung-voice.flac>). Less around 300 Hz, more around 4 kHz. Set to: Band 1 Used On, Band 1 Frequency 300 Hz, Band 1 Gain -8 dB, Band 2 Used On, Band 2 Frequency 4 kHz, Band 2 Gain +7 dB, Band 2 Q 0.7.
 
 ## Good for
 
@@ -31,6 +34,17 @@ You can sketch a curve, match the tone of a reference, and see where this track 
 - Stereo, left, right, mid or side per band
 - EQ sketch and EQ match
 - Spectrum analyser that shows clashes between tracks
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Band 1 Frequency | Moves the band higher up the spectrum. |
+| Band 1 Gain | Boosts the band's part of the spectrum. |
+| Band 1 Q | Makes the band narrower. |
+| Band 1 Dynamic Range | Lets the band boost further as the level reacts. |
+| Gain Scale | Makes every band's boost and cut stronger together. |
+| Output Gain | Raises the level after the equalizer. |
 
 ## Facts
 
@@ -50,7 +64,7 @@ You can sketch a curve, match the tone of a reference, and see where this track 
 | Looked at for what it does | A reviewer, version 0.2.9 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 40 MB |
-| Package | `klang/st-eq`, revision 1 |
+| Package | `klang/st-eq`, revision 2 |
 
 ## Before it is installed
 

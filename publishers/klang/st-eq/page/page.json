@@ -1,0 +1,123 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ST EQ",
+    "maker": "Stokarski Studios",
+    "tagline": "A 24 band equalizer with dynamic bands and linear phase when you need it.",
+    "summary": "For shaping anything from a single voice to a whole mix. Drag bands on a large curve over a live spectrum, and let any bell, shelf or tilt band react to the level of the music.",
+    "description": "Bands can sit on the left, right, middle or sides, and cuts go from gentle to brickwall. A spectral mode works on each frequency inside a band, which tames resonances that come and go. Run it with zero latency, natural phase or linear phase.\n\nYou can sketch a curve, match the tone of a reference, and see where this track crowds others that also have ST plugins on them.",
+    "features": [
+      "Up to 24 bands with 10 shapes",
+      "Dynamic and spectral bands with external sidechain",
+      "Zero latency, natural phase and linear phase modes",
+      "Stereo, left, right, mid or side per band",
+      "EQ sketch and EQ match",
+      "Spectrum analyser that shows clashes between tracks"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Mastering",
+      "Stereo"
+    ],
+    "notes": [
+      "An early version, 0.2.9.",
+      "Linear phase and spectral bands add latency.",
+      "The view of other tracks works only when the host runs the ST plugins in the same process."
+    ],
+    "goodFor": [
+      "Vocals with resonances that come and go",
+      "Cleaning up low end rumble on any track",
+      "Mastering moves that call for linear phase",
+      "Making room between instruments that fight"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Frequency",
+        "does": "Moves the band higher up the spectrum."
+      },
+      {
+        "name": "Band 1 Gain",
+        "does": "Boosts the band's part of the spectrum."
+      },
+      {
+        "name": "Band 1 Q",
+        "does": "Makes the band narrower."
+      },
+      {
+        "name": "Band 1 Dynamic Range",
+        "does": "Lets the band boost further as the level reacts."
+      },
+      {
+        "name": "Gain Scale",
+        "does": "Makes every band's boost and cut stronger together."
+      },
+      {
+        "name": "Output Gain",
+        "does": "Raises the level after the equalizer."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-eq"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ST EQ window with a low cut, a dynamic bell and a high shelf drawn over a live spectrum, and a panel of controls for the chosen band.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "A vocal preset with a spectral band taming resonances"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Rock mix",
+      "listen": "More weight down low and more top.",
+      "set": [
+        "Band 1 Used=On",
+        "Band 1 Frequency=90.0 Hz",
+        "Band 1 Gain=10.00 dB",
+        "Band 1 Q=0.70",
+        "Band 2 Used=On",
+        "Band 2 Frequency=6.00 kHz",
+        "Band 2 Gain=10.00 dB",
+        "Band 2 Q=0.50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e.flac",
+          "sha256": "85c6b54cc79b02e5b32911dfd866e040f6e54c76970a187b359bfe3bbe4b863e"
+        },
+        "from": 4,
+        "seconds": 7,
+        "bpm": 130,
+        "credit": "bainmack (CC0)"
+      }
+    },
+    {
+      "title": "Sung voice",
+      "listen": "Less around 300 Hz, more around 4 kHz.",
+      "set": [
+        "Band 1 Used=On",
+        "Band 1 Frequency=300 Hz",
+        "Band 1 Gain=-8.00 dB",
+        "Band 2 Used=On",
+        "Band 2 Frequency=4.00 kHz",
+        "Band 2 Gain=7.00 dB",
+        "Band 2 Q=0.70"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

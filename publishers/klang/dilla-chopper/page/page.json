@@ -1,0 +1,113 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Dilla Chopper",
+    "maker": "Vibe Audio",
+    "tagline": "Chops what you play through it into 16 slices and shuffles them in time.",
+    "summary": "For turning a loop into a new one while it plays. It cuts the last bar, or the last two or four, into 16 slices and plays them back in a new order, in time with the song.",
+    "description": "The 16 pads along the bottom are the steps of a bar, and each shows the slice it plays. Click a pad to silence its step. Randomness decides how many steps are rearranged, and each position of the fader always gives the same order, so a groove you like can be found again.\n\nSwing pushes every other step late, Choke cuts the slices short, and Feedback adds an echo in time with the song. Warmth rounds off the top, lifts the low end and adds some grit.",
+    "features": [
+      "16 pads that show and silence each step",
+      "A Randomness fader whose positions always repeat",
+      "Slices from the last one, two or four bars",
+      "Swing, choke and a tempo-synced echo",
+      "Warmth with old sampler grit",
+      "Dry/wet, input and output levels"
+    ],
+    "categories": [
+      "Rhythm",
+      "Lo-fi",
+      "Effects"
+    ],
+    "notes": [
+      "With the song stopped it keeps chopping at the song’s tempo.",
+      "Its slices come from what has just played, so the first bar has little to choose from.",
+      "The same slice can turn up more than once in a bar, and others not at all."
+    ],
+    "goodFor": [
+      "A sample loop that needs a new order",
+      "A straight loop that needs some late swing",
+      "Fills, by moving the Randomness fader",
+      "Stuttering drum breaks"
+    ],
+    "controls": [
+      {
+        "name": "Randomness",
+        "does": "Rearranges more of the steps in each bar."
+      },
+      {
+        "name": "Loop Length",
+        "does": "Takes the slices from a longer stretch of what has played."
+      },
+      {
+        "name": "Dilla Swing",
+        "does": "Pushes every other step later."
+      },
+      {
+        "name": "Choke Gate",
+        "does": "Cuts the slices shorter."
+      },
+      {
+        "name": "MPC Warmth",
+        "does": "Rounds off the top, lifts the lows and adds grit."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Brings in more of the chopped sound over the original."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Phillmeeh/dilla-chopper"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A brushed metal window with wooden sides: input and output knobs, an amber VU meter, a tall Randomness fader, five black knobs and a dark strip of 16 amber pads with large numbers.",
+      "credit": "Vibe Audio (AGPL-3.0)",
+      "caption": "The number on each of the 16 pads is the slice that step plays."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Dry drum groove",
+      "listen": "The hits come back in a new order.",
+      "set": [
+        "Randomness=80 %",
+        "Choke Gate=4.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 8,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Chopped bass",
+      "listen": "The bass line is reshuffled and swung.",
+      "set": [
+        "Randomness=75 %",
+        "Dilla Swing=8.0",
+        "MPC Warmth=7.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 8,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
+}

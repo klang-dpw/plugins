@@ -4,21 +4,25 @@
 
 **A guitar rack of detune, delay and two reverbs, each on one big knob.**
 
-![A wide rack panel with four large knobs outlined in yellow, red, blue and purple and a Juice Factory logo with a preset display at the right.](<1/media/juice-factory-0.webp>)
+![A wide rack panel with four large knobs outlined in yellow, red, blue and purple and a Juice Factory logo with a preset display at the right.](<2/media/window.webp>)
 
 *The low shape with the first preset.*
 
-![The taller shape with a preset display and buttons above four large coloured knobs, all four effects on.](<1/media/juice-factory-1.webp>)
+![The taller shape with a preset display and buttons above four large coloured knobs, all four effects on.](<2/media/window-2.webp>)
 
 *The tall shape, all four effects running in parallel.*
-
-![The Juice Factory window: a black rack panel with four large coloured knobs and a logo block holding the preset display and buttons.](<1/media/juice-factory.webp>)
 
 For giving a guitar width and space quickly. Four effects with fruit names sit side by side, each with one large knob for how much you hear, and they run one after the other or in parallel.
 
 Lemon Twist widens with two detuned voices, Cherry Echo goes from dirty tape repeats to clean ones, in time with the song or free, Blueberry Hall is a room up to a cathedral, and Grape Escape hangs a long moving pad with optional shimmer behind your playing.
 
 Click the middle of a knob to switch an effect on or off, or hold it to open its settings on a small display with a number pad. Eight presets get you started, and you can save your own.
+
+## Hear it
+
+- **Wide guitar**: [without it](<2/media/bouncing-echoes-before.flac>), [with it](<2/media/wide-guitar.flac>). The guitar spreads out to both sides. Set to: Lemon Mix 80 %, Lemon Pitch L +22 ct, Lemon Pitch R -22 ct, Cherry Off, Blueberry Off.
+- **Bouncing echoes**: [without it](<2/media/bouncing-echoes-before.flac>), [with it](<2/media/bouncing-echoes.flac>). Repeats bounce from side to side after the notes. Set to: Cherry Mix 45 %, Cherry Mode Ping-Pong, Cherry Feedback 55 %, Lemon Off, Blueberry Off.
+- **Shimmer pad**: [without it](<2/media/shimmer-pad-before.flac>), [with it](<2/media/shimmer-pad.flac>). A long shimmering pad grows behind the playing. Set to: Grape On, Grape Mix 50 %, Grape Shimmer 60 %, Lemon Off, Cherry Off, Blueberry Off.
 
 ## Good for
 
@@ -34,6 +38,18 @@ Click the middle of a knob to switch an effect on or off, or hold it to open its
 - Shimmer on the ambient reverb
 - Eight factory presets and your own
 - Two window shapes, resizable
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Lemon Mix | Brings in more of the two detuned voices. |
+| Cherry Mix | Makes the echoes louder. |
+| Cherry Feedback | Makes the echoes repeat more times. |
+| Blueberry Mix | Brings in more of the hall reverb. |
+| Blueberry Decay | Lets the hall ring longer. |
+| Grape Mix | Brings the long moving pad further forward. |
+| Grape Shimmer | Adds more shimmer to the pad. |
 
 ## Facts
 
@@ -54,7 +70,7 @@ Click the middle of a knob to switch an effect on or off, or hold it to open its
 | Looked at for what it does | A reviewer, version 1.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 57 MB |
-| Package | `klang/juice-factory`, revision 1 |
+| Package | `klang/juice-factory`, revision 2 |
 
 ## Before it is installed
 

@@ -2,9 +2,11 @@
 
 # Aether Exciter
 
-**A two channel exciter that adds bright harmonics beside your dry sound.**
+**A two-channel exciter that adds bright harmonics beside your dry sound.**
 
-![The Aether Exciter window: a wide black rack panel with two rows of knobs for drive, filter, limiter and mix, two segmented meters, and Stereo Link and Bypass buttons.](<1/media/aether-stereo-exciter.webp>)
+![A wide black rack panel. Two rows of black knobs, one per channel, grouped as drive, filter, limiter and mix. Two white segmented meters sit on the right, with round Stereo Link and Bypass buttons at the far right.](<2/media/window.webp>)
+
+*Each channel has its own row of knobs; the two meters on the right show the output.*
 
 For bringing presence and air to dull material. It filters off the upper part of the signal, distorts it into new harmonics, holds those in check with a limiter and mixes them back with the untouched sound.
 
@@ -12,9 +14,14 @@ Frequency sets where the new harmonics start, Drive how hard they are made, and 
 
 There are two rows of controls, one for each side. With Stereo Link on, the top row runs both. The panel is drawn like a rack unit, with a segmented output meter for each channel.
 
+## Hear it
+
+- **Solo voice**: [without it](<2/media/solo-voice-before.flac>), [with it](<2/media/solo-voice.flac>). The voice gains a bright edge above the dry sound. Set to: Tune 1 3200 Hz, Drive 1 18 dB, Mix 1 65 %, Air 1 50 %.
+- **Dry drum groove**: [without it](<2/media/dry-drum-groove-before.flac>), [with it](<2/media/dry-drum-groove.flac>). The hats and snare gain more top. Set to: Tune 1 5000 Hz, Drive 1 18 dB, Mix 1 75 %, Air 1 60 %.
+
 ## Good for
 
-- Vocals that need presence without an equaliser
+- Vocals that need presence without an equalizer
 - Dull drum loops that want some shine
 - An old recording that has lost its top
 
@@ -26,6 +33,17 @@ There are two rows of controls, one for each side. With Stereo Link on, the top 
 - Separate or linked channels
 - Output meters
 - Bypass
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Tune 1 | Raises the frequency where the new harmonics start. |
+| Drive 1 | Makes the harmonics harder, so the added brightness grows stronger. |
+| Mix 1 | Brings more of the added harmonics into what you hear. |
+| Air 1 | Changes the colour of the added harmonics. |
+| Contour 1 | Shapes the colour of the new harmonics. |
+| Limiter Threshold 1 | Lets the added harmonics get louder before the limiter holds them. |
 
 ## Facts
 
@@ -43,7 +61,7 @@ There are two rows of controls, one for each side. With Stereo Link on, the top 
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 10 MB |
-| Package | `klang/aether-exciter`, revision 1 |
+| Package | `klang/aether-exciter`, revision 2 |
 
 ## Before it is installed
 

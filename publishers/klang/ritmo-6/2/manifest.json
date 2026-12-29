@@ -1,0 +1,332 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ritmo-6",
+  "revision": 2,
+  "product": {
+    "name": "Ritmo-6",
+    "maker": "Geranium",
+    "tagline": "A six-voice drum machine with the looks and loose timing of an old rhythm box.",
+    "summary": "For beats that lean and wobble a little, like early electronic drum machines. Six voices play on a sixteen-step grid, each with its own choice of sound engine, its own loop length and its own share of the effects.",
+    "description": "A voice can use one of three kinds of synthesized drum or play a WAV file of yours. Probability, repeated hits, nudge and drift keep a pattern from sounding the same every time round, and uneven loop lengths let parts cross each other.\n\nBehind the front panel are a phaser, distortion, delay and spring reverb. Sixteen patterns can be chained into a song, and each voice has a separate dry output for mixing in your DAW.",
+    "features": [
+      "Six voices, four sound engines",
+      "Sixteen patterns with chaining",
+      "Accent, probability, repeats, swing and nudge",
+      "A sample player for your own WAV files",
+      "Phaser, distortion, delay and spring reverb",
+      "Six separate outputs beside the stereo mix"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer",
+      "Synthesizer"
+    ],
+    "notes": [
+      "No Audio Unit, so Logic Pro and GarageBand can’t load it.",
+      "The maker considers it finished and plans no further major work.",
+      "If you press Download after its update check finds a newer version, it fetches that release’s files from GitHub into your Downloads folder. It does not install them."
+    ],
+    "goodFor": [
+      "Vintage rhythm box beats under a song",
+      "Polymetric patterns for ambient or experimental pieces",
+      "Playing your own one-shots as a drum kit",
+      "Sketching a groove before the rest is written"
+    ],
+    "controls": [
+      {
+        "name": "A Tone Tune",
+        "does": "Raises the pitch of voice A's tone."
+      },
+      {
+        "name": "A Tone Decay",
+        "does": "Lets voice A's tone ring longer."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays the off-beats for a looser groove."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented hits stand out louder."
+      },
+      {
+        "name": "Sound Drift",
+        "does": "Lets the sound vary more from hit to hit."
+      },
+      {
+        "name": "B Spring Send",
+        "does": "Sends more of voice B into the spring reverb."
+      },
+      {
+        "name": "B Delay Send",
+        "does": "Sends more of voice B into the delay."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.geraniumproduction.be/ritmo6",
+    "manual": "https://github.com/CedricLawde/RITMO-6/blob/v3.3.0/manual/user-manual-ritmo6.png",
+    "source": "https://github.com/CedricLawde/RITMO-6",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Ap910K6B0HQ",
+        "title": "Drum rows of different lengths run against each other, with notes",
+        "by": "Geranium Production",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/CedricLawde/RITMO-6/blob/v3.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "9394babf61bd27a44ff362a7caaa35582f6c90db49340ffcee0b2624c7c6f445",
+      "bytes": 73076,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 735,
+      "alt": "A cream-edged drum machine with six rows of orange step buttons, pan and mute controls at the left and a narrow sound section at the right.",
+      "caption": "The front panel with a pattern on the grid.",
+      "credit": "Geranium (GPL-3.0)"
+    },
+    {
+      "sha256": "ddabed2447d800a1ecc9f0903f9ffd1ab7d227fa3c63fd655eb6aa41eb6f0c60",
+      "bytes": 70962,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 735,
+      "alt": "The same drum machine with one voice’s sample player open at the right, showing its knobs and a green waveform.",
+      "caption": "A voice playing a sample of its own.",
+      "credit": "Geranium (GPL-3.0)"
+    },
+    {
+      "sha256": "1b86ac2d773683329db6666911cd798a59f4b87a24224592e1c65da61470f2ba",
+      "bytes": 53060,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1260,
+      "height": 735,
+      "alt": "Four effect strips side by side for phaser, distortion, delay and spring reverb, with the voices’ sends at the right.",
+      "caption": "The effects behind the front panel.",
+      "credit": "Geranium (GPL-3.0)"
+    },
+    {
+      "sha256": "6df22bfda42c6811f6b38fc6aec96c96eaf0d92dae940f822d42be49a8633b37",
+      "bytes": 405176,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 460800,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry beat",
+      "alt": "The six voices played as a simple beat.",
+      "plugin": "Ritmo-6",
+      "version": "3.3.0",
+      "settings": null,
+      "matched": true,
+      "before": null,
+      "notes": "369785025c49674cc26358a1f155a86c467a67a9946a0d32b7f720aa964b0289"
+    },
+    {
+      "sha256": "369785025c49674cc26358a1f155a86c467a67a9946a0d32b7f720aa964b0289",
+      "bytes": 389,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "eafa181b7c25d6f7c267d3a6f1cecb30edd1623a5dfb20afb225b2ec75556123",
+      "bytes": 435342,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 375652,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Echoed backbeat",
+      "alt": "One voice trails off into delay and spring reverb.",
+      "plugin": "Ritmo-6",
+      "version": "3.3.0",
+      "settings": "B Spring Send 80%, B Delay Send 70%, Delay Feedback 60%",
+      "matched": true,
+      "before": null,
+      "notes": "e98b2a72093b9afa88ed86ba517d6b97baa43d0c6b41f6e2936212fdd216a3c9",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "109741507",
+            "name": "B Spring Send",
+            "value": 0.8,
+            "says": "80%"
+          },
+          {
+            "id": "109290798",
+            "name": "B Delay Send",
+            "value": 0.7000000000000001,
+            "says": "70%"
+          },
+          {
+            "id": "843884892",
+            "name": "Delay Feedback",
+            "value": 0.6,
+            "says": "60%"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "5269746d6f3652687974686d53796e31"
+      }
+    },
+    {
+      "sha256": "e98b2a72093b9afa88ed86ba517d6b97baa43d0c6b41f6e2936212fdd216a3c9",
+      "bytes": 133,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "3.3.0",
+    "tag": "v3.3.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Ritmo-6",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Ritmo-6.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 15688986,
+        "reportedVersion": "3.3.0",
+        "components": [
+          {
+            "nativeId": "com.geranium.ritmo6",
+            "name": "Ritmo-6",
+            "plugin": "Ritmo-6"
+          }
+        ]
+      },
+      {
+        "name": "Ritmo-6.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 15688986,
+        "reportedVersion": "3.3.0",
+        "components": [
+          {
+            "nativeId": "5269746d6f3652687974686d53796e31",
+            "name": "Ritmo-6",
+            "plugin": "Ritmo-6"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 37574943,
+          "sha256": "be9a3a9041c8b6d01c859822e8bd0c7919ae526df24d28cfe6404d01f8f1a2df",
+          "url": "https://github.com/CedricLawde/RITMO-6/releases/download/v3.3.0/Ritmo-6-3.3.0-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Ritmo-6.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Ritmo-6.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "3.3.0",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "It asks GitHub for the latest release only when you press the button on its About page.",
+          "details": {
+            "when": "when-asked"
+          }
+        },
+        {
+          "kind": "brings.installer",
+          "tell": "page",
+          "what": "If you press Download after its update check finds a newer version, it fetches that release’s files from GitHub into your Downloads folder. It does not install them.",
+          "details": {
+            "when": "when-asked"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/CedricLawde/RITMO-6",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/CedricLawde/RITMO-6"
+      }
+    ]
+  }
+}

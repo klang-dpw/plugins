@@ -1,0 +1,120 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "FH EQ 2",
+    "maker": "Faderhaus",
+    "tagline": "A parametric EQ with up to 12 bands you drag on the spectrum, static or dynamic.",
+    "summary": "For cleaning up and shaping a voice, a drum bus or a whole mix. You place bands straight on the display, and any bell or shelf can be made to move only when the music gets loud or quiet in that range.",
+    "description": "Each band can work on both channels, the middle or the sides, so you can brighten the edges of a mix and leave the centre alone. Cuts go from gentle to very steep, and a band can be heard on its own while you hunt for a problem.\n\nThere is a mode without delay for tracking and a linear phase mode for mixing. A large analyzer with freeze, a heatmap and a note ruler shows where the sound sits.",
+    "features": [
+      "Up to 12 bands, with cuts up to 96 dB per octave",
+      "Dynamic bells and shelves, with external sidechain",
+      "Stereo, mid or side for each band",
+      "No latency or linear phase",
+      "Analyzer with freeze, heatmap and note ruler",
+      "Auto gain, solo and A/B"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "Linear phase mode adds latency, more at higher quality settings."
+    ],
+    "goodFor": [
+      "A vocal that turns harsh only now and then",
+      "A bass that should step aside for the kick",
+      "A mix bus with mud in the low mids",
+      "Wider highs by lifting only the sides"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Freq",
+        "does": "Moves the first band higher in pitch."
+      },
+      {
+        "name": "Band 1 Gain",
+        "does": "Boosts the range around the first band; turned down, cuts it."
+      },
+      {
+        "name": "Band 1 Q",
+        "does": "Makes the first band narrower."
+      },
+      {
+        "name": "Band 1 Type",
+        "does": "Chooses bell, shelf, cut, notch or bandpass."
+      },
+      {
+        "name": "Band 1 Channel",
+        "does": "Sets the band to work on stereo, middle or sides."
+      },
+      {
+        "name": "Scale",
+        "does": "Makes all the boosts and cuts stronger."
+      },
+      {
+        "name": "Output",
+        "does": "Makes the result louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-eq-2"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a spectrum and a turquoise curve with four numbered points, a note ruler above, and large knobs with dynamic settings for the chosen band below.",
+      "credit": "Faderhaus (AGPL-3.0)",
+      "caption": "Drag the numbered points on the curve; the chosen band's knobs and dynamics are below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Dry drum groove",
+      "listen": "The top of the kit opens up.",
+      "set": [
+        "Band 1 Used=On",
+        "Band 1 Type=High Shelf",
+        "Band 1 Freq=4.00 kHz",
+        "Band 1 Gain=+9.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Small speaker voice",
+      "listen": "Lows and highs fall away, leaving a narrow voice.",
+      "set": [
+        "Band 1 Used=On",
+        "Band 1 Type=Low Cut",
+        "Band 1 Freq=500 Hz",
+        "Band 2 Used=On",
+        "Band 2 Type=High Cut",
+        "Band 2 Freq=2.80 kHz"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 6,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

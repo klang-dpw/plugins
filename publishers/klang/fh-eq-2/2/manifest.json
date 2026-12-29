@@ -1,0 +1,374 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-eq-2",
+  "revision": 2,
+  "product": {
+    "name": "FH EQ 2",
+    "maker": "Faderhaus",
+    "tagline": "A parametric EQ with up to 12 bands you drag on the spectrum, static or dynamic.",
+    "summary": "For cleaning up and shaping a voice, a drum bus or a whole mix. You place bands straight on the display, and any bell or shelf can be made to move only when the music gets loud or quiet in that range.",
+    "description": "Each band can work on both channels, the middle or the sides, so you can brighten the edges of a mix and leave the centre alone. Cuts go from gentle to very steep, and a band can be heard on its own while you hunt for a problem.\n\nThere is a mode without delay for tracking and a linear phase mode for mixing. A large analyzer with freeze, a heatmap and a note ruler shows where the sound sits.",
+    "features": [
+      "Up to 12 bands, with cuts up to 96 dB per octave",
+      "Dynamic bells and shelves, with external sidechain",
+      "Stereo, mid or side for each band",
+      "No latency or linear phase",
+      "Analyzer with freeze, heatmap and note ruler",
+      "Auto gain, solo and A/B"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "Linear phase mode adds latency, more at higher quality settings."
+    ],
+    "goodFor": [
+      "A vocal that turns harsh only now and then",
+      "A bass that should step aside for the kick",
+      "A mix bus with mud in the low mids",
+      "Wider highs by lifting only the sides"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Freq",
+        "does": "Moves the first band higher in pitch."
+      },
+      {
+        "name": "Band 1 Gain",
+        "does": "Boosts the range around the first band; turned down, cuts it."
+      },
+      {
+        "name": "Band 1 Q",
+        "does": "Makes the first band narrower."
+      },
+      {
+        "name": "Band 1 Type",
+        "does": "Chooses bell, shelf, cut, notch or bandpass."
+      },
+      {
+        "name": "Band 1 Channel",
+        "does": "Sets the band to work on stereo, middle or sides."
+      },
+      {
+        "name": "Scale",
+        "does": "Makes all the boosts and cuts stronger."
+      },
+      {
+        "name": "Output",
+        "does": "Makes the result louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-eq-2"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-eq-2/blob/v1.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Source Sans 3",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "15a309e625694c181e52341189fe089d07f13250e04195846bb0f2d7e083e054",
+      "bytes": 68494,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1440,
+      "height": 900,
+      "alt": "A dark window with a spectrum and a turquoise curve with four numbered points, a note ruler above, and large knobs with dynamic settings for the chosen band below.",
+      "caption": "Drag the numbered points on the curve; the chosen band's knobs and dynamics are below.",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "d845f5e6bd0f87e17e3fad0d33418d3f5331dae53d47dfb24ce035fac496b695",
+      "bytes": 577394,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry drum groove",
+      "alt": "The top of the kit opens up.",
+      "plugin": "FH EQ 2",
+      "version": "1.2.0",
+      "settings": "Band 1 Used On, Band 1 Type High Shelf, Band 1 Freq 4 kHz, Band 1 Gain +9 dB",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "422693357",
+            "name": "Band 1 Used",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "422669674",
+            "name": "Band 1 Type",
+            "value": 2,
+            "says": "High Shelf"
+          },
+          {
+            "id": "422245544",
+            "name": "Band 1 Freq",
+            "value": 0.70625,
+            "says": "4.00 kHz"
+          },
+          {
+            "id": "422259119",
+            "name": "Band 1 Gain",
+            "value": 0.6499999761581421,
+            "says": "+9.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:45713270:50626179"
+      }
+    },
+    {
+      "sha256": "68dbb3a9cfa1486f1a8dfaaa411999c110a806f70992b47930ec6dd8446ecc1f",
+      "bytes": 309699,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "d3cc78ed968854db5bcdc1e0cd383c49873b98b08cc41ed7686faca7e6dadc2d",
+      "bytes": 233380,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Small speaker voice",
+      "alt": "Lows and highs fall away, leaving a narrow voice.",
+      "plugin": "FH EQ 2",
+      "version": "1.2.0",
+      "settings": "Band 1 Used On, Band 1 Type Low Cut, Band 1 Freq 500 Hz, Band 2 Used On, Band 2 Type High Cut, Band 2 Freq 2.8 kHz",
+      "matched": true,
+      "before": "68dbb3a9cfa1486f1a8dfaaa411999c110a806f70992b47930ec6dd8446ecc1f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "422693357",
+            "name": "Band 1 Used",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "422669674",
+            "name": "Band 1 Type",
+            "value": 3,
+            "says": "Low Cut"
+          },
+          {
+            "id": "422245544",
+            "name": "Band 1 Freq",
+            "value": 0.4920540452003479,
+            "says": "500 Hz"
+          },
+          {
+            "id": "451322508",
+            "name": "Band 2 Used",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "451298825",
+            "name": "Band 2 Type",
+            "value": 4,
+            "says": "High Cut"
+          },
+          {
+            "id": "450874695",
+            "name": "Band 2 Freq",
+            "value": 0.664125,
+            "says": "2.80 kHz"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:45713270:50626179"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH EQ 2",
+        "kind": "effect",
+        "presets": {
+          "count": 17,
+          "names": [
+            "Vocals - Clean Up Vocals",
+            "Vocals - Present Vocals",
+            "Vocals - Tame Vocal Sibilance",
+            "Drums - Fresh Snare",
+            "Drums - Kick Punch",
+            "Drums - Tame Cymbals",
+            "Drums - Drum Bus Punch",
+            "Bass - Defined Bass",
+            "Bass - Steady Sub Bass",
+            "Bass - Bass Ducks for Kick",
+            "Bus - Unmud Mix Bus",
+            "Bus - Brighten Sides",
+            "Bus - Master Sheen",
+            "Creative - Telephone",
+            "Creative - Old Radio",
+            "Creative - Bathtub"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH EQ 2.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 22441984,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:45713270:50626179",
+            "name": "FH EQ 2",
+            "plugin": "FH EQ 2"
+          }
+        ]
+      },
+      {
+        "name": "FH EQ 2.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 22840773,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617945713270",
+            "name": "FH EQ 2",
+            "plugin": "FH EQ 2"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9892025,
+          "sha256": "fb01fc71c610c92d5d0cf0dfad36ea373dae061c90be2a1b4b11cc35f87b692b",
+          "url": "https://github.com/Faderhaus-vst/fh-eq-2/releases/download/v1.2.0/FHEQ2-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10088207,
+          "sha256": "846bbd40f5340f1f6d4a77a68f010023a0394c4fe248b187b157f4f2566fe617",
+          "url": "https://github.com/Faderhaus-vst/fh-eq-2/releases/download/v1.2.0/FHEQ2-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH EQ 2.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH EQ 2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-eq-2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-eq-2"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}

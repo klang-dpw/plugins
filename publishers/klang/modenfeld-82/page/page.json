@@ -1,0 +1,120 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Modenfeld 82",
+    "maker": "Haba the Jut",
+    "tagline": "A steady, early 80s style room reverb that can place players front to back.",
+    "summary": "A reverb for giving instruments a room without any pitch wobble, from a small wooden box to a vast hangar. It can also place up to four stereo groups at different depths inside the same room.",
+    "description": "Set the room size and decay, shape how long the lows and highs ring, and balance the early reflections against the tail. A vintage mode adds the narrower, grainier sound of early converters, and a modern mode keeps the full range. Freeze holds the tail for as long as you like.\n\nFor orchestral work, send sections to four stereo inputs and turn up depth: the farther ones arrive softer, darker and with more reverb. On an ordinary stereo track it simply works as a room.",
+    "features": [
+      "Room sizes from 1 to 100,000 cubic metres",
+      "Three band decay control",
+      "Vintage and modern modes",
+      "Freeze",
+      "Four stereo depth inputs",
+      "17 factory presets and your own"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Effects"
+    ],
+    "notes": [
+      "The depth inputs need a track with up to eight channels and some routing in your DAW."
+    ],
+    "goodFor": [
+      "An orchestral mock-up that needs front and back",
+      "Vocals in a room without chorus effects",
+      "Piano and strings in a calm hall",
+      "Frozen tails for ambient beds"
+    ],
+    "controls": [
+      {
+        "name": "Room Size",
+        "does": "Makes the room bigger."
+      },
+      {
+        "name": "Decay Time",
+        "does": "Lets the reverb ring longer."
+      },
+      {
+        "name": "Pre-Delay",
+        "does": "Leaves a longer gap before the reverb starts."
+      },
+      {
+        "name": "Low Multiply",
+        "does": "Makes the lows ring longer than the rest."
+      },
+      {
+        "name": "High Multiply",
+        "does": "Lets the highs ring longer."
+      },
+      {
+        "name": "Stage Depth",
+        "does": "Pushes the depth inputs further back in the room."
+      },
+      {
+        "name": "Dry / Wet",
+        "does": "Brings in more reverb against the dry sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hagenbarz.de",
+    "manual": null,
+    "source": "https://github.com/HagenBarz/Modenfeld-82"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark rack style window with red numeric displays for pre-delay, room size and decay, a decay curve, and rows of knobs between input and output meters.",
+      "credit": "Haba the Jut (GPL-3.0)",
+      "caption": "A studio plate preset with the displays and decay curve."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The Modenfeld 82 window: a dark rack panel with three red numeric displays, a decay curve, a preset menu and rows of knobs between two level meters.",
+      "credit": "Klang",
+      "caption": "A concert hall, on a preset"
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Live room drums",
+      "listen": "A room opens up around the dry kit.",
+      "program": "Rooms & Booths / Drum Live Room",
+      "set": [
+        "Dry / Wet=45 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Cathedral voice",
+      "listen": "A very large space rings on between the phrases.",
+      "program": "Halls & Cathedrals / Cathedral 65k",
+      "set": [
+        "Dry / Wet=45 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

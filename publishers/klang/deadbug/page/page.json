@@ -1,0 +1,124 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Deadbug",
+    "maker": "Nyegaard",
+    "tagline": "An eight-voice synth whose circuits you can solder and cut while you play.",
+    "summary": "For leads, basses and strange noises from circuits you can take apart. The filter, mixer and amplifier are worked out part by part, so moving or removing a resistor changes what you hear.",
+    "description": "Pick a filter board, play, and then get your hands in it. Drag a part to change its value, join two points with a new part, swap a transistor for another or cut something out. One button puts it all back as it was drawn.\n\nYou can watch the circuit as a flat bench, in 3D or as a schematic. There are boards of its own, boards that follow classic synths, four pedals, and a board you can write yourself as text. Supply voltage, temperature and part tolerance are controls too.",
+    "features": [
+      "Filter, mixer, amplifier and pedals solved part by part",
+      "Five boards of its own and twenty-one after classic synths",
+      "Bench, 3D and schematic views you can edit",
+      "Write your own circuit as text",
+      "75 sounds and your own presets",
+      "Oscillators, envelopes, chorus, echo and room"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "Sound design"
+    ],
+    "notes": [
+      "Heavy on the processor, more so with many voices or with Steps set to Fine. On an Intel Mac it needs a processor from about 2014 or newer.",
+      "An early version. The boards have not been compared with the hardware they follow, and the Mac build has had little testing in real hosts."
+    ],
+    "goodFor": [
+      "Basses and leads with a filter that bites back",
+      "Experiments with a circuit you change while it plays",
+      "Unstable and chaotic textures for sound design",
+      "Learning what the parts in a synth filter do"
+    ],
+    "controls": [
+      {
+        "name": "Circuit",
+        "does": "Swaps the filter board the sound runs through."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and makes the sound brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Makes the filter ring more strongly around its cutoff."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the signal harder into the circuit."
+      },
+      {
+        "name": "Envelope to cutoff",
+        "does": "Sets how far each note's envelope moves the filter."
+      },
+      {
+        "name": "Supply",
+        "does": "Raises the voltage that feeds the circuit."
+      },
+      {
+        "name": "Pedal",
+        "does": "Puts one of four effect pedals after the synth."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Nyegaard/rosin-family",
+    "manual": null,
+    "source": "https://github.com/Nyegaard/rosin-family"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark teal synth window with a copper circuit board seen in depth, glowing joints and a yellow probe. A green scope and an orange filter curve stand at the right, rows of knobs and a keyboard below.",
+      "credit": "Nyegaard (AGPL-3.0)",
+      "caption": "The board in depth, with the scope and the filter curve at the right and knobs below."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A flat view of a brown circuit board with parts and red, yellow and green wires across it, a green scope and filter curve at the right, knobs for modulation and effects and a keyboard.",
+      "credit": "Nyegaard (AGPL-3.0)",
+      "caption": "Coloured wires added across the bench change the circuit; effect knobs sit below."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "A black schematic of resistors, diodes, amplifiers and transistors in green and grey lines, a tray of part symbols at the left and a keyboard along the bottom.",
+      "credit": "Nyegaard (AGPL-3.0)",
+      "caption": "The schematic view, with a tray of parts at the left to build with."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Copper bass",
+      "listen": "A bass line shaped by the circuit's filter.",
+      "program": "Copper Bass",
+      "set": [],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Solder lead",
+      "listen": "A melody played on a singing lead sound.",
+      "program": "Solder Lead",
+      "set": [],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Slow dawn",
+      "listen": "Long chords, held one after another.",
+      "program": "Slow Dawn",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

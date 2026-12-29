@@ -1,0 +1,423 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/descant",
+  "revision": 2,
+  "product": {
+    "name": "Descant",
+    "maker": "Joel Taddei",
+    "tagline": "A vocoder and vocal harmonizer that sings along to the notes you play.",
+    "summary": "For singers with a keyboard at hand: your words shape a synth, while up to four harmony voices and a double sing with you in your own voice. You can play the notes, or let it follow the note you sing.",
+    "description": "Put it on the track your microphone comes in on. The vocoder has its own carrier synth, and can also use another track through the sidechain. The harmony voices can follow the chord you hold, move by steps in a key, or sing exactly the notes you play.\n\nA hold button keeps a chord after you let go, and Freeze holds a vowel so you can play it from the keys. There are 20 presets to start from, and you can save your own.",
+    "features": [
+      "Vocoder with 8 to 40 bands",
+      "Carrier from keys, your own voice or another track",
+      "Up to four harmony voices and a double",
+      "Chord, scale and exact note harmony",
+      "Vowel freeze and chord hold",
+      "20 factory presets"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "An early version, 0.1.1.",
+      "It needs a microphone. Route MIDI notes to it too, unless the carrier is your own voice or the sidechain.",
+      "The harmony voices arrive about 10 to 25 ms after you sing.",
+      "Use headphones, or the microphone picks up the vocoder and harmonies from your speakers.",
+      "It comes only as VST3."
+    ],
+    "goodFor": [
+      "A lead vocal that needs backing singers",
+      "Spoken or sung lines turned into synth chords",
+      "Live singing with chords played by one hand",
+      "Drones made from a held vowel"
+    ],
+    "controls": [
+      {
+        "name": "Vocoder",
+        "does": "Makes the synth that speaks your words louder."
+      },
+      {
+        "name": "Harmony",
+        "does": "Makes the harmony voices louder."
+      },
+      {
+        "name": "Voice 1 Level",
+        "does": "Brings the first harmony voice in louder."
+      },
+      {
+        "name": "Carrier",
+        "does": "Chooses whether keys, your voice or another track carries the words."
+      },
+      {
+        "name": "Formant",
+        "does": "Changes who seems to be singing without changing the notes."
+      },
+      {
+        "name": "Bands",
+        "does": "More bands make the vocoded words clearer."
+      },
+      {
+        "name": "Double",
+        "does": "Adds two late, slightly detuned copies of your voice."
+      },
+      {
+        "name": "Dry",
+        "does": "Brings your own unprocessed voice into the mix."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/taddeimania/descant/blob/v0.1.1/docs/Descant-Getting-Started.pdf",
+    "source": "https://github.com/taddeimania/descant"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/taddeimania/descant/blob/v0.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "49e8e66e43a5c25bebb32d8f76bb581d59612a80ef7b1ca5b2b69f130b2c8780",
+      "bytes": 123324,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1500,
+      "height": 940,
+      "alt": "A dark grey window with cream knobs and orange lettering: input and carrier on top, mix at the right, a keyboard with marked notes, orange vocoder band bars, four harmony voices and a double section.",
+      "caption": "The keyboard in the middle shows your note and the harmonies, above the vocoder's orange bands.",
+      "credit": "Joel Taddei (AGPL-3.0)"
+    },
+    {
+      "sha256": "d0ac2508a7d7a592fc5ceaadd94988c3c48964c4357bebab6b44e44e540b316e",
+      "bytes": 98308,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 752,
+      "alt": "The same dark panel with cream knobs, divided into Input, Carrier, Mix, Notes, Vocoder, Harmony and Double sections, with a preset bar on top.",
+      "caption": "Each section is boxed and labelled, from input at the top left to double at the bottom right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "2bc16b3d6ab7560a53b42b6e17196e7908fcc38159efbf89601c84bf65cd182d",
+      "bytes": 535061,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Sung harmonies",
+      "alt": "Extra voices in the key sing along with the singer.",
+      "plugin": "Descant",
+      "version": "0.1.1",
+      "settings": "Harmony Mode SCALE, Key A#, Scale MINOR, Voice 1 Interval UP 2, Voice 1 Level 85%, Voice 2 Level 70%, Vocoder OFF, Dry 0 dB",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "7115721",
+            "name": "Harmony Mode",
+            "value": 0.5,
+            "says": "SCALE"
+          },
+          {
+            "id": "106079",
+            "name": "Key",
+            "value": 0.9090909361839294,
+            "says": "A#"
+          },
+          {
+            "id": "109250890",
+            "name": "Scale",
+            "value": 0.1428571492433548,
+            "says": "MINOR"
+          },
+          {
+            "id": "550349920",
+            "name": "Voice 1 Interval",
+            "value": 0.125,
+            "says": "UP 2"
+          },
+          {
+            "id": "974877129",
+            "name": "Voice 1 Level",
+            "value": 0.85,
+            "says": "85%"
+          },
+          {
+            "id": "1003506280",
+            "name": "Voice 2 Level",
+            "value": 0.7000000000000001,
+            "says": "70%"
+          },
+          {
+            "id": "382772696",
+            "name": "Vocoder",
+            "value": 0,
+            "says": "OFF"
+          },
+          {
+            "id": "99755",
+            "name": "Dry",
+            "value": 0.8126519918441772,
+            "says": "0.0 dB"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb5461646444736374"
+      }
+    },
+    {
+      "sha256": "f9cf60e26bc7c6618df147d9342739bdfc0d6d2839fc552f6314baaed3ae3d72",
+      "bytes": 307502,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5e000878c07dd3af0279ed06fb8ac6d2288a523e3da57b115d247b249a784c57",
+      "bytes": 417651,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Voice as synth",
+      "alt": "The words come out of a synth that follows the voice.",
+      "plugin": "Descant",
+      "version": "0.1.1",
+      "settings": "Carrier VOICE, Bands 32, Consonants 65%",
+      "matched": true,
+      "before": "f9cf60e26bc7c6618df147d9342739bdfc0d6d2839fc552f6314baaed3ae3d72",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1250977819",
+            "name": "Carrier",
+            "value": 0.5,
+            "says": "VOICE"
+          },
+          {
+            "id": "93503710",
+            "name": "Bands",
+            "value": 0.8333333134651184,
+            "says": "32"
+          },
+          {
+            "id": "1810272316",
+            "name": "Consonants",
+            "value": 0.65,
+            "says": "65%"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb5461646444736374"
+      }
+    },
+    {
+      "sha256": "68dbb3a9cfa1486f1a8dfaaa411999c110a806f70992b47930ec6dd8446ecc1f",
+      "bytes": 309699,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5eadc85cc89de3e593b9bfe07c01a0f8763bf2ac89e2053379fa920902107f2e",
+      "bytes": 465345,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 288000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Doubled vocal",
+      "alt": "One voice spreads into several takes, left and right.",
+      "plugin": "Descant",
+      "version": "0.1.1",
+      "settings": "Vocoder OFF, Dry 0 dB, Double 100%, Double Loose 60%, Double Width 100%",
+      "matched": true,
+      "before": "68dbb3a9cfa1486f1a8dfaaa411999c110a806f70992b47930ec6dd8446ecc1f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "382772696",
+            "name": "Vocoder",
+            "value": 0,
+            "says": "OFF"
+          },
+          {
+            "id": "99755",
+            "name": "Dry",
+            "value": 0.8126519918441772,
+            "says": "0.0 dB"
+          },
+          {
+            "id": "511765043",
+            "name": "Double",
+            "value": 1,
+            "says": "100%"
+          },
+          {
+            "id": "512056653",
+            "name": "Double Loose",
+            "value": 0.6,
+            "says": "60%"
+          },
+          {
+            "id": "522026101",
+            "name": "Double Width",
+            "value": 1,
+            "says": "100%"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb5461646444736374"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-11-12",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Descant",
+        "kind": "effect",
+        "presets": {
+          "count": 20,
+          "names": [
+            "Start Here",
+            "String Machine",
+            "Choir of One",
+            "Robot Voice",
+            "Talk Box",
+            "Disco Machine",
+            "Eight Bands",
+            "Giant",
+            "Helium",
+            "Glass Pad",
+            "Three Part Harmony",
+            "Gospel Stack",
+            "Thirds in Key",
+            "Your Voice, Their Chord",
+            "Octaves",
+            "Tight Double",
+            "Loose Double",
+            "Posy Pads",
+            "Robot Choir",
+            "Sidechain Synth"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Descant.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 8784363,
+        "reportedVersion": "0.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5461646444736374",
+            "name": "Descant",
+            "plugin": "Descant"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3704606,
+          "sha256": "a5c049a4df9fe81786d5d968320ead70d7f5db9779659d14878a04921b3506ff",
+          "url": "https://github.com/taddeimania/descant/releases/download/v0.1.1/Descant-0.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Descant.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "38R2SDRD6J"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/taddeimania/descant",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/taddeimania/descant"
+      }
+    ]
+  }
+}

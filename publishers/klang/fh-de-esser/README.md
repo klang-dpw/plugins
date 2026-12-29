@@ -4,17 +4,24 @@
 
 **Softens sharp S sounds without making a singer lisp.**
 
-![A dark window with green accents: a moving history of the hiss level and gain reduction, a spectrum with a draggable detection range and a row of knobs.](<1/media/fh-de-esser-0.webp>)
+![A dark window with green accents: a moving history of hiss level with green reduction bars and a dashed threshold line, a spectrum with a highlighted range, and knobs below.](<2/media/window.webp>)
 
-*The de-esser at work*
+*Green bars show how much is turned down; drag the dashed line to set the threshold.*
 
-![The FH De-Esser window: a dark panel with a level history on top, a detection band over the spectrum and green knobs below.](<1/media/fh-de-esser.webp>)
+![A light window with a white level history and dashed green threshold line on top, a green detection curve over grey bars in the middle and green-ringed knobs below.](<2/media/window-2.webp>)
+
+*Drag the HP and LP handles to say which range counts as hiss.*
 
 A de-esser for single voices and for whole mixes. You see the level of the hissing range and how much it is turned down, and drag the threshold right on that picture.
 
 Drag two handles to say which range counts as hiss. It can turn down the whole signal for a moment, or only the upper band.
 
 Vocal mode judges the hiss against the rest of the voice, and the other mode suits groups and mixes. You can listen to what the detector hears and add a short lookahead.
+
+## Hear it
+
+- **Solo voice**: [without it](<2/media/solo-voice-before.flac>), [with it](<2/media/solo-voice.flac>). The sharp S sounds are held back. Set to: Threshold -60 dB, Range 14 dB, High-Pass 4 kHz, Process Split.
+- **Studio cymbals**: [without it](<2/media/studio-cymbals-before.flac>), [with it](<2/media/studio-cymbals.flac>). The hiss of the cymbals dips while the drums carry on. Set to: Mode Allround, Process Split, High-Pass 6 kHz, Threshold -45 dB, Range 18 dB.
 
 ## Good for
 
@@ -30,6 +37,17 @@ Vocal mode judges the hiss against the rest of the voice, and the other mode sui
 - Detection range you drag over the spectrum
 - Lookahead up to 10 ms
 - Factory presets, A and B, undo
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Turning it up means only stronger hiss gets turned down. |
+| Range | Allows the hiss to be turned down further. |
+| High-Pass | Raises the lowest frequency that counts as hiss. |
+| Low-Pass | Raises the highest frequency that counts as hiss. |
+| Process | Chooses whether the whole signal or only the upper band ducks. |
+| Listen | Lets you hear what the detector hears. |
 
 ## Facts
 
@@ -48,7 +66,7 @@ Vocal mode judges the hiss against the rest of the voice, and the other mode sui
 | Looked at for what it does | A reviewer, version 0.1.3 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 45 MB |
-| Package | `klang/fh-de-esser`, revision 1 |
+| Package | `klang/fh-de-esser`, revision 2 |
 
 ## Before it is installed
 

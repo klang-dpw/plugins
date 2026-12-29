@@ -1,0 +1,326 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/modenfeld-82",
+  "revision": 2,
+  "product": {
+    "name": "Modenfeld 82",
+    "maker": "Haba the Jut",
+    "tagline": "A steady, early 80s style room reverb that can place players front to back.",
+    "summary": "A reverb for giving instruments a room without any pitch wobble, from a small wooden box to a vast hangar. It can also place up to four stereo groups at different depths inside the same room.",
+    "description": "Set the room size and decay, shape how long the lows and highs ring, and balance the early reflections against the tail. A vintage mode adds the narrower, grainier sound of early converters, and a modern mode keeps the full range. Freeze holds the tail for as long as you like.\n\nFor orchestral work, send sections to four stereo inputs and turn up depth: the farther ones arrive softer, darker and with more reverb. On an ordinary stereo track it simply works as a room.",
+    "features": [
+      "Room sizes from 1 to 100,000 cubic metres",
+      "Three band decay control",
+      "Vintage and modern modes",
+      "Freeze",
+      "Four stereo depth inputs",
+      "17 factory presets and your own"
+    ],
+    "categories": [
+      "Reverb",
+      "Ambient",
+      "Effects"
+    ],
+    "notes": [
+      "The depth inputs need a track with up to eight channels and some routing in your DAW."
+    ],
+    "goodFor": [
+      "An orchestral mock-up that needs front and back",
+      "Vocals in a room without chorus effects",
+      "Piano and strings in a calm hall",
+      "Frozen tails for ambient beds"
+    ],
+    "controls": [
+      {
+        "name": "Room Size",
+        "does": "Makes the room bigger."
+      },
+      {
+        "name": "Decay Time",
+        "does": "Lets the reverb ring longer."
+      },
+      {
+        "name": "Pre-Delay",
+        "does": "Leaves a longer gap before the reverb starts."
+      },
+      {
+        "name": "Low Multiply",
+        "does": "Makes the lows ring longer than the rest."
+      },
+      {
+        "name": "High Multiply",
+        "does": "Lets the highs ring longer."
+      },
+      {
+        "name": "Stage Depth",
+        "does": "Pushes the depth inputs further back in the room."
+      },
+      {
+        "name": "Dry / Wet",
+        "does": "Brings in more reverb against the dry sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hagenbarz.de",
+    "manual": null,
+    "source": "https://github.com/HagenBarz/Modenfeld-82"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/HagenBarz/Modenfeld-82/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "df0a497efd5213a15b3d5110aafd0de11ddc4947a7cac9099fd2291193ca5b8f",
+      "bytes": 41254,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 994,
+      "height": 442,
+      "alt": "A dark rack style window with red numeric displays for pre-delay, room size and decay, a decay curve, and rows of knobs between input and output meters.",
+      "caption": "A studio plate preset with the displays and decay curve.",
+      "credit": "Haba the Jut (GPL-3.0)"
+    },
+    {
+      "sha256": "231bfabe677e416c14def935c734f8819dd77db07d7a0380d8e6aa12f0622a3d",
+      "bytes": 41640,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 980,
+      "height": 436,
+      "alt": "The Modenfeld 82 window: a dark rack panel with three red numeric displays, a decay curve, a preset menu and rows of knobs between two level meters.",
+      "caption": "A concert hall, on a preset",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "9877a5acbfa0c312cdb210707f3c6a295c257170a43b87a0f647e7274beb4792",
+      "bytes": 538080,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "297930d14ed59aa9f62faa5500493cbd9a37a456234f971726366eb92df37a11",
+      "bytes": 549562,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Live room drums",
+      "alt": "A room opens up around the dry kit.",
+      "plugin": "Modenfeld '82",
+      "version": "1.0.0",
+      "settings": "Rooms & Booths / Drum Live Room, Dry / Wet 45 %",
+      "matched": true,
+      "before": "9877a5acbfa0c312cdb210707f3c6a295c257170a43b87a0f647e7274beb4792",
+      "start": {
+        "program": "Rooms & Booths / Drum Live Room",
+        "set": [
+          {
+            "id": "108124",
+            "name": "Dry / Wet",
+            "value": 0.44999998807907104,
+            "says": "45 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4d463832:4862544a"
+      }
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "09bea5369e5e824fb5fd0b6039405b047f4289d89c450fee149fc2ee63f84609",
+      "bytes": 617391,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Cathedral voice",
+      "alt": "A very large space rings on between the phrases.",
+      "plugin": "Modenfeld '82",
+      "version": "1.0.0",
+      "settings": "Halls & Cathedrals / Cathedral 65k, Dry / Wet 45 %",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": "Halls & Cathedrals / Cathedral 65k",
+        "set": [
+          {
+            "id": "108124",
+            "name": "Dry / Wet",
+            "value": 0.44999998807907104,
+            "says": "45 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4d463832:4862544a"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Modenfeld '82",
+        "kind": "effect",
+        "presets": {
+          "count": 17,
+          "names": [
+            "Chambers / Bright Studio Plate",
+            "Chambers / Munich Chamber",
+            "Chambers / Piano Recital",
+            "Creative & Ambient / Ambient Freeze Cloud",
+            "Creative & Ambient / Infinite Hangar",
+            "Creative & Ambient / Modern Crystal Space",
+            "Creative & Ambient / Stone Cistern",
+            "Halls & Cathedrals / Cathedral 65k",
+            "Halls & Cathedrals / Concert Hall 82",
+            "Halls & Cathedrals / Scoring Stage",
+            "Halls & Cathedrals / Vintage Dark Hall",
+            "Rooms & Booths / Drum Live Room",
+            "Rooms & Booths / Late Night Jazz Club",
+            "Rooms & Booths / Pure Early Reflections",
+            "Rooms & Booths / Small Wooden Box",
+            "Rooms & Booths / Tight Broadcast",
+            "Rooms & Booths / Vocal Studio"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Modenfeld 82.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12218353,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:4d463832:4862544a",
+            "name": "Modenfeld '82",
+            "plugin": "Modenfeld '82"
+          }
+        ]
+      },
+      {
+        "name": "Modenfeld 82.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12298125,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4862544a4d463832",
+            "name": "Modenfeld '82",
+            "plugin": "Modenfeld '82"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20113735,
+          "sha256": "f634bfbc8cbf4d09d3dcaf53d1a3f4114ef321ac9bda57e349f38caba54249ce",
+          "url": "https://github.com/HagenBarz/Modenfeld-82/releases/download/v1.0.0/Modenfeld-82-v1.0.0-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Modenfeld 82.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Modenfeld 82.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/HagenBarz/Modenfeld-82",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/HagenBarz/Modenfeld-82"
+      }
+    ]
+  }
+}

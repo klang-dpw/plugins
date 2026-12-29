@@ -1,0 +1,129 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ST DC",
+    "maker": "Stokarski Studios",
+    "tagline": "A drum compressor that changes its engine to suit each part of the kit.",
+    "summary": "Tell it whether the track is a kick, snare, tom, cymbals, room, reverb or the whole drum bus, and it loads a fitting compressor with a starting point. From there you adjust to taste.",
+    "description": "The engines cover a clean bus design for the whole kit, a punchy one for kick, fast and aggressive ones for snare, toms and room, a slow optical one for cymbals and a soft tube style one for reverb returns. Any engine can be used on any part.\n\nA saturation stage, parallel mix and sidechain filter are built in, and a drum view shows every track that has ST DC on it.",
+    "features": [
+      "Engines for seven parts of the kit",
+      "Tube, tape and transformer drive",
+      "Parallel mix and auto gain",
+      "Sidechain high-pass and external input",
+      "Level, knee and spectrum displays",
+      "A view of all drum tracks together"
+    ],
+    "categories": [
+      "Compressor",
+      "Drums",
+      "Dynamics",
+      "Saturation"
+    ],
+    "notes": [
+      "An early version, 0.3.8.",
+      "The drum view works only when the host runs the ST plugins in the same process."
+    ],
+    "goodFor": [
+      "A drum bus that needs glue",
+      "A kick or snare that needs more snap",
+      "A room mic crushed for size",
+      "Overheads that should stay smooth"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raising it leaves more of the signal uncompressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds back peaks above the threshold more firmly."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before compressing."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let go after each hit."
+      },
+      {
+        "name": "Drive",
+        "does": "Adds more tube, tape or transformer saturation."
+      },
+      {
+        "name": "Mix",
+        "does": "Raises the share of compressed signal against the dry one."
+      },
+      {
+        "name": "Side-Chain High-Pass",
+        "does": "Makes the detector ignore more of the low end."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-dc"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The ST DC window set to snare, with a level history showing gain reduction, a ring of drum part buttons and a row of knobs.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "The snare engine at work: the purple shows how far each hit is turned down."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The drum view listing the bus, kick, snare, tom and overhead tracks, each with its compressor’s knobs and history.",
+      "credit": "Stokarski Studios (AGPL-3.0)",
+      "caption": "The drum view, with the compressor of every track on one screen."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The kit's hits are held down and pulled together.",
+      "set": [
+        "Threshold=-32.0 dB",
+        "Ratio=6.0:1",
+        "Attack=20.0 ms",
+        "Release=120 ms",
+        "Auto Gain=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Room drums",
+      "listen": "The quiet sound between hits rises.",
+      "set": [
+        "Drum Part=Room",
+        "Threshold=-36.0 dB",
+        "Ratio=10.0:1",
+        "Drive=40%",
+        "Auto Gain=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

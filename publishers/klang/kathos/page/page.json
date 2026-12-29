@@ -1,0 +1,77 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Kathos",
+    "maker": "Scannou",
+    "tagline": "Spectrum, spectrogram, stereo scope, loudness meter, tuner and note wheel for the Mac.",
+    "summary": "A set of seven analysers for watching a mix, a master or an instrument. Use them together in one window you can arrange, or open only the one you need. The sound passes through untouched.",
+    "description": "The installer holds Kathos Suite, which puts the panels in one window, and Kathos Analyzer, Vectorscope, Spectrogram, Meter, Tuner and Compass on their own. The meter shows peaks, true peaks and loudness, or analog style needles. The tuner draws your pitch over time, and Compass names the chord it hears on a wheel of twelve notes.\n\nPanels can be moved, resized and hidden, and there are colour themes and presets, down to a thin strip for the top of the screen.",
+    "features": [
+      "Kathos Suite: all the panels in one window",
+      "Analyzer and Spectrogram for the frequency content",
+      "Vectorscope with correlation for stereo width",
+      "Meter with true peak and loudness, or VU needles",
+      "Tuner with pitch history, and Compass for notes and chords",
+      "Zero latency, sound left untouched"
+    ],
+    "categories": [
+      "Metering",
+      "Utility",
+      "Mastering",
+      "Stereo"
+    ],
+    "notes": [
+      "An early version, 0.3.3.",
+      "It needs macOS 12 or later.",
+      "The standalone apps can listen to everything the Mac plays, from macOS 14.2; macOS asks for your permission first."
+    ],
+    "goodFor": [
+      "A mix bus where loudness and peaks need watching",
+      "Finding muddy or harsh areas in a track",
+      "Checking stereo width and phase before release",
+      "Tuning a bass or guitar and seeing how notes settle"
+    ],
+    "controls": [
+      {
+        "name": "Freeze",
+        "does": "Switched on, holds the display still so you can read it."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://scannou.github.io/kathos/",
+    "manual": null,
+    "source": "https://github.com/Scannou/kathos"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "Kathos Suite in amber with a spectrogram and a spectrum curve on top, a vectorscope and level meter at the right, and a tuner with its history and a note wheel below.",
+      "credit": "Scannou (MIT)",
+      "caption": "All panels of the suite together"
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "Kathos Suite in green with a spectrogram above spectrum bars, and a vectorscope above peak and loudness meters.",
+      "credit": "Scannou (MIT)",
+      "caption": "The suite in green, with four of its panels"
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "Kathos Analyzer with a blue spectrum curve, a faint peak hold line and a readout giving frequency, note and level under the mouse.",
+      "credit": "Scannou (MIT)",
+      "caption": "The analyzer on its own, with its readout"
+    },
+    {
+      "file": "window-4.webp",
+      "role": "interface",
+      "alt": "Kathos Spectrogram showing music as bright lines over time on a dark background, with a frequency scale and colour bar at the right.",
+      "credit": "Scannou (MIT)",
+      "caption": "The spectrogram on its own"
+    }
+  ],
+  "sounds": []
+}

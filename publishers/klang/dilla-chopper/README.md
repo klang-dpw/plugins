@@ -4,11 +4,9 @@
 
 **Chops what you play through it into 16 slices and shuffles them in time.**
 
-![A brushed metal window with wooden sides: input and output knobs, a lit level meter, a tall Randomness fader, five smaller knobs, and 16 amber pads numbered with the slice each plays.](<1/media/dilla-chopper-0.webp>)
+![A brushed metal window with wooden sides: input and output knobs, an amber VU meter, a tall Randomness fader, five black knobs and a dark strip of 16 amber pads with large numbers.](<2/media/window.webp>)
 
-*Each amber pad shows the slice its step plays.*
-
-![The Dilla Chopper window: a level meter and Randomness fader in the middle, knobs on both sides, and a row of 16 lit pads below.](<1/media/dilla-chopper.webp>)
+*The number on each of the 16 pads is the slice that step plays.*
 
 For turning a loop into a new one while it plays. It cuts the last bar, or the last two or four, into 16 slices and plays them back in a new order, in time with the song.
 
@@ -16,10 +14,15 @@ The 16 pads along the bottom are the steps of a bar, and each shows the slice it
 
 Swing pushes every other step late, Choke cuts the slices short, and Feedback adds an echo in time with the song. Warmth rounds off the top, lifts the low end and adds some grit.
 
+## Hear it
+
+- **Dry drum groove**: [without it](<2/media/dry-drum-groove-before.flac>), [with it](<2/media/dry-drum-groove.flac>). The hits come back in a new order. Set to: Randomness 80 %, Choke Gate 4.
+- **Chopped bass**: [without it](<2/media/chopped-bass-before.flac>), [with it](<2/media/chopped-bass.flac>). The bass line is reshuffled and swung. Set to: Randomness 75 %, Dilla Swing 8, MPC Warmth 7.
+
 ## Good for
 
 - A sample loop that needs a new order
-- Off-beat, late swing on a straight loop
+- A straight loop that needs some late swing
 - Fills, by moving the Randomness fader
 - Stuttering drum breaks
 
@@ -31,6 +34,17 @@ Swing pushes every other step late, Choke cuts the slices short, and Feedback ad
 - Swing, choke and a tempo-synced echo
 - Warmth with old sampler grit
 - Dry/wet, input and output levels
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Randomness | Rearranges more of the steps in each bar. |
+| Loop Length | Takes the slices from a longer stretch of what has played. |
+| Dilla Swing | Pushes every other step later. |
+| Choke Gate | Cuts the slices shorter. |
+| MPC Warmth | Rounds off the top, lifts the lows and adds grit. |
+| Dry/Wet | Brings in more of the chopped sound over the original. |
 
 ## Facts
 
@@ -50,7 +64,7 @@ Swing pushes every other step late, Choke cuts the slices short, and Feedback ad
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/dilla-chopper`, revision 1 |
+| Package | `klang/dilla-chopper`, revision 2 |
 
 ## Before it is installed
 

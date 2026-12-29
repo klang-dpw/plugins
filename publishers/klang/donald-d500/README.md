@@ -4,17 +4,29 @@
 
 **A synth in the late 80s style: a short sampled attack on top of synthesised sound.**
 
-![A dark hardware-style synthesizer panel with a joystick, a green display showing a brass preset, rows of faders for one oscillator, an envelope curve and a piano keyboard.](<1/media/donald-d500-0.webp>)
+![A dark synthesizer panel with blue lettering, a joystick, a green display naming a brass patch, red buttons, a row of black faders for the oscillator, an envelope curve and a piano keyboard.](<2/media/window.webp>)
 
-*The oscillator page with a brass preset loaded*
+*The green display names the patch; tabs below open oscillator, filter, amplifier and effects.*
 
-![The Donald D500 window: a dark synthesizer front panel with a joystick, a preset display, tabs, a bank of faders, an envelope curve and a piano keyboard.](<1/media/donald-d500.webp>)
+![The same dark synthesizer panel on its keyboard page, with faders for key mode, voices, bend range and vibrato, an envelope curve and a piano keyboard below.](<2/media/window-2.webp>)
+
+*The Perform tab gathers keyboard, vibrato and output settings above the envelope curve.*
 
 For glassy bells, airy pads, digital brass and keys with the character of late 80s synthesizers. Each sound mixes short recorded attacks and loops with simple synth waves that can also ring against each other.
 
 A patch has two tones, which you can stack or split across the keyboard, and each tone has two partials joined in one of seven ways. Every partial can have its own filter and envelopes.
 
 Chorus, rotary speaker, equalizer, delay, reverb and an old converter stage finish the sound. There are 101 factory presets, and you can add your own recordings as samples.
+
+## Hear it
+
+- **Glass mallets**: [listen](<2/media/glass-mallets.flac>), [the notes](<2/media/glass-mallets.mid>). A sampled strike sits on top of each synth note. Set to: Upper Structure 3: P+S, Reverb Mix 35 %, Reverb Decay 3.5 s.
+- **Airy pad**: [listen](<2/media/airy-pad.flac>), [the notes](<2/media/airy-pad.mid>). Slow chords of looped strings swell in and ring on. Set to: Upper Structure 6: P+P, Upper P2 TVA T1 600 ms, Chorus Mode Ensemble, Chorus Mix 60 %, Reverb Mix 35 %.
+- **Synth fanfare**: [listen](<2/media/synth-fanfare.flac>), [the notes](<2/media/synth-fanfare.mid>). Full chords from the simple synth waves. Set to: Chorus Mix 55 %, Reverb Mix 25 %.
+
+## See it
+
+- [Patches played one after another, from organs to strings and plucks](<https://www.youtube.com/watch?v=ZT19Esbig98>), by Mack Beats Studio
 
 ## Good for
 
@@ -31,6 +43,18 @@ Chorus, rotary speaker, equalizer, delay, reverb and an old converter stage fini
 - 101 factory presets
 - Your own WAV, AIFF or FLAC samples
 - MIDI Learn on the controls
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Upper Structure | Chooses how the two partials are built and joined. |
+| Upper P1 Cutoff | Opens the filter of the first partial and brightens it. |
+| Upper Partial Balance | Shifts the level between the two partials of the upper tone. |
+| Chorus Mode | Chooses chorus, ensemble, dimension or rotary speaker movement. |
+| Chorus Mix | Makes the chorus stronger. |
+| Reverb Mix | Places the sound further into the reverb. |
+| 80s DAC | Switches on the old converter stage. |
 
 ## Facts
 
@@ -51,7 +75,7 @@ Chorus, rotary speaker, equalizer, delay, reverb and an old converter stage fini
 | Looked at for what it does | A reviewer, version 0.6.6 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 115 MB |
-| Package | `klang/donald-d500`, revision 1 |
+| Package | `klang/donald-d500`, revision 2 |
 
 ## Good to know
 

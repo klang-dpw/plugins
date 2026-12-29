@@ -1,0 +1,459 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ddd-1020",
+  "revision": 2,
+  "product": {
+    "name": "DDD-1020",
+    "maker": "Nucleon FX",
+    "tagline": "Two digital delays in one, with a gritty 80s character or a clean one.",
+    "summary": "A dual delay for slapback, echo, chorus, flanging and long ping-pong patterns. Switch between a vintage sound with the grain of an 80s rack delay and a modern one with the same controls and no added noise.",
+    "description": "Each side runs from half a millisecond to just over a second, with tap tempo or host sync, feedback that can flip polarity, one filter knob and its own modulation. Run the two side by side, in series, crossed, or as one long loop.\n\nThe vintage sound was fitted to recordings of a real unit: companded 12-bit memory, softened attacks, limited top end and warm overload. A ducking control turns the echoes down while you play.",
+    "features": [
+      "Vintage and modern characters",
+      "Two delays with four routings",
+      "Modulation separate, in phase or out of phase",
+      "Tap tempo and tempo sync",
+      "Ducking of the echoes",
+      "23 factory presets and your own"
+    ],
+    "categories": [
+      "Delay",
+      "Modulation",
+      "Chorus",
+      "Effects"
+    ],
+    "notes": [
+      "In vintage mode hot signals distort, from about -18 dBFS. Turn the input level down until the top lamp only just lights.",
+      "The maker tested version 1.1 on Windows; earlier versions ran on a Mac."
+    ],
+    "goodFor": [
+      "Guitar slapback and dotted echoes",
+      "Wide chorus and flanging on keys",
+      "Ping-pong repeats on a vocal",
+      "Long loops that build on each other"
+    ],
+    "controls": [
+      {
+        "name": "Character",
+        "does": "Switches between a gritty vintage sound and a clean modern one."
+      },
+      {
+        "name": "Routing",
+        "does": "Chooses whether the two delays run side by side, in series or crossed."
+      },
+      {
+        "name": "A Delay Factor",
+        "does": "Makes delay A's echo time longer."
+      },
+      {
+        "name": "A Feedback",
+        "does": "Adds more repeats; below zero it flips their polarity."
+      },
+      {
+        "name": "A Effect Level",
+        "does": "Makes the echoes of delay A louder."
+      },
+      {
+        "name": "A Filter (low cut - high cut)",
+        "does": "Cuts lows to one side of centre and highs to the other."
+      },
+      {
+        "name": "A Mod Intensity",
+        "does": "Makes the delayed sound waver more deeply."
+      },
+      {
+        "name": "Dynamics Amount",
+        "does": "Turns the echoes down further while you play."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/nucleonfx/DDD-1020/blob/v1.1/docs/DDD-1020_Manual.pdf",
+    "source": "https://github.com/nucleonfx/DDD-1020"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/nucleonfx/DDD-1020/blob/v1.1/LICENSE",
+      "https://github.com/nucleonfx/DDD-1020/blob/v1.1/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "261ea77962bd2215c8a21b279c43389ef6e915b36b5c5814a6160e0af2d53eac",
+      "bytes": 64378,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1192,
+      "height": 472,
+      "alt": "A worn black rack panel with an orange title. Two rows of small cream-capped dials for delay A and delay B, a routing diagram with orange lines at the top right, and ducking dials below it.",
+      "caption": "Delay A and B have a row each; the diagram at the right shows how they are wired.",
+      "credit": "Nucleon FX (AGPL-3.0)"
+    },
+    {
+      "sha256": "1e8f149d19b598b16a6f28fe8e9c046fbc79d8f24b7db2199c80899209a1d1e5",
+      "bytes": 94870,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 792,
+      "alt": "A dark blue panel with a teal title and teal ring knobs with value boxes: two rows for delay A and delay B, a teal routing diagram and dynamic delay knobs on the right.",
+      "caption": "The Modern character turns the panel blue and teal, with the same controls in the same places.",
+      "credit": "Nucleon FX (AGPL-3.0)"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "9a5429487aba8e841d4e5c2347e6d15cb05d40bea8a997484879e825dd8eac08",
+      "bytes": 535591,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Slapback voice",
+      "alt": "One quick echo follows right behind each word.",
+      "plugin": "DDD-1020 Dual Delay",
+      "version": "1.1",
+      "settings": "A Delay Factor x0.25, B Delay Factor x0.25, A Feedback 0, B Feedback 0, A Effect Level 8, B Effect Level 8",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "827717357",
+            "name": "A Delay Factor",
+            "value": 0,
+            "says": "x0.25"
+          },
+          {
+            "id": "423044044",
+            "name": "B Delay Factor",
+            "value": 0,
+            "says": "x0.25"
+          },
+          {
+            "id": "164559267",
+            "name": "A Feedback",
+            "value": 0.5,
+            "says": "0.0"
+          },
+          {
+            "id": "2115529410",
+            "name": "B Feedback",
+            "value": 0.5,
+            "says": "0.0"
+          },
+          {
+            "id": "803780399",
+            "name": "A Effect Level",
+            "value": 0.800000011920929,
+            "says": "8.0"
+          },
+          {
+            "id": "399107086",
+            "name": "B Effect Level",
+            "value": 0.800000011920929,
+            "says": "8.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53643132:556e6f66"
+      }
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "8a8191c31f2c908ccbab977ee8a40fd21003357ceeca7e0ff799d14ffdac7c9e",
+      "bytes": 548801,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean guitar echoes",
+      "alt": "Echoes bounce from side to side between the notes.",
+      "plugin": "DDD-1020 Dual Delay",
+      "version": "1.1",
+      "settings": "B Delay Factor x1, A Feedback 6, B Feedback 6, A Effect Level 7.5, B Effect Level 7.5",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "423044044",
+            "name": "B Delay Factor",
+            "value": 0.99825,
+            "says": "x1.00"
+          },
+          {
+            "id": "164559267",
+            "name": "A Feedback",
+            "value": 0.800000011920929,
+            "says": "6.0"
+          },
+          {
+            "id": "2115529410",
+            "name": "B Feedback",
+            "value": 0.800000011920929,
+            "says": "6.0"
+          },
+          {
+            "id": "803780399",
+            "name": "A Effect Level",
+            "value": 0.75,
+            "says": "7.5"
+          },
+          {
+            "id": "399107086",
+            "name": "B Effect Level",
+            "value": 0.75,
+            "says": "7.5"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53643132:556e6f66"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "8f3e9b64456944646014dcdb5aea65845c911f97782a29a84287c9eb3d9f3f37",
+      "bytes": 624160,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Flanged synth",
+      "alt": "A sweeping flange moves through the line.",
+      "plugin": "DDD-1020 Dual Delay",
+      "version": "1.1",
+      "settings": "Character Modern, Routing Parallel, A Delay Range 8 ms, B Delay Range 8 ms, A Feedback -8, B Feedback -8, A Effect Level 10, B Effect Level 10, A Mod Intensity 8, B Mod Intensity 8",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3357091",
+            "name": "Character",
+            "value": 1,
+            "says": "Modern"
+          },
+          {
+            "id": "1385652422",
+            "name": "Routing",
+            "value": 0,
+            "says": "Parallel"
+          },
+          {
+            "id": "869076959",
+            "name": "A Delay Range (ms)",
+            "value": 1,
+            "says": "8"
+          },
+          {
+            "id": "1756580640",
+            "name": "B Delay Range (ms)",
+            "value": 1,
+            "says": "8"
+          },
+          {
+            "id": "164559267",
+            "name": "A Feedback",
+            "value": 0.10000000149011612,
+            "says": "-8.0"
+          },
+          {
+            "id": "2115529410",
+            "name": "B Feedback",
+            "value": 0.10000000149011612,
+            "says": "-8.0"
+          },
+          {
+            "id": "803780399",
+            "name": "A Effect Level",
+            "value": 1,
+            "says": "10.0"
+          },
+          {
+            "id": "399107086",
+            "name": "B Effect Level",
+            "value": 1,
+            "says": "10.0"
+          },
+          {
+            "id": "1041069899",
+            "name": "A Mod Intensity",
+            "value": 0.800000011920929,
+            "says": "8.0"
+          },
+          {
+            "id": "636396586",
+            "name": "B Mod Intensity",
+            "value": 0.800000011920929,
+            "says": "8.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53643132:556e6f66"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1",
+    "tag": "v1.1",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "DDD-1020 Dual Delay",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "DDD-1020 Dual Delay.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 19845114,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:53643132:556e6f66",
+            "name": "DDD-1020 Dual Delay",
+            "plugin": "DDD-1020 Dual Delay"
+          }
+        ]
+      },
+      {
+        "name": "DDD-1020 Dual Delay.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 20557212,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb556e6f6653643132",
+            "name": "DDD-1020 Dual Delay",
+            "plugin": "DDD-1020 Dual Delay"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 17960950,
+          "sha256": "53553171b1837ff96b9fd5d1b57afab963b4d444860a058a50fdf3902b220b82",
+          "url": "https://github.com/nucleonfx/DDD-1020/releases/download/v1.1/DDD-1020-v1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "DDD-1020 Dual Delay.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "DDD-1020 Dual Delay.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "DDD-1020 Dual Delay.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/nucleonfx/DDD-1020",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/nucleonfx/DDD-1020"
+      }
+    ]
+  }
+}

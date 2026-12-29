@@ -4,17 +4,24 @@
 
 **A harp of sympathetic strings that rings behind whatever you play into it.**
 
-![A dark window with twelve labelled strings, some lit, knobs for input, material and mix, and buttons to freeze and catch.](<1/media/skein-resonator-0.webp>)
+![A dark window with twelve labelled strings, some lit, knobs for input, material and mix, and buttons to freeze and catch.](<2/media/window.webp>)
 
 *A blues tuning answering the input.*
 
-![The Skein Resonator window: twelve horizontal strings above knobs for input and body, a material dial, and sympathy and mix controls.](<1/media/skein-resonator.webp>)
+![The Skein Resonator window: twelve horizontal strings above knobs for input and body, a material dial, and sympathy and mix controls.](<2/media/window-2.webp>)
+
+*The strings that ring along light up; the large dial goes from wood and wire to glass and stone.*
 
 For giving a guitar, viola, harmonica or voice a halo of ringing strings tuned to your key. Freeze holds a chord so you can play over it, and Catch crossfades to the next one.
 
 Your sound sets twelve strings ringing. Pick their key, octave and one of ten tunings, or let them follow what you play, then choose whether they are made of wood, wire, glass or stone.
 
 Sensitivity, body, brightness and decay shape how they answer, and Mix sets how far they stand behind you. A sustain pedal works Freeze and Catch while your hands are busy.
+
+## Hear it
+
+- **Guitar halo**: [without it](<2/media/guitar-halo-before.flac>), [with it](<2/media/guitar-halo.flac>). A second set of strings rings behind the guitar. Set to: Guitar Open D Halo, Mix 0.6.
+- **Glass voice**: [without it](<2/media/glass-voice-before.flac>), [with it](<2/media/glass-voice.flac>). Strings in B flat minor ring around the singing. Set to: Vocal Cathedral Glass, Harp Key Bb, Harp Tuning Natural Minor, Mix 0.6.
 
 ## Good for
 
@@ -30,6 +37,17 @@ Sensitivity, body, brightness and decay shape how they answer, and Mix sets how 
 - Material from wood to wire, glass and stone
 - Freeze and Catch, also from a sustain pedal
 - 16 presets and your own
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Sensitivity | Makes the strings answer your playing more readily. |
+| Decay | Lets the strings ring longer. |
+| Brightness | Makes the strings brighter. |
+| Body | Brings in more of the instrument body around the strings. |
+| Material | Moves the strings from wood through wire and glass to stone. |
+| Mix | Brings the strings further forward. |
 
 ## Facts
 
@@ -49,7 +67,7 @@ Sensitivity, body, brightness and decay shape how they answer, and Mix sets how 
 | Looked at for what it does | A reviewer, version 0.3.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/skein-resonator`, revision 1 |
+| Package | `klang/skein-resonator`, revision 2 |
 
 ## Before it is installed
 
@@ -59,7 +77,7 @@ Sensitivity, body, brightness and decay shape how they answer, and Mix sets how 
 
 - Apple silicon only, on macOS 13 or later.
 - An early version.
-- Logic and GarageBand list it as a MIDI-controlled effect, not as an ordinary one.
+- In Logic and GarageBand, look for it among the MIDI-controlled effects, not the ordinary ones.
 
 ## Without an installer
 

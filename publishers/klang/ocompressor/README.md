@@ -4,17 +4,20 @@
 
 **A compressor with drive, EQ and a sidechain you can play from MIDI notes.**
 
-![The OCompressor window with input and threshold faders, a compression curve, levels over time and gain reduction on top, and knobs, an EQ and drive below.](<1/media/ocompressor-0.webp>)
+![The OCompressor window with input and threshold faders, a compression curve, levels over time and gain reduction on top, and knobs, an EQ and drive below.](<2/media/window.webp>)
 
-*Compressing drums, with the EQ and valve drive on*
-
-![The OCompressor window: a light grey panel with faders, a curve and level graph on top, and knob, EQ, detector and drive sections below.](<1/media/ocompressor.webp>)
+*At work, with the EQ and valve drive on*
 
 For shaping dynamics and tone in one place: compress, colour with drive, adjust a three band EQ and limit the peaks. MIDI notes can drive the gain, so you get pumping without a kick track.
 
 It began as a plugin from 2007 to 2013 and has been written anew for current formats, with its old presets. The detector listens to RMS or peaks and can lean towards the highs, and the gain can move in an exponential or straight line.
 
 A crossover keeps the lows out of the compression, and there is stereo width, a dry signal for parallel work and a choice of limiter shapes.
+
+## Hear it
+
+- **Squeezed drums**: [without it](<2/media/squeezed-drums-before.flac>), [with it](<2/media/squeezed-drums.flac>). The hits are held down and the quieter details rise. Set to: Threshold -32 dB, Ratio 1:8, Attack 3 ms, Release 90 ms.
+- **Driven bass**: [without it](<2/media/driven-bass-before.flac>), [with it](<2/media/driven-bass.flac>). The clean bass gains added grit. Set to: Drive After, Drive Type Crunch, Drive Amount +18 dB.
 
 ## Good for
 
@@ -31,6 +34,19 @@ A crossover keeps the lows out of the compression, and there is stereo width, a 
 - Three band EQ for the sound or the detector
 - Crossover, stereo width and limiter
 - 74 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Threshold | Raises the level where compression begins, so less gets compressed. |
+| Ratio | Holds down what passes the threshold harder. |
+| Attack | Lets more of each hit through before compression takes hold. |
+| Release | Takes longer to let go after a loud moment. |
+| Crossover | Keeps more of the low end out of the compression. |
+| Drive Amount | Drives the chosen drive character harder. |
+| Dry Gain | Blends in more of the uncompressed sound. |
+| Audio / MIDI | Hands control of the gain over from audio to MIDI notes. |
 
 ## Facts
 
@@ -51,7 +67,7 @@ A crossover keeps the lows out of the compression, and there is stereo width, a 
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 11 MB |
-| Package | `klang/ocompressor`, revision 1 |
+| Package | `klang/ocompressor`, revision 2 |
 
 ## Before it is installed
 

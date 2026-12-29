@@ -1,0 +1,419 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fh-vocal-strip",
+  "revision": 2,
+  "product": {
+    "name": "FH Vocal Strip",
+    "maker": "Faderhaus",
+    "tagline": "A whole vocal chain in one plugin, from noise removal to limiter.",
+    "summary": "For getting a voice to sit right without building a chain by hand. Eleven modules run in a fixed order, and presets for rap, pop, rock and speech set all of them at once.",
+    "description": "The chain holds denoise, gate, pitch correction, EQ, de-esser, compressor, saturation, ensemble, delay, reverb and limiter. Each is a full plugin of its own: click its tile to open its controls, or switch it off.\n\nA single switch moves between Live, with low latency for singing, and Recording, with better quality for mixing. Your sound stays the same either way.",
+    "features": [
+      "Eleven modules in one window",
+      "Includes pitch correction, EQ and reverb",
+      "Presets for rap, pop, rock and speech",
+      "Live and Recording modes",
+      "Total latency shown and reported to the host"
+    ],
+    "categories": [
+      "Vocals",
+      "Effects",
+      "Pitch",
+      "Dynamics"
+    ],
+    "notes": [
+      "The Mac version is new. Its maker calls it beta and says it has not yet been tried in a DAW.",
+      "Even in Live mode, pitch correction adds about 20 ms of latency. Switch it off if that bothers you while singing.",
+      "The order of the modules is fixed."
+    ],
+    "goodFor": [
+      "A rap or pop vocal finished in one place",
+      "A podcast voice with room noise and uneven level",
+      "Singing through effects while you record"
+    ],
+    "controls": [
+      {
+        "name": "Vocal Denoise Strength",
+        "does": "Removes more of the noise behind the voice."
+      },
+      {
+        "name": "Vocal Gate Threshold",
+        "does": "Raises the level the voice must reach to open the gate."
+      },
+      {
+        "name": "Tune Speed",
+        "does": "Pulls notes into tune more slowly and gently."
+      },
+      {
+        "name": "De-Esser Range",
+        "does": "Lets the de-esser turn sharp s sounds down further."
+      },
+      {
+        "name": "Vocal Compressor Ratio",
+        "does": "Holds loud notes down harder."
+      },
+      {
+        "name": "Reverb 2 Mix",
+        "does": "Adds more reverb around the voice."
+      },
+      {
+        "name": "Vocal Limiter Gain",
+        "does": "Pushes the voice harder into the limiter for more level."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Faderhaus-vst/fh-vocal-strip"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Faderhaus-vst/fh-vocal-strip/blob/v1.0.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Source Sans 3",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "7cf070990770c7d4ffe7c4d21536c5d4e9ef93e2654799f86c6c4510d29da215",
+      "bytes": 62932,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1200,
+      "alt": "A dark window with a row of eleven module tiles on top and the pitch correction module open below, with a tuning meter, knobs and a small keyboard.",
+      "caption": "The chain, with pitch correction open.",
+      "credit": "Faderhaus (AGPL-3.0)"
+    },
+    {
+      "sha256": "faac5df83642289242dda2ba74060e73cb2ad5e2577cd2ba979a55d6c38c38ec",
+      "bytes": 41214,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1200,
+      "height": 800,
+      "alt": "The FH Vocal Strip window: a row of module tiles above the controls of the selected module.",
+      "caption": "Its light colours, with the modules in a row",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "de1b401c00dd2bd25d7af15d798b8dd26eef146407115ee8b02f01977b23d701",
+      "bytes": 356740,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tuned voice",
+      "alt": "Each sung note snaps to the B flat minor scale.",
+      "plugin": "FH Vocal Strip",
+      "version": "1.0.4",
+      "settings": "Tune On, Tune Key Bb, Tune Scale Minor, Tune Speed 0 ms",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1178029958",
+            "name": "Tune On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "11702680",
+            "name": "Tune Key",
+            "value": 10,
+            "says": "Bb"
+          },
+          {
+            "id": "516166211",
+            "name": "Tune Scale",
+            "value": 2,
+            "says": "Minor"
+          },
+          {
+            "id": "516557120",
+            "name": "Tune Speed",
+            "value": 0,
+            "says": "0 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:56737472:50626179"
+      }
+    },
+    {
+      "sha256": "6c30ca1ea776dc500bebc463324c4a90183a3d83e1a1ae5e60263bc06cb7efb6",
+      "bytes": 367660,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "02b0dab24bf467f105cc616db4c7c25563ef7dbee93ef20fb35bfbfc0be45702",
+      "bytes": 643919,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Voice with space",
+      "alt": "A plate reverb trails after each phrase.",
+      "plugin": "FH Vocal Strip",
+      "version": "1.0.4",
+      "settings": "Reverb 2 On, Reverb 2 Room Type Plate, Reverb 2 Mix 40 %, Reverb 2 Decay 3 s",
+      "matched": true,
+      "before": "6c30ca1ea776dc500bebc463324c4a90183a3d83e1a1ae5e60263bc06cb7efb6",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1228229408",
+            "name": "Reverb 2 On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "230863638",
+            "name": "Reverb 2 Room Type",
+            "value": 1,
+            "says": "Plate"
+          },
+          {
+            "id": "1567887675",
+            "name": "Reverb 2 Mix",
+            "value": 0.4000000059604645,
+            "says": "40 %"
+          },
+          {
+            "id": "1345570521",
+            "name": "Reverb 2 Decay",
+            "value": 0.5326926708221436,
+            "says": "3.00 s"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:56737472:50626179"
+      }
+    },
+    {
+      "sha256": "6355bc4fe691f382391f2fef77fb0fcc6701de6bc00a9fd48fa353997efd740e",
+      "bytes": 370143,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c1ff7f730bc03d1a793d634c6d318b2099df3f9fd674a5b32340d07b0971ce8c",
+      "bytes": 564755,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Many voices",
+      "alt": "The single singer is spread into several detuned voices.",
+      "plugin": "FH Vocal Strip",
+      "version": "1.0.4",
+      "settings": "Ensemble On, Ensemble Voices 8, Ensemble Detune 70 %",
+      "matched": true,
+      "before": "6355bc4fe691f382391f2fef77fb0fcc6701de6bc00a9fd48fa353997efd740e",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "849168724",
+            "name": "Ensemble On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "832683638",
+            "name": "Ensemble Voices",
+            "value": 6,
+            "says": "8"
+          },
+          {
+            "id": "308468974",
+            "name": "Ensemble Detune",
+            "value": 0.699999988079071,
+            "says": "70 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:56737472:50626179"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "v1.0.4",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "FH Vocal Strip",
+        "kind": "effect",
+        "presets": {
+          "count": 11,
+          "names": [
+            "Rap / Trap - Rap Up Front",
+            "Rap / Trap - Trap Hard Tune",
+            "Rap / Trap - Ad-libs",
+            "Pop / R&B - Pop Shine",
+            "Pop / R&B - R&B Smooth",
+            "Pop / R&B - Ballad",
+            "Rock / Live band - Rock Power",
+            "Rock / Live band - Live Band",
+            "Podcast / Speech - Podcast Clean",
+            "Podcast / Speech - Radio Voice"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FH Vocal Strip.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 24882113,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756678:56737472:50626179",
+            "name": "FH Vocal Strip",
+            "plugin": "FH Vocal Strip"
+          }
+        ]
+      },
+      {
+        "name": "FH Vocal Strip.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 25264482,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5062617956737472",
+            "name": "FH Vocal Strip",
+            "plugin": "FH Vocal Strip"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 10966516,
+          "sha256": "000705d918acf65af0933dbe4cb375daf40f6c634de567d0259cca1a1fa1ae80",
+          "url": "https://github.com/Faderhaus-vst/fh-vocal-strip/releases/download/v1.0.4/FHVocalStrip-Mac.component.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 11157238,
+          "sha256": "d85d21d9fbed206709070a38d9ad20e73d93758bc48dab87b9f7b6d68e1e3916",
+          "url": "https://github.com/Faderhaus-vst/fh-vocal-strip/releases/download/v1.0.4/FHVocalStrip-Mac.vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FH Vocal Strip.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "FH Vocal Strip.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.4",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Faderhaus-vst/fh-vocal-strip",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Faderhaus-vst/fh-vocal-strip"
+      },
+      {
+        "title": "How its Mac files are built",
+        "url": "https://github.com/Faderhaus-vst/mac-build"
+      }
+    ]
+  }
+}

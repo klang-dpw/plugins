@@ -1,0 +1,112 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Aether Exciter",
+    "maker": "CVA Labs",
+    "tagline": "A two-channel exciter that adds bright harmonics beside your dry sound.",
+    "summary": "For bringing presence and air to dull material. It filters off the upper part of the signal, distorts it into new harmonics, holds those in check with a limiter and mixes them back with the untouched sound.",
+    "description": "Frequency sets where the new harmonics start, Drive how hard they are made, and Contour and Air shape their colour. Threshold and Release control the limiter on the added signal, and Mix sets how much of it you hear.\n\nThere are two rows of controls, one for each side. With Stereo Link on, the top row runs both. The panel is drawn like a rack unit, with a segmented output meter for each channel.",
+    "features": [
+      "Parallel harmonic exciter",
+      "Tunable filter from 20 Hz to 20 kHz",
+      "Limiter on the added harmonics",
+      "Separate or linked channels",
+      "Output meters",
+      "Bypass"
+    ],
+    "categories": [
+      "Saturation",
+      "Effects"
+    ],
+    "notes": [
+      "Stereo Link is on at first, so the lower row of knobs does nothing until you turn it off.",
+      "VST3 only."
+    ],
+    "goodFor": [
+      "Vocals that need presence without an equalizer",
+      "Dull drum loops that want some shine",
+      "An old recording that has lost its top"
+    ],
+    "controls": [
+      {
+        "name": "Tune 1",
+        "does": "Raises the frequency where the new harmonics start."
+      },
+      {
+        "name": "Drive 1",
+        "does": "Makes the harmonics harder, so the added brightness grows stronger."
+      },
+      {
+        "name": "Mix 1",
+        "does": "Brings more of the added harmonics into what you hear."
+      },
+      {
+        "name": "Air 1",
+        "does": "Changes the colour of the added harmonics."
+      },
+      {
+        "name": "Contour 1",
+        "does": "Shapes the colour of the new harmonics."
+      },
+      {
+        "name": "Limiter Threshold 1",
+        "does": "Lets the added harmonics get louder before the limiter holds them."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cva-labs/aetherexciter"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A wide black rack panel. Two rows of black knobs, one per channel, grouped as drive, filter, limiter and mix. Two white segmented meters sit on the right, with round Stereo Link and Bypass buttons at the far right.",
+      "credit": "Klang",
+      "caption": "Each channel has its own row of knobs; the two meters on the right show the output."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Solo voice",
+      "listen": "The voice gains a bright edge above the dry sound.",
+      "set": [
+        "Tune 1=3200 Hz",
+        "Drive 1=18.00 dB",
+        "Mix 1=65.0 %",
+        "Air 1=50.0 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Dry drum groove",
+      "listen": "The hats and snare gain more top.",
+      "set": [
+        "Tune 1=5000 Hz",
+        "Drive 1=18.00 dB",
+        "Mix 1=75.0 %",
+        "Air 1=60.0 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/skift",
+  "revision": 2,
+  "product": {
+    "name": "SKIFT",
+    "maker": "Hellquist Music",
+    "tagline": "A large synth with one step sequencer for effects and another for notes.",
+    "summary": "For basses, leads, pads and patterns that move by themselves. Three oscillators feed two filters, and sequencers can chop, filter and echo the sound step by step while you hold a key.",
+    "description": "Each oscillator can be a classic wave, a wavetable, FM, noise, a sub or a sample, including your own audio file. There are 37 filter models, six envelopes, two LFOs, and you can drag a modulation straight onto a knob.\n\nBeside the effect sequencer there is a note sequencer with a piano roll and an arpeggiator. An effects rack, macros, chord mode, microtuning and 185 factory sounds round it out.",
+    "features": [
+      "Three oscillators with six kinds of source",
+      "Two filters with 37 models",
+      "Step sequencer for effects, note sequencer and arpeggiator",
+      "Drag modulation onto knobs",
+      "Eight-slot effects rack",
+      "185 factory presets and microtuning"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sequencer",
+      "Sound design"
+    ],
+    "notes": [
+      "The first public release.",
+      "The distortion has no anti-aliasing yet, so hard settings on high notes can add unwanted tones.",
+      "From 1 December to 15 January it switches to a Christmas look by itself."
+    ],
+    "goodFor": [
+      "Rolling basses for techno and trance",
+      "Rhythmic textures from a single held key",
+      "Evolving pads and drones",
+      "Sound design with your own samples"
+    ],
+    "controls": [
+      {
+        "name": "Osc 1 WT Position",
+        "does": "Moves further through the first oscillator's wavetable."
+      },
+      {
+        "name": "Filter Env Depth",
+        "does": "Makes the envelope open the filter further on each note."
+      },
+      {
+        "name": "Filter Attack",
+        "does": "Makes the filter take longer to open."
+      },
+      {
+        "name": "Amp Decay",
+        "does": "Makes each note fall more slowly from its peak."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Pulls stacked voices further apart in pitch."
+      },
+      {
+        "name": "Master Stereo Width",
+        "does": "Spreads the sound wider across left and right."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://skift.hellquist.org",
+    "manual": "https://github.com/hellquist413/SKIFT/blob/v1.0.0/docs/MANUAL.md",
+    "source": "https://github.com/hellquist413/SKIFT"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/hellquist413/SKIFT/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Chopin Ballade note data (Mutopia Project edition)",
+        "licence": "CC-BY-SA-4.0"
+      },
+      {
+        "name": "Moss002 texture (ambientCG)",
+        "licence": "CC0-1.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "b98a5277f3df7504c254d36131b99e4602b055a474b667c8318aaddbed30581c",
+      "bytes": 212314,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1269,
+      "alt": "A dark blue synth window with three oscillators, two filters, an envelope, a step sequencer with coloured lanes, macros and a row of scopes at the bottom.",
+      "caption": "The synth page with the effect sequencer and scopes.",
+      "credit": "Hellquist Music (AGPL-3.0)"
+    },
+    {
+      "sha256": "8e09d6f7596e1389db3e460086e4a2b491cac8d2af68076a6eb0df334cfd5e36",
+      "bytes": 351682,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 470204,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Round bassline",
+      "alt": "A bassline on the sound the synth opens with.",
+      "plugin": "SKIFT",
+      "version": "1.0.0",
+      "settings": null,
+      "matched": true,
+      "before": null,
+      "notes": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634"
+    },
+    {
+      "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "bytes": 240,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "186886b2857a4b1f6a7a3295166d0a5a9dfafda37c8d36453154b8a4a2d7e330",
+      "bytes": 524709,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 384000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Held key",
+      "alt": "One held key plays a pattern of four notes.",
+      "plugin": "SKIFT",
+      "version": "1.0.0",
+      "settings": "Pattern Sequencer On, Pattern Steps 4, Pattern Note 2 7, Pattern Note 3 12, Pattern Note 4 10, Filter Cutoff 1200",
+      "matched": true,
+      "before": null,
+      "notes": "71747d7cfc6dfe801bd61e5054d6ea8195ee8978c5d2b69bf037f939a5319c18",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "84403422",
+            "name": "Pattern Sequencer On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1910418344",
+            "name": "Pattern Steps",
+            "value": 0.20000000298023224,
+            "says": "4"
+          },
+          {
+            "id": "1093583523",
+            "name": "Pattern Note 2",
+            "value": 0.6458333134651184,
+            "says": "7"
+          },
+          {
+            "id": "1093583524",
+            "name": "Pattern Note 3",
+            "value": 0.75,
+            "says": "12"
+          },
+          {
+            "id": "1093583525",
+            "name": "Pattern Note 4",
+            "value": 0.7083333134651184,
+            "says": "10"
+          },
+          {
+            "id": "447104660",
+            "name": "Filter Cutoff",
+            "value": 0.3714927136898041,
+            "says": "1200"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:53594e46:48656c6c"
+      }
+    },
+    {
+      "sha256": "71747d7cfc6dfe801bd61e5054d6ea8195ee8978c5d2b69bf037f939a5319c18",
+      "bytes": 43,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "e4af943c1507dc644b85912e629a38d04c92b44cc34efd814398712882e4a72e",
+      "bytes": 937677,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Slow pad",
+      "alt": "Stacked voices fade in slowly on each chord.",
+      "plugin": "SKIFT",
+      "version": "1.0.0",
+      "settings": "Osc 1 Unison Voices 7, Osc 1 Unison Detune 18, Amp Attack 0.6, Amp Release 1.5, Filter Cutoff 1800",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "815812977",
+            "name": "Osc 1 Unison Voices",
+            "value": 6,
+            "says": "7"
+          },
+          {
+            "id": "291598313",
+            "name": "Osc 1 Unison Detune",
+            "value": 0.5701201558113098,
+            "says": "18.00"
+          },
+          {
+            "id": "716898627",
+            "name": "Amp Attack",
+            "value": 0.4758721590042114,
+            "says": "0.600"
+          },
+          {
+            "id": "367490124",
+            "name": "Amp Release",
+            "value": 0.6560266613960266,
+            "says": "1.500"
+          },
+          {
+            "id": "447104660",
+            "name": "Filter Cutoff",
+            "value": 0.4289815127849579,
+            "says": "1800"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:53594e46:48656c6c"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-11-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SKIFT",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "SKIFT.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 36557334,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d75:53594e46:48656c6c",
+            "name": "SKIFT",
+            "plugin": "SKIFT"
+          }
+        ]
+      },
+      {
+        "name": "SKIFT.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 37184982,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb48656c6c53594e46",
+            "name": "SKIFT",
+            "plugin": "SKIFT"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14296900,
+          "sha256": "78ca1507548f2ef81b32a5bcf0929f0069b1ac2574a63576103a6a3acdd84423",
+          "url": "https://github.com/hellquist413/SKIFT/releases/download/v1.0.0/SKIFT-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 14499433,
+          "sha256": "21ee79de68ba88e4960e19f208ac8e80b9baeef4590e45ee5c88df766708c509",
+          "url": "https://github.com/hellquist413/SKIFT/releases/download/v1.0.0/SKIFT-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "SKIFT.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "SKIFT.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Once a day, when its window is open, it asks GitHub whether a newer version is out and shows an Update button if so. It sends nothing about you, and you can turn it off in Settings.",
+          "details": {
+            "off": "in-settings",
+            "often": "daily",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hellquist413/SKIFT",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hellquist413/SKIFT"
+      }
+    ]
+  }
+}

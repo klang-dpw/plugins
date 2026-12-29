@@ -1,0 +1,154 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Descant",
+    "maker": "Joel Taddei",
+    "tagline": "A vocoder and vocal harmonizer that sings along to the notes you play.",
+    "summary": "For singers with a keyboard at hand: your words shape a synth, while up to four harmony voices and a double sing with you in your own voice. You can play the notes, or let it follow the note you sing.",
+    "description": "Put it on the track your microphone comes in on. The vocoder has its own carrier synth, and can also use another track through the sidechain. The harmony voices can follow the chord you hold, move by steps in a key, or sing exactly the notes you play.\n\nA hold button keeps a chord after you let go, and Freeze holds a vowel so you can play it from the keys. There are 20 presets to start from, and you can save your own.",
+    "features": [
+      "Vocoder with 8 to 40 bands",
+      "Carrier from keys, your own voice or another track",
+      "Up to four harmony voices and a double",
+      "Chord, scale and exact note harmony",
+      "Vowel freeze and chord hold",
+      "20 factory presets"
+    ],
+    "categories": [
+      "Effects",
+      "Vocals",
+      "Pitch"
+    ],
+    "notes": [
+      "An early version, 0.1.1.",
+      "It needs a microphone. Route MIDI notes to it too, unless the carrier is your own voice or the sidechain.",
+      "The harmony voices arrive about 10 to 25 ms after you sing.",
+      "Use headphones, or the microphone picks up the vocoder and harmonies from your speakers.",
+      "It comes only as VST3."
+    ],
+    "goodFor": [
+      "A lead vocal that needs backing singers",
+      "Spoken or sung lines turned into synth chords",
+      "Live singing with chords played by one hand",
+      "Drones made from a held vowel"
+    ],
+    "controls": [
+      {
+        "name": "Vocoder",
+        "does": "Makes the synth that speaks your words louder."
+      },
+      {
+        "name": "Harmony",
+        "does": "Makes the harmony voices louder."
+      },
+      {
+        "name": "Voice 1 Level",
+        "does": "Brings the first harmony voice in louder."
+      },
+      {
+        "name": "Carrier",
+        "does": "Chooses whether keys, your voice or another track carries the words."
+      },
+      {
+        "name": "Formant",
+        "does": "Changes who seems to be singing without changing the notes."
+      },
+      {
+        "name": "Bands",
+        "does": "More bands make the vocoded words clearer."
+      },
+      {
+        "name": "Double",
+        "does": "Adds two late, slightly detuned copies of your voice."
+      },
+      {
+        "name": "Dry",
+        "does": "Brings your own unprocessed voice into the mix."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/taddeimania/descant/blob/v0.1.1/docs/Descant-Getting-Started.pdf",
+    "source": "https://github.com/taddeimania/descant"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark grey window with cream knobs and orange lettering: input and carrier on top, mix at the right, a keyboard with marked notes, orange vocoder band bars, four harmony voices and a double section.",
+      "credit": "Joel Taddei (AGPL-3.0)",
+      "caption": "The keyboard in the middle shows your note and the harmonies, above the vocoder's orange bands."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The same dark panel with cream knobs, divided into Input, Carrier, Mix, Notes, Vocoder, Harmony and Double sections, with a preset bar on top.",
+      "credit": "Klang",
+      "caption": "Each section is boxed and labelled, from input at the top left to double at the bottom right."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Sung harmonies",
+      "listen": "Extra voices in the key sing along with the singer.",
+      "set": [
+        "Harmony Mode=SCALE",
+        "Key=A#",
+        "Scale=MINOR",
+        "Voice 1 Interval=UP 2",
+        "Voice 1 Level=85%",
+        "Voice 2 Level=70%",
+        "Vocoder=OFF",
+        "Dry=0.0 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Voice as synth",
+      "listen": "The words come out of a synth that follows the voice.",
+      "set": [
+        "Carrier=VOICE",
+        "Bands=32",
+        "Consonants=65%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 7,
+        "seconds": 6,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Doubled vocal",
+      "listen": "One voice spreads into several takes, left and right.",
+      "set": [
+        "Vocoder=OFF",
+        "Dry=0.0 dB",
+        "Double=100%",
+        "Double Loose=60%",
+        "Double Width=100%"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 6,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}
