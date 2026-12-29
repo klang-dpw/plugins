@@ -1,0 +1,223 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ami-sampler",
+  "revision": 1,
+  "product": {
+    "name": "Ami Sampler",
+    "maker": "_astriid_",
+    "tagline": "An 8-bit sampler with the gritty voice of a late 80s home computer.",
+    "summary": "For drums, stabs, basses and chords with the grain of old tracker music. Load up to twelve samples, play them from MIDI or the computer keyboard, and they come out in 8 bits, with the old output filters if you like.",
+    "description": "Each of the twelve slots has its own volume, pan, envelope, loop points, tuning and MIDI range, and can play one note, four or eight at once. A sample and hold control lowers the rate for more crunch, and a note can glide.\n\nOne switch throws the notes of a chord hard left and right in turn, as the old sound chip did. It reads WAV, AIFF and several vintage sample formats, and can save your samples back out. It comes with no sounds, so bring your own.",
+    "features": [
+      "Twelve sample slots with envelope, loop and pan",
+      "8-bit playback with a sample and hold control",
+      "Two switchable output filters of the old machine",
+      "Alternating hard left and right for wide chords",
+      "Loads WAV, AIFF, IFF, raw, BIN and BRR files",
+      "Computer keyboard playing in tracker layout"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Lo-fi"
+    ],
+    "notes": [
+      "An early version (0.7.2), with no new release since May 2024.",
+      "Silent until you load a sample. It ships with none.",
+      "Samples cannot be loaded with the load button while the host is playing.",
+      "People report that it fails to load in Reaper, and that some hosts block sample loading."
+    ],
+    "goodFor": [
+      "Drum hits with old tracker grain",
+      "Gritty stabs and basses from samples",
+      "Chords thrown wide, left and right"
+    ],
+    "controls": [
+      {
+        "name": "Samp n Hold0",
+        "does": "Toward -1, holds the first slot's samples less, for less crunch."
+      },
+      {
+        "name": "Attack0",
+        "does": "Makes notes of the first slot fade in more slowly."
+      },
+      {
+        "name": "Release0",
+        "does": "Lets notes of the first slot ring longer after release."
+      },
+      {
+        "name": "Channel Gliss0",
+        "does": "Makes the first slot glide longer between notes when it plays mono."
+      },
+      {
+        "name": "LED Filter",
+        "does": "Switches on one of the old machine's output filters."
+      },
+      {
+        "name": "Vibrato Intensity",
+        "does": "Deepens the wobble in pitch."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/astriiddev/Ami-Sampler-VST",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=RB2A7nS6nuY",
+        "title": "Samples are loaded, looped and played on the sampler's keyboard",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/astriiddev/Ami-Sampler-VST/blob/v0.7.2/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "56f8a49e1ba1e9b3cb9b2d82b8558ee6b9dedd664850743d2b16a1b0dab63e63",
+      "bytes": 102880,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1080,
+      "height": 640,
+      "alt": "A blue and white retro computer window with a large white waveform, a list of twelve sample slots at the right, sliders and filter boxes below, and a keyboard along the bottom.",
+      "caption": "The loaded sample fills the top, the twelve slots are listed at right, and the sliders sit below.",
+      "credit": "_astriid_ (GPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.7.2",
+    "tag": "v0.7.2",
+    "publishedAt": "2024-05-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Ami Sampler",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Ami Sampler.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 9921783,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d75:5877716c:4d616e75",
+            "name": "Ami Sampler",
+            "plugin": "Ami Sampler"
+          }
+        ]
+      },
+      {
+        "name": "Ami Sampler.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 10064506,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d616e755877716c",
+            "name": "Ami Sampler",
+            "plugin": "Ami Sampler"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 10980161,
+          "sha256": "64a8c4aa425784a7f346ed0e1ec789503676869ea7de7c359884181234f14454",
+          "url": "https://github.com/astriiddev/Ami-Sampler-VST/releases/download/v0.7.2/AmiSampler_macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Ami Sampler.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Ami Sampler.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.7.2",
+      "found": [
+        {
+          "kind": "needs.content",
+          "tell": "page",
+          "what": "It needs samples to make a sound and comes with none; load your own.",
+          "details": {
+            "comes": "apart"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/astriiddev/Ami-Sampler-VST",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/astriiddev/Ami-Sampler-VST"
+      }
+    ]
+  }
+}
