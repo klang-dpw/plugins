@@ -1,0 +1,371 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/mutadrums",
+  "revision": 6,
+  "product": {
+    "name": "Mutadrums",
+    "maker": "mtyas",
+    "tagline": "A drum machine that keeps finding new grooves.",
+    "summary": "For beats that never quite repeat themselves. Drag a point across a map of drum patterns, set how busy the kick, snare and hats are, and chance fills in the rest across eight voices.",
+    "description": "Twelve drum sounds go from round analog kicks to ringing metal, or drop your own samples on the pads. When something good goes by, the last bars can be caught, edited step by step or dragged into your song as MIDI.\n\nEach voice has its own equalizer, drive, compressor and sends, and the pictures of them can be pulled with the mouse. One knob moves the whole kit between two versions of itself.",
+    "features": [
+      "Pattern map and Euclidean rhythms",
+      "Twelve drum sounds, or your own samples",
+      "Catches the last bars for editing",
+      "A channel strip for every voice",
+      "Eight stereo outputs",
+      "Tape echo and reverb"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer"
+    ],
+    "notes": [
+      "VST3 and CLAP only, no Audio Unit.",
+      "An open report says that one Linux host cannot load it. Nothing like it is known for the Mac."
+    ],
+    "goodFor": [
+      "Beats that keep changing by themselves",
+      "Finding a groove for a new track",
+      "Catching a good pattern to drag into a song",
+      "Shaping each drum of a kit separately"
+    ],
+    "controls": [
+      {
+        "name": "Topo Map X",
+        "does": "Moves across the map to other drum patterns."
+      },
+      {
+        "name": "Topo BD Density",
+        "does": "Adds more kick hits to the pattern."
+      },
+      {
+        "name": "Topo SD Density",
+        "does": "Adds more snare hits to the pattern."
+      },
+      {
+        "name": "Topo HH Density",
+        "does": "Adds more hi-hat hits to the pattern."
+      },
+      {
+        "name": "Topo Chaos",
+        "does": "Lets chance change the pattern more."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays every other step for a looser feel."
+      },
+      {
+        "name": "Morph",
+        "does": "Moves the whole kit toward its second version."
+      },
+      {
+        "name": "Master Drive",
+        "does": "Drives the whole kit harder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/mtyas/mutadrums",
+    "manual": "https://github.com/mtyas/mutadrums/blob/v2.2.0/docs/user-guide.md",
+    "source": "https://github.com/mtyas/mutadrums"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/mtyas/mutadrums/blob/v2.3.0/LICENSE",
+      "https://github.com/mtyas/mutadrums/blob/v2.3.0/docs/credits.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Eurorack module code by Émilie Gillet",
+        "licence": "MIT"
+      },
+      {
+        "name": "Inter font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "445393890084fa2d25858e47ed05f3cbcf797c8639650baaaac8893445061161",
+      "bytes": 196234,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2480,
+      "height": 1600,
+      "alt": "A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.",
+      "caption": "Drag the point on the map at the left to change the groove; the pads are on top.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "38e0b2bb11a44d75d5500e0ba561958da0182adff4809fcdaf285de84c785bc6",
+      "bytes": 81114,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1400,
+      "height": 903,
+      "alt": "A dark window with eight coloured mixer channels, faders and level meters.",
+      "caption": "The mixer, with a channel for each of eight drums.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "2990cb18a54d56475010d7db7c6aafae023ed1794ab8fe6ccff056796d50f6dc",
+      "bytes": 88514,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1032,
+      "alt": "A dark window with a grid of steps, coloured where a drum plays.",
+      "caption": "Steps can be set by hand, or captured from what it made up.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "fff11bf93d3dd186e48518c8a097c58a37ff27c0b207595af350f9ef5df6e06e",
+      "bytes": 93170,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1032,
+      "alt": "A dark window with a blue delay display and a purple reverb display, each with its knobs.",
+      "caption": "A delay and a reverb that every drum can be sent to.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "ff0a55e6a141d1577421b5225f93e1971362894b977aa8f2f255286d0a48f92f",
+      "bytes": 1289281,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 500870,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dusty head nod",
+      "alt": "The kit plays its own groove, with no keys to follow.",
+      "plugin": "Mutadrums",
+      "version": "2.2.0",
+      "settings": "Hip Hop Boom Bap 90s, Sync To Host Off, Internal BPM 92 BPM",
+      "matched": true,
+      "before": null,
+      "notes": "0e7d873940c6974d597bf91255f7780a2601a449818ff8020ab4acb021496bcb",
+      "start": {
+        "program": "Hip Hop Boom Bap 90s",
+        "set": [
+          {
+            "id": "1846898787",
+            "name": "Sync To Host",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "97759",
+            "name": "Internal BPM",
+            "value": 0.22962963581085205,
+            "says": "92.0 BPM"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb4d7479734d746472"
+      }
+    },
+    {
+      "sha256": "0e7d873940c6974d597bf91255f7780a2601a449818ff8020ab4acb021496bcb",
+      "bytes": 43,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "eaaf293d06cc078adb9ab952c4867c51af126ecea41dab3856530cfc61947996",
+      "bytes": 772337,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 377705,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Deep dub pulse",
+      "alt": "Another kit and groove, shifting a little by chance.",
+      "plugin": "Mutadrums",
+      "version": "2.2.0",
+      "settings": "Techno Dub Subspace, Sync To Host Off, Internal BPM 122 BPM, Topo Chaos 25%",
+      "matched": true,
+      "before": null,
+      "notes": "a7f589c357c7b0336797b52063f573866c949e2f0e9c7196e26db53f60975488",
+      "start": {
+        "program": "Techno Dub Subspace",
+        "set": [
+          {
+            "id": "1846898787",
+            "name": "Sync To Host",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "97759",
+            "name": "Internal BPM",
+            "value": 0.34074074029922485,
+            "says": "122.0 BPM"
+          },
+          {
+            "id": "1567536531",
+            "name": "Topo Chaos",
+            "value": 0.25,
+            "says": "25%"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb4d7479734d746472"
+      }
+    },
+    {
+      "sha256": "a7f589c357c7b0336797b52063f573866c949e2f0e9c7196e26db53f60975488",
+      "bytes": 43,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "2.3.0",
+    "tag": "v2.3.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Mutadrums",
+        "kind": "instrument",
+        "presets": {
+          "count": 33,
+          "names": [
+            "Techno 909 Peaktime",
+            "Techno Raw Acid 303",
+            "Techno Dub Subspace",
+            "Techno Minimal Micro",
+            "Techno Dark Industrial",
+            "Techno Detroit Soul",
+            "Electro 808 Classic",
+            "Electro Cyberpunk 2088",
+            "Electro Miami Bass Slam",
+            "Electro Synthwave Cruise",
+            "Electro Neon Kraftwerk",
+            "IDM Warp Generative",
+            "IDM Autechre Inharmonic",
+            "IDM Chaos Theory",
+            "IDM Granular Dust",
+            "IDM Micro Clockwork",
+            "Hip Hop Boom Bap 90s",
+            "Hip Hop Dusty Lo-Fi Chill",
+            "Hip Hop Modern 808 Trap",
+            "Hip Hop Dilla Swing",
+            "Hip Hop Neo Soul Pocket",
+            "House UK Garage 2-Step",
+            "House Deep Chicago Velvet",
+            "House French Touch Filter"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Mutadrums.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 19479503,
+        "reportedVersion": "2.3.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.mutadrums",
+            "name": "Mutadrums",
+            "plugin": "Mutadrums"
+          }
+        ]
+      },
+      {
+        "name": "Mutadrums.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 20038542,
+        "reportedVersion": "2.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d7479734d746472",
+            "name": "Mutadrums",
+            "plugin": "Mutadrums"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 21375139,
+          "sha256": "23d8c6e1bf34d14d7e8f7c787a94bedadcddeb358eba56ed96730ee63294ec4e",
+          "url": "https://github.com/mtyas/mutadrums/releases/download/v2.3.0/Mutadrums-v2.3.0-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Mutadrums.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Mutadrums.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/mutadrums",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/mutadrums"
+      }
+    ]
+  }
+}

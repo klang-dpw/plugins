@@ -4,19 +4,19 @@
 
 **A drum machine that keeps finding new grooves.**
 
-![A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.](<5/media/window.webp>)
+![A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.](<6/media/window.webp>)
 
 *Drag the point on the map at the left to change the groove; the pads are on top.*
 
-![A dark window with eight coloured mixer channels, faders and level meters.](<5/media/more-1.webp>)
+![A dark window with eight coloured mixer channels, faders and level meters.](<6/media/more-1.webp>)
 
 *The mixer, with a channel for each of eight drums.*
 
-![A dark window with a grid of steps, coloured where a drum plays.](<5/media/more-2.webp>)
+![A dark window with a grid of steps, coloured where a drum plays.](<6/media/more-2.webp>)
 
 *Steps can be set by hand, or captured from what it made up.*
 
-![A dark window with a blue delay display and a purple reverb display, each with its knobs.](<5/media/more-3.webp>)
+![A dark window with a blue delay display and a purple reverb display, each with its knobs.](<6/media/more-3.webp>)
 
 *A delay and a reverb that every drum can be sent to.*
 
@@ -28,8 +28,8 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 
 ## Hear it
 
-- **Dusty head nod**: [listen](<5/media/dusty-head-nod.flac>), [the notes](<5/media/dusty-head-nod.mid>). The kit plays its own groove, with no keys to follow. Set to: Hip Hop Boom Bap 90s, Sync To Host Off, Internal BPM 92 BPM.
-- **Deep dub pulse**: [listen](<5/media/deep-dub-pulse.flac>), [the notes](<5/media/deep-dub-pulse.mid>). Another kit and groove, shifting a little by chance. Set to: Techno Dub Subspace, Sync To Host Off, Internal BPM 122 BPM, Topo Chaos 25%.
+- **Dusty head nod**: [listen](<6/media/dusty-head-nod.flac>), [the notes](<6/media/dusty-head-nod.mid>). The kit plays its own groove, with no keys to follow. Set to: Hip Hop Boom Bap 90s, Sync To Host Off, Internal BPM 92 BPM. Recorded with version 2.2.0.
+- **Deep dub pulse**: [listen](<6/media/deep-dub-pulse.flac>), [the notes](<6/media/deep-dub-pulse.mid>). Another kit and groove, shifting a little by chance. Set to: Techno Dub Subspace, Sync To Host Off, Internal BPM 122 BPM, Topo Chaos 25%. Recorded with version 2.2.0.
 
 ## Good for
 
@@ -67,9 +67,9 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 | Maker | mtyas |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Drums, Sequencer |
-| Licence | [GPL-3.0](<https://github.com/mtyas/mutadrums/blob/v2.2.0/LICENSE>) |
+| Licence | [GPL-3.0](<https://github.com/mtyas/mutadrums/blob/v2.3.0/LICENSE>) |
 | Parts under other terms | Eurorack module code by Émilie Gillet: MIT; Inter font: OFL-1.1 |
-| Version | 2.2.0, of 2026-12-25 |
+| Version | 2.3.0, of 2026-12-26 |
 | Website | [github.com/mtyas/mutadrums](<https://github.com/mtyas/mutadrums>) |
 | Manual | [github.com/mtyas/mutadrums/blob/v2.2.0/docs/user-guide.md](<https://github.com/mtyas/mutadrums/blob/v2.2.0/docs/user-guide.md>) |
 | Source | [github.com/mtyas/mutadrums](<https://github.com/mtyas/mutadrums>) |
@@ -78,8 +78,8 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/mtyas/mutadrums](<https://github.com/mtyas/mutadrums>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 39 MB |
-| Package | `klang/mutadrums`, revision 5 |
+| Size on disk | 40 MB |
+| Package | `klang/mutadrums`, revision 6 |
 
 ## Before it is installed
 
@@ -93,7 +93,7 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `Mutadrums-v2.2.0-macos.zip` from [github.com/mtyas/mutadrums/releases/download/v2.2.0/Mutadrums-v2.2.0-macos.zip](<https://github.com/mtyas/mutadrums/releases/download/v2.2.0/Mutadrums-v2.2.0-macos.zip>), 21 MB<br>SHA-256 `da60c88314469aea996476a787442288d16295c9f0171589c711acf2c64176d7`
+   - Apple silicon and Intel: `Mutadrums-v2.3.0-macos.zip` from [github.com/mtyas/mutadrums/releases/download/v2.3.0/Mutadrums-v2.3.0-macos.zip](<https://github.com/mtyas/mutadrums/releases/download/v2.3.0/Mutadrums-v2.3.0-macos.zip>), 21 MB<br>SHA-256 `23d8c6e1bf34d14d7e8f7c787a94bedadcddeb358eba56ed96730ee63294ec4e`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Mutadrums.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `Mutadrums.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
@@ -103,7 +103,7 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Mutadrums.clap` | Mutadrums | `com.mtyas.mutadrums` | 2.2.0 | By no developer (ad-hoc) |
-| `Mutadrums.vst3` | Mutadrums | `abcdef019182faeb4d7479734d746472` | 2.2.0 | By no developer (ad-hoc) |
+| `Mutadrums.clap` | Mutadrums | `com.mtyas.mutadrums` | 2.3.0 | By no developer (ad-hoc) |
+| `Mutadrums.vst3` | Mutadrums | `abcdef019182faeb4d7479734d746472` | 2.3.0 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
