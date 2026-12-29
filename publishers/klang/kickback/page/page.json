@@ -97,7 +97,7 @@
         "With the host=Off"
       ],
       "play": {
-        "notes": "drums.mid",
+        "notes": "circuit-beat.mid",
         "credit": "Klang (CC0)"
       }
     },
@@ -111,7 +111,7 @@
         "Room=35%"
       ],
       "play": {
-        "notes": "drums.mid",
+        "notes": "echo-and-room.mid",
         "credit": "Klang (CC0)"
       }
     },
@@ -124,7 +124,7 @@
         "Supply=55%"
       ],
       "play": {
-        "notes": "drums.mid",
+        "notes": "low-supply.mid",
         "credit": "Klang (CC0)"
       }
     }

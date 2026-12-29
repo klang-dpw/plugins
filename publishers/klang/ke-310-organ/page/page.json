@@ -105,7 +105,7 @@
       "listen": "Slow voices answer each other through the fast rotary speaker.",
       "program": "19. Full Organ",
       "set": [
-        "Ensemble (Stationary -> Rotor)=On",
+        "#12830985=On",
         "Rotary Tremolo (Fast)=On"
       ],
       "play": {
