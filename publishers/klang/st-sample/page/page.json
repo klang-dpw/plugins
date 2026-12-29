@@ -66,5 +66,14 @@
       "caption": "Drag the dot in the coloured square to blend the pad's four layers."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "A beat on its pads",
+      "listen": "Kick, snare and hats from the sounds it opens with.",
+      "play": {
+        "notes": "beat.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

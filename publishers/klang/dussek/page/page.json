@@ -75,5 +75,24 @@
       "caption": "The coloured strings show what is moving while you play."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Quiet tune",
+      "listen": "Each note leans on how hard its key is struck.",
+      "program": "Production, warm",
+      "play": {
+        "notes": "quiet-tune.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Brighter chords",
+      "listen": "The harder chords bring out more overtones.",
+      "program": "Production, bright",
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }
