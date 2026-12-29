@@ -5,10 +5,10 @@
     "maker": "Nyegaard",
     "tagline": "A drum machine where every drum is a circuit, solved while it plays.",
     "summary": "For drum patterns with the feel of classic analog machines, and a circuit behind each hit that you can open up. There are no samples; sequence it inside the plugin or play it from your keyboard.",
-    "description": "Sixteen drums, each with its own board, and for ten of them a choice of circuits from four classic 1980s machines. Program up to eight patterns of 32 steps, set how hard and how often each hit plays, or drag the pattern into your project as MIDI.\n\nClick a drum and its circuit appears. Change a part, run a wire from one drum to another so the bass drum wakes a conga, or lower the supply voltage for all of them. A pedal, echo and room can take as much of each drum as you like.",
+    "description": "Sixteen drums, each with its own board, and for every one a choice of circuits after nine machines, from 1959 to 1987. Program up to eight patterns of 32 steps, set how hard and how often each hit plays, or drag the pattern into your project as MIDI.\n\nClick a drum and its circuit appears. Change a part, run a wire from one drum to another so the bass drum wakes a conga, or lower the supply voltage for all of them. A pedal, echo and room can take as much of each drum as you like.",
     "features": [
       "16 drums solved part by part, no samples",
-      "Alternative circuits for ten of them",
+      "Circuits after nine machines, 1959 to 1987",
       "Eight patterns of up to 32 steps",
       "Wires between drums and editable circuits",
       "Separate outputs per drum",
@@ -21,8 +21,8 @@
       "Analog"
     ],
     "notes": [
-      "Heavy on the processor, most of all the snare and toms of one alternative circuit set. If it crackles, raise the buffer size.",
-      "An early version. It has not been compared with the hardware it follows, and its maker says the Mac build had not been tried in a host."
+      "Heavy on the processor, most of all the drums of the 1987 circuits and the snare and toms of the 1983 ones. If it crackles, raise the buffer size.",
+      "An early version. It has not been compared with the hardware it follows, and its maker does not know of anybody who has tried it on a Mac."
     ],
     "goodFor": [
       "Drum patterns in an analog machine style",
