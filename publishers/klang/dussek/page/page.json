@@ -75,28 +75,5 @@
       "caption": "The coloured strings show what is moving while you play."
     }
   ],
-  "sounds": [
-    {
-      "title": "Piano chords",
-      "listen": "Warm chords that ring into each other.",
-      "set": [
-        "Volume=24"
-      ],
-      "play": {
-        "notes": "chords-keys.mid",
-        "credit": "Klang (CC0)"
-      }
-    },
-    {
-      "title": "Piano pattern",
-      "listen": "Wide chords in eighths that ring into each other.",
-      "set": [
-        "Volume=24"
-      ],
-      "play": {
-        "notes": "arp-slow.mid",
-        "credit": "Klang (CC0)"
-      }
-    }
-  ]
+  "sounds": []
 }

@@ -115,10 +115,11 @@
       "listen": "The whole beat ducks and swells with each kick.",
       "set": [
         "Style=Pump",
-        "Threshold=-45.0 dB",
+        "Threshold=-38.0 dB",
         "Ratio=20.0:1",
         "Attack=1.00 ms",
-        "Release=250 ms"
+        "Release=250 ms",
+        "Output Gain=+18.0 dB"
       ],
       "play": {
         "sound": {
