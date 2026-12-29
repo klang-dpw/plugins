@@ -4,11 +4,11 @@
 
 **A compressor and limiter that adds more colour the harder it works.**
 
-![A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.](<4/media/window.webp>)
+![A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.](<5/media/window.webp>)
 
 *The left needle shows gain reduction; compressor knobs sit lower left and limiter knobs beside them.*
 
-![The same compressor in black, with amber knobs, two lit needle meters and small switches.](<4/media/maker.webp>)
+![The same compressor in black, with amber knobs, two lit needle meters and small switches.](<5/media/maker.webp>)
 
 *The same panel in black.*
 
@@ -20,8 +20,8 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 
 ## Hear it
 
-- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The hits thicken and the room comes up. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +12 dB, Drive +10 dB.
-- **Steady voice**: [without it](<4/media/steady-voice-before.flac>), [with it](<4/media/steady-voice.flac>). Quiet words and breaths come up to the loud ones. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +10 dB, Drive +6 dB.
+- **Studio drums**: [without it](<5/media/studio-drums-before.flac>), [with it](<5/media/studio-drums.flac>). The hits thicken and the room comes up. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +12 dB, Drive +10 dB. Recorded with version 1.0.2.
+- **Steady voice**: [without it](<5/media/steady-voice-before.flac>), [with it](<5/media/steady-voice.flac>). Quiet words and breaths come up to the loud ones. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +10 dB, Drive +6 dB. Recorded with version 1.0.2.
 
 ## Good for
 
@@ -58,16 +58,16 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 | Maker | Osamuyuu |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Compressor, Limiter, Saturation, Analog |
-| Licence | [AGPL-3.0](<https://github.com/Osamuyuu/kohaku/blob/v1.0.2/LICENSE>) |
-| Version | 1.0.2, of 2026-12-24 |
+| Licence | [AGPL-3.0](<https://github.com/Osamuyuu/kohaku/blob/v1.1.0/LICENSE>) |
+| Version | 1.1.0, of 2026-12-27 |
 | Website | [github.com/Osamuyuu/kohaku](<https://github.com/Osamuyuu/kohaku>) |
 | Source | [github.com/Osamuyuu/kohaku](<https://github.com/Osamuyuu/kohaku>) |
 | Formats | AU, VST3 |
 | Oldest macOS | 10.15 |
 | Newer versions are looked for at | [github.com/Osamuyuu/kohaku](<https://github.com/Osamuyuu/kohaku>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 54 MB |
-| Package | `klang/kohaku`, revision 4 |
+| Size on disk | 53 MB |
+| Package | `klang/kohaku`, revision 5 |
 
 ## Before it is installed
 
@@ -82,7 +82,7 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `Kohaku-mac.zip` from [github.com/Osamuyuu/kohaku/releases/download/v1.0.2/Kohaku-mac.zip](<https://github.com/Osamuyuu/kohaku/releases/download/v1.0.2/Kohaku-mac.zip>), 20 MB<br>SHA-256 `9d6ce0dd7e52d95a4210c23d420618ccba98bb9fc8ddc5192e86927b261c7c77`
+   - Apple silicon and Intel: `Kohaku-mac.zip` from [github.com/Osamuyuu/kohaku/releases/download/v1.1.0/Kohaku-mac.zip](<https://github.com/Osamuyuu/kohaku/releases/download/v1.1.0/Kohaku-mac.zip>), 20 MB<br>SHA-256 `3c81afce2139af4e24f3c0b7c5e896d294f6a105ee62bf5cfcec8aea1d084626`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Kohaku.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Kohaku.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
@@ -92,7 +92,7 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Kohaku.component` | Kohaku | `61756678:4b686b31:52706c79` | 1.0.2 | By no developer (ad-hoc) |
-| `Kohaku.vst3` | Kohaku | `abcdef019182faeb52706c794b686b31` | 1.0.2 | By no developer (ad-hoc) |
+| `Kohaku.component` | Kohaku | `61756678:4b686b31:52706c79` | 1.1.0 | By no developer (ad-hoc) |
+| `Kohaku.vst3` | Kohaku | `abcdef019182faeb52706c794b686b31` | 1.1.0 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
