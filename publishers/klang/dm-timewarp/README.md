@@ -2,9 +2,9 @@
 
 # TimeWarp
 
-**A grain delay, looper and sampler with time and pitch set separately.**
+**A grain delay, looper and sampler that stretches time and shifts pitch apart.**
 
-![A wide window on a starry backdrop with two rows of round knobs, turquoise sliders for the envelope and dry and wet levels at the top right, and three round foot switches along the bottom.](<4/media/window.webp>)
+![A wide window on a starry backdrop with two rows of round knobs, turquoise sliders for the envelope and dry and wet levels at the top right, and three round foot switches along the bottom.](<3/media/window.webp>)
 
 *Grain knobs sit on top, the mode switch below them, and record, play and erase at the bottom.*
 
@@ -16,8 +16,8 @@ Connect a MIDI keyboard and the captured sound becomes an instrument with its ow
 
 ## Hear it
 
-- **Voice in grains**: [without it](<4/media/voice-in-grains-before.flac>), [with it](<4/media/voice-in-grains.flac>). Pieces of the voice trail behind it, an octave up. Set to: Record / Dub On, Time 500 ms, Feedback 50 %, Pitch 12 st, Density 4, Size 200 ms.
-- **Scattered line**: [without it](<4/media/scattered-line-before.flac>), [with it](<4/media/scattered-line.flac>). The line breaks into grains spread left and right. Set to: Record / Dub On, Time 400 ms, Spray 300 ms, Stereo 100 %, Density 8, Size 120 ms.
+- **Voice in grains**: [without it](<3/media/voice-in-grains-before.flac>), [with it](<3/media/voice-in-grains.flac>). Pieces of the voice trail behind it, an octave up. Set to: Record / Dub On, Time 500 ms, Feedback 50 %, Pitch 12 st, Density 4, Size 200 ms.
+- **Scattered line**: [without it](<3/media/scattered-line-before.flac>), [with it](<3/media/scattered-line.flac>). The line breaks into grains spread left and right. Set to: Record / Dub On, Time 400 ms, Spray 300 ms, Stereo 100 %, Density 8, Size 120 ms.
 
 ## Good for
 
@@ -65,7 +65,7 @@ Connect a MIDI keyboard and the captured sound becomes an instrument with its ow
 | Newer versions are looked for at | [github.com/davemollen/dm-TimeWarp](<https://github.com/davemollen/dm-TimeWarp>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 52 MB |
-| Package | `klang/dm-timewarp`, revision 4 |
+| Package | `klang/dm-timewarp`, revision 3 |
 
 ## Before it is installed
 

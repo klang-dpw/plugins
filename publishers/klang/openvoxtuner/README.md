@@ -55,7 +55,7 @@ It can add up to four harmony voices made from the voice itself, and has a gate,
 | --- | --- |
 | Maker | EiffelBS |
 | Offered by | Klang, which has other people’s plugins |
-| Type | Effect: Vocals, Pitch correction |
+| Type | Effect: Vocals, Pitch |
 | Plugins in it | OpenVoxKey, OpenVoxTuner |
 | Licence | [AGPL-3.0](<https://github.com/EiffelBS/OpenVoxTuner/blob/v0.1.71/LICENSE>) |
 | Version | 0.1.71, of 2026-08-27 |

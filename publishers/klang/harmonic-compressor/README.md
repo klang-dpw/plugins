@@ -4,19 +4,11 @@
 
 **Seven analog-style circuits, harmonic colour and a large live curve.**
 
-![A dark teal window with a large graph showing a bright green transfer curve. Level meters stand at both sides, and round knobs for threshold, ratio, makeup and mix run along the bottom.](<3/media/window.webp>)
+![A dark teal window with a large graph showing a bright green transfer curve. Level meters stand at both sides, and round knobs for threshold, ratio, makeup and mix run along the bottom.](<2/media/window.webp>)
 
 *The large curve in the middle shows where compression starts and how hard it works.*
 
-![The window four times: black and green, white and grey, dark blue and cyan, and purple and magenta.](<3/media/themes.webp>)
-
-*Four of its colour themes.*
-
-![The white window with four panels open over the graph: compression, harmonics, sidechain and transient.](<3/media/modules.webp>)
-
-*Panels for harmonics, sidechain and transients open over the graph.*
-
-For holding a mix together, or bringing up the room around a drum kit. Pick a circuit, set the compression on a large curve, and add even or odd harmonics separately from it.
+A mastering-minded compressor with seven circuit models, separate even and odd harmonics, a transient designer and a large animated transfer curve.
 
 Harmonic Compressor starts with the circuit. Choose between VCA, FET, opto, diode-bridge and hybrid designs, then add even harmonics for warmth or odd harmonics for density, independently of the compression.
 
@@ -24,9 +16,9 @@ The big transfer curve shows threshold, knee, ratio and the current level togeth
 
 ## Hear it
 
-- **Squeezed studio drums**: [without it](<3/media/squeezed-studio-drums-before.flac>), [with it](<3/media/squeezed-studio-drums.flac>). The room comes up between the hits, with some grit. Set to: Threshold -32, Ratio 8, Makeup Gain 8, 2nd Harmonic 30, 3rd Harmonic 30.
-- **Sharper dry groove**: [without it](<3/media/sharper-dry-groove-before.flac>), [with it](<3/media/sharper-dry-groove.flac>). The start of each hit stands out more. Set to: Transient Enable On, Transient Attack 70.
-- **Harmonic bass**: [without it](<3/media/harmonic-bass-before.flac>), [with it](<3/media/harmonic-bass.flac>). The bass gets denser and easier to hear. Set to: Input Gain 12, 3rd Harmonic 100, 2nd Harmonic 100.
+- **Squeezed studio drums**: [without it](<2/media/squeezed-studio-drums-before.flac>), [with it](<2/media/squeezed-studio-drums.flac>). The room comes up between the hits, with some grit. Set to: Threshold -32, Ratio 8, Makeup Gain 8, 2nd Harmonic 30, 3rd Harmonic 30.
+- **Sharper dry groove**: [without it](<2/media/sharper-dry-groove-before.flac>), [with it](<2/media/sharper-dry-groove.flac>). The start of each hit stands out more. Set to: Transient Enable On, Transient Attack 70.
+- **Harmonic bass**: [without it](<2/media/harmonic-bass-before.flac>), [with it](<2/media/harmonic-bass.flac>). The bass gets denser and easier to hear. Set to: Input Gain 12, 3rd Harmonic 100, 2nd Harmonic 100.
 
 ## Good for
 
@@ -76,7 +68,7 @@ The big transfer curve shows threshold, knee, ratio and the current level togeth
 | Newer versions are looked for at | [github.com/MistaMin/HarmonicCompressor](<https://github.com/MistaMin/HarmonicCompressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/harmonic-compressor`, revision 3 |
+| Package | `klang/harmonic-compressor`, revision 2 |
 
 ## Good to know
 

@@ -51,7 +51,7 @@ Every view can be zoomed, coloured and set up closely, and the settings saved as
 | --- | --- |
 | Maker | Janus Lynggaard Thorborg |
 | Offered by | Klang, which has other people’s plugins |
-| Type | Effect: Utility, Analyser |
+| Type | Effect: Utility, Metering |
 | Licence | [GPL-3.0](<https://github.com/jthorborg/signalizer/blob/v0.5.0/Make/Skeleton/licenses/LICENSE.txt>) |
 | Copyright | Copyright (C) 2016 Janus Lynggaard Thorborg |
 | Parts under other terms | PFFFT: LicenseRef-FFTPACK; DustFFT: LicenseRef-DustFFT |
