@@ -1,0 +1,127 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "RE-DEEMER",
+    "maker": "naturarum",
+    "tagline": "A cassette tape echo you play like an instrument, with a tape that wears out.",
+    "summary": "For echoes that bend in pitch, pile up into walls and slowly age. Turn the time while the repeats ring and they slide up or down, or let the eight stored positions step through in time with the song.",
+    "description": "Underneath is a model of a tape moving past its heads, so what happens on a real deck happens here too: wobble, dropouts, hiss that builds in the repeats and feedback past the point where it runs away.\n\nEight positions in three sets hold fader settings that can glide into one another. There are resonant filters you can play from a keyboard, loop layering, rewind and fast forward, fourteen invented cassettes and sixteen factory sounds.",
+    "features": [
+      "Modelled tape and motor: changing the time bends the pitch",
+      "Eight positions in three sets, with glide and a tempo synced cycle",
+      "High and low pass filters that can sing on their own",
+      "Loop, layer, rewind and fast forward",
+      "Fourteen cassettes that hiss, saturate and wear differently",
+      "Sixteen factory sounds and your own presets"
+    ],
+    "categories": [
+      "Delay",
+      "Tape",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "Tape wear is saved with the project. Press STP/EJ twice for a fresh cassette.",
+      "In some hosts, such as Logic, it sits among the effects that take MIDI, not among the plain effects.",
+      "Offered here as VST3 and CLAP. The maker’s Audio Unit needs its CLAP beside it, and did not load by itself in our test."
+    ],
+    "goodFor": [
+      "Guitar echoes that pile up into walls",
+      "Dub throws on a voice or snare",
+      "Tape wobble and wear on still keyboards",
+      "Repeats that slide in pitch as you play"
+    ],
+    "controls": [
+      {
+        "name": "Time",
+        "does": "Spaces the repeats further apart, bending their pitch while it moves."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the echoes repeat longer, until they run away."
+      },
+      {
+        "name": "HPF",
+        "does": "Cuts more of the low end, thinning the sound."
+      },
+      {
+        "name": "LPF",
+        "does": "Lets more of the high end through, making the sound brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Makes the filters ring more strongly, until they sing on their own."
+      },
+      {
+        "name": "Tape Level",
+        "does": "Makes the tape echoes louder."
+      },
+      {
+        "name": "Noise",
+        "does": "Adds more tape hiss, which builds up in the repeats."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://naturarum.dev/re-deemer/",
+    "manual": "https://github.com/naturarum/re-deemer/blob/v1.2.0/MANUAL.md",
+    "source": "https://github.com/naturarum/re-deemer"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black panel in a wooden frame: a cassette with two reels at top left, eight round buttons and transport keys below it, small faders and rows of knobs on the right, and a VU meter.",
+      "credit": "naturarum (ISC)",
+      "caption": "The cassette sits top left, the eight stored positions below it, echo knobs bottom right."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A dark settings window over the deck, with lists of cassettes in three grades on the left, and tape aging with a wear bar and noise and mechanism knobs on the right.",
+      "credit": "naturarum (ISC)",
+      "caption": "Choose a cassette on the left and watch how worn it is in the bar on the right."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Guitar trails",
+      "listen": "Each phrase is followed by long repeats that pile up.",
+      "set": [
+        "Time=0.450  s",
+        "Feedback=75.0",
+        "Tape Level=0.0  dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Thin vocal echo",
+      "listen": "The voice is followed by a trail of thin repeats, without deep lows or highs.",
+      "set": [
+        "Time=0.280  s",
+        "Feedback=85.0",
+        "HPF=500.0 Hz",
+        "LPF=3.0 kHz",
+        "Tape Level=1.9  dB",
+        "Dry Level=-3.0  dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

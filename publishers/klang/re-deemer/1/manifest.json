@@ -1,0 +1,352 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/re-deemer",
+  "revision": 1,
+  "product": {
+    "name": "RE-DEEMER",
+    "maker": "naturarum",
+    "tagline": "A cassette tape echo you play like an instrument, with a tape that wears out.",
+    "summary": "For echoes that bend in pitch, pile up into walls and slowly age. Turn the time while the repeats ring and they slide up or down, or let the eight stored positions step through in time with the song.",
+    "description": "Underneath is a model of a tape moving past its heads, so what happens on a real deck happens here too: wobble, dropouts, hiss that builds in the repeats and feedback past the point where it runs away.\n\nEight positions in three sets hold fader settings that can glide into one another. There are resonant filters you can play from a keyboard, loop layering, rewind and fast forward, fourteen invented cassettes and sixteen factory sounds.",
+    "features": [
+      "Modelled tape and motor: changing the time bends the pitch",
+      "Eight positions in three sets, with glide and a tempo synced cycle",
+      "High and low pass filters that can sing on their own",
+      "Loop, layer, rewind and fast forward",
+      "Fourteen cassettes that hiss, saturate and wear differently",
+      "Sixteen factory sounds and your own presets"
+    ],
+    "categories": [
+      "Delay",
+      "Tape",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "Tape wear is saved with the project. Press STP/EJ twice for a fresh cassette.",
+      "In some hosts, such as Logic, it sits among the effects that take MIDI, not among the plain effects.",
+      "Offered here as VST3 and CLAP. The maker’s Audio Unit needs its CLAP beside it, and did not load by itself in our test."
+    ],
+    "goodFor": [
+      "Guitar echoes that pile up into walls",
+      "Dub throws on a voice or snare",
+      "Tape wobble and wear on still keyboards",
+      "Repeats that slide in pitch as you play"
+    ],
+    "controls": [
+      {
+        "name": "Time",
+        "does": "Spaces the repeats further apart, bending their pitch while it moves."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the echoes repeat longer, until they run away."
+      },
+      {
+        "name": "HPF",
+        "does": "Cuts more of the low end, thinning the sound."
+      },
+      {
+        "name": "LPF",
+        "does": "Lets more of the high end through, making the sound brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Makes the filters ring more strongly, until they sing on their own."
+      },
+      {
+        "name": "Tape Level",
+        "does": "Makes the tape echoes louder."
+      },
+      {
+        "name": "Noise",
+        "does": "Adds more tape hiss, which builds up in the repeats."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://naturarum.dev/re-deemer/",
+    "manual": "https://github.com/naturarum/re-deemer/blob/v1.2.0/MANUAL.md",
+    "source": "https://github.com/naturarum/re-deemer"
+  },
+  "licence": {
+    "plugin": "ISC",
+    "source": "ISC",
+    "texts": [
+      "https://github.com/naturarum/re-deemer/blob/v1.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 naturarum",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "1f84ffeac088a428c14c347abb1de41cb934cc88cbf423b116bc903533d5def2",
+      "bytes": 28048,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1080,
+      "height": 560,
+      "alt": "A black panel in a wooden frame: a cassette with two reels at top left, eight round buttons and transport keys below it, small faders and rows of knobs on the right, and a VU meter.",
+      "caption": "The cassette sits top left, the eight stored positions below it, echo knobs bottom right.",
+      "credit": "naturarum (ISC)"
+    },
+    {
+      "sha256": "eebcf7b4179dde2111992bdf2f6fa7b3d3bd1b870e5531e414e7fbee4c0e0721",
+      "bytes": 22588,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1080,
+      "height": 560,
+      "alt": "A dark settings window over the deck, with lists of cassettes in three grades on the left, and tape aging with a wear bar and noise and mechanism knobs on the right.",
+      "caption": "Choose a cassette on the left and watch how worn it is in the bar on the right.",
+      "credit": "naturarum (ISC)"
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "39f8797bae0c2abfa71afdfce6428243e3740370e179a4132220b474ba028b3e",
+      "bytes": 389799,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Guitar trails",
+      "alt": "Each phrase is followed by long repeats that pile up.",
+      "plugin": "RE-DEEMER",
+      "version": "1.2.0",
+      "settings": "Time 0.45 s, Feedback 75, Tape Level 0 dB",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3560141",
+            "name": "Time",
+            "value": 0.5205,
+            "says": "0.450  s"
+          },
+          {
+            "id": "3137927",
+            "name": "Feedback",
+            "value": 0.5,
+            "says": "75.0"
+          },
+          {
+            "id": "110572582",
+            "name": "Tape Level",
+            "value": 0.8944271802902222,
+            "says": "0.0  dB"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "52654465656d6572546170654563686f"
+      }
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "64874b3d79896875c89823887da37cab21570bce4dd489c9fcd9106f1b1be9f8",
+      "bytes": 481694,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Thin vocal echo",
+      "alt": "The voice is followed by a trail of thin repeats, without deep lows or highs.",
+      "plugin": "RE-DEEMER",
+      "version": "1.2.0",
+      "settings": "Time 0.28 s, Feedback 85, HPF 500 Hz, LPF 3 kHz, Tape Level 1.9 dB, Dry Level -3 dB",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3560141",
+            "name": "Time",
+            "value": 0.39087500000000003,
+            "says": "0.280  s"
+          },
+          {
+            "id": "3137927",
+            "name": "Feedback",
+            "value": 0.5666666626930237,
+            "says": "85.0"
+          },
+          {
+            "id": "103518",
+            "name": "HPF",
+            "value": 0.7016879320144653,
+            "says": "500.0 Hz"
+          },
+          {
+            "id": "107362",
+            "name": "LPF",
+            "value": 0.6344336867332458,
+            "says": "3.0 kHz"
+          },
+          {
+            "id": "110572582",
+            "name": "Tape Level",
+            "value": 0.9978034496307373,
+            "says": "1.9  dB"
+          },
+          {
+            "id": "824425111",
+            "name": "Dry Level",
+            "value": 0.7525666952133179,
+            "says": "-3.0  dB"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "52654465656d6572546170654563686f"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "publishedAt": "2026-12-10",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "RE-DEEMER",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "RE-DEEMER.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 11676649,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.naturarum.re-deemer",
+            "name": "RE-DEEMER",
+            "plugin": "RE-DEEMER"
+          }
+        ]
+      },
+      {
+        "name": "RE-DEEMER.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 11676649,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "52654465656d6572546170654563686f",
+            "name": "RE-DEEMER",
+            "plugin": "RE-DEEMER"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 12085631,
+          "sha256": "f9cf0182bdb9df87389e6bf4c1a6aa9a260d8f268d3350527c6c1a9ddca302f8",
+          "url": "https://github.com/naturarum/re-deemer/releases/download/v1.2.0/RE-DEEMER-1.2.0-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "RE-DEEMER.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "CTWUYGFLF6"
+        },
+        {
+          "bundle": "RE-DEEMER.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "CTWUYGFLF6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2.0",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window has been open a moment it asks the maker’s GitHub page at most once a day for a newer version and shows a dot by SETUP. The request names the plugin and its version, and there is no way to turn it off.",
+          "details": {
+            "off": "never",
+            "often": "daily",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/naturarum/re-deemer",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/naturarum/re-deemer"
+      }
+    ]
+  }
+}
