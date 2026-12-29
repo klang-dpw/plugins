@@ -21,7 +21,7 @@
       "Ambient"
     ],
     "notes": [
-      "The version is 0.78: the maker does not call it finished yet."
+      "The version is 0.79: the maker does not call it finished yet."
     ],
     "goodFor": [
       "Bowed strings that melt into mist",
@@ -62,7 +62,7 @@
   },
   "links": {
     "website": "https://mtyas.com",
-    "manual": "https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/docs/MANUAL.md",
+    "manual": "https://github.com/mtyas/Kings-into-Clowns/blob/v0.79/docs/MANUAL.md",
     "source": "https://github.com/mtyas/Kings-into-Clowns"
   },
   "pictures": [

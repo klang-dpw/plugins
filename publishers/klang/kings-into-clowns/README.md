@@ -4,11 +4,11 @@
 
 **Breath, ringing strings and glass that dissolve into a haze.**
 
-![A night-blue window. A large picture shows an orange ring, a green ring and a blue waveform; below are three panels of dials and a strip of modulators.](<4/media/window.webp>)
+![A night-blue window. A large picture shows an orange ring, a green ring and a blue waveform; below are three panels of dials and a strip of modulators.](<5/media/window.webp>)
 
 *Across the top the sound travels from breath to body to cloud, with the dials for each below.*
 
-![A dark blue window with rows of round knobs, a pattern of dots, and a square pad with two patches on it.](<4/media/more-1.webp>)
+![A dark blue window with rows of round knobs, a pattern of dots, and a square pad with two patches on it.](<5/media/more-1.webp>)
 
 *The Workshop view has a pattern that plays itself and a pad that blends two patches.*
 
@@ -20,8 +20,8 @@ It can also take a track’s own sound and let that ring the body and the cloud.
 
 ## Hear it
 
-- **Glass cathedral**: [listen](<4/media/glass-cathedral.flac>), [the notes](<4/media/glass-cathedral.mid>). Each struck note rings on and drifts into a haze. Set to: II. Cathedral of Glass & Iron.
-- **Frozen cello**: [listen](<4/media/frozen-cello.flac>), [the notes](<4/media/frozen-cello.mid>). The bowed line leaves a fog behind it. Set to: IV. Bowed Cello in Subzero Fog.
+- **Glass cathedral**: [listen](<5/media/glass-cathedral.flac>), [the notes](<5/media/glass-cathedral.mid>). Each struck note rings on and drifts into a haze. Set to: II. Cathedral of Glass & Iron. Recorded with version 0.78.
+- **Frozen cello**: [listen](<5/media/frozen-cello.flac>), [the notes](<5/media/frozen-cello.mid>). The bowed line leaves a fog behind it. Set to: IV. Bowed Cello in Subzero Fog. Recorded with version 0.78.
 
 ## Good for
 
@@ -58,20 +58,20 @@ It can also take a track’s own sound and let that ring the body and the cloud.
 | Maker | mtyas |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer, Physical modelling, Ambient |
-| Licence | [MIT](<https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/LICENSE>) |
+| Licence | [MIT](<https://github.com/mtyas/Kings-into-Clowns/blob/v0.79/LICENSE>) |
 | Copyright | Copyright (c) 2026 Matthew Tyas (mtyas) |
 | Parts under other terms | JUCE 8: AGPL-3.0; Eurorack module code by Émilie Gillet: MIT |
-| Version | 0.78, of 2026-12-25 |
+| Version | 0.79.0, of 2026-12-26 |
 | Website | [mtyas.com](<https://mtyas.com>) |
-| Manual | [github.com/mtyas/Kings-into-Clowns/blob/v0.78/docs/MANUAL.md](<https://github.com/mtyas/Kings-into-Clowns/blob/v0.78/docs/MANUAL.md>) |
+| Manual | [github.com/mtyas/Kings-into-Clowns/blob/v0.79/docs/MANUAL.md](<https://github.com/mtyas/Kings-into-Clowns/blob/v0.79/docs/MANUAL.md>) |
 | Source | [github.com/mtyas/Kings-into-Clowns](<https://github.com/mtyas/Kings-into-Clowns>) |
 | Formats | CLAP, AU, VST3 |
 | Its maker also has | Standalone |
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/mtyas/Kings-into-Clowns](<https://github.com/mtyas/Kings-into-Clowns>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 67 MB |
-| Package | `klang/kings-into-clowns`, revision 4 |
+| Size on disk | 68 MB |
+| Package | `klang/kings-into-clowns`, revision 5 |
 
 ## Before it is installed
 
@@ -79,12 +79,12 @@ It can also take a track’s own sound and let that ring the body and the cloud.
 
 ## Good to know
 
-- The version is 0.78: the maker does not call it finished yet.
+- The version is 0.79: the maker does not call it finished yet.
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `Kings-into-Clowns-v0.78-macos-universal.zip` from [github.com/mtyas/Kings-into-Clowns/releases/download/v0.78/Kings-into-Clowns-v0.78-macos-universal.zip](<https://github.com/mtyas/Kings-into-Clowns/releases/download/v0.78/Kings-into-Clowns-v0.78-macos-universal.zip>), 32 MB<br>SHA-256 `4f0b1f881d35cdacf679b328c068fc7ee0df4f155fae190a3aa3b89649ebfd23`
+   - Apple silicon and Intel: `Kings-into-Clowns-v0.79-macos-universal.zip` from [github.com/mtyas/Kings-into-Clowns/releases/download/v0.79/Kings-into-Clowns-v0.79-macos-universal.zip](<https://github.com/mtyas/Kings-into-Clowns/releases/download/v0.79/Kings-into-Clowns-v0.79-macos-universal.zip>), 32 MB<br>SHA-256 `9b3c8c79d1d4cd149822021de4af06fd509127d285f47481f018a4a192380d16`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Kings into Clowns.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `Kings into Clowns.component` to `~/Library/Audio/Plug-Ins/Components/`
@@ -95,8 +95,8 @@ It can also take a track’s own sound and let that ring the body and the cloud.
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Kings into Clowns.clap` | Kings into Clowns | `com.mtyas.kingsintoclowns` | 0.78.0 | By no developer (ad-hoc) |
-| `Kings into Clowns.component` | Kings into Clowns | `61756d75:4b69436c:4d747961` | 0.78.0 | By no developer (ad-hoc) |
-| `Kings into Clowns.vst3` | Kings into Clowns | `abcdef019182faeb4d7479614b69436c` | 0.78.0 | By no developer (ad-hoc) |
+| `Kings into Clowns.clap` | Kings into Clowns | `com.mtyas.kingsintoclowns` | 0.79.0 | By no developer (ad-hoc) |
+| `Kings into Clowns.component` | Kings into Clowns | `61756d75:4b69436c:4d747961` | 0.79.0 | By no developer (ad-hoc) |
+| `Kings into Clowns.vst3` | Kings into Clowns | `abcdef019182faeb4d7479614b69436c` | 0.79.0 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
