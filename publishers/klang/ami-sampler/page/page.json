@@ -1,0 +1,83 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Ami Sampler",
+    "maker": "_astriid_",
+    "tagline": "An 8-bit sampler with the gritty voice of a late 80s home computer.",
+    "summary": "For drums, stabs, basses and chords with the grain of old tracker music. Load up to twelve samples, play them from MIDI or the computer keyboard, and they come out in 8 bits, with the old output filters if you like.",
+    "description": "Each of the twelve slots has its own volume, pan, envelope, loop points, tuning and MIDI range, and can play one note, four or eight at once. A sample and hold control lowers the rate for more crunch, and a note can glide.\n\nOne switch throws the notes of a chord hard left and right in turn, as the old sound chip did. It reads WAV, AIFF and several vintage sample formats, and can save your samples back out. It comes with no sounds, so bring your own.",
+    "features": [
+      "Twelve sample slots with envelope, loop and pan",
+      "8-bit playback with a sample and hold control",
+      "Two switchable output filters of the old machine",
+      "Alternating hard left and right for wide chords",
+      "Loads WAV, AIFF, IFF, raw, BIN and BRR files",
+      "Computer keyboard playing in tracker layout"
+    ],
+    "categories": [
+      "Instrument",
+      "Sampler",
+      "Lo-fi"
+    ],
+    "notes": [
+      "An early version (0.7.2), with no new release since May 2024.",
+      "Silent until you load a sample. It ships with none.",
+      "Samples cannot be loaded with the load button while the host is playing.",
+      "People report that it fails to load in Reaper, and that some hosts block sample loading."
+    ],
+    "goodFor": [
+      "Drum hits with old tracker grain",
+      "Gritty stabs and basses from samples",
+      "Chords thrown wide, left and right"
+    ],
+    "controls": [
+      {
+        "name": "Samp n Hold0",
+        "does": "Toward -1, holds the first slot's samples less, for less crunch."
+      },
+      {
+        "name": "Attack0",
+        "does": "Makes notes of the first slot fade in more slowly."
+      },
+      {
+        "name": "Release0",
+        "does": "Lets notes of the first slot ring longer after release."
+      },
+      {
+        "name": "Channel Gliss0",
+        "does": "Makes the first slot glide longer between notes when it plays mono."
+      },
+      {
+        "name": "LED Filter",
+        "does": "Switches on one of the old machine's output filters."
+      },
+      {
+        "name": "Vibrato Intensity",
+        "does": "Deepens the wobble in pitch."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/astriiddev/Ami-Sampler-VST",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=RB2A7nS6nuY",
+        "title": "Samples are loaded, looped and played on the sampler's keyboard",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A blue and white retro computer window with a large white waveform, a list of twelve sample slots at the right, sliders and filter boxes below, and a keyboard along the bottom.",
+      "credit": "_astriid_ (GPL-3.0)",
+      "caption": "The loaded sample fills the top, the twelve slots are listed at right, and the sliders sit below."
+    }
+  ],
+  "sounds": []
+}
