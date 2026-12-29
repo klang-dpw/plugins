@@ -28,6 +28,36 @@
       "Blending bowed, struck and plucked sounds",
       "Drones held under other parts",
       "Strange tones from glass or stone materials"
+    ],
+    "controls": [
+      {
+        "name": "Bow",
+        "does": "Brings in more of the bow."
+      },
+      {
+        "name": "Strike",
+        "does": "Brings in more of the felt hammer."
+      },
+      {
+        "name": "Pluck",
+        "does": "Brings in more of the pick."
+      },
+      {
+        "name": "Material",
+        "does": "Moves the strings from wood through wire and glass to stone."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets the strings ring longer."
+      },
+      {
+        "name": "Sympathy",
+        "does": "Brings the twelve strings behind the notes further forward."
+      },
+      {
+        "name": "Space",
+        "does": "Puts more space around the strings."
+      }
     ]
   },
   "links": {
@@ -44,5 +74,47 @@
       "caption": "The twelve strings in the middle are the ones that ring along behind your notes."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Bowed line",
+      "listen": "A bowed melody, with the twelve strings humming on behind it.",
+      "program": "Viola Rosin",
+      "set": [
+        "Harp Key=E",
+        "Harp Tuning=Pentatonic Minor",
+        "Sympathy=0.650"
+      ],
+      "play": {
+        "notes": "lead.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Wire koto",
+      "listen": "Plucked notes, and the strings tuned to D that answer them.",
+      "program": "Wire Koto",
+      "set": [
+        "Harp Key=D",
+        "Harp Tuning=Diatonic Major",
+        "Sympathy=0.600"
+      ],
+      "play": {
+        "notes": "pluck.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Singing bowl",
+      "listen": "High notes, each left to ring into the next.",
+      "program": "Singing Bowl",
+      "set": [
+        "Harp Key=C",
+        "Harp Tuning=Diatonic Major"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }
