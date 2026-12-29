@@ -83,7 +83,7 @@
         "Sync=Rate Hz",
         "Rate Hz=0.52",
         "Resonance=0.5000000",
-        "Cutoff Offset=-0.35"
+        "Cutoff Offset=-0.12"
       ],
       "play": {
         "sound": {

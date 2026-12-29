@@ -72,24 +72,6 @@
         "bpm": 124,
         "credit": "Software-Entwicklungskit (CC0)"
       }
-    },
-    {
-      "title": "Studio kit",
-      "listen": "The hits round off and the room thickens.",
-      "set": [
-        "Smthr=13.370000",
-        "Mix=100.000000"
-      ],
-      "play": {
-        "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
-          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
-        },
-        "from": 0,
-        "seconds": 6.79,
-        "bpm": 106,
-        "credit": "esares (drummer Pedro Galindo) (CC0)"
-      }
     }
   ]
 }
