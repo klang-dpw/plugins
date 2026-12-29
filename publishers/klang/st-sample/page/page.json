@@ -66,27 +66,5 @@
       "caption": "Drag the dot in the coloured square to blend the pad's four layers."
     }
   ],
-  "sounds": [
-    {
-      "title": "Layered kit beat",
-      "listen": "A beat from the pads as they load.",
-      "set": [],
-      "play": {
-        "notes": "drums.mid",
-        "credit": "Klang (CC0)"
-      }
-    },
-    {
-      "title": "Blended kick beat",
-      "listen": "The same beat with the kick's layers blended another way.",
-      "set": [
-        "Pad 1 Blend X=100%",
-        "Pad 1 Blend Y=100%"
-      ],
-      "play": {
-        "notes": "drums.mid",
-        "credit": "Klang (CC0)"
-      }
-    }
-  ]
+  "sounds": []
 }

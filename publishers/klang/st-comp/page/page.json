@@ -111,18 +111,19 @@
       }
     },
     {
-      "title": "Pumping club mix",
-      "listen": "The whole mix ducks and swells with the beat.",
+      "title": "Pumping beat",
+      "listen": "The whole beat ducks and swells with each kick.",
       "set": [
         "Style=Pump",
-        "Threshold=-32.0 dB",
-        "Ratio=10.0:1",
+        "Threshold=-45.0 dB",
+        "Ratio=20.0:1",
+        "Attack=1.00 ms",
         "Release=250 ms"
       ],
       "play": {
         "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
-          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+          "url": "https://klang-samples.dahlbom.io/files/bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70.flac",
+          "sha256": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70"
         },
         "from": 0,
         "seconds": 7.27,

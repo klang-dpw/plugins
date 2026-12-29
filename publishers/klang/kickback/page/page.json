@@ -94,21 +94,7 @@
       "title": "Machine kit beat",
       "listen": "Kick, snare and hats straight from the circuits.",
       "set": [
-        "With the host=Off"
-      ],
-      "play": {
-        "notes": "drums.mid",
-        "credit": "Klang (CC0)"
-      }
-    },
-    {
-      "title": "Long kick, echo",
-      "listen": "The kick rings long and the hits repeat.",
-      "set": [
-        "With the host=Off",
-        "Bass Drum decay=85%",
-        "Echo=45%",
-        "Snare Drum send=80%"
+        "Volume=18.0 dB"
       ],
       "play": {
         "notes": "drums.mid",
@@ -119,7 +105,7 @@
       "title": "Fuzz pedal drums",
       "listen": "The drums turn rough through the fuzz pedal.",
       "set": [
-        "With the host=Off",
+        "Volume=12.0 dB",
         "Pedal=Fuzz",
         "Pedal amount=80%"
       ],
