@@ -1,0 +1,126 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Sky Blue EQ4",
+    "maker": "yg331",
+    "tagline": "A broad tone shaping EQ with a high shelf for air, up to 40 kHz.",
+    "summary": "For quick, wide moves on a vocal, a bus or a whole mix. Six fixed bands go up or down, and a separate high shelf lifts the top from a corner you choose between 2.5 and 40 kHz.",
+    "description": "There are knobs for the sub, 40, 160 and 650 Hz and 2.5 kHz, each with five steps either way, plus the high shelf with its own gain and an attenuator for the level.\n\nThe bands run side by side, not one after another, so neighbouring moves add up more gently. Boosting a band does not lift the level of everything else. At normal sample rates it works at four times the rate, which keeps the top curves in shape.",
+    "features": [
+      "Five fixed bands from the sub to 2.5 kHz",
+      "High shelf with corners from 2.5 to 40 kHz",
+      "Parallel band layout",
+      "Output attenuator and an in switch",
+      "Oversampled at 44.1 to 96 kHz",
+      "Resizable window"
+    ],
+    "categories": [
+      "EQ",
+      "Mastering"
+    ],
+    "notes": [
+      "Offered here as an Audio Unit only. The maker’s VST3 is left out: it crashed on an Apple silicon Mac in our test.",
+      "The maker has tried the Mac version on Intel only, not on Apple silicon.",
+      "Adds 24 samples of delay at 44.1 and 48 kHz, and 12 at 88.2 and 96 kHz.",
+      "One person reports processor spikes in Reaper on an older Mac."
+    ],
+    "goodFor": [
+      "A dull vocal that needs air",
+      "Adding weight under a drum bus",
+      "Broad tone moves across a whole mix"
+    ],
+    "controls": [
+      {
+        "name": "Sub",
+        "does": "Raises the lowest band of the sound."
+      },
+      {
+        "name": "160",
+        "does": "Raises the band around 160 Hz."
+      },
+      {
+        "name": "650",
+        "does": "Raises the middle band around 650 Hz."
+      },
+      {
+        "name": "2k5",
+        "does": "Raises the band from around 2.5 kHz."
+      },
+      {
+        "name": "Sky Freq",
+        "does": "Moves the corner of the high shelf higher."
+      },
+      {
+        "name": "Sky",
+        "does": "Lifts more of the top end above the chosen corner."
+      },
+      {
+        "name": "InputAtten",
+        "does": "Raises the level, from minus ten up towards no attenuation."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/Kiriki-liszt/Sky_Blue_EQ4",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=KsEjVUBmAZU",
+        "title": "The knobs are turned over a playing mix",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A sky blue strip with coloured round knobs for sub, 40, 160 and 650 Hz and 2.5 kHz, a selector marked Sky High, a yellow Sky Gain knob and a small white attenuator.",
+      "credit": "yg331 (GPL-3.0)",
+      "caption": "Five coloured band knobs run across, with the high shelf selector, its gain and the attenuator at right."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Airy vocal",
+      "listen": "The top of the voice is lifted by the high shelf.",
+      "plugin": "Sky_Blue_EQ4",
+      "set": [
+        "Sky Freq=10k",
+        "Sky=8.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Heavier drums",
+      "listen": "More weight at the bottom and less in the middle.",
+      "plugin": "Sky_Blue_EQ4",
+      "set": [
+        "Sub=+4.0",
+        "40=+5.0",
+        "160=+3.0",
+        "650=-5.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    }
+  ]
+}
