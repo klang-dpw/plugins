@@ -39,7 +39,7 @@ A chain with drive, equalizer, auto pan, compressor, chorus, phaser and delay fo
 | Maker | Michi71 |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Piano, Physical modelling |
-| Licence | [AGPL-3.0-or-later](<https://github.com/Michi71/ToneWerk/blob/v0.7.0/LICENSE>) |
+| Licence | [AGPL-3.0-or-later](<https://github.com/Michi71/ToneWerk/blob/v0.7.0/LICENSE>); its source is under GPL-3.0-or-later |
 | Parts under other terms | Salamander Grand Piano V3 recordings, Alexander Holm: CC-BY-3.0; Lith’s Realistic Clavinet recordings, Lithalean/Mike77154: CC-BY-3.0; Upright Piano KW recordings, FreePats: CC0-1.0; Splendid Grand Piano recordings: LicenseRef-public-domain; MuseScore\_General piano attacks: MIT; Inter font: OFL-1.1 |
 | Version | 0.7.0, of 2026-12-28 |
 | Manual | [github.com/Michi71/ToneWerk/blob/v0.7.0/README.md](<https://github.com/Michi71/ToneWerk/blob/v0.7.0/README.md>) |

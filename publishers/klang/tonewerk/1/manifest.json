@@ -40,7 +40,7 @@
   },
   "licence": {
     "plugin": "AGPL-3.0-or-later",
-    "source": "AGPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
     "texts": [
       "https://github.com/Michi71/ToneWerk/blob/v0.7.0/LICENSE",
       "https://github.com/Michi71/ToneWerk/blob/v0.7.0/packaging/CREDITS.md",
