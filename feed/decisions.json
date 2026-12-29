@@ -733,6 +733,30 @@
       "why": "The test tells a VST3 that a song plays, but not where in it. By its source it then waits on its first step, before anything was played into it. Its Audio Unit, given no song, makes sound in the same test.",
       "by": "olofd",
       "until": "2027-06-27"
+    },
+    {
+      "id": "klang/juice-factory",
+      "check": "form.picture",
+      "about": "media 56b305eb2847",
+      "why": "Its window is a wide, low rack unit, and its words can be read.",
+      "by": "olofd",
+      "until": "2027-06-27"
+    },
+    {
+      "id": "klang/juice-factory",
+      "check": "form.picture",
+      "about": "media 58a10cea6dd4",
+      "why": "Its window is a wide, low rack unit, and its words can be read.",
+      "by": "olofd",
+      "until": "2027-06-27"
+    },
+    {
+      "id": "klang/juice-factory",
+      "check": "form.picture",
+      "about": "media fb6fb717565c",
+      "why": "Its window is a wide, low rack unit, and its words can be read.",
+      "by": "olofd",
+      "until": "2027-06-27"
     }
   ]
 }
