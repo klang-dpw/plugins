@@ -1,0 +1,346 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tommy",
+  "revision": 1,
+  "product": {
+    "name": "Tommy",
+    "maker": "Leigh Pierce",
+    "tagline": "A light, clear overdrive that keeps the sound of your guitar.",
+    "summary": "For adding push and a bit of breakup without covering up the instrument. Bass, treble, gain and volume work together as on the pedal it is modelled on.",
+    "description": "It follows a classic transparent overdrive circuit, part by part, so turning one knob changes how the others feel. A three-way switch picks the clipping: even, more open or lopsided. You can also run it at 9, 12 or 18 volts for more headroom.\n\nInput and output trims help you match levels, and they can be locked together so the loudness stays put while you drive it harder. The window can be resized, and oversampling is set separately for playing and for export.",
+    "features": [
+      "Bass, gain, treble and volume",
+      "Three clipping settings",
+      "9, 12 or 18 volt headroom",
+      "A switch to save processor power",
+      "Five factory presets",
+      "Oversampling from 1x to 8x"
+    ],
+    "categories": [
+      "Guitar",
+      "Distortion",
+      "Saturation"
+    ],
+    "notes": [
+      "Bass and treble take away as you turn them up. Fully down, nothing is cut."
+    ],
+    "goodFor": [
+      "Clean guitar that needs a little push",
+      "Light breakup that keeps the chords clear",
+      "Rock leads with more gain"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Drives the pedal harder, for more breakup."
+      },
+      {
+        "name": "Bass",
+        "does": "Cuts more of the low end; fully down leaves it whole."
+      },
+      {
+        "name": "Treble",
+        "does": "Cuts more of the high end; fully down leaves it whole."
+      },
+      {
+        "name": "Volume",
+        "does": "Makes the pedal's output louder."
+      },
+      {
+        "name": "Clipping",
+        "does": "Picks even, more open or lopsided clipping."
+      },
+      {
+        "name": "Supply",
+        "does": "Higher voltage gives more headroom before clipping."
+      },
+      {
+        "name": "Input Trim",
+        "does": "Sends a hotter signal into the pedal."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tehguitarist/Tommy"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/tehguitarist/Tommy/blob/v1.4.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "dab44a26909b3c4ba197487879f8abde02f5f4aa747de96cb0aaff6fdced85ba",
+      "bytes": 177700,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1146,
+      "height": 1252,
+      "alt": "A tall blue mottled pedal with four black knobs, a three-way switch, a blue light and a footswitch, between input and output trim knobs with meters, and a settings bar along the bottom.",
+      "caption": "Bass, gain, volume and treble sit on the pedal, trims at both sides.",
+      "credit": "Leigh Pierce (AGPL-3.0)"
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "101d626a7d5448c028d34c131db255cd664d4f492a5beab5f0aa8f878949d3b0",
+      "bytes": 415090,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Edge of breakup",
+      "alt": "The clean guitar breaks up and holds on more evenly.",
+      "plugin": "Tommy",
+      "version": "1.4.3",
+      "settings": "Gain 0.45, Bass 0.15, Treble 0.15, Input Trim 6",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "95852938",
+            "name": "Gain",
+            "value": 0.44999998807907104,
+            "says": "0.4500000"
+          },
+          {
+            "id": "3016415",
+            "name": "Bass",
+            "value": 0.15000000596046448,
+            "says": "0.1500000"
+          },
+          {
+            "id": "1281885780",
+            "name": "Treble",
+            "value": 0.15000000596046448,
+            "says": "0.1500000"
+          },
+          {
+            "id": "1386685303",
+            "name": "Input Trim",
+            "value": 0.6666666865348816,
+            "says": "6.0000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:546f6d31:4c655031"
+      }
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b10ac23c50d03ec8b44b7c8f8af03aff9b2f844c6b8306280724aab7a5c88f8c",
+      "bytes": 218667,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Gritty bass",
+      "alt": "High gain and lopsided clipping roughen the bass notes.",
+      "plugin": "Tommy",
+      "version": "1.4.3",
+      "settings": "Gain 0.9, Bass 0, Treble 0.45, Clipping Asymmetric, Input Trim 12",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "95852938",
+            "name": "Gain",
+            "value": 0.8999999761581421,
+            "says": "0.9000000"
+          },
+          {
+            "id": "3016415",
+            "name": "Bass",
+            "value": 0,
+            "says": "0.0000000"
+          },
+          {
+            "id": "1281885780",
+            "name": "Treble",
+            "value": 0.44999998807907104,
+            "says": "0.4500000"
+          },
+          {
+            "id": "1459003136",
+            "name": "Clipping",
+            "value": 0,
+            "says": "Asymmetric"
+          },
+          {
+            "id": "1386685303",
+            "name": "Input Trim",
+            "value": 0.8333333134651184,
+            "says": "12.0000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:546f6d31:4c655031"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.4.3",
+    "tag": "v1.4.3",
+    "publishedAt": "2026-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Tommy",
+        "kind": "effect",
+        "presets": {
+          "count": 5,
+          "names": [
+            "Bluesy OD",
+            "Rhythm Crunch",
+            "Rock Lead",
+            "High Gain",
+            "Edge-of-Breakup"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Tommy.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 5835461,
+        "reportedVersion": "1.4.3",
+        "components": [
+          {
+            "nativeId": "61756678:546f6d31:4c655031",
+            "name": "Tommy",
+            "plugin": "Tommy"
+          }
+        ]
+      },
+      {
+        "name": "Tommy.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 5855101,
+        "reportedVersion": "1.4.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4c655031546f6d31",
+            "name": "Tommy",
+            "plugin": "Tommy"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5600985,
+          "sha256": "88a72900f1fdcf33b7108f8a11b170e62679fee3f1f7779d422915d789e04365",
+          "url": "https://github.com/tehguitarist/Tommy/releases/download/v1.4.3/Tommy-macOS-Intel-v1.4.3.zip"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 5123566,
+          "sha256": "b35f29db57c593a62276286f2d85745abb3159b247841cfff255e29632e7c7a4",
+          "url": "https://github.com/tehguitarist/Tommy/releases/download/v1.4.3/Tommy-macOS-v1.4.3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Tommy.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        },
+        {
+          "bundle": "Tommy.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.4.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tehguitarist/Tommy",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tehguitarist/Tommy"
+      }
+    ]
+  }
+}
