@@ -4,19 +4,19 @@
 
 **Four singing angels who sing the words you type.**
 
-![A dark blue stage with four angels in blue, green, pink and gold under a round window, two pads for the chosen voice at the right, and a keyboard at the bottom.](<5/media/window.webp>)
+![A dark blue stage with four angels in blue, green, pink and gold under a round window, two pads for the chosen voice at the right, and a keyboard at the bottom.](<6/media/window.webp>)
 
 *Four angels sing a chord, and the lit keys show who has which note.*
 
-![Four angels in coloured robes with feathered wings, standing in snow under a round stained-glass window.](<5/media/more-1.webp>)
+![Four angels in coloured robes with feathered wings, standing in snow under a round stained-glass window.](<6/media/more-1.webp>)
 
 *The choir on its 3D stage.*
 
-![A dark blue window with one singer chosen of four, two pads for the voice and rows of knobs.](<5/media/more-2.webp>)
+![A dark blue window with one singer chosen of four, two pads for the voice and rows of knobs.](<6/media/more-2.webp>)
 
 *Every singer has their own vowel, breath and body.*
 
-![A dark blue window with a reverb curve, a map of where the four singers stand, and a tone curve.](<5/media/more-3.webp>)
+![A dark blue window with a reverb curve, a map of where the four singers stand, and a tone curve.](<6/media/more-3.webp>)
 
 *The Effects page places the singers and builds the cathedral.*
 
@@ -28,9 +28,9 @@ Words can be timed to the bars of your song, and eight languages are understood.
 
 ## Hear it
 
-- **Held vowels**: [listen](<5/media/held-vowels.flac>), [the notes](<5/media/held-vowels.mid>). Four voices move by step on slow chords. Set to: Ahh Pad.
-- **Low monks**: [listen](<5/media/low-monks.flac>), [the notes](<5/media/low-monks.mid>). A slow low line under a held note. Set to: Monks.
-- **Spoken herald**: [listen](<5/media/spoken-herald.flac>), [the notes](<5/media/spoken-herald.mid>). Each key speaks its part of a line. Set to: Herald Speaks.
+- **Held vowels**: [listen](<6/media/held-vowels.flac>), [the notes](<6/media/held-vowels.mid>). Four voices move by step on slow chords. Set to: Ahh Pad. Recorded with version 1.1.0.
+- **Low monks**: [listen](<6/media/low-monks.flac>), [the notes](<6/media/low-monks.mid>). A slow low line under a held note. Set to: Monks. Recorded with version 1.1.0.
+- **Spoken herald**: [listen](<6/media/spoken-herald.flac>), [the notes](<6/media/spoken-herald.mid>). Each key speaks its part of a line. Set to: Herald Speaks. Recorded with version 1.1.0.
 
 ## Good for
 
@@ -67,10 +67,10 @@ Words can be timed to the bars of your song, and eight languages are understood.
 | Maker | mtyas |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Vocals, Physical modelling |
-| Licence | [MIT](<https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/LICENSE>) |
+| Licence | [MIT](<https://github.com/mtyas/tune-the-angels-plugin/blob/v1.2.0/LICENSE>) |
 | Copyright | Copyright (c) 2026 Matthew Tyas |
 | Parts under other terms | JUCE 8: AGPL-3.0; CHIMERA vocal synth: MIT; CMU Pronouncing Dictionary: BSD-2-Clause |
-| Version | 1.1.0, of 2026-12-25 |
+| Version | 1.2.0, of 2026-12-26 |
 | Website | [mtyas.com](<https://mtyas.com>) |
 | Manual | [github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/docs/MANUAL.md](<https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/docs/MANUAL.md>) |
 | Source | [github.com/mtyas/tune-the-angels-plugin](<https://github.com/mtyas/tune-the-angels-plugin>) |
@@ -79,8 +79,8 @@ Words can be timed to the bars of your song, and eight languages are understood.
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/mtyas/tune-the-angels-plugin](<https://github.com/mtyas/tune-the-angels-plugin>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 58 MB |
-| Package | `klang/tune-the-angels-plugin`, revision 5 |
+| Size on disk | 59 MB |
+| Package | `klang/tune-the-angels-plugin`, revision 6 |
 
 ## Before it is installed
 
@@ -93,7 +93,7 @@ Words can be timed to the bars of your song, and eight languages are understood.
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `TuneTheAngels-macos.zip` from [github.com/mtyas/tune-the-angels-plugin/releases/download/v1.1.0/TuneTheAngels-macos.zip](<https://github.com/mtyas/tune-the-angels-plugin/releases/download/v1.1.0/TuneTheAngels-macos.zip>), 35 MB<br>SHA-256 `47309f3c728f42500b89cf1c63515b2176032125e0acbd6a77121b6616dcf5ea`
+   - Apple silicon and Intel: `TuneTheAngels-macos.zip` from [github.com/mtyas/tune-the-angels-plugin/releases/download/v1.2.0/TuneTheAngels-macos.zip](<https://github.com/mtyas/tune-the-angels-plugin/releases/download/v1.2.0/TuneTheAngels-macos.zip>), 35 MB<br>SHA-256 `9a8bfd7b8e01e54f3e302ed3e28f29f51e2ddd056e8ab4640fe0c40466f14402`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Tune the Angels.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `Tune the Angels.component` to `~/Library/Audio/Plug-Ins/Components/`
@@ -104,8 +104,8 @@ Words can be timed to the bars of your song, and eight languages are understood.
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Tune the Angels.clap` | Tune the Angels | `com.mtyas.tunetheangels` | 1.1.0 | By no developer (ad-hoc) |
-| `Tune the Angels.component` | Tune the Angels | `61756d75:5474416e:4d747973` | 1.1.0 | By no developer (ad-hoc) |
-| `Tune the Angels.vst3` | Tune the Angels | `abcdef019182faeb4d7479735474416e` | 1.1.0 | By no developer (ad-hoc) |
+| `Tune the Angels.clap` | Tune the Angels | `com.mtyas.tunetheangels` | 1.2.0 | By no developer (ad-hoc) |
+| `Tune the Angels.component` | Tune the Angels | `61756d75:5474416e:4d747973` | 1.2.0 | By no developer (ad-hoc) |
+| `Tune the Angels.vst3` | Tune the Angels | `abcdef019182faeb4d7479735474416e` | 1.2.0 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
