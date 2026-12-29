@@ -1,0 +1,115 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Homecorrupter",
+    "maker": "igorski.nl",
+    "tagline": "Lower the sample rate, bit depth and clock speed of anything, on the fly.",
+    "summary": "For turning clean parts into the grainy sound of old home computers and early samplers. Crush the bits, drop the sample rate, slow the playback, and let each one wobble on its own.",
+    "description": "Three main controls do the damage: sample rate, bit depth and clock speed. Slowing the clock pulls the sound down in pitch, as far as half speed.\n\nEach of the three has its own slow wave with speed and depth, so the damage can move over time. Wet and dry levels let you keep some of the clean signal underneath.",
+    "features": [
+      "Sample rate reduction down to 2 kHz",
+      "Bit depth reduction",
+      "Playback slowdown to half speed",
+      "A separate LFO for each",
+      "Wet and dry levels",
+      "Makes up lost volume by itself"
+    ],
+    "categories": [
+      "Lo-fi",
+      "Distortion",
+      "Sound design"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Drums like an early sampler played them",
+      "Clean keys that should sound old and grainy",
+      "Pitch that sags and wavers over time"
+    ],
+    "controls": [
+      {
+        "name": "Resample rate",
+        "does": "Keeps more of the top end; lower values sound grainier."
+      },
+      {
+        "name": "Resolution",
+        "does": "Adds more bits for a cleaner sound; fewer bits crush it."
+      },
+      {
+        "name": "Playback rate",
+        "does": "Runs the clock nearer full speed; lower values drop the pitch."
+      },
+      {
+        "name": "Playback LFO depth",
+        "does": "Makes the playback speed wobble more widely."
+      },
+      {
+        "name": "Wet mix",
+        "does": "Makes the damaged signal louder."
+      },
+      {
+        "name": "Dry mix",
+        "does": "Brings back more of the clean signal underneath."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/plugins/homecorrupter",
+    "manual": null,
+    "source": "https://github.com/igorski/homecorrupter",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=FjJDD6P3zfQ",
+        "title": "An old computer screen shows the sliders while a controller is moved",
+        "by": "igorski",
+        "language": "en"
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "An old beige computer monitor on black, its dark screen showing the Homecorrupter title and orange sliders for sample rate, bit depth, clock speed, their speed and depth, and wet and dry.",
+      "credit": "Klang",
+      "caption": "On the screen, main sliders are on the left and each one's wobble on the right."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Crushed drums",
+      "listen": "The hits turn grainy and lose their clean top end.",
+      "set": [
+        "Resample rate=8000 Hz",
+        "Resolution=6 Bits %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    },
+    {
+      "title": "Sagging piano",
+      "listen": "The piano drops in pitch and wavers.",
+      "set": [
+        "Playback rate=75 %",
+        "Playback LFO=1.00 Hz",
+        "Playback LFO depth=60 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c.flac",
+          "sha256": "9e134add294f2176e0e3e815c89fd0c9807cb6c757c3d7fe9a828111ae75502c"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)"
+      }
+    }
+  ]
+}
