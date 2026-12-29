@@ -4,7 +4,7 @@
 
 **A guitar amp and a whole pedal board in one window.**
 
-![A studio scene with an amp head marked ROAR and a four-speaker cabinet on a wooden shelf, a red strip with meters and presets on top, and a row of coloured pedals along the bottom joined by cables.](<4/media/window.webp>)
+![A studio scene with an amp head marked ROAR and a four-speaker cabinet on a wooden shelf, a red strip with meters and presets on top, and a row of coloured pedals along the bottom joined by cables.](<5/media/window.webp>)
 
 *The amp and cabinet stand in the middle, with the pedals in a row along the bottom.*
 
@@ -16,9 +16,9 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 
 ## Hear it
 
-- **Crunch rhythm**: [without it](<4/media/crunch-rhythm-before.flac>), [with it](<4/media/crunch-rhythm.flac>). The dry guitar comes out of an amp with crunch. Set to: Gain 7.
-- **Clean and spacious**: [without it](<4/media/clean-and-spacious-before.flac>), [with it](<4/media/clean-and-spacious.flac>). A clean amp with chorus and a reverb tail. Set to: Amp Clear, Chorus On, Reverb On, Reverb Mix 35 %.
-- **Fuzz lead**: [without it](<4/media/fuzz-lead-before.flac>), [with it](<4/media/fuzz-lead.flac>). The fuzz pedal turns the picking thick and distorted. Set to: Fuzz On, Fuzz Amount 7.
+- **Crunch rhythm**: [without it](<5/media/crunch-rhythm-before.flac>), [with it](<5/media/crunch-rhythm.flac>). The dry guitar comes out of an amp with crunch. Set to: Gain 7. Recorded with version 0.10.0.
+- **Clean and spacious**: [without it](<5/media/clean-and-spacious-before.flac>), [with it](<5/media/clean-and-spacious.flac>). A clean amp with chorus and a reverb tail. Set to: Amp Clear, Chorus On, Reverb On, Reverb Mix 35 %. Recorded with version 0.10.0.
+- **Fuzz lead**: [without it](<5/media/fuzz-lead-before.flac>), [with it](<5/media/fuzz-lead.flac>). The fuzz pedal turns the picking thick and distorted. Set to: Fuzz On, Fuzz Amount 7. Recorded with version 0.10.0.
 
 ## Good for
 
@@ -55,9 +55,9 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 | Maker | Højte Audio |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Effects, Guitar, Amp, Distortion |
-| Licence | [GPL-3.0-or-later](<https://github.com/FrankDrebin893/hojte-audio/blob/v0.10.0/LICENSE>) |
+| Licence | [GPL-3.0-or-later](<https://github.com/FrankDrebin893/hojte-audio/blob/v1.0.0/LICENSE>) |
 | Parts under other terms | Bebas Neue, Bowlby One SC and IBM Plex Mono fonts: OFL-1.1 |
-| Version | 0.10.0, of 2026-12-24 |
+| Version | 1.0.0, of 2026-12-28 |
 | Website | [hojte.net/hojte-audio/dsp/](<https://hojte.net/hojte-audio/dsp/>) |
 | Source | [github.com/FrankDrebin893/hojte-audio](<https://github.com/FrankDrebin893/hojte-audio>) |
 | Formats | CLAP, VST3 |
@@ -65,8 +65,8 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 | Oldest macOS | 10.12 |
 | Newer versions are looked for at | [github.com/FrankDrebin893/hojte-audio](<https://github.com/FrankDrebin893/hojte-audio>) |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 189 MB |
-| Package | `klang/hojt-guitar-amp`, revision 4 |
+| Size on disk | 198 MB |
+| Package | `klang/hojt-guitar-amp`, revision 5 |
 
 ## Before it is installed
 
@@ -82,7 +82,7 @@ The cabinets are made in the plugin, and you can load an impulse response of you
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `HojtGuitarAmp-macos.zip` from [github.com/FrankDrebin893/hojte-audio/releases/download/v0.10.0/HojtGuitarAmp-macos.zip](<https://github.com/FrankDrebin893/hojte-audio/releases/download/v0.10.0/HojtGuitarAmp-macos.zip>), 173 MB<br>SHA-256 `08678aa153710dc6b99dd56e575063f7a00adb41eef9ac3b40482b6ebbffcb92`
+   - Apple silicon and Intel: `HojtGuitarAmp-macos.zip` from [github.com/FrankDrebin893/hojte-audio/releases/download/v1.0.0/HojtGuitarAmp-macos.zip](<https://github.com/FrankDrebin893/hojte-audio/releases/download/v1.0.0/HojtGuitarAmp-macos.zip>), 182 MB<br>SHA-256 `8d52da991ebecc6697a318df0950cd27bc4050137287422ab63712de31e017f6`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `HojtGuitarAmp.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `HojtGuitarAmp.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
