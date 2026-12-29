@@ -1,0 +1,133 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "TONE3000",
+    "maker": "TONE3000",
+    "tagline": "Play amp and cabinet captures from an online library or from your own files.",
+    "summary": "For guitar and bass through captured amps, pedals and cabinets. Search the TONE3000 library from inside the plug-in once you have signed in, or drop your own capture and impulse response files onto it without an account.",
+    "description": "Stack several captures and cabinet responses into one chain, each with its own EQ, level and mix, and drag them into the order you want. In stereo you can run two chains that split and join again.\n\nA noise gate, a tone stack, a tuner and a pitch shifter for dropped tunings sit around the chain. Presets are plain files, so they are easy to back up or move to another computer.",
+    "features": [
+      "Amp captures and cabinet impulse responses in one chain",
+      "Online library search inside the plug-in, after signing in",
+      "Loads your own .nam and .wav files without an account",
+      "Single or stereo chains with undo and presets",
+      "Noise gate, tone stack, pitch shift and tuner"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Bass",
+      "Effects"
+    ],
+    "notes": [
+      "It makes no amp sound until you load a capture or an impulse response. The online library needs a free sign-in with TONE3000 in your browser; your own files work without one.",
+      "Your own capture files must be in the newer A2 form of .nam. Older captures are refused.",
+      "When its window opens, and every hour while it stays open, it sends TONE3000 an identifier made from your Mac’s hardware, its version and the system’s name, to ask for a newer version. When you are signed in this goes with your account, and there is no switch to turn it off.",
+      "Signed in, your searches, favourites and downloads go to TONE3000. If you use search by sound, the recording you pick is uploaded to TONE3000 as soon as you choose it.",
+      "An early version. There is an open report of heavy distortion with some captures."
+    ],
+    "goodFor": [
+      "Playing guitar or bass through captured amps",
+      "Loading your own capture and cabinet files",
+      "Building a chain of pedals, amp and cabinet",
+      "Playing along in a dropped tuning"
+    ],
+    "controls": [
+      {
+        "name": "inputLevel",
+        "does": "Sends a stronger signal into the chain."
+      },
+      {
+        "name": "gateThreshold",
+        "does": "Silences more of the quiet noise between notes."
+      },
+      {
+        "name": "toneBass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "toneMid",
+        "does": "Brings the middle of the sound forward."
+      },
+      {
+        "name": "toneTreble",
+        "does": "Adds more high end."
+      },
+      {
+        "name": "pitchSemitones",
+        "does": "Shifts the pitch up in semitones when the pitch shifter is on."
+      },
+      {
+        "name": "outputLevel",
+        "does": "Makes the whole output louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.tone3000.com/plugin",
+    "manual": "https://www.tone3000.com/guides/tone3000-plugin",
+    "source": "https://github.com/tone-3000/tone3000-plugin",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=8WJwUBTOnMA",
+        "title": "An amp chain is built from nothing and played on guitar",
+        "by": "WolfBeyond",
+        "language": "en",
+        "start": 68
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=phd3HFVuPGQ",
+        "title": "A walk through signing in, loading captures and building a chain",
+        "by": "Music for Miles",
+        "language": "en",
+        "start": 110
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black window with a row of empty dashed slots, each with a plus, joined by a white line. Below are knobs for input, gate, bass, middle, treble and output, and a spread button. Level meters run down both sides.",
+      "credit": "Klang",
+      "caption": "Each plus adds a capture or cabinet to the signal chain, above the gate and tone knobs."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Dropped tuning",
+      "listen": "The same playing comes out five semitones lower, with no capture loaded.",
+      "set": [
+        "pitchEnabled=On",
+        "pitchSemitones=-5.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Scooped riff",
+      "listen": "The middle drops away while the lows and highs grow.",
+      "set": [
+        "toneBass=8.00",
+        "toneMid=1.50",
+        "toneTreble=7.50"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144.flac",
+          "sha256": "c239f141ac7a680857baec468d9676bc9f237aeba59e37460f6789378546a144"
+        },
+        "from": 0,
+        "seconds": 6.5,
+        "credit": "davidkyoku (CC0)"
+      }
+    }
+  ]
+}

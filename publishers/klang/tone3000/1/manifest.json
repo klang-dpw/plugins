@@ -1,0 +1,428 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tone3000",
+  "revision": 1,
+  "product": {
+    "name": "TONE3000",
+    "maker": "TONE3000",
+    "tagline": "Play amp and cabinet captures from an online library or from your own files.",
+    "summary": "For guitar and bass through captured amps, pedals and cabinets. Search the TONE3000 library from inside the plug-in once you have signed in, or drop your own capture and impulse response files onto it without an account.",
+    "description": "Stack several captures and cabinet responses into one chain, each with its own EQ, level and mix, and drag them into the order you want. In stereo you can run two chains that split and join again.\n\nA noise gate, a tone stack, a tuner and a pitch shifter for dropped tunings sit around the chain. Presets are plain files, so they are easy to back up or move to another computer.",
+    "features": [
+      "Amp captures and cabinet impulse responses in one chain",
+      "Online library search inside the plug-in, after signing in",
+      "Loads your own .nam and .wav files without an account",
+      "Single or stereo chains with undo and presets",
+      "Noise gate, tone stack, pitch shift and tuner"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Bass",
+      "Effects"
+    ],
+    "notes": [
+      "It makes no amp sound until you load a capture or an impulse response. The online library needs a free sign-in with TONE3000 in your browser; your own files work without one.",
+      "Your own capture files must be in the newer A2 form of .nam. Older captures are refused.",
+      "When its window opens, and every hour while it stays open, it sends TONE3000 an identifier made from your Mac’s hardware, its version and the system’s name, to ask for a newer version. When you are signed in this goes with your account, and there is no switch to turn it off.",
+      "Signed in, your searches, favourites and downloads go to TONE3000. If you use search by sound, the recording you pick is uploaded to TONE3000 as soon as you choose it.",
+      "An early version. There is an open report of heavy distortion with some captures."
+    ],
+    "goodFor": [
+      "Playing guitar or bass through captured amps",
+      "Loading your own capture and cabinet files",
+      "Building a chain of pedals, amp and cabinet",
+      "Playing along in a dropped tuning"
+    ],
+    "controls": [
+      {
+        "name": "inputLevel",
+        "does": "Sends a stronger signal into the chain."
+      },
+      {
+        "name": "gateThreshold",
+        "does": "Silences more of the quiet noise between notes."
+      },
+      {
+        "name": "toneBass",
+        "does": "Adds more low end."
+      },
+      {
+        "name": "toneMid",
+        "does": "Brings the middle of the sound forward."
+      },
+      {
+        "name": "toneTreble",
+        "does": "Adds more high end."
+      },
+      {
+        "name": "pitchSemitones",
+        "does": "Shifts the pitch up in semitones when the pitch shifter is on."
+      },
+      {
+        "name": "outputLevel",
+        "does": "Makes the whole output louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.tone3000.com/plugin",
+    "manual": "https://www.tone3000.com/guides/tone3000-plugin",
+    "source": "https://github.com/tone-3000/tone3000-plugin",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=8WJwUBTOnMA",
+        "title": "An amp chain is built from nothing and played on guitar",
+        "by": "WolfBeyond",
+        "language": "en",
+        "start": 68
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=phd3HFVuPGQ",
+        "title": "A walk through signing in, loading captures and building a chain",
+        "by": "Music for Miles",
+        "language": "en",
+        "start": 110
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/tone-3000/tone3000-plugin/blob/v0.0.14/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 TONE3000",
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "NeuralAmpModelerCore",
+        "licence": "MIT"
+      },
+      {
+        "name": "nam-a2-engine",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "de536ccdde537616b5b34ce41b27ac7840a5ef3f84f24790b9a8dc97aa9de55a",
+      "bytes": 26160,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1024,
+      "height": 614,
+      "alt": "A black window with a row of empty dashed slots, each with a plus, joined by a white line. Below are knobs for input, gate, bass, middle, treble and output, and a spread button. Level meters run down both sides.",
+      "caption": "Each plus adds a capture or cabinet to the signal chain, above the gate and tone knobs.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "bytes": 266252,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "04011faac75e1023b0721100523d64ab9d39669971e54cd76bdd41885e32c553",
+      "bytes": 237166,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dropped tuning",
+      "alt": "The same playing comes out five semitones lower, with no capture loaded.",
+      "plugin": "TONE3000",
+      "version": "0.0.14",
+      "settings": "pitchEnabled On, pitchSemitones -5",
+      "matched": true,
+      "before": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "772159457",
+            "name": "pitchEnabled",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1096642355",
+            "name": "pitchSemitones",
+            "value": 0.3958333432674408,
+            "says": "-5.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:54334b30:54465446"
+      }
+    },
+    {
+      "sha256": "c9ce913b15cc278a4afd92422635b225520384e35a60c52c0ac8ce0e25a2b5ed",
+      "bytes": 317855,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "davidkyoku (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5802b8faa1bf7e9b9d462c8bbb55fefe32cf66eb56241aa779491c69e5d44188",
+      "bytes": 308918,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Scooped riff",
+      "alt": "The middle drops away while the lows and highs grow.",
+      "plugin": "TONE3000",
+      "version": "0.0.14",
+      "settings": "toneBass 8, toneMid 1.5, toneTreble 7.5",
+      "matched": true,
+      "before": "c9ce913b15cc278a4afd92422635b225520384e35a60c52c0ac8ce0e25a2b5ed",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1128258417",
+            "name": "toneBass",
+            "value": 0.800000011920929,
+            "says": "8.00"
+          },
+          {
+            "id": "1006237558",
+            "name": "toneMid",
+            "value": 0.15000000596046448,
+            "says": "1.50"
+          },
+          {
+            "id": "307691110",
+            "name": "toneTreble",
+            "value": 0.75,
+            "says": "7.50"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:54334b30:54465446"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.0.14",
+    "tag": "v0.0.14",
+    "publishedAt": "2026-12-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TONE3000",
+        "kind": "effect",
+        "presets": {
+          "count": 128,
+          "names": [
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)",
+            "(empty)"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TONE3000.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 44474271,
+        "reportedVersion": "0.0.14",
+        "components": [
+          {
+            "nativeId": "com.tone3000.plugin",
+            "name": "TONE3000",
+            "plugin": "TONE3000"
+          }
+        ]
+      },
+      {
+        "name": "TONE3000.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 44496691,
+        "reportedVersion": "0.0.14",
+        "components": [
+          {
+            "nativeId": "61756d66:54334b30:54465446",
+            "name": "TONE3000",
+            "plugin": "TONE3000"
+          }
+        ]
+      },
+      {
+        "name": "TONE3000.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 45107897,
+        "reportedVersion": "0.0.14",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5446544654334b30",
+            "name": "TONE3000",
+            "plugin": "TONE3000"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 82972750,
+          "sha256": "803cbf97d9aca03a72e710a9a0836678328a4d048c5acd7d04585ccf1ea22cf0",
+          "url": "https://github.com/tone-3000/tone3000-plugin/releases/download/v0.0.14/TONE3000-v0.0.14-macos-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TONE3000.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "9R6MK6TH25"
+        },
+        {
+          "bundle": "TONE3000.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "9R6MK6TH25"
+        },
+        {
+          "bundle": "TONE3000.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "9R6MK6TH25"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.0.14",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "It asks TONE3000 for a newer version when its window opens and every hour after, and shows a notice that you can put off. It installs nothing by itself.",
+          "details": {
+            "off": "never",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        },
+        {
+          "kind": "sends.usage",
+          "tell": "before-installing",
+          "what": "When its window opens, and every hour while it stays open, it sends TONE3000 an identifier made from your Mac’s hardware, its version and the system’s name, to ask for a newer version. When you are signed in this goes with your account, and there is no switch to turn it off.",
+          "details": {
+            "off": "never",
+            "often": "at-start",
+            "to": "TONE3000 (www.tone3000.com)",
+            "when": "by-default"
+          }
+        },
+        {
+          "kind": "reads.identity",
+          "tell": "page",
+          "what": "It reads an identifier made from your Mac’s hardware and sends it with its version check.",
+          "details": {}
+        },
+        {
+          "kind": "needs.content",
+          "tell": "page",
+          "what": "It needs amp captures or cabinet impulse responses: from the TONE3000 library after signing in, or your own files.",
+          "details": {
+            "comes": "apart"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tone-3000/tone3000-plugin",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tone-3000/tone3000-plugin"
+      }
+    ]
+  }
+}
