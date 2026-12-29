@@ -1,0 +1,109 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Setekh",
+    "maker": "Full FX Media",
+    "tagline": "A one-knob distortion with level faders that can move together.",
+    "summary": "For quick warmth or a hard push on drums, bass or synths. Turn the big drive knob and set input and output, with a link switch that keeps the level in check.",
+    "description": "The drive knob mixes a soft, rounded clipping in with the clean signal, so low settings add a little weight and high settings sound clearly driven. Before and after it, the top end is lifted and then lowered again.\n\nWith link switched on, raising the input lowers the output by the same amount. That lets you hear what the extra drive does without being fooled by volume.",
+    "features": [
+      "One drive knob from clean to fully driven",
+      "Input and output faders of 24 dB each way",
+      "Linked gain switch",
+      "Bypass switch",
+      "A small, simple window"
+    ],
+    "categories": [
+      "Distortion",
+      "Saturation"
+    ],
+    "notes": [
+      "In the source of this release, the two top-end filters work on the left channel only, so a stereo signal is not treated the same on both sides when driven."
+    ],
+    "goodFor": [
+      "Drums that need a harder push",
+      "A little weight on a plain bass",
+      "Gritting up a synth line quickly"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Mixes in more soft clipping, from slight weight to clear drive."
+      },
+      {
+        "name": "Input Gain",
+        "does": "Pushes the signal harder into the drive."
+      },
+      {
+        "name": "Output Gain",
+        "does": "Makes the result louder."
+      },
+      {
+        "name": "Link Gains",
+        "does": "Switched on, lowers the output as you raise the input."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://fullfxmedia.com/",
+    "manual": null,
+    "source": "https://github.com/fullfxmedia/setekh",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=npkLexNziMU",
+        "title": "The big knob and level faders move, with Spanish captions on screen",
+        "by": "JK Musik Pro",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A small dark grey window with a large round drive knob ringed by green dots, an input fader on the left, an output fader on the right, a green link switch below and a bypass switch on top.",
+      "credit": "Klang",
+      "caption": "The big knob sets the drive; the faders at the sides set input and output."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Driven drums",
+      "listen": "The hits turn dense and clipped.",
+      "set": [
+        "Drive=5.00",
+        "Input Gain=15.0",
+        "Link Gains=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Warm bass",
+      "listen": "The bass notes pick up some grit.",
+      "set": [
+        "Drive=2.50",
+        "Input Gain=9.0",
+        "Link Gains=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
+}
