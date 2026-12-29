@@ -1,0 +1,132 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Obsidian B7000",
+    "maker": "Leigh Pierce",
+    "tagline": "A bass overdrive and preamp with a four-band EQ, built from the circuit.",
+    "summary": "For bass that needs grit and shape without losing its low end. Blend the driven sound with the clean one, then set the tone with four bands of EQ and two switchable mid ranges.",
+    "description": "It works as an always-on preamp or as a full overdrive. A second footswitch turns only the distortion off, so the EQ and master volume carry on with a clean signal. Two switches decide how much treble and how much low end go into the drive.\n\nThe maker modelled it from the schematic of a modern bass pedal, stage by stage, instead of capturing a few settings. Every knob therefore changes the circuit as it goes. Oversampling is set separately for playing and for export.",
+    "features": [
+      "Drive, level and clean blend, with a master volume",
+      "Four-band EQ with two switchable mid frequencies",
+      "Attack and grunt switches for what goes into the drive",
+      "Separate footswitches for distortion and bypass",
+      "Oversampling from 1x to 8x, set apart for playing and export",
+      "Five factory presets"
+    ],
+    "categories": [
+      "Bass",
+      "Distortion",
+      "Amp",
+      "EQ"
+    ],
+    "notes": [
+      "The volume stage, the middle attack setting and the mid frequencies are the maker’s own reconstruction, not traced from a schematic.",
+      "The maker’s measurements show the closest match on the clean sound and a looser one at high drive."
+    ],
+    "goodFor": [
+      "A direct bass track that needs grit",
+      "Driven bass that keeps its low end",
+      "Shaping clean bass with four EQ bands",
+      "An always-on bass preamp"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Adds more distortion to the bass."
+      },
+      {
+        "name": "Blend",
+        "does": "Mixes in more driven sound and less clean sound."
+      },
+      {
+        "name": "Lo",
+        "does": "Boosts the low end."
+      },
+      {
+        "name": "Lo Mid",
+        "does": "Boosts the lower mids at the chosen frequency."
+      },
+      {
+        "name": "Hi Mid",
+        "does": "Boosts the upper mids at the chosen frequency."
+      },
+      {
+        "name": "Hi",
+        "does": "Boosts the treble."
+      },
+      {
+        "name": "Level",
+        "does": "Turns the pedal’s level up."
+      },
+      {
+        "name": "Master",
+        "does": "Makes the whole output louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tehguitarist/Obsidian-B7000",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=SoDOsjwJl9g",
+        "title": "Two bass pedal plugins side by side, switching in turn",
+        "by": "DTMer_info",
+        "language": null,
+        "start": 55
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A black bass pedal face in a silver frame with eight large black knobs, four small metal switches, two blue lights and two footswitches. Input and output knobs with level meters stand at either side.",
+      "credit": "Leigh Pierce (AGPL-3.0)",
+      "caption": "Drive and blend sit in the top row, and the four EQ knobs in the row below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Driven bass",
+      "listen": "Each note gains a gritty edge.",
+      "set": [
+        "Drive=0.80",
+        "Blend=0.80"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Clean tone shaping",
+      "listen": "Without distortion, the lows swell and the lower mids step back.",
+      "set": [
+        "Dist Engage=Off",
+        "Lo=0.90",
+        "Lo Mid=0.10",
+        "Lo Mid Freq=500Hz",
+        "Hi=0.75"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 5.33,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
+}

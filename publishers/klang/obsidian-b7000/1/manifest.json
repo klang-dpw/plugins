@@ -1,0 +1,355 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/obsidian-b7000",
+  "revision": 1,
+  "product": {
+    "name": "Obsidian B7000",
+    "maker": "Leigh Pierce",
+    "tagline": "A bass overdrive and preamp with a four-band EQ, built from the circuit.",
+    "summary": "For bass that needs grit and shape without losing its low end. Blend the driven sound with the clean one, then set the tone with four bands of EQ and two switchable mid ranges.",
+    "description": "It works as an always-on preamp or as a full overdrive. A second footswitch turns only the distortion off, so the EQ and master volume carry on with a clean signal. Two switches decide how much treble and how much low end go into the drive.\n\nThe maker modelled it from the schematic of a modern bass pedal, stage by stage, instead of capturing a few settings. Every knob therefore changes the circuit as it goes. Oversampling is set separately for playing and for export.",
+    "features": [
+      "Drive, level and clean blend, with a master volume",
+      "Four-band EQ with two switchable mid frequencies",
+      "Attack and grunt switches for what goes into the drive",
+      "Separate footswitches for distortion and bypass",
+      "Oversampling from 1x to 8x, set apart for playing and export",
+      "Five factory presets"
+    ],
+    "categories": [
+      "Bass",
+      "Distortion",
+      "Amp",
+      "EQ"
+    ],
+    "notes": [
+      "The volume stage, the middle attack setting and the mid frequencies are the maker’s own reconstruction, not traced from a schematic.",
+      "The maker’s measurements show the closest match on the clean sound and a looser one at high drive."
+    ],
+    "goodFor": [
+      "A direct bass track that needs grit",
+      "Driven bass that keeps its low end",
+      "Shaping clean bass with four EQ bands",
+      "An always-on bass preamp"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Adds more distortion to the bass."
+      },
+      {
+        "name": "Blend",
+        "does": "Mixes in more driven sound and less clean sound."
+      },
+      {
+        "name": "Lo",
+        "does": "Boosts the low end."
+      },
+      {
+        "name": "Lo Mid",
+        "does": "Boosts the lower mids at the chosen frequency."
+      },
+      {
+        "name": "Hi Mid",
+        "does": "Boosts the upper mids at the chosen frequency."
+      },
+      {
+        "name": "Hi",
+        "does": "Boosts the treble."
+      },
+      {
+        "name": "Level",
+        "does": "Turns the pedal’s level up."
+      },
+      {
+        "name": "Master",
+        "does": "Makes the whole output louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tehguitarist/Obsidian-B7000",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=SoDOsjwJl9g",
+        "title": "Two bass pedal plugins side by side, switching in turn",
+        "by": "DTMer_info",
+        "language": null,
+        "start": 55
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/tehguitarist/Obsidian-B7000/blob/v1.0.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Lexend Exa",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "c2619de882faf0f1139414c58118fd62650aa6cc508a4fbcc6058d008cffe304",
+      "bytes": 172416,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1904,
+      "height": 1186,
+      "alt": "A black bass pedal face in a silver frame with eight large black knobs, four small metal switches, two blue lights and two footswitches. Input and output knobs with level meters stand at either side.",
+      "caption": "Drive and blend sit in the top row, and the four EQ knobs in the row below.",
+      "credit": "Leigh Pierce (AGPL-3.0)"
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "bcf69605f64c7134d749d41f25171bb241bdc7698cecb4832d3024e7f6617c25",
+      "bytes": 231888,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Driven bass",
+      "alt": "Each note gains a gritty edge.",
+      "plugin": "Obsidian B7000",
+      "version": "1.0.4",
+      "settings": "Drive 0.8, Blend 0.8",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.800000011920929,
+            "says": "0.80"
+          },
+          {
+            "id": "93823057",
+            "name": "Blend",
+            "value": 0.800000011920929,
+            "says": "0.80"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4f62376b:4c507263"
+      }
+    },
+    {
+      "sha256": "24e53a5b656e715f556c8862f6ba29ffedf173e3806534b20cba92e56a2f7c7f",
+      "bytes": 194663,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "08d3ea31a89d05ffa621d0c47ad8dfb303adbba9dad4be7025cbfaf3a67b7188",
+      "bytes": 188603,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean tone shaping",
+      "alt": "Without distortion, the lows swell and the lower mids step back.",
+      "plugin": "Obsidian B7000",
+      "version": "1.0.4",
+      "settings": "Dist Engage Off, Lo 0.9, Lo Mid 0.1, Lo Mid Freq 500Hz, Hi 0.75",
+      "matched": true,
+      "before": "24e53a5b656e715f556c8862f6ba29ffedf173e3806534b20cba92e56a2f7c7f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1547912218",
+            "name": "Dist Engage",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "3459",
+            "name": "Lo",
+            "value": 0.8999999761581421,
+            "says": "0.90"
+          },
+          {
+            "id": "1049913740",
+            "name": "Lo Mid",
+            "value": 0.10000000149011612,
+            "says": "0.10"
+          },
+          {
+            "id": "1595309387",
+            "name": "Lo Mid Freq",
+            "value": 1,
+            "says": "500Hz"
+          },
+          {
+            "id": "3329",
+            "name": "Hi",
+            "value": 0.75,
+            "says": "0.75"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4f62376b:4c507263"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "v1.0.4",
+    "publishedAt": "2026-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Obsidian B7000",
+        "kind": "effect",
+        "presets": {
+          "count": 5,
+          "names": [
+            "Modern",
+            "Vintage",
+            "Slap",
+            "Doom",
+            "Clean"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Obsidian-B7000.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 12198755,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756678:4f62376b:4c507263",
+            "name": "Obsidian B7000",
+            "plugin": "Obsidian B7000"
+          }
+        ]
+      },
+      {
+        "name": "Obsidian-B7000.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 12229419,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4c5072634f62376b",
+            "name": "Obsidian B7000",
+            "plugin": "Obsidian B7000"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 18084088,
+          "sha256": "3564d580b2b0d8b27f542bd003cb2497bb17887ec82fc964a0f9cda4ccd87f13",
+          "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-Intel-v1.0.4.zip"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 17526688,
+          "sha256": "ebdfab5a6c657c113fd3c8046e9d5e9903d26fc89b2ba244fe928308ea87801e",
+          "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-v1.0.4.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Obsidian-B7000.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        },
+        {
+          "bundle": "Obsidian-B7000.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.4",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tehguitarist/Obsidian-B7000",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tehguitarist/Obsidian-B7000"
+      }
+    ]
+  }
+}
