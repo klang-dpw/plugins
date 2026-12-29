@@ -4,7 +4,7 @@
 
 **A lo-fi effect that ages a sound with noise, wobble and wear.**
 
-![A cream window with six paper cards taped side by side, each with a small coloured picture and sliders. Below are a film strip of echoes and a counter showing 1950 beside a slider.](<3/media/window.webp>)
+![A cream window with six paper cards taped side by side, each with a small coloured picture and sliders. Below are a film strip of echoes and a counter showing 1950 beside a slider.](<4/media/window.webp>)
 
 *Six cards hold the kinds of wear; the year slider at the bottom moves them together.*
 
@@ -16,8 +16,8 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 
 ## Hear it
 
-- **Old guitar**: [without it](<3/media/old-guitar-before.flac>), [with it](<3/media/old-guitar.flac>). Crackle, wobble and warmth settle over the clean guitar. Set to: Dust Amount 40 %, Dust Type Vinyl 1, Sway Amount 55 %, Warmth Amount 50 %, Fade Amount 40 %.
-- **Sampled drums**: [without it](<3/media/sampled-drums-before.flac>), [with it](<3/media/sampled-drums.flac>). The drums turn grainy, with noise between the hits. Set to: Crunch Amount 75 %, Dust Amount 35 %, Warmth Amount 40 %.
+- **Old guitar**: [without it](<4/media/old-guitar-before.flac>), [with it](<4/media/old-guitar.flac>). Crackle, wobble and warmth settle over the clean guitar. Set to: Dust Amount 40 %, Dust Type Vinyl 1, Sway Amount 55 %, Warmth Amount 50 %, Fade Amount 40 %. Recorded with version 1.0.0.
+- **Sampled drums**: [without it](<4/media/sampled-drums-before.flac>), [with it](<4/media/sampled-drums.flac>). The drums turn grainy, with noise between the hits. Set to: Crunch Amount 75 %, Dust Amount 35 %, Warmth Amount 40 %. Recorded with version 1.0.0.
 
 ## Good for
 
@@ -53,15 +53,15 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 | Maker | Faderhaus |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Effects, Lo-fi, Tape, Saturation |
-| Licence | [AGPL-3.0](<https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.0/LICENSE>) |
-| Version | 1.0.0, of 2026-12-25 |
+| Licence | [AGPL-3.0](<https://github.com/Faderhaus-vst/fh-snapshot/blob/v1.0.1/LICENSE>) |
+| Version | 1.0.1, of 2026-12-27 |
 | Source | [github.com/Faderhaus-vst/fh-snapshot](<https://github.com/Faderhaus-vst/fh-snapshot>) |
 | Formats | VST3 |
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-snapshot](<https://github.com/Faderhaus-vst/fh-snapshot>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/fh-snapshot`, revision 3 |
+| Package | `klang/fh-snapshot`, revision 4 |
 
 ## Before it is installed
 
@@ -76,7 +76,7 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `FHSnapshot-Mac.vst3.zip` from [github.com/Faderhaus-vst/fh-snapshot/releases/download/v1.0.0/FHSnapshot-Mac.vst3.zip](<https://github.com/Faderhaus-vst/fh-snapshot/releases/download/v1.0.0/FHSnapshot-Mac.vst3.zip>), 11 MB<br>SHA-256 `52cd26e968cb99abc07af6f874b8226c15854d2fb171cb3ad5f5cd04c439c759`
+   - Apple silicon and Intel: `FHSnapshot-Mac.vst3.zip` from [github.com/Faderhaus-vst/fh-snapshot/releases/download/v1.0.1/FHSnapshot-Mac.vst3.zip](<https://github.com/Faderhaus-vst/fh-snapshot/releases/download/v1.0.1/FHSnapshot-Mac.vst3.zip>), 11 MB<br>SHA-256 `8d3480b7e494e1f9ae473d3b7c7074456a77a4b699a28b978078aa2915ad8e43`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `FH Snapshot.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
 3. Start your DAW again.
@@ -85,6 +85,6 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `FH Snapshot.vst3` | FH Snapshot | `abcdef019182faeb50626179536e6170` | 1.0.0 | By no developer (ad-hoc) |
+| `FH Snapshot.vst3` | FH Snapshot | `abcdef019182faeb50626179536e6170` | 1.0.1 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
