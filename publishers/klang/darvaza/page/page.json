@@ -1,0 +1,129 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Darvaza",
+    "maker": "igorski.nl",
+    "tagline": "A tempo gate that fills its gaps with a broken copy of your sound.",
+    "summary": "For pads, drums and drones that need rhythm with something strange behind it. When the gate closes, a slowed, crushed or reversed version of the input takes its place.",
+    "description": "The gate follows the song’s tempo, with its own speed for odd and even channels, linked or apart, or picked at random. Its shape can be changed too.\n\nThe other side of the gate has its own controls, with names as dark as the look: sample rate and bit crushing, slower playback, harmony, reverse and reverb.",
+    "features": [
+      "Tempo-synced gate with changeable shape",
+      "Separate speeds for odd and even channels",
+      "Random gate speeds",
+      "Slowed, crushed and reversed gap signal",
+      "Built-in reverb"
+    ],
+    "categories": [
+      "Effects",
+      "Modulation",
+      "Sound design",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The controls have poetic names such as Regret and Torture, so expect to learn them by ear."
+    ],
+    "goodFor": [
+      "Pads and drones that need a pulse",
+      "Drums with something strange between the hits",
+      "Left and right moving in different rhythms"
+    ],
+    "controls": [
+      {
+        "name": "Odd channel speed",
+        "does": "Opens and closes the gate more often, in steps of the song's tempo."
+      },
+      {
+        "name": "Link gates",
+        "does": "Makes the odd and even channels follow the same gate speed."
+      },
+      {
+        "name": "Door",
+        "does": "Picks the gate's shape, from a smooth sine to a hard square."
+      },
+      {
+        "name": "Entry",
+        "does": "Lets more of the untouched input through."
+      },
+      {
+        "name": "Regret",
+        "does": "Lowers the sample rate of the sound that fills the gaps."
+      },
+      {
+        "name": "Sorrow",
+        "does": "Slows down the sound that fills the gaps, to half speed at most."
+      },
+      {
+        "name": "Dwell",
+        "does": "Adds reverb to the sound that fills the gaps."
+      },
+      {
+        "name": "Recast",
+        "does": "Reverses the sound in the gaps, once Regret, Sorrow or Weep is turned up."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/download/darvaza",
+    "manual": null,
+    "source": "https://github.com/igorski/darvaza",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QWhKZZZ1cOQ",
+        "title": "Gate knobs and switches are turned one after another",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "The Darvaza window: a black panel fading to deep red under a large red title. Thin red lines join boxes with round knobs, the largest box in the middle.",
+      "credit": "Klang",
+      "caption": "The gate's two speeds and its shape sit in the large middle box; the gap controls are to the right and below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Chopped strings",
+      "listen": "The held strings are chopped, and a half-speed copy fills the gaps.",
+      "set": [
+        "Odd channel speed=8th note steps",
+        "Door=Square %",
+        "Sorrow=50 %",
+        "Dwell=On"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7.flac",
+          "sha256": "4c5ddb7de868d759d528a04e6187063cf847507e87cce2fd0dc70417db1c44d7"
+        },
+        "from": 1,
+        "seconds": 7,
+        "credit": "Czech National Symphony Orchestra / Musopen; composer Edvard Grieg (public domain)"
+      }
+    },
+    {
+      "title": "Split drums",
+      "listen": "Left and right are gated at different speeds, with a rough copy in the gaps.",
+      "set": [
+        "Link gates=Off",
+        "Odd channel speed=Quarter note steps",
+        "Even channel speed=8th note steps",
+        "Door=Square %",
+        "Regret=4000 Hz"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70.flac",
+          "sha256": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

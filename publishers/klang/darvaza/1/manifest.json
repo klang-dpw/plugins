@@ -1,0 +1,321 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/darvaza",
+  "revision": 1,
+  "product": {
+    "name": "Darvaza",
+    "maker": "igorski.nl",
+    "tagline": "A tempo gate that fills its gaps with a broken copy of your sound.",
+    "summary": "For pads, drums and drones that need rhythm with something strange behind it. When the gate closes, a slowed, crushed or reversed version of the input takes its place.",
+    "description": "The gate follows the song’s tempo, with its own speed for odd and even channels, linked or apart, or picked at random. Its shape can be changed too.\n\nThe other side of the gate has its own controls, with names as dark as the look: sample rate and bit crushing, slower playback, harmony, reverse and reverb.",
+    "features": [
+      "Tempo-synced gate with changeable shape",
+      "Separate speeds for odd and even channels",
+      "Random gate speeds",
+      "Slowed, crushed and reversed gap signal",
+      "Built-in reverb"
+    ],
+    "categories": [
+      "Effects",
+      "Modulation",
+      "Sound design",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The controls have poetic names such as Regret and Torture, so expect to learn them by ear."
+    ],
+    "goodFor": [
+      "Pads and drones that need a pulse",
+      "Drums with something strange between the hits",
+      "Left and right moving in different rhythms"
+    ],
+    "controls": [
+      {
+        "name": "Odd channel speed",
+        "does": "Opens and closes the gate more often, in steps of the song's tempo."
+      },
+      {
+        "name": "Link gates",
+        "does": "Makes the odd and even channels follow the same gate speed."
+      },
+      {
+        "name": "Door",
+        "does": "Picks the gate's shape, from a smooth sine to a hard square."
+      },
+      {
+        "name": "Entry",
+        "does": "Lets more of the untouched input through."
+      },
+      {
+        "name": "Regret",
+        "does": "Lowers the sample rate of the sound that fills the gaps."
+      },
+      {
+        "name": "Sorrow",
+        "does": "Slows down the sound that fills the gaps, to half speed at most."
+      },
+      {
+        "name": "Dwell",
+        "does": "Adds reverb to the sound that fills the gaps."
+      },
+      {
+        "name": "Recast",
+        "does": "Reverses the sound in the gaps, once Regret, Sorrow or Weep is turned up."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/download/darvaza",
+    "manual": null,
+    "source": "https://github.com/igorski/darvaza",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QWhKZZZ1cOQ",
+        "title": "Gate knobs and switches are turned one after another",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/igorski/darvaza/blob/1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2018 Igor Zinken",
+    "thirdParty": [
+      {
+        "name": "VST 3 SDK 3.7.11",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "f2b9daac3618afc7cc5d6d7ada44272507dcd51168a9cf1766e5c7291546ab9d",
+      "bytes": 38926,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1196,
+      "height": 1160,
+      "alt": "The Darvaza window: a black panel fading to deep red under a large red title. Thin red lines join boxes with round knobs, the largest box in the middle.",
+      "caption": "The gate's two speeds and its shape sit in the large middle box; the gap controls are to the right and below.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "b420dc52a506b1c19a53e2b9e66ade6da6523c8092f50ffedc5987c403b4e0d5",
+      "bytes": 605685,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Czech National Symphony Orchestra / Musopen; composer Edvard Grieg (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "4e84b3adc2681ad9a039d1ce24bd25e356280aeba389a07aef91380ef58805d1",
+      "bytes": 420605,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Chopped strings",
+      "alt": "The held strings are chopped, and a half-speed copy fills the gaps.",
+      "plugin": "Darvaza",
+      "version": "1.0.3",
+      "settings": "Odd channel speed 8th note steps, Door Square %, Sorrow 50 %, Dwell On",
+      "matched": true,
+      "before": "b420dc52a506b1c19a53e2b9e66ade6da6523c8092f50ffedc5987c403b4e0d5",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "0",
+            "name": "Odd channel speed",
+            "value": 0.555625,
+            "says": "8th note steps"
+          },
+          {
+            "id": "3",
+            "name": "Door",
+            "value": 0.875,
+            "says": "Square %"
+          },
+          {
+            "id": "5",
+            "name": "Sorrow",
+            "value": 1,
+            "says": "50 %"
+          },
+          {
+            "id": "6",
+            "name": "Dwell",
+            "value": 0.500125,
+            "says": "On"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "5f242e0b955d4a8085cf461faad2543f"
+      }
+    },
+    {
+      "sha256": "24874842fd7bb18cea8ef2ce220fe11eba8137b38038013e967a0d319925384f",
+      "bytes": 505246,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "bbab2bb5ac6e5cb45392ae01339e0b817e8c88f05a59a9024f71032f113cba59",
+      "bytes": 340890,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Split drums",
+      "alt": "Left and right are gated at different speeds, with a rough copy in the gaps.",
+      "plugin": "Darvaza",
+      "version": "1.0.3",
+      "settings": "Link gates Off, Odd channel speed Quarter note steps, Even channel speed 8th note steps, Door Square %, Regret 4000 Hz",
+      "matched": true,
+      "before": "24874842fd7bb18cea8ef2ce220fe11eba8137b38038013e967a0d319925384f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2",
+            "name": "Link gates",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "0",
+            "name": "Odd channel speed",
+            "value": 0.33337500000000003,
+            "says": "Quarter note steps"
+          },
+          {
+            "id": "1",
+            "name": "Even channel speed",
+            "value": 0.555625,
+            "says": "8th note steps"
+          },
+          {
+            "id": "3",
+            "name": "Door",
+            "value": 0.875,
+            "says": "Square %"
+          },
+          {
+            "id": "4",
+            "name": "Regret",
+            "value": 0.9565,
+            "says": "4000 Hz"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "5f242e0b955d4a8085cf461faad2543f"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "1.0.3",
+    "publishedAt": "2025-05-15",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Darvaza",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Darvaza.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.10",
+        "bytes": 15943393,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "5f242e0b955d4a8085cf461faad2543f",
+            "name": "Darvaza",
+            "plugin": "Darvaza"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9695869,
+          "sha256": "456f6b1c5216e290dbfcdb6b0c1e8f38ce499479deffb4f146bdc3b1253e843e",
+          "url": "https://github.com/igorski/darvaza/releases/download/1.0.3/darvaza.1.0.3_macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Darvaza.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/igorski/darvaza",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/igorski/darvaza"
+      }
+    ]
+  }
+}
