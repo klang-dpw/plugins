@@ -1,0 +1,378 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/noamp-low-rider-di",
+  "revision": 1,
+  "product": {
+    "name": "NoAmp Low Rider DI",
+    "maker": "Leigh Pierce",
+    "tagline": "A bass DI and drive pedal in three versions, built from the circuits.",
+    "summary": "For giving a direct bass track the grit and shape of an amp. Pick one of three generations of a classic bass DI pedal, then set drive, tone and how much clean signal stays.",
+    "description": "The three versions are separate circuits, not presets of one. The earliest clips in its amplifier stages, the later ones add a second kind of clipping, and the newest has a mid control and two shift buttons for the mids and lows.\n\nPresence brings out the bite and attack, and blend keeps the dry bass underneath. The pedal face changes with the version you choose, and switching between them does not click. Oversampling is set separately for playing and for export.",
+    "features": [
+      "Three circuit versions, switchable and automatable",
+      "Drive, presence, blend, level, bass and treble",
+      "Mid control and two shift buttons on the newest version",
+      "36 factory presets across the three versions",
+      "Oversampling from 1x to 8x, set apart for playing and export",
+      "Input and output trim with meters"
+    ],
+    "categories": [
+      "Bass",
+      "Amp",
+      "Distortion",
+      "Saturation"
+    ],
+    "notes": [
+      "The maker says the comparison with real pedals is not complete yet."
+    ],
+    "goodFor": [
+      "A direct bass track that sounds too plain",
+      "Giving bass the bite of an amp",
+      "Drive that keeps the dry bass underneath",
+      "Comparing three generations of a pedal"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Adds more grit and distortion."
+      },
+      {
+        "name": "Presence",
+        "does": "Brings out more bite and attack."
+      },
+      {
+        "name": "Blend",
+        "does": "Mixes in more of the pedal and less of the dry bass."
+      },
+      {
+        "name": "Bass",
+        "does": "Boosts the low end."
+      },
+      {
+        "name": "Treble",
+        "does": "Boosts the high end."
+      },
+      {
+        "name": "Mid",
+        "does": "Boosts the mids on the newest version."
+      },
+      {
+        "name": "Revision",
+        "does": "Switches between the three circuit versions of the pedal."
+      },
+      {
+        "name": "Level",
+        "does": "Makes the pedal's output louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=SoDOsjwJl9g",
+        "title": "Two bass pedal plugins side by side, switching in turn",
+        "by": "DTMer_info",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/blob/v1.0.4/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Anton",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9b69f3f4eba8e1fb8e7d477c400f41ab522b61a1b3037e2c6732816b22a9af53",
+      "bytes": 369862,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1900,
+      "height": 1182,
+      "alt": "A worn black pedal with yellow lettering, five black knobs in a top row and one below them, a three-way version switch, a red light and a footswitch. Input and output knobs with meters stand at either side.",
+      "caption": "The switch at the left picks one of three circuit versions; the lone lower knob is presence.",
+      "credit": "Leigh Pierce (AGPL-3.0)"
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1c5208442547818ba521ee3cd7c4326fc6211c3999603f66586ee2fad16cd2e4",
+      "bytes": 232749,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Early version grit",
+      "alt": "The notes get a rough edge and a sharper attack.",
+      "plugin": "NoAmp Low Rider DI",
+      "version": "1.0.4",
+      "settings": "Drive 0.8, Presence 0.7, Blend 0.85",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.800000011920929,
+            "says": "0.8000000"
+          },
+          {
+            "id": "870817019",
+            "name": "Presence",
+            "value": 0.699999988079071,
+            "says": "0.7000000"
+          },
+          {
+            "id": "93823057",
+            "name": "Blend",
+            "value": 0.8500000238418579,
+            "says": "0.8500000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4e414c52:4c507263"
+      }
+    },
+    {
+      "sha256": "24e53a5b656e715f556c8862f6ba29ffedf173e3806534b20cba92e56a2f7c7f",
+      "bytes": 194663,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "248c540b1f3aa4f1a2f531cf1919ab354fa7df1e04c2dad423b0fc6b0a0b1d5e",
+      "bytes": 163076,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Newest version scoop",
+      "alt": "The mids pull back while the low end grows.",
+      "plugin": "NoAmp Low Rider DI",
+      "version": "1.0.4",
+      "settings": "Revision V2, Mid 0.2, Bass 0.7, Drive 0.65, Blend 0.85",
+      "matched": true,
+      "before": "24e53a5b656e715f556c8862f6ba29ffedf173e3806534b20cba92e56a2f7c7f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1886697435",
+            "name": "Revision",
+            "value": 2,
+            "says": "V2"
+          },
+          {
+            "id": "108104",
+            "name": "Mid",
+            "value": 0.20000000298023224,
+            "says": "0.2000000"
+          },
+          {
+            "id": "3016415",
+            "name": "Bass",
+            "value": 0.699999988079071,
+            "says": "0.7000000"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.6499999761581421,
+            "says": "0.6500000"
+          },
+          {
+            "id": "93823057",
+            "name": "Blend",
+            "value": 0.8500000238418579,
+            "says": "0.8500000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4e414c52:4c507263"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "v1.0.4",
+    "publishedAt": "2026-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "NoAmp Low Rider DI",
+        "kind": "effect",
+        "presets": {
+          "count": 36,
+          "names": [
+            "V1 Early — Fat Tube",
+            "V1 Early — Bassman",
+            "V1 Early — SVT",
+            "V1 Early — King X",
+            "V1 Early — Slap",
+            "V1 Early — Reggae",
+            "V1 Early — Crimson",
+            "V1 Early — Solo",
+            "V1 Early — Clean",
+            "V1 Early — Acoustic",
+            "V1 Early — Chapman Low",
+            "V1 Early — Chapman High",
+            "V1 Late — Fat Tube",
+            "V1 Late — Bassman",
+            "V1 Late — SVT",
+            "V1 Late — King X",
+            "V1 Late — Slap",
+            "V1 Late — Reggae",
+            "V1 Late — Crimson",
+            "V1 Late — Solo",
+            "V1 Late — Clean",
+            "V1 Late — Acoustic",
+            "V1 Late — Chapman Low",
+            "V1 Late — Chapman High"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "NoAmp Low Rider DI.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 22502381,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "61756678:4e414c52:4c507263",
+            "name": "NoAmp Low Rider DI",
+            "plugin": "NoAmp Low Rider DI"
+          }
+        ]
+      },
+      {
+        "name": "NoAmp Low Rider DI.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 22528981,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4c5072634e414c52",
+            "name": "NoAmp Low Rider DI",
+            "plugin": "NoAmp Low Rider DI"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 38708333,
+          "sha256": "239063d7718fd09002f0b8937ef85f1b10ee501fe14dba67f1b53a48a8352dc3",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-Intel-v1.0.4.zip"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 38054022,
+          "sha256": "8b916aec07780da14b690d30faab5fd5477868beaba7db5b261dcb2d00fbce8b",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-v1.0.4.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "NoAmp Low Rider DI.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        },
+        {
+          "bundle": "NoAmp Low Rider DI.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.4",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI"
+      }
+    ]
+  }
+}
