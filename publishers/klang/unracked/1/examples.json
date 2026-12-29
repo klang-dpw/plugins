@@ -1,0 +1,59 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "1699408b198dd8c0ddd765595f5e6efa487af22dbb458cf5c73b2f8fc2a3e5f3",
+      "key": "8e83569b4a6c75e266145aa3dfd261cef28ba9f3e5d8c1a5d56490812f4f0b41",
+      "material": {
+        "name": "acid.mid",
+        "sha256": "57a2b53959f384fde586f1585de62cde9d58d7f57b645526296f93bbd2f0303f",
+        "from": 0,
+        "seconds": 7.619047619047619
+      },
+      "format": "VST3",
+      "nativeId": "2046504473616c633163614d6873464c",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -4.09
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "1d899c0829f00e079b99d031f620e0966ca4c4e550a85164ce2278e534687a5a",
+      "key": "43c381fb88cdcfcda7a147a4d9831f1d70e26dd7a60a9da80dce3e12fbcfb438",
+      "material": {
+        "name": "bells.mid",
+        "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+        "from": 0,
+        "seconds": 9.473684210526315
+      },
+      "format": "VST3",
+      "nativeId": "2046504473616c63737968506873464c",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -4.865
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "e159f398a87fd0f9c36d117e970cb2ebadbb110decfff25569b2c46c61f02755",
+      "key": "e2a1c16538e6ad4bddd6ebb7608e448becfd436cd4ea2061cd688ecc009bcf62",
+      "material": {
+        "name": "one-finger-chords.mid",
+        "sha256": "7a22bd6d38b5d121ff815a3098607f16517c6d0a8caad0063c66668b0be17953",
+        "from": 0,
+        "seconds": 8
+      },
+      "format": "VST3",
+      "nativeId": "2046504473616c633263614d6873464c",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -9.982
+      },
+      "madeWith": "klang-feed 0.3.0"
+    }
+  ]
+}

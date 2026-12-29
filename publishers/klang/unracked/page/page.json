@@ -1,0 +1,146 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Unracked",
+    "maker": "Little Fish Audio",
+    "tagline": "Six plugins that bring open source Eurorack modules into your host.",
+    "summary": "Granular textures, many coloured oscillators, struck and bowed bodies and ringing resonators, run on the original module code. Panels are laid out like the hardware, with input jacks you can drag to set a voltage.",
+    "description": "You get six plugins. Granular 2 smears and freezes sound into clouds. Macro 1 and Macro 2 are oscillators with 47 shapes and 24 models. Physical Synth bows, blows and strikes a modelled body.\n\nResonator rings whatever you feed it, and comes a second time as Resonator Instrument for hosts that only play instruments from MIDI tracks. Each takes MIDI notes, with switches for which inputs they drive.",
+    "features": [
+      "Six plugins: Granular 2, Macro 1 and 2, Physical Synth, Resonator and Resonator Instrument",
+      "Built on the modules’ own open source DSP code",
+      "Up to eight voices on the oscillators and the physical synth",
+      "Granular buffer that loads and saves audio files",
+      "Jacks you can set by hand or automate",
+      "Granular delay that can follow the host tempo"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Physical modelling",
+      "Sound design"
+    ],
+    "notes": [
+      "A young project: its first version came out in December 2026.",
+      "It comes as VST3 and CLAP, so hosts that need Audio Units cannot use it. The maker offers those apart and calls them experimental.",
+      "The maker’s Granular 1 is left out here: it crashed on an Intel Mac in our test.",
+      "Granular 2 and Resonator need audio to work on. Granular 2 ignores MIDI until you switch it on beside its jacks.",
+      "Resonant and feedback settings can get loud. Start with the volume low."
+    ],
+    "goodFor": [
+      "Leads and basses from many oscillator shapes",
+      "Bells, strings and struck bodies played live",
+      "Smearing and freezing audio into grain clouds",
+      "Ringing resonances from whatever you feed in"
+    ],
+    "controls": [
+      {
+        "name": "Shape",
+        "does": "Steps through the oscillator shapes of Macro 1."
+      },
+      {
+        "name": "Model",
+        "does": "Chooses which of the oscillator models Macro 2 plays."
+      },
+      {
+        "name": "Strike Level",
+        "does": "Adds more of the striking exciter to Physical Synth."
+      },
+      {
+        "name": "Bow Level",
+        "does": "Adds more bowing to the body in Physical Synth."
+      },
+      {
+        "name": "Damping",
+        "does": "Lets the modelled body or resonator ring longer."
+      },
+      {
+        "name": "Brightness",
+        "does": "Lets more high overtones ring out."
+      },
+      {
+        "name": "Space",
+        "does": "Widens Physical Synth and, further up, adds reverb."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Moves from the input toward the granular processed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.littlefishaudio.co.uk/unracked",
+    "manual": null,
+    "source": "https://github.com/stevelittlefish/unracked-vst"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A wide light panel titled Physical Synth with black knobs for bow, blow, strike, geometry and brightness, two knobs ringed by rosettes on each side, and rows of jacks.",
+      "credit": "Little Fish Audio (GPL-3.0)",
+      "caption": "Physical Synth puts the exciters on the left half and the resonating body on the right."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A tall light panel titled Granular 2 with a large density knob, time and pitch knobs, small knobs in teal, orange and red capsules, and rows of jacks.",
+      "credit": "Little Fish Audio (GPL-3.0)",
+      "caption": "Granular 2 has Freeze and Seed buttons at the top, around the large Density knob."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "A tall light panel titled Macro 1 with a black display showing four green letters, black knobs in two rows and jacks along the bottom.",
+      "credit": "Little Fish Audio (GPL-3.0)",
+      "caption": "On Macro 1 the green display names the chosen shape."
+    },
+    {
+      "file": "window-4.webp",
+      "role": "interface",
+      "alt": "A narrow light panel titled Resonator with large Frequency and Structure knobs, coloured lights at the top and jacks along the bottom.",
+      "credit": "Little Fish Audio (GPL-3.0)",
+      "caption": "Resonator's large Frequency and Structure knobs sit above Brightness, Damping and Position."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Sawtooth line",
+      "listen": "Macro 1's sawtooth shape plays a sixteenth line with accents.",
+      "plugin": "Macro 1",
+      "set": [
+        "MIDI Gate=1"
+      ],
+      "play": {
+        "notes": "acid.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Struck bells",
+      "listen": "Struck notes on a modelled body ring on and overlap.",
+      "plugin": "Physical Synth",
+      "set": [
+        "Damping=0.700000",
+        "Voices=8"
+      ],
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "One-finger chords",
+      "listen": "Only single keys are played, and each sounds a whole chord.",
+      "plugin": "Macro 2",
+      "set": [
+        "Model=Chords",
+        "Decay=0.700000"
+      ],
+      "play": {
+        "notes": "one-finger-chords.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}

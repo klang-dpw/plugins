@@ -1,0 +1,649 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/unracked",
+  "revision": 1,
+  "product": {
+    "name": "Unracked",
+    "maker": "Little Fish Audio",
+    "tagline": "Six plugins that bring open source Eurorack modules into your host.",
+    "summary": "Granular textures, many coloured oscillators, struck and bowed bodies and ringing resonators, run on the original module code. Panels are laid out like the hardware, with input jacks you can drag to set a voltage.",
+    "description": "You get six plugins. Granular 2 smears and freezes sound into clouds. Macro 1 and Macro 2 are oscillators with 47 shapes and 24 models. Physical Synth bows, blows and strikes a modelled body.\n\nResonator rings whatever you feed it, and comes a second time as Resonator Instrument for hosts that only play instruments from MIDI tracks. Each takes MIDI notes, with switches for which inputs they drive.",
+    "features": [
+      "Six plugins: Granular 2, Macro 1 and 2, Physical Synth, Resonator and Resonator Instrument",
+      "Built on the modules’ own open source DSP code",
+      "Up to eight voices on the oscillators and the physical synth",
+      "Granular buffer that loads and saves audio files",
+      "Jacks you can set by hand or automate",
+      "Granular delay that can follow the host tempo"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Physical modelling",
+      "Sound design"
+    ],
+    "notes": [
+      "A young project: its first version came out in December 2026.",
+      "It comes as VST3 and CLAP, so hosts that need Audio Units cannot use it. The maker offers those apart and calls them experimental.",
+      "The maker’s Granular 1 is left out here: it crashed on an Intel Mac in our test.",
+      "Granular 2 and Resonator need audio to work on. Granular 2 ignores MIDI until you switch it on beside its jacks.",
+      "Resonant and feedback settings can get loud. Start with the volume low."
+    ],
+    "goodFor": [
+      "Leads and basses from many oscillator shapes",
+      "Bells, strings and struck bodies played live",
+      "Smearing and freezing audio into grain clouds",
+      "Ringing resonances from whatever you feed in"
+    ],
+    "controls": [
+      {
+        "name": "Shape",
+        "does": "Steps through the oscillator shapes of Macro 1."
+      },
+      {
+        "name": "Model",
+        "does": "Chooses which of the oscillator models Macro 2 plays."
+      },
+      {
+        "name": "Strike Level",
+        "does": "Adds more of the striking exciter to Physical Synth."
+      },
+      {
+        "name": "Bow Level",
+        "does": "Adds more bowing to the body in Physical Synth."
+      },
+      {
+        "name": "Damping",
+        "does": "Lets the modelled body or resonator ring longer."
+      },
+      {
+        "name": "Brightness",
+        "does": "Lets more high overtones ring out."
+      },
+      {
+        "name": "Space",
+        "does": "Widens Physical Synth and, further up, adds reverb."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Moves from the input toward the granular processed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.littlefishaudio.co.uk/unracked",
+    "manual": null,
+    "source": "https://github.com/stevelittlefish/unracked-vst"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/stevelittlefish/unracked-vst/blob/v1.0.4/LICENSE",
+      "https://github.com/stevelittlefish/unracked-vst/blob/v1.0.4/third_party/eurorack/LICENSE",
+      "https://github.com/stevelittlefish/unracked-vst/blob/v1.0.4/third_party/dpf/LICENSE",
+      "https://github.com/stevelittlefish/unracked-vst/blob/v1.0.4/assets/fonts/LICENSE-DejaVu.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Eurorack module DSP code",
+        "licence": "MIT"
+      },
+      {
+        "name": "DPF",
+        "licence": "ISC"
+      },
+      {
+        "name": "DejaVu fonts",
+        "licence": "Bitstream-Vera"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "455e4893237fc9004301b0e1391e7b3b909ccf2ec5a2d36c113cd138c54e77c2",
+      "bytes": 59318,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 977,
+      "height": 728,
+      "alt": "A wide light panel titled Physical Synth with black knobs for bow, blow, strike, geometry and brightness, two knobs ringed by rosettes on each side, and rows of jacks.",
+      "caption": "Physical Synth puts the exciters on the left half and the resonating body on the right.",
+      "credit": "Little Fish Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "432d6a40304a45b834e94a33df7b929f49b5be69924ce42a6478875d806daabb",
+      "bytes": 40892,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 461,
+      "height": 837,
+      "alt": "A tall light panel titled Granular 2 with a large density knob, time and pitch knobs, small knobs in teal, orange and red capsules, and rows of jacks.",
+      "caption": "Granular 2 has Freeze and Seed buttons at the top, around the large Density knob.",
+      "credit": "Little Fish Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "7726747568017e018f38636b348cae7a35f192d58a4c4db4d85d5aadc2eb7810",
+      "bytes": 28854,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 526,
+      "height": 836,
+      "alt": "A tall light panel titled Macro 1 with a black display showing four green letters, black knobs in two rows and jacks along the bottom.",
+      "caption": "On Macro 1 the green display names the chosen shape.",
+      "credit": "Little Fish Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "9eeef39c1f21a61f12af025cabbd255694a14cd9d5efee0924bbf30e8eda9658",
+      "bytes": 30856,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 461,
+      "height": 837,
+      "alt": "A narrow light panel titled Resonator with large Frequency and Structure knobs, coloured lights at the top and jacks along the bottom.",
+      "caption": "Resonator's large Frequency and Structure knobs sit above Brightness, Damping and Position.",
+      "credit": "Little Fish Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "1699408b198dd8c0ddd765595f5e6efa487af22dbb458cf5c73b2f8fc2a3e5f3",
+      "bytes": 288295,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 365714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Sawtooth line",
+      "alt": "Macro 1's sawtooth shape plays a sixteenth line with accents.",
+      "plugin": "Macro 1",
+      "version": "1.0.4",
+      "settings": "MIDI Gate 1",
+      "matched": true,
+      "before": null,
+      "notes": "57a2b53959f384fde586f1585de62cde9d58d7f57b645526296f93bbd2f0303f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "27",
+            "name": "MIDI Gate",
+            "value": 1,
+            "says": "1"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c633163614d6873464c"
+      }
+    },
+    {
+      "sha256": "57a2b53959f384fde586f1585de62cde9d58d7f57b645526296f93bbd2f0303f",
+      "bytes": 565,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "1d899c0829f00e079b99d031f620e0966ca4c4e550a85164ce2278e534687a5a",
+      "bytes": 655396,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Struck bells",
+      "alt": "Struck notes on a modelled body ring on and overlap.",
+      "plugin": "Physical Synth",
+      "version": "1.0.4",
+      "settings": "Damping 0.7, Voices 8",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "15",
+            "name": "Damping",
+            "value": 0.699999988079071,
+            "says": "0.700000"
+          },
+          {
+            "id": "31",
+            "name": "Voices",
+            "value": 1,
+            "says": "8"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c63737968506873464c"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "e159f398a87fd0f9c36d117e970cb2ebadbb110decfff25569b2c46c61f02755",
+      "bytes": 427643,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 384000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "One-finger chords",
+      "alt": "Only single keys are played, and each sounds a whole chord.",
+      "plugin": "Macro 2",
+      "version": "1.0.4",
+      "settings": "Model Chords, Decay 0.7",
+      "matched": true,
+      "before": null,
+      "notes": "7a22bd6d38b5d121ff815a3098607f16517c6d0a8caad0063c66668b0be17953",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1",
+            "name": "Model",
+            "value": 0.6086956262588501,
+            "says": "Chords"
+          },
+          {
+            "id": "9",
+            "name": "Decay",
+            "value": 0.699999988079071,
+            "says": "0.700000"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c633263614d6873464c"
+      }
+    },
+    {
+      "sha256": "7a22bd6d38b5d121ff815a3098607f16517c6d0a8caad0063c66668b0be17953",
+      "bytes": 73,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.4",
+    "tag": "v1.0.4",
+    "publishedAt": "2026-12-28",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Granular 2",
+        "kind": "effect"
+      },
+      {
+        "name": "Macro 1",
+        "kind": "instrument"
+      },
+      {
+        "name": "Macro 2",
+        "kind": "instrument"
+      },
+      {
+        "name": "Physical Synth",
+        "kind": "instrument"
+      },
+      {
+        "name": "Resonator",
+        "kind": "effect"
+      },
+      {
+        "name": "Resonator Instrument",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "granular2.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 6109148,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "audio.littlefish.granular2",
+            "name": "Granular 2",
+            "plugin": "Granular 2"
+          }
+        ]
+      },
+      {
+        "name": "granular2.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 6223532,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "2046504473616c63326172476873464c",
+            "name": "Granular 2",
+            "plugin": "Granular 2"
+          }
+        ]
+      },
+      {
+        "name": "macro1.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 5895814,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "audio.littlefish.macro1",
+            "name": "Macro 1",
+            "plugin": "Macro 1"
+          }
+        ]
+      },
+      {
+        "name": "macro1.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 5993766,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "2046504473616c633163614d6873464c",
+            "name": "Macro 1",
+            "plugin": "Macro 1"
+          }
+        ]
+      },
+      {
+        "name": "macro2.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 6010950,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "audio.littlefish.macro2",
+            "name": "Macro 2",
+            "plugin": "Macro 2"
+          }
+        ]
+      },
+      {
+        "name": "macro2.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 6108902,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "2046504473616c633263614d6873464c",
+            "name": "Macro 2",
+            "plugin": "Macro 2"
+          }
+        ]
+      },
+      {
+        "name": "physical.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 6420474,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "audio.littlefish.physical",
+            "name": "Physical Synth",
+            "plugin": "Physical Synth"
+          }
+        ]
+      },
+      {
+        "name": "physical.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 6518442,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "2046504473616c63737968506873464c",
+            "name": "Physical Synth",
+            "plugin": "Physical Synth"
+          }
+        ]
+      },
+      {
+        "name": "resonator.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 5715516,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "audio.littlefish.resonator",
+            "name": "Resonator",
+            "plugin": "Resonator"
+          }
+        ]
+      },
+      {
+        "name": "resonator.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 5829852,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "2046504473616c636e6f73526873464c",
+            "name": "Resonator",
+            "plugin": "Resonator"
+          }
+        ]
+      },
+      {
+        "name": "resonator_instrument.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 5715554,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "audio.littlefish.resonator-instrument",
+            "name": "Resonator Instrument",
+            "plugin": "Resonator Instrument"
+          }
+        ]
+      },
+      {
+        "name": "resonator_instrument.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 5829890,
+        "reportedVersion": "1.0.4",
+        "components": [
+          {
+            "nativeId": "2046504473616c636e4973526873464c",
+            "name": "Resonator Instrument",
+            "plugin": "Resonator Instrument"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 42802823,
+          "sha256": "ced058678df792638766b4ed25ce905e1d964f7759e9482f5b5abb78ef4bc610",
+          "url": "https://github.com/stevelittlefish/unracked-vst/releases/download/v1.0.4/Unracked-1.0.4-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "granular2.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "granular2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "macro1.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "macro1.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "macro2.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "macro2.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "physical.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "physical.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "resonator.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "resonator.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "resonator_instrument.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "resonator_instrument.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.4",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/stevelittlefish/unracked-vst",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/stevelittlefish/unracked-vst"
+      }
+    ]
+  }
+}
