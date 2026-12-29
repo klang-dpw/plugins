@@ -1,0 +1,109 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "ZL Warm",
+    "maker": "ZL Audio",
+    "tagline": "A compact saturator that adds warmth and loudness, in one band or three.",
+    "summary": "For giving drums, bass, voices or a whole mix more body. Set the curve and the warm amount, split into three bands if you like, and keep an eye on input and output levels.",
+    "description": "Curve changes how the signal is pushed, and warm shapes the two halves of the wave differently, which changes the colour of the added harmonics.\n\nLows, mids and highs can be saturated apart, so a kick does not muddy the top. Oversampling up to 16 times keeps harsh artefacts down, and a wet control blends in the dry sound.",
+    "features": [
+      "Curve and warm controls",
+      "Optional three-band split",
+      "Oversampling up to 16x",
+      "Wet and dry blend",
+      "Input and output meters",
+      "Dark and light themes"
+    ],
+    "categories": [
+      "Saturation",
+      "Mastering"
+    ],
+    "notes": [
+      "The maker has archived the project, so no more updates are expected.",
+      "An early version, which the maker says has not been fully tested in music software."
+    ],
+    "goodFor": [
+      "Thin bass that needs more body",
+      "Drums that could sound louder",
+      "Voices or mixes wanting extra harmonics"
+    ],
+    "controls": [
+      {
+        "name": "IN Gain (dB)",
+        "does": "Drives the signal harder into the saturation."
+      },
+      {
+        "name": "Curve (%)",
+        "does": "Lifts quieter parts of the signal more."
+      },
+      {
+        "name": "Warm (%)",
+        "does": "Shapes the two halves of the wave more differently, changing the harmonics."
+      },
+      {
+        "name": "Wet (%)",
+        "does": "Lets you hear more of the saturated signal and less of the dry."
+      },
+      {
+        "name": "OUT Gain (dB)",
+        "does": "Raises the level that leaves the plugin."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/",
+    "manual": null,
+    "source": "https://github.com/ZL-Audio/ZLWarm"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A small window, dark on the left and pale on the right, with input and output meters beside six large round knobs labelled IN, OUT, Low, High, Warm and Curve.",
+      "credit": "ZL Audio (GPL-3.0)",
+      "caption": "Gain knobs, split frequencies and the two saturation knobs sit in three columns beside the meters."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Dry bass",
+      "listen": "The bass gains added harmonics, with both wave halves shaped differently.",
+      "set": [
+        "IN Gain (dB)=10.00",
+        "Curve (%)=100.0",
+        "Warm (%)=100.0"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Close drums",
+      "listen": "Lows, mids and highs are driven apart, and quiet detail comes up.",
+      "set": [
+        "Band Split=On",
+        "IN Gain (dB)=16.00",
+        "Curve (%)=100.0",
+        "Warm (%)=70.0",
+        "Over Sampling=4x"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5.flac",
+          "sha256": "f7a9cc73edbde103531e58409d576b1f1ce786692c50ae6b52ede9ce5782b1f5"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "wilhelm_tranberg (CC0)"
+      }
+    }
+  ]
+}

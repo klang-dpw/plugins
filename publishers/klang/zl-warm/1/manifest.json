@@ -1,0 +1,320 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-warm",
+  "revision": 1,
+  "product": {
+    "name": "ZL Warm",
+    "maker": "ZL Audio",
+    "tagline": "A compact saturator that adds warmth and loudness, in one band or three.",
+    "summary": "For giving drums, bass, voices or a whole mix more body. Set the curve and the warm amount, split into three bands if you like, and keep an eye on input and output levels.",
+    "description": "Curve changes how the signal is pushed, and warm shapes the two halves of the wave differently, which changes the colour of the added harmonics.\n\nLows, mids and highs can be saturated apart, so a kick does not muddy the top. Oversampling up to 16 times keeps harsh artefacts down, and a wet control blends in the dry sound.",
+    "features": [
+      "Curve and warm controls",
+      "Optional three-band split",
+      "Oversampling up to 16x",
+      "Wet and dry blend",
+      "Input and output meters",
+      "Dark and light themes"
+    ],
+    "categories": [
+      "Saturation",
+      "Mastering"
+    ],
+    "notes": [
+      "The maker has archived the project, so no more updates are expected.",
+      "An early version, which the maker says has not been fully tested in music software."
+    ],
+    "goodFor": [
+      "Thin bass that needs more body",
+      "Drums that could sound louder",
+      "Voices or mixes wanting extra harmonics"
+    ],
+    "controls": [
+      {
+        "name": "IN Gain (dB)",
+        "does": "Drives the signal harder into the saturation."
+      },
+      {
+        "name": "Curve (%)",
+        "does": "Lifts quieter parts of the signal more."
+      },
+      {
+        "name": "Warm (%)",
+        "does": "Shapes the two halves of the wave more differently, changing the harmonics."
+      },
+      {
+        "name": "Wet (%)",
+        "does": "Lets you hear more of the saturated signal and less of the dry."
+      },
+      {
+        "name": "OUT Gain (dB)",
+        "does": "Raises the level that leaves the plugin."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/",
+    "manual": null,
+    "source": "https://github.com/ZL-Audio/ZLWarm"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLWarm/blob/0.2.1/LICENSE.md",
+      "https://github.com/ZL-Audio/ZLWarm/blob/0.2.1/licenses/Friz_LICENSE.txt",
+      "https://github.com/ZL-Audio/ZLWarm/blob/0.2.1/licenses/RemixIcon_License.txt",
+      "https://github.com/ZL-Audio/ZLWarm/blob/0.2.1/licenses/pamplejuce_LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "MiSans font",
+        "licence": "LicenseRef-MiSans"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d9dca1b64abd7a32fc50769e4e0db1455fa0164a4607aac2d98ad32758335b69",
+      "bytes": 30172,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 870,
+      "height": 590,
+      "alt": "A small window, dark on the left and pale on the right, with input and output meters beside six large round knobs labelled IN, OUT, Low, High, Warm and Curve.",
+      "caption": "Gain knobs, split frequencies and the two saturation knobs sit in three columns beside the meters.",
+      "credit": "ZL Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "38b3e01fd4e6e14b355ef2a2d26599ef66c3e6adc52ca7a68824d1840c4ebe10",
+      "bytes": 220653,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry bass",
+      "alt": "The bass gains added harmonics, with both wave halves shaped differently.",
+      "plugin": "ZL Warm",
+      "version": "0.2.1",
+      "settings": "IN Gain 10 dB, Curve 100 %, Warm 100 %",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1386281684",
+            "name": "IN Gain (dB)",
+            "value": 0.8952847123146057,
+            "says": "10.00"
+          },
+          {
+            "id": "95027439",
+            "name": "Curve (%)",
+            "value": 1,
+            "says": "100.0"
+          },
+          {
+            "id": "3641989",
+            "name": "Warm (%)",
+            "value": 1,
+            "says": "100.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:5761726d:5a6c6975"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "654ed9294fdba1474fd276cf39d510d14456cc4d3f563184d69c5f35546bc974",
+      "bytes": 576333,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Close drums",
+      "alt": "Lows, mids and highs are driven apart, and quiet detail comes up.",
+      "plugin": "ZL Warm",
+      "version": "0.2.1",
+      "settings": "Band Split On, IN Gain 16 dB, Curve 100 %, Warm 70 %, Over Sampling 4x",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "660686992",
+            "name": "Band Split",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1386281684",
+            "name": "IN Gain (dB)",
+            "value": 1,
+            "says": "16.00"
+          },
+          {
+            "id": "95027439",
+            "name": "Curve (%)",
+            "value": 1,
+            "says": "100.0"
+          },
+          {
+            "id": "3641989",
+            "name": "Warm (%)",
+            "value": 0.699999988079071,
+            "says": "70.0"
+          },
+          {
+            "id": "1434509173",
+            "name": "Over Sampling",
+            "value": 2,
+            "says": "4x"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:5761726d:5a6c6975"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.2.1",
+    "tag": "0.2.1",
+    "publishedAt": "2024-02-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Warm",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Warm.component",
+        "format": "AU",
+        "minimumMacos": "12.7",
+        "bytes": 8230094,
+        "reportedVersion": "0.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:5761726d:5a6c6975",
+            "name": "ZL Warm",
+            "plugin": "ZL Warm"
+          }
+        ]
+      },
+      {
+        "name": "ZL Warm.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.7",
+        "bytes": 8898798,
+        "reportedVersion": "0.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c69755761726d",
+            "name": "ZL Warm",
+            "plugin": "ZL Warm"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 6115643,
+          "sha256": "1219606cd0ed1e8b02eaac93041f2e70d9387bde6e669b395fa116f333da0632",
+          "url": "https://github.com/ZL-Audio/ZLWarm/releases/download/0.2.1/ZL.Warm-0.2.1.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Warm.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Warm.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLWarm",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLWarm"
+      }
+    ]
+  }
+}
