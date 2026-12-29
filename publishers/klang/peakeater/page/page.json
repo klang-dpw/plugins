@@ -1,0 +1,129 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "PeakEater",
+    "maker": "T-Audio",
+    "tagline": "A clipper that shows you exactly how much of each peak it takes off.",
+    "summary": "For making drums, a bus or a whole mix louder by shaving its peaks. Set the ceiling, pick how hard the edge is and watch what gets cut scroll past.",
+    "description": "The waveform behind the controls shows what went in, with the removed part in another colour, and a readout tells you how many decibels were eaten. That makes it easy to stop before the damage is audible.\n\nSix clipping shapes go from a hard edge to softer curves. Input and output can be linked, so driving it harder does not simply get louder. A dry/wet control mixes the clipped signal back with the original, and oversampling goes up to 32x.",
+    "features": [
+      "Six clipping shapes from hard to soft",
+      "Ceiling control with a scrolling picture of what is cut",
+      "Linked input and output gain",
+      "Dry/wet mix",
+      "Oversampling up to 32x",
+      "Resizable window"
+    ],
+    "categories": [
+      "Saturation",
+      "Dynamics",
+      "Mastering"
+    ],
+    "notes": [
+      "With oversampling on, peaks can end up above the ceiling, so don’t rely on it as a final limiter.",
+      "There are open reports that it does not load on older versions of macOS, up to Catalina.",
+      "The latest release is from 2023 and its number is below 1.0."
+    ],
+    "goodFor": [
+      "Drum hits that poke far above the rest",
+      "A bus that needs to get louder",
+      "A whole mix with stray sharp peaks",
+      "Seeing how much you are cutting off"
+    ],
+    "controls": [
+      {
+        "name": "CEILING",
+        "does": "Raises the level above which peaks are cut off."
+      },
+      {
+        "name": "INPUT",
+        "does": "Drives the signal harder into the ceiling."
+      },
+      {
+        "name": "ALGORITHM",
+        "does": "Chooses the clipping shape, from a hard edge to softer curves."
+      },
+      {
+        "name": "DRYWET",
+        "does": "Mixes in more of the clipped signal and less of the original."
+      },
+      {
+        "name": "OUTPUT",
+        "does": "Makes the result louder after clipping."
+      },
+      {
+        "name": "OVERSAMPLE",
+        "does": "Raises the internal sample rate used for clipping, up to 32 times."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/vvvar/PeakEater",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QEikAfiVDOs",
+        "title": "Peaks are clipped while the ceiling and curve type change",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=kgwgiIgtA94",
+        "title": "Trying the clipper on a track, knob by knob",
+        "by": "Benedict Roff-Marsh",
+        "language": "en",
+        "start": 80
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window filled by a blue waveform with red tips above a white horizontal line. A readout box sits top left, and a panel with six round knobs and a link button lies across the lower part.",
+      "credit": "T-Audio (GPL-3.0)",
+      "caption": "Red shows what is cut above the white ceiling line; the box counts the decibels removed."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Studio drums",
+      "listen": "The sharp tops of the hits are flattened and the rest comes forward.",
+      "set": [
+        "CEILING=-24.0",
+        "OVERSAMPLE=x4"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467.flac",
+          "sha256": "52649421a413982f54002c2e6d19d4ccfac438120b7a72bc10a23cf4d7775467"
+        },
+        "from": 0,
+        "seconds": 6.79,
+        "bpm": 106,
+        "credit": "esares (drummer Pedro Galindo) (CC0)"
+      }
+    },
+    {
+      "title": "Club mix",
+      "listen": "The peaks of the kick are rounded off and the mix sits closer together.",
+      "set": [
+        "INPUT=6.0",
+        "CEILING=-16.0",
+        "ALGORITHM=TANGENT",
+        "OVERSAMPLE=x4"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f.flac",
+          "sha256": "0ae495fd67ecf7dce7b7f24ce37211d1588e4072d08f54ce0933d0626c40843f"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

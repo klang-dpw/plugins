@@ -1,0 +1,348 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/peakeater",
+  "revision": 1,
+  "product": {
+    "name": "PeakEater",
+    "maker": "T-Audio",
+    "tagline": "A clipper that shows you exactly how much of each peak it takes off.",
+    "summary": "For making drums, a bus or a whole mix louder by shaving its peaks. Set the ceiling, pick how hard the edge is and watch what gets cut scroll past.",
+    "description": "The waveform behind the controls shows what went in, with the removed part in another colour, and a readout tells you how many decibels were eaten. That makes it easy to stop before the damage is audible.\n\nSix clipping shapes go from a hard edge to softer curves. Input and output can be linked, so driving it harder does not simply get louder. A dry/wet control mixes the clipped signal back with the original, and oversampling goes up to 32x.",
+    "features": [
+      "Six clipping shapes from hard to soft",
+      "Ceiling control with a scrolling picture of what is cut",
+      "Linked input and output gain",
+      "Dry/wet mix",
+      "Oversampling up to 32x",
+      "Resizable window"
+    ],
+    "categories": [
+      "Saturation",
+      "Dynamics",
+      "Mastering"
+    ],
+    "notes": [
+      "With oversampling on, peaks can end up above the ceiling, so don’t rely on it as a final limiter.",
+      "There are open reports that it does not load on older versions of macOS, up to Catalina.",
+      "The latest release is from 2023 and its number is below 1.0."
+    ],
+    "goodFor": [
+      "Drum hits that poke far above the rest",
+      "A bus that needs to get louder",
+      "A whole mix with stray sharp peaks",
+      "Seeing how much you are cutting off"
+    ],
+    "controls": [
+      {
+        "name": "CEILING",
+        "does": "Raises the level above which peaks are cut off."
+      },
+      {
+        "name": "INPUT",
+        "does": "Drives the signal harder into the ceiling."
+      },
+      {
+        "name": "ALGORITHM",
+        "does": "Chooses the clipping shape, from a hard edge to softer curves."
+      },
+      {
+        "name": "DRYWET",
+        "does": "Mixes in more of the clipped signal and less of the original."
+      },
+      {
+        "name": "OUTPUT",
+        "does": "Makes the result louder after clipping."
+      },
+      {
+        "name": "OVERSAMPLE",
+        "does": "Raises the internal sample rate used for clipping, up to 32 times."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/vvvar/PeakEater",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QEikAfiVDOs",
+        "title": "Peaks are clipped while the ceiling and curve type change",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=kgwgiIgtA94",
+        "title": "Trying the clipper on a track, knob by knob",
+        "by": "Benedict Roff-Marsh",
+        "language": "en",
+        "start": 80
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/vvvar/PeakEater/blob/v0.8.2/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "7e8194ab0bf56338746480acfa799b8090b32243c5b1223ff0fed688b13b554e",
+      "bytes": 66392,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1279,
+      "height": 799,
+      "alt": "A dark window filled by a blue waveform with red tips above a white horizontal line. A readout box sits top left, and a panel with six round knobs and a link button lies across the lower part.",
+      "caption": "Red shows what is cut above the white ceiling line; the box counts the decibels removed.",
+      "credit": "T-Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "f09cbf3d2dc90fa16f884f4b93ea2bc4bcf4e58ac5131c45257682caa5f33105",
+      "bytes": 783562,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The sharp tops of the hits are flattened and the rest comes forward.",
+      "plugin": "peakeater",
+      "version": "0.8.2",
+      "settings": "CEILING -24, OVERSAMPLE x4",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "177556637",
+            "name": "CEILING",
+            "value": 0.12401369959115982,
+            "says": "-24.0"
+          },
+          {
+            "id": "55271838",
+            "name": "OVERSAMPLE",
+            "value": 2,
+            "says": "x4"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:54617065:5461646f"
+      }
+    },
+    {
+      "sha256": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "bytes": 751426,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "30112a9725b415e11ca2c599d3e152563313b350b0f9f248e978528b2f049ec9",
+      "bytes": 789961,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Club mix",
+      "alt": "The peaks of the kick are rounded off and the mix sits closer together.",
+      "plugin": "peakeater",
+      "version": "0.8.2",
+      "settings": "INPUT 6, CEILING -16, ALGORITHM TANGENT, OVERSAMPLE x4",
+      "matched": true,
+      "before": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1563050569",
+            "name": "INPUT",
+            "value": 0.7041240930557251,
+            "says": "6.0"
+          },
+          {
+            "id": "177556637",
+            "name": "CEILING",
+            "value": 0.32732734084129333,
+            "says": "-16.0"
+          },
+          {
+            "id": "1250173756",
+            "name": "ALGORITHM",
+            "value": 3,
+            "says": "TANGENT"
+          },
+          {
+            "id": "55271838",
+            "name": "OVERSAMPLE",
+            "value": 2,
+            "says": "x4"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:54617065:5461646f"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.8.2",
+    "tag": "v0.8.2",
+    "publishedAt": "2023-08-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "peakeater",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "peakeater.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.6",
+        "bytes": 6949505,
+        "reportedVersion": "0.8.2",
+        "components": [
+          {
+            "nativeId": "com.T-Audio.peakeater",
+            "name": "peakeater",
+            "plugin": "peakeater"
+          }
+        ]
+      },
+      {
+        "name": "peakeater.component",
+        "format": "AU",
+        "minimumMacos": "12.6",
+        "bytes": 7039058,
+        "reportedVersion": "0.8.2",
+        "components": [
+          {
+            "nativeId": "61756678:54617065:5461646f",
+            "name": "peakeater",
+            "plugin": "peakeater"
+          }
+        ]
+      },
+      {
+        "name": "peakeater.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.6",
+        "bytes": 7108860,
+        "reportedVersion": "0.8.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5461646f54617065",
+            "name": "peakeater",
+            "plugin": "peakeater"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 10279669,
+          "sha256": "0df88ee26481843d0cc7762377bfefbb489a147a96fe6a9f2b9962834b92ba06",
+          "url": "https://github.com/vvvar/PeakEater/releases/download/v0.8.2/peakeater-v0.8.2-macOS-universal.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "peakeater.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "WPRRN2T732"
+        },
+        {
+          "bundle": "peakeater.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "WPRRN2T732"
+        },
+        {
+          "bundle": "peakeater.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "WPRRN2T732"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.8.2",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/vvvar/PeakEater",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/vvvar/PeakEater"
+      }
+    ]
+  }
+}
