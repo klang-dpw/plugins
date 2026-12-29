@@ -1,0 +1,397 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/genesix",
+  "revision": 1,
+  "product": {
+    "name": "Genesix by DSK",
+    "maker": "DSK Music",
+    "tagline": "A synth that builds a new sound at the press of one big button.",
+    "summary": "For getting a usable bass, lead or pad without programming it yourself. Pick a kind of sound, set five sliders for its character, press Generate, then keep it, vary it or open the full editor.",
+    "description": "A set of rules builds each patch, renders it silently, checks its level and balance, and tries again if it fails. You can lock the parts you like, mutate the sound, blend it with another and step back through what you made.\n\nBehind that sits a whole synth: four oscillators, two filters, a modulation matrix, arpeggiator, trance gate and twelve effects. A preset can also be exported as samples in SFZ form.",
+    "features": [
+      "Sound generator with 11 kinds and 5 character sliders",
+      "4 oscillators: wavetable, analog, FM, noise and spectral",
+      "2 filters and a 16 slot modulation matrix",
+      "Arpeggiator, trance gate and step sequencer",
+      "12 effects you can reorder",
+      "Over 200 factory presets and SFZ export"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "The messages about an AI creating your preset are for show. The sounds are built by written rules, on your computer.",
+      "Presets and settings are kept in Documents/DSK Music/Genesix.",
+      "The interface is in English or Spanish."
+    ],
+    "goodFor": [
+      "Getting a usable bass without programming one",
+      "Finding a new lead or pad quickly",
+      "Mutating a sound you almost like",
+      "Deep editing once a patch has potential"
+    ],
+    "controls": [
+      {
+        "name": "Filter 1 Cutoff",
+        "does": "Raises the first filter's cutoff, which brightens a low pass."
+      },
+      {
+        "name": "Filter 1 Resonance",
+        "does": "Makes the first filter stress the frequencies around its cutoff more."
+      },
+      {
+        "name": "Env 1 Attack",
+        "does": "Makes each note take longer to fade in."
+      },
+      {
+        "name": "Env 1 Release",
+        "does": "Lets notes fade longer after the keys are let go."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Tunes the unison voices further apart from each other."
+      },
+      {
+        "name": "Glide",
+        "does": "Makes the pitch take longer to slide between notes."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb to the sound when the reverb is on."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://dskmusic.com",
+    "manual": "https://github.com/dskmusic/genesix-by-dsk#quick-start",
+    "source": "https://github.com/dskmusic/genesix-by-dsk",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=LU7OwbNpaF0",
+        "title": "New sounds are generated and the editor pages are shown",
+        "by": "DSK Music - Free VST",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=E8wYWS82hVI",
+        "title": "A walk through the generator, the editor and the step sequencer",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dskmusic/genesix-by-dsk/blob/v1.2.3/LICENSE",
+      "https://github.com/dskmusic/genesix-by-dsk/blob/v1.2.3/licenses/Orbitron-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Orbitron font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "6bce4498d315e3c58d601dd195d6d61710f21818fef969accbfecf0ecf9b0fe6",
+      "bytes": 80304,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "A dark window with orange accents: category buttons and five sliders on the left, a large round Generate button in the middle, scopes and eight macro knobs on the right, a keyboard below.",
+      "caption": "Pick a category and set the character sliders on the left, then press Generate.",
+      "credit": "DSK Music (GPL-3.0)"
+    },
+    {
+      "sha256": "a1006a47d22bca25dade807c9de4b9739c4deb0ab8a0012b29d4b2cbacd7348d",
+      "bytes": 81148,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "The dark editor with four oscillator panels, each with a waveform display and rows of knobs, a voice panel on the right and a keyboard below.",
+      "caption": "Four oscillators each draw their waveform, with the voice controls in the right column.",
+      "credit": "DSK Music (GPL-3.0)"
+    },
+    {
+      "sha256": "3827a5229dfd127a2213ee768f2dca6682d3807dfaad40842ee0d71085a212ab",
+      "bytes": 109224,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "The dark modulation page with four orange envelope graphs, four blue LFO curves, macro knobs, source buttons and a matrix of routing slots.",
+      "caption": "Envelopes run across the top, LFOs below them, and the modulation matrix sits bottom right.",
+      "credit": "DSK Music (GPL-3.0)"
+    },
+    {
+      "sha256": "eb3e9ea5af4b31c8725359d9df3fac042ada1875669b15d7426d32da79064482",
+      "bytes": 82324,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "The dark effects page with a numbered list of twelve effects on the left and a panel of knobs for each effect.",
+      "caption": "The list on the left shows the order of the effects; each has its own panel.",
+      "credit": "DSK Music (GPL-3.0)"
+    },
+    {
+      "sha256": "c21eafdb61d9f25f22e83f9c7258e8f6a099583670329698c5201cb869228e1a",
+      "bytes": 246276,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 470204,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Round bass",
+      "alt": "A factory bass preset plays a line with room between notes.",
+      "plugin": "Genesix by DSK",
+      "version": "1.2.3",
+      "settings": "Round Gravity",
+      "matched": true,
+      "before": null,
+      "notes": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "start": {
+        "program": "Round Gravity",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:476e7378:44736b6d"
+      }
+    },
+    {
+      "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "bytes": 240,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "91f1815ac2b7a652b0337f109c58815f591b07c6dc326f9c2ecc40eafc8749b5",
+      "bytes": 1202030,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Evening pad",
+      "alt": "A factory pad preset holds four long chords.",
+      "plugin": "Genesix by DSK",
+      "version": "1.2.3",
+      "settings": "Twilight Pad",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "Twilight Pad",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:476e7378:44736b6d"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "c26f7d0a4b48fa44a8207df5afdd6fe721d022c13caa407c1cdf1fccfdfd37ce",
+      "bytes": 620237,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 426667,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Broken harp",
+      "alt": "A factory pluck preset plays a light broken pattern.",
+      "plugin": "Genesix by DSK",
+      "version": "1.2.3",
+      "settings": "Clean Harp",
+      "matched": true,
+      "before": null,
+      "notes": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "start": {
+        "program": "Clean Harp",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:476e7378:44736b6d"
+      }
+    },
+    {
+      "sha256": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "bytes": 301,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.2.3",
+    "tag": "v1.2.3",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Genesix by DSK",
+        "kind": "instrument",
+        "presets": {
+          "count": 220,
+          "names": [
+            "Round Quake",
+            "Tight Pulse",
+            "Heavy Tremor",
+            "Velvet Undertow",
+            "Bouncy Gravity",
+            "Rubber Undertow",
+            "Rubber Crawler",
+            "Wet Thump",
+            "Round Gravity",
+            "Massive Engine",
+            "Bouncy Diesel",
+            "Wet Diesel",
+            "Gritty Wire",
+            "Gritty Magma",
+            "Heavy Crawler",
+            "Rubber Motor",
+            "Liquid Undertow",
+            "Bouncy Magma",
+            "Bouncy Bottom",
+            "Velvet Rumble",
+            "Wild Torch",
+            "Laser Flame",
+            "Silver Beam",
+            "Laser Lead"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Genesix by DSK.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 20477015,
+        "reportedVersion": "1.2.3",
+        "components": [
+          {
+            "nativeId": "61756d75:476e7378:44736b6d",
+            "name": "Genesix by DSK",
+            "plugin": "Genesix by DSK"
+          }
+        ]
+      },
+      {
+        "name": "Genesix by DSK.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 20563311,
+        "reportedVersion": "1.2.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb44736b6d476e7378",
+            "name": "Genesix by DSK",
+            "plugin": "Genesix by DSK"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6129446,
+          "sha256": "e595c07313b448bf218d693fdab444598fbb813e038d4a5a2174f772403b87c6",
+          "url": "https://github.com/dskmusic/genesix-by-dsk/releases/download/v1.2.3/Genesix-by-DSK-macos-universal-au.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 6126132,
+          "sha256": "f91d781043196d4f1e19a4d75f79e3f23cb2c842b1903ee9124c4029575dec63",
+          "url": "https://github.com/dskmusic/genesix-by-dsk/releases/download/v1.2.3/Genesix-by-DSK-macos-universal-vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Genesix by DSK.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Genesix by DSK.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dskmusic/genesix-by-dsk",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dskmusic/genesix-by-dsk"
+      }
+    ]
+  }
+}

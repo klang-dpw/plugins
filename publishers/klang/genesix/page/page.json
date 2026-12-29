@@ -1,0 +1,144 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Genesix by DSK",
+    "maker": "DSK Music",
+    "tagline": "A synth that builds a new sound at the press of one big button.",
+    "summary": "For getting a usable bass, lead or pad without programming it yourself. Pick a kind of sound, set five sliders for its character, press Generate, then keep it, vary it or open the full editor.",
+    "description": "A set of rules builds each patch, renders it silently, checks its level and balance, and tries again if it fails. You can lock the parts you like, mutate the sound, blend it with another and step back through what you made.\n\nBehind that sits a whole synth: four oscillators, two filters, a modulation matrix, arpeggiator, trance gate and twelve effects. A preset can also be exported as samples in SFZ form.",
+    "features": [
+      "Sound generator with 11 kinds and 5 character sliders",
+      "4 oscillators: wavetable, analog, FM, noise and spectral",
+      "2 filters and a 16 slot modulation matrix",
+      "Arpeggiator, trance gate and step sequencer",
+      "12 effects you can reorder",
+      "Over 200 factory presets and SFZ export"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "The messages about an AI creating your preset are for show. The sounds are built by written rules, on your computer.",
+      "Presets and settings are kept in Documents/DSK Music/Genesix.",
+      "The interface is in English or Spanish."
+    ],
+    "goodFor": [
+      "Getting a usable bass without programming one",
+      "Finding a new lead or pad quickly",
+      "Mutating a sound you almost like",
+      "Deep editing once a patch has potential"
+    ],
+    "controls": [
+      {
+        "name": "Filter 1 Cutoff",
+        "does": "Raises the first filter's cutoff, which brightens a low pass."
+      },
+      {
+        "name": "Filter 1 Resonance",
+        "does": "Makes the first filter stress the frequencies around its cutoff more."
+      },
+      {
+        "name": "Env 1 Attack",
+        "does": "Makes each note take longer to fade in."
+      },
+      {
+        "name": "Env 1 Release",
+        "does": "Lets notes fade longer after the keys are let go."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Tunes the unison voices further apart from each other."
+      },
+      {
+        "name": "Glide",
+        "does": "Makes the pitch take longer to slide between notes."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb to the sound when the reverb is on."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://dskmusic.com",
+    "manual": "https://github.com/dskmusic/genesix-by-dsk#quick-start",
+    "source": "https://github.com/dskmusic/genesix-by-dsk",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=LU7OwbNpaF0",
+        "title": "New sounds are generated and the editor pages are shown",
+        "by": "DSK Music - Free VST",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=E8wYWS82hVI",
+        "title": "A walk through the generator, the editor and the step sequencer",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with orange accents: category buttons and five sliders on the left, a large round Generate button in the middle, scopes and eight macro knobs on the right, a keyboard below.",
+      "credit": "DSK Music (GPL-3.0)",
+      "caption": "Pick a category and set the character sliders on the left, then press Generate."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The dark editor with four oscillator panels, each with a waveform display and rows of knobs, a voice panel on the right and a keyboard below.",
+      "credit": "DSK Music (GPL-3.0)",
+      "caption": "Four oscillators each draw their waveform, with the voice controls in the right column."
+    },
+    {
+      "file": "window-3.webp",
+      "role": "interface",
+      "alt": "The dark modulation page with four orange envelope graphs, four blue LFO curves, macro knobs, source buttons and a matrix of routing slots.",
+      "credit": "DSK Music (GPL-3.0)",
+      "caption": "Envelopes run across the top, LFOs below them, and the modulation matrix sits bottom right."
+    },
+    {
+      "file": "window-4.webp",
+      "role": "interface",
+      "alt": "The dark effects page with a numbered list of twelve effects on the left and a panel of knobs for each effect.",
+      "credit": "DSK Music (GPL-3.0)",
+      "caption": "The list on the left shows the order of the effects; each has its own panel."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Round bass",
+      "listen": "A factory bass preset plays a line with room between notes.",
+      "program": "Round Gravity",
+      "set": [],
+      "play": {
+        "notes": "bass-round.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Evening pad",
+      "listen": "A factory pad preset holds four long chords.",
+      "program": "Twilight Pad",
+      "set": [],
+      "play": {
+        "notes": "pad-wide.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Broken harp",
+      "listen": "A factory pluck preset plays a light broken pattern.",
+      "program": "Clean Harp",
+      "set": [],
+      "play": {
+        "notes": "pluck.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}
