@@ -1,0 +1,136 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Rechoir",
+    "maker": "igorski.nl",
+    "tagline": "A delay whose echoes are shifted in pitch and answer as a harmony.",
+    "summary": "For voices, leads and pads that should come back as more than a copy. The repeats follow the song’s tempo and are pitched into intervals that form a harmony with what you play.",
+    "description": "Choose a scale with a mood, or set the pitch shift yourself. Odd and even channels can change pitch at their own synced speeds, so the answers move across the two sides.\n\nFreeze holds the echoes in a loop, grit lowers their resolution, and a resonant filter shapes the tone.",
+    "features": [
+      "Tempo-synced delay",
+      "Pitch-shifted repeats with scale choices",
+      "Separate speeds for odd and even channels",
+      "Freeze",
+      "Decimator and resonant filter"
+    ],
+    "categories": [
+      "Delay",
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "The pitch shifting is simple in character and can sound grainy on busy material."
+    ],
+    "goodFor": [
+      "Vocal lines answered by harmony echoes",
+      "Leads that repeat an octave higher",
+      "Pitched delays locked to the song's tempo",
+      "Freezing a phrase into a held loop"
+    ],
+    "controls": [
+      {
+        "name": "Delay time",
+        "does": "Leaves a longer, tempo-synced gap before each repeat."
+      },
+      {
+        "name": "Delay feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Delay mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "Pitch shift amount",
+        "does": "Raises the echoes' pitch; below the middle they go down."
+      },
+      {
+        "name": "Scale",
+        "does": "Picks the scale that the harmony notes come from."
+      },
+      {
+        "name": "Filter cutoff",
+        "does": "Raises the filter's cutoff, letting more highs through."
+      },
+      {
+        "name": "Filter resonance",
+        "does": "Makes the filter stress the frequencies around its cutoff more."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the echoes in a loop."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/download/rechoir",
+    "manual": null,
+    "source": "https://github.com/igorski/rechoir"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dusky blue panel with two rows of large round knobs with green arcs, in sections labelled Delay, Pitch, Choir, Decimator and Filter.",
+      "credit": "Klang",
+      "caption": "Delay and pitch knobs sit in the top row; choir, decimator and filter below."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Solo voice",
+      "listen": "The echoes come back on other notes, forming a harmony.",
+      "set": [
+        "Scale=Minor undefined",
+        "Delay mix=45 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    },
+    {
+      "title": "Analogue octaves",
+      "listen": "The echoes return an octave above the synth line.",
+      "set": [
+        "Pitch shift amount=100 %",
+        "Delay time=8th note %",
+        "Delay mix=45 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983.flac",
+          "sha256": "a9e08bf38ff9c06cfe0d69495f0e43724646dc9d1ac64491851030281b769983"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Clean guitar",
+      "listen": "The pitch of the echoes switches in time, note to note.",
+      "set": [
+        "Scale=Dorian undefined",
+        "Modulate pitches=On",
+        "Odd channel speed=8th note steps",
+        "Delay mix=45 %"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
+}

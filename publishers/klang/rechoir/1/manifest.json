@@ -1,0 +1,347 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/rechoir",
+  "revision": 1,
+  "product": {
+    "name": "Rechoir",
+    "maker": "igorski.nl",
+    "tagline": "A delay whose echoes are shifted in pitch and answer as a harmony.",
+    "summary": "For voices, leads and pads that should come back as more than a copy. The repeats follow the song’s tempo and are pitched into intervals that form a harmony with what you play.",
+    "description": "Choose a scale with a mood, or set the pitch shift yourself. Odd and even channels can change pitch at their own synced speeds, so the answers move across the two sides.\n\nFreeze holds the echoes in a loop, grit lowers their resolution, and a resonant filter shapes the tone.",
+    "features": [
+      "Tempo-synced delay",
+      "Pitch-shifted repeats with scale choices",
+      "Separate speeds for odd and even channels",
+      "Freeze",
+      "Decimator and resonant filter"
+    ],
+    "categories": [
+      "Delay",
+      "Pitch",
+      "Vocals"
+    ],
+    "notes": [
+      "The pitch shifting is simple in character and can sound grainy on busy material."
+    ],
+    "goodFor": [
+      "Vocal lines answered by harmony echoes",
+      "Leads that repeat an octave higher",
+      "Pitched delays locked to the song's tempo",
+      "Freezing a phrase into a held loop"
+    ],
+    "controls": [
+      {
+        "name": "Delay time",
+        "does": "Leaves a longer, tempo-synced gap before each repeat."
+      },
+      {
+        "name": "Delay feedback",
+        "does": "Makes the echoes repeat more times."
+      },
+      {
+        "name": "Delay mix",
+        "does": "Makes the echoes louder against the dry sound."
+      },
+      {
+        "name": "Pitch shift amount",
+        "does": "Raises the echoes' pitch; below the middle they go down."
+      },
+      {
+        "name": "Scale",
+        "does": "Picks the scale that the harmony notes come from."
+      },
+      {
+        "name": "Filter cutoff",
+        "does": "Raises the filter's cutoff, letting more highs through."
+      },
+      {
+        "name": "Filter resonance",
+        "does": "Makes the filter stress the frequencies around its cutoff more."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds the echoes in a loop."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/download/rechoir",
+    "manual": null,
+    "source": "https://github.com/igorski/rechoir"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/igorski/rechoir/blob/1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2018 Igor Zinken",
+    "thirdParty": [
+      {
+        "name": "VST 3 SDK 3.7.11",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "0409913e8ffe604a6ae5124521fc88c4b05aec5331525ec42c18591be178408a",
+      "bytes": 70064,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1176,
+      "alt": "A dusky blue panel with two rows of large round knobs with green arcs, in sections labelled Delay, Pitch, Choir, Decimator and Filter.",
+      "caption": "Delay and pitch knobs sit in the top row; choir, decimator and filter below.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7b626f218da085fa43746412e7c8d66a76c13a2ed174c426d1cc1438601dab8d",
+      "bytes": 764817,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Solo voice",
+      "alt": "The echoes come back on other notes, forming a harmony.",
+      "plugin": "Rechoir",
+      "version": "1.0.0",
+      "settings": "Scale Minor undefined, Delay mix 45 %",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "5",
+            "name": "Scale",
+            "value": 0.83325,
+            "says": "Minor undefined"
+          },
+          {
+            "id": "3",
+            "name": "Delay mix",
+            "value": 0.45487500000000003,
+            "says": "45 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "b5d40ef0d98545bbbe1c92624f78c208"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b9ea73752e894b04e239787de50c830ab92687480238a8792f28baf76900521d",
+      "bytes": 763735,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Analogue octaves",
+      "alt": "The echoes return an octave above the synth line.",
+      "plugin": "Rechoir",
+      "version": "1.0.0",
+      "settings": "Pitch shift amount 100 %, Delay time 8th note %, Delay mix 45 %",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "4",
+            "name": "Pitch shift amount",
+            "value": 1,
+            "says": "100 %"
+          },
+          {
+            "id": "1",
+            "name": "Delay time",
+            "value": 0.124875,
+            "says": "8th note %"
+          },
+          {
+            "id": "3",
+            "name": "Delay mix",
+            "value": 0.45487500000000003,
+            "says": "45 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "b5d40ef0d98545bbbe1c92624f78c208"
+      }
+    },
+    {
+      "sha256": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "bytes": 284219,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "769ce606f4bd9c4f0daf8758f21605f7193e24a12fdb2e2fcec2e41f5b35cbfd",
+      "bytes": 549719,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean guitar",
+      "alt": "The pitch of the echoes switches in time, note to note.",
+      "plugin": "Rechoir",
+      "version": "1.0.0",
+      "settings": "Scale Dorian undefined, Modulate pitches On, Odd channel speed 8th note steps, Delay mix 45 %",
+      "matched": true,
+      "before": "f04a90ba8f9b5376bb9c2d36439cacf77a5b313616457f1af88fae8598091edc",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "5",
+            "name": "Scale",
+            "value": 0.666625,
+            "says": "Dorian undefined"
+          },
+          {
+            "id": "10",
+            "name": "Modulate pitches",
+            "value": 0.500125,
+            "says": "On"
+          },
+          {
+            "id": "11",
+            "name": "Odd channel speed",
+            "value": 0.555625,
+            "says": "8th note steps"
+          },
+          {
+            "id": "3",
+            "name": "Delay mix",
+            "value": 0.45487500000000003,
+            "says": "45 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "b5d40ef0d98545bbbe1c92624f78c208"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "1.0.0",
+    "publishedAt": "2025-05-08",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Rechoir",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Rechoir.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.10",
+        "bytes": 15948352,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "b5d40ef0d98545bbbe1c92624f78c208",
+            "name": "Rechoir",
+            "plugin": "Rechoir"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 9704639,
+          "sha256": "7a1df5f354177c9abd9f2871a306e6b961df310c901dc199d535d5924ad2ff13",
+          "url": "https://github.com/igorski/rechoir/releases/download/1.0.0/rechoir.1.0.0_macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Rechoir.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/igorski/rechoir",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/igorski/rechoir"
+      }
+    ]
+  }
+}
