@@ -1,0 +1,325 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/zl-inflator",
+  "revision": 1,
+  "product": {
+    "name": "ZL Inflator",
+    "maker": "ZL Audio",
+    "tagline": "A loudness saturator with two curves you can blend, in one band or three.",
+    "summary": "For making drums, buses and whole mixes sound louder and denser without a compressor. Pick two curve shapes, set how much each counts, and watch the result drawn as you turn.",
+    "description": "The shaper lifts quieter parts of the signal towards the top, which adds harmonics and apparent loudness. The wet control sets how much of that you hear.\n\nBand split treats lows, mids and highs apart, so heavy bass does not drive the rest. Oversampling up to 16 times keeps harsh artefacts down, and automatic gain compensation helps you compare fairly.",
+    "features": [
+      "Two blendable curve shapes",
+      "Optional three-band split",
+      "Oversampling up to 16x",
+      "Curve display and level meters",
+      "Automatic gain compensation",
+      "Dark and light themes"
+    ],
+    "categories": [
+      "Saturation",
+      "Mastering",
+      "Dynamics"
+    ],
+    "notes": [
+      "The maker has archived the project, so no more updates are expected.",
+      "An early version, which the maker says has not been fully tested in music software."
+    ],
+    "goodFor": [
+      "Drums that need to sound denser",
+      "A mix that should feel louder",
+      "Bass that must not drive the highs"
+    ],
+    "controls": [
+      {
+        "name": "IN Gain (dB)",
+        "does": "Pushes the signal harder into the shaping curve."
+      },
+      {
+        "name": "Curve (%)",
+        "does": "Lifts quieter parts more when the style is Quartic or SinMOD."
+      },
+      {
+        "name": "Weight (%)",
+        "does": "Shifts the balance from the first curve shape towards the second."
+      },
+      {
+        "name": "Wet (%)",
+        "does": "Lets you hear more of the shaped signal and less of the dry."
+      },
+      {
+        "name": "OUT Gain (dB)",
+        "does": "Raises the level that leaves the plugin."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://zl-audio.github.io/",
+    "manual": null,
+    "source": "https://github.com/ZL-Audio/ZLInflator"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/ZL-Audio/ZLInflator/blob/0.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "f05b753d76ebca076901e9092446650647616ab4c21b5dd28e644446b18da1c6",
+      "bytes": 57366,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1742,
+      "height": 726,
+      "alt": "A wide window, dark on the left and pale on the right: a curve display, round knobs with their values in the middle, and two level meters on the right.",
+      "caption": "The bent line on the left shows the shaping curve; input and output meters stand on the right.",
+      "credit": "ZL Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ea39108db955760758067c016408f9a25444b3a4edd2ce5965a0539c4367a768",
+      "bytes": 757285,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "Quieter parts of the kit are lifted towards the hits.",
+      "plugin": "ZL Inflator",
+      "version": "0.3.0",
+      "settings": "IN Gain 16 dB, Curve 100 %, Weight 0 %, Over Sampling 4x",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1386281684",
+            "name": "IN Gain (dB)",
+            "value": 1,
+            "says": "16.0"
+          },
+          {
+            "id": "798367010",
+            "name": "Curve (%)",
+            "value": 1,
+            "says": "100.0"
+          },
+          {
+            "id": "1355891320",
+            "name": "Weight (%)",
+            "value": 0,
+            "says": "0.0"
+          },
+          {
+            "id": "1434509173",
+            "name": "Over Sampling",
+            "value": 2,
+            "says": "4x"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:5a6c696e:5a6c6975"
+      }
+    },
+    {
+      "sha256": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "bytes": 751426,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "f174840eaf4222c543f6d2785779ad6c7b327914d823f5efefc75aacd110d8cf",
+      "bytes": 794851,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Club mix, split",
+      "alt": "Lows, mids and highs are each pushed up apart, adding harmonics.",
+      "plugin": "ZL Inflator",
+      "version": "0.3.0",
+      "settings": "Band Split On, 1st Style SinMOD, Curve 100 %, Weight 0 %, IN Gain 14 dB, Over Sampling 4x",
+      "matched": true,
+      "before": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "660686992",
+            "name": "Band Split",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1255708832",
+            "name": "1st Style",
+            "value": 4,
+            "says": "SinMOD"
+          },
+          {
+            "id": "798367010",
+            "name": "Curve (%)",
+            "value": 1,
+            "says": "100.0"
+          },
+          {
+            "id": "1355891320",
+            "name": "Weight (%)",
+            "value": 0,
+            "says": "0.0"
+          },
+          {
+            "id": "1386281684",
+            "name": "IN Gain (dB)",
+            "value": 0.9677071571350098,
+            "says": "14.0"
+          },
+          {
+            "id": "1434509173",
+            "name": "Over Sampling",
+            "value": 2,
+            "says": "4x"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:5a6c696e:5a6c6975"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "0.3.0",
+    "publishedAt": "2023-12-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ZL Inflator",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ZL Inflator.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 7528212,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "61756678:5a6c696e:5a6c6975",
+            "name": "ZL Inflator",
+            "plugin": "ZL Inflator"
+          }
+        ]
+      },
+      {
+        "name": "ZL Inflator.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 7645192,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5a6c69755a6c696e",
+            "name": "ZL Inflator",
+            "plugin": "ZL Inflator"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 5745863,
+          "sha256": "2b58fb846a1fe2354a3ce51be4ce21bfcad6cb6e142dd41ebef4a234dfc702f3",
+          "url": "https://github.com/ZL-Audio/ZLInflator/releases/download/0.3.0/ZLInflator-0.3.0.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ZL Inflator.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ZL Inflator.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ZL-Audio/ZLInflator",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ZL-Audio/ZLInflator"
+      }
+    ]
+  }
+}
