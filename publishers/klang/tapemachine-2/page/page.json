@@ -116,25 +116,6 @@
         "bpm": 90,
         "credit": "SimpleSamplesBass (CC0)"
       }
-    },
-    {
-      "title": "Wavering piano",
-      "listen": "The held notes waver in pitch.",
-      "program": "Old Tape",
-      "set": [
-        "Wow=100",
-        "Flutter=60",
-        "Tape Speed=0"
-      ],
-      "play": {
-        "sound": {
-          "url": "https://klang-samples.dahlbom.io/files/e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421.flac",
-          "sha256": "e9e74df5dc2b523006c9e73d45797f44647992c953bcf45780e027cbbcd6c421"
-        },
-        "from": 0,
-        "seconds": 7,
-        "credit": "Kimiko Ishizaka (CC0)"
-      }
     }
   ]
 }

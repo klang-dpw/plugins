@@ -70,7 +70,7 @@
       "title": "Analogue line",
       "listen": "The line turns rough and buzzing.",
       "set": [
-        "Threshold=0.02"
+        "Threshold=0.003"
       ],
       "play": {
         "sound": {

@@ -77,11 +77,13 @@
     {
       "title": "Sweeping arpeggio",
       "listen": "A resonant filter opens and closes over the line.",
+      "program": "Waves 1",
       "set": [
         "Filter Type=Analog 24",
         "Sync=Rate Hz",
         "Rate Hz=0.52",
-        "Resonance=0.5000000"
+        "Resonance=0.5000000",
+        "Cutoff Offset=-0.35"
       ],
       "play": {
         "sound": {

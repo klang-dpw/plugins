@@ -79,10 +79,11 @@
       "title": "Squashed studio kit",
       "listen": "The room swells up between the hits.",
       "set": [
-        "Threshold=-45.0 dB",
+        "Threshold=-40.0 dB",
         "Ratio=20.0:1",
         "Attack=1.00 ms",
-        "Release=60.0 ms"
+        "Release=60.0 ms",
+        "Makeup=22.0 dB"
       ],
       "play": {
         "sound": {
@@ -99,10 +100,11 @@
       "title": "Evened vocal",
       "listen": "Breaths and quiet words come up to the loud ones.",
       "set": [
-        "Threshold=-46.0 dB",
+        "Threshold=-40.0 dB",
         "Ratio=8.0:1",
         "Attack=2.00 ms",
-        "Release=60.0 ms"
+        "Release=60.0 ms",
+        "Makeup=22.0 dB"
       ],
       "play": {
         "sound": {
