@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "1e4dd1bccee897e20343d039044a0ecb8330102c2b569a888fa6ab47097446d7",
+      "key": "31bfb48fc9800cb49dc2f05df9a797957f602932e11a4c6b7058bc07df4b72a4",
+      "material": {
+        "name": "squelching-saw.mid",
+        "sha256": "247dda76ea877113f39d30185d080230d79a41567bbf147490b4758793b0ccf1",
+        "from": 0,
+        "seconds": 7.619047619047619
+      },
+      "format": "VST3",
+      "nativeId": "537175656c6368426f78333033763031",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -0.788
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "cdf2f2ddc0c81c8661f2ea27223e9d0bba59863a825728f03ad03c587dec7793",
+      "key": "c62def194f5a548c7e804fb2dbfa9049b676f3fc39d11bde248dca06bba27f93",
+      "material": {
+        "name": "distorted-square.mid",
+        "sha256": "e9dc28661dc4de101cffb2f9ffc4761d9848e0869099b90923059a7ad3930d68",
+        "from": 0,
+        "seconds": 9.6
+      },
+      "format": "VST3",
+      "nativeId": "537175656c6368426f78333033763031",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 1.558
+      },
+      "madeWith": "klang-feed 0.3.0"
+    }
+  ]
+}

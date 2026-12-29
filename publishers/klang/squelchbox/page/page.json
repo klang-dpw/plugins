@@ -1,0 +1,122 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "SquelchBox",
+    "maker": "REXIST",
+    "tagline": "A one-voice acid bass synth with its own 16-step sequencer.",
+    "summary": "For squelching bass lines in the manner of a classic 80s silver bassline box. Write a pattern with accents and slides on 16 steps, or play it from a keyboard, and turn the filter while it runs.",
+    "description": "The knobs are the familiar few: tuning, cutoff, resonance, envelope amount, decay and accent, with a saw or a narrow pulse behind them. Accented steps that follow closely build on each other, and slides glide from one note into the next.\n\nThe sequencer keeps four patterns with your project and can follow the song or run on its own. Distortion, a tempo delay and reverb sit on the front panel, and a pattern can be written out as a MIDI file.",
+    "features": [
+      "One voice with saw or pulse wave",
+      "Resonant four-pole ladder filter",
+      "16 steps with accent, slide and rest",
+      "Four pattern memories, with swing and a randomizer",
+      "Distortion, tempo delay and reverb",
+      "Writes patterns out as MIDI files"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Bass",
+      "Sequencer"
+    ],
+    "notes": [
+      "An early version (0.2.0).",
+      "No Audio Unit: it comes as VST3 and CLAP, so hosts that load only Audio Units cannot use it.",
+      "When notes played from a track overlap, letting go of the earlier one can cut off the later one.",
+      "Exported MIDI files go to the hidden folder .local/share/squelchbox/exports in your home folder, and the button to open that folder does not work on a Mac."
+    ],
+    "goodFor": [
+      "Squelching acid bass lines",
+      "Writing a 16-step pattern with slides",
+      "Turning the filter while a line runs"
+    ],
+    "controls": [
+      {
+        "name": "Waveform",
+        "does": "Switches between a saw and a narrow pulse."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter, making the bass brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Sharpens the filter's peak, for more squelch."
+      },
+      {
+        "name": "Env Mod",
+        "does": "Makes each note sweep the filter further."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets each note's filter sweep take longer to close."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented notes stand out more."
+      },
+      {
+        "name": "Slide",
+        "does": "Makes the glide between slid notes take longer."
+      },
+      {
+        "name": "Dist Drive",
+        "does": "Pushes the distortion harder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hornfisk.github.io/squelchbox/",
+    "manual": null,
+    "source": "https://github.com/Hornfisk/squelchbox"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A silver panel with six small knobs on top, tempo and volume dials and effect switches in the middle, and a dark 16-step sequencer along the bottom with pitch sliders and step buttons.",
+      "credit": "REXIST (GPL-3.0)",
+      "caption": "The six sound knobs run along the top; the 16-step sequencer fills the bottom."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Squelching saw",
+      "listen": "A resonant filter snaps shut on each note of the saw.",
+      "set": [
+        "Sync=Internal",
+        "Cutoff=350  Hz",
+        "Resonance=85",
+        "Env Mod=80",
+        "Decay=250  ms",
+        "Accent=80"
+      ],
+      "play": {
+        "notes": "squelching-saw.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Distorted square",
+      "listen": "A slower pulse-wave line, distorted and followed by delay.",
+      "set": [
+        "Sync=Internal",
+        "Waveform=Square",
+        "Cutoff=900  Hz",
+        "Resonance=50",
+        "Env Mod=40",
+        "Decay=600  ms",
+        "Slide=150  ms",
+        "Dist Enable=On",
+        "Dist Drive=80",
+        "Delay Enable=On",
+        "Delay Mix=35"
+      ],
+      "play": {
+        "notes": "distorted-square.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
+}
