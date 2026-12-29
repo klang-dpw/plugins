@@ -4,8 +4,8 @@
     "name": "Airwindows Consolidated",
     "maker": "Airwindows and baconpaul",
     "tagline": "Hundreds of characterful effects from one developer, in a single plugin.",
-    "summary": "A browser for the whole Airwindows collection: consoles, tapes, reverbs, compressors, dithers and oddities, each with its own notes from the author.",
-    "description": "Airwindows is known for small effects that each do one thing with conviction. This plugin gathers all of them behind one interface with search, favourites, collections and the author's own explanation beside the controls.\n\nThere are no meters and no graphs to steer by, which is the point. Pick one, read what it is for, and listen.",
+    "summary": "For finding an effect by ear. Browse consoles, tapes, reverbs, compressors and oddities, read what their author wrote about each, and listen.",
+    "description": "Airwindows is known for small effects that each do one thing. This plugin gathers all of them behind one interface with search, favourites, collections and the author's own explanation beside the controls.\n\nThere are no meters and no graphs to steer by, which is the point. Pick one, read what it is for, and listen.",
     "features": [
       "The complete Airwindows collection in one plugin",
       "Browse by category or search by name",

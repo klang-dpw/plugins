@@ -1,0 +1,296 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/lithium-drums",
+  "revision": 2,
+  "product": {
+    "name": "Lithium Drums",
+    "maker": "Calamity Audio",
+    "tagline": "Acoustic drum kits recorded with many microphones, with a mixer and grooves built in.",
+    "summary": "For drum parts that should sound like a kit in a room. You download the free kits you want from inside the plugin, balance their close, overhead and room mics, and play them with keys, an electronic kit or the built-in grooves.",
+    "description": "Each hit was recorded at many strengths and more than once, so repeated notes don’t sound copied. You can swap a snare or cymbal from one kit into another, tune it, shorten it and give it its own channel.\n\nThere are effect returns for room, plate and delay, a chain on the master, and 1,150 grooves played by human drummers that follow your project’s tempo and can be dragged onto a track as MIDI.",
+    "features": [
+      "Sixteen kits from free drum libraries, downloaded as you choose",
+      "Close, overhead and room mics on a mixer",
+      "Swap drums and cymbals between kits",
+      "1,150 grooves you can drag out as MIDI",
+      "Sixteen extra stereo outputs",
+      "Support for electronic kits, with hi-hat pedal and positions"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sampler"
+    ],
+    "notes": [
+      "It is silent until you download a kit. The kits are large, up to 5.6 GB to fetch and about 9 GB on disk.",
+      "The kits are other people’s work, mostly under licences that ask you to credit them when you publish music. The plugin’s About window lists the credits.",
+      "The maker calls it early software and expects things to change."
+    ],
+    "goodFor": [
+      "Acoustic drum parts that sound in a room",
+      "Balancing close, overhead and room mics",
+      "Building tracks from played grooves",
+      "Playing kits from an electronic drum kit"
+    ],
+    "controls": [
+      {
+        "name": "Master Transient Attack",
+        "does": "Sharpens the start of each hit across the whole kit."
+      },
+      {
+        "name": "Master Glue Ratio",
+        "does": "Makes the master glue compressor squeeze harder."
+      },
+      {
+        "name": "Master Crush On",
+        "does": "Switches on the crush stage on the master."
+      },
+      {
+        "name": "Master Tape On",
+        "does": "Switches on the tape stage on the master."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://thecalamityjoe87.github.io/lithium-drums/",
+    "manual": null,
+    "source": "https://github.com/thecalamityjoe87/LithiumDrums",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Q6swGBu9GUY",
+        "title": "A walk through the drum stage, mixer, effects and grooves",
+        "by": "Isaac Joseph",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/thecalamityjoe87/LithiumDrums/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Barlow and IBM Plex Mono fonts",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Seminar room impulse response",
+        "licence": "CC-BY-4.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9ab9334691ae9653da4ac28c5b907e7bb047fcd1b2a22c80d2becf79162cefe0",
+      "bytes": 174826,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1200,
+      "alt": "A drawn drum kit with orange shells and a white snare on a wooden studio floor, with a snare card bottom left and a groove player bottom right.",
+      "caption": "Click a drum to select it; the groove player sits at the bottom right.",
+      "credit": "Calamity Audio (AGPL-3.0)"
+    },
+    {
+      "sha256": "c1c1904123cdf480b6c66d7b612f033716a95c4805ae875b177d052a2ab1f74c",
+      "bytes": 108184,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1200,
+      "alt": "A dark screen with a list of grooves at the left, tiles of four-bar phrases and a note view of hi-hat, snare and kick below.",
+      "caption": "Pick a groove, audition four-bar phrases and drag the notes into your project.",
+      "credit": "Calamity Audio (AGPL-3.0)"
+    },
+    {
+      "sha256": "4794d4be6aa1666144c89fc44fba3d3ffcadeb7a75da895c522a25041c3114b8",
+      "bytes": 90470,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1200,
+      "alt": "The snare editing page with knobs for velocity, pitch, tone and envelope, drawings of microphones around the drum and a compressor graph.",
+      "caption": "The drawing shows close, overhead and room microphones, each with its own level.",
+      "credit": "Calamity Audio (AGPL-3.0)"
+    },
+    {
+      "sha256": "7363fb48891c959a7a67ee36e0f886f6caa41e49b425f9ed01a98c6585dbda11",
+      "bytes": 93538,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1200,
+      "alt": "The mixer page with an equaliser graph, pan and send knobs, and a row of coloured channel faders for drums and effects.",
+      "caption": "Channel faders run along the bottom, with the selected channel's equaliser above.",
+      "credit": "Calamity Audio (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Lithium Drums",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Lithium Drums.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 47580964,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "io.github.thecalamityjoe87.lithium-drums",
+            "name": "Lithium Drums",
+            "plugin": "Lithium Drums"
+          }
+        ]
+      },
+      {
+        "name": "Lithium Drums.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 47607865,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4c64726d:436c6d79",
+            "name": "Lithium Drums",
+            "plugin": "Lithium Drums"
+          }
+        ]
+      },
+      {
+        "name": "Lithium Drums.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 48406624,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436c6d794c64726d",
+            "name": "Lithium Drums",
+            "plugin": "Lithium Drums"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 110958881,
+          "sha256": "b1adeccda02ca715ef40cf5f15f1b1b2bc696dfa4bd5739ef5aaabfc1f4afeb1",
+          "url": "https://github.com/thecalamityjoe87/LithiumDrums/releases/download/v1.0.0/Lithium_Drums-1.0.0-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Lithium Drums.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Lithium Drums.clap",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Lithium Drums.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Lithium Drums.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "Lithium Drums.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": [
+        {
+          "kind": "needs.content",
+          "tell": "page",
+          "what": "It has no drum sounds of its own: in its kit browser you press Download, and it fetches free kits from their authors’ sites. Nothing is downloaded until you ask.",
+          "details": {
+            "comes": "by-itself"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/thecalamityjoe87/LithiumDrums",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/thecalamityjoe87/LithiumDrums"
+      }
+    ]
+  }
+}

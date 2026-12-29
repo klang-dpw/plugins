@@ -4,13 +4,13 @@
 
 **Seats your own instruments on a stage, like an orchestra in a hall.**
 
-![A warm brown window: a full orchestra on the stage of a wooden concert hall, a list of loaded instruments at the left, seven halls to choose from, knobs, and a keyboard at the bottom.](<3/media/window.webp>)
+![A warm brown window: a full orchestra on the stage of a wooden concert hall, a list of loaded instruments at the left, seven halls to choose from, knobs, and a keyboard at the bottom.](<4/media/window.webp>)
 
 *With instruments loaded, the players sit on the stage of the hall you pick.*
 
 For string parts, brass and choirs made from your own samples or instruments. Up to twelve of them play from one MIDI track, each in its seat, in a hall you choose.
 
-Load samples or your own VST3 instruments into the slots, and give each its volume, pan, octave and key range. The seat decides from where, how far and how the sound reaches you. You can listen on speakers, on headphones or through two kinds of microphones.
+Load samples or your own VST3 instruments into the slots, and give each its volume, pan, octave and key range. The seat decides which direction the sound comes from, how far away it is and how it reaches you. You can listen on speakers, on headphones or through two kinds of microphones.
 
 Small differences in timing and strength keep the players from sounding like one machine, and the room already in a sample can be taken out first. Players on other tracks can share the same hall.
 
@@ -55,7 +55,7 @@ Small differences in timing and strength keep the players from sounding like one
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-ensemble-player](<https://github.com/Faderhaus-vst/fh-ensemble-player>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/fh-ensemble-player`, revision 3 |
+| Package | `klang/fh-ensemble-player`, revision 4 |
 
 ## Before it is installed
 

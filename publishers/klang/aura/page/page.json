@@ -3,7 +3,7 @@
   "product": {
     "name": "AURA",
     "maker": "Céline Audio",
-    "tagline": "An equaliser that learns a reference sound and shapes yours toward it.",
+    "tagline": "An equalizer that learns a reference sound and shapes yours toward it.",
     "summary": "For bringing a take or a mix closer in tone to one you like. Let it listen to your track, then to the reference, and it draws the curve between them.",
     "description": "You decide how much of that curve to use, how smooth it is and between which pitches it works. It can keep updating from the last few seconds while you play.\n\nMinimum phase adds no delay, linear phase keeps the timing of the waves intact, and the result can be saved as an impulse response.",
     "features": [

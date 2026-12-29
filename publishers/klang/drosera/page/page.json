@@ -68,6 +68,13 @@
       "alt": "A nearly black window with a crimson sundew plant in the middle, a large dial on each side and a row of small dials for filter, reverb and echo below.",
       "credit": "Klang",
       "caption": "The plant moves with the sound; Frequency and Body sit on either side of it."
+    },
+    {
+      "file": "pong.webp",
+      "role": "interface",
+      "alt": "The plant spreads curled tendrils with golden drops; the Pong and Echo dials at the bottom are lit in gold.",
+      "credit": "codeskine (AGPL-3.0)",
+      "caption": "With Pong and Echo on, their dials light up in gold."
     }
   ],
   "sounds": [

@@ -4,7 +4,7 @@
     "name": "Schrammel OJD",
     "maker": "Schrammel",
     "tagline": "A guitar overdrive pedal with three knobs and a good temper.",
-    "summary": "Put it in front of an amplifier for anything from a slightly dirty clean sound to thick rhythm guitar. It is quick to set and hard to make sound bad.",
+    "summary": "Put it in front of an amplifier for anything from a slightly dirty clean sound to thick rhythm guitar. With three knobs, it is quick to set.",
     "description": "OJD models the circuit of an analog overdrive pedal. Drive, tone and volume are all there is, with one small switch: LP is warmer, HP has more gain and more bite.\n\nIt is only the pedal, as a real one would be. Without an amplifier or a cabinet after it the top end is sharp, and that is how it should be.",
     "features": [
       "Modeled on an analog circuit",

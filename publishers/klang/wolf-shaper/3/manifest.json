@@ -1,0 +1,199 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wolf-shaper",
+  "revision": 3,
+  "product": {
+    "name": "Wolf Shaper",
+    "maker": "Wolf Plugins",
+    "tagline": "Draw your own distortion curve and hear it immediately.",
+    "summary": "For distortion you can see, drawn as a line from input to output. Leave it straight and nothing happens; bend it and harmonics appear. Each half of the wave can have its own shape.",
+    "description": "Wolf Shaper shows distortion for what it is: a line from input to output. Leave it straight and nothing happens. Bend it and harmonics appear, with the shape visible while you work.\n\nBipolar mode shapes the positive and negative halves separately, warp controls deform the whole curve, and both can be automated for movement.",
+    "features": [
+      "Editable curve with several segment types",
+      "Unipolar and bipolar modes",
+      "Horizontal and vertical warp",
+      "Oversampling and DC removal",
+      "Pre-gain, wet and post-gain controls"
+    ],
+    "categories": [
+      "Distortion",
+      "Waveshaper"
+    ],
+    "notes": [
+      "No Audio Unit is published, so Logic Pro cannot use it."
+    ],
+    "goodFor": [
+      "Drawing a distortion curve of your own",
+      "Seeing how a curve shape creates harmonics",
+      "Distortion that changes shape under automation",
+      "Treating positive and negative halves differently"
+    ],
+    "controls": [
+      {
+        "name": "Pre Gain",
+        "does": "Pushes the signal further along the curve."
+      },
+      {
+        "name": "H Warp Type",
+        "does": "Chooses how the whole curve is bent or skewed sideways."
+      },
+      {
+        "name": "H Warp Amount",
+        "does": "Warps the curve more strongly sideways."
+      },
+      {
+        "name": "V Warp Amount",
+        "does": "Warps the curve more strongly up and down."
+      },
+      {
+        "name": "Bipolar Mode",
+        "does": "Chooses whether the two halves of the wave are shaped separately."
+      },
+      {
+        "name": "Wet",
+        "does": "Lets more of the shaped signal through."
+      },
+      {
+        "name": "Post Gain",
+        "does": "Raises the level after the shaping."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://wolf-plugins.github.io/wolf-shaper/",
+    "manual": null,
+    "source": "https://github.com/wolf-plugins/wolf-shaper",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=_heJfmHwaQM",
+        "title": "The curve is bent into new shapes and the knobs are turned",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2NViimz9Tnw",
+        "title": "A spoken walk through the curve editor beside an oscilloscope",
+        "by": "unfa🇺🇦",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/wolf-plugins/wolf-shaper/blob/v1.0.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "8787da58b090ac4606bda02f37d892e38b80aa8fdcce3a50b05a3eeedfae84c3",
+      "bytes": 43280,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1222,
+      "height": 1324,
+      "alt": "A dark window with a large grid marked In and Out, crossed by a straight magenta line from corner to corner, and a row of knobs and switches below.",
+      "caption": "The line in the grid is the curve; here it is still straight, so nothing is distorted.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "v1.0.2",
+    "publishedAt": "2023-05-14",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Wolf Shaper",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "wolf-shaper.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 2483677,
+        "reportedVersion": null,
+        "components": [
+          {
+            "nativeId": "2046504473616c637073577300000000",
+            "name": "Wolf Shaper",
+            "plugin": "Wolf Shaper"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5980398,
+          "sha256": "19bba017c8eed9b697712d0f1e769ab30eb785534c152e6783017735fe73de03",
+          "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "wolf-shaper.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "wolf-shaper.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/wolf-plugins/wolf-shaper",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wolf-plugins/wolf-shaper"
+      }
+    ]
+  }
+}

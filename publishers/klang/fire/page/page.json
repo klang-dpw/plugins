@@ -3,9 +3,9 @@
   "product": {
     "name": "Fire",
     "maker": "jerryuhoo (Bluewings)",
-    "tagline": "Multiband distortion with deep modulation and a library of sounds.",
-    "summary": "A multiband distortion that splits the spectrum, gives each band its own chain of effects, and lets envelopes, oscillators and macros move all of it.",
-    "description": "Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the parameters.\n\nA large preset library shows what it can do, and four macros keep a complex patch playable. Choose between several skins, from a warm wooden cabinet to plain line art.",
+    "tagline": "Distortion in up to four bands, each with its own shape and effects.",
+    "summary": "For grit on one part of a sound while the rest stays clean. Split it into up to four bands, give each its own distortion and effects, and let envelopes and oscillators move them.",
+    "description": "Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the controls.\n\nA large preset library shows what it can do, and four macros keep a complex patch playable. Choose between several skins, from a warm wooden cabinet to plain line art.",
     "features": [
       "Up to four bands with independent effect chains",
       "Many distortion shapes with oversampling",

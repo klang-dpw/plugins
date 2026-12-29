@@ -4,7 +4,7 @@
 
 **A four-track FM groovebox for slow, smoky grooves.**
 
-![An orange and cream desktop instrument seen at an angle on a dark background. Yellow and orange blocks of black knobs for four operators, a blue panel on top and a row of sixteen step keys below.](<2/media/window.webp>)
+![An orange and cream desktop instrument seen at an angle on a dark background. Yellow and orange blocks of black knobs for four operators, a blue panel on top and a row of sixteen step keys below.](<3/media/window.webp>)
 
 *Four coloured blocks hold the four operators, with sixteen step keys along the front.*
 
@@ -16,9 +16,9 @@ Tape wear, dub-style echoes, reverbs and a bus compressor give the loops their h
 
 ## Hear it
 
-- **Fretless walk**: [listen](<2/media/fretless-walk.flac>), [the notes](<2/media/fretless-walk.mid>). A slow bass line with space around each note. Set to: Round Fretless.
-- **Velvet keys**: [listen](<2/media/velvet-keys.flac>), [the notes](<2/media/velvet-keys.mid>). Soft and hard strikes on warm seventh chords. Set to: Velvet Tine.
-- **Sleepy drums**: [listen](<2/media/sleepy-drums.flac>), [the notes](<2/media/sleepy-drums.mid>). A lazy drum groove from one of the FM kits. Set to: Sleepwalk Kit.
+- **Fretless walk**: [listen](<3/media/fretless-walk.flac>), [the notes](<3/media/fretless-walk.mid>). A slow bass line with space around each note. Set to: Round Fretless.
+- **Velvet keys**: [listen](<3/media/velvet-keys.flac>), [the notes](<3/media/velvet-keys.mid>). Soft and hard strikes on warm seventh chords. Set to: Velvet Tine.
+- **Sleepy drums**: [listen](<3/media/sleepy-drums.flac>), [the notes](<3/media/sleepy-drums.mid>). A lazy drum groove from one of the FM kits. Set to: Sleepwalk Kit.
 
 ## Good for
 
@@ -31,7 +31,7 @@ Tape wear, dub-style echoes, reverbs and a bus compressor give the loops their h
 
 - Four tracks of four-operator FM
 - Eight-lane FM drum machine per track
-- 64 steps with locks and conditions
+- 64 steps, with their own settings and chance of playing
 - Chord memory, strum and arpeggiator
 - Delay and reverb sends, tape on the master
 - 82 presets
@@ -67,7 +67,7 @@ Tape wear, dub-style echoes, reverbs and a bus compressor give the loops their h
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/devicenti-v`, revision 2 |
+| Package | `klang/devicenti-v`, revision 3 |
 
 ## Before it is installed
 

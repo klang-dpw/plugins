@@ -4,7 +4,7 @@
 
 **A kick drum and the rumble behind it, in one unruly machine.**
 
-![A rusty, bomb-shaped panel with a green scope on top, columns of knobs on coloured stripes in the middle and six larger knobs on the orange nose.](<3/media/window.webp>)
+![A rusty, bomb-shaped panel with a green scope on top, columns of knobs on coloured stripes in the middle and six larger knobs on the orange nose.](<4/media/window.webp>)
 
 *Each coloured column is one stage, from the two voices to ducking.*
 
@@ -12,12 +12,12 @@ For kicks that carry a whole track, from a short thump to a long, dark rumble. S
 
 Two voices make the kick: a deep one with a falling pitch, and a second that is a synthesizer or a sample of yours. After them come drive, a filter, a delay and a reverb, which you can put in another order.
 
-The effects can duck out of the way of each hit, which gives the rolling bass of hard techno. When there are too many knobs, the six on the nose change several things at once.
+The effects can duck out of the way of each hit, which gives the rolling bass of hard techno. If that is too many knobs, turn the six that each change several things at once.
 
 ## Hear it
 
-- **Short thump**: [listen](<3/media/short-thump.flac>), [the notes](<3/media/rolling-rumble.mid>). A tight, dry hit on each beat. Set to: Delay Mix 0, Reverb Mix 0, Amp Decay 300 ms.
-- **Rolling rumble**: [listen](<3/media/rolling-rumble.flac>), [the notes](<3/media/rolling-rumble.mid>). A dark tail swells back between the kicks. Set to: Reverb Mix 0.45, Reverb Decay 0.75, Duck Routing AB, Duck Depth 0.9, Duck Rel 180 ms.
+- **Short thump**: [listen](<4/media/short-thump.flac>), [the notes](<4/media/rolling-rumble.mid>). A tight, dry hit on each beat. Set to: Delay Mix 0, Reverb Mix 0, Amp Decay 300 ms.
+- **Rolling rumble**: [listen](<4/media/rolling-rumble.flac>), [the notes](<4/media/rolling-rumble.mid>). A dark tail swells back between the kicks. Set to: Reverb Mix 0.45, Reverb Decay 0.75, Duck Routing AB, Duck Depth 0.9, Duck Rel 180 ms.
 
 ## Good for
 
@@ -63,7 +63,7 @@ The effects can duck out of the way of each hit, which gives the rolling bass of
 | Newer versions are looked for at | [github.com/hyperfocusdsp/bombo](<https://github.com/hyperfocusdsp/bombo>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 106 MB |
-| Package | `klang/bombo`, revision 3 |
+| Package | `klang/bombo`, revision 4 |
 
 ## Good to know
 

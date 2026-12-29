@@ -2,22 +2,22 @@
 
 # Junkyard
 
-**A lo-fi effect for bad-download damage and worn cassette wear.**
+**A lo-fi effect for bad-download damage and worn cassette tape.**
 
-![A black and yellow window: a codec panel reading 56 kbps, a blue picture of the sound cut by red lines, and a tape panel with six knobs below.](<3/media/window.webp>)
+![A black and yellow window: a codec panel reading 56 kbps, a blue picture of the sound cut by red lines, and a tape panel with six knobs below.](<4/media/window.webp>)
 
 *The red lines in the display are the glitches it tears into the sound.*
 
 For the sound of a cheap music file, a call that breaks up, or a tape copied three times. Use a little for age, or everything for a wreck.
 
-The first half squeezes the sound like a music file at a low rate, with swirls, missing treble and glitches. It can behave like an old file, a poor stream or something broken.
+The first half squeezes the sound like a music file at a low bitrate, with swirls, missing treble and glitches. It can behave like an old file, a poor stream or something broken.
 
 The second half is tape: slow and fast wobble, drive, hiss and wear. You choose which comes first, and the low end can be kept clean so the bass survives.
 
 ## Hear it
 
-- **Bad download**: [without it](<3/media/bad-download-before.flac>), [with it](<3/media/bad-download.flac>). Treble goes missing and the song starts to swirl. Set to: Bitrate 16 kbps, Swirl 60 %, HF Loss 40 %.
-- **Worn tape piano**: [without it](<3/media/worn-tape-piano-before.flac>), [with it](<3/media/worn-tape-piano.flac>). The piano wobbles in pitch over tape hiss. Set to: Codec Off, Tape On, Wow 45 %, Flutter 25 %, Hiss 20 %, Age 60 %.
+- **Bad download**: [without it](<4/media/bad-download-before.flac>), [with it](<4/media/bad-download.flac>). Treble goes missing and the song starts to swirl. Set to: Bitrate 16 kbps, Swirl 60 %, HF Loss 40 %.
+- **Worn tape piano**: [without it](<4/media/worn-tape-piano-before.flac>), [with it](<4/media/worn-tape-piano.flac>). The piano wobbles in pitch over tape hiss. Set to: Codec Off, Tape On, Wow 45 %, Flutter 25 %, Hiss 20 %, Age 60 %.
 
 ## Good for
 
@@ -64,7 +64,7 @@ The second half is tape: slow and fast wobble, drive, hiss and wear. You choose 
 | Newer versions are looked for at | [github.com/elifresco-ncny/junkyard](<https://github.com/elifresco-ncny/junkyard>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 37 MB |
-| Package | `klang/junkyard`, revision 3 |
+| Package | `klang/junkyard`, revision 4 |
 
 ## Good to know
 

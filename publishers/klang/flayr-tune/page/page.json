@@ -4,7 +4,7 @@
     "name": "Flayr Tune",
     "maker": "Flayr Labs",
     "tagline": "Pitch correction with a note-by-note drawing mode.",
-    "summary": "For tuning a vocal on the fly, subtly or as a hard effect, and for fixing single notes by hand. Choose the key and how quickly it pulls toward it.",
+    "summary": "For tuning a vocal on the fly, subtly or as a hard effect, and for fixing single notes by hand. Choose the key and how quickly notes are pulled into it.",
     "description": "Humanize and expression controls keep slides and long notes natural. Vibrato can be kept, scaled or added, and formants can be shifted on purpose.\n\nGraph mode records the pitch along your song so you can draw, slide or drag notes. Live mode keeps the delay small enough for singing through it.",
     "features": [
       "Key learning",
@@ -45,7 +45,7 @@
       },
       {
         "name": "Formant Shift",
-        "does": "Raises the character of the voice without changing the notes."
+        "does": "Shifts the character of the voice upwards without changing the notes."
       },
       {
         "name": "Vibrato Depth",

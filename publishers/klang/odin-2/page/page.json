@@ -3,9 +3,9 @@
   "product": {
     "name": "Odin 2",
     "maker": "The Wave Warden",
-    "tagline": "A semi-modular powerhouse with a wooden frame and endless routing.",
-    "summary": "A 24-voice synthesizer with three flexible oscillators, modelled filters, effects and a large modulation matrix.",
-    "description": "Odin 2 invites exploration. Each of its three oscillators can be analog, wavetable, vector, FM, chip-style or drawn by hand, and two filters per voice can be routed in series or parallel before a global one.\n\nThe modulation matrix reaches nearly everything, and an arpeggiator and step sequencer add movement. It looks and sounds like far more than a free instrument.",
+    "tagline": "A semi-modular synth where every oscillator and filter is yours to choose.",
+    "summary": "For arpeggios, basses, pads and sounds you haven’t met yet. Choose three oscillators, from analog to hand-drawn, route them through the filters as you like, and let the matrix move nearly everything.",
+    "description": "Odin 2 invites exploration. Each of its three oscillators can be analog, wavetable, vector, FM, chip-style or drawn by hand, and two filters per voice can be routed in series or parallel before a global one.\n\nThe modulation matrix reaches nearly everything, and an arpeggiator and step sequencer add movement.",
     "features": [
       "Three oscillators with many synthesis types",
       "Two filters per voice and one global filter",
@@ -20,7 +20,7 @@
       "Synthesizer"
     ],
     "notes": [
-      "The publisher's installer creates a folder for user patches in the system Library. Saving patches there needs that folder."
+      "Saving your own patches in the system Library needs a folder that only the publisher’s installer creates."
     ],
     "goodFor": [
       "Moving arpeggios from held chords",

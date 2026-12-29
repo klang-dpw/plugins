@@ -81,13 +81,6 @@
       "alt": "A black window with a table of numbers in rainbow colours in the middle and knobs and curves around it.",
       "credit": "Gabriel Soule (GPL-3.0)",
       "caption": "Eight resonators, a colour for each, with their pitch, decay and filters."
-    },
-    {
-      "file": "window.webp",
-      "role": "interface",
-      "alt": "A dark window with exciter knobs down the left, a grid of eight resonators in the middle, envelopes and curves below and effects down the right, with purple accents.",
-      "credit": "Klang",
-      "caption": "The middle grid sets eight resonators; the sources that strike them are on the left."
     }
   ],
   "sounds": [

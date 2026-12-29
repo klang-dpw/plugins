@@ -23,10 +23,10 @@
       "There is no Audio Unit, only VST3, CLAP and a standalone app, so some hosts will not load it."
     ],
     "goodFor": [
-      "Keys and mallets that answer to playing strength",
+      "Keys and mallets that respond to how hard you play",
       "Plucked strings and basses with a physical feel",
       "Bowed drones that change while they ring",
-      "Building instruments that could not exist"
+      "Building instruments that could not exist in real life"
     ],
     "controls": [
       {

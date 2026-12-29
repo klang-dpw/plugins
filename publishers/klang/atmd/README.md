@@ -4,19 +4,19 @@
 
 **A fat three-oscillator mono synth in a wooden case.**
 
-![A synth in a wooden case: a black panel with silver knobs and blue and orange rocker switches, above a long keyboard with two wheels at the left.](<4/media/window.webp>)
+![A synth in a wooden case: a black panel with silver knobs and blue and orange rocker switches, above a long keyboard with two wheels at the left.](<5/media/window.webp>)
 
 *The panel reads left to right: controllers, oscillators, mixer, filter and loudness, output.*
 
-![The wooden synth with a second panel: voices, expression, delay and reverb, with blue switches.](<4/media/more-1.webp>)
+![The wooden synth with a second panel: voices, expression, delay and reverb, with blue switches.](<5/media/more-1.webp>)
 
 *The Settings page adds up to eight voices, a delay and a reverb.*
 
-![A close view of the black panel with large knobs for tune, range and waveform and two orange switches.](<4/media/more-2.webp>)
+![A close view of the black panel with large knobs for tune, range and waveform and two orange switches.](<5/media/more-2.webp>)
 
 *The oscillator bank, close up.*
 
-For round, heavy bass and leads that glide from note to note. It recreates a classic American mono synth of 1970, with three oscillators running into its well-loved ladder filter.
+For round, heavy bass and leads that glide from note to note. It recreates a classic American mono synth of 1970, with three oscillators running into its ladder filter.
 
 The controls read from left to right, as the sound travels: oscillators, mixer, filter and loudness. Push the mixer and the filter starts to saturate; turn up its emphasis and it whistles on its own.
 
@@ -24,8 +24,8 @@ The third oscillator can wobble the pitch or filter instead of sounding. Extra s
 
 ## Hear it
 
-- **Heavy glide**: [listen](<4/media/heavy-glide.flac>), [the notes](<4/media/heavy-glide.mid>). Each bass note slides heavily into the next. Set to: Fat Bass, Glide On, Glide 3.
-- **Singing lead**: [listen](<4/media/singing-lead.flac>), [the notes](<4/media/singing-lead.mid>). One voice sings the melody, a note at a time. Set to: Lucky Lead.
+- **Heavy glide**: [listen](<5/media/heavy-glide.flac>), [the notes](<5/media/heavy-glide.mid>). Each bass note slides heavily into the next. Set to: Fat Bass, Glide On, Glide 3.
+- **Singing lead**: [listen](<5/media/singing-lead.flac>), [the notes](<5/media/singing-lead.mid>). One voice sings the melody, a note at a time. Set to: Lucky Lead.
 
 ## Good for
 
@@ -71,7 +71,7 @@ The third oscillator can wobble the pitch or filter instead of sounding. Extra s
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 55 MB |
-| Package | `klang/atmd`, revision 4 |
+| Package | `klang/atmd`, revision 5 |
 
 ## Before it is installed
 

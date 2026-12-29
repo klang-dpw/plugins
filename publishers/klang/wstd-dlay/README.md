@@ -4,7 +4,7 @@
 
 **A rough little delay that can bounce from side to side.**
 
-![A small dark window with a plum title bar. In one row are a green time knob, a sync switch, a blue ringed feedback knob, a red cross knob and an olive mix knob.](<2/media/window.webp>)
+![A small dark window with a plum title bar. In one row are a green time knob, a sync switch, a blue ringed feedback knob, a red cross knob and an olive mix knob.](<3/media/window.webp>)
 
 *Time, sync, feedback, cross and mix stand in one row.*
 
@@ -12,12 +12,12 @@ For echoes on voices, guitars or synths that are meant to be heard. Set the time
 
 Time runs from 50 milliseconds to 5 seconds. With sync on, you choose a multiple or a fraction of your DAW’s tempo instead.
 
-Feedback sets how long the echoes last, and Cross moves them from plain stereo toward a full swap between left and right. A mix knob sets the echoes against the dry sound.
+Feedback sets how long the echoes last, and Cross moves them from plain stereo towards a full swap between left and right. A mix knob sets the echoes against the dry sound.
 
 ## Hear it
 
-- **Bouncing piano**: [without it](<2/media/bouncing-piano-before.flac>), [with it](<2/media/bouncing-piano.flac>). Echoes of the piano cross between the two sides. Set to: Cross 100.000000, Feedback 50.000000, Time 300.000000, Mix 45.000000.
-- **Echoing voice**: [without it](<2/media/echoing-voice-before.flac>), [with it](<2/media/echoing-voice.flac>). Short repeats follow each phrase. Set to: Time 219.999985, Feedback 45.000000, Mix 40.000000.
+- **Bouncing piano**: [without it](<3/media/bouncing-piano-before.flac>), [with it](<3/media/bouncing-piano.flac>). Echoes of the piano cross between the two sides. Set to: Cross 100, Feedback 50, Time 300, Mix 45.
+- **Echoing voice**: [without it](<3/media/echoing-voice-before.flac>), [with it](<3/media/echoing-voice.flac>). Short repeats follow each phrase. Set to: Time 220, Feedback 45, Mix 40.
 
 ## Good for
 
@@ -61,7 +61,7 @@ Feedback sets how long the echoes last, and Cross moves them from plain stereo t
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-dlay](<https://github.com/Wasted-Audio/wstd-dlay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-dlay`, revision 2 |
+| Package | `klang/wstd-dlay`, revision 3 |
 
 ## Good to know
 

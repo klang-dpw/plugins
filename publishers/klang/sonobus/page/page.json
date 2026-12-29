@@ -76,13 +76,6 @@
       "alt": "A dark window with three musicians, Floyd, Animal and Janice, each with level, pan and delay, and a wave of a played file below.",
       "credit": "Sonosaurus (GPL-3.0)",
       "caption": "A session with three others: each has their own level, pan and connection."
-    },
-    {
-      "file": "window.webp",
-      "role": "interface",
-      "alt": "A dark window with a blue Connect button on top, a large black area asking you to press it and to use headphones with a microphone, and record, metronome, effects and level controls below.",
-      "credit": "Klang",
-      "caption": "Press Connect to join a group; recording and levels are along the bottom."
     }
   ],
   "sounds": []

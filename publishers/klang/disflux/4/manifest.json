@@ -1,0 +1,321 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/disflux",
+  "revision": 4,
+  "product": {
+    "name": "Disflux",
+    "maker": "Dimethoxy",
+    "tagline": "Smears the attack of a sound into a zap, a chirp or a thicker punch.",
+    "summary": "For kicks, basses and synth stabs that need a new kind of snap. It delays some frequencies more than others, which changes the shape of each hit without changing its tone much.",
+    "description": "A chain of all-pass filters does the work. Amount and spread set how strong it is, while frequency and pinch say where in the range it happens.\n\nA built-in scope shows the change to the waveform, and there are presets and colour themes. Small amounts add punch, large ones turn a kick into a laser.",
+    "features": [
+      "Amount, spread, frequency and pinch controls",
+      "Mix control",
+      "Built-in oscilloscope",
+      "Presets",
+      "Colour themes"
+    ],
+    "categories": [
+      "Effects",
+      "Filter",
+      "Sound design"
+    ],
+    "notes": [
+      "When loaded it asks api.dimethoxy.com whether there is a newer version and shows a notice if so. We found no setting to turn this off."
+    ],
+    "goodFor": [
+      "Turning a kick into a laser zap",
+      "Adding punch to a soft bass",
+      "New snap for synth stabs",
+      "Changing a hit's shape, not much its tone"
+    ],
+    "controls": [
+      {
+        "name": "Amount",
+        "does": "Strengthens the smear, from added punch to a laser zap."
+      },
+      {
+        "name": "Frequency",
+        "does": "Moves the effect higher up in the range."
+      },
+      {
+        "name": "Spread",
+        "does": "Spreads the effect wider, changing how strong the chirp is."
+      },
+      {
+        "name": "Pinch",
+        "does": "Tightens the effect around its place in the range."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the processed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://dimethoxy.com",
+    "manual": null,
+    "source": "https://github.com/Dimethoxy/Disflux",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=kTaHSNKJ-_I",
+        "title": "Knobs turned and bypass switched, with the waveform in view",
+        "by": "DTMer_info",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Dimethoxy/Disflux/blob/v1.2.0/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Poppins and Sedgwick Ave Display fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "6668afacdea44395fb50758b6266c24a6235a45abbbd6939ddbfff5fe3f510e8",
+      "bytes": 34828,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1000,
+      "height": 640,
+      "alt": "A small slate-grey window with a black oscilloscope showing two white waveforms in the middle, round knobs with green arcs at both sides and a frequency slider below.",
+      "caption": "The scope in the middle shows the waveform, with Amount and Spread left, Mix and Pinch right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "ddc2bda629a076da0cfb44ff2f824d548fd9bba891013483afc74c017e4da270",
+      "bytes": 505932,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "6eaf520b8742d3d5f9373ec342f0b60177c86ef5c8210087e3bb74d83dff2bf3",
+      "bytes": 513674,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Zapping kick",
+      "alt": "Each kick turns into a falling zap.",
+      "plugin": "Disflux",
+      "version": "1.2.0",
+      "settings": "Amount 48, Frequency 100",
+      "matched": true,
+      "before": "ddc2bda629a076da0cfb44ff2f824d548fd9bba891013483afc74c017e4da270",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "41764495",
+            "name": "Amount",
+            "value": 0.5119181275367737,
+            "says": "48"
+          },
+          {
+            "id": "96325573",
+            "name": "Frequency",
+            "value": 0.2515496015548706,
+            "says": "100"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44464c58:444d5458"
+      }
+    },
+    {
+      "sha256": "9e2e7c270aed1f84e52e0a10444511afbe3748b2a3aed375992aaefc29387571",
+      "bytes": 214442,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 278880,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "24c748d8f470e55e7a6c8b05e36568d975fe4a6f36b74d5f4c10df5d8f9f86db",
+      "bytes": 219265,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 278880,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Punchy synth bass",
+      "alt": "The start of each note gets a new snap.",
+      "plugin": "Disflux",
+      "version": "1.2.0",
+      "settings": "Amount 10, Frequency 150",
+      "matched": true,
+      "before": "9e2e7c270aed1f84e52e0a10444511afbe3748b2a3aed375992aaefc29387571",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "41764495",
+            "name": "Amount",
+            "value": 0.27334052324295044,
+            "says": "10"
+          },
+          {
+            "id": "96325573",
+            "name": "Frequency",
+            "value": 0.28401216864585876,
+            "says": "150"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:44464c58:444d5458"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "publishedAt": "2026-05-11",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Disflux",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Disflux.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 11313133,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "com.dimethoxy.disflux",
+            "name": "Disflux",
+            "plugin": "Disflux"
+          }
+        ]
+      },
+      {
+        "name": "Disflux.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 11287977,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756678:44464c58:444d5458",
+            "name": "Disflux",
+            "plugin": "Disflux"
+          }
+        ]
+      },
+      {
+        "name": "Disflux.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 11329251,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb444d545844464c58",
+            "name": "Disflux",
+            "plugin": "Disflux"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 13389887,
+          "sha256": "69d883ca5f568576a9308ce4ede7ff4471ce111ddd5c47cb261d2eec80030ad4",
+          "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Disflux.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "8CGSNT2H4G"
+        },
+        {
+          "bundle": "Disflux.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "8CGSNT2H4G"
+        },
+        {
+          "bundle": "Disflux.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "8CGSNT2H4G"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Dimethoxy/Disflux",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Dimethoxy/Disflux"
+      }
+    ]
+  }
+}

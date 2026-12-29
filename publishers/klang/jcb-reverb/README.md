@@ -4,11 +4,11 @@
 
 **A stereo reverb with its own EQ and compressor for the tail.**
 
-![A wide, low window shading from purple to teal. Reverb knobs sit left, a glowing green waveform in the middle, dimmed EQ knobs right, and level meters at both ends.](<3/media/window.webp>)
+![A wide, low window shading from purple to teal. Reverb knobs sit left, a glowing green waveform in the middle, dimmed EQ knobs right, and level meters at both ends.](<4/media/window.webp>)
 
 *Reverb knobs are on the left, filters on top and the tail's EQ on the right.*
 
-For rooms and long tails on voices, instruments or a mix bus. The echo sound can be shaped with a three-band EQ and a compressor without adding other plugins.
+For rooms and long tails on voices, instruments or a mix bus. Shape the tail with its own three-band EQ and compressor, with no other plugins.
 
 It is a classic digital reverb design with controls for size, early reflections, damping and stereo width. Freeze holds the tail as a pad that goes on.
 
@@ -16,13 +16,13 @@ The EQ and compressor work only on the reverb, and a pump option lets the compre
 
 ## Hear it
 
-- **Clear voice**: [without it](<3/media/clear-voice-before.flac>), [with it](<3/media/clear-voice.flac>). A long tail with its lows cut follows the words. Set to: Filters On, HPF 500, Size 3, Dry/Wet 45%.
-- **Pumping room**: [without it](<3/media/pumping-room-before.flac>), [with it](<3/media/pumping-room.flac>). The room swells and ducks around the hits. Set to: Comp On, Pump On, Threshold -36, Ratio 10, Size 2.5, Dry/Wet 45%.
+- **Clear voice**: [without it](<4/media/clear-voice-before.flac>), [with it](<4/media/clear-voice.flac>). A long tail with its lows cut follows the words. Set to: Filters On, HPF 500, Size 3, Dry/Wet 45%.
+- **Pumping room**: [without it](<4/media/pumping-room-before.flac>), [with it](<4/media/pumping-room.flac>). The room swells and ducks around the hits. Set to: Comp On, Pump On, Threshold -36, Ratio 10, Size 2.5, Dry/Wet 45%.
 
 ## Good for
 
 - Long tails on a voice without mud
-- Shaping the reverb without extra plugins
+- Fitting a reverb tail into a busy mix
 - Rooms that pump with the drums
 - Holding a tail as a pad
 
@@ -64,12 +64,12 @@ The EQ and compressor work only on the reverb, and a pump option lets the compre
 | Newer versions are looked for at | [github.com/cjitter/JCBReverb](<https://github.com/cjitter/JCBReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 52 MB |
-| Package | `klang/jcb-reverb`, revision 3 |
+| Package | `klang/jcb-reverb`, revision 4 |
 
 ## Good to know
 
 - The hover help starts in Spanish. A button at the bottom switches it to English.
-- Needs macOS 12 or later, though the maker’s page says older.
+- Needs macOS 12 or later, though the maker’s page names an older version.
 
 ## Without an installer
 

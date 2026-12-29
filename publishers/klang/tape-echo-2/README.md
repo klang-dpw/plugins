@@ -4,20 +4,20 @@
 
 **A three-head tape echo with springs, sync and a big mode dial.**
 
-![A black hardware-style window with a VU meter at upper left, a large head select dial on a green panel in the middle, silver knobs on both sides and a silver strip of switches along the bottom.](<4/media/window.webp>)
+![A black hardware-style window with a VU meter at upper left, a large head select dial on a green panel in the middle, silver knobs on both sides and a silver strip of switches along the bottom.](<5/media/window.webp>)
 
 *The big green dial picks the playback heads; repeat rate and intensity sit to its right.*
 
-A tape delay modelled on the great multi-head echo units, with twelve head combinations, spring reverb and tempo sync.
+For echoes behind a guitar, a worn delay on a synth, and feedback that runs away at the end of a phrase. Turn the large dial to choose the heads and add the springs, and lock the echoes to your song.
 
-Turn the large dial to choose which of the three heads play and whether the springs join in. Repeat rate, intensity and the tone controls do what they did on the hardware, including the runaway feedback at the top of the range.
+Turn the large dial to choose which of the three heads play and whether the springs join in. Repeat rate, intensity and the tone controls work as on the original machine, including the runaway feedback at the top of the range.
 
 Sync follows the host while staying within what a motor could do, so echoes glide when the tempo changes. Wow, flutter and saturation set the age of the tape.
 
 ## Hear it
 
-- **Wavering synth echoes**: [without it](<4/media/wavering-synth-echoes-before.flac>), [with it](<4/media/wavering-synth-echoes.flac>). The echoes pile up and waver in pitch. Set to: Repeat Rate 0.5, Intensity 0.7, Wow & Flutter 0.6, Mix 0.45.
-- **Dub voice**: [without it](<4/media/dub-voice-before.flac>), [with it](<4/media/dub-voice.flac>). Dark repeats and a spring reverb trail after each word. Set to: Mode 8, Repeat Rate 0.4, Intensity 0.6, Echo Volume 0.9, Reverb Volume 0.7, Treble -0.5, Mix 0.45.
+- **Wavering synth echoes**: [without it](<5/media/wavering-synth-echoes-before.flac>), [with it](<5/media/wavering-synth-echoes.flac>). The echoes pile up and waver in pitch. Set to: Repeat Rate 0.5, Intensity 0.7, Wow & Flutter 0.6, Mix 0.45.
+- **Dub voice**: [without it](<5/media/dub-voice-before.flac>), [with it](<5/media/dub-voice.flac>). Dark repeats and a spring reverb trail after each word. Set to: Mode 8, Repeat Rate 0.4, Intensity 0.6, Echo Volume 0.9, Reverb Volume 0.7, Treble -0.5, Mix 0.45.
 
 ## See it
 
@@ -69,7 +69,7 @@ Sync follows the host while staying within what a motor could do, so echoes glid
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/tape-echo-2`, revision 4 |
+| Package | `klang/tape-echo-2`, revision 5 |
 
 ## Before it is installed
 

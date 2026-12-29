@@ -3,12 +3,12 @@
   "product": {
     "name": "WetEQ",
     "maker": "Yonie",
-    "tagline": "A four band equalizer in the spirit of a classic mixing desk.",
+    "tagline": "A four-band desk-style EQ whose mid bells narrow or widen with the gain.",
     "summary": "For broad, musical tone shaping on single tracks or groups. Four bands with high and low cut filters let you clean up and lift a sound, and pushing the input adds grit.",
     "description": "The two middle bells get narrower or wider as you change the gain, so small moves stay gentle and big ones stay focused.\n\nSaturation and a little crosstalk add to the desk feel, and it adds no delay. It is easy to read, so you can work quickly and go by ear on any track.",
     "features": [
       "Low shelf, two mid bells and high shelf",
-      "High pass and low pass filters",
+      "High-pass and low-pass filters",
       "Bandwidth that follows the gain",
       "Stepped input drive up to 20 dB",
       "No added latency"
@@ -18,7 +18,7 @@
       "Saturation"
     ],
     "notes": [
-      "The input drive is not level compensated, so turning it up also gets louder."
+      "The input drive is not level compensated, so turning it up also makes the sound louder."
     ],
     "goodFor": [
       "Broad tone shaping on single tracks",

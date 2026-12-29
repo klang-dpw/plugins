@@ -3,7 +3,7 @@
   "product": {
     "name": "Pakku",
     "maker": "Kyantech Labs",
-    "tagline": "A transient shaper for adding snap or body to drums.",
+    "tagline": "Adds snap or body to drums, on the whole sound or in three bands.",
     "summary": "For making drums hit harder, or softening them and bringing out their tail. Turn the attack and length up or down, on the whole sound or on three bands separately.",
     "description": "A threshold decides what gets shaped, and parallel mixing, presence and air help the result sit in a mix.\n\nA limiter or soft clipper at the end keeps peaks in check, with latency reported so your tracks stay in time. The factory presets cover drums and lows.",
     "features": [
@@ -51,7 +51,7 @@
       },
       {
         "name": "Presence",
-        "does": "Adds more presence to help drums sit forward."
+        "does": "Brings the drums further forward."
       },
       {
         "name": "Air",

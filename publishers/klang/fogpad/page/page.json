@@ -4,8 +4,8 @@
     "name": "Fogpad",
     "maker": "igorski.nl",
     "tagline": "A reverb you can freeze, pitch, filter and wear down to dust.",
-    "summary": "An ambient reverb whose reflections can be frozen, filtered, pitch-shifted and slowly disintegrated.",
-    "description": "Fogpad is a reverb for texture rather than rooms. Hold a chord in the freeze, detune it, then let the bit crusher and filter eat away at what remains.\n\nThe hand-drawn panel has few labels you will recognise and no wrong settings. Try it as a send on something plain.",
+    "summary": "For washes of texture behind a plain part. Hold a chord in the freeze, shift its pitch, then let the filter and the bit crusher eat away at what remains.",
+    "description": "Fogpad is a reverb for texture rather than rooms. \n\nThe hand-drawn panel has few labels you will recognise. Try it as a send on something plain.",
     "features": [
       "Freeze for endless reflections",
       "Pitch shifting of the reverb",
@@ -19,13 +19,13 @@
       "Lo-fi"
     ],
     "notes": [
-      "The Audio Unit is published only inside an AUv3 app, which the catalog does not install."
+      "Its Audio Unit comes only inside a separate app, which isn’t installed from here."
     ],
     "goodFor": [
       "Ambient washes behind a plain part",
       "Freezing a chord into an endless bed",
       "Reverb tails that wobble and decay to grit",
-      "Texture as a send, rather than rooms"
+      "Adding texture to a part from a send"
     ],
     "controls": [
       {

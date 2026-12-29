@@ -4,11 +4,9 @@
 
 **A drum sampler that blends four sounds on every pad.**
 
-![A dark window with a list of pads at the left, four coloured waveforms, a square pad for blending them, knobs for each layer and a keyboard below.](<1/media/st-sample-0.webp>)
+![A dark window with a list of pads at left, four coloured waveforms, a square blend pad with a dot, layer knobs and a keyboard.](<2/media/window.webp>)
 
-*Four kicks blended on one pad.*
-
-![The ST Sample window: a pad list, four layered waveforms with a blend square, and a keyboard along the bottom.](<1/media/st-sample.webp>)
+*Drag the dot in the coloured square to blend the pad's four layers.*
 
 For building your own kicks and snares out of layers. Load up to four samples on a pad, then drag one dot between them until the mix is right, and play the pad from whichever MIDI note you choose.
 
@@ -18,10 +16,10 @@ Sixteen pads have level, pan, choke groups and one-shot or gate playing. A few s
 
 ## Good for
 
-- Layering a deep kick with a click
-- A clap or snare made from several recordings
-- A quick kit from your own folder of one-shots
-- Comparing snares while a beat plays
+- Building kicks and snares from layers
+- Auditioning a folder of drum samples
+- Playing a kit as soon as it loads
+- Mapping pads to any MIDI note
 
 ## What it offers
 
@@ -30,6 +28,16 @@ Sixteen pads have level, pan, choke groups and one-shot or gate playing. A few s
 - Map notes by menu, dragging or Learn
 - 19 synthesised sounds and three kits
 - Undo, A/B and presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Pad 1 Blend X | Moves pad 1's blend toward the right-hand layers. |
+| Pad 1 Blend Y | Moves pad 1's blend toward the lower layers. |
+| Pad 1 A Pitch | Raises the pitch of layer A on pad 1. |
+| Pad 1 A Start | Starts layer A further into its sample. |
+| Pad 1 Pan | Moves pad 1 toward the right. |
 
 ## Facts
 
@@ -48,7 +56,7 @@ Sixteen pads have level, pan, choke groups and one-shot or gate playing. A few s
 | Looked at for what it does | A reviewer, version 0.2.7 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/st-sample`, revision 1 |
+| Package | `klang/st-sample`, revision 2 |
 
 ## Before it is installed
 

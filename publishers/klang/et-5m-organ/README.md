@@ -4,27 +4,27 @@
 
 **A home organ from 1965, with two keyboards and pedals.**
 
-![A dark red-brown console with three groups of tall cream tabs on top, a row of cream pointer knobs and two sustain tabs below, and a routing panel over a striped grille.](<2/media/window.webp>)
+![A dark red-brown console with three groups of tall cream tabs on top, a row of cream pointer knobs and two sustain tabs below, and a routing panel over a striped grille.](<3/media/window.webp>)
 
 *Stop tabs run along the top, volume and sustain in the middle, keyboard routing below.*
 
 For the warm, slightly reedy organ of an old living room or a small chapel. Tilt a few stop tabs, add tremolo or spring reverb, and play it with one keyboard or three.
 
-The circuits are modelled part by part, from the tone makers to the reverb spring. The upper keyboard, the lower one and the pedals have their own stops, and listen to their own MIDI channels or share one keyboard by a split.
+The circuits are modelled part by part, from the tone makers to the reverb spring. The upper keyboard, the lower one and the pedals have their own stops, and listen to their own MIDI channels or share one keyboard, split into parts.
 
 Notes can ring on after you let go, on the upper keyboard and the pedals. A knee lever and an expression pedal answer to MIDI.
 
 ## Hear it
 
-- **Parlour flutes**: [listen](<2/media/parlour-flutes.flac>), [the notes](<2/media/parlour-flutes.mid>). Pedal bass, chords and a flute melody from one split keyboard. Set to: 02\. Mellow Flute & Diapason, MIDI Mode Single-Keyboard Split.
-- **Reedy vibrato**: [listen](<2/media/reedy-vibrato.flac>), [the notes](<2/media/reedy-vibrato.mid>). Strings and oboe stops waver on a slow tune. Set to: 03\. Strings & Oboe Vibrato, MIDI Mode Single-Keyboard Split.
+- **Parlour flutes**: [listen](<3/media/parlour-flutes.flac>), [the notes](<3/media/parlour-flutes.mid>). Pedal bass, chords and a flute melody from one split keyboard. Set to: 02\. Mellow Flute & Diapason, MIDI Mode Single-Keyboard Split.
+- **Reedy vibrato**: [listen](<3/media/reedy-vibrato.flac>), [the notes](<3/media/reedy-vibrato.mid>). Strings and oboe stops waver on a slow tune. Set to: 03\. Strings & Oboe Vibrato, MIDI Mode Single-Keyboard Split.
 
 ## Good for
 
 - The warm organ of an old living room
 - Hymns and ballads for a small chapel
 - Vintage keyboard parts with spring reverb
-- Playing manuals and pedals from separate keyboards
+- Playing both keyboards and the pedals separately
 
 ## What it offers
 
@@ -64,7 +64,7 @@ Notes can ring on after you let go, on the upper keyboard and the pedals. A knee
 | Newer versions are looked for at | [github.com/yugen-tanaka/et-5m-organ](<https://github.com/yugen-tanaka/et-5m-organ>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 36 MB |
-| Package | `klang/et-5m-organ`, revision 2 |
+| Package | `klang/et-5m-organ`, revision 3 |
 
 ## Before it is installed
 
@@ -73,7 +73,7 @@ Notes can ring on after you let go, on the upper keyboard and the pedals. A knee
 ## Good to know
 
 - You hear the organ’s direct signal. The amplifier and cabinet of older versions were taken out, so add your own if you miss them.
-- The three keyboards can each listen to their own MIDI channel. With one keyboard, switch to Split.
+- The two keyboards and the pedals can each listen to their own MIDI channel. With one keyboard, switch to Split.
 
 ## Without an installer
 

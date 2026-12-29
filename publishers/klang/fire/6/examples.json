@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "2a593fe89f8e040b6ffeea7abcf61641f81e9648bf5bf3e810c8db29fabd1bf6",
+      "key": "00a865b45a59f9d0bebfacde2b794e18393ddbd660963723fb0238b82c2a426c",
+      "material": {
+        "name": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+        "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8",
+        "from": 0,
+        "seconds": 5.33
+      },
+      "format": "AU",
+      "nativeId": "61756678:46697265:57696e67",
+      "processor": "x86_64",
+      "gains": {
+        "before": -0.563,
+        "example": -8.305
+      },
+      "madeWith": "klang-feed 0.2.1"
+    },
+    {
+      "sha256": "b7f72a3a30e485f70700d1fe8ae6fda220f0016823f0546c581521d8731c48eb",
+      "key": "b28af87266800a41ff2a214defef9f5eef3ee64b38e6c72c1877b401f54cde2a",
+      "material": {
+        "name": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70.flac",
+        "sha256": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70",
+        "from": 0,
+        "seconds": 7.27
+      },
+      "format": "AU",
+      "nativeId": "61756678:46697265:57696e67",
+      "processor": "x86_64",
+      "gains": {
+        "before": -1.967,
+        "example": -2.119
+      },
+      "madeWith": "klang-feed 0.2.1"
+    }
+  ]
+}

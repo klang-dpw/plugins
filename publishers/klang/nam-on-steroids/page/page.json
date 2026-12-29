@@ -10,7 +10,7 @@
       "Loads neural amp models and cabinet responses",
       "Oversampling up to 32x",
       "Two chains for stereo",
-      "Many tone stack types, before or after the model",
+      "Many styles of tone controls, before or after the model",
       "Tuner and noise gate",
       "Presets with MIDI control"
     ],
@@ -21,7 +21,7 @@
       "Distortion"
     ],
     "notes": [
-      "Silent of any amp character until you load a model, which you get yourself.",
+      "It has no amp sound until you load a model, which you have to get yourself.",
       "High oversampling takes a lot of processor power.",
       "It asks GitHub for a newer version when its window opens, and there is no switch to turn that off."
     ],
@@ -68,7 +68,16 @@
   "links": {
     "website": null,
     "manual": null,
-    "source": "https://github.com/DLC86/NAM-Oversampler"
+    "source": "https://github.com/DLC86/NAM-Oversampler",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=-2hG_MEqobk",
+        "title": "The maker goes through every control and plays guitar through it",
+        "by": "The Tone Scientist",
+        "language": "it",
+        "start": 208
+      }
+    ]
   },
   "pictures": [
     {

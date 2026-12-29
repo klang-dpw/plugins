@@ -4,7 +4,7 @@
 
 **Tape colour, wow and flutter, and the damage of a badly stored reel.**
 
-![Two large tape reels and a tape head above a dark, rusty panel with red-rimmed knobs, two round level meters and a big knob lit with a red upside-down cross.](<3/media/window.webp>)
+![Two large tape reels and a tape head above a dark, rusty panel with red-rimmed knobs, two round level meters and a big knob lit with a red upside-down cross.](<4/media/window.webp>)
 
 *The big lit knob sets how unsteady the tape is, beneath the two reels.*
 
@@ -16,8 +16,13 @@ Four kinds of storage, from a studio closet to a hurricane, decide how the tape 
 
 ## Hear it
 
-- **Stored piano**: [without it](<3/media/stored-piano-before.flac>), [with it](<3/media/stored-piano.flac>). The piano's pitch drifts and its sound wears thin. Set to: Shame 1, Environment Hot Locker, Age 1, Input 0.7.
-- **Hissing guitar**: [without it](<3/media/hissing-guitar-before.flac>), [with it](<3/media/hissing-guitar.flac>). Tape hiss and a slight wobble join the guitar. Set to: Shame 0.2, Input 0.75, Hiss 0.4.
+- **Stored piano**: [without it](<4/media/stored-piano-before.flac>), [with it](<4/media/stored-piano.flac>). The piano's pitch drifts and its sound wears thin. Set to: Shame 1, Environment Hot Locker, Age 1, Input 0.7.
+- **Hissing guitar**: [without it](<4/media/hissing-guitar-before.flac>), [with it](<4/media/hissing-guitar.flac>). Tape hiss and a slight wobble join the guitar. Set to: Shame 0.2, Input 0.75, Hiss 0.4.
+
+## See it
+
+- [A short run of the tape machine on a full mix](<https://www.youtube.com/watch?v=PWO9IvaoiRU>), by Shameless Plugs
+- [A walk through the tape types, knobs and environments](<https://www.youtube.com/watch?v=Vd3Z1sgbfXA>), by Mr Cru2 (Mr\_Cru2)
 
 ## Good for
 
@@ -64,7 +69,7 @@ Four kinds of storage, from a studio closet to a hurricane, decide how the tape 
 | Newer versions are looked for at | [github.com/erosmarcello/The-Kiss-of-Shame-Rev2](<https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 243 MB |
-| Package | `klang/kiss-of-shame`, revision 3 |
+| Package | `klang/kiss-of-shame`, revision 4 |
 
 ## Before it is installed
 

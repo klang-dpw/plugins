@@ -1,0 +1,355 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/open-compressor",
+  "revision": 5,
+  "product": {
+    "name": "Open Compressor",
+    "maker": "Hamelatoire",
+    "tagline": "A compressor with two views and a history of what it turns down.",
+    "summary": "For evening out vocals, gluing drums or blending in a squashed copy. A few knobs cover most jobs, and the curve and history show how much the level is being turned down.",
+    "description": "An advanced view adds knee, detection, stereo link, lookahead and an external sidechain with its own filter. The simple view tells you if a hidden setting is changed.\n\nIt works in mono or stereo, has factory presets to start from, and lets you save your own.",
+    "features": [
+      "Simple and advanced views",
+      "Soft knee and ratios up to infinity",
+      "Auto release and auto makeup",
+      "Sidechain input with high-pass",
+      "Lookahead up to 10 ms",
+      "Wet and dry mix"
+    ],
+    "categories": [
+      "Compressor",
+      "Dynamics"
+    ],
+    "notes": [
+      "It can check for newer versions once a day. This is off unless you turn it on in the Updates menu."
+    ],
+    "goodFor": [
+      "Evening out an uneven vocal take",
+      "Gluing a drum kit together",
+      "Blending a squashed copy under drums"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Lets louder sounds through before compression starts."
+      },
+      {
+        "name": "Ratio",
+        "does": "Holds back more of whatever passes the threshold."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before the level drops."
+      },
+      {
+        "name": "Release",
+        "does": "Takes longer to let the level back up."
+      },
+      {
+        "name": "Makeup",
+        "does": "Raises the level after compression."
+      },
+      {
+        "name": "Mix",
+        "does": "Gives more of the compressed sound, less of the dry."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hamelatoire-plugins.github.io/open-compressor/",
+    "manual": null,
+    "source": "https://github.com/hamelatoire-plugins/open-compressor"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hamelatoire-plugins/open-compressor/blob/v0.7.0/COPYING"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "ef14d66e99c1db3e2ad9730c75f4fcd2fa38399fa7b42eac7ff69198ec3e3087",
+      "bytes": 46774,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1472,
+      "height": 900,
+      "alt": "A dark window with a blue transfer curve at the left, an orange gain reduction graph in the middle and level meters at the right. Below are six round knobs and two on/off switches.",
+      "caption": "The curve and the orange history show how much the level is turned down.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    },
+    {
+      "sha256": "c92ae63fa4a84d57de13fb9a1b499ec8f271b7a8e757e3176814fe5162f1446c",
+      "bytes": 56824,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1472,
+      "height": 900,
+      "alt": "A dark window with the compression curve, orange gain reduction over a grey wave, and two rows of knobs.",
+      "caption": "The Advanced view adds knee, lookahead, stereo link and a sidechain filter.",
+      "credit": "Hamelatoire (GPL-3.0)"
+    },
+    {
+      "sha256": "ede4d003fbe4e3ca316526e6da49d27b8cd73fb2d23ac57b4a0b81ad33013633",
+      "bytes": 679851,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "d368f572baf7a585e41eb305a6a9e418584b1a6756e8e525c5f23ed79a16250b",
+      "bytes": 787328,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Squashed studio kit",
+      "alt": "The room swells up between the hits.",
+      "plugin": "Open Compressor",
+      "version": "0.7.0",
+      "settings": "Threshold -40 dB, Ratio 20:1, Attack 1 ms, Release 60 ms, Makeup 22 dB",
+      "matched": true,
+      "before": "ede4d003fbe4e3ca316526e6da49d27b8cd73fb2d23ac57b4a0b81ad33013633",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "602006635",
+            "name": "Threshold",
+            "value": 0.33337500000000003,
+            "says": "-40.0 dB"
+          },
+          {
+            "id": "108285963",
+            "name": "Ratio",
+            "value": 0.835375,
+            "says": "20:1"
+          },
+          {
+            "id": "740224584",
+            "name": "Attack",
+            "value": 0.24825,
+            "says": "1.00 ms"
+          },
+          {
+            "id": "1090594823",
+            "name": "Release",
+            "value": 0.38525,
+            "says": "60.0 ms"
+          },
+          {
+            "id": "1065963785",
+            "name": "Makeup",
+            "value": 0.9445,
+            "says": "22.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f6d70:486d6c74"
+      }
+    },
+    {
+      "sha256": "7c54bbdc090e6c29a7b64340967b31e46fa2ec21e2b0f45d2605b5f4a69707b3",
+      "bytes": 349100,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "5dc1b6382c13a9b65476d37077634f6b883de6293bc0d54be4e3ae0643c9b029",
+      "bytes": 416909,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Evened vocal",
+      "alt": "Breaths and quiet words come up to the loud ones.",
+      "plugin": "Open Compressor",
+      "version": "0.7.0",
+      "settings": "Threshold -40 dB, Ratio 8:1, Attack 2 ms, Release 60 ms, Makeup 22 dB",
+      "matched": true,
+      "before": "7c54bbdc090e6c29a7b64340967b31e46fa2ec21e2b0f45d2605b5f4a69707b3",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "602006635",
+            "name": "Threshold",
+            "value": 0.33337500000000003,
+            "says": "-40.0 dB"
+          },
+          {
+            "id": "108285963",
+            "name": "Ratio",
+            "value": 0.650875,
+            "says": "8.0:1"
+          },
+          {
+            "id": "740224584",
+            "name": "Attack",
+            "value": 0.29725,
+            "says": "2.00 ms"
+          },
+          {
+            "id": "1090594823",
+            "name": "Release",
+            "value": 0.38525,
+            "says": "60.0 ms"
+          },
+          {
+            "id": "1065963785",
+            "name": "Makeup",
+            "value": 0.9445,
+            "says": "22.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f6d70:486d6c74"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.7.0",
+    "tag": "v0.7.0",
+    "publishedAt": "2026-12-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Open Compressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Compressor.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 21107986,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.hamelatoire.compressor",
+            "name": "Open Compressor",
+            "plugin": "Open Compressor"
+          }
+        ]
+      },
+      {
+        "name": "Compressor.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 21973435,
+        "reportedVersion": "0.7.0",
+        "components": [
+          {
+            "nativeId": "61756678:436f6d70:486d6c74",
+            "name": "Open Compressor",
+            "plugin": "Open Compressor"
+          }
+        ]
+      },
+      {
+        "name": "Compressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 21107986,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "48616d656c61746f697265436f6d7072",
+            "name": "Open Compressor",
+            "plugin": "Open Compressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 38655331,
+          "sha256": "f2c529c3fb708664376d7122a4cce05a7c3de4080630e8035b72c9c5b8d1db1e",
+          "url": "https://github.com/hamelatoire-plugins/open-compressor/releases/download/v0.7.0/open-compressor-plugins-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Compressor.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Compressor.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Compressor.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hamelatoire-plugins/open-compressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hamelatoire-plugins/open-compressor"
+      }
+    ]
+  }
+}

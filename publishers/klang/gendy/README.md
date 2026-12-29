@@ -4,15 +4,15 @@
 
 **A synth whose waveform wanders a little with every cycle.**
 
-![A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.](<4/media/window.webp>)
+![A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.](<5/media/window.webp>)
 
 *Watch the points of the waveform; the dot in the pink field sets how far they drift.*
 
-![A colourful window with a grid: sources such as LFO, envelope and velocity on the left, targets along the top, dots where they meet.](<4/media/more-1.webp>)
+![A colourful window with a grid: sources such as LFO, envelope and velocity on the left, targets along the top, dots where they meet.](<5/media/more-1.webp>)
 
 *What moves what: put a dot where a source meets a target.*
 
-![Six small copies of the window in different colours, from sky blue to dark, white, orange and purple.](<4/media/more-2.webp>)
+![Six small copies of the window in different colours, from sky blue to dark, white, orange and purple.](<5/media/more-2.webp>)
 
 *Six colour themes come with it.*
 
@@ -24,8 +24,13 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 
 ## Hear it
 
-- **Breathing pad**: [listen](<4/media/breathing-pad.flac>), [the notes](<4/media/breathing-pad.mid>). The tone shifts slightly while each chord is held. Set to: Attack 600 ms, Release 3 s, Evolution 55%.
-- **Breaking apart**: [listen](<4/media/breaking-apart.flac>), [the notes](<4/media/breaking-apart.mid>). A held fifth roughens as the wave wanders further. Set to: Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy.
+- **Breathing pad**: [listen](<5/media/breathing-pad.flac>), [the notes](<5/media/breathing-pad.mid>). The tone shifts slightly while each chord is held. Set to: Attack 600 ms, Release 3 s, Evolution 55%.
+- **Breaking apart**: [listen](<5/media/breaking-apart.flac>), [the notes](<5/media/breaking-apart.mid>). A held fifth roughens as the wave wanders further. Set to: Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy.
+
+## See it
+
+- [Presets play while points, walks and barriers are changed](<https://www.youtube.com/watch?v=V3UkVUlkzYE>), by SpaceKidLabs
+- [Modulation is patched on its own page, then the sound list opens](<https://www.youtube.com/watch?v=6pOduDPGoPM>), by SpaceKidLabs
 
 ## Good for
 
@@ -73,12 +78,12 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 | Newer versions are looked for at | [github.com/SpacekidLabs/gendy](<https://github.com/SpacekidLabs/gendy>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/gendy`, revision 4 |
+| Package | `klang/gendy`, revision 5 |
 
 ## Good to know
 
 - When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears.
-- In some hosts that lock plugins in, the presets you save there may not show up in other programs.
+- Some music programs wall plugins off, so presets you save there may not show up in other programs.
 - An open window keeps drawing even when nothing plays, and costs some processor.
 
 ## Without an installer

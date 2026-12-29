@@ -4,24 +4,24 @@
 
 **A dynamic equalizer that reacts frequency by frequency.**
 
-![A dark graph with a yellow curve that follows small ripples over a grey and purple spectrum.](<5/media/more-1.webp>)
+![A dark graph with a yellow curve that follows small ripples over a grey and purple spectrum.](<6/media/more-1.webp>)
 
 *Its bands react to the spectrum in fine detail, as the ripples on the curve show.*
 
-![A nearly black graph with a thick orange curve over thin coloured band curves and four coloured dots, a frequency scale below and a small toolbar on top.](<5/media/window.webp>)
+![A nearly black graph with a thick orange curve over thin coloured band curves and four coloured dots, a frequency scale below and a small toolbar on top.](<6/media/window.webp>)
 
 *Each coloured dot is a band, and the orange line is their combined curve.*
 
-A linear-phase equalizer whose dynamic bands work inside the spectrum, taming resonances where they appear instead of turning down the whole band.
+For a voice, a drum or a dense mix with notes that stick out. A band turns down only the part of the spectrum that gets too loud, and leaves its neighbours alone.
 
-ZL Spectrum Equalizer looks like its sibling, but its dynamics run in the frequency domain. A dynamic band follows each part of the spectrum on its own, so a harsh note can be controlled while its neighbours stay untouched.
+ZL Spectrum Equalizer works its dynamics frequency by frequency. A dynamic band follows each part of the spectrum on its own, so a harsh note can be controlled while its neighbours stay untouched.
 
 Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing and tilt decide how surgical it is and how much latency it adds.
 
 ## Hear it
 
-- **Tamed rock mix**: [without it](<5/media/tamed-rock-mix-before.flac>), [with it](<5/media/tamed-rock-mix.flac>). The harsh upper middle steps back where it sticks out. Set to: Band 1: 3 kHz, dynamic, up to -18 dB.
-- **Softer cymbals**: [without it](<5/media/softer-cymbals-before.flac>), [with it](<5/media/softer-cymbals.flac>). The bright edge of the cymbals is held back. Set to: Band 1: high shelf at 5 kHz, dynamic, up to -20 dB.
+- **Tamed rock mix**: [without it](<6/media/tamed-rock-mix-before.flac>), [with it](<6/media/tamed-rock-mix.flac>). The harsh upper middle steps back where it sticks out. Set to: Band 1: 3 kHz, dynamic, up to -18 dB.
+- **Softer cymbals**: [without it](<6/media/softer-cymbals-before.flac>), [with it](<6/media/softer-cymbals.flac>). The bright edge of the cymbals is held back. Set to: Band 1: high shelf at 5 kHz, dynamic, up to -20 dB.
 
 ## See it
 
@@ -33,7 +33,7 @@ Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing an
 - Taming harsh notes on bright vocals
 - Controlling ringing on drums
 - Calming resonances in a dense mix
-- Precise linear-phase tone shaping
+- Shaping tone without shifting its phase
 
 ## What it offers
 
@@ -68,7 +68,7 @@ Use it on bright vocals, ringing drums and dense mixes. Resolution, smoothing an
 | Newer versions are looked for at | [github.com/ZL-Audio/ZLSpectrumEqualizer](<https://github.com/ZL-Audio/ZLSpectrumEqualizer>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/zl-spectrum-equalizer`, revision 5 |
+| Package | `klang/zl-spectrum-equalizer`, revision 6 |
 
 ## Before it is installed
 

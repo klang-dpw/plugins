@@ -4,11 +4,11 @@
 
 **Draw boxes on the spectrum, and give each its own delay.**
 
-![A dark window with a column of numbered coloured regions at the left, a large spectrum split by vertical borders with coloured dots, and pitch, freeze and blur settings for one region below.](<4/media/window.webp>)
+![A dark window with a column of numbered coloured regions at the left, a large spectrum split by vertical borders with coloured dots, and pitch, freeze and blur settings for one region below.](<5/media/window.webp>)
 
 *Each coloured region on the spectrum has its own settings, shown below for the chosen one.*
 
-For echoes that only some of the sound gets. Draw a box around the highs, the melody or the noise under it, and send just that through delay, dirt and reverb.
+For echoes on just one part of a sound. Draw a box around the highs, the melody or the noise under it, and send just that through delay, dirt and reverb.
 
 Up to eight boxes work at once. How high you draw one matters too: it can keep only the peaks that rise into it, or only what lies beneath them, so a tune and its background can go separate ways.
 
@@ -16,8 +16,12 @@ Inside the loop of a delay each repeat can climb an octave, get dirtier or slide
 
 ## Hear it
 
-- **Echoed line**: [without it](<4/media/echoed-line-before.flac>), [with it](<4/media/echoed-line.flac>). Echoes answer the line from side to side. Set to: Region 1: 300 Hz to 6 kHz, delay -3 dB, feedback -6 dB.
-- **Smeared drums**: [without it](<4/media/smeared-drums-before.flac>), [with it](<4/media/smeared-drums.flac>). The hits blur into a cloud that hangs behind the beat. Set to: Region 1: up to 12 kHz, blur 1.5 s, delay 0 dB, reverb send -3 dB.
+- **Echoed line**: [without it](<5/media/echoed-line-before.flac>), [with it](<5/media/echoed-line.flac>). Echoes answer the line from side to side. Set to: Region 1: 300 Hz to 6 kHz, delay -3 dB, feedback -6 dB.
+- **Smeared drums**: [without it](<5/media/smeared-drums-before.flac>), [with it](<5/media/smeared-drums.flac>). The hits blur into a cloud that hangs behind the beat. Set to: Region 1: up to 12 kHz, blur 1.5 s, delay 0 dB, reverb send -3 dB.
+
+## See it
+
+- [Boxes are drawn on the spectrum and given gating, pitch and delay](<https://www.youtube.com/watch?v=oR_kEVNZ6RA>), by Olivier Doaré
 
 ## Good for
 
@@ -63,7 +67,7 @@ Inside the loop of a delay each repeat can climb an octave, get dirtier or slide
 | Newer versions are looked for at | [github.com/odoare/SpectralDede](<https://github.com/odoare/SpectralDede>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/spectral-dede`, revision 4 |
+| Package | `klang/spectral-dede`, revision 5 |
 
 ## Before it is installed
 
@@ -72,7 +76,7 @@ Inside the loop of a delay each repeat can climb an octave, get dirtier or slide
 ## Good to know
 
 - It is young: this is version 0.2.
-- At the default settings it works about 43 ms behind, which your program makes up for in playback. Its Live engine keeps up, but does without pitch, freeze and blur.
+- At the default settings it works about 43 ms behind, which your program makes up for in playback. Its Live engine avoids that delay, but has no pitch, freeze or blur.
 - In your plugin list it is called SpectralDede.
 
 ## Without an installer

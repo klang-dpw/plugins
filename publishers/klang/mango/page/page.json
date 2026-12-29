@@ -46,7 +46,21 @@
   "links": {
     "website": "https://fx-mechanics.com",
     "manual": null,
-    "source": "https://github.com/odoare/Mango"
+    "source": "https://github.com/odoare/Mango",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Jsm9x_oHtCg",
+        "title": "Eight effect lanes are sequenced and switched as the pattern runs",
+        "by": "Olivier Doaré",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=AdjKamlrQMo",
+        "title": "A pattern is built lane by lane from an empty sequencer",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

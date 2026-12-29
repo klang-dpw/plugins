@@ -1,0 +1,474 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/asd-4op",
+  "revision": 2,
+  "product": {
+    "name": "asd.4op",
+    "maker": "ASD.303",
+    "tagline": "A four-operator FM synth that shows you how its sound is put together.",
+    "summary": "For basses, bells, pads and plucks made by letting four oscillators shape each other. The screen always shows how they are wired and which are sounding, so FM is easier to follow and to learn.",
+    "description": "Choose one of eleven ways to connect the operators, give each a wave or draw up to 64 harmonics, and drag the curves of its envelope. Envelopes and the LFO can run in time with the song.\n\nEach voice has a filter with drive, and a matrix lets velocity, aftertouch and the wheels move the sound. Unison makes it wide, a shaper makes it rough, and 63 presets give you places to start.",
+    "features": [
+      "Four operators in eleven algorithms",
+      "Drawn harmonics and band-limited waves",
+      "Envelopes with curves and tempo loops",
+      "Filter per voice, LFO with drawn steps, pitch envelope",
+      "Unison, shaper, spread",
+      "63 presets, each saved as a small file"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [
+      "This is a beta, so expect some bugs.",
+      "On a Mac it needs macOS 14 or newer.",
+      "The maker says the VST3 has not yet been tried by hand in a DAW."
+    ],
+    "goodFor": [
+      "Learning how FM synthesis fits together",
+      "Bells and plucks with clear attacks",
+      "Basses with a rough edge",
+      "Pads that shift while they hold"
+    ],
+    "controls": [
+      {
+        "name": "Algorithm",
+        "does": "Steps through the eleven ways of wiring the four operators."
+      },
+      {
+        "name": "B Level",
+        "does": "Raises operator B, which brightens the tone when B modulates."
+      },
+      {
+        "name": "B Coarse",
+        "does": "Moves operator B to a higher multiple of the note."
+      },
+      {
+        "name": "B Feedback",
+        "does": "Feeds more of operator B back into itself."
+      },
+      {
+        "name": "A Attack",
+        "does": "Makes operator A take longer to reach full level."
+      },
+      {
+        "name": "A Release",
+        "does": "Lets operator A ring longer after you let go."
+      },
+      {
+        "name": "Filter Frequency",
+        "does": "Raises the point where the voice filter acts."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://asd303.dev",
+    "manual": "https://github.com/asd-303/asd.4op/blob/v0.1.0/docs/features.md",
+    "source": "https://github.com/asd-303/asd.4op"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/asd-303/asd.4op/blob/v0.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DM Sans",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Fira Sans",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "c68f5b1b9cdd99867eb46bffdee4a794e26057dc1e5767e64e15e20d0cee0b89",
+      "bytes": 68760,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1120,
+      "alt": "A black window with four round operators wired together at the left, a lime green envelope curve at the top right and two rows of knobs.",
+      "caption": "The diagram at the left shows how the four operators are wired together.",
+      "credit": "ASD.303 (GPL-3.0)"
+    },
+    {
+      "sha256": "3406fd3c8dfbb672a576bf5eeed6ed23d1dd330d109dfa63bc744f10fe8ad289",
+      "bytes": 79256,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1120,
+      "alt": "The same black window showing a tall repeating green wave, with knobs for glide, time, volume, tone and spread below.",
+      "caption": "The green line draws the wave of the whole sound.",
+      "credit": "ASD.303 (GPL-3.0)"
+    },
+    {
+      "sha256": "6d7251747a670ed057e147c93879e63fb4295fd669ec5b4c1641b7c5cd1880fa",
+      "bytes": 67452,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1120,
+      "alt": "The black window's filter page with a green envelope curve, filter type boxes and knobs for frequency, resonance, drive and envelope.",
+      "caption": "The curve shows how the filter envelope rises and falls over each note.",
+      "credit": "ASD.303 (GPL-3.0)"
+    },
+    {
+      "sha256": "f346cd595964c73ee50f3206efb721607fe8b068c6ecf3874ebcb631f3dcacb8",
+      "bytes": 650777,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "FM bells",
+      "alt": "Each high note rings and fades on its own.",
+      "plugin": "asd.4op",
+      "version": "0.1.0",
+      "settings": "B Coarse x7, B Level -8 dB, A Sustain 0 %, A Decay 3 s, A Release 2 s, B Decay 1.5 s",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "8",
+            "name": "B Coarse",
+            "value": 6.998,
+            "says": "x7"
+          },
+          {
+            "id": "10",
+            "name": "B Level",
+            "value": 0.398125,
+            "says": "-8.0 dB"
+          },
+          {
+            "id": "6",
+            "name": "A Sustain",
+            "value": 0.0025,
+            "says": "0 %"
+          },
+          {
+            "id": "5",
+            "name": "A Decay",
+            "value": 0.622375,
+            "says": "3.00 s"
+          },
+          {
+            "id": "7",
+            "name": "A Release",
+            "value": 0.56225,
+            "says": "2.00 s"
+          },
+          {
+            "id": "12",
+            "name": "B Decay",
+            "value": 0.523375,
+            "says": "1.50 s"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:41346f70:41736433"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "1486a9bfc73eab2fa500169565f35fae4c077d34871a14f1eaebadc2994084c4",
+      "bytes": 211216,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 329143,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Growling FM bass",
+      "alt": "Short hard notes with a rough edge.",
+      "plugin": "asd.4op",
+      "version": "0.1.0",
+      "settings": "B Coarse x1, B Level -3 dB, B Feedback 45 %, B Sustain 60 %, A Decay 300 ms",
+      "matched": true,
+      "before": null,
+      "notes": "562c5e7c49a3cceb209c39283c8833e5cf8cbeaeb3e0cd1d8f724a02a7efef50",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "8",
+            "name": "B Coarse",
+            "value": 0.998,
+            "says": "x1"
+          },
+          {
+            "id": "10",
+            "name": "B Level",
+            "value": 0.708,
+            "says": "-3.0 dB"
+          },
+          {
+            "id": "15",
+            "name": "B Feedback",
+            "value": 0.45,
+            "says": "45 %"
+          },
+          {
+            "id": "13",
+            "name": "B Sustain",
+            "value": 0.599875,
+            "says": "60 %"
+          },
+          {
+            "id": "5",
+            "name": "A Decay",
+            "value": 0.34996350000000004,
+            "says": "300.0 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:41346f70:41736433"
+      }
+    },
+    {
+      "sha256": "562c5e7c49a3cceb209c39283c8833e5cf8cbeaeb3e0cd1d8f724a02a7efef50",
+      "bytes": 229,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "ccb427f74237fce24a0df1a9619f3526d0867e2c7065df255146aedd705fd713",
+      "bytes": 387438,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Slow FM pad",
+      "alt": "The tone brightens slowly inside each chord.",
+      "plugin": "asd.4op",
+      "version": "0.1.0",
+      "settings": "A Attack 400 ms, A Sustain 80 %, A Release 1.5 s, B Attack 2 s, B Sustain 70 %",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "4",
+            "name": "A Attack",
+            "value": 0.376060375,
+            "says": "400.0 ms"
+          },
+          {
+            "id": "6",
+            "name": "A Sustain",
+            "value": 0.799875,
+            "says": "80 %"
+          },
+          {
+            "id": "7",
+            "name": "A Release",
+            "value": 0.523375,
+            "says": "1.50 s"
+          },
+          {
+            "id": "11",
+            "name": "B Attack",
+            "value": 0.56225,
+            "says": "2.00 s"
+          },
+          {
+            "id": "13",
+            "name": "B Sustain",
+            "value": 0.700125,
+            "says": "70 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:41346f70:41736433"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "asd.4op",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "asd.4op.clap",
+        "format": "CLAP",
+        "minimumMacos": "14.0",
+        "bytes": 8299716,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "dev.asd303.4op",
+            "name": "asd.4op",
+            "plugin": "asd.4op"
+          }
+        ]
+      },
+      {
+        "name": "asd.4op.component",
+        "format": "AU",
+        "minimumMacos": "14.0",
+        "bytes": 9323547,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:41346f70:41736433",
+            "name": "asd.4op",
+            "plugin": "asd.4op"
+          }
+        ]
+      },
+      {
+        "name": "asd.4op.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.0",
+        "bytes": 9527700,
+        "reportedVersion": "0.1.0",
+        "components": [
+          {
+            "nativeId": "83db10f63b975a92863c08aae6d60678",
+            "name": "asd.4op",
+            "plugin": "asd.4op"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3828921,
+          "sha256": "986cdd8df7733cd6c49cb6ee19bf2a721a351ff8e8f849d79fd3dd395ebab397",
+          "url": "https://github.com/asd-303/asd.4op/releases/download/v0.1.0/asd.4op-macOS-AU.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3372183,
+          "sha256": "d79b8917879d67c6e836f8e94c0996a24038d332884ca4b063ceccd5a3144cc0",
+          "url": "https://github.com/asd-303/asd.4op/releases/download/v0.1.0/asd.4op-macOS-CLAP.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 3888913,
+          "sha256": "9fcea822d817bcd592ba9aa48a8f1f19cc5e31543645e60100148192a28d1e89",
+          "url": "https://github.com/asd-303/asd.4op/releases/download/v0.1.0/asd.4op-macOS-VST3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "asd.4op.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "asd.4op.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "asd.4op.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.1.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/asd-303/asd.4op",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/asd-303/asd.4op"
+      }
+    ]
+  }
+}

@@ -5,7 +5,7 @@
     "maker": "Yuguen Organ (ゆうげんオルガン)",
     "tagline": "A home organ from 1965, with two keyboards and pedals.",
     "summary": "For the warm, slightly reedy organ of an old living room or a small chapel. Tilt a few stop tabs, add tremolo or spring reverb, and play it with one keyboard or three.",
-    "description": "The circuits are modelled part by part, from the tone makers to the reverb spring. The upper keyboard, the lower one and the pedals have their own stops, and listen to their own MIDI channels or share one keyboard by a split.\n\nNotes can ring on after you let go, on the upper keyboard and the pedals. A knee lever and an expression pedal answer to MIDI.",
+    "description": "The circuits are modelled part by part, from the tone makers to the reverb spring. The upper keyboard, the lower one and the pedals have their own stops, and listen to their own MIDI channels or share one keyboard, split into parts.\n\nNotes can ring on after you let go, on the upper keyboard and the pedals. A knee lever and an expression pedal answer to MIDI.",
     "features": [
       "44 upper keys, 44 lower keys and 13 pedals",
       "Ten stops in all",
@@ -21,13 +21,13 @@
     ],
     "notes": [
       "You hear the organ’s direct signal. The amplifier and cabinet of older versions were taken out, so add your own if you miss them.",
-      "The three keyboards can each listen to their own MIDI channel. With one keyboard, switch to Split."
+      "The two keyboards and the pedals can each listen to their own MIDI channel. With one keyboard, switch to Split."
     ],
     "goodFor": [
       "The warm organ of an old living room",
       "Hymns and ballads for a small chapel",
       "Vintage keyboard parts with spring reverb",
-      "Playing manuals and pedals from separate keyboards"
+      "Playing both keyboards and the pedals separately"
     ],
     "controls": [
       {

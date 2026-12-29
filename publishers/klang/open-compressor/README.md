@@ -2,13 +2,13 @@
 
 # Open Compressor
 
-**Even out a track, and watch the level being turned down.**
+**A compressor with two views and a history of what it turns down.**
 
-![A dark window with a blue transfer curve at the left, an orange gain reduction graph in the middle and level meters at the right. Below are six round knobs and two on/off switches.](<4/media/window.webp>)
+![A dark window with a blue transfer curve at the left, an orange gain reduction graph in the middle and level meters at the right. Below are six round knobs and two on/off switches.](<5/media/window.webp>)
 
 *The curve and the orange history show how much the level is turned down.*
 
-![A dark window with the compression curve, orange gain reduction over a grey wave, and two rows of knobs.](<4/media/more-1.webp>)
+![A dark window with the compression curve, orange gain reduction over a grey wave, and two rows of knobs.](<5/media/more-1.webp>)
 
 *The Advanced view adds knee, lookahead, stereo link and a sidechain filter.*
 
@@ -20,8 +20,8 @@ It works in mono or stereo, has factory presets to start from, and lets you save
 
 ## Hear it
 
-- **Parallel squashed kit**: [without it](<4/media/parallel-squashed-kit-before.flac>), [with it](<4/media/parallel-squashed-kit.flac>). Quieter details of the kit rise under the hits. Set to: Threshold -40 dB, Ratio 20:1, Attack 1 ms, Release 100 ms, Mix 55%.
-- **Evened vocal**: [without it](<4/media/evened-vocal-before.flac>), [with it](<4/media/evened-vocal.flac>). Loud and soft words come closer in level. Set to: Threshold -32 dB, Ratio 5:1, Auto release On.
+- **Squashed studio kit**: [without it](<5/media/squashed-studio-kit-before.flac>), [with it](<5/media/squashed-studio-kit.flac>). The room swells up between the hits. Set to: Threshold -40 dB, Ratio 20:1, Attack 1 ms, Release 60 ms, Makeup 22 dB.
+- **Evened vocal**: [without it](<5/media/evened-vocal-before.flac>), [with it](<5/media/evened-vocal.flac>). Breaths and quiet words come up to the loud ones. Set to: Threshold -40 dB, Ratio 8:1, Attack 2 ms, Release 60 ms, Makeup 22 dB.
 
 ## Good for
 
@@ -65,7 +65,7 @@ It works in mono or stereo, has factory presets to start from, and lets you save
 | Newer versions are looked for at | [github.com/hamelatoire-plugins/open-compressor](<https://github.com/hamelatoire-plugins/open-compressor>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 64 MB |
-| Package | `klang/open-compressor`, revision 4 |
+| Package | `klang/open-compressor`, revision 5 |
 
 ## Before it is installed
 

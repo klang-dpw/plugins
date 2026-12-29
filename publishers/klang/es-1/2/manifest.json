@@ -1,0 +1,360 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/es-1",
+  "revision": 2,
+  "product": {
+    "name": "ES 1",
+    "maker": "Claude Henchoz",
+    "tagline": "A clean two-oscillator analog-style synth with one control per job.",
+    "summary": "For basses, leads, pads and plucks without menus to dig through. The whole synth is on one orderly panel in light or dark, and it can open patch files and banks in the .sy1 format of a well-known free synth.",
+    "description": "Two oscillators and a sub go through one of five filters, with FM, ring modulation, sync and a thick detune when you want more. A scope in the header shows the shape of what you are playing.\n\nA drive, phaser and compressor section, equalizer, tempo delay, chorus and arpeggiator finish the sound. The 64 factory programs carry the names of household gadgets from the 1970s.",
+    "features": [
+      "Two oscillators, sub, FM, ring modulation and sync",
+      "Five filter types with saturation",
+      "Poly, mono and legato, up to 32 voices and unison",
+      "Effects, equalizer, delay, chorus and arpeggiator",
+      "Imports and saves .sy1 patches and banks",
+      "64 factory programs"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer"
+    ],
+    "notes": [
+      "VST3 only.",
+      "An early version (0.4)."
+    ],
+    "goodFor": [
+      "Analog style basses, leads and plucks",
+      "Learning subtractive synthesis on one panel",
+      "Opening .sy1 patches and banks",
+      "Arpeggios locked to your song"
+    ],
+    "controls": [
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter for a brighter sound."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the frequencies around the filter cutoff."
+      },
+      {
+        "name": "Osc Mix",
+        "does": "Shifts the balance from oscillator 1 toward oscillator 2."
+      },
+      {
+        "name": "Sub Level",
+        "does": "Adds more of the sub oscillator underneath."
+      },
+      {
+        "name": "Saturation",
+        "does": "Saturates the filter for a rougher tone."
+      },
+      {
+        "name": "Unison Detune",
+        "does": "Spreads the unison voices further apart in pitch."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/claudehenchoz/es1/blob/v0.4.2/README.md",
+    "source": "https://github.com/claudehenchoz/es1"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/claudehenchoz/es1/blob/v0.4.2/LICENSE",
+      "https://github.com/claudehenchoz/es1/blob/v0.4.2/THIRD_PARTY_LICENSES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Aileron",
+        "licence": "CC0-1.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "eb9065a084cce90076320c63d78ae33ee4aa2d3ff003f1f474e5319fcd36422c",
+      "bytes": 95786,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1419,
+      "height": 997,
+      "alt": "A synth panel split diagonally into light and dark halves, with labelled boxes of small knobs, switches and sliders and a waveform display on top.",
+      "caption": "Each labelled box does one job; the scope at the top shows the wave.",
+      "credit": "Claude Henchoz (GPL-3.0)"
+    },
+    {
+      "sha256": "1b34e07c6ec5c609012de6ad54820a5e0206a60e1dd815ce309ce2f4671c7ee9",
+      "bytes": 285493,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 470204,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Round synth bass",
+      "alt": "A low line with the sub oscillator underneath.",
+      "plugin": "ES 1",
+      "version": "0.4.2",
+      "settings": "Cutoff 350 Hz, Sub Level 70, Delay Off, Chorus Off",
+      "matched": true,
+      "before": null,
+      "notes": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3528617",
+            "name": "Cutoff",
+            "value": 0.45225,
+            "says": "350 Hz"
+          },
+          {
+            "id": "2097679557",
+            "name": "Sub Level",
+            "value": 0.699875,
+            "says": "70"
+          },
+          {
+            "id": "818871277",
+            "name": "Delay On",
+            "value": 0,
+            "says": "Off"
+          },
+          {
+            "id": "786250132",
+            "name": "Chorus On",
+            "value": 0,
+            "says": "Off"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "4553312d456c656b74726f6e53796e31"
+      }
+    },
+    {
+      "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "bytes": 240,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "760f47ffc1b45ef2a1632e566daebff72020238809d66d52d87d1d14621df074",
+      "bytes": 818313,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Detuned synth pad",
+      "alt": "Wide chords that swell in slowly.",
+      "plugin": "ES 1",
+      "version": "0.4.2",
+      "settings": "Amp Attack 600 ms, Amp Release 1.5 s, Cutoff 2.5 kHz, Unison On, Unison Detune 25 ct",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1896459555",
+            "name": "Amp Attack",
+            "value": 0.6485,
+            "says": "600 ms"
+          },
+          {
+            "id": "426656908",
+            "name": "Amp Release",
+            "value": 0.5760000000000001,
+            "says": "1.50 s"
+          },
+          {
+            "id": "3528617",
+            "name": "Cutoff",
+            "value": 0.7345,
+            "says": "2.50 kHz"
+          },
+          {
+            "id": "1306937230",
+            "name": "Unison",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1210986024",
+            "name": "Unison Detune",
+            "value": 0.47725,
+            "says": "25.0 ct"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "4553312d456c656b74726f6e53796e31"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "9839e98e8dbcbe7f4cc7c911ac0b96877d90e841a64885f832e25c4d969d6d02",
+      "bytes": 782084,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Arpeggiated chords",
+      "alt": "Held chords turn into a running pattern.",
+      "plugin": "ES 1",
+      "version": "0.4.2",
+      "settings": "Arp On, Arp Beat 1/16, Arp Range 2 oct, Amp Release 200 ms, Delay Mix 30",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "738256831",
+            "name": "Arp On",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "794817942",
+            "name": "Arp Beat",
+            "value": 0.7777777910232544,
+            "says": "1/16"
+          },
+          {
+            "id": "1031705437",
+            "name": "Arp Range",
+            "value": 0.3333333432674408,
+            "says": "2 oct"
+          },
+          {
+            "id": "426656908",
+            "name": "Amp Release",
+            "value": 0.344375,
+            "says": "200 ms"
+          },
+          {
+            "id": "1762687502",
+            "name": "Delay Mix",
+            "value": 0.299875,
+            "says": "30"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "4553312d456c656b74726f6e53796e31"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.4.2",
+    "tag": "v0.4.2",
+    "publishedAt": "2026-10-31",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ES 1",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ES 1.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 3481727,
+        "reportedVersion": "0.4.2",
+        "components": [
+          {
+            "nativeId": "4553312d456c656b74726f6e53796e31",
+            "name": "ES 1",
+            "plugin": "ES 1"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 1774221,
+          "sha256": "d2231c156b0ff2ca80ba35de42881dc07337bf02f2947baaf544a6abf6aba105",
+          "url": "https://github.com/claudehenchoz/es1/releases/download/v0.4.2/ES1-0.4.2-macos-universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ES 1.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.4.2",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/claudehenchoz/es1",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/claudehenchoz/es1"
+      }
+    ]
+  }
+}

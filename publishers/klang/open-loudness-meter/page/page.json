@@ -4,10 +4,10 @@
     "name": "Open Loudness Meter",
     "maker": "Hamelatoire",
     "tagline": "A loudness meter that shows where your mix sits against a target.",
-    "summary": "For getting a mix or a podcast to the right level before you send it out. It reads momentary, short term and whole programme loudness, the loudness range and the true peak.",
-    "description": "Pick a target for streaming or broadcast, and the readings and history graph are drawn against it.\n\nIt can also set an output gain so the programme lands on the target. The sound passes through with no added delay. It keeps measuring while its window is closed, so long programmes are counted whole.",
+    "summary": "For getting a mix or a podcast to the right level before you send it out. It reads momentary, short term and whole program loudness, the loudness range and the true peak.",
+    "description": "Pick a target for streaming or broadcast, and the readings and history graph are drawn against it.\n\nIt can also set an output gain so the program lands on the target. The sound passes through with no added delay. It keeps measuring while its window is closed, so long programs are counted whole.",
     "features": [
-      "Momentary, short term and integrated loudness",
+      "Momentary, short-term and whole-program loudness",
       "Loudness range and true peak",
       "History graph up to 5 minutes",
       "Targets for streaming and broadcast",
@@ -25,7 +25,7 @@
       "Checking a mix before you send it out",
       "Getting a podcast to the right level",
       "Meeting a broadcast or streaming loudness target",
-      "Measuring a long programme from start to end"
+      "Measuring a long program from start to end"
     ],
     "controls": [
       {

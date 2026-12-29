@@ -4,7 +4,7 @@
     "name": "ATMD",
     "maker": "Audio Tools",
     "tagline": "A fat three-oscillator mono synth in a wooden case.",
-    "summary": "For round, heavy bass and leads that glide from note to note. It recreates a classic American mono synth of 1970, with three oscillators running into its well-loved ladder filter.",
+    "summary": "For round, heavy bass and leads that glide from note to note. It recreates a classic American mono synth of 1970, with three oscillators running into its ladder filter.",
     "description": "The controls read from left to right, as the sound travels: oscillators, mixer, filter and loudness. Push the mixer and the filter starts to saturate; turn up its emphasis and it whistles on its own.\n\nThe third oscillator can wobble the pitch or filter instead of sounding. Extra settings add more voices, unison, delay and reverb.",
     "features": [
       "Three oscillators, six waveforms each",

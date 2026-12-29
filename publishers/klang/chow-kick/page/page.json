@@ -4,7 +4,7 @@
     "name": "ChowKick",
     "maker": "chowdsp",
     "tagline": "A kick drum synthesizer built from an old drum machine circuit.",
-    "summary": "A dedicated kick drum instrument that shapes a pulse and sends it through a tuned resonant filter, the way early drum machines did.",
+    "summary": "For kicks tuned to your song, and bass lines played with a kick drum. Shape a pulse, tune the filter that rings as the drum, and take the sound from soft to hard.",
     "description": "ChowKick models how the circuit makes the sound. A pulse with adjustable width, decay and noise hits a resonant filter, and the filter rings as the drum. The two displays show pulse and filter as you tune them.\n\nFollow the keyboard to play bass lines, or fix the pitch for a steady kick. Bounce, tone and tightness take it from soft to hard.",
     "features": [
       "Pulse shaper with noise",
@@ -19,10 +19,10 @@
       "Drums"
     ],
     "notes": [
-      "The publisher's installer also places a tuning library in the system Library. The plugin runs without them, and the catalog does not install them."
+      "Its maker’s installer also adds a tuning library to the system Library. The plugin runs without that library, and installing from here leaves it out."
     ],
     "goodFor": [
-      "Kicks built like an early drum machine",
+      "Kicks with the sound of an early drum machine",
       "Bass lines that follow the keyboard",
       "Tuning a kick to your song"
     ],
@@ -37,7 +37,7 @@
       },
       {
         "name": "Damping",
-        "does": "Damps the ringing of the filter more."
+        "does": "Makes the ringing die away sooner."
       },
       {
         "name": "Tight",

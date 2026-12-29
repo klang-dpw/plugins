@@ -4,7 +4,7 @@
 
 **A simple equalizer with a lot of air.**
 
-![A worn blue panel with five large knobs in blue, green, red, orange and yellow, a sixth yellow High Boost knob with a column of small lamps, and red switches along the bottom.](<2/media/window.webp>)
+![A worn blue panel with five large knobs in blue, green, red, orange and yellow, a sixth yellow High Boost knob with a column of small lamps, and red switches along the bottom.](<3/media/window.webp>)
 
 *Five band knobs stand in a row, with High Boost and its starting points at the right.*
 
@@ -16,8 +16,13 @@ Mastering turns the knobs in small, even steps. Keep Gain makes up for the chang
 
 ## Hear it
 
-- **Airy voice**: [without it](<2/media/airy-voice-before.flac>), [with it](<2/media/airy-voice.flac>). The top of the voice opens up. Set to: Type High 0.6, Gain High 0.8.
-- **Rock lift**: [without it](<2/media/rock-lift-before.flac>), [with it](<2/media/rock-lift.flac>). More weight below and more sheen above. Set to: Gain 40 Hz 0.75, Gain 640 Hz 0.3, Type High 0.4, Gain High 0.7.
+- **Airy voice**: [without it](<3/media/airy-voice-before.flac>), [with it](<3/media/airy-voice.flac>). The top of the voice opens up. Set to: Type High 0.6, Gain High 0.8.
+- **Rock lift**: [without it](<3/media/rock-lift-before.flac>), [with it](<3/media/rock-lift.flac>). More weight below and more sheen above. Set to: Gain 40 Hz 0.75, Gain 640 Hz 0.3, Type High 0.4, Gain High 0.7.
+
+## See it
+
+- [The bands and the high boost are turned one after another](<https://www.youtube.com/watch?v=xJIRVjSKv90>), by UPROAR 24
+- [A walk through the bands and switches while a song plays](<https://www.youtube.com/watch?v=k7F2YSTFXMk>), by Lykaon
 
 ## Good for
 
@@ -62,7 +67,7 @@ Mastering turns the knobs in small, even steps. Keep Gain makes up for the chang
 | Newer versions are looked for at | [github.com/apresta/luftikus](<https://github.com/apresta/luftikus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 17 MB |
-| Package | `klang/luftikus`, revision 2 |
+| Package | `klang/luftikus`, revision 3 |
 
 ## Before it is installed
 

@@ -4,15 +4,20 @@
 
 **Draw your own distortion curve and hear it immediately.**
 
-![A dark window with a large grid marked In and Out, crossed by a straight magenta line from corner to corner, and a row of knobs and switches below.](<2/media/window.webp>)
+![A dark window with a large grid marked In and Out, crossed by a straight magenta line from corner to corner, and a row of knobs and switches below.](<3/media/window.webp>)
 
 *The line in the grid is the curve; here it is still straight, so nothing is distorted.*
 
-A waveshaper with a graph editor: add points, bend the lines between them and turn any curve into a distortion.
+For distortion you can see, drawn as a line from input to output. Leave it straight and nothing happens; bend it and harmonics appear. Each half of the wave can have its own shape.
 
 Wolf Shaper shows distortion for what it is: a line from input to output. Leave it straight and nothing happens. Bend it and harmonics appear, with the shape visible while you work.
 
 Bipolar mode shapes the positive and negative halves separately, warp controls deform the whole curve, and both can be automated for movement.
+
+## See it
+
+- [The curve is bent into new shapes and the knobs are turned](<https://www.youtube.com/watch?v=_heJfmHwaQM>), by FREE PLUGINS FREE
+- [A spoken walk through the curve editor beside an oscilloscope](<https://www.youtube.com/watch?v=2NViimz9Tnw>), by unfa🇺🇦
 
 ## Good for
 
@@ -58,7 +63,7 @@ Bipolar mode shapes the positive and negative halves separately, warp controls d
 | Newer versions are looked for at | [github.com/wolf-plugins/wolf-shaper](<https://github.com/wolf-plugins/wolf-shaper>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 2 MB |
-| Package | `klang/wolf-shaper`, revision 2 |
+| Package | `klang/wolf-shaper`, revision 3 |
 
 ## Before it is installed
 

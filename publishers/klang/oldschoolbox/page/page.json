@@ -22,7 +22,7 @@
     "notes": [
       "It needs macOS 15 or later.",
       "Its patterns start with your song, or with Play in its window. Notes play it too: channels 1 and 2 are the two basses, and any other channel but 16 is the drums.",
-      "It opens with only the kick to be heard. Turn off the S beside Kick for the rest.",
+      "It opens with only the kick playing. To hear the rest, turn off the S button beside Kick.",
       "It is made for loud music. Turn it down before the first beat.",
       "It asks GitHub for a newer version when its window opens."
     ],

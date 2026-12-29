@@ -4,7 +4,7 @@
 
 **Correct a sung line by hand, note by note, on a piano roll.**
 
-![A pale and dark green window with a waveform strip on top, a piano roll of white and orange note shapes with pitch lines in the middle, and sliders for the chosen note below.](<2/media/window.webp>)
+![A pale and dark green window with a waveform strip on top, a piano roll of white and orange note shapes with pitch lines in the middle, and sliders for the chosen note below.](<3/media/window.webp>)
 
 *Drag the notes on the piano roll; the sliders below shape the one you chose.*
 
@@ -47,7 +47,7 @@ If you would rather not go note by note, it can pull everything towards a scale,
 | Newer versions are looked for at | [github.com/ColemanSWE/kielo](<https://github.com/ColemanSWE/kielo>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/kielo`, revision 2 |
+| Package | `klang/kielo`, revision 3 |
 
 ## Before it is installed
 
@@ -55,7 +55,7 @@ If you would rather not go note by note, it can pull everything towards a scale,
 
 ## Good to know
 
-- For one voice at a time, without reverb or backing.
+- Give it one voice at a time, with no reverb or backing music.
 - The recording is saved in your project, about 14 MB for each minute.
 - If you move the clip or change the tempo, capture it again.
 - No Audio Unit, so Logic Pro and GarageBand can’t load it.

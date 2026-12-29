@@ -4,7 +4,7 @@
     "name": "Spectral Dédé",
     "maker": "FX-Mechanics",
     "tagline": "Draw boxes on the spectrum, and give each its own delay.",
-    "summary": "For echoes that only some of the sound gets. Draw a box around the highs, the melody or the noise under it, and send just that through delay, dirt and reverb.",
+    "summary": "For echoes on just one part of a sound. Draw a box around the highs, the melody or the noise under it, and send just that through delay, dirt and reverb.",
     "description": "Up to eight boxes work at once. How high you draw one matters too: it can keep only the peaks that rise into it, or only what lies beneath them, so a tune and its background can go separate ways.\n\nInside the loop of a delay each repeat can climb an octave, get dirtier or slide in pitch. A delay can follow your tempo, or be tuned by the notes you play. The dry sound stays whole, and the boxes are added on top of it.",
     "features": [
       "Up to eight regions, drawn by hand",
@@ -21,7 +21,7 @@
     ],
     "notes": [
       "It is young: this is version 0.2.",
-      "At the default settings it works about 43 ms behind, which your program makes up for in playback. Its Live engine keeps up, but does without pitch, freeze and blur.",
+      "At the default settings it works about 43 ms behind, which your program makes up for in playback. Its Live engine avoids that delay, but has no pitch, freeze or blur.",
       "In your plugin list it is called SpectralDede."
     ],
     "goodFor": [
@@ -60,7 +60,15 @@
   "links": {
     "website": null,
     "manual": "https://github.com/odoare/SpectralDede/blob/v0.2.1/readme.md",
-    "source": "https://github.com/odoare/SpectralDede"
+    "source": "https://github.com/odoare/SpectralDede",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=oR_kEVNZ6RA",
+        "title": "Boxes are drawn on the spectrum and given gating, pitch and delay",
+        "by": "Olivier Doaré",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

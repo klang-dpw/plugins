@@ -4,7 +4,7 @@
 
 **A string machine with a small synth, sampled strings and a choir beside it.**
 
-![A brown panel with a cream preset display at the top, rows of orange knobs for the string machine, an envelope graph and help text at the right, and a keyboard below.](<2/media/window.webp>)
+![A brown panel with a cream preset display at the top, rows of orange knobs for the string machine, an envelope graph and help text at the right, and a keyboard below.](<3/media/window.webp>)
 
 *Each row is one stage of the string machine; the buttons on top open the other parts.*
 
@@ -16,13 +16,13 @@ An arpeggiator or a 32-step sequencer can play any of them, and two effects fini
 
 ## Hear it
 
-- **String machine**: [listen](<2/media/string-machine.flac>), [the notes](<2/media/string-machine.mid>). A slow tune moving over held string voices. Set to: Chai Strings.
-- **Choir and celli**: [listen](<2/media/choir-and-celli.flac>), [the notes](<2/media/choir-and-celli.mid>). Voices and low strings on four long chords. Set to: Choir + Celli.
-- **Plucked strings**: [listen](<2/media/plucked-strings.flac>), [the notes](<2/media/plucked-strings.mid>). A light broken pattern with air around each note. Set to: Pizzicato.
+- **String machine**: [listen](<3/media/string-machine.flac>), [the notes](<3/media/string-machine.mid>). A slow tune moving over held string voices. Set to: Chai Strings.
+- **Choir and celli**: [listen](<3/media/choir-and-celli.flac>), [the notes](<3/media/choir-and-celli.mid>). Voices and low strings on four long chords. Set to: Choir + Celli.
+- **Plucked strings**: [listen](<3/media/plucked-strings.flac>), [the notes](<3/media/plucked-strings.mid>). A light broken pattern with air around each note. Set to: Pizzicato.
 
 ## Good for
 
-- Warm string pads with a 1970s manner
+- Warm string pads in a 1970s manner
 - A choir underneath slow chords
 - Plucked string patterns
 - Splitting strings and synth across the keyboard
@@ -65,7 +65,7 @@ An arpeggiator or a 32-step sequencer can play any of them, and two effects fini
 | Newer versions are looked for at | [github.com/Michi71/ChaiLatte](<https://github.com/Michi71/ChaiLatte>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 592 MB |
-| Package | `klang/chai-latte`, revision 2 |
+| Package | `klang/chai-latte`, revision 3 |
 
 ## Good to know
 

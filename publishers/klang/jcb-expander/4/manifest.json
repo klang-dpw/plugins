@@ -1,0 +1,330 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-expander",
+  "revision": 4,
+  "product": {
+    "name": "JCBExpander",
+    "maker": "Coeval",
+    "tagline": "An expander for pulling down bleed and noise between the notes.",
+    "summary": "For cleaning up drum microphones, vocals or anything with spill, more gently than a gate. You set how far the quiet parts drop, how soft the knee is and how quickly it moves.",
+    "description": "The detector can listen through high and low pass filters or to an external sidechain. Up to 10 ms of lookahead keeps transients whole.\n\nDelta lets you hear only what is being removed, and a soft clipper sits on the output. Two settings can be compared with A/B.",
+    "features": [
+      "Threshold, ratio, range and soft knee",
+      "Attack, hold and release",
+      "Filtered or external sidechain",
+      "Lookahead up to 10 ms",
+      "Delta listening",
+      "Output soft clipper"
+    ],
+    "categories": [
+      "Dynamics",
+      "Effects"
+    ],
+    "notes": [
+      "The greyed buttons for oversampling, dual mono, mid/side and MIDI are not built yet.",
+      "Needs macOS 12 or later.",
+      "Its tooltips are in Spanish or English; a button switches between them."
+    ],
+    "goodFor": [
+      "Lowering spill between drum hits",
+      "Quieting noise between sung lines",
+      "Cleanup that is gentler than a gate",
+      "Checking what gets removed from a track"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raises the level below which the sound is pulled down."
+      },
+      {
+        "name": "Ratio",
+        "does": "Pulls quiet parts down more steeply."
+      },
+      {
+        "name": "Range",
+        "does": "Turned towards zero, limits how far quiet parts can drop."
+      },
+      {
+        "name": "Attack",
+        "does": "Makes the expander react more slowly at the start of hits."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the expander change back more slowly."
+      },
+      {
+        "name": "Hold",
+        "does": "Holds longer after each hit before pulling down."
+      },
+      {
+        "name": "Knee",
+        "does": "Softens the bend around the threshold."
+      },
+      {
+        "name": "DELTA-LISTEN",
+        "does": "Plays only what is being removed."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBExpander"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBExpander/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "5745365045b5f9f425b98879ede8d93c3ca77a6ff58814c53aedffeafc46f420",
+      "bytes": 93978,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2520,
+      "height": 720,
+      "alt": "A wide purple and teal strip with four knobs and three smaller ones at the left, a level display with a white transfer curve in the middle and five timing knobs at the right.",
+      "caption": "The white line in the middle shows how quiet parts are lowered, over the moving level.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "615875843fadb748f2ecc2aa6fc56cc11cd891b66de4f7054968990eb413094e",
+      "bytes": 663979,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The ringing between the hits drops away.",
+      "plugin": "JCBExpander",
+      "version": "1.0.1",
+      "settings": "Threshold -28, Ratio 4 : 1, Range -18 dB, Release 120 ms",
+      "matched": false,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "93418227",
+            "name": "Threshold",
+            "value": 0.5333333611488342,
+            "says": "-28.0"
+          },
+          {
+            "id": "466068751",
+            "name": "Ratio",
+            "value": 0.07692307978868484,
+            "says": "4.0 : 1"
+          },
+          {
+            "id": "608614022",
+            "name": "Range",
+            "value": 0.8199999928474426,
+            "says": "-18.0 dB"
+          },
+          {
+            "id": "96186783",
+            "name": "Release",
+            "value": 0.21980860829353333,
+            "says": "120 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4532:436f6556"
+      }
+    },
+    {
+      "sha256": "bac44eb8f7282b0d66890bc69e90083dc3c99cd362061b2fe4ad6d7e9f509f41",
+      "bytes": 260427,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "lezaarth (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "374e61144491d8d4a0965bd5f0a147d4080d9eef1ddd19d32223397fa8296b7e",
+      "bytes": 225580,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Tighter tabla",
+      "alt": "Each stroke stands alone, with less tail behind it.",
+      "plugin": "JCBExpander",
+      "version": "1.0.1",
+      "settings": "Threshold -24, Ratio 8 : 1, Range -24 dB, Release 60 ms",
+      "matched": false,
+      "before": "bac44eb8f7282b0d66890bc69e90083dc3c99cd362061b2fe4ad6d7e9f509f41",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "93418227",
+            "name": "Threshold",
+            "value": 0.6000000238418579,
+            "says": "-24.0"
+          },
+          {
+            "id": "466068751",
+            "name": "Ratio",
+            "value": 0.1794871836900711,
+            "says": "8.0 : 1"
+          },
+          {
+            "id": "608614022",
+            "name": "Range",
+            "value": 0.7599999904632568,
+            "says": "-24.0 dB"
+          },
+          {
+            "id": "96186783",
+            "name": "Release",
+            "value": 0.13389502465724945,
+            "says": "60.0 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4532:436f6556"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2025-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBExpander",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBExpander.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 22518549,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f4532:436f6556",
+            "name": "JCBExpander",
+            "plugin": "JCBExpander"
+          }
+        ]
+      },
+      {
+        "name": "JCBExpander.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 23146822,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4532",
+            "name": "JCBExpander",
+            "plugin": "JCBExpander"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 32628014,
+          "sha256": "4de58d154d68ffa150251f8739fcbfbbeb77fffa967693ab28f2a91f10c936e3",
+          "url": "https://github.com/cjitter/JCBExpander/releases/download/v1.0.1/JCBExpander-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBExpander.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBExpander.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBExpander",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBExpander"
+      }
+    ]
+  }
+}

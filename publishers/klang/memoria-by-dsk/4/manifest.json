@@ -1,0 +1,425 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/memoria-by-dsk",
+  "revision": 4,
+  "product": {
+    "name": "Memoria by DSK",
+    "maker": "DSK Music",
+    "tagline": "A piano wrapped in tape, rain and dust, that can also play by itself.",
+    "summary": "For lo-fi beats, sad film scenes and late evenings. One slider takes the piano from a clear studio to an old tape found in the attic, and rain, vinyl or a fireplace can join it.",
+    "description": "The piano is calculated and not sampled, and it can also be an upright, a music box, a vibraphone or an electric piano. Half pedalling works, and strings you don’t strike ring along.\n\nIf you don’t play, let the self-playing hands do it. They write a whole song in one of twenty styles, and you can drag it into your music program as MIDI or as sound.",
+    "features": [
+      "Eleven modelled instruments",
+      "One slider for age and memory",
+      "Tape, vinyl, rain, wind and fire",
+      "Writes songs in twenty styles",
+      "Drag the song out as MIDI or WAV",
+      "232 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling",
+      "Lo-fi"
+    ],
+    "notes": [
+      "The moving room is drawn by your graphics card. Choose a lower quality in Settings if the window feels slow.",
+      "The self-playing hands keep their own time and do not follow your song."
+    ],
+    "goodFor": [
+      "Lo-fi beats that need a worn piano",
+      "Sad or nostalgic film scenes",
+      "Late evenings with rain in the background",
+      "Song sketches when you don't play keys"
+    ],
+    "controls": [
+      {
+        "name": "Piano",
+        "does": "Chooses which of the eleven instruments you play."
+      },
+      {
+        "name": "Memory",
+        "does": "Ages the piano from a clear studio toward an old tape."
+      },
+      {
+        "name": "Tape",
+        "does": "Adds more of the tape character."
+      },
+      {
+        "name": "Vinyl",
+        "does": "Adds more record noise."
+      },
+      {
+        "name": "World",
+        "does": "Chooses rain, wind, fire or birds behind the piano."
+      },
+      {
+        "name": "World Level",
+        "does": "Makes the chosen background louder."
+      },
+      {
+        "name": "Space",
+        "does": "Puts the piano into more space."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.dskmusic.com/memoria/",
+    "manual": null,
+    "source": "https://github.com/dskmusic/memoria-by-dsk",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=ArPeOLJwNGY",
+        "title": "The piano plays by itself while the room and settings change",
+        "by": "DSK Music - Free VST",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/dskmusic/memoria-by-dsk/blob/v1.1.1/LICENSE",
+      "https://github.com/dskmusic/memoria-by-dsk/blob/v1.1.1/licenses/Orbitron-OFL.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Orbitron font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "50b82d1313c3b9f4d6489cde0a53176b63d69fa0312e94623cd81af1fa46f263",
+      "bytes": 103724,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "A dim painted room with an old piano and a sunlit window at top left, a coloured song map at top right, and dark blue panels of knobs above a long keyboard.",
+      "caption": "The slider under the room goes from Present to Memory; the song map sits beside it.",
+      "credit": "DSK Music (GPL-3.0)"
+    },
+    {
+      "sha256": "f63130c1f05393dc536e16d5535ab7661b3c52bd09a422ec4d9686bb4050c05b",
+      "bytes": 77086,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 800,
+      "alt": "A dark blue window with a long list of preset names, moods on the left and tags along the bottom.",
+      "caption": "Its presets can be searched by mood, category and tag.",
+      "credit": "DSK Music (GPL-3.0)"
+    },
+    {
+      "sha256": "3a20245fc9ff6e00f3cb25e09001a81e626809cfeacd66fa369b7c252d513be3",
+      "bytes": 761952,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 493714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clear piano",
+      "alt": "A slow tune on the piano without age or background.",
+      "plugin": "Memoria by DSK",
+      "version": "1.1.1",
+      "settings": "Memory 0, Tape 0, Vinyl 0, Hands Off",
+      "matched": true,
+      "before": null,
+      "notes": "19ed3719063f1d270deb1002e6bb80812b1eb2b0a21553f4817a96b38485ca42",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1069726977",
+            "name": "Memory",
+            "value": 0,
+            "says": "0.0000000"
+          },
+          {
+            "id": "3552546",
+            "name": "Tape",
+            "value": 0,
+            "says": "0.0000000"
+          },
+          {
+            "id": "112213102",
+            "name": "Vinyl",
+            "value": 0,
+            "says": "0.0000000"
+          },
+          {
+            "id": "99044836",
+            "name": "Hands",
+            "value": 0,
+            "says": "Off"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4d6d7261:44736b6d"
+      }
+    },
+    {
+      "sha256": "19ed3719063f1d270deb1002e6bb80812b1eb2b0a21553f4817a96b38485ca42",
+      "bytes": 210,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "61e604bf0fc908375726f5a6edc5a2f9b3f795e08fe32b57ad6c40bc4ed914c9",
+      "bytes": 1248243,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 493714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Attic and rain",
+      "alt": "The same tune, now aged, with rain behind it.",
+      "plugin": "Memoria by DSK",
+      "version": "1.1.1",
+      "settings": "Memory 0.8, Tape 0.6, World Rain, World Level 0.5, Hands Off",
+      "matched": true,
+      "before": null,
+      "notes": "19ed3719063f1d270deb1002e6bb80812b1eb2b0a21553f4817a96b38485ca42",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1069726977",
+            "name": "Memory",
+            "value": 0.800000011920929,
+            "says": "0.8000000"
+          },
+          {
+            "id": "3552546",
+            "name": "Tape",
+            "value": 0.6000000238418579,
+            "says": "0.6000000"
+          },
+          {
+            "id": "113318802",
+            "name": "World",
+            "value": 1,
+            "says": "Rain"
+          },
+          {
+            "id": "1305257111",
+            "name": "World Level",
+            "value": 0.5,
+            "says": "0.5000000"
+          },
+          {
+            "id": "99044836",
+            "name": "Hands",
+            "value": 0,
+            "says": "Off"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4d6d7261:44736b6d"
+      }
+    },
+    {
+      "sha256": "2afddf284f996065fd0e67443ff0c0489fb81c727b52e5fd9f87885ca0aa28c9",
+      "bytes": 667575,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Music box",
+      "alt": "High single notes, each left to ring.",
+      "plugin": "Memoria by DSK",
+      "version": "1.1.1",
+      "settings": "Piano Music Box, Hands Off",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "106659145",
+            "name": "Piano",
+            "value": 9,
+            "says": "Music Box"
+          },
+          {
+            "id": "99044836",
+            "name": "Hands",
+            "value": 0,
+            "says": "Off"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4d6d7261:44736b6d"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Memoria by DSK",
+        "kind": "instrument",
+        "presets": {
+          "count": 232,
+          "names": [
+            "Hazy Notes",
+            "Washed Letter",
+            "Warm Morning",
+            "Faded Hours",
+            "Tape Memories",
+            "Washed Hours",
+            "Slow Tapes",
+            "Faded Loop",
+            "Bedroom Loop",
+            "Washed Loop",
+            "Late Night Postcards",
+            "Bedroom Notes",
+            "Borrowed Loop",
+            "Sunday Hours",
+            "Hazy Morning",
+            "Washed Drive",
+            "Hazy Postcards",
+            "Tape Postcards",
+            "Slow Hours",
+            "Bedroom Hours",
+            "Borrowed Drive",
+            "Muffled Thoughts",
+            "Hushed Keys",
+            "Cotton Hands"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Memoria by DSK.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 16045709,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756d75:4d6d7261:44736b6d",
+            "name": "Memoria by DSK",
+            "plugin": "Memoria by DSK"
+          }
+        ]
+      },
+      {
+        "name": "Memoria by DSK.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 16099045,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb44736b6d4d6d7261",
+            "name": "Memoria by DSK",
+            "plugin": "Memoria by DSK"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5797933,
+          "sha256": "b5355e0607dc9c0da0bc4e883ec5014ea22c21f49d93aa71dc065e1bd913b499",
+          "url": "https://github.com/dskmusic/memoria-by-dsk/releases/download/v1.1.1/Memoria-by-DSK-macos-universal-au.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5785981,
+          "sha256": "ad73a86136f8684af23c21289e2a93ffde81c93266f2a11646aa72743f066e11",
+          "url": "https://github.com/dskmusic/memoria-by-dsk/releases/download/v1.1.1/Memoria-by-DSK-macos-universal-vst3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Memoria by DSK.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Memoria by DSK.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/dskmusic/memoria-by-dsk",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/dskmusic/memoria-by-dsk"
+      }
+    ]
+  }
+}

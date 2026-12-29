@@ -4,20 +4,20 @@
 
 **Huge, unusual spaces, with every stage of the reverb open to you.**
 
-![A dark grey window divided into panels for delays, diffusion, shelf EQ, input, routing and a mixer. It has many flat blue knobs, orange routing blocks and four small faders.](<4/media/window.webp>)
+![A dark grey window divided into panels for delays, diffusion, shelf EQ, input, routing and a mixer. It has many flat blue knobs, orange routing blocks and four small faders.](<5/media/window.webp>)
 
 *Each panel is one stage; Route shows their order and Mixer sets the levels.*
 
-An algorithmic reverb for huge and unusual spaces, with every stage of its delay network open to adjustment.
+For slow keys, guitars and lone notes that should bloom into a huge space, or a drone. Start from a preset and change one section at a time: the echoes, the diffusion, the late delays or the route between them.
 
-CloudReverb continues an admired open algorithm for lush, modulated reverb. A multitap delay and early diffusion feed up to a dozen late delay lines, each modulated and filtered, and the route between stages is yours to change.
+CloudReverb builds on an open algorithm for modulated reverb. A multitap delay and early diffusion feed up to a dozen late delay lines, each modulated and filtered, and the route between stages is yours to change.
 
-It rewards curiosity: small moves can turn a room into a drone. Start from a preset and change one section at a time.
+Small moves can turn a room into a drone.
 
 ## Hear it
 
-- **Slow variation**: [without it](<4/media/slow-variation-before.flac>), [with it](<4/media/slow-variation.flac>). The notes blur into a long cloud. Set to: LineDecay 25 s, MainOut -6 dB.
-- **Quiet aria**: [without it](<4/media/quiet-aria-before.flac>), [with it](<4/media/quiet-aria.flac>). The tail wavers as it moves. Set to: LineModAmount 2.5, LineModRate 2 Hz, MainOut -6 dB.
+- **Slow variation**: [without it](<5/media/slow-variation-before.flac>), [with it](<5/media/slow-variation.flac>). The notes blur into a long cloud. Set to: LineDecay 25 s, MainOut -6 dB.
+- **Quiet aria**: [without it](<5/media/quiet-aria-before.flac>), [with it](<5/media/quiet-aria.flac>). The tail wavers as it moves. Set to: LineModAmount 2.5, LineModRate 2 Hz, MainOut -6 dB.
 
 ## See it
 
@@ -66,7 +66,7 @@ It rewards curiosity: small moves can turn a room into a drone. Start from a pre
 | Newer versions are looked for at | [github.com/xunil-cloud/CloudReverb](<https://github.com/xunil-cloud/CloudReverb>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 19 MB |
-| Package | `klang/cloudreverb`, revision 4 |
+| Package | `klang/cloudreverb`, revision 5 |
 
 ## Before it is installed
 

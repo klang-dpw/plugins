@@ -4,11 +4,11 @@
 
 **An additive synthesizer with thirty-two sine waves on a mixing desk.**
 
-![A dark window with 32 narrow columns of small knobs in many colours, each ending in a bright level bar, and a row of main controls on top.](<4/media/window.webp>)
+![A dark window with 32 narrow columns of small knobs in many colours, each ending in a bright level bar, and a row of main controls on top.](<5/media/window.webp>)
 
 *Each numbered column is one harmonic, with its own knobs and level fader at the bottom.*
 
-Build a sound one harmonic at a time, each with its own level, tuning, envelope and movement. Good for organs, glassy pads and tones that slowly come apart into chords.
+For organs, glassy pads and tones that slowly come apart into chords. Build a sound one harmonic at a time, each with its own level, tuning, envelope and movement.
 
 An additive synthesizer usually hides its many parts. This one lays them out as a mixer: a channel for each harmonic, coloured by its interval, with the same controls on every strip.
 
@@ -16,9 +16,9 @@ Start with the tuning knobs. At one end every harmonic fits the note exactly and
 
 ## Hear it
 
-- **Drawbar walk**: [listen](<4/media/drawbar-walk.flac>), [the notes](<4/media/drawbar-walk.mid>). Full organ chords built from sine waves. Set to: Drawbar Organ.
-- **Glass singing**: [listen](<4/media/glass-singing.flac>), [the notes](<4/media/glass-singing.mid>). Slow chords with a glassy, moving tone. Set to: Glass Armonica.
-- **Little music box**: [listen](<4/media/little-music-box.flac>), [the notes](<4/media/little-music-box.mid>). High notes struck and left to ring. Set to: Music Box.
+- **Drawbar walk**: [listen](<5/media/drawbar-walk.flac>), [the notes](<5/media/drawbar-walk.mid>). Full organ chords built from sine waves. Set to: Drawbar Organ.
+- **Glass singing**: [listen](<5/media/glass-singing.flac>), [the notes](<5/media/glass-singing.mid>). Slow chords with a glassy, moving tone. Set to: Glass Armonica.
+- **Little music box**: [listen](<5/media/little-music-box.flac>), [the notes](<5/media/little-music-box.mid>). High notes struck and left to ring. Set to: Music Box.
 
 ## See it
 
@@ -70,7 +70,7 @@ Start with the tuning knobs. At one end every harmonic fits the note exactly and
 | Newer versions are looked for at | [github.com/benjamindehli/overtonium](<https://github.com/benjamindehli/overtonium>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/overtonium`, revision 4 |
+| Package | `klang/overtonium`, revision 5 |
 
 ## Good to know
 

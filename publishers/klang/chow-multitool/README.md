@@ -2,21 +2,21 @@
 
 # ChowMultiTool
 
-**Equalisers, a waveshaper and test tones, behind one menu.**
+**Equalizers, a waveshaper and test tones, behind one menu.**
 
-![A grey toolbar over a black grid. A white curve rises and falls between eight coloured round points, and a row of coloured band buttons runs along the bottom.](<6/media/window.webp>)
+![A grey toolbar over a black grid. A white curve rises and falls between eight coloured round points, and a row of coloured band buttons runs along the bottom.](<7/media/window.webp>)
 
 *The white curve shows the equalizer; each coloured point is a band you can drag.*
 
-![A grey window with a red curve that swings up and down, and a typed formula across the middle.](<6/media/more-1.webp>)
+![A grey window with a red curve that swings up and down, and a typed formula across the middle.](<7/media/more-1.webp>)
 
 *The waveshaper can take its curve from a formula you type.*
 
-![A dark graph with crossing blue curves and two orange bars at the split points.](<6/media/more-2.webp>)
+![A dark graph with crossing blue curves and two orange bars at the split points.](<7/media/more-2.webp>)
 
 *The band splitter shows where three bands meet, and how steeply.*
 
-A set of practical tools in one plugin: equalizers, a signal generator, a waveshaper, a band splitter and several precise filters.
+For the small jobs that rarely get a plugin of their own. Pick a tool from the menu: an equalizer, a waveshaper you draw, a band splitter, a signal generator or a precise filter.
 
 ChowMultiTool collects the small things that rarely justify their own plugin. Select a tool from the menu and the window becomes an equalizer, a drawable waveshaper, a test-tone generator or a band splitter.
 
@@ -24,14 +24,14 @@ It opens on its title page with no tool selected, so it does nothing until you a
 
 ## Hear it
 
-- **Dry groove**: [without it](<6/media/dry-groove-before.flac>), [with it](<6/media/dry-groove.flac>). Lows and highs are both lifted. Set to: Tool EQ, EQ Band 2 On/Off On, EQ Band 2 Type Low-Shelf, EQ Band 2 Gain 7 dB, EQ Band 6 On/Off On, EQ Band 6 Type High-Shelf.
-- **Folded bass**: [without it](<6/media/folded-bass-before.flac>), [with it](<6/media/folded-bass.flac>). The waveshaper gives the bass a rough, buzzing edge. Set to: Tool Waveshaper, Waveshaper Shape Fold Fuzz, Waveshaper Gain 6 dB.
-- **Filtered synth**: [without it](<6/media/filtered-synth-before.flac>), [with it](<6/media/filtered-synth.flac>). The highs close off and the cutoff rings. Set to: Tool SVF, SVF Cutoff 700 Hz, SVF Q 4.
+- **Dry groove**: [without it](<7/media/dry-groove-before.flac>), [with it](<7/media/dry-groove.flac>). The equalizer lifts the kick and opens the hats. Set to: Tool EQ, EQ Band 2 On/Off On, EQ Band 2 Gain 12 dB, EQ Band 6 On/Off On, EQ Band 6 Type High-Shelf, EQ Band 6 Gain 12 dB.
+- **Folded bass**: [without it](<7/media/folded-bass-before.flac>), [with it](<7/media/folded-bass.flac>). The waveshaper gives the bass a rough, buzzing edge. Set to: Tool Waveshaper, Waveshaper Shape Fold Fuzz, Waveshaper Gain 6 dB.
+- **Filtered synth**: [without it](<7/media/filtered-synth-before.flac>), [with it](<7/media/filtered-synth.flac>). The highs close off and the cutoff rings. Set to: Tool SVF, SVF Cutoff 700 Hz, SVF Q 4.
 
 ## See it
 
-- [A curve is drawn by hand and the equaliser bands fit themselves to it](<https://www.youtube.com/watch?v=QqK7k7NHpsw>), by Chowdhury DSP
-- [A silent tour of the equalisers, the waveshaper and the band splitter](<https://www.youtube.com/watch?v=42MhWM9lICQ>), by FREE PLUGINS FREE
+- [A curve is drawn by hand and the equalizer bands fit themselves to it](<https://www.youtube.com/watch?v=QqK7k7NHpsw>), by Chowdhury DSP
+- [A silent tour of the equalizers, the waveshaper and the band splitter](<https://www.youtube.com/watch?v=42MhWM9lICQ>), by FREE PLUGINS FREE
 
 ## Good for
 
@@ -77,7 +77,7 @@ It opens on its title page with no tool selected, so it does nothing until you a
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/ChowMultiTool](<https://github.com/Chowdhury-DSP/ChowMultiTool>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 72 MB |
-| Package | `klang/chow-multitool`, revision 6 |
+| Package | `klang/chow-multitool`, revision 7 |
 
 ## Without an installer
 

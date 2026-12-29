@@ -54,7 +54,15 @@
   "links": {
     "website": "https://www.dskmusic.com/infinitum/",
     "manual": null,
-    "source": "https://github.com/dskmusic/infinitum-by-dsk"
+    "source": "https://github.com/dskmusic/infinitum-by-dsk",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=UK26fsSMW30",
+        "title": "A tour of the landscapes, moods and main knobs as it plays",
+        "by": "DSK Music - Free VST",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

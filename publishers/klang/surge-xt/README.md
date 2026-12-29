@@ -4,24 +4,24 @@
 
 **A deep hybrid synthesizer with thousands of sounds, and its effects too.**
 
-![A busy grey and orange window with oscillator sliders at the left, filters and envelopes in the middle, a blue modulation row and an orange LFO with a wave below.](<4/media/window.webp>)
+![A busy grey and orange window with oscillator sliders at the left, filters and envelopes in the middle, a blue modulation row and an orange LFO with a wave below.](<5/media/window.webp>)
 
 *Oscillators are at the left, filters and envelopes in the middle, modulation along the bottom.*
 
-![A pale window with a black effect chooser reading Off on top, two columns of six orange knobs with empty grey labels, and an orange title bar.](<4/media/window-2.webp>)
+![A pale window with a black effect chooser reading Off on top, two columns of six orange knobs with empty grey labels, and an orange title bar.](<5/media/window-2.webp>)
 
 *The effects plugin: choose an effect in the box on top and its knobs fill in below.*
 
-A full-scale hybrid synthesizer with many oscillator types, filters, effects and modulators, plus a second plugin that offers its effects for any track.
+For designing a sound from the ground up, or picking one from a huge library. Layer or split two scenes, drag modulation where you want it, and use its effects on other tracks with a separate plugin.
 
-Surge XT is one of the most complete open instruments available. Two scenes, three oscillators each, a dozen synthesis methods, a wide choice of filters and an effects section that could be a product on its own. Modulation is assigned by dragging.
+Surge XT has two scenes with three oscillators each, a dozen synthesis methods, a wide choice of filters and a full effects section. Modulation is assigned by dragging.
 
 It comes with a huge library of patches and wavetables and supports microtuning and expressive controllers. Surge XT Effects puts the effects into a separate plugin.
 
 ## Hear it
 
-- **Wide saw pad**: [listen](<4/media/wide-saw-pad.flac>), [the notes](<4/media/wide-saw-pad.mid>). Stacked saws swell slowly into a room. Set to: A Osc 1 Unison Voices 7 voices, A Osc 1 Unison Detune 18 cents, A Amp EG Attack 600 ms, A Amp EG Release 1.5 s, FX A1 FX Type Reverb 2.
-- **Tearing sync lead**: [listen](<4/media/tearing-sync-lead.flac>), [the notes](<4/media/tearing-sync-lead.mid>). A hard-edged melody with echoes behind it. Set to: A Osc 1 Sync 19 semitones, FX A1 FX Type Delay.
+- **Wide saw pad**: [listen](<5/media/wide-saw-pad.flac>), [the notes](<5/media/wide-saw-pad.mid>). Stacked saws swell slowly into a room. Set to: A Osc 1 Unison Voices 7 voices, A Osc 1 Unison Detune 18 cents, A Amp EG Attack 600 ms, A Amp EG Release 1.5 s, FX A1 FX Type Reverb 2.
+- **Tearing sync lead**: [listen](<5/media/tearing-sync-lead.flac>), [the notes](<5/media/tearing-sync-lead.mid>). A hard-edged melody with echoes behind it. Set to: A Osc 1 Sync 19 semitones, FX A1 FX Type Delay.
 
 ## See it
 
@@ -78,7 +78,7 @@ It comes with a huge library of patches and wavetables and supports microtuning 
 | Newer versions are looked for at | [github.com/surge-synthesizer/releases-xt](<https://github.com/surge-synthesizer/releases-xt>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 185 MB |
-| Package | `klang/surge-xt`, revision 4 |
+| Package | `klang/surge-xt`, revision 5 |
 
 ## Without an installer
 

@@ -3,9 +3,9 @@
   "product": {
     "name": "Room Reverb",
     "maker": "ElephantDSP",
-    "tagline": "A natural-sounding room, with every control on one page.",
-    "summary": "A clear algorithmic reverb for mono and stereo sources, with separate early and late sections and a generous set of presets.",
-    "description": "Room Reverb lays its whole signal flow on one page: output levels, early reflections and the late reverb, each with labelled sliders and a lock for settings you want to keep while you browse presets.\n\nIt is an easy recommendation for someone learning reverb, and quick enough for someone who is not. A and B slots make comparisons simple.",
+    "tagline": "Early reflections and late reverb on one page, with a lock for each control.",
+    "summary": "For a close recording that needs a room around it, and for learning what a reverb does. Early reflections, late tail and levels are all in sight, and you can lock what you want to keep.",
+    "description": "Room Reverb lays its whole signal flow on one page: output levels, early reflections and the late reverb, each with labelled sliders and a lock for settings you want to keep while you browse presets.\n\nIt suits someone learning reverb, and is quick enough for someone who is not. A and B slots make comparisons simple.",
     "features": [
       "Separate early reflections and late reverb",
       "Mono and stereo input",

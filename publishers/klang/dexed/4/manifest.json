@@ -1,0 +1,337 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/dexed",
+  "revision": 4,
+  "product": {
+    "name": "Dexed",
+    "maker": "Digital Suburban",
+    "tagline": "The digital sound of the 1980s, six operators at a time.",
+    "summary": "For electric pianos, basses and bells with a digital edge. It opens the original cartridge files, shows all six operators at once, and can edit sounds on the original hardware over MIDI.",
+    "description": "Dexed recreates the FM synthesizer behind countless electric pianos, basses and bells. All six operators are visible on one panel, with their envelopes, levels and ratios, so you can finally see what a patch is doing.\n\nIt loads the classic cartridge files, and there are tens of thousands of them. Owners of the hardware can use it to edit and store sounds.",
+    "features": [
+      "Six-operator FM with all 32 algorithms",
+      "Loads and saves cartridge files",
+      "All operators on one screen",
+      "Choice of engine resolution",
+      "Microtuning support",
+      "Works as a hardware editor over MIDI"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Electric piano and bell sounds",
+      "Playing classic cartridge files",
+      "Seeing what an FM patch is doing",
+      "Editing hardware patches from the computer"
+    ],
+    "controls": [
+      {
+        "name": "Algorithm",
+        "does": "Chooses how the six operators feed one another."
+      },
+      {
+        "name": "OP2 Output Level",
+        "does": "Raises operator 2, which changes the tone where it modulates."
+      },
+      {
+        "name": "Feedback",
+        "does": "Feeds an operator back into itself for a rougher edge."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the output filter, letting more highs through."
+      },
+      {
+        "name": "Resonance",
+        "does": "Emphasises the output filter's edge more sharply."
+      },
+      {
+        "name": "Transpose",
+        "does": "Moves the whole patch up in pitch."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://asb2m10.github.io/dexed/",
+    "manual": null,
+    "source": "https://github.com/asb2m10/dexed",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=wSs1-020nNY",
+        "title": "Presets played while the keys and envelopes move",
+        "by": "artofdreammusic",
+        "language": null,
+        "start": 18
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/asb2m10/dexed/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "FM engine (music-synthesizer-for-android)",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "832a1288e9434c9eae05c07cee7d4907dd27faf94d5672947477df56d3bef40a",
+      "bytes": 215722,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1732,
+      "height": 1348,
+      "alt": "A brown panel with six identical operator blocks of knobs and teal envelope graphs, a lower strip with the logo, algorithm diagram and modulation knobs, and a keyboard underneath.",
+      "caption": "Six numbered blocks show every operator; the algorithm diagram below shows how they connect.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "c297bc015066ad3c481a5dabc3c7a138116adfcbffc920ce852b7785e1505b3a",
+      "bytes": 298299,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Soft keys",
+      "alt": "Seventh chords and melody on a patch built from two operator pairs.",
+      "plugin": "Dexed",
+      "version": "1.1.1",
+      "settings": "Algorithm 5, OP2 Output Level 68, OP4 Output Level 58, OP5 Output Level 0, OP6 Output Level 0, OP3 Eg Rate1 80",
+      "matched": true,
+      "before": null,
+      "notes": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "225490031",
+            "name": "Algorithm",
+            "value": 0.12903225421905518,
+            "says": "5"
+          },
+          {
+            "id": "385457138",
+            "name": "OP2 Output Level",
+            "value": 0.6868686676025391,
+            "says": "68"
+          },
+          {
+            "id": "643622576",
+            "name": "OP4 Output Level",
+            "value": 0.5858585834503174,
+            "says": "58"
+          },
+          {
+            "id": "772705295",
+            "name": "OP5 Output Level",
+            "value": 0,
+            "says": "0"
+          },
+          {
+            "id": "901788014",
+            "name": "OP6 Output Level",
+            "value": 0,
+            "says": "0"
+          },
+          {
+            "id": "250508573",
+            "name": "OP3 Eg Rate1",
+            "value": 0.808080792427063,
+            "says": "80"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:44657864:44475342"
+      }
+    },
+    {
+      "sha256": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "bytes": 329,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "4d2ed8e8a7c6a2a5a24fd99cd57c61ff13ce2f73210943344fd9f581934461e6",
+      "bytes": 449067,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Slow pad",
+      "alt": "Four long chords on a pad from the loaded cartridge.",
+      "plugin": "Dexed",
+      "version": "1.1.1",
+      "settings": "Slow3D Pad",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "Slow3D Pad",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44657864:44475342"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2026-11-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Dexed",
+        "kind": "instrument",
+        "presets": {
+          "count": 32,
+          "names": [
+            "Say Again.",
+            "LAURIE",
+            "Beatmehrdr",
+            "PHAROH",
+            "Chroma 5 Y",
+            "Lavitar  Y",
+            "SloSwl //Y",
+            "OB GenvivY",
+            "SAW EM UP",
+            "LFORez ++Y",
+            "ENCOUNTERS",
+            "Thunder  3",
+            "EchoEcho 3",
+            "-ANALOG 1-",
+            "P.ICE 25.1",
+            "FLEXI    4",
+            "ARP 2600",
+            "Arp+BuzzRs",
+            "TRW",
+            "MIRIDOR 1",
+            "DEVIL TACK",
+            "RUMBLE   1",
+            "CASCADE 21",
+            "C,D,Eb,F"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Dexed.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 14043813,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "61756d75:44657864:44475342",
+            "name": "Dexed",
+            "plugin": "Dexed"
+          }
+        ]
+      },
+      {
+        "name": "Dexed.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 14075886,
+        "reportedVersion": "1.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4447534244657864",
+            "name": "Dexed",
+            "plugin": "Dexed"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 23199365,
+          "sha256": "be28c12705cf01ca19a5785356237d6fcf140dd64cb691dc194bd5f83ff42f89",
+          "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.1/Dexed-1.1.1-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Dexed.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "PZ6T894W8E"
+        },
+        {
+          "bundle": "Dexed.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "PZ6T894W8E"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/asb2m10/dexed",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/asb2m10/dexed"
+      }
+    ]
+  }
+}

@@ -7,7 +7,7 @@
     "summary": "For bringing a voice, bass or drum forward and holding it there. Drive the input harder for more compression and set the output to match.",
     "description": "It models the circuit of the compressor type it takes after, with a fixed threshold and stepped controls, so a setting is easy to repeat.\n\nThree speeds and a gain reduction meter are all you need to work it, and it adds no delay. Leave it on a track and ride the input until it sits right.",
     "features": [
-      "Circuit modelled FET compression",
+      "Circuit-modelled FET compression",
       "Input and output in 21 steps",
       "Fast, Normal and Slow speeds",
       "Gain reduction meter",

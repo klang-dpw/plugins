@@ -4,7 +4,7 @@
 
 **An expander for pulling down bleed and noise between the notes.**
 
-![A wide purple and teal strip with four knobs and three smaller ones at the left, a level display with a white transfer curve in the middle and five timing knobs at the right.](<3/media/window.webp>)
+![A wide purple and teal strip with four knobs and three smaller ones at the left, a level display with a white transfer curve in the middle and five timing knobs at the right.](<4/media/window.webp>)
 
 *The white line in the middle shows how quiet parts are lowered, over the moving level.*
 
@@ -16,8 +16,8 @@ Delta lets you hear only what is being removed, and a soft clipper sits on the o
 
 ## Hear it
 
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The room drops away between the hits. Set to: Threshold -16, Ratio 10 : 1, Range -40 dB, Release 90 ms. It is not made equally loud.
-- **What gets removed**: [without it](<3/media/what-gets-removed-before.flac>), [with it](<3/media/what-gets-removed.flac>). Only the sound that the expander takes away. Set to: Threshold -16, Ratio 10 : 1, Range -40 dB, DELTA-LISTEN 1. It is not made equally loud.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The ringing between the hits drops away. Set to: Threshold -28, Ratio 4 : 1, Range -18 dB, Release 120 ms. It is not made equally loud.
+- **Tighter tabla**: [without it](<4/media/tighter-tabla-before.flac>), [with it](<4/media/tighter-tabla.flac>). Each stroke stands alone, with less tail behind it. Set to: Threshold -24, Ratio 8 : 1, Range -24 dB, Release 60 ms. It is not made equally loud.
 
 ## Good for
 
@@ -41,7 +41,7 @@ Delta lets you hear only what is being removed, and a soft clipper sits on the o
 | --- | --- |
 | Threshold | Raises the level below which the sound is pulled down. |
 | Ratio | Pulls quiet parts down more steeply. |
-| Range | Toward zero, limits how far quiet parts can drop. |
+| Range | Turned towards zero, limits how far quiet parts can drop. |
 | Attack | Makes the expander react more slowly at the start of hits. |
 | Release | Makes the expander change back more slowly. |
 | Hold | Holds longer after each hit before pulling down. |
@@ -65,7 +65,7 @@ Delta lets you hear only what is being removed, and a soft clipper sits on the o
 | Newer versions are looked for at | [github.com/cjitter/JCBExpander](<https://github.com/cjitter/JCBExpander>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 46 MB |
-| Package | `klang/jcb-expander`, revision 3 |
+| Package | `klang/jcb-expander`, revision 4 |
 
 ## Good to know
 

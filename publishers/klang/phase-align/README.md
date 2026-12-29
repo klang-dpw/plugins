@@ -4,15 +4,15 @@
 
 **Lines up two recordings of the same source so they add instead of cancel.**
 
-![A dark brushed-metal panel with a Delay knob at the top left, a Phase knob at the top right and three round switches between them. Below, a screen with seven green bars, and large Meter and Analyse buttons.](<4/media/window.webp>)
+![A dark brushed-metal panel with a Delay knob at the top left, a Phase knob at the top right and three round switches between them. Below, a screen with seven green bars, and large Meter and Analyse buttons.](<5/media/window.webp>)
 
 *The green bars show how well the two tracks agree, band by band; the blue lines, how they came in.*
 
-![A black display with a blue cloud of dots and a thin green upright line inside a circle.](<4/media/more-1.webp>)
+![A black display with a blue cloud of dots and a thin green upright line inside a circle.](<5/media/more-1.webp>)
 
 *The vectorscope: blue is the sound before, green after it was brought into phase.*
 
-![A black display with a blue wave and a green wave beside each other over a grid.](<4/media/more-2.webp>)
+![A black display with a blue wave and a green wave beside each other over a grid.](<5/media/more-2.webp>)
 
 *The alignment view shows how far apart two waves are.*
 
@@ -63,11 +63,11 @@ An analyse button listens to both and suggests settings for you to try. Then tru
 | Newer versions are looked for at | [github.com/tehguitarist/PhaseAlign](<https://github.com/tehguitarist/PhaseAlign>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/phase-align`, revision 4 |
+| Package | `klang/phase-align`, revision 5 |
 
 ## Good to know
 
-- It needs the other track sent to its sidechain to measure anything.
+- Send the other track to its sidechain, or it has nothing to measure.
 - The constant phase mode adds about 43 ms of delay, and the delay control about 4 ms.
 
 ## Without an installer

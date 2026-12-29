@@ -4,17 +4,17 @@
 
 **A four-operator FM synth that shows you how its sound is put together.**
 
-![A black window with four connected operators at the left, a bright envelope curve for a pad sound and two rows of knobs.](<1/media/asd-4op-0.webp>)
+![A black window with four round operators wired together at the left, a lime green envelope curve at the top right and two rows of knobs.](<2/media/window.webp>)
 
-*A pad’s envelopes and how the operators connect.*
+*The diagram at the left shows how the four operators are wired together.*
 
-![The same window showing the wave of the whole sound as a tall repeating line, with knobs for glide and volume.](<1/media/asd-4op-1.webp>)
+![The same black window showing a tall repeating green wave, with knobs for glide, time, volume, tone and spread below.](<2/media/window-2.webp>)
 
-*The wave of all operators together.*
+*The green line draws the wave of the whole sound.*
 
-![The window’s filter page with a yellow-green envelope curve and knobs for frequency, resonance and drive.](<1/media/asd-4op-2.webp>)
+![The black window's filter page with a green envelope curve, filter type boxes and knobs for frequency, resonance, drive and envelope.](<2/media/window-3.webp>)
 
-*The filter and its envelope.*
+*The curve shows how the filter envelope rises and falls over each note.*
 
 For basses, bells, pads and plucks made by letting four oscillators shape each other. The screen always shows how they are wired and which are sounding, so FM is easier to follow and to learn.
 
@@ -22,12 +22,18 @@ Choose one of eleven ways to connect the operators, give each a wave or draw up 
 
 Each voice has a filter with drive, and a matrix lets velocity, aftertouch and the wheels move the sound. Unison makes it wide, a shaper makes it rough, and 63 presets give you places to start.
 
+## Hear it
+
+- **FM bells**: [listen](<2/media/fm-bells.flac>), [the notes](<2/media/fm-bells.mid>). Each high note rings and fades on its own. Set to: B Coarse x7, B Level -8 dB, A Sustain 0 %, A Decay 3 s, A Release 2 s, B Decay 1.5 s.
+- **Growling FM bass**: [listen](<2/media/growling-fm-bass.flac>), [the notes](<2/media/growling-fm-bass.mid>). Short hard notes with a rough edge. Set to: B Coarse x1, B Level -3 dB, B Feedback 45 %, B Sustain 60 %, A Decay 300 ms.
+- **Slow FM pad**: [listen](<2/media/slow-fm-pad.flac>), [the notes](<2/media/slow-fm-pad.mid>). The tone brightens slowly inside each chord. Set to: A Attack 400 ms, A Sustain 80 %, A Release 1.5 s, B Attack 2 s, B Sustain 70 %.
+
 ## Good for
 
-- FM basses that cut through a mix
-- Glassy bells and electric keys
-- Slow moving pads
-- Learning how FM synthesis works
+- Learning how FM synthesis fits together
+- Bells and plucks with clear attacks
+- Basses with a rough edge
+- Pads that shift while they hold
 
 ## What it offers
 
@@ -37,6 +43,18 @@ Each voice has a filter with drive, and a matrix lets velocity, aftertouch and t
 - Filter per voice, LFO with drawn steps, pitch envelope
 - Unison, shaper, spread
 - 63 presets, each saved as a small file
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Algorithm | Steps through the eleven ways of wiring the four operators. |
+| B Level | Raises operator B, which brightens the tone when B modulates. |
+| B Coarse | Moves operator B to a higher multiple of the note. |
+| B Feedback | Feeds more of operator B back into itself. |
+| A Attack | Makes operator A take longer to reach full level. |
+| A Release | Lets operator A ring longer after you let go. |
+| Filter Frequency | Raises the point where the voice filter acts. |
 
 ## Facts
 
@@ -57,7 +75,7 @@ Each voice has a filter with drive, and a matrix lets velocity, aftertouch and t
 | Looked at for what it does | A reviewer, version 0.1.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/asd-4op`, revision 1 |
+| Package | `klang/asd-4op`, revision 2 |
 
 ## Before it is installed
 

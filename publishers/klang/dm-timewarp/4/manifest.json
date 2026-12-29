@@ -1,0 +1,345 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/dm-timewarp",
+  "revision": 4,
+  "product": {
+    "name": "TimeWarp",
+    "maker": "Dave Mollen",
+    "tagline": "A grain delay, looper and sampler with time and pitch set separately.",
+    "summary": "For turning a guitar, voice or loop into washes, stutters and playable layers. Capture what comes in or load a file, then change its speed and its pitch independently.",
+    "description": "Three modes share one grain engine: a delay, a looper with record, play and erase, and a sampler. Freeze holds what you have, scan and spray move through it, and feedback builds it up.\n\nConnect a MIDI keyboard and the captured sound becomes an instrument with its own envelope.",
+    "features": [
+      "Delay, looper and sampler modes",
+      "Stretch and pitch set independently",
+      "Freeze, scan and spray",
+      "Up to eight voices from MIDI",
+      "Loads common audio file formats",
+      "Tempo sync"
+    ],
+    "categories": [
+      "Effects",
+      "Delay",
+      "Sampler",
+      "Sound design"
+    ],
+    "notes": [
+      "An early version, 0.1.2."
+    ],
+    "goodFor": [
+      "Washes and stutters from a guitar or voice",
+      "Layering a loop on itself",
+      "Playing a captured sound from a keyboard",
+      "Changing speed without changing pitch"
+    ],
+    "controls": [
+      {
+        "name": "Sample Mode",
+        "does": "Switches between delay, looper and sampler."
+      },
+      {
+        "name": "Stretch",
+        "does": "Changes how fast the captured sound moves, apart from its pitch."
+      },
+      {
+        "name": "Pitch",
+        "does": "Raises the pitch without changing the speed."
+      },
+      {
+        "name": "Freeze",
+        "does": "Holds on to the sound that is there now."
+      },
+      {
+        "name": "Size",
+        "does": "Makes each grain longer."
+      },
+      {
+        "name": "Spray",
+        "does": "Scatters where the grains are taken from."
+      },
+      {
+        "name": "Feedback",
+        "does": "Feeds more back, so the sound builds up."
+      },
+      {
+        "name": "Wet",
+        "does": "Makes the processed sound louder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/davemollen/dm-TimeWarp",
+    "manual": null,
+    "source": "https://github.com/davemollen/dm-TimeWarp"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/davemollen/dm-TimeWarp/blob/v0.1.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d9a0a35faa88cdb878666a2c155d69bb20a439b661dc3e0fc55dfdb010f78bb1",
+      "bytes": 88730,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1886,
+      "height": 690,
+      "alt": "A wide window on a starry backdrop with two rows of round knobs, turquoise sliders for the envelope and dry and wet levels at the top right, and three round foot switches along the bottom.",
+      "caption": "Grain knobs sit on top, the mode switch below them, and record, play and erase at the bottom.",
+      "credit": "Dave Mollen (GPL-3.0)"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "19842fe1b324d202231870ca9d6074cdfd0e695e53eba60e79dcce689e94899c",
+      "bytes": 501596,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Voice in grains",
+      "alt": "Pieces of the voice trail behind it, an octave up.",
+      "plugin": "TimeWarp",
+      "version": "0.1.2",
+      "settings": "Record / Dub On, Time 500 ms, Feedback 50 %, Pitch 12 st, Density 4, Size 200 ms",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1212574801",
+            "name": "Record / Dub",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "3560141",
+            "name": "Time",
+            "value": 0.40475213527679443,
+            "says": "500 ms"
+          },
+          {
+            "id": "1955982213",
+            "name": "Feedback",
+            "value": 0.5,
+            "says": "50.00  %"
+          },
+          {
+            "id": "106677056",
+            "name": "Pitch",
+            "value": 0.75,
+            "says": "12  st"
+          },
+          {
+            "id": "1552717032",
+            "name": "Density",
+            "value": 0.4472135901451111,
+            "says": "4.00"
+          },
+          {
+            "id": "3530753",
+            "name": "Size",
+            "value": 0.19387757778167725,
+            "says": "200 ms"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "646d2d54696d65576172702e2e2e2e2e"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "dba931fa99562bbd3f6f3ac0b83ca4c1fea9f005c6c5b9df877a9da6c46727e4",
+      "bytes": 588424,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Scattered line",
+      "alt": "The line breaks into grains spread left and right.",
+      "plugin": "TimeWarp",
+      "version": "0.1.2",
+      "settings": "Record / Dub On, Time 400 ms, Spray 300 ms, Stereo 100 %, Density 8, Size 120 ms",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1212574801",
+            "name": "Record / Dub",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "3560141",
+            "name": "Time",
+            "value": 0.3779633641242981,
+            "says": "400 ms"
+          },
+          {
+            "id": "109654189",
+            "name": "Spray",
+            "value": 0.7745966911315918,
+            "says": "300 ms"
+          },
+          {
+            "id": "1255118840",
+            "name": "Stereo",
+            "value": 1,
+            "says": "100.00  %"
+          },
+          {
+            "id": "1552717032",
+            "name": "Density",
+            "value": 0.6831300258636475,
+            "says": "8.00"
+          },
+          {
+            "id": "3530753",
+            "name": "Size",
+            "value": 0.11225,
+            "says": "120 ms"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "646d2d54696d65576172702e2e2e2e2e"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.1.2",
+    "tag": "v0.1.2",
+    "publishedAt": "2026-12-16",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TimeWarp",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "dm-TimeWarp.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 26024041,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "dm-TimeWarp",
+            "name": "TimeWarp",
+            "plugin": "TimeWarp"
+          }
+        ]
+      },
+      {
+        "name": "dm-TimeWarp.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 26024041,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "646d2d54696d65576172702e2e2e2e2e",
+            "name": "TimeWarp",
+            "plugin": "TimeWarp"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 40584000,
+          "sha256": "87c6205a9f185a67c740fab0c14b0cc0af0744fe6b8f0c138138830c136f44b4",
+          "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.2/dm-TimeWarp-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "dm-TimeWarp.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "dm-TimeWarp.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/davemollen/dm-TimeWarp",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/davemollen/dm-TimeWarp"
+      }
+    ]
+  }
+}

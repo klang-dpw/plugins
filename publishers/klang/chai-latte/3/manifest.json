@@ -1,0 +1,368 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/chai-latte",
+  "revision": 3,
+  "product": {
+    "name": "Chai Latte",
+    "maker": "Michi71",
+    "tagline": "A string machine with a small synth, sampled strings and a choir beside it.",
+    "summary": "For warm, moving string pads in the manner of the 1970s, with orchestral strings and voices when you want them. Three parts play at once, layered or split across the keyboard.",
+    "description": "The first part is the string machine, with six registrations you can morph between, a phaser and an ensemble, or wavetables and FM in its place. The second is a small analog-style synth, the third sampled strings and choir.\n\nAn arpeggiator or a 32-step sequencer can play any of them, and two effects finish the sound.",
+    "features": [
+      "Three parts, layered or split",
+      "String machine, wavetables and FM",
+      "Sampled strings and five choir vowels",
+      "Arpeggiator and 32-step sequencer",
+      "MPE",
+      "60 factory presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Sampler",
+      "Analog"
+    ],
+    "notes": [
+      "A large download, about 670 MB, because the samples are built into each format."
+    ],
+    "goodFor": [
+      "Warm string pads in a 1970s manner",
+      "A choir underneath slow chords",
+      "Plucked string patterns",
+      "Splitting strings and synth across the keyboard"
+    ],
+    "controls": [
+      {
+        "name": "Texture Variation",
+        "does": "Morphs the string machine from one registration toward the next."
+      },
+      {
+        "name": "Ensemble Amount",
+        "does": "Deepens the ensemble effect on the string machine."
+      },
+      {
+        "name": "Texture Env Attack",
+        "does": "Makes the string machine swell in more slowly."
+      },
+      {
+        "name": "Texture Env Release",
+        "does": "Lets the string machine fade longer after the keys."
+      },
+      {
+        "name": "FX 2 Mix",
+        "does": "Brings more of the second effect into the sound."
+      },
+      {
+        "name": "FX 2 Shimmer",
+        "does": "Adds more shimmer to the second effect."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Michi71/ChaiLatte",
+    "manual": null,
+    "source": "https://github.com/michi71/chailatte"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/michi71/chailatte/blob/v0.1.4/LICENSE",
+      "https://github.com/michi71/chailatte/blob/v0.1.4/THIRD_PARTY.md",
+      "https://github.com/michi71/chailatte/blob/v0.1.4/assets/samples/vsco_strings/LICENSE-CC0.txt",
+      "https://github.com/michi71/chailatte/blob/v0.1.4/assets/samples/musescore_strings/LICENSE.md",
+      "https://github.com/michi71/chailatte/blob/v0.1.4/assets/samples/epic_choir/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "VSCO 2 CE string samples",
+        "licence": "CC0-1.0"
+      },
+      {
+        "name": "MuseScore General string samples",
+        "licence": "MIT"
+      },
+      {
+        "name": "VocalSet choir samples via epic-choir",
+        "licence": "CC-BY-4.0"
+      },
+      {
+        "name": "Roboto Condensed font",
+        "licence": "Apache-2.0"
+      },
+      {
+        "name": "Roboto Mono font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "880b747cc6d5a82cc6f6aca057bfc925b20ed1ac5e5bfd4dc78ca521acb1bef6",
+      "bytes": 147778,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2252,
+      "height": 1256,
+      "alt": "A brown panel with a cream preset display at the top, rows of orange knobs for the string machine, an envelope graph and help text at the right, and a keyboard below.",
+      "caption": "Each row is one stage of the string machine; the buttons on top open the other parts.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "63be80c280d70616fb7ea92a1eceec7abed72376448b7566224063f6bf47431f",
+      "bytes": 873972,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "String machine",
+      "alt": "A slow tune moving over held string voices.",
+      "plugin": "Chai Latte",
+      "version": "0.1.4",
+      "settings": "Chai Strings",
+      "matched": true,
+      "before": null,
+      "notes": "aeb479a41e3fc98546d0b04b04dffb306cc2cf3f4359184b719077503723e22b",
+      "start": {
+        "program": "Chai Strings",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:43684c74:4d693731"
+      }
+    },
+    {
+      "sha256": "aeb479a41e3fc98546d0b04b04dffb306cc2cf3f4359184b719077503723e22b",
+      "bytes": 241,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "b866fdd71f833c28e8bb310020888f1308cde33d3f0ee4df7e07afe3d41b8711",
+      "bytes": 841372,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Choir and celli",
+      "alt": "Voices and low strings on four long chords.",
+      "plugin": "Chai Latte",
+      "version": "0.1.4",
+      "settings": "Choir + Celli",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "Choir + Celli",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:43684c74:4d693731"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "b666b72bd15d050e0d2182ca90aee32339c072cdebd478493a8bce1de2644914",
+      "bytes": 511706,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 426667,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Plucked strings",
+      "alt": "A light broken pattern with air around each note.",
+      "plugin": "Chai Latte",
+      "version": "0.1.4",
+      "settings": "Pizzicato",
+      "matched": true,
+      "before": null,
+      "notes": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "start": {
+        "program": "Pizzicato",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:43684c74:4d693731"
+      }
+    },
+    {
+      "sha256": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "bytes": 301,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.1.4",
+    "tag": "v0.1.4",
+    "publishedAt": "2026-12-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Chai Latte",
+        "kind": "instrument",
+        "presets": {
+          "count": 60,
+          "names": [
+            "Chai Strings",
+            "Viola Ensemble",
+            "Cello Section",
+            "Phased Strings",
+            "Wide Seventies",
+            "Brass Machine",
+            "Organ Strings",
+            "Ghost Choir",
+            "Morphing Bows",
+            "Swell by Wheel",
+            "Shimmer Strings",
+            "Chorus Strings",
+            "Flanged Strings",
+            "Poly Glass",
+            "Air Pad",
+            "Formant Drift",
+            "Sync Lead",
+            "Resonant Sweep",
+            "Hollow Reeds",
+            "Spectral Bells",
+            "Digital Fold",
+            "Vibes Pad",
+            "Chai E.Piano",
+            "Glass Bell"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Chai Latte.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.15",
+        "bytes": 197226092,
+        "reportedVersion": "0.1.4",
+        "components": [
+          {
+            "nativeId": "de.michi71.chailatte",
+            "name": "Chai Latte",
+            "plugin": "Chai Latte"
+          }
+        ]
+      },
+      {
+        "name": "Chai Latte.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 197410986,
+        "reportedVersion": "0.1.4",
+        "components": [
+          {
+            "nativeId": "61756d75:43684c74:4d693731",
+            "name": "Chai Latte",
+            "plugin": "Chai Latte"
+          }
+        ]
+      },
+      {
+        "name": "Chai Latte.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 197507120,
+        "reportedVersion": "0.1.4",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d69373143684c74",
+            "name": "Chai Latte",
+            "plugin": "Chai Latte"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 672226061,
+          "sha256": "ea0ec61ddf0a2fc9afcf69473d4d234698e1510a2281ece0975f7dc07dfb0e46",
+          "url": "https://github.com/Michi71/ChaiLatte/releases/download/v0.1.4/ChaiLatte-0.1.4-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Chai Latte.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        },
+        {
+          "bundle": "Chai Latte.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        },
+        {
+          "bundle": "Chai Latte.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "S4WQA5NGDW"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Michi71/ChaiLatte",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/michi71/chailatte"
+      }
+    ]
+  }
+}

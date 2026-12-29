@@ -4,7 +4,7 @@
 
 **A whole vocal chain in one strip, with a few friendly controls.**
 
-![A dark single row strip with sections for input, a large compress knob, tone, colour, echo, space and output, with orange headings and knob rings.](<2/media/window.webp>)
+![A dark single row strip with sections for input, a large compress knob, tone, colour, echo, space and output, with orange headings and knob rings.](<3/media/window.webp>)
 
 *Read it from left to right: compression, tone, colour, echo and space.*
 
@@ -16,9 +16,9 @@ Echoes and reverbs duck out of the way while you sing, and it adds no delay.
 
 ## Hear it
 
-- **Finished vocal**: [without it](<2/media/finished-vocal-before.flac>), [with it](<2/media/finished-vocal.flac>). The voice gets brighter, steadier and set in a space. Set to: Compress 85, Tone Presence 4, Tone Air 5, Echo Send 22, Plate 30.
-- **Radio voice**: [without it](<2/media/radio-voice-before.flac>), [with it](<2/media/radio-voice.flac>). The voice sounds as if it comes over a radio. Set to: Radio 80.
-- **Doubled beatbox**: [without it](<2/media/doubled-beatbox-before.flac>), [with it](<2/media/doubled-beatbox.flac>). Doubling and chorus thicken and widen the voices. Set to: Double 70, Chorus 45.
+- **Finished vocal**: [without it](<3/media/finished-vocal-before.flac>), [with it](<3/media/finished-vocal.flac>). The voice gets brighter, steadier and set in a space. Set to: Compress 85, Tone Presence 4, Tone Air 5, Echo Send 22, Plate 30.
+- **Radio voice**: [without it](<3/media/radio-voice-before.flac>), [with it](<3/media/radio-voice.flac>). The voice sounds as if it comes over a radio. Set to: Radio 80.
+- **Doubled beatbox**: [without it](<3/media/doubled-beatbox-before.flac>), [with it](<3/media/doubled-beatbox.flac>). Doubling and chorus thicken and widen the voices. Set to: Double 70, Chorus 45.
 
 ## Good for
 
@@ -40,7 +40,7 @@ Echoes and reverbs duck out of the way while you sing, and it adds no delay.
 
 | Control | What it does |
 | --- | --- |
-| Compress | Compresses the voice more. |
+| Compress | Evens out the voice more. |
 | Tone Presence | Brings the voice further forward. |
 | Tone Air | Adds more of the airy top end. |
 | De-Ess | Tames sharp s sounds more. |
@@ -67,7 +67,7 @@ Echoes and reverbs duck out of the way while you sing, and it adds no delay.
 | Newer versions are looked for at | [github.com/pehadavid/ThisIsTheVoice](<https://github.com/pehadavid/ThisIsTheVoice>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 10 MB |
-| Package | `klang/this-is-the-voice`, revision 2 |
+| Package | `klang/this-is-the-voice`, revision 3 |
 
 ## Before it is installed
 

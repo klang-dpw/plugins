@@ -2,9 +2,9 @@
 
 # Flyball
 
-**An eight band dynamic equalizer that reacts to what it hears.**
+**An eight-band dynamic equalizer that can compress, expand or lift each band.**
 
-![A dark window with a spectrum and three coloured bands bent into it, orange meters at the right, and rows of knobs for filter, dynamics and detection at the bottom.](<3/media/window.webp>)
+![A dark window with a spectrum and three coloured bands bent into it, orange meters at the right, and rows of knobs for filter, dynamics and detection at the bottom.](<4/media/window.webp>)
 
 *Coloured bands bend with the sound; the chosen one has its settings below.*
 
@@ -12,12 +12,12 @@ For taming a harsh spot only when it shows up, or making room for a voice or a k
 
 Bands can cut, boost or expand, listen to the track or to a sidechain, and work on the middle, the sides or one channel.
 
-You can choose how quickly and in what manner each band follows, with oversampling for the cleanest result. Factory presets give you common starting points.
+You can choose how each band follows the level, and how quickly, with oversampling for the cleanest result. Factory presets give you common starting points.
 
 ## Hear it
 
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The lows grow and a boxy middle steps back. Set to: Band 1 On, Band 1 Type Low shelf, Band 1 Gain +9 dB, Band 2 On, Band 2 Freq 450 Hz, Band 2 Gain -8 dB.
-- **Clearer voice**: [without it](<3/media/clearer-voice-before.flac>), [with it](<3/media/clearer-voice.flac>). Low rumble goes and the words come forward. Set to: Band 1 On, Band 1 Type High-pass, Band 1 Freq 250 Hz, Band 2 On, Band 2 Freq 3 kHz, Band 2 Gain +11 dB.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The lows grow and a boxy middle steps back. Set to: Band 1 On, Band 1 Type Low shelf, Band 1 Gain +9 dB, Band 2 On, Band 2 Freq 450 Hz, Band 2 Gain -8 dB.
+- **Clearer voice**: [without it](<4/media/clearer-voice-before.flac>), [with it](<4/media/clearer-voice.flac>). Low rumble goes and the words come forward. Set to: Band 1 On, Band 1 Type High-pass, Band 1 Freq 250 Hz, Band 2 On, Band 2 Freq 3 kHz, Band 2 Gain +11 dB.
 
 ## Good for
 
@@ -63,7 +63,7 @@ You can choose how quickly and in what manner each band follows, with oversampli
 | Newer versions are looked for at | [github.com/odoare/Flyball](<https://github.com/odoare/Flyball>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/flyball`, revision 3 |
+| Package | `klang/flyball`, revision 4 |
 
 ## Before it is installed
 

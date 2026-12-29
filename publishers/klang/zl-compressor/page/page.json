@@ -4,8 +4,8 @@
     "name": "ZL Compressor",
     "maker": "ZL Audio",
     "tagline": "A transparent, visual compressor that also expands and shapes.",
-    "summary": "A precise dynamics processor with four compression styles, four processing directions and a live display of what it does to the signal.",
-    "description": "ZL Compressor shows the signal, its level and the gain change on one scrolling display, so you set it by eye as well as by ear. Compress downwards, inflate upwards, expand or shape: the same controls cover all four directions.\n\nA side-chain equalizer with eight bands decides what the detector hears, and lookahead and oversampling keep fast settings clean. It is a good first choice when you want control without colour.",
+    "summary": "For control without colour, set by eye as well as by ear. The signal, its level and the gain change share one scrolling display, and the same controls compress, inflate, expand or shape.",
+    "description": "ZL Compressor is built around one scrolling display. Compress downwards, inflate upwards, expand or shape: the same controls cover all four directions.\n\nA side-chain equalizer with eight bands decides what the detector hears, and lookahead and oversampling keep fast settings clean. Use it when you want control without colour.",
     "features": [
       "Compress, inflate, expand and shape",
       "Four processor styles",

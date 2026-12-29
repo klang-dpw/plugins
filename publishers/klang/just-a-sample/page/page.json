@@ -5,7 +5,7 @@
     "maker": "Binyamin Friedman",
     "tagline": "Drop in one sound and play it, with nothing in the way.",
     "summary": "For turning any recording into an instrument in seconds. Zoom in as far as you like, set where it starts, ends and loops, and play.",
-    "description": "Pitch can follow the speed as on a tape, or Bungee can keep the two apart, down to a hundredth of the speed. Make the selection very short and the sample becomes a waveform you can play like a synthesizer.\n\nReverb, distortion, EQ and chorus can be put in any order, and you can record straight into it. The sample is saved inside your project unless you ask it to refer to the file.",
+    "description": "Pitch can follow the speed as on a tape, or the two can be kept apart, down to a hundredth of the speed. Make the selection very short and the sample becomes a waveform you can play like a synthesizer.\n\nReverb, distortion, EQ and chorus can be put in any order, and you can record straight into it. The sample is saved inside your project unless you ask it to refer to the file.",
     "features": [
       "One sample across the whole keyboard",
       "Time and pitch apart from each other",
@@ -58,7 +58,21 @@
   "links": {
     "website": "https://bobona.github.io/just-a-sample/",
     "manual": "https://github.com/BOBONA/Just-a-Sample/blob/v1.3-latest/FEATURES.md",
-    "source": "https://github.com/BOBONA/Just-a-Sample"
+    "source": "https://github.com/BOBONA/Just-a-Sample",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=P7dgOe_frXw",
+        "title": "A quick tour of pitch detection, playback and effects",
+        "by": "Binyamin Friedman",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=JX-O2LBpenQ",
+        "title": "Samples are loaded, looped and shaped with the effects",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

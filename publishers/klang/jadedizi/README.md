@@ -2,9 +2,9 @@
 
 # Jade Dizi
 
-**A Chinese bamboo flute, worked out from breath, bamboo and membrane.**
+**A Chinese bamboo flute, modelled from breath, bamboo and membrane.**
 
-![A dark green window with a drawing of a bamboo flute at the top, a row of round knobs, two rows of playing technique buttons and a piano keyboard.](<2/media/window.webp>)
+![A dark green window with a drawing of a bamboo flute at the top, a row of round knobs, two rows of playing technique buttons and a piano keyboard.](<3/media/window.webp>)
 
 *The flute drawing shows which holes are closed; the technique buttons sit above the keys.*
 
@@ -16,8 +16,8 @@ A drawing of the flute shows which holes are closed, and you can click them to p
 
 ## Hear it
 
-- **Breathing tune**: [listen](<2/media/breathing-tune.flac>), [the notes](<2/media/breathing-tune.mid>). One line with the membrane's buzz in its tone. Set to: 01  Natural - D Qudi.
-- **Quick tongue**: [listen](<2/media/quick-tongue.flac>), [the notes](<2/media/quick-tongue.mid>). Fast repeated notes, each tongued twice. Set to: 05  Fast Double Tongue - G Bangdi.
+- **Breathing tune**: [listen](<3/media/breathing-tune.flac>), [the notes](<3/media/breathing-tune.mid>). One line with the membrane's buzz in its tone. Set to: 01  Natural - D Qudi.
+- **Quick tongue**: [listen](<3/media/quick-tongue.flac>), [the notes](<3/media/quick-tongue.mid>). Fast repeated notes, each tongued twice. Set to: 05  Fast Double Tongue - G Bangdi.
 
 ## Good for
 
@@ -66,7 +66,7 @@ A drawing of the flute shows which holes are closed, and you can click them to p
 | Newer versions are looked for at | [github.com/lipd/JadeDizi](<https://github.com/lipd/JadeDizi>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 2 MB |
-| Package | `klang/jadedizi`, revision 2 |
+| Package | `klang/jadedizi`, revision 3 |
 
 ## Good to know
 

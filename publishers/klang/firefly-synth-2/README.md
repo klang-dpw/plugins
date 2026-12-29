@@ -4,28 +4,28 @@
 
 **A deep semi-modular synth with all its routing in view.**
 
-![A dense dark window with blue and orange accents: small graphs across the top, tabs for main, matrix and unison, and many rows of sliders and switches.](<3/media/window.webp>)
+![A dense dark window with blue and orange accents: small graphs across the top, tabs for main, matrix and unison, and many rows of sliders and switches.](<4/media/window.webp>)
 
 *The graphs along the top show what moves; the rows below are oscillators, effects and modulators.*
 
-![The whole synth in green: small wave pictures across the top and dense rows of controls below.](<3/media/more-1.webp>)
+![The whole synth in green: small wave pictures across the top and dense rows of controls below.](<4/media/more-1.webp>)
 
 *The same synth in its green theme; there are more colours to choose from.*
 
-![The whole synth in red, with small wave pictures across the top and dense rows of controls below.](<3/media/more-2.webp>)
+![The whole synth in red, with small wave pictures across the top and dense rows of controls below.](<4/media/more-2.webp>)
 
-*And in red.*
+*The same window in the red theme.*
 
-For sound designers who like to go deep: layered oscillators, many envelopes and LFOs, two sizes of matrix and a unison that spreads almost anything. It also comes as an effect for your own audio.
+For sound designers who like to go deep: layered oscillators, many envelopes and LFOs, routing matrices in two sizes and a unison that spreads almost anything. It also comes as an effect for your own audio.
 
 Four oscillators cover classic waves, FM, additive, string and noise, sample playback and outside audio. Effects and echo run both per voice and on the whole sound, with much of the routing ready without touching the matrix.
 
-Seven multi stage envelopes, twelve LFOs and live graphs show what is moving.
+Seven multi-stage envelopes, twelve LFOs and live graphs show what is moving.
 
 ## Hear it
 
-- **Echo arpeggio**: [listen](<3/media/echo-arpeggio.flac>), [the notes](<3/media/echo-arpeggio.mid>). Echoes trail between the notes of the moving chords.
-- **Low line**: [listen](<3/media/low-line.flac>), [the notes](<3/media/low-line.mid>). Its opening patch playing a low bass line.
+- **Echo arpeggio**: [listen](<4/media/echo-arpeggio.flac>), [the notes](<4/media/echo-arpeggio.mid>). Echoes trail between the notes of the moving chords.
+- **Low line**: [listen](<4/media/low-line.flac>), [the notes](<4/media/low-line.mid>). Its opening patch playing a low bass line.
 
 ## Good for
 
@@ -72,7 +72,7 @@ Seven multi stage envelopes, twelve LFOs and live graphs show what is moving.
 | Newer versions are looked for at | [github.com/sjoerdvankreel/firefly-synth-2](<https://github.com/sjoerdvankreel/firefly-synth-2>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 90 MB |
-| Package | `klang/firefly-synth-2`, revision 3 |
+| Package | `klang/firefly-synth-2`, revision 4 |
 
 ## Before it is installed
 

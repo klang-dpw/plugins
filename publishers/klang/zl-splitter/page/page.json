@@ -3,8 +3,8 @@
   "product": {
     "name": "ZL Splitter",
     "maker": "ZL Audio",
-    "tagline": "Split one track into two parts you can process separately.",
-    "summary": "A utility that separates audio into left and right, mid and side, low and high, or transient and steady parts, and sends each to its own output.",
+    "tagline": "Split a track by frequency, attack, sides or channels, and treat each part.",
+    "summary": "For processing one part of a sound apart from the rest. Split drums into hits and body, or a synth into lows and highs, send each half to its own output, and add them back together.",
     "description": "ZL Splitter is the plumbing behind many mixing tricks. Split a drum loop into attacks and body, or a synth into lows and highs, then process the two outputs on separate tracks and add them back together.\n\nFrequency splits can use matched analog-style or linear-phase filters, and a spectrum view shows both halves.",
     "features": [
       "Left/right, mid/side, low/high splitting",
@@ -65,13 +65,6 @@
       "alt": "A dark display with an orange wave of sharp hits inside a larger blue wave.",
       "credit": "ZL Audio (Apache-2.0)",
       "caption": "Split into hits, in orange, and what rings on, in blue."
-    },
-    {
-      "file": "window.webp",
-      "role": "interface",
-      "alt": "A very dark window with an empty frequency grid and a row of small icons and view names along the top.",
-      "credit": "Klang",
-      "caption": "Choose the kind of split with the icons along the top."
     }
   ],
   "sounds": []

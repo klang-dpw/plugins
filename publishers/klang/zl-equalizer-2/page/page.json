@@ -3,9 +3,9 @@
   "product": {
     "name": "ZL Equalizer 2",
     "maker": "ZL Audio",
-    "tagline": "A fast, precise dynamic equalizer with up to 24 bands.",
-    "summary": "A modern dynamic equalizer with up to 24 bands, six filter structures and a fluid interface built around the curve.",
-    "description": "ZL Equalizer 2 puts the curve first. Double-click to add a band, drag it into place, and make any band dynamic with its own threshold, attack, release and side-chain filter. Collision detection points out where two signals fight for the same range.\n\nUnder the surface it works in 64-bit floating point with de-cramped filters, so high-frequency curves keep their shape near the top of the spectrum. Choose minimum phase for everyday work, or another structure when phase matters.",
+    "tagline": "A dynamic equalizer with up to 24 bands that shows where tracks clash.",
+    "summary": "For shaping a mix or a track right on the curve. Double-click for a band, drag it into place, and let it move only when that range gets too loud.",
+    "description": "ZL Equalizer 2 puts the curve first. Double-click to add a band, drag it into place, and make any band dynamic with its own threshold, attack, release and side-chain filter. Collision detection points out where two signals fight for the same range.\n\nUnder the surface it works in 64-bit floating point with filters made so that high curves keep their shape near the top of the spectrum. Choose minimum phase for everyday work, or another structure when phase matters.",
     "features": [
       "Up to 24 bands, each static or dynamic",
       "11 filter types and seven slopes",

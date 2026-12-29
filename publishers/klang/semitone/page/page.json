@@ -64,6 +64,13 @@
       "alt": "A cream window with a tall fader at the left, a green display reading plus 7 and perfect fifth up, and buttons and small sliders below it.",
       "credit": "Pedro Seibel (AGPL-3.0)",
       "caption": "The tall fader sets the interval and the green display names it."
+    },
+    {
+      "file": "down.webp",
+      "role": "interface",
+      "alt": "The fader pulled below the middle; the display reads minus 5 and perfect fourth down, with Tight lit.",
+      "credit": "Pedro Seibel (AGPL-3.0)",
+      "caption": "Tight is the mode for drums and percussion."
     }
   ],
   "sounds": [

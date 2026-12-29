@@ -1,0 +1,315 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/drosera",
+  "revision": 3,
+  "product": {
+    "name": "Drosera",
+    "maker": "codeskine",
+    "tagline": "A drone that feeds on itself, with a plant that shows what you hear.",
+    "summary": "For slow, living drones that start on their own and change when you touch them. Steer it with the knobs, send audio into it, or play it from a keyboard, up to three notes at once.",
+    "description": "A little noise enters two tuned strings, and their sound goes back into them again and again until it settles, swells or saturates. Frequency and Body choose where it lands, and Feedback decides how long it lives.\n\nReverb and echo sit inside the loop, so they change the drone and don’t only decorate it. A second echo bounces between left and right.",
+    "features": [
+      "Sounds without a single note played",
+      "Keyboard control when you want it",
+      "Up to three strings at once",
+      "Reverb and echo inside the loop",
+      "Audio input",
+      "16 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient",
+      "Physical modelling"
+    ],
+    "notes": [
+      "It sounds as soon as it loads, and the drone can swell. Turn your speakers down first.",
+      "Very low and very high notes may stay silent, and the reverb pulls played notes slightly out of tune."
+    ],
+    "goodFor": [
+      "Slow drones that start on their own",
+      "Beds under film scenes and ambient pieces",
+      "Feeding outside audio into a feedback loop"
+    ],
+    "controls": [
+      {
+        "name": "Frequency",
+        "does": "Raises where the drone's pitch tends to settle."
+      },
+      {
+        "name": "Body",
+        "does": "Lengthens the body, changing where the drone lands."
+      },
+      {
+        "name": "Feedback",
+        "does": "Feeds more sound back, so the drone lives longer and swells."
+      },
+      {
+        "name": "Lowpass",
+        "does": "Lets more high end through."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Puts more reverb inside the loop."
+      },
+      {
+        "name": "Echo Send",
+        "does": "Sends more of the drone into the echo."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/codeskine/Drosera",
+    "manual": "https://github.com/codeskine/Drosera/blob/v1.0.0/docs/MANUAL.md",
+    "source": "https://github.com/codeskine/Drosera"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/LICENSE",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/LICENSE-AudreyII",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/THIRD_PARTY_LICENSES.md",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/third_party/DaisySP/LICENSE",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/assets/fonts/OFL-Inter.txt",
+      "https://github.com/codeskine/Drosera/blob/v1.0.0/assets/fonts/OFL-Cormorant.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Audrey II firmware",
+        "licence": "MIT"
+      },
+      {
+        "name": "DaisySP",
+        "licence": "MIT"
+      },
+      {
+        "name": "ReverbSc and Tone from DaisySP",
+        "licence": "LGPL-2.1"
+      },
+      {
+        "name": "Inter and Cormorant Garamond fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "831f70295e0dc781cab293b2b024615d3117b88ca609a3c3e74189a565f30fef",
+      "bytes": 66320,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1120,
+      "alt": "A nearly black window with a crimson sundew plant in the middle, a large dial on each side and a row of small dials for filter, reverb and echo below.",
+      "caption": "The plant moves with the sound; Frequency and Body sit on either side of it.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "109c49301f88f6c79d9b5ca56ab96f9fd95b3e12a6a63e2427876a79cfc67bba",
+      "bytes": 75748,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1120,
+      "alt": "The plant spreads curled tendrils with golden drops; the Pong and Echo dials at the bottom are lit in gold.",
+      "caption": "With Pong and Echo on, their dials light up in gold.",
+      "credit": "codeskine (AGPL-3.0)"
+    },
+    {
+      "sha256": "8816a3349c8851c8e0ded725edb656e450a05ce7b23b143d6d227ef69918247c",
+      "bytes": 930821,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 576000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Glass wind",
+      "alt": "A drone that changes by itself, without being played.",
+      "plugin": "Drosera",
+      "version": "1.0.0",
+      "settings": "Glass Wind",
+      "matched": true,
+      "before": null,
+      "notes": "7926ac782cbe4edd1843b130ab9caa17602078ffd7795ac50fd29e23a125f611",
+      "start": {
+        "program": "Glass Wind",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44726f73:4364736b"
+      }
+    },
+    {
+      "sha256": "7926ac782cbe4edd1843b130ab9caa17602078ffd7795ac50fd29e23a125f611",
+      "bytes": 77,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "18f7f04e258ba9213c50fc6c8b2527803cda0437251c6cbe8486bcd965b368cd",
+      "bytes": 634382,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 528000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Played strings",
+      "alt": "Held notes bloom and linger into one another.",
+      "plugin": "Drosera",
+      "version": "1.0.0",
+      "settings": "Keys (play notes)",
+      "matched": true,
+      "before": null,
+      "notes": "f7f2cad752bfcab1fd2279fa8234124a64d500dda3d5657d8eec012fcf9b172f",
+      "start": {
+        "program": "Keys (play notes)",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44726f73:4364736b"
+      }
+    },
+    {
+      "sha256": "f7f2cad752bfcab1fd2279fa8234124a64d500dda3d5657d8eec012fcf9b172f",
+      "bytes": 72,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-11-04",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Drosera",
+        "kind": "instrument",
+        "presets": {
+          "count": 16,
+          "names": [
+            "Sub Cellar",
+            "Glass Wind",
+            "Cathedral Bloom",
+            "Echo Drift",
+            "Doppler Void",
+            "Dark Tide",
+            "Razor Feedback",
+            "Quiet Room",
+            "Keys (play notes)",
+            "Resonator (needs input)",
+            "Open Fifths",
+            "Sympathetic",
+            "Chord Keys",
+            "Ember Pong"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Drosera.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 23849346,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d75:44726f73:4364736b",
+            "name": "Drosera",
+            "plugin": "Drosera"
+          }
+        ]
+      },
+      {
+        "name": "Drosera.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 24438936,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4364736b44726f73",
+            "name": "Drosera",
+            "plugin": "Drosera"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 27095108,
+          "sha256": "e73ce042acb8d528c3edcc25893881add53f517380a3871f35b68759f5c6e687",
+          "url": "https://github.com/codeskine/Drosera/releases/download/v1.0.0/drosera-1.0.0-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Drosera.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Drosera.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/codeskine/Drosera",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/codeskine/Drosera"
+      }
+    ]
+  }
+}

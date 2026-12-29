@@ -4,7 +4,7 @@
 
 **Pitch correction for a voice, fast enough to sing through.**
 
-![A black window with glowing blue rings: a half-round meter reading A over two large knobs, and beside it note buttons and rows of smaller knobs.](<3/media/window.webp>)
+![A black window with glowing blue rings: a half-round meter reading A over two large knobs, and beside it note buttons and rows of smaller knobs.](<4/media/window.webp>)
 
 *The meter shows the note being sung; the right half opens for the finer settings.*
 
@@ -16,12 +16,12 @@ There is a live mode with very little delay and a studio mode that follows movin
 
 ## Hear it
 
-- **Hard tuning**: [without it](<3/media/hard-tuning-before.flac>), [with it](<3/media/hard-tuning.flac>). The slides between notes turn into sudden steps. Set to: Retune Speed 0 ms, Humanize 0 %.
-- **Octave below**: [without it](<3/media/octave-below-before.flac>), [with it](<3/media/octave-below.flac>). A second voice sings an octave under the lead. Set to: Harmony Voice 1 Octave down, Harmony Level 75 %.
+- **Hard tuning**: [without it](<4/media/hard-tuning-before.flac>), [with it](<4/media/hard-tuning.flac>). The slides between notes turn into sudden steps. Set to: Retune Speed 0 ms, Humanize 0 %.
+- **Octave below**: [without it](<4/media/octave-below-before.flac>), [with it](<4/media/octave-below.flac>). A second voice sings an octave under the lead. Set to: Harmony Voice 1 Octave down, Harmony Level 75 %.
 
 ## Good for
 
-- Keeping a singer in tune while they sing
+- Keeping a singer in tune live
 - The hard, stepped voice effect
 - Adding harmony voices to a lead
 
@@ -62,7 +62,7 @@ There is a live mode with very little delay and a studio mode that follows movin
 | Newer versions are looked for at | [github.com/deadlyAman/keystone](<https://github.com/deadlyAman/keystone>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 62 MB |
-| Package | `klang/keystone`, revision 3 |
+| Package | `klang/keystone`, revision 4 |
 
 ## Before it is installed
 

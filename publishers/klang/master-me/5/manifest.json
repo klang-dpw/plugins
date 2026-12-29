@@ -1,0 +1,376 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/master-me",
+  "revision": 5,
+  "product": {
+    "name": "master_me",
+    "maker": "Klaus Scheuermann",
+    "tagline": "Automatic mastering for streams, podcasts and broadcasts.",
+    "summary": "For a stream, a podcast or a rough mix that should stay at a steady loudness. Set a target, pick a preset for speech or music, and it looks after the rest. Expert mode opens every stage.",
+    "description": "master_me was made by a mastering engineer who wanted live streams to sound better. Choose a preset such as speech or music, set the loudness target, and it looks after the rest continuously: levelling, equalization, compression and limiting.\n\nExpert mode opens each stage. Use it on a stream output, a podcast, or a rough mix that needs to stand next to finished records.",
+    "features": [
+      "Automatic levelling to a loudness target",
+      "Easy and expert modes",
+      "Gate, equalizer, levelling and compression stages",
+      "Multiband mid/side compressor",
+      "Limiter and brick wall",
+      "Presets for speech and music platforms"
+    ],
+    "categories": [
+      "Mastering",
+      "Loudness"
+    ],
+    "notes": [
+      "Its files call themselves 1.0.0, though this is release 1.3.1."
+    ],
+    "goodFor": [
+      "Keeping a live stream at steady loudness",
+      "Finishing a podcast without much setup",
+      "Bringing a rough mix up beside finished records"
+    ],
+    "controls": [
+      {
+        "name": "Target",
+        "does": "Aims for a louder finished level."
+      },
+      {
+        "name": "leveler speed",
+        "does": "Makes the automatic levelling react faster."
+      },
+      {
+        "name": "kneecomp strength",
+        "does": "Makes the compression stage press harder."
+      },
+      {
+        "name": "eq tilt gain",
+        "does": "Tilts the tonal balance toward the highs."
+      },
+      {
+        "name": "limiter strength",
+        "does": "Makes the limiter hold peaks more firmly."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://master-me.com/",
+    "manual": null,
+    "source": "https://github.com/trummerschlunk/master_me"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/trummerschlunk/master_me/blob/1.3.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "7b13dc2a6cfe13ae86cb4953747cc597e59e42a200261ab72bf8a0c87a543e18",
+      "bytes": 129722,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2050,
+      "height": 1196,
+      "alt": "A dark grey window on its expert page: small panels for gate, EQ, leveler, compressors and limiter joined by arrows, between tall green and purple level meters.",
+      "caption": "Expert mode opens every stage, from the gate to the final limiter.",
+      "credit": "Klaus Scheuermann (GPL-3.0)"
+    },
+    {
+      "sha256": "a0fb263e8e501faae6564481be562988acae47a9c2405b1286af99acff314cd5",
+      "bytes": 97696,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2060,
+      "height": 1194,
+      "alt": "The easy page: a welcome text above an empty loudness graph, a target slider at the left, and five preset buttons along the bottom.",
+      "caption": "Easy mode: pick one of the presets along the bottom, and set the loudness target at the left.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "8c28afe4f56561c4cc60a0f22f4885db5c19449a4e30f8bdc68e74f3f1cd3dac",
+      "bytes": 770337,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Finished drum loop",
+      "alt": "The hits come out denser and more even.",
+      "plugin": "master_me",
+      "version": "1.3.1",
+      "settings": "Target -14, kneecomp strength 70, low strength 40, high strength 40, limiter strength 100",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1",
+            "name": "Target",
+            "value": -14,
+            "says": "-14"
+          },
+          {
+            "id": "25",
+            "name": "kneecomp strength",
+            "value": 70,
+            "says": "70"
+          },
+          {
+            "id": "35",
+            "name": "low strength",
+            "value": 40,
+            "says": "40"
+          },
+          {
+            "id": "42",
+            "name": "high strength",
+            "value": 40,
+            "says": "40"
+          },
+          {
+            "id": "51",
+            "name": "limiter strength",
+            "value": 100,
+            "says": "100"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:536e6447:4b6c5363"
+      }
+    },
+    {
+      "sha256": "0b35b8aa8cc5e2650ae6f736c002c3d8037b297f88c9406cc3f0bb6bc6af550e",
+      "bytes": 445955,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Kimiko Ishizaka (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7204a8a6245ccb8b6ab52104ea8e1062e6f6e3c2def8e7ee4f68947ff55a2f2d",
+      "bytes": 537745,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Levelled piano",
+      "alt": "The quiet notes come up until all sit close together.",
+      "plugin": "master_me",
+      "version": "1.3.1",
+      "settings": "Target -14, leveler speed 100, leveler max + 40, kneecomp strength 100, kneecomp tar-thresh -12, low strength 60, high strength 60, limiter strength 100",
+      "matched": true,
+      "before": "0b35b8aa8cc5e2650ae6f736c002c3d8037b297f88c9406cc3f0bb6bc6af550e",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1",
+            "name": "Target",
+            "value": -14,
+            "says": "-14"
+          },
+          {
+            "id": "20",
+            "name": "leveler speed",
+            "value": 100,
+            "says": "100"
+          },
+          {
+            "id": "22",
+            "name": "leveler max +",
+            "value": 40.000004999999994,
+            "says": "40"
+          },
+          {
+            "id": "25",
+            "name": "kneecomp strength",
+            "value": 100,
+            "says": "100"
+          },
+          {
+            "id": "26",
+            "name": "kneecomp tar-thresh",
+            "value": -12,
+            "says": "-12"
+          },
+          {
+            "id": "35",
+            "name": "low strength",
+            "value": 60,
+            "says": "60"
+          },
+          {
+            "id": "42",
+            "name": "high strength",
+            "value": 60,
+            "says": "60"
+          },
+          {
+            "id": "51",
+            "name": "limiter strength",
+            "value": 100,
+            "says": "100"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:536e6447:4b6c5363"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.3.1",
+    "tag": "1.3.1",
+    "publishedAt": "2025-07-02",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "LV2",
+      "VST2",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "master_me",
+        "kind": "effect",
+        "presets": {
+          "count": 5,
+          "names": [
+            "YOUTUBE -14 LUFS",
+            "APPLE PODCASTS -16 LUFS",
+            "EBU R128 -23 LUFS",
+            "SPEECH GENERAL -16 LUFS",
+            "MUSIC GENERAL -16 LUFS"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "master_me.component",
+        "format": "AU",
+        "minimumMacos": "10.12",
+        "bytes": 4123357,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:536e6447:4b6c5363",
+            "name": "master_me",
+            "plugin": "master_me"
+          }
+        ]
+      },
+      {
+        "name": "master_me.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 4185612,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c6347646e5300000000",
+            "name": "master_me",
+            "plugin": "master_me"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 12811088,
+          "sha256": "8c092dce8afcb462e573c88fcda184797967fa82ecd839372509d2916da014b5",
+          "url": "https://github.com/trummerschlunk/master_me/releases/download/1.3.1/master_me-1.3.1-macos-universal.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "master_me.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "master_me.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "master_me.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "master_me.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/trummerschlunk/master_me",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/trummerschlunk/master_me"
+      }
+    ]
+  }
+}

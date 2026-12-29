@@ -1,0 +1,350 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/gendy",
+  "revision": 5,
+  "product": {
+    "name": "GENDY",
+    "maker": "SpaceKidLabs",
+    "tagline": "A synth whose waveform wanders a little with every cycle.",
+    "summary": "For drones that breathe, uneasy pads and notes that crumble into noise. You see one cycle of the wave, and its points take a small random step each time round.",
+    "description": "Keep the steps tiny and the tone only seems alive; let them grow and it breaks up. You pull a dot across a field to say how far time and height may drift, choose how the randomness behaves, and freeze the wave when you like it.\n\nA second wave can bend the first one. The modulation page moves nearly everything, five effects follow, and a drone can hold while you play over it. It is built on an idea from the early days of computer music.",
+    "features": [
+      "A waveform that keeps changing",
+      "Several kinds of chance and chaos",
+      "Second oscillator that bends the first",
+      "Modulation grid, seven by fourteen",
+      "Drone beside eight voices",
+      "Five effects"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "When its window opens it asks spacekidlabs.com, at most about once a day, whether a newer version is out, sending the plugin’s name and that it runs on a Mac. To turn it off, click “Stop checking” on the notice that then appears.",
+      "Some music programs wall plugins off, so presets you save there may not show up in other programs.",
+      "An open window keeps drawing even when nothing plays, and costs some processor."
+    ],
+    "goodFor": [
+      "Drones that keep changing by themselves",
+      "Uneasy pads for tense scenes",
+      "Notes that crumble into noise",
+      "Exploring chance and chaos as sound"
+    ],
+    "controls": [
+      {
+        "name": "Time drift",
+        "does": "Lets the wave's points wander further in time each cycle."
+      },
+      {
+        "name": "Amplitude drift",
+        "does": "Lets the wave's points wander further in height each cycle."
+      },
+      {
+        "name": "Evolution",
+        "does": "Makes the changing of the waveform more pronounced."
+      },
+      {
+        "name": "Breakpoints",
+        "does": "Adds more points to the waveform."
+      },
+      {
+        "name": "Roundness",
+        "does": "Curves the lines between the points more."
+      },
+      {
+        "name": "Tone",
+        "does": "Lets more highs through."
+      },
+      {
+        "name": "Release",
+        "does": "Lets notes fade longer after the keys are let go."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://spacekidlabs.com/tools/gendy",
+    "manual": "https://spacekidlabs.com/tools/gendy/manual",
+    "source": "https://github.com/SpacekidLabs/gendy",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=V3UkVUlkzYE",
+        "title": "Presets play while points, walks and barriers are changed",
+        "by": "SpaceKidLabs",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6pOduDPGoPM",
+        "title": "Modulation is patched on its own page, then the sound list opens",
+        "by": "SpaceKidLabs",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/SpacekidLabs/gendy/blob/v1.2.2/LICENSE",
+      "https://github.com/SpacekidLabs/gendy/blob/v1.2.2/COPYING",
+      "https://github.com/SpacekidLabs/gendy/blob/v1.2.2/THIRD_PARTY.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "MTS-ESP client",
+        "licence": "LicenseRef-MTS-ESP"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "34c26bf59cb366d9ee1cec563933ebf2351fc03d42d530ba981e4a2ea2e51485",
+      "bytes": 174806,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1400,
+      "alt": "A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.",
+      "caption": "Watch the points of the waveform; the dot in the pink field sets how far they drift.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    },
+    {
+      "sha256": "c7520a2e63e4cd333d0c99cc82006a09d346b0cc164185b7bcf9c13b41358140",
+      "bytes": 107644,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1400,
+      "alt": "A colourful window with a grid: sources such as LFO, envelope and velocity on the left, targets along the top, dots where they meet.",
+      "caption": "What moves what: put a dot where a source meets a target.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    },
+    {
+      "sha256": "654b3ddd61ceec030ef2c67e81d4b38933b8d1abb2b38be92821e94608a9a00b",
+      "bytes": 245754,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 933,
+      "alt": "Six small copies of the window in different colours, from sky blue to dark, white, orange and purple.",
+      "caption": "Six colour themes come with it.",
+      "credit": "SpaceKidLabs (GPL-3.0-or-later)"
+    },
+    {
+      "sha256": "25ffaed9e38a06117d6fbb501b53e008719d38b12fe027ae3fb6b7f812462b69",
+      "bytes": 812930,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Breathing pad",
+      "alt": "The tone shifts slightly while each chord is held.",
+      "plugin": "GENDY",
+      "version": "1.2.2",
+      "settings": "Attack 600 ms, Release 3 s, Evolution 55%",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "740224584",
+            "name": "Attack",
+            "value": 0.66825,
+            "says": "600 ms"
+          },
+          {
+            "id": "1090594823",
+            "name": "Release",
+            "value": 0.705875,
+            "says": "3.00 s"
+          },
+          {
+            "id": "3493088",
+            "name": "Evolution",
+            "value": 0.55,
+            "says": "55%"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "47656e64794c6976696e675761766532"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "a2a2d04ba45cc6700f6bff631692a930af92156c709f2e1fc117db50fdd3894a",
+      "bytes": 831191,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 576000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Breaking apart",
+      "alt": "A held fifth roughens as the wave wanders further.",
+      "plugin": "GENDY",
+      "version": "1.2.2",
+      "settings": "Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy",
+      "matched": true,
+      "before": null,
+      "notes": "7926ac782cbe4edd1843b130ab9caa17602078ffd7795ac50fd29e23a125f611",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3560141",
+            "name": "Time drift",
+            "value": 0.7000000000000001,
+            "says": "70%"
+          },
+          {
+            "id": "1272028291",
+            "name": "Amplitude drift",
+            "value": 0.7000000000000001,
+            "says": "70%"
+          },
+          {
+            "id": "3493088",
+            "name": "Evolution",
+            "value": 0.8,
+            "says": "80%"
+          },
+          {
+            "id": "566775428",
+            "name": "Probability",
+            "value": 0.5,
+            "says": "Cauchy"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "47656e64794c6976696e675761766532"
+      }
+    },
+    {
+      "sha256": "7926ac782cbe4edd1843b130ab9caa17602078ffd7795ac50fd29e23a125f611",
+      "bytes": 77,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.2.2",
+    "tag": "v1.2.2",
+    "publishedAt": "2026-12-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "GENDY",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "GENDY-1.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 9766837,
+        "reportedVersion": "1.2.2",
+        "components": [
+          {
+            "nativeId": "audio.gendy.gendy-1",
+            "name": "GENDY",
+            "plugin": "GENDY"
+          }
+        ]
+      },
+      {
+        "name": "GENDY-1.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9766837,
+        "reportedVersion": "1.2.2",
+        "components": [
+          {
+            "nativeId": "47656e64794c6976696e675761766532",
+            "name": "GENDY",
+            "plugin": "GENDY"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 14565391,
+          "sha256": "8fea4282ec2c50e92c8b1c4ebe00d98a04810dfe13b11dee6b1f2cc616c2dbdf",
+          "url": "https://github.com/SpacekidLabs/gendy/releases/download/v1.2.2/GENDY-1.2.2-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "GENDY-1.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        },
+        {
+          "bundle": "GENDY-1.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "86824VTUD6"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/SpacekidLabs/gendy",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/SpacekidLabs/gendy"
+      }
+    ]
+  }
+}

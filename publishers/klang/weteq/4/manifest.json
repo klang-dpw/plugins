@@ -1,0 +1,300 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/weteq",
+  "revision": 4,
+  "product": {
+    "name": "WetEQ",
+    "maker": "Yonie",
+    "tagline": "A four-band desk-style EQ whose mid bells narrow or widen with the gain.",
+    "summary": "For broad, musical tone shaping on single tracks or groups. Four bands with high and low cut filters let you clean up and lift a sound, and pushing the input adds grit.",
+    "description": "The two middle bells get narrower or wider as you change the gain, so small moves stay gentle and big ones stay focused.\n\nSaturation and a little crosstalk add to the desk feel, and it adds no delay. It is easy to read, so you can work quickly and go by ear on any track.",
+    "features": [
+      "Low shelf, two mid bells and high shelf",
+      "High-pass and low-pass filters",
+      "Bandwidth that follows the gain",
+      "Stepped input drive up to 20 dB",
+      "No added latency"
+    ],
+    "categories": [
+      "EQ",
+      "Saturation"
+    ],
+    "notes": [
+      "The input drive is not level compensated, so turning it up also makes the sound louder."
+    ],
+    "goodFor": [
+      "Broad tone shaping on single tracks",
+      "Clearing mud from a drum group",
+      "Lifting the top of a dull sound",
+      "Adding grit by pushing the input"
+    ],
+    "controls": [
+      {
+        "name": "Gain",
+        "does": "Pushes the input harder, adding grit and level."
+      },
+      {
+        "name": "HPF",
+        "does": "Removes more of the low end."
+      },
+      {
+        "name": "LPF",
+        "does": "Raising it lets more of the highs through."
+      },
+      {
+        "name": "LF Gain",
+        "does": "Boosts the low end."
+      },
+      {
+        "name": "LMF Gain",
+        "does": "Boosts the lower middle."
+      },
+      {
+        "name": "HMF Gain",
+        "does": "Boosts the upper middle."
+      },
+      {
+        "name": "HF Gain",
+        "does": "Boosts the highs."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://wetvst.com/weteq/",
+    "manual": null,
+    "source": "https://github.com/yonie/weteq"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/yonie/weteq/blob/v1.3.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Ronald Klarenbeek (Yonie)",
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c6daba4fe9987fd1c55f6adeeb4784315f79f73c76cef2596b1c1e76fe3fdd9a",
+      "bytes": 99190,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 798,
+      "height": 1200,
+      "alt": "A tall dark panel with screws in its corners, green and yellow level meters at upper left, a red gain knob and two white filter knobs below, and red, green, blue and black band knobs at right.",
+      "caption": "Each colour at right is one band, with gain beside frequency.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f512dc028d4f5de28c599d64136d367493d72b34e2e3b8a7124726eb0c2d30da",
+      "bytes": 709725,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "a8abbe66ee00e0a8be9b40338b4cdd65df4bd632d32d37ad6c774c1ffb55ac76",
+      "bytes": 756124,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Reshaped studio drums",
+      "alt": "The lows and highs rise while the boxy middle drops.",
+      "plugin": "WetEQ",
+      "version": "1.3.1",
+      "settings": "LF Gain +6.1 dB, LMF Gain -7 dB, HF Gain +6.1 dB",
+      "matched": true,
+      "before": "f512dc028d4f5de28c599d64136d367493d72b34e2e3b8a7124726eb0c2d30da",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "9",
+            "name": "LF Gain",
+            "value": 0.703125,
+            "says": "+6.1 dB"
+          },
+          {
+            "id": "7",
+            "name": "LMF Gain",
+            "value": 0.265625,
+            "says": "-7.0 dB"
+          },
+          {
+            "id": "3",
+            "name": "HF Gain",
+            "value": 0.703125,
+            "says": "+6.1 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:57746571:57657456"
+      }
+    },
+    {
+      "sha256": "726b400caa226f0479cc07495c1eca5c11de5c8551e05e0ec970999590951d88",
+      "bytes": 765371,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "bainmack (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "f0f8cd660241ebdd2aae9e5af35e54e870e95b8078698e1631b4052a4b92ce70",
+      "bytes": 563529,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Telephone mix",
+      "alt": "Only the narrow middle of the song is left.",
+      "plugin": "WetEQ",
+      "version": "1.3.1",
+      "settings": "HPF 589 Hz, LPF 2.97 kHz, HMF Gain +8.9 dB",
+      "matched": true,
+      "before": "726b400caa226f0479cc07495c1eca5c11de5c8551e05e0ec970999590951d88",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1",
+            "name": "HPF",
+            "value": 0.734375,
+            "says": "589 Hz"
+          },
+          {
+            "id": "2",
+            "name": "LPF",
+            "value": 0.171875,
+            "says": "2.97 kHz"
+          },
+          {
+            "id": "5",
+            "name": "HMF Gain",
+            "value": 0.796875,
+            "says": "+8.9 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:57746571:57657456"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.3.1",
+    "tag": "v1.3.1",
+    "publishedAt": "2026-11-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WetEQ",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WetEQ.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 11937432,
+        "reportedVersion": "1.3.1",
+        "components": [
+          {
+            "nativeId": "61756678:57746571:57657456",
+            "name": "WetEQ",
+            "plugin": "WetEQ"
+          }
+        ]
+      },
+      {
+        "name": "WetEQ.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 18466596,
+        "reportedVersion": "1.3.1.0",
+        "components": [
+          {
+            "nativeId": "7a31f4c21d8b4e56a0c39b7e2f6d8104",
+            "name": "WetEQ",
+            "plugin": "WetEQ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 19887950,
+          "sha256": "5ff216d3277ef80b8eab54dd65d1ac29239a8a3d577a9f7d956e0ef2a2796c46",
+          "url": "https://github.com/yonie/WetEQ/releases/download/v1.3.1/WetEQ-v1.3.1.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WetEQ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        },
+        {
+          "bundle": "WetEQ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "SPNA68C4PK"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/yonie/WetEQ",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/yonie/weteq"
+      }
+    ]
+  }
+}

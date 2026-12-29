@@ -4,15 +4,13 @@
 
 **A wavetable synth with a modelled tube and tape stage.**
 
-![A dark panel with two orange 3D wavetable views, filter and envelope graphs, two LFOs, a modulation matrix and tube and chorus knobs.](<1/media/anode-0.webp>)
+![A dark synth window with orange wavetables drawn in three dimensions, blue LFO waves, envelope and filter graphs, a modulation list and many round knobs.](<2/media/window.webp>)
 
-*A wobbling bass held, with its modulation showing.*
+*The two large orange drawings at the top show each oscillator's wavetable.*
 
-![The same panel with a legato bass preset, the second oscillator on a tube-shaped table.](<1/media/anode-1.webp>)
+![The same dark synth window with a bass preset loaded; the second wavetable has a flat shape with a deep dip.](<2/media/window-2.webp>)
 
-*A legato bass through the tube and tape stage.*
-
-![The Anode window: oscillators on the left and middle, sub, noise, filter and modulation on the right, envelopes and LFOs below, with orange for sound and blue for movement.](<1/media/anode.webp>)
+*The modulation matrix at the right shows what the first LFO moves.*
 
 For basses, leads and pads with some warmth and grit, and for quick stand-ins for real instruments. Two morphing oscillators run through a filter and then a modelled tube and tape stage that you can drive as far as you like.
 
@@ -20,12 +18,18 @@ You can see what is moving: the wavetables are drawn in three dimensions and eve
 
 Alongside the synth sounds there is a set of playable instruments, from piano and violin to bağlama, ud and ney. They are modelled with wavetables, not sampled, so treat them as characterful stand-ins.
 
+## Hear it
+
+- **Reese bass line**: [listen](<2/media/reese-bass-line.flac>), [the notes](<2/media/reese-bass-line.mid>). The bass notes slide into each other. Set to: Tube Reese Bass.
+- **Wide saw pad**: [listen](<2/media/wide-saw-pad.flac>), [the notes](<2/media/wide-saw-pad.mid>). Four long chords, each moving by a step. Set to: Warm Saw Pad.
+- **Sync lead melody**: [listen](<2/media/sync-lead-melody.flac>), [the notes](<2/media/sync-lead-melody.mid>). A melody with long held notes. Set to: Sync Lead.
+
 ## Good for
 
-- Bass with tube grit that shows up on small speakers
-- Wobbling and moving basses
-- Vowel and glass pads
-- Sketching parts with stand-in acoustic instruments
+- Basses with warmth and grit
+- Leads and pads with a driven edge
+- Quick stand-ins for real instruments
+- Turning your own audio into wavetables
 
 ## What it offers
 
@@ -35,6 +39,18 @@ Alongside the synth sounds there is a set of playable instruments, from piano an
 - Poly, mono and legato with 12 voices
 - Your own wavetables by drag and drop
 - 118 presets
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Osc A WT Pos | Moves oscillator A further through its wavetable, changing the tone. |
+| Cutoff | Opens the filter and lets more highs through. |
+| Resonance | Emphasises the frequencies around the filter cutoff. |
+| Thermion Drive | Pushes the tube stage harder for more grit. |
+| Thermion Tape | Adds more of the tape stage to the sound. |
+| Osc A Detune | Spreads the unison voices further apart in pitch. |
+| Glide | Makes pitch slide longer from one note to the next. |
 
 ## Facts
 
@@ -54,7 +70,7 @@ Alongside the synth sounds there is a set of playable instruments, from piano an
 | Looked at for what it does | A reviewer, version 1.4.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 26 MB |
-| Package | `klang/anode`, revision 1 |
+| Package | `klang/anode`, revision 2 |
 
 ## Before it is installed
 

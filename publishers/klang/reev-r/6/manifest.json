@@ -1,0 +1,292 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/reev-r",
+  "revision": 6,
+  "product": {
+    "name": "REEV-R",
+    "maker": "tiagolr",
+    "tagline": "Convolution reverb with a drawable envelope on the send and the tail.",
+    "summary": "For a tail that ducks under the kick, a swell that leads into a vocal, or a gate that keeps time. Load an impulse response of your own, and draw what goes into the reverb and what comes out.",
+    "description": "REEV-R loads impulse responses and lets you stretch, trim, reverse and equalize them. What sets it apart is the pattern editor. One envelope controls what reaches the reverb and another controls what comes out.\n\nDraw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. Twelve patterns can be switched by MIDI notes.",
+    "features": [
+      "Convolution with your own impulse responses",
+      "Stretch, trim, reverse, attack and decay",
+      "Equalizer for tone and for decay",
+      "Drawable envelopes before and after the reverb",
+      "Twelve patterns switched by MIDI",
+      "Audio and MIDI triggers"
+    ],
+    "categories": [
+      "Reverb",
+      "Modulation"
+    ],
+    "notes": [
+      "The Audio Unit fails Apple's validation tool on Intel (a parameter does not keep its value), so Logic Pro may refuse it. The VST3 works."
+    ],
+    "goodFor": [
+      "Ducking a reverb tail under the kick",
+      "Reverse swells leading into a vocal",
+      "Rhythmic gated reverb in time with the song",
+      "Using your own impulse responses"
+    ],
+    "controls": [
+      {
+        "name": "DryWet Mix",
+        "does": "Brings the reverb forward against the dry sound."
+      },
+      {
+        "name": "IR Stretch",
+        "does": "Stretches the impulse response longer."
+      },
+      {
+        "name": "Pre-Delay",
+        "does": "Leaves a longer gap before the reverb starts."
+      },
+      {
+        "name": "Width",
+        "does": "Spreads the reverb wider in stereo."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/reevr",
+    "manual": null,
+    "source": "https://github.com/tiagolr/reevr",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Fhw7hYklZO8",
+        "title": "Envelopes drawn and impulses browsed while the reverb plays",
+        "by": "Elektronick Musick",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=byoNihHKQQI",
+        "title": "A walk through the knobs, the drawn envelopes and the impulse list",
+        "by": "CoinxDaProducer",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/reevr/blob/v1.4.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "120b42a471809f30b12144fba9bb071e6fff7981a0a1c85e9b93b33c0371b84c",
+      "bytes": 59858,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1278,
+      "height": 1298,
+      "alt": "A black window with blue-violet accents: a small impulse response view at the upper left, two rows of knobs beside it, and a large graph below with a rising white curve over the waveform.",
+      "caption": "The large curve is the drawn pattern; the small view at left shows the impulse response.",
+      "credit": "tiagolr (GPL-3.0)"
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "55d0ea515afd6bf61fe99f52e6f2015c67c43afd04d2162542d3ad94f3149fbd",
+      "bytes": 564962,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Room on drums",
+      "alt": "A room tail follows each drum hit.",
+      "plugin": "REEV-R",
+      "version": "1.4.0",
+      "settings": "DryWet Mix 0.35",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "824435163",
+            "name": "DryWet Mix",
+            "value": 0.3499999940395355,
+            "says": "0.3500000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:72656576:54696c72"
+      }
+    },
+    {
+      "sha256": "81b4e98a72da7f2459510a038d8d268a77e9a4df3608a2942caaf7eb3bdeb23f",
+      "bytes": 558441,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Stretched drum space",
+      "alt": "The same impulse stretched, so the space lasts longer.",
+      "plugin": "REEV-R",
+      "version": "1.4.0",
+      "settings": "DryWet Mix 0.4, IR Stretch 0.6",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "824435163",
+            "name": "DryWet Mix",
+            "value": 0.4000000059604645,
+            "says": "0.4000000"
+          },
+          {
+            "id": "573335996",
+            "name": "IR Stretch",
+            "value": 0.800000011920929,
+            "says": "0.6000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:72656576:54696c72"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.4.0",
+    "tag": "v1.4.0",
+    "publishedAt": "2026-01-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "REEV-R",
+        "kind": "effect",
+        "presets": {
+          "count": 11,
+          "names": [
+            "Clear Tails",
+            "Envelopes",
+            "Rising",
+            "Waves",
+            "Offbeat",
+            "Bunker",
+            "Gated 1",
+            "Gated 2",
+            "Gated 3",
+            "Gated 4"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "REEV-R.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 15741911,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "61756d66:72656576:54696c72",
+            "name": "REEV-R",
+            "plugin": "REEV-R"
+          }
+        ]
+      },
+      {
+        "name": "REEV-R.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 15859809,
+        "reportedVersion": "1.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c7272656576",
+            "name": "REEV-R",
+            "plugin": "REEV-R"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 19300930,
+          "sha256": "92e069e942ac0f286169b32d0fd175483a10e07da6470a3582c93cc8a741c9e3",
+          "url": "https://github.com/tiagolr/reevr/releases/download/v1.4.0/reevr-macos-v1.4.0.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "REEV-R.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "REEV-R.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/reevr",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/reevr"
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
 
 **A fuzz that bends each cycle of the sound before it distorts it.**
 
-![A cream window with huge black and pale grey words SPOT, CRUNCH, ×2, 1-BIT, ORDER and MIX, red handles on them, a black top bar and a red wave along the bottom.](<2/media/window.webp>)
+![A cream window with huge black and pale grey words SPOT, CRUNCH, ×2, 1-BIT, ORDER and MIX, red handles on them, a black top bar and a red wave along the bottom.](<3/media/window.webp>)
 
 *Drag the big words themselves; the red handles show how far each is set.*
 
@@ -16,9 +16,13 @@ Then you can run it all twice, reduce it to a single bit, or change the order of
 
 ## Hear it
 
-- **Tearing synth**: [without it](<2/media/tearing-synth-before.flac>), [with it](<2/media/tearing-synth.flac>). Each note tears into a buzzing edge. Set to: Crunch 16.0 dB.
-- **Restarted bass**: [without it](<2/media/restarted-bass-before.flac>), [with it](<2/media/restarted-bass.flac>). The bass takes on a new, bent tone. Set to: Mode Restart, Restart Speed 2.40x.
-- **One-bit guitar**: [without it](<2/media/one-bit-guitar-before.flac>), [with it](<2/media/one-bit-guitar.flac>). The guitar breaks into hard, square grit. Set to: 1-Bit On, 1-Bit Rate 8.0 kHz.
+- **Tearing synth**: [without it](<3/media/tearing-synth-before.flac>), [with it](<3/media/tearing-synth.flac>). Each note tears into a buzzing edge. Set to: Crunch 16 dB.
+- **Restarted bass**: [without it](<3/media/restarted-bass-before.flac>), [with it](<3/media/restarted-bass.flac>). The bass takes on a new, bent tone. Set to: Mode Restart, Restart Speed 2.4x.
+- **One-bit guitar**: [without it](<3/media/one-bit-guitar-before.flac>), [with it](<3/media/one-bit-guitar.flac>). The guitar breaks into hard, square grit. Set to: 1-Bit On, 1-Bit Rate 8 kHz.
+
+## See it
+
+- [Presets change and the wave below follows](<https://www.youtube.com/watch?v=RYH_Si3jPO0>), by SpaceKidLabs
 
 ## Good for
 
@@ -66,7 +70,7 @@ Then you can run it all twice, reduce it to a single bit, or change the order of
 | Newer versions are looked for at | [github.com/SpacekidLabs/weird-fuzz](<https://github.com/SpacekidLabs/weird-fuzz>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 29 MB |
-| Package | `klang/weird-fuzz`, revision 2 |
+| Package | `klang/weird-fuzz`, revision 3 |
 
 ## Good to know
 

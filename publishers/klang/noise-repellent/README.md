@@ -2,15 +2,15 @@
 
 # Noise Repellent
 
-**Learns a noise, then takes it out.**
+**Learns a noise and takes it out, with hum and hiss treated apart.**
 
-![A grey-blue window at work: a grey sound, an orange noise line and a green curve with five points across a large graph, sliders at both sides, and advanced sliders below.](<4/media/maker.webp>)
+![A grey-blue window at work: a grey sound, an orange noise line and a green curve with five points across a large graph, sliders at both sides, and advanced sliders below.](<5/media/maker.webp>)
 
 *Once it has learned the noise, the green curve sets how much goes at each pitch.*
 
-![The same window as it opens: the sound in the graph, a note that no noise is learned yet, and the Learn Noise button on top.](<4/media/window.webp>)
+![The window with two reduction faders, Broadband and Tonal, beside a graph of the sound, the orange noise profile and the blue result.](<5/media/tonal.webp>)
 
-*It begins by learning the noise: play a stretch of noise alone and press the red button.*
+*Unlinked, hiss and hum each get a fader of their own.*
 
 For recordings with hiss, hum or a fan behind them. Play it a moment with only the noise, let it learn that, and turn the noise down.
 
@@ -62,7 +62,7 @@ You can listen to what it takes away, so you hear at once when it starts eating 
 | Newer versions are looked for at | [github.com/lucianodato/noise-repellent](<https://github.com/lucianodato/noise-repellent>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/noise-repellent`, revision 4 |
+| Package | `klang/noise-repellent`, revision 5 |
 
 ## Before it is installed
 
@@ -70,7 +70,7 @@ You can listen to what it takes away, so you hear at once when it starts eating 
 
 ## Good to know
 
-- It needs macOS 26. Its maker aims at older ones too, but this version was built for 26 alone.
+- It needs macOS 26. Its maker aims to support older versions too, but this version was built for 26 alone.
 - At the default settings it works about 92 ms behind, which your program makes up for in playback. Its low-latency mode is about 11 ms behind.
 
 ## Without an installer

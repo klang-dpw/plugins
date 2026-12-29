@@ -4,11 +4,11 @@
 
 **A smooth lookahead limiter and compressor with a moving gain graph.**
 
-![A light window with a wide gain reduction graph on top, level meters at its right, rows of horizontal sliders below and a curve view at the lower right.](<3/media/window.webp>)
+![A light window with a wide gain reduction graph on top, level meters at its right, rows of horizontal sliders below and a curve view at the lower right.](<4/media/window.webp>)
 
 *The red and blue lines on the top graph show how far the gain is pulled down.*
 
-For holding peaks down or levelling a mix or a track while staying clean, or getting dirty on purpose. It looks ahead, so it can ease into each peak.
+For holding peaks down or levelling a track or a mix, cleanly or dirty on purpose. It looks ahead, so it can ease into each peak.
 
 Set ratio and threshold, then shape how the gain falls and recovers. Release hold and adaptive release help against distortion and pumping.
 
@@ -16,8 +16,8 @@ At full lookahead and an infinite ratio it works as a brickwall limiter. With th
 
 ## Hear it
 
-- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). The loudest hits are held down and the quieter detail rises. Set to: input gain 12 dB, thresh -6 dB, release 80 ms.
-- **Bass line**: [without it](<3/media/bass-line-before.flac>), [with it](<3/media/bass-line.flac>). The notes come out more even in level. Set to: ratio 4:1, thresh -24 dB, release 200 ms, knee 6 dB.
+- **Studio drums**: [without it](<4/media/studio-drums-before.flac>), [with it](<4/media/studio-drums.flac>). The loudest hits are held down and the quieter detail rises. Set to: input gain 12 dB, thresh -6 dB, release 80 ms.
+- **Bass line**: [without it](<4/media/bass-line-before.flac>), [with it](<4/media/bass-line.flac>). Soft and hard notes come closer together. Set to: input gain 18 dB, ratio inf:1, thresh -12 dB, release 40 ms.
 
 ## Good for
 
@@ -66,7 +66,7 @@ At full lookahead and an infinite ratio it works as a brickwall limiter. With th
 | Newer versions are looked for at | [github.com/magnetophon/lamb-rs](<https://github.com/magnetophon/lamb-rs>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 35 MB |
-| Package | `klang/lamb`, revision 3 |
+| Package | `klang/lamb`, revision 4 |
 
 ## Before it is installed
 

@@ -1,0 +1,340 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/fire",
+  "revision": 6,
+  "product": {
+    "name": "Fire",
+    "maker": "jerryuhoo (Bluewings)",
+    "tagline": "Distortion in up to four bands, each with its own shape and effects.",
+    "summary": "For grit on one part of a sound while the rest stays clean. Split it into up to four bands, give each its own distortion and effects, and let envelopes and oscillators move them.",
+    "description": "Fire is as much a sound-design tool as a distortion. Split the signal into bands, drive each with its own shape, compress it, widen it, then put followers and oscillators to work on the controls.\n\nA large preset library shows what it can do, and four macros keep a complex patch playable. Choose between several skins, from a warm wooden cabinet to plain line art.",
+    "features": [
+      "Up to four bands with independent effect chains",
+      "Many distortion shapes with oversampling",
+      "Envelope followers, oscillators and macros",
+      "External side-chain",
+      "Loudness-matched A/B comparison",
+      "Several interface skins"
+    ],
+    "categories": [
+      "Distortion",
+      "Multiband"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Grit on one band, leaving others clean",
+      "Designing moving distortion textures",
+      "Driving a different shape into each band",
+      "Playing a complex patch from four macros"
+    ],
+    "controls": [
+      {
+        "name": "NumBands",
+        "does": "Splits the signal into more bands, each with its own effects."
+      },
+      {
+        "name": "GlobalMix",
+        "does": "Lets more of the processed sound through over the original."
+      },
+      {
+        "name": "LfoSmooth",
+        "does": "Rounds off the movement of a modulation oscillator."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.bluewingsmusic.com/fire.html",
+    "manual": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.1/Fire-2.1-User-Manual.pdf",
+    "source": "https://github.com/jerryuhoo/Fire"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/jerryuhoo/Fire/blob/v2.1.1/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "651ba6abffa363be63b5b5ea26d2239aa9cb702b2db8f1fd487082e61585de45",
+      "bytes": 86388,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1000,
+      "alt": "A dark blue window with a frequency display across the top, tabs and four macro knobs below it, and a list of effects at left beside a large Drive knob, a waveform box and two small knobs.",
+      "caption": "Frequency bands show across the top; the chosen band's effect chain and Drive knob sit below.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "dffd318553f3458c7a5c43606ece2b51af712304a009b943138dcbbe86a4f071",
+      "bytes": 76432,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 800,
+      "alt": "The window in olive and wood, with a picture of a glowing radio tube beside its Drive and Bias knobs.",
+      "caption": "The Vintage look, with a warm tube as the shape.",
+      "credit": "jerryuhoo (Bluewings) (AGPL-3.0)"
+    },
+    {
+      "sha256": "26a24722ee982c1875d9eef2cee60d849bd8f7b599d127e06bfae733b9b276bb",
+      "bytes": 45048,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 800,
+      "alt": "The window in white, with a pale spectrum, a round Drive knob and two waves.",
+      "caption": "The Paper look is light, with the same controls.",
+      "credit": "jerryuhoo (Bluewings) (AGPL-3.0)"
+    },
+    {
+      "sha256": "3464e22cea84c189a6ec1af6cfb71b0835912d61f1274f0ddfcad9e32d1e924c",
+      "bytes": 47452,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 800,
+      "alt": "The window in dark blue with a page of granular knobs: Position, Size, Pitch, Density, Texture.",
+      "caption": "Each band can also break the sound into grains.",
+      "credit": "jerryuhoo (Bluewings) (AGPL-3.0)"
+    },
+    {
+      "sha256": "1d9be175fc7c914599e9288a9eb4b7232894b489721a362f8bceb0f5ebcf5783",
+      "bytes": 27912,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 526,
+      "alt": "A wide dark panel with a purple triangle wave, four LFOs in a list and knobs for rate, smooth and phase.",
+      "caption": "Mod Forge is where the shapes that move other controls are drawn.",
+      "credit": "jerryuhoo (Bluewings) (AGPL-3.0)"
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "2a593fe89f8e040b6ffeea7abcf61641f81e9648bf5bf3e810c8db29fabd1bf6",
+      "bytes": 238937,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Gritty bass",
+      "alt": "The clean bass picks up a rough, buzzing edge.",
+      "plugin": "Fire",
+      "version": "2.1.1",
+      "settings": "Drive 60",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "823957479",
+            "name": "Drive",
+            "value": 0.6000000238418579,
+            "says": "60.00"
+          },
+          {
+            "id": "1290485599",
+            "name": "DriveBypass",
+            "value": 1,
+            "says": "On"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:46697265:57696e67"
+      }
+    },
+    {
+      "sha256": "16b6ec90953e492189bb57068c87ef0416c603e153e69f8154d02240f37febc0",
+      "bytes": 510473,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b7f72a3a30e485f70700d1fe8ae6fda220f0016823f0546c581521d8731c48eb",
+      "bytes": 443919,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Crushed beat",
+      "alt": "The loop turns coarse, like a very old sampler.",
+      "plugin": "Fire",
+      "version": "2.1.1",
+      "settings": "BitDepth 6, DownSample 8",
+      "matched": true,
+      "before": "16b6ec90953e492189bb57068c87ef0416c603e153e69f8154d02240f37febc0",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2004854996",
+            "name": "DownsampleBypass",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1082228150",
+            "name": "BitDepth",
+            "value": 0.0714285746216774,
+            "says": "6"
+          },
+          {
+            "id": "1310852332",
+            "name": "DownSample",
+            "value": 0.1111111119389534,
+            "says": "8.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:46697265:57696e67"
+      }
+    }
+  ],
+  "release": {
+    "version": "2.1.1",
+    "tag": "v2.1.1",
+    "publishedAt": "2026-12-11",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Fire",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Fire.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 42441716,
+        "reportedVersion": "2.1.1",
+        "components": [
+          {
+            "nativeId": "61756678:46697265:57696e67",
+            "name": "Fire",
+            "plugin": "Fire"
+          }
+        ]
+      },
+      {
+        "name": "Fire.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 42529411,
+        "reportedVersion": "2.1.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb57696e6746697265",
+            "name": "Fire",
+            "plugin": "Fire"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 75282191,
+          "sha256": "8a46e350c02722b84b56b381d9d087884511421ac29a07f7843f7fadb9fafb5d",
+          "url": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.1/Fire-2.1.1-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Fire.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Fire.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "2.1.1",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "Asks GitHub for a newer version when its window first opens. You can turn this off in its settings.",
+          "details": {
+            "off": "in-settings",
+            "often": "at-start"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/jerryuhoo/Fire",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/jerryuhoo/Fire"
+      }
+    ]
+  }
+}

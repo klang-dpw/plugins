@@ -4,19 +4,19 @@
 
 **A synth that makes music out of digital folding.**
 
-![A cream window with a wide pink strip of red and blue bars across the top. Below are three panels of red knobs ringed in blue, labelled Rate, Tone and Play.](<4/media/window.webp>)
+![A cream window with a wide pink strip of red and blue bars across the top. Below are three panels of red knobs ringed in blue, labelled Rate, Tone and Play.](<5/media/window.webp>)
 
 *The strip of bars shows each harmonic; the Rate panel at the left does the folding.*
 
-![The cream window on its FX page: five effects side by side, Diode, Phaser, Chorus, Delay and Reverb, each with one large red knob.](<4/media/more-1.webp>)
+![The cream window on its FX page: five effects side by side, Diode, Phaser, Chorus, Delay and Reverb, each with one large red knob.](<5/media/more-1.webp>)
 
 *The FX page puts five effects in a row after the synth.*
 
-![The cream window on its MOD page: an LFO, an envelope, drawn steps and a random source, and sliders for what they move.](<4/media/more-2.webp>)
+![The cream window on its MOD page: an LFO, an envelope, drawn steps and a random source, and sliders for what they move.](<5/media/more-2.webp>)
 
 *The MOD page has eight sources that can move any knob.*
 
-For metallic plucks, glassy pads and basses with a bite that ordinary filters don’t give. The part of the sound that a cheap sampler would get wrong is here the thing you play with.
+For metallic plucks, glassy pads and basses with a bite that ordinary filters don’t give. What a cheap sampler would get wrong is the thing you play with here.
 
 Each note is a stack of harmonics, heard as if through a sampler running far too slowly. What doesn’t fit folds back down, and as you move the rate the harmonics slide, bounce and cross.
 
@@ -24,8 +24,12 @@ Tie the rate to the note and every key has the same colour; leave it fixed and e
 
 ## Hear it
 
-- **Metal plucks**: [listen](<4/media/metal-plucks.flac>), [the notes](<4/media/metal-plucks.mid>). Each note starts bright and metallic, then dies away. Set to: Rate mode Tracked, Ratio 7×, Env amount -2 oct, Env decay 300 ms, Decay 500 ms, Sustain 0 %.
-- **Glass pad**: [listen](<4/media/glass-pad.flac>), [the notes](<4/media/glass-pad.mid>). The harmonics slide slowly while each chord is held. Set to: Env amount 0 oct, LFO rate 0.2 Hz, LFO depth 0.8 oct, Attack 700 ms, Release 2 s.
+- **Metal plucks**: [listen](<5/media/metal-plucks.flac>), [the notes](<5/media/metal-plucks.mid>). Each note starts bright and metallic, then dies away. Set to: Rate mode Tracked, Ratio 7×, Env amount -2 oct, Env decay 300 ms, Decay 500 ms, Sustain 0 %.
+- **Glass pad**: [listen](<5/media/glass-pad.flac>), [the notes](<5/media/glass-pad.mid>). The harmonics slide slowly while each chord is held. Set to: Env amount 0 oct, LFO rate 0.2 Hz, LFO depth 0.8 oct, Attack 700 ms, Release 2 s.
+
+## See it
+
+- [Presets change one after another while the controls move](<https://www.youtube.com/watch?v=rN2PGx1vpRM>), by SpaceKidLabs
 
 ## Good for
 
@@ -71,7 +75,7 @@ Tie the rate to the note and every key has the same colour; leave it fixed and e
 | Newer versions are looked for at | [github.com/SpacekidLabs/alias](<https://github.com/SpacekidLabs/alias>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/alias`, revision 4 |
+| Package | `klang/alias`, revision 5 |
 
 ## Good to know
 

@@ -63,7 +63,15 @@
   "links": {
     "website": "https://spacekidlabs.com/tools/phaser",
     "manual": "https://spacekidlabs.com/tools/phaser/manual",
-    "source": "https://github.com/SpacekidLabs/phaser"
+    "source": "https://github.com/SpacekidLabs/phaser",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=UAZepT9U5Lk",
+        "title": "Controls move and presets change as the sweep is drawn",
+        "by": "SpaceKidLabs",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

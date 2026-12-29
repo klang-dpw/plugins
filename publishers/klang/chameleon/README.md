@@ -2,22 +2,22 @@
 
 # Chameleon
 
-**One vintage-style amp head with three distinct voices.**
+**A vintage-style amp head with clean, crunch and higher-gain channels.**
 
-![An amp head with tweed-like edges, a black control strip with a three-way switch marked red, gold and green, six black knobs, the name Chameleon, a red light and a crosshatched grille cloth below.](<4/media/window.webp>)
+![An amp head with tweed-like edges, a black control strip with a three-way switch marked red, gold and green, six black knobs, the name Chameleon, a red light and a crosshatched grille cloth below.](<5/media/window.webp>)
 
 *The switch at the left picks red, gold or green; the six knobs sit beside it.*
 
-A neural model of a vintage-style guitar head with three channels: clean green, crunchy gold and high-gain red.
+For plugging a guitar straight in and getting on with it. Green is clean, gold is crunchy and red has the most gain, all with one set of the usual amp knobs.
 
-Chameleon is the opposite of a model library. It offers one amp with three voices and a conventional front panel: gain, bass, middle, treble, presence and master. Choose a colour and play.
+Chameleon does not ask you to pick from a collection of amp models. It offers one amp with three voices and a conventional front panel: gain, bass, middle, treble, presence and master. Choose a colour and play.
 
 Add a cabinet after it, or load one inside the plugin, and it sits comfortably at the start of a guitar chain.
 
 ## Hear it
 
-- **Crunchy strum**: [without it](<4/media/crunchy-strum-before.flac>), [with it](<4/media/crunchy-strum.flac>). The clean guitar picks up distortion from the amp. Set to: Gain 0.8.
-- **Bright picking**: [without it](<4/media/bright-picking-before.flac>), [with it](<4/media/bright-picking.flac>). Low gain with more treble and presence. Set to: Gain 0.25, Treble 5, Presence 4, Bass -3.
+- **Crunchy strum**: [without it](<5/media/crunchy-strum-before.flac>), [with it](<5/media/crunchy-strum.flac>). The clean guitar picks up distortion from the amp. Set to: Gain 0.8.
+- **Bright picking**: [without it](<5/media/bright-picking-before.flac>), [with it](<5/media/bright-picking.flac>). Low gain with more treble and presence. Set to: Gain 0.25, Treble 5, Presence 4, Bass -3.
 
 ## See it
 
@@ -65,7 +65,7 @@ Add a cabinet after it, or load one inside the plugin, and it sits comfortably a
 | Newer versions are looked for at | [github.com/GuitarML/Chameleon](<https://github.com/GuitarML/Chameleon>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/chameleon`, revision 4 |
+| Package | `klang/chameleon`, revision 5 |
 
 ## Without an installer
 

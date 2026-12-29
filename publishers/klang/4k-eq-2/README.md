@@ -2,13 +2,13 @@
 
 # 4K EQ 2
 
-**British console EQ with the weight and bite of a large-format desk.**
+**British console EQ with Brown and Black voicings and a saturation knob.**
 
-![A dark console panel with a flat response graph on top. Below are columns of grey, brown, blue, green and red knobs for filters, four bands and master levels, with a meter at each side.](<2/media/window.webp>)
+![A dark console panel with a flat response graph on top. Below are columns of grey, brown, blue, green and red knobs for filters, four bands and master levels, with a meter at each side.](<3/media/window.webp>)
 
 *The graph on top shows the curve; the coloured knobs below shape each of the four bands.*
 
-A four-band console equalizer with high-pass and low-pass filters, two desk voicings and modelled analog saturation, drawn as a clean hardware panel with a live response curve.
+For drums that need weight, a bass that sounds thin, or a whole mix to shape as on a desk. Four colour-coded bands and two filters do the work, and a saturation knob adds harmonics when you want them.
 
 4K EQ 2 brings the familiar layout of a British mixing desk to a single window: low, low-mid, high-mid and high bands with colour-coded knobs, and filters at both ends. Two voicings, Brown and Black, change how the bands interact and how broad the curves feel.
 
@@ -16,8 +16,8 @@ Drive the saturation for harmonics, or leave it low and use it as a musical tone
 
 ## Hear it
 
-- **Studio drums**: [without it](<2/media/studio-drums-before.flac>), [with it](<2/media/studio-drums.flac>). The kick gains weight, the boxiness drops and the cymbals brighten. Set to: LF Gain 7, LF Frequency 70, LM Gain -7, LM Frequency 450, HF Gain 6.
-- **Driven bass**: [without it](<2/media/driven-bass-before.flac>), [with it](<2/media/driven-bass.flac>). Saturation adds harmonics on top of the bass notes. Set to: Saturation 100, Input Gain 12, LF Gain 4, LF Frequency 90.
+- **Studio drums**: [without it](<3/media/studio-drums-before.flac>), [with it](<3/media/studio-drums.flac>). A heavier kick, less box and more snap. Set to: LF Gain 12, LF Frequency 80, LM Gain -12, LM Frequency 500, HF Gain 11, HF Frequency 7000.
+- **Open vocal**: [without it](<3/media/open-vocal-before.flac>), [with it](<3/media/open-vocal.flac>). The low murmur goes and the words come forward. Set to: HPF Enabled 1, HPF Frequency 180, LM Gain -8, LM Frequency 400, HM Gain 8, HF Gain 11.
 
 ## Good for
 
@@ -62,7 +62,7 @@ Drive the saturation for harmonics, or leave it low and use it as a musical tone
 | Newer versions are looked for at | [github.com/dusk-audio/dusk-audio-plugins](<https://github.com/dusk-audio/dusk-audio-plugins>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/4k-eq-2`, revision 2 |
+| Package | `klang/4k-eq-2`, revision 3 |
 
 ## Before it is installed
 

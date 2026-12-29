@@ -4,7 +4,7 @@
     "name": "REEV-R",
     "maker": "tiagolr",
     "tagline": "Convolution reverb with a drawable envelope on the send and the tail.",
-    "summary": "A convolution reverb with patterns you draw: gate the input, duck the tail or swell it in time with the song.",
+    "summary": "For a tail that ducks under the kick, a swell that leads into a vocal, or a gate that keeps time. Load an impulse response of your own, and draw what goes into the reverb and what comes out.",
     "description": "REEV-R loads impulse responses and lets you stretch, trim, reverse and equalize them. What sets it apart is the pattern editor. One envelope controls what reaches the reverb and another controls what comes out.\n\nDraw a ducked tail for a kick, a reverse swell into a vocal or a rhythmic gate. Twelve patterns can be switched by MIDI notes.",
     "features": [
       "Convolution with your own impulse responses",
@@ -24,7 +24,7 @@
     "goodFor": [
       "Ducking a reverb tail under the kick",
       "Reverse swells leading into a vocal",
-      "Rhythmic gated reverb in time with songs",
+      "Rhythmic gated reverb in time with the song",
       "Using your own impulse responses"
     ],
     "controls": [

@@ -3,7 +3,7 @@
   "product": {
     "name": "ShortOrder",
     "maker": "Yacht Pockets",
-    "tagline": "Turns a guitar into a one note synth that answers within a few milliseconds.",
+    "tagline": "Turns a guitar into a one-note synth that answers within a few milliseconds.",
     "summary": "For playing synth leads and basses straight from a guitar without a special pickup. Each note snaps to the nearest semitone, and you can trade low range for a quicker response.",
     "description": "A large knob sets the delay, and a picture of the neck shows which frets can be heard at that setting. Lower notes come back by dropping the voice by up to three octaves.\n\nThere are eight wave shapes, controls for how notes glide and fade, a freeze that holds recent notes into a chord, and harmony in a key you choose.",
     "features": [

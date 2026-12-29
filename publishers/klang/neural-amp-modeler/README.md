@@ -2,15 +2,15 @@
 
 # Neural Amp Modeler
 
-**Plays neural captures of real amps with striking realism.**
+**Plays neural captures of real amps and pedals.**
 
-![A dark panel with six knobs in a row for input, gate threshold, bass, middle, treble and output, blue switches for noise gate and EQ, and two file slots for model and cabinet below.](<2/media/window.webp>)
+![A dark panel with six knobs in a row for input, gate threshold, bass, middle, treble and output, blue switches for noise gate and EQ, and two file slots for model and cabinet below.](<3/media/window.webp>)
 
 *Load an amp model and a cabinet in the two slots at the bottom.*
 
-A player for neural models of amplifiers and pedals, with a noise gate, a simple equalizer and a slot for cabinet impulse responses.
+For playing or re-amping a guitar through gear that somebody captured. Load a model from the community or one you trained, add a cabinet, and set the gate and the tone.
 
-Neural Amp Modeler loads a file that someone trained from real equipment and plays it back with the feel of the original. A large community shares such models, covering everything from small combos to full rigs.
+Neural Amp Modeler loads a file that someone trained from real equipment and plays it back. A large community shares such models, covering everything from small combos to full rigs.
 
 The plugin itself stays simple: input, gate, tone controls and output, and one slot for a cabinet. It arrives without models, so download or train one first.
 
@@ -26,7 +26,6 @@ The plugin itself stays simple: input, gate, tone controls and output, and one s
 - Cabinet impulse response loader
 - Noise gate
 - Bass, middle and treble controls
-- Clean, focused interface
 
 ## Its main controls
 
@@ -57,7 +56,7 @@ The plugin itself stays simple: input, gate, tone controls and output, and one s
 | Newer versions are looked for at | [github.com/sdatkinson/NeuralAmpModelerPlugin](<https://github.com/sdatkinson/NeuralAmpModelerPlugin>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/neural-amp-modeler`, revision 2 |
+| Package | `klang/neural-amp-modeler`, revision 3 |
 
 ## Before it is installed
 

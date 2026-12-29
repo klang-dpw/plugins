@@ -2,13 +2,13 @@
 
 # NeuralNote
 
-**Turns recorded music into MIDI notes.**
+**Turns a recording of several instruments into MIDI, on your own Mac.**
 
-![A dark window listing four instruments on the left, a grey waveform across the top, and a piano roll of teal, blue, purple and grey notes beside a keyboard.](<3/media/window.webp>)
+![A dark window listing four instruments on the left, a grey waveform across the top, and a piano roll of teal, blue, purple and grey notes beside a keyboard.](<4/media/window.webp>)
 
 *Each instrument has its own colour in the piano roll, under the recording's waveform.*
 
-Record or drop in a piece of audio, and get its notes back in a piano roll, sorted by instrument. Drag them onto a track, or save them as a MIDI file.
+For getting the notes out of a recording. Record or drop in audio, and see them in a piano roll, sorted by instrument. Drag them onto a track, or save them as a MIDI file.
 
 NeuralNote listens to a recording and writes down what is played, also when several instruments play at once. You can hear the result beside the original while it is still being worked out, with a level, mute and solo for each instrument.
 
@@ -54,7 +54,7 @@ The work is done on your own Mac, on its graphics processor where there is one t
 | Newer versions are looked for at | [github.com/DamRsn/NeuralNote](<https://github.com/DamRsn/NeuralNote>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 86 MB |
-| Package | `klang/neuralnote`, revision 3 |
+| Package | `klang/neuralnote`, revision 4 |
 
 ## Good to know
 

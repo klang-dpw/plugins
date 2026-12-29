@@ -3,7 +3,7 @@
   "product": {
     "name": "OpenVoxTuner",
     "maker": "EiffelBS",
-    "tagline": "Pitch correction, from a light touch to a hard, robotic snap.",
+    "tagline": "Pitch correction with curves you can draw and a helper that finds the key.",
     "summary": "For vocals that need to land on the note, or to jump there on purpose. Choose a key and a scale, set speed and amount, and watch the voice and its correction as two lines.",
     "description": "The curve editor lets you draw the pitch yourself where the automatic correction isn’t what you want. Humanize and Vibrato keep a singer sounding like one.\n\nIt can add up to four harmony voices made from the voice itself, and has a gate, a compressor, formant control and a reverb. OpenVoxKey comes with it: put it on the accompaniment and it tells OpenVoxTuner the key.",
     "features": [
@@ -21,7 +21,7 @@
     "notes": [
       "It is young: this is version 0.1, and its maker releases often.",
       "It looks for a newer version on GitHub when its window opens.",
-      "Some of its code was written with AI, which its maker says people review.",
+      "Its maker says some of the code was written with AI and reviewed by people.",
       "Its correction delays the sound by 12 ms at the default settings, which your program makes up for in playback."
     ],
     "goodFor": [

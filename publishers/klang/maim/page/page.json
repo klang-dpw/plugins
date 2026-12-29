@@ -11,7 +11,7 @@
       "Bitrate from fine to hopeless",
       "A grid that sends frequencies elsewhere",
       "Spectral shift and feedback",
-      "Two controls for wild damage",
+      "Two little squares to drag for wild damage",
       "High cut, low cut and mix"
     ],
     "categories": [
@@ -22,7 +22,7 @@
     "notes": [
       "Some settings get extremely loud. Put a limiter after it, and turn down before you explore.",
       "It adds a delay of 60 milliseconds, which your DAW makes up for. That is too much to play through live.",
-      "A song made with version 1.0.0 may not find this one."
+      "A project saved with version 1.0.0 may not find this version."
     ],
     "goodFor": [
       "A voice through an old phone",

@@ -4,20 +4,20 @@
 
 **Dense, grainy digital reverb from the age of levers and red LEDs.**
 
-![A dark blue-green hardware panel with red LED readouts on top, six tapered red levers with black buttons below, programme buttons at the left and three faders at the right.](<3/media/window.webp>)
+![A dark blue-green hardware panel with red LED readouts on top, six tapered red levers with black buttons below, program buttons at the left and three faders at the right.](<4/media/window.webp>)
 
-*The red readouts show what the six levers set; the programme buttons are at the left.*
+*The red readouts show what the six levers set; the program buttons are at the left.*
 
-A reverb inspired by a rare studio unit of the 1980s, with five programmes, six levers, switchable 16-bit character and modern width and ducking.
+For thick, slightly gritty tails on voices and drums. Pick one of five programs, move six levers, and switch the 16-bit stage on or off to decide how old it sounds.
 
-REV-246 is a reverb you play with your hands. Six levers set filtering, reflections and how decay behaves at low and high frequencies, while glowing readouts show the values. The tails are smooth and thick, with a little grit.
+REV-246 is a reverb you play with your hands. Six levers set filtering, reflections and how decay behaves at low and high frequencies, while glowing readouts show the values. The tails are dense and thick, with a little grit.
 
-Switch the 16-bit stage or the transformer on and off to choose how much period character you want. A non-linear programme covers gated and reversed drums, and width, ducking and presets bring it up to date.
+Switch the 16-bit stage or the transformer on and off to choose how much period character you want. A non-linear program covers gated and reversed drums, and width, ducking and presets bring it up to date.
 
 ## Hear it
 
-- **Voice in a hall**: [without it](<3/media/voice-in-a-hall-before.flac>), [with it](<3/media/voice-in-a-hall.flac>). A thick, grainy tail follows each line. Set to: Program L: long reverb, Decay RT 2.2 s, Mix 40 %.
-- **Gated drums**: [without it](<3/media/gated-drums-before.flac>), [with it](<3/media/gated-drums.flac>). Each hit gets a burst of reverb that stops short. Set to: Program N: non-linear, Mix 45 %.
+- **Voice in a hall**: [without it](<4/media/voice-in-a-hall-before.flac>), [with it](<4/media/voice-in-a-hall.flac>). A thick, grainy tail follows each line. Set to: Program L: long reverb, Decay RT 2.2 s, Mix 40 %.
+- **Gated drums**: [without it](<4/media/gated-drums-before.flac>), [with it](<4/media/gated-drums.flac>). Each hit gets a burst of reverb that stops short. Set to: Program N: non-linear, Mix 45 %.
 
 ## Good for
 
@@ -28,10 +28,10 @@ Switch the 16-bit stage or the transformer on and off to choose how much period 
 
 ## What it offers
 
-- Five programmes from tight rooms to long cathedrals
+- Five programs from tight rooms to long cathedrals
 - Six levers with stepped values
 - Switchable 16-bit and transformer stages
-- Non-linear programme for gated sounds
+- Non-linear program for gated sounds
 - Input-keyed ducker and width control
 - 65 factory presets
 
@@ -64,7 +64,7 @@ Switch the 16-bit stage or the transformer on and off to choose how much period 
 | Newer versions are looked for at | [github.com/tehguitarist/REV-246](<https://github.com/tehguitarist/REV-246>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 33 MB |
-| Package | `klang/rev-246`, revision 3 |
+| Package | `klang/rev-246`, revision 4 |
 
 ## Without an installer
 

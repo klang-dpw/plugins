@@ -1,0 +1,342 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/jcb-compressor",
+  "revision": 4,
+  "product": {
+    "name": "JCBCompressor",
+    "maker": "Juan Carlos Blancas",
+    "tagline": "A compressor that shows what it turns down, on a curve and a waveform.",
+    "summary": "For controlling drums, voices or a whole mix when you want to see what the compressor does. A transfer curve and waveform show how much it turns down, and when.",
+    "description": "Besides threshold, ratio, attack, release and knee it has three ways of reading the level, up to 10 ms of lookahead and parallel mixing for keeping the punch.\n\nThe sidechain can listen to the input or another track, with high and low cuts. Delta plays only what is being removed, and an optional soft clipper catches peaks at the end.",
+    "features": [
+      "Three detector modes",
+      "External sidechain with filters",
+      "Lookahead up to 10 ms",
+      "Dry, wet and parallel mix",
+      "Delta listening",
+      "Soft clipper on the output"
+    ],
+    "categories": [
+      "Effects",
+      "Compressor",
+      "Dynamics"
+    ],
+    "notes": [
+      "The hover help starts in Spanish. A button at the bottom switches it to English.",
+      "It needs macOS 12 or later, although the maker’s page says an older version will do."
+    ],
+    "goodFor": [
+      "Evening out drums with uneven hits",
+      "Holding a voice or bass steady",
+      "Seeing exactly when a compressor turns down",
+      "Parallel compression that keeps the punch"
+    ],
+    "controls": [
+      {
+        "name": "Threshold",
+        "does": "Raising it leaves more of the sound uncompressed."
+      },
+      {
+        "name": "Ratio",
+        "does": "Turns down whatever passes the threshold more strongly."
+      },
+      {
+        "name": "Attack",
+        "does": "Lets more of each hit through before turning down."
+      },
+      {
+        "name": "Release",
+        "does": "Makes the compressor take longer to let go."
+      },
+      {
+        "name": "Knee",
+        "does": "Makes compression set in more gradually around the threshold."
+      },
+      {
+        "name": "Makeup Gain",
+        "does": "Makes the compressed sound louder."
+      },
+      {
+        "name": "Dry/Wet",
+        "does": "Changes the balance between the dry and compressed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cjitter/JCBCompressor"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/cjitter/JCBCompressor/blob/v1.0.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "gen~ exported code",
+        "licence": "GPL-3.0"
+      },
+      {
+        "name": "json-parser",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "945958f1b861a7e3e39476fe2b2dd36de1c29f5c28a19bc20589144010dba475",
+      "bytes": 100382,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2520,
+      "height": 720,
+      "alt": "A wide purple and teal window with round knobs on both sides, a graph with a white curve over a blue waveform in the middle and level faders at the edges.",
+      "caption": "The middle graph draws the transfer curve over the moving waveform.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "e7ad630f233939b7611ac470378e8d39a150be3b85c3902d08c075747af1522f",
+      "bytes": 671125,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "3ef84133fecb3ea77176b1d325d8bcf2a980df40a97b69cd163bbdb154bcd40d",
+      "bytes": 759368,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The room swells up after each hit.",
+      "plugin": "JCBCompressor",
+      "version": "1.0.1",
+      "settings": "Threshold -36, Ratio 20 : 1, Attack 1 ms, Release 60 ms, Makeup Gain 12",
+      "matched": true,
+      "before": "e7ad630f233939b7611ac470378e8d39a150be3b85c3902d08c075747af1522f",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "93418227",
+            "name": "Threshold",
+            "value": 0.4000000059604645,
+            "says": "-36.0"
+          },
+          {
+            "id": "466068751",
+            "name": "Ratio",
+            "value": 1,
+            "says": "20 : 1"
+          },
+          {
+            "id": "95247389",
+            "name": "Attack",
+            "value": 0.04390224441885948,
+            "says": "1.0 ms"
+          },
+          {
+            "id": "96186783",
+            "name": "Release",
+            "value": 0.13389502465724945,
+            "says": "60.0 ms"
+          },
+          {
+            "id": "1139255711",
+            "name": "Makeup Gain",
+            "value": 1,
+            "says": "12.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4531:436f6556"
+      }
+    },
+    {
+      "sha256": "d43cf6d76eba7870bfd53498091f4a19ff643e1240be3f21ce97e6a709d055bd",
+      "bytes": 174557,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "dfd7ddc2435acf74c72ec86cd97998a2ea5042207c07b8e6004ca5e6351c9488",
+      "bytes": 200989,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Steady bass",
+      "alt": "Soft and hard notes come closer together.",
+      "plugin": "JCBCompressor",
+      "version": "1.0.1",
+      "settings": "Threshold -34, Ratio 12 : 1, Attack 2 ms, Release 80 ms, Makeup Gain 12",
+      "matched": true,
+      "before": "d43cf6d76eba7870bfd53498091f4a19ff643e1240be3f21ce97e6a709d055bd",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "93418227",
+            "name": "Threshold",
+            "value": 0.4333333373069763,
+            "says": "-34.0"
+          },
+          {
+            "id": "466068751",
+            "name": "Ratio",
+            "value": 0.5789473652839661,
+            "says": "12.0 : 1"
+          },
+          {
+            "id": "95247389",
+            "name": "Attack",
+            "value": 0.06649219989776611,
+            "says": "2.0 ms"
+          },
+          {
+            "id": "96186783",
+            "name": "Release",
+            "value": 0.16448861360549927,
+            "says": "80.0 ms"
+          },
+          {
+            "id": "1139255711",
+            "name": "Makeup Gain",
+            "value": 1,
+            "says": "12.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:436f4531:436f6556"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "publishedAt": "2025-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "AAX"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "JCBCompressor",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "JCBCompressor.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 24275615,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "61756678:436f4531:436f6556",
+            "name": "JCBCompressor",
+            "plugin": "JCBCompressor"
+          }
+        ]
+      },
+      {
+        "name": "JCBCompressor.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 24903654,
+        "reportedVersion": "1.0.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436f6556436f4531",
+            "name": "JCBCompressor",
+            "plugin": "JCBCompressor"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 37729683,
+          "sha256": "bf7318b65de74fbeed25b80be5f7d1e6422851a5c798b2cec37059c30235acef",
+          "url": "https://github.com/cjitter/JCBCompressor/releases/download/v1.0.1/JCBCompressor-Installer.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "JCBCompressor.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        },
+        {
+          "bundle": "JCBCompressor.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "R76A24RPN2"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cjitter/JCBCompressor",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cjitter/JCBCompressor"
+      }
+    ]
+  }
+}

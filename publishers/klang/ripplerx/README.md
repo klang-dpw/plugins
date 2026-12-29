@@ -2,23 +2,23 @@
 
 # RipplerX
 
-**Mallets, strings and bells from two physical resonators.**
+**Mallets, strings and bells from two modelled resonators.**
 
-![A white window with round knobs and teal highlights: noise and mallet at the left, two resonators in the middle, the mix at the right and a keyboard below.](<3/media/window.webp>)
+![A white window with round knobs and teal highlights: noise and mallet at the left, two resonators in the middle, the mix at the right and a keyboard below.](<4/media/window.webp>)
 
 *Noise and mallet strike at the left; the two resonators that ring are in the middle.*
 
-A physically modelled instrument that strikes or blows on virtual strings, bars, plates and tubes, with two resonators that can feed each other.
+For marimbas, bells and strings that never quite existed. Choose what strikes and what rings, set the material, and add a second resonator for body. A drum loop can play it, too.
 
-RipplerX builds sounds the way objects do. A mallet or a burst of noise excites a resonator, and its material, tone and damping decide whether you hear a marimba, a glass bowl or something that never existed.
+RipplerX makes sound the way real objects do. A mallet or a burst of noise excites a resonator, and its material, tone and damping decide whether you hear a marimba, a glass bowl or something that never existed.
 
 Add a second resonator in series or parallel for body and complexity. It can also process audio, turning a drum loop into tuned metal.
 
 ## Hear it
 
-- **Wooden mallets**: [listen](<3/media/wooden-mallets.flac>), [the notes](<3/media/wooden-mallets.mid>). Short struck notes with a wooden ring. Set to: Marimba.
-- **Tower bells**: [listen](<3/media/tower-bells.flac>), [the notes](<3/media/tower-bells.mid>). Each high note rings on after the strike. Set to: Bells.
-- **Calm harp**: [listen](<3/media/calm-harp.flac>), [the notes](<3/media/calm-harp.mid>). Overlapping plucked notes over wide chords. Set to: Harp.
+- **Wooden mallets**: [listen](<4/media/wooden-mallets.flac>), [the notes](<4/media/wooden-mallets.mid>). Short struck notes with a wooden ring. Set to: Marimba.
+- **Tower bells**: [listen](<4/media/tower-bells.flac>), [the notes](<4/media/tower-bells.mid>). Each high note rings on after the strike. Set to: Bells.
+- **Calm harp**: [listen](<4/media/calm-harp.flac>), [the notes](<4/media/calm-harp.mid>). Overlapping plucked notes over wide chords. Set to: Harp.
 
 ## See it
 
@@ -69,7 +69,7 @@ Add a second resonator in series or parallel for body and complexity. It can als
 | Newer versions are looked for at | [github.com/tiagolr/ripplerx](<https://github.com/tiagolr/ripplerx>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/ripplerx`, revision 3 |
+| Package | `klang/ripplerx`, revision 4 |
 
 ## Before it is installed
 

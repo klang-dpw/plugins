@@ -4,11 +4,11 @@
 
 **A synth whose harmonics wind up and spring back.**
 
-![A pale window with sixteen wavy lines stacked across it, the top one orange and the rest black. A long row of vertical sliders in groups runs along the bottom.](<5/media/window.webp>)
+![A pale window with sixteen wavy lines stacked across it, the top one orange and the rest black. A long row of vertical sliders in groups runs along the bottom.](<6/media/window.webp>)
 
 *Each line is one harmonic; the Twist sliders at the lower left move them.*
 
-![The cream window with wavy lines above and five effect cards below: Diode, Tape, Chorus, Möbius and Delay.](<5/media/more-1.webp>)
+![The cream window with wavy lines above and five effect cards below: Diode, Tape, Chorus, Möbius and Delay.](<6/media/more-1.webp>)
 
 *Its Effects page holds five effects, each with its own small drawing.*
 
@@ -16,13 +16,17 @@ For plucks that snap into place, bells, and pads that shimmer as if they were tu
 
 Holding a twist changes little; moving it pushes the high harmonics off their place and lets them return, and that is the sound. An envelope, a slow wave, velocity and the wheel can all do the twisting, and Spin keeps it turning for as long as you hold a key.
 
-You can also choose which harmonics exist, squeeze or stretch them, and carve vowel-like peaks across them. A rack takes up to five of six effects.
+You can also choose which harmonics exist, squeeze or stretch them, and carve vowel-like peaks across them. A rack holds up to five effects, chosen from six.
 
 ## Hear it
 
-- **Snapping plucks**: [listen](<5/media/snapping-plucks.flac>), [the notes](<5/media/snapping-plucks.mid>). Each note springs into place as it starts. Set to: Twist env +160, Twist decay 0.25 s, Decay 0.5 s, Sustain 0 %, Release 0.5 s.
-- **Turning pad**: [listen](<5/media/turning-pad.flac>), [the notes](<5/media/turning-pad.mid>). The shimmer keeps turning while each chord is held. Set to: Spin 0.4 Hz, Ripple 60 %, Attack 0.8 s, Release 2 s.
-- **Bent bells**: [listen](<5/media/bent-bells.flac>), [the notes](<5/media/bent-bells.mid>). Stretched harmonics ring out like small bells. Set to: Stretch +60, Decay 3 s, Sustain 0 %, Release 3 s.
+- **Snapping plucks**: [listen](<6/media/snapping-plucks.flac>), [the notes](<6/media/snapping-plucks.mid>). Each note springs into place as it starts. Set to: Twist env +160, Twist decay 0.25 s, Decay 0.5 s, Sustain 0 %, Release 0.5 s.
+- **Turning pad**: [listen](<6/media/turning-pad.flac>), [the notes](<6/media/turning-pad.mid>). The shimmer keeps turning while each chord is held. Set to: Spin 0.4 Hz, Ripple 60 %, Attack 0.8 s, Release 2 s.
+- **Bent bells**: [listen](<6/media/bent-bells.flac>), [the notes](<6/media/bent-bells.mid>). Stretched harmonics ring out like small bells. Set to: Stretch +60, Decay 3 s, Sustain 0 %, Release 3 s.
+
+## See it
+
+- [Sliders move and the sixteen waves bend, with a note on each step](<https://www.youtube.com/watch?v=mNnNXXkCGFY>), by SpaceKidLabs
 
 ## Good for
 
@@ -46,7 +50,7 @@ You can also choose which harmonics exist, squeeze or stretch them, and carve vo
 | Twist | Pushes the harmonics of a note further against each other. |
 | Twist env | Makes the envelope twist each note further. |
 | Twist decay | Lets the twist take longer to spring back. |
-| Spin | Away from zero, keeps the twist turning faster while a key is held. |
+| Spin | The further from zero, the faster the twist keeps turning while a key is held. |
 | Bright | Brings out more of the high harmonics. |
 | Stretch | Spreads the harmonics apart, towards bells. |
 | Ripple | Carves stronger vowel-like peaks across the harmonics. |
@@ -69,7 +73,7 @@ You can also choose which harmonics exist, squeeze or stretch them, and carve vo
 | Newer versions are looked for at | [github.com/SpacekidLabs/coil](<https://github.com/SpacekidLabs/coil>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/coil`, revision 5 |
+| Package | `klang/coil`, revision 6 |
 
 ## Good to know
 

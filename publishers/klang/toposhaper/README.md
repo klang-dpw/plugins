@@ -4,7 +4,7 @@
 
 **A distortion that bends the shape between a sound’s own peaks.**
 
-![A cartoon laboratory with a sleeping cat on a shelf, a green blackboard with a rising curve, three flasks marked Drive, Thresh and Smooth, and an oscilloscope showing a blue wave with dots.](<3/media/window.webp>)
+![A cartoon laboratory with a sleeping cat on a shelf, a green blackboard with a rising curve, three flasks marked Drive, Thresh and Smooth, and an oscilloscope showing a blue wave with dots.](<4/media/window.webp>)
 
 *Draw the bend on the blackboard; dots on the oscilloscope mark the peaks that stay put.*
 
@@ -16,15 +16,15 @@ Smoothing calms the parts between the points before they are bent, and folding l
 
 ## Hear it
 
-- **Analogue line**: [without it](<3/media/analogue-line-before.flac>), [with it](<3/media/analogue-line.flac>). The tone changes while the line keeps its outline. Set to: Threshold 0.3.
-- **Dry bass**: [without it](<3/media/dry-bass-before.flac>), [with it](<3/media/dry-bass.flac>). New edge grows on the bass notes. Set to: Threshold 0.05.
+- **Clean guitar**: [without it](<4/media/clean-guitar-before.flac>), [with it](<4/media/clean-guitar.flac>). The clean guitar turns rough and buzzing. Set to: Threshold 0.01.
+- **Dry bass**: [without it](<4/media/dry-bass-before.flac>), [with it](<4/media/dry-bass.flac>). The clean bass gains a rasping edge. Set to: Threshold 0.01.
 
 ## Good for
 
 - Distortion that keeps a sound's outline
 - Gentle roundness on a synth line
 - Turning fine detail into texture
-- Ruining a loop by hand-drawn curve
+- Wrecking a loop with a curve you draw
 
 ## What it offers
 
@@ -62,7 +62,7 @@ Smoothing calms the parts between the points before they are bent, and folding l
 | Newer versions are looked for at | [github.com/Ankalot/Toposhaper](<https://github.com/Ankalot/Toposhaper>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/toposhaper`, revision 3 |
+| Package | `klang/toposhaper`, revision 4 |
 
 ## Before it is installed
 

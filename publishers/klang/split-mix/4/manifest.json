@@ -1,0 +1,389 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/split-mix",
+  "revision": 4,
+  "product": {
+    "name": "Split Mix",
+    "maker": "Noise Meld",
+    "tagline": "Plays one synth three ways at once: clean, through an amp and in a room.",
+    "summary": "For a synth or a drum machine that sounds too clean and too near. Three big bars blend the plain sound with a guitar amp and a real room, so it gains dirt and air without losing its shape.",
+    "description": "Six amps, three cabinets and six rooms are built in, and all three layers are kept in step so nothing thins out. The room can be stretched, and level matching keeps you from being fooled by loudness.\n\nInstead of the built-in ones you can load your own amp captures, room recordings or even other plugins. Two versions can be faded into each other, and every side has its own undo.",
+    "features": [
+      "Three mix bars: clean, amp and room",
+      "Six amps, three cabinets, six rooms",
+      "Room size, distance and stretch",
+      "Loads your own plugins and captures",
+      "Fade between A and B",
+      "Matched level"
+    ],
+    "categories": [
+      "Amp",
+      "Reverb",
+      "Saturation",
+      "Sound design"
+    ],
+    "notes": [
+      "If you load your own plugins into it, it first checks the ones on your Mac in a small helper program.",
+      "It can be controlled by scripts or an AI assistant on the same computer. That is off until you turn it on."
+    ],
+    "goodFor": [
+      "Roughing up a synth that is too clean",
+      "Putting a drum machine in a real room",
+      "Adding amp dirt while keeping the shape",
+      "Comparing two blends by morphing between them"
+    ],
+    "controls": [
+      {
+        "name": "Amp level",
+        "does": "Adds more of the amp."
+      },
+      {
+        "name": "Room level",
+        "does": "Adds more of the room."
+      },
+      {
+        "name": "Clean level",
+        "does": "Adds more of the plain sound."
+      },
+      {
+        "name": "Amp drive",
+        "does": "Pushes the amp harder."
+      },
+      {
+        "name": "Built-in amp",
+        "does": "Picks one of the built-in amps."
+      },
+      {
+        "name": "Built-in room",
+        "does": "Picks one of the built-in rooms."
+      },
+      {
+        "name": "Room distance",
+        "does": "Places the sound farther away in the room."
+      },
+      {
+        "name": "A/B morph",
+        "does": "Fades from version A towards version B."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://noisemeld.gumroad.com/l/split-mix",
+    "manual": "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/docs/user-guide.md",
+    "source": "https://github.com/NoiseMeldOrg/split-mix"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/LICENSE",
+      "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/THIRD_PARTY.md",
+      "https://github.com/NoiseMeldOrg/split-mix/blob/v1.0.0/design/content-permissions.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Room recordings, Ruhr University Bochum",
+        "licence": "CC-BY-SA-4.0"
+      },
+      {
+        "name": "Amp models and cabinets, ToneTinkerer",
+        "licence": "MIT"
+      },
+      {
+        "name": "4x12 cabinet, Jester Dyne Productions",
+        "licence": "CC0-1.0"
+      },
+      {
+        "name": "Outfit and Unbounded fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "157080d6b6264a01c88c6ccc467ea829791cf9b800627021d2e3fa8f7ebcdc2e",
+      "bytes": 131804,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1472,
+      "alt": "A dark window with amp, room send and room controls at the left, a waveform scope on top, three tall bars in green, orange and blue and level meters at both sides.",
+      "caption": "The three bars in the middle blend clean, amp and room; amp and room settings sit left.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "5a8dd38a878615917dcf99b38634498fc1a3824fc25e630112228288a7fe50b0",
+      "bytes": 122776,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1920,
+      "height": 1534,
+      "alt": "The window in white: amp, room send and room at the left, coloured waves on top, and three bars in green, orange and blue in the middle.",
+      "caption": "It comes in white, too.",
+      "credit": "Noise Meld (AGPL-3.0)"
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "15a5266da93a79d24388651a4a3cf8a170c60e124fc2411575ff6f63af9df9d8",
+      "bytes": 560091,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Synth through amp",
+      "alt": "The line gains dirt and some air around it.",
+      "plugin": "Split Mix",
+      "version": "1.0.0",
+      "settings": "Built-in amp British crunch, Amp drive +12 dB, Amp level 80%, Room level 45%",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "903378158",
+            "name": "Built-in amp",
+            "value": 2,
+            "says": "British crunch"
+          },
+          {
+            "id": "895161167",
+            "name": "Amp drive",
+            "value": 0.75,
+            "says": "+12.0 dB"
+          },
+          {
+            "id": "902174025",
+            "name": "Amp level",
+            "value": 0.800000011920929,
+            "says": "80%"
+          },
+          {
+            "id": "1263021856",
+            "name": "Room level",
+            "value": 0.44999998807907104,
+            "says": "45%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:53706d78:4e6d6c64"
+      }
+    },
+    {
+      "sha256": "4d5bb1f02f4a3465449e0b4c5655bcf04d87cd3b81ad4d2f69730ee8aa178319",
+      "bytes": 509232,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ed7d66f24748cfc1e75b4cc0668f6ad0211d1fe69b496f999b50c32f61ebbc3d",
+      "bytes": 522367,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Drums in a garage",
+      "alt": "The dry beat now stands in a hard, boxy room.",
+      "plugin": "Split Mix",
+      "version": "1.0.0",
+      "settings": "Built-in room Garage, Room send clean 100%, Room level 100%, Clean level 40%, Room size 80%, Amp mute On",
+      "matched": true,
+      "before": "4d5bb1f02f4a3465449e0b4c5655bcf04d87cd3b81ad4d2f69730ee8aa178319",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1264225989",
+            "name": "Built-in room",
+            "value": 3,
+            "says": "Garage"
+          },
+          {
+            "id": "362901686",
+            "name": "Room send clean",
+            "value": 1,
+            "says": "100%"
+          },
+          {
+            "id": "1263021856",
+            "name": "Room level",
+            "value": 1,
+            "says": "100%"
+          },
+          {
+            "id": "1642732046",
+            "name": "Clean level",
+            "value": 0.4000000059604645,
+            "says": "40%"
+          },
+          {
+            "id": "1080060133",
+            "name": "Room size",
+            "value": 0.800000011920929,
+            "says": "80%"
+          },
+          {
+            "id": "652610484",
+            "name": "Amp mute",
+            "value": 1,
+            "says": "On"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:53706d78:4e6d6c64"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-07",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Split Mix",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Split Mix.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 39727367,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "com.noisemeld.splitmix",
+            "name": "Split Mix",
+            "plugin": "Split Mix"
+          }
+        ]
+      },
+      {
+        "name": "Split Mix.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 39908286,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756d66:53706d78:4e6d6c64",
+            "name": "Split Mix",
+            "plugin": "Split Mix"
+          }
+        ]
+      },
+      {
+        "name": "Split Mix.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 39980278,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4e6d6c6453706d78",
+            "name": "Split Mix",
+            "plugin": "Split Mix"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 63805275,
+          "sha256": "4956e6f0de8456dce8613b8dbdaadc32618a8dde883515fdb7214ea44a93b681",
+          "url": "https://github.com/NoiseMeldOrg/split-mix/releases/download/v1.0.0/Split-Mix-1.0.0-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Split Mix.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "P8PLTH44DF"
+        },
+        {
+          "bundle": "Split Mix.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "P8PLTH44DF"
+        },
+        {
+          "bundle": "Split Mix.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "P8PLTH44DF"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/NoiseMeldOrg/split-mix",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/NoiseMeldOrg/split-mix"
+      }
+    ]
+  }
+}

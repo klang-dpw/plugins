@@ -4,19 +4,19 @@
 
 **A straightforward synthesizer for trance leads, pads and plucks.**
 
-![A dark blue window with columns for oscillators, mixer, filter, two envelopes, effects and an output meter, and a keyboard along the bottom.](<4/media/window.webp>)
+![A dark blue window with columns for oscillators, mixer, filter, two envelopes, effects and an output meter, and a keyboard along the bottom.](<5/media/window.webp>)
 
 *Read it left to right, from the oscillators through filter and envelopes to effects and output.*
 
-![A dark blue-green window with panels for performance, arpeggiator, LFO and modulation, above a keyboard.](<4/media/more-1.webp>)
+![A dark blue-green window with panels for performance, arpeggiator, LFO and modulation, above a keyboard.](<5/media/more-1.webp>)
 
 *The Advanced page has the arpeggiator, two LFOs and four modulation links.*
 
-![A dark blue-green window with a list of presets, their categories and a description of the one chosen.](<4/media/more-2.webp>)
+![A dark blue-green window with a list of presets, their categories and a description of the one chosen.](<5/media/more-2.webp>)
 
 *The preset browser explains how each sound is made.*
 
-For wide leads, soft pads and short plucks without a long study first. The signal runs left to right on one page: oscillators, mixer, filter, envelopes, effects and output.
+For anyone who wants a synth they can read at a glance. The signal runs left to right on one page: oscillators, mixer, filter, envelopes, effects and output.
 
 Two oscillators stack up to seven detuned layers, joined by a sub oscillator and coloured noise. There are four filter modes with drive, two LFOs and an arpeggiator.
 
@@ -24,8 +24,8 @@ Chorus, delay, reverb and stereo width are built in. The preset browser explains
 
 ## Hear it
 
-- **Trance pluck**: [listen](<4/media/trance-pluck.flac>), [the notes](<4/media/trance-pluck.mid>). Short bright notes echo behind the line. Set to: Cutoff 900 Hz, Env Amount 36 st, F Decay 180 ms, Decay 220 ms, Sustain 0.1 ratio, Mix 60 %, Delay On.
-- **Soft wide pad**: [listen](<4/media/soft-wide-pad.flac>), [the notes](<4/media/soft-wide-pad.mid>). Stacked, detuned chords swell in slowly. Set to: Attack 700 ms, Release 1500 ms, Mix 70 %, Cutoff 3000 Hz, Chorus On, Reverb On.
+- **Trance pluck**: [listen](<5/media/trance-pluck.flac>), [the notes](<5/media/trance-pluck.mid>). Short bright notes echo behind the line. Set to: Cutoff 900 Hz, Env Amount 36 st, F Decay 180 ms, Sustain 0.1 ratio, Delay On, Output -2 dB.
+- **Soft wide pad**: [listen](<5/media/soft-wide-pad.flac>), [the notes](<5/media/soft-wide-pad.mid>). Stacked, detuned chords swell in slowly. Set to: Attack 700 ms, Release 1500 ms, Cutoff 3000 Hz, Chorus On, Reverb On, Output -2 dB.
 
 ## Good for
 
@@ -75,7 +75,7 @@ Chorus, delay, reverb and stereo width are built in. The preset browser explains
 | Newer versions are looked for at | [github.com/RobCZart82/SAWSTAR](<https://github.com/RobCZart82/SAWSTAR>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 5 MB |
-| Package | `klang/sawstar`, revision 4 |
+| Package | `klang/sawstar`, revision 5 |
 
 ## Before it is installed
 

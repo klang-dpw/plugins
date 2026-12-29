@@ -2,23 +2,23 @@
 
 # AT101V
 
-**Rubbery bass lines and running sequences from one lively voice.**
+**Rubbery bass lines and running sequences from a lively little synth.**
 
-![A grey synthesizer panel with rows of black faders with coloured marks, a few round knobs and small buttons above a large keyboard. The name stands in dotted letters on the right.](<4/media/window.webp>)
+![A grey synthesizer panel with rows of black faders with coloured marks, a few round knobs and small buttons above a large keyboard. The name stands in dotted letters on the right.](<5/media/window.webp>)
 
 *The faders run from modulator and oscillator on the left to filter and envelope on the right.*
 
-![The synth in bright blue, with sliders above and a chord held on its keyboard.](<4/media/more-1.webp>)
+![The synth in bright blue, with sliders above and a chord held on its keyboard.](<5/media/more-1.webp>)
 
 *The body comes in other colours, such as this blue.*
 
-![A grey page with a grid of notes, rows for accents and slides, and buttons on top.](<4/media/more-2.webp>)
+![A grey page with a grid of notes, rows for accents and slides, and buttons on top.](<5/media/more-2.webp>)
 
 *The sequencer, with accents and slides for each step.*
 
-![A grey page of sliders for voices, expression, clock, chorus, delay and reverb.](<4/media/more-3.webp>)
+![A grey page of sliders for voices, expression, clock, chorus, delay and reverb.](<5/media/more-3.webp>)
 
-*What the keyboard's front has no room for: more voices, chorus, delay and reverb.*
+*Extras that don't fit on the front: more voices, chorus, delay and reverb.*
 
 For bass that bounces, leads that whistle and patterns that keep going while you turn the filter. It recreates a small Japanese mono synth of 1982, with its arpeggiator and step sequencer.
 
@@ -28,9 +28,9 @@ The sequencer can be loaded from the keys as on the old machine, or drawn step b
 
 ## Hear it
 
-- **Rubber bass**: [listen](<4/media/rubber-bass.flac>), [the notes](<4/media/rubber-bass.mid>). A short, springy bass with gaps between the notes. Set to: Rubber Bass.
-- **Whistle tune**: [listen](<4/media/whistle-tune.flac>), [the notes](<4/media/whistle-tune.mid>). One high voice carries a slow melody. Set to: Whistle.
-- **Running keys**: [listen](<4/media/running-keys.flac>), [the notes](<4/media/running-keys.mid>). The arpeggiator turns held chords into a running line. Set to: Arp Up.
+- **Rubber bass**: [listen](<5/media/rubber-bass.flac>), [the notes](<5/media/rubber-bass.mid>). A short, springy bass with gaps between the notes. Set to: Rubber Bass.
+- **Whistle tune**: [listen](<5/media/whistle-tune.flac>), [the notes](<5/media/whistle-tune.mid>). One high voice carries a slow melody. Set to: Whistle.
+- **Running keys**: [listen](<5/media/running-keys.flac>), [the notes](<5/media/running-keys.mid>). The arpeggiator turns held chords into a running line. Set to: Arp Up.
 
 ## Good for
 
@@ -57,7 +57,7 @@ The sequencer can be loaded from the keys as on the old machine, or drawn step b
 | Env Decay | Lengthens the fall of the envelope after each note starts. |
 | Mixer Sub Osc | Adds more of the sub oscillator below the note. |
 | Portamento | Slows the slide in pitch from one note to the next. |
-| Drive | Adds more drive to the sound. |
+| Drive | Pushes the sound harder, towards distortion. |
 
 ## Facts
 
@@ -77,7 +77,7 @@ The sequencer can be loaded from the keys as on the old machine, or drawn step b
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/at101v`, revision 4 |
+| Package | `klang/at101v`, revision 5 |
 
 ## Before it is installed
 

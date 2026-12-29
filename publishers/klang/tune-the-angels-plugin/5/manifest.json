@@ -1,0 +1,390 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/tune-the-angels-plugin",
+  "revision": 5,
+  "product": {
+    "name": "Tune the Angels",
+    "maker": "mtyas",
+    "tagline": "Four singing angels who sing the words you type.",
+    "summary": "For a small choir that sings your own lyrics from a keyboard. Type the words and play chords, let them hold plain vowels for a pad, or have them speak a line on every key.",
+    "description": "No recordings are used: each of the four voices is worked out from lungs, vocal folds and mouth, so breath, age, purity and vibrato can all be turned. Play a melody with one finger and the others add their parts, up to a four-part hymn.\n\nWords can be timed to the bars of your song, and eight languages are understood. The choir stands in a cathedral that comes in 13 sizes, and a stage shows them singing. A playful mode rewards well-tuned chords.",
+    "features": [
+      "Bass, tenor, alto and soprano",
+      "Sings, hums or speaks",
+      "Eight languages, church Latin among them",
+      "Harmony from one finger",
+      "Cathedral reverb in 13 sizes",
+      "A stage in 3D"
+    ],
+    "categories": [
+      "Instrument",
+      "Vocals",
+      "Physical modelling"
+    ],
+    "notes": [
+      "Four computed voices can ask a lot of the processor. The Classic quality is the lighter one."
+    ],
+    "goodFor": [
+      "A small choir singing your own lyrics",
+      "Vowel pads under a song",
+      "Hymns from a one-finger melody",
+      "Spoken lines triggered from the keys"
+    ],
+    "controls": [
+      {
+        "name": "Voice mode",
+        "does": "Switches between held vowels, sung lyrics and speech."
+      },
+      {
+        "name": "Auto harmony",
+        "does": "Chooses the parts the others add to your melody."
+      },
+      {
+        "name": "Sung vibrato",
+        "does": "Makes the voices waver more."
+      },
+      {
+        "name": "Glide time",
+        "does": "Makes voices slide longer between notes."
+      },
+      {
+        "name": "Reverb amount",
+        "does": "Puts the choir further into the cathedral."
+      },
+      {
+        "name": "Cathedral",
+        "does": "Chooses the size of the space the choir stands in."
+      },
+      {
+        "name": "Shimmer",
+        "does": "Adds more shimmer to the reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://mtyas.com",
+    "manual": "https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/tune-the-angels-plugin"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/LICENSE",
+      "https://github.com/mtyas/tune-the-angels-plugin/blob/v1.1.0/CREDITS.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Matthew Tyas",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "CHIMERA vocal synth",
+        "licence": "MIT"
+      },
+      {
+        "name": "CMU Pronouncing Dictionary",
+        "licence": "BSD-2-Clause"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "2cc271f39da4320c7922208a778544a4294e85e1d1841cc3e171be9579ff0c88",
+      "bytes": 77006,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1025,
+      "alt": "A dark blue stage with four angels in blue, green, pink and gold under a round window, two pads for the chosen voice at the right, and a keyboard at the bottom.",
+      "caption": "Four angels sing a chord, and the lit keys show who has which note.",
+      "credit": "mtyas (MIT)"
+    },
+    {
+      "sha256": "957e934d9a478de5ca422781324f005a72fbb781f0a4337bb4e10ca135958746",
+      "bytes": 54914,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1005,
+      "height": 644,
+      "alt": "Four angels in coloured robes with feathered wings, standing in snow under a round stained-glass window.",
+      "caption": "The choir on its 3D stage.",
+      "credit": "mtyas (MIT)"
+    },
+    {
+      "sha256": "3a375bde8733cd09352cb4759d473b213e29e5e7e4d24b1e39ea494e01a676af",
+      "bytes": 62456,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1025,
+      "alt": "A dark blue window with one singer chosen of four, two pads for the voice and rows of knobs.",
+      "caption": "Every singer has their own vowel, breath and body.",
+      "credit": "mtyas (MIT)"
+    },
+    {
+      "sha256": "391450a3f981f1a027d46fedb3b93fd88116cd6e3b14fd25e8c6f293e3cd1679",
+      "bytes": 76260,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1025,
+      "alt": "A dark blue window with a reverb curve, a map of where the four singers stand, and a tone curve.",
+      "caption": "The Effects page places the singers and builds the cathedral.",
+      "credit": "mtyas (MIT)"
+    },
+    {
+      "sha256": "c6b0be114cf29ae2fa581ba15f1349690e3685858fb3e966c7c77b19a30a49d0",
+      "bytes": 688382,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 523636,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Held vowels",
+      "alt": "Four voices move by step on slow chords.",
+      "plugin": "Tune the Angels",
+      "version": "1.1.0",
+      "settings": "Ahh Pad",
+      "matched": true,
+      "before": null,
+      "notes": "eaa57b95dbd39de7e483b171cb9c8a0bd7854fa4925abfc38800f0fb69a794db",
+      "start": {
+        "program": "Ahh Pad",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:5474416e:4d747973"
+      }
+    },
+    {
+      "sha256": "eaa57b95dbd39de7e483b171cb9c8a0bd7854fa4925abfc38800f0fb69a794db",
+      "bytes": 165,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "0a4fdaa0f745f4c1ba580542566ee323219faa4c4b33546f7acd4327d8dc7133",
+      "bytes": 685048,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Low monks",
+      "alt": "A slow low line under a held note.",
+      "plugin": "Tune the Angels",
+      "version": "1.1.0",
+      "settings": "Monks",
+      "matched": true,
+      "before": null,
+      "notes": "6840547fbadad90babf87e37e68ae389298fd0cec6bbaf97c200beff788163a6",
+      "start": {
+        "program": "Monks",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:5474416e:4d747973"
+      }
+    },
+    {
+      "sha256": "6840547fbadad90babf87e37e68ae389298fd0cec6bbaf97c200beff788163a6",
+      "bytes": 87,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "2ec42b5133cd72a1884f7f166b863688c1f534df7abc212a85d4659989a73df9",
+      "bytes": 597095,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 432000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Spoken herald",
+      "alt": "Each key speaks its part of a line.",
+      "plugin": "Tune the Angels",
+      "version": "1.1.0",
+      "settings": "Herald Speaks",
+      "matched": true,
+      "before": null,
+      "notes": "4e629f5798fb8dcb7feaa61e8a3b7ca6a57cc7334fec801facfc348e527baadb",
+      "start": {
+        "program": "Herald Speaks",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:5474416e:4d747973"
+      }
+    },
+    {
+      "sha256": "4e629f5798fb8dcb7feaa61e8a3b7ca6a57cc7334fec801facfc348e527baadb",
+      "bytes": 93,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Tune the Angels",
+        "kind": "instrument",
+        "presets": {
+          "count": 21,
+          "names": [
+            "Chapel Close-up",
+            "Gloria in the Cathedral",
+            "Hallelujah Chorus",
+            "Heavenly Choir",
+            "Round Robin Carollers",
+            "Tessitura Choir",
+            "Balthazar Basso",
+            "Seraphina Solo",
+            "Ahh Pad",
+            "Heavenly Drone",
+            "Ooh Pad",
+            "Unison Lead",
+            "Choir Speech",
+            "Herald Speaks",
+            "Festive Miracles",
+            "Tune the Angels (game)",
+            "Children's Choir",
+            "Four Channels",
+            "Monks",
+            "Split: Bass + Choir",
+            "Tipsy Carollers"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Tune the Angels.clap",
+        "format": "CLAP",
+        "minimumMacos": "11.0",
+        "bytes": 19468799,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.tunetheangels",
+            "name": "Tune the Angels",
+            "plugin": "Tune the Angels"
+          }
+        ]
+      },
+      {
+        "name": "Tune the Angels.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 19409039,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d75:5474416e:4d747973",
+            "name": "Tune the Angels",
+            "plugin": "Tune the Angels"
+          }
+        ]
+      },
+      {
+        "name": "Tune the Angels.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 19473648,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d7479735474416e",
+            "name": "Tune the Angels",
+            "plugin": "Tune the Angels"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 34560489,
+          "sha256": "47309f3c728f42500b89cf1c63515b2176032125e0acbd6a77121b6616dcf5ea",
+          "url": "https://github.com/mtyas/tune-the-angels-plugin/releases/download/v1.1.0/TuneTheAngels-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Tune the Angels.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Tune the Angels.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Tune the Angels.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/tune-the-angels-plugin",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/tune-the-angels-plugin"
+      }
+    ]
+  }
+}

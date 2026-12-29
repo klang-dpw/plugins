@@ -4,7 +4,7 @@
 
 **The grain of an early sampler, on two knobs.**
 
-![A small dark window with a plum title bar and two large round knobs, a teal one for crush and an olive one for mix.](<3/media/window.webp>)
+![A small dark window with a plum title bar and two large round knobs, a teal one for crush and an olive one for mix.](<4/media/window.webp>)
 
 *The left knob sets how coarse the sound gets, the right one how much you hear.*
 
@@ -16,8 +16,8 @@ The mix knob blends it with the clean sound, which keeps a beat readable while s
 
 ## Hear it
 
-- **Grainy synth**: [without it](<3/media/grainy-synth-before.flac>), [with it](<3/media/grainy-synth.flac>). The synth line turns coarse and buzzy. Set to: Crshr 24, Mix 80.000000.
-- **Crunchy beat**: [without it](<3/media/crunchy-beat-before.flac>), [with it](<3/media/crunchy-beat.flac>). Grit surrounds the hits while the beat stays readable. Set to: Crshr 6, Mix 60.000004.
+- **Grainy synth**: [without it](<4/media/grainy-synth-before.flac>), [with it](<4/media/grainy-synth.flac>). The synth line turns coarse and buzzy. Set to: Crshr 24, Mix 80.
+- **Crunchy beat**: [without it](<4/media/crunchy-beat-before.flac>), [with it](<4/media/crunchy-beat.flac>). Grit surrounds the hits while the beat stays readable. Set to: Crshr 6, Mix 60.
 
 ## Good for
 
@@ -30,7 +30,7 @@ The mix knob blends it with the clean sound, which keeps a beat readable while s
 - From 512 steps down to 2
 - Dry and wet mix
 - Stereo
-- Double click to reset
+- Double-click to reset
 
 ## Its main controls
 
@@ -57,7 +57,7 @@ The mix knob blends it with the clean sound, which keeps a beat readable while s
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-crshr](<https://github.com/Wasted-Audio/wstd-crshr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-crshr`, revision 3 |
+| Package | `klang/wstd-crshr`, revision 4 |
 
 ## Good to know
 

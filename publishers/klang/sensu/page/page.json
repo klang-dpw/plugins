@@ -49,7 +49,7 @@
       },
       {
         "name": "Drive",
-        "does": "Adds more drive to the sound."
+        "does": "Pushes the sound harder, towards distortion."
       }
     ]
   },

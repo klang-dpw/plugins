@@ -4,7 +4,7 @@
 
 **Puts a sound through the cutting and the playing of a record.**
 
-![A light grey console with a turning record and tone arm at upper left, two cream VU meters, a red digital display for the slow down, a row of lit amber selector buttons and many black knobs below.](<2/media/window.webp>)
+![A light grey console with a turning record and tone arm at upper left, two cream VU meters, a red digital display for the slow down, a row of lit amber selector buttons and many black knobs below.](<3/media/window.webp>)
 
 *Buttons across the middle pick decade, turntable and speed; noise and wobble knobs sit below.*
 
@@ -16,8 +16,8 @@ Noise, crackle, clicks, scratches, wow, flutter and three kinds of warp have kno
 
 ## Hear it
 
-- **Old shellac piano**: [without it](<2/media/old-shellac-piano-before.flac>), [with it](<2/media/old-shellac-piano.flac>). Crackle and clicks surround a narrowed, worn piano. Set to: Decade 1930, RPM 78, Noise 45 %, Clicks 40 %, Wear 60 %.
-- **Warped strings**: [without it](<2/media/warped-strings-before.flac>), [with it](<2/media/warped-strings.flac>). The pitch of the strings sways as the record turns. Set to: Warp 100 %, Wow Depth 100 %.
+- **Old shellac piano**: [without it](<3/media/old-shellac-piano-before.flac>), [with it](<3/media/old-shellac-piano.flac>). Crackle and clicks surround a narrowed, worn piano. Set to: Decade 1930, RPM 78, Noise 45 %, Clicks 40 %, Wear 60 %.
+- **Warped guitar**: [without it](<3/media/warped-guitar-before.flac>), [with it](<3/media/warped-guitar.flac>). The pitch bends as the warped record turns. Set to: Warp 100 %, Wow Depth 100 %, Wow Rate 1.2 Hz, Flutter Depth 60 %.
 
 ## Good for
 
@@ -28,7 +28,7 @@ Noise, crackle, clicks, scratches, wow, flutter and three kinds of warp have kno
 
 ## What it offers
 
-- Six decades, from 1930 to 2000
+- Six eras to choose from, 1930 to 2000
 - Studio or DJ turntable, three cartridges
 - 33, 45 or 78 turns a minute
 - Separate noise, crackle, clicks and scratches
@@ -62,7 +62,7 @@ Noise, crackle, clicks, scratches, wow, flutter and three kinds of warp have kno
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-vinyl-2](<https://github.com/Faderhaus-vst/fh-vinyl-2>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 23 MB |
-| Package | `klang/fh-vinyl-2`, revision 2 |
+| Package | `klang/fh-vinyl-2`, revision 3 |
 
 ## Before it is installed
 

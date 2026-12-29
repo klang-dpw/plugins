@@ -1,0 +1,253 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/dussek",
+  "revision": 2,
+  "product": {
+    "name": "Dussek",
+    "maker": "Christian F. Coors",
+    "tagline": "Pianos, harpsichords, harps and tuned percussion, all computed rather than sampled.",
+    "summary": "For anyone who wants a piano or an old keyboard instrument that responds smoothly under the fingers. It plays grands, uprights, harpsichords, clavichord, harps, guitars, zithers and mallets.",
+    "description": "No recording is played back. Hammers, strings, soundboard, dampers and pedals are worked out live, using numbers measured from freely licensed recordings of real instruments.\n\nYou can voice the hammers across the keyboard, move the microphones, change tuning and wear, and morph between instruments. Keys pressed very softly can be set to ring along silently, and a view shows the strings moving as you play.",
+    "features": [
+      "Nine grands, four uprights, six harpsichords",
+      "Half pedaling and sympathetic resonance",
+      "Voicing for bass, middle and treble",
+      "Movable microphones and morphing between instruments",
+      "Custom tuning files and MIDI learn",
+      "Harps, mbiras, marimba, vibraphone and more"
+    ],
+    "categories": [
+      "Instrument",
+      "Piano",
+      "Physical modelling"
+    ],
+    "notes": [
+      "The maker suggests using CLAP or LV2 over VST3 where your host allows it.",
+      "On a Mac it needs macOS 13.3 or newer.",
+      "Its maker’s installer also has Weidinger, a preview of a second plugin for winds. That one isn’t installed from here."
+    ],
+    "goodFor": [
+      "Pianos that follow your touch closely",
+      "Harpsichord, clavichord and harp parts",
+      "Mallet parts on marimba or vibraphone",
+      "Shaping wear, tuning and microphone placement"
+    ],
+    "controls": [
+      {
+        "name": "Hammer hardness",
+        "does": "Makes the hammers harder, changing the attack of each note."
+      },
+      {
+        "name": "Sustain",
+        "does": "Lets the notes ring longer."
+      },
+      {
+        "name": "Mic distance",
+        "does": "Moves the microphones further from the instrument."
+      },
+      {
+        "name": "Room",
+        "does": "Raises the level of the room."
+      },
+      {
+        "name": "Lid",
+        "does": "Opens the lid further."
+      },
+      {
+        "name": "Sympathetic resonance",
+        "does": "Makes other strings ring along more strongly."
+      },
+      {
+        "name": "Condition",
+        "does": "Adds more wear to the instrument."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://ccoors.github.io/dussek/",
+    "manual": "https://github.com/ccoors/dussek/blob/v0.6.0/docs/plugin.md",
+    "source": "https://github.com/ccoors/dussek"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/ccoors/dussek/blob/v0.6.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Instrument data",
+        "licence": "CC-BY-4.0"
+      },
+      {
+        "name": "Upright C instrument data",
+        "licence": "CC-BY-SA-4.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d9493ae3c3395440954e405eea0a0b0623e8a0c62e8ac1ac02ed0dc986b23a6f",
+      "bytes": 105530,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1248,
+      "alt": "A dark window with two drawings of microphone placement, sliders at the top right, coloured vibrating strings across the middle and a keyboard below.",
+      "caption": "The coloured strings show what is moving while you play.",
+      "credit": "Christian F. Coors (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.6.0",
+    "tag": "v0.6.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Dussek",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "dussek.clap",
+        "format": "CLAP",
+        "minimumMacos": "13.3",
+        "bytes": 22090310,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "de.ccoors.dussek",
+            "name": "Dussek",
+            "plugin": "Dussek"
+          }
+        ]
+      },
+      {
+        "name": "dussek.component",
+        "format": "AU",
+        "minimumMacos": "13.3",
+        "bytes": 22125283,
+        "reportedVersion": "0.6.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4473656b:43637273",
+            "name": "Dussek",
+            "plugin": "Dussek"
+          }
+        ]
+      },
+      {
+        "name": "dussek.vst3",
+        "format": "VST3",
+        "minimumMacos": "13.3",
+        "bytes": 22230326,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c636b65734473726343",
+            "name": "Dussek",
+            "plugin": "Dussek"
+          }
+        ]
+      }
+    ],
+    "data": [
+      {
+        "to": "Application Support/Dussek/instruments",
+        "purpose": "Its instruments"
+      }
+    ]
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [
+        {
+          "from": "instruments.pkg/Payload",
+          "to": "Application Support/Dussek/instruments"
+        }
+      ],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 138208830,
+          "sha256": "db82b44868dd07f58fc5ab5e798942b38d29e8c46af6fc9ed705d16fa738796c",
+          "url": "https://github.com/ccoors/dussek/releases/download/v0.6.0/dussek-0.6.0-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "dussek.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "dussek.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "dussek.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.6.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/ccoors/dussek",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/ccoors/dussek"
+      }
+    ]
+  }
+}

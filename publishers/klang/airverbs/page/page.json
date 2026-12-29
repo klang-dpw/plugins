@@ -5,7 +5,7 @@
     "maker": "mtyas",
     "tagline": "Four reverbs at once, and a listener you can move between them.",
     "summary": "For spaces that change while you listen, from a small room to something that can’t exist. Choose four from 53 reverbs, decide how they feed each other, and drag a point between them to hear more of one or another.",
-    "description": "The four can run side by side, one after another, split by pitch, or split into attacks and sustained sound. The listening point can also circle by itself, in time with the song, so the room slowly turns.\n\nSize, decay and tone move all four at once, and Freeze holds the moment. The reverb can duck under a voice or a beat, every change can be undone, and a finished space can be saved as a recording for other reverbs.",
+    "description": "The four can run side by side, one after another, split by pitch, or split into attacks and sustained sound. The listening point can also circle by itself, in time with the song, so the room slowly turns.\n\nSize, decay and tone move all four at once, and Freeze holds the moment. The reverb can duck under a voice or a beat, every change can be undone, and a finished space can be saved as a recording that other reverbs can load.",
     "features": [
       "53 reverbs to choose from",
       "Seven ways to connect four of them",

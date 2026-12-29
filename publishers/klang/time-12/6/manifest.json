@@ -1,0 +1,297 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/time-12",
+  "revision": 6,
+  "product": {
+    "name": "TIME-12",
+    "maker": "tiagolr",
+    "tagline": "Bend time with a drawn curve: scratches, stutters and half-speed.",
+    "summary": "For tape stops, scratches, stutters and half-time breakdowns without editing any audio. Draw a curve that moves the playback, and switch between twelve patterns from the keyboard.",
+    "description": "TIME-12 moves the playback position along a curve. A rising line repeats, a falling one speeds up, and steps stutter. It is an easy way to add fills to a loop without editing audio.\n\nPatterns follow the beat, MIDI or transients, and twelve of them can be switched from the keyboard.",
+    "features": [
+      "Drawable time envelope",
+      "Twelve patterns switched by MIDI",
+      "Host sync, free rate, MIDI and audio triggers",
+      "Paint mode, sequencer and randomizer",
+      "Factory presets"
+    ],
+    "categories": [
+      "Delay",
+      "Modulation"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Fills from a loop without editing audio",
+      "Tape stops and scratches on a beat",
+      "Half-time breakdowns",
+      "Switching stutter patterns from a keyboard"
+    ],
+    "controls": [
+      {
+        "name": "Pattern",
+        "does": "Switches between twelve drawn time curves."
+      },
+      {
+        "name": "Sync",
+        "does": "Sets how long one pass of the curve lasts."
+      },
+      {
+        "name": "Trigger",
+        "does": "Chooses whether the beat, MIDI or audio starts the pattern."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the bent sound."
+      },
+      {
+        "name": "Pattern Sync",
+        "does": "Sets when a change of pattern takes effect, in beats."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/tiagolr/time12",
+    "manual": null,
+    "source": "https://github.com/tiagolr/time12",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=vGnkJfgysA8",
+        "title": "The presets loaded in turn, each drawing a new curve over the sound",
+        "by": "Plugin Librarian",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=U6ZchPCm_80",
+        "title": "Stutter and step curves drawn over a melody, explained",
+        "by": "Mr Cru2 (Mr_Cru2)",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/tiagolr/time12/blob/v1.2.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "a439e1a5cf79d7f8aa0e6700f3d34911f29e2af47b2e8c59b9eccdbe9cee4c17",
+      "bytes": 55716,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1280,
+      "height": 1274,
+      "alt": "A black and green window with pattern numbers and tools on top and a large grid below, holding a white line of steps, zigzags and curves over a green waveform.",
+      "caption": "The white line is the time curve: steps stutter, and curves bend the speed.",
+      "credit": "tiagolr (GPL-3.0)"
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "297f3511c1143b3c709eec38e44fa9df88d60b9cbb42ca7a8b530876cb1d8dd5",
+      "bytes": 762222,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Shuffled drums",
+      "alt": "The same loop comes back with its hits in another order.",
+      "plugin": "TIME-12",
+      "version": "1.2.3",
+      "settings": "Shuffle 2",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": "Shuffle 2",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d66:746d3132:54696c72"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ff766ab10cef1563335f40ea1e825072c245cc393d1ef8119916be73ffea1a5a",
+      "bytes": 619788,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Scratched line",
+      "alt": "The line runs forward and back like a turned record.",
+      "plugin": "TIME-12",
+      "version": "1.2.3",
+      "settings": "Complex 4",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": "Complex 4",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d66:746d3132:54696c72"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2.3",
+    "tag": "v1.2.3",
+    "publishedAt": "2026-01-11",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TIME-12",
+        "kind": "effect",
+        "presets": {
+          "count": 79,
+          "names": [
+            "Stutter 1 Load All",
+            "Stutter 1",
+            "Stutter 2",
+            "Stutter 3",
+            "Stutter 4",
+            "Stutter 5",
+            "Stutter 6",
+            "Stutter 7",
+            "Stutter 8",
+            "Stutter 9",
+            "Stutter 10",
+            "Stutter 11",
+            "Stutter 2 Load All",
+            "Stutter 12",
+            "Stutter 13",
+            "Stutter 14",
+            "Stutter 15",
+            "Stairs 1",
+            "Stairs 2",
+            "Stairs 3",
+            "Stairs 4",
+            "Stairs 5",
+            "Stairs 6",
+            "Stairs 7"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TIME-12.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 10696126,
+        "reportedVersion": "1.2.3",
+        "components": [
+          {
+            "nativeId": "61756d66:746d3132:54696c72",
+            "name": "TIME-12",
+            "plugin": "TIME-12"
+          }
+        ]
+      },
+      {
+        "name": "TIME-12.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 10764361,
+        "reportedVersion": "1.2.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb54696c72746d3132",
+            "name": "TIME-12",
+            "plugin": "TIME-12"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 12313409,
+          "sha256": "9066d0f46fe0cbce102296180d157a176708654b9d6488f6d616e9e3d5cf45e4",
+          "url": "https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-macos-v1.2.3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TIME-12.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TIME-12.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tiagolr/time12",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tiagolr/time12"
+      }
+    ]
+  }
+}

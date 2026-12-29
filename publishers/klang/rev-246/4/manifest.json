@@ -1,0 +1,296 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/rev-246",
+  "revision": 4,
+  "product": {
+    "name": "REV-246",
+    "maker": "tehguitarist",
+    "tagline": "Dense, grainy digital reverb from the age of levers and red LEDs.",
+    "summary": "For thick, slightly gritty tails on voices and drums. Pick one of five programs, move six levers, and switch the 16-bit stage on or off to decide how old it sounds.",
+    "description": "REV-246 is a reverb you play with your hands. Six levers set filtering, reflections and how decay behaves at low and high frequencies, while glowing readouts show the values. The tails are dense and thick, with a little grit.\n\nSwitch the 16-bit stage or the transformer on and off to choose how much period character you want. A non-linear program covers gated and reversed drums, and width, ducking and presets bring it up to date.",
+    "features": [
+      "Five programs from tight rooms to long cathedrals",
+      "Six levers with stepped values",
+      "Switchable 16-bit and transformer stages",
+      "Non-linear program for gated sounds",
+      "Input-keyed ducker and width control",
+      "65 factory presets"
+    ],
+    "categories": [
+      "Reverb"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Thick, grainy tails behind a voice",
+      "Gated and reversed drum sounds",
+      "Anything from tight rooms to long cathedrals",
+      "Reverb that ducks while the music plays"
+    ],
+    "controls": [
+      {
+        "name": "Program",
+        "does": "Picks short, medium, long, 250 or non-linear reverb."
+      },
+      {
+        "name": "Decay RT",
+        "does": "Makes the reverb ring longer."
+      },
+      {
+        "name": "Mix",
+        "does": "Adds more reverb against the plain sound."
+      },
+      {
+        "name": "Lowpass",
+        "does": "Raising it lets more highs through."
+      },
+      {
+        "name": "Decay HF",
+        "does": "Lets the high end ring longer."
+      },
+      {
+        "name": "Decay LF",
+        "does": "Lets the low end ring longer."
+      },
+      {
+        "name": "Reflections delay",
+        "does": "Puts more time before the early reflections."
+      },
+      {
+        "name": "Stereo width",
+        "does": "Widens the reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/tehguitarist/REV-246",
+    "manual": null,
+    "source": "https://github.com/tehguitarist/REV-246"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/tehguitarist/REV-246/blob/plugin-v1.0.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "733e2547ba9176ff7f7156647252395a90db7c0f6c2a9ced990519a9b3026bb3",
+      "bytes": 353196,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2796,
+      "height": 1224,
+      "alt": "A dark blue-green hardware panel with red LED readouts on top, six tapered red levers with black buttons below, program buttons at the left and three faders at the right.",
+      "caption": "The red readouts show what the six levers set; the program buttons are at the left.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c4c8dce928c1f5d0179b0d97084a5ed9c270d91d74cdb59c93322125c9525316",
+      "bytes": 742588,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Voice in a hall",
+      "alt": "A thick, grainy tail follows each line.",
+      "plugin": "REV-246",
+      "version": "1.0.3",
+      "settings": "Program L: long reverb, Decay RT 2.2 s, Mix 40 %",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1838096004",
+            "name": "Program",
+            "value": 2,
+            "says": "L: long reverb"
+          },
+          {
+            "id": "3650",
+            "name": "Decay RT",
+            "value": 0.93325,
+            "says": "2.2 s"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.4,
+            "says": "40.00 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:52763234:4c707263"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "0e4f43e934f1382d8154e0274e018b0ff6d79c66c0ad0a6b71df9a4c24a98140",
+      "bytes": 493784,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Gated drums",
+      "alt": "Each hit gets a burst of reverb that stops short.",
+      "plugin": "REV-246",
+      "version": "1.0.3",
+      "settings": "Program N: non-linear, Mix 45 %",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1838096004",
+            "name": "Program",
+            "value": 4,
+            "says": "N: non-linear"
+          },
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.45,
+            "says": "45.00 %"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:52763234:4c707263"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.3",
+    "tag": "plugin-v1.0.3",
+    "publishedAt": "2026-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "REV-246",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "REV-246.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 16427319,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "61756678:52763234:4c707263",
+            "name": "REV-246",
+            "plugin": "REV-246"
+          }
+        ]
+      },
+      {
+        "name": "REV-246.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 16444307,
+        "reportedVersion": "1.0.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4c70726352763234",
+            "name": "REV-246",
+            "plugin": "REV-246"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20307216,
+          "sha256": "11c5f641ad907835644c56da9c86fb5434b76e6c07b236a7940e3f1e8a96dbe8",
+          "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-Universal-v1.0.3.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "REV-246.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        },
+        {
+          "bundle": "REV-246.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tehguitarist/REV-246",
+    "tagPrefix": "plugin-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tehguitarist/REV-246"
+      }
+    ]
+  }
+}

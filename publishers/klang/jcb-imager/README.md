@@ -2,22 +2,23 @@
 
 # JCBImager
 
-**A stereo width tool that works on three frequency bands.**
+**Width and position in three bands, with XY and mid/side conversion.**
 
-![A wide purple and teal window with a spectrum at the left, three large knobs marked LOW, MID and HIGH with position sliders in the middle, a goniometer at the right and level faders at both edges.](<3/media/window.webp>)
+![A wide purple and teal window with a spectrum at the left, three large knobs marked LOW, MID and HIGH with position sliders in the middle, a goniometer at the right and level faders at both edges.](<4/media/window.webp>)
 
 *LOW, MID and HIGH set each band's width; the goniometer at the right shows the result.*
 
 For narrowing the low end and opening up the top of a mix or a bus. Each of the three bands has its own width and position, with solo and mute to hear what you are changing.
 
-Move the two crossover points to decide where the bands meet. A goniometer, correlation and balance meters and a spectrum show what happens to the stereo image.
+Move the two crossover points to decide where the bands meet. A stereo scope (goniometer), correlation and balance meters and a spectrum show what happens to the stereo image.
 
 It can also read and write XY or mid and side signals. A dry and wet knob blends it with the original.
 
 ## Hear it
 
-- **Club mix**: [without it](<3/media/club-mix-before.flac>), [with it](<3/media/club-mix.flac>). The mix opens up to both sides while the low end stays put. Set to: Mid Width 2, High Width 2.
-- **Hall orchestra**: [without it](<3/media/hall-orchestra-before.flac>), [with it](<3/media/hall-orchestra.flac>). The orchestra spreads further to the sides. Set to: Mid Width 1.8, High Width 2.
+- **Club mix**: [without it](<4/media/club-mix-folded-before.flac>), [with it](<4/media/club-mix.flac>). The mix opens up to both sides while the low end stays put. Set to: Mid Width 2, High Width 2.
+- **Hall orchestra**: [without it](<4/media/hall-orchestra-before.flac>), [with it](<4/media/hall-orchestra.flac>). The sides grow until the hall surrounds the brass. Set to: Low Width 1.6, Mid Width 2, High Width 2.
+- **Club mix, folded**: [without it](<4/media/club-mix-folded-before.flac>), [with it](<4/media/club-mix-folded.flac>). Everything at the sides moves into the middle. Set to: Low Width 0, Mid Width 0, High Width 0.
 
 ## Good for
 
@@ -63,7 +64,7 @@ It can also read and write XY or mid and side signals. A dry and wet knob blends
 | Newer versions are looked for at | [github.com/cjitter/JCBImager](<https://github.com/cjitter/JCBImager>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 51 MB |
-| Package | `klang/jcb-imager`, revision 3 |
+| Package | `klang/jcb-imager`, revision 4 |
 
 ## Good to know
 

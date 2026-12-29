@@ -1,0 +1,214 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/st-sample",
+  "revision": 2,
+  "product": {
+    "name": "ST Sample",
+    "maker": "Stokarski Studios",
+    "tagline": "A drum sampler that blends four sounds on every pad.",
+    "summary": "For building your own kicks and snares out of layers. Load up to four samples on a pad, then drag one dot between them until the mix is right, and play the pad from whichever MIDI note you choose.",
+    "description": "Each layer has its own gain, pitch, start, length and phase switch, and you can listen to it alone. Arrows step through the other files in a folder, so trying a row of snares is quick.\n\nSixteen pads have level, pan, choke groups and one-shot or gate playing. A few synthesised sounds and three kits mean it makes noise as soon as you load it, and undo and A/B let you try things without losing your way.",
+    "features": [
+      "16 pads with four blended layers each",
+      "Gain, pitch, start, length and phase per layer",
+      "Map notes by menu, dragging or Learn",
+      "19 synthesised sounds and three kits",
+      "Undo, A/B and presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sampler"
+    ],
+    "notes": [
+      "Your own samples are not copied into the project: it remembers where each file is, so keep them in place.",
+      "An early version, before 1.0.",
+      "All pads come out of one output."
+    ],
+    "goodFor": [
+      "Building kicks and snares from layers",
+      "Auditioning a folder of drum samples",
+      "Playing a kit as soon as it loads",
+      "Mapping pads to any MIDI note"
+    ],
+    "controls": [
+      {
+        "name": "Pad 1 Blend X",
+        "does": "Moves pad 1's blend toward the right-hand layers."
+      },
+      {
+        "name": "Pad 1 Blend Y",
+        "does": "Moves pad 1's blend toward the lower layers."
+      },
+      {
+        "name": "Pad 1 A Pitch",
+        "does": "Raises the pitch of layer A on pad 1."
+      },
+      {
+        "name": "Pad 1 A Start",
+        "does": "Starts layer A further into its sample."
+      },
+      {
+        "name": "Pad 1 Pan",
+        "does": "Moves pad 1 toward the right."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-sample"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/davidstokarski/st-sample/blob/v0.2.7/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Inter",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "72b3a94faab27c620a7871abd4af63222acebbe3294a4fc829ff18c796984363",
+      "bytes": 137016,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1327,
+      "alt": "A dark window with a list of pads at left, four coloured waveforms, a square blend pad with a dot, layer knobs and a keyboard.",
+      "caption": "Drag the dot in the coloured square to blend the pad's four layers.",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    }
+  ],
+  "release": {
+    "version": "0.2.7",
+    "tag": "v0.2.7",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ST Sample",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ST Sample.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 21841967,
+        "reportedVersion": "0.2.7",
+        "components": [
+          {
+            "nativeId": "61756d75:5374736d:53744175",
+            "name": "ST Sample",
+            "plugin": "ST Sample"
+          }
+        ]
+      },
+      {
+        "name": "ST Sample.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 21890425,
+        "reportedVersion": "0.2.7",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb537441755374736d",
+            "name": "ST Sample",
+            "plugin": "ST Sample"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 17934285,
+          "sha256": "1044f89ce5ef3133e83122ff7640bb0c5d721d9aa7a31cd7f1307973a360ce3d",
+          "url": "https://github.com/davidstokarski/st-sample/releases/download/v0.2.7/ST-Sample-0.2.7-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ST Sample.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ST Sample.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.7",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window opens, at most every six hours, it asks the maker’s website for the newest version numbers and may offer an update. It sends nothing about you, and Check for Updates in the settings menu turns it off.",
+          "details": {
+            "off": "in-settings",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/davidstokarski/st-sample",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/davidstokarski/st-sample"
+      }
+    ]
+  }
+}

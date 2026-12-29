@@ -1,0 +1,318 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/firefly-synth-2",
+  "revision": 4,
+  "product": {
+    "name": "Firefly Synth 2",
+    "maker": "Sjoerd van Kreel",
+    "tagline": "A deep semi-modular synth with all its routing in view.",
+    "summary": "For sound designers who like to go deep: layered oscillators, many envelopes and LFOs, routing matrices in two sizes and a unison that spreads almost anything. It also comes as an effect for your own audio.",
+    "description": "Four oscillators cover classic waves, FM, additive, string and noise, sample playback and outside audio. Effects and echo run both per voice and on the whole sound, with much of the routing ready without touching the matrix.\n\nSeven multi-stage envelopes, twelve LFOs and live graphs show what is moving.",
+    "features": [
+      "Four oscillators with AM and FM between them",
+      "Per-voice and global effects and echo",
+      "Editable 16-stage envelopes",
+      "Global unison with many parameters",
+      "Shared microtuning",
+      "Separate instrument and effect versions"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Sound design"
+    ],
+    "notes": [
+      "There is no Audio Unit, only VST3 and CLAP.",
+      "Copy the whole folder when you install or update it, not only the plugin file."
+    ],
+    "goodFor": [
+      "Deep sound design with much modulation",
+      "Layering four oscillators of different kinds",
+      "Wide unison sounds that move"
+    ],
+    "controls": [
+      {
+        "name": "Osc 1 Coarse",
+        "does": "Raises the first oscillator's pitch in semitones."
+      },
+      {
+        "name": "Osc 1 Gain",
+        "does": "Makes the first oscillator louder."
+      },
+      {
+        "name": "Unison Voice Fine Spread",
+        "does": "Detunes the unison voices further apart."
+      },
+      {
+        "name": "Unison Osc Pan Spread",
+        "does": "Spreads the unison oscillators wider across left and right."
+      },
+      {
+        "name": "Voice Porta Length Time",
+        "does": "Makes the slide between notes take longer."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://firefly-synth.com/",
+    "manual": "https://github.com/sjoerdvankreel/firefly-synth-2/blob/v2.1.8/static/Manual.md",
+    "source": "https://github.com/sjoerdvankreel/firefly-synth-2"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/sjoerdvankreel/firefly-synth-2/blob/v2.1.8/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Sjoerd van Kreel",
+    "thirdParty": [
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "a1858b98eddae6df83dd8f606db983169fee0b2a730ad16b7293e82cee16b0c2",
+      "bytes": 228476,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2600,
+      "height": 1136,
+      "alt": "A dense dark window with blue and orange accents: small graphs across the top, tabs for main, matrix and unison, and many rows of sliders and switches.",
+      "caption": "The graphs along the top show what moves; the rows below are oscillators, effects and modulators.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "33147f79c12ad8e4e02c790c294dada776e9c52a6340d25ec1596bd2b7394f26",
+      "bytes": 96732,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1281,
+      "height": 558,
+      "alt": "The whole synth in green: small wave pictures across the top and dense rows of controls below.",
+      "caption": "The same synth in its green theme; there are more colours to choose from.",
+      "credit": "Sjoerd van Kreel (MIT)"
+    },
+    {
+      "sha256": "d1cca41bcd62696b758bbfa99ab5093f7be97e1074c100cec0b9c5ad0443cef5",
+      "bytes": 97112,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1281,
+      "height": 558,
+      "alt": "The whole synth in red, with small wave pictures across the top and dense rows of controls below.",
+      "caption": "The same window in the red theme.",
+      "credit": "Sjoerd van Kreel (MIT)"
+    },
+    {
+      "sha256": "6ed50a8335a85c86b61df269e0943596c1a6833c77f6f3c820ef66bc3cbe9216",
+      "bytes": 633028,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 460800,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Echo arpeggio",
+      "alt": "Echoes trail between the notes of the moving chords.",
+      "plugin": "Firefly Synth 2",
+      "version": "2.1.8",
+      "settings": null,
+      "matched": true,
+      "before": null,
+      "notes": "b64bd591490cd97c323a63d5929306daf999844e02ed9ccb90f3b1365568bb01"
+    },
+    {
+      "sha256": "b64bd591490cd97c323a63d5929306daf999844e02ed9ccb90f3b1365568bb01",
+      "bytes": 321,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "1276a53f012c53feb590c8d4759738f902a726671ead652d957f11ec07bb5b59",
+      "bytes": 342468,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 470204,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Low line",
+      "alt": "Its opening patch playing a low bass line.",
+      "plugin": "Firefly Synth 2",
+      "version": "2.1.8",
+      "settings": null,
+      "matched": true,
+      "before": null,
+      "notes": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634"
+    },
+    {
+      "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "bytes": 240,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "2.1.8",
+    "tag": "v2.1.8",
+    "publishedAt": "2026-12-04",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Firefly Synth 2",
+        "kind": "instrument"
+      },
+      {
+        "name": "Firefly Synth 2 FX",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "FireflySynth2.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.2",
+        "bytes": 44892773,
+        "reportedVersion": "2",
+        "components": [
+          {
+            "nativeId": "754068b351a04db4813b58d562bdfc1f",
+            "name": "Firefly Synth 2",
+            "plugin": "Firefly Synth 2"
+          }
+        ]
+      },
+      {
+        "name": "FireflySynth2FX.vst3",
+        "format": "VST3",
+        "minimumMacos": "14.2",
+        "bytes": 44892784,
+        "reportedVersion": "2",
+        "components": [
+          {
+            "nativeId": "e761431919ac4a2087b3cf8efcd6396f",
+            "name": "Firefly Synth 2 FX",
+            "plugin": "Firefly Synth 2 FX"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16950322,
+          "sha256": "6c8b9aefe4f5d47b4895e251e6d214ac1a6a45960705215abe400614f8879adc",
+          "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-mac-clap-Release.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16980663,
+          "sha256": "3fe76c20cff5d89137ea5c49a2843bc26ace8c5362cbff3f9d6e9760a872cac6",
+          "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-mac-vst3-Release.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16949855,
+          "sha256": "cabe7a692fb46b262fed1a197cc9456ad68e90e3c303683044eb0eaaaf59fe28",
+          "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2FX-mac-clap-Release.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16981467,
+          "sha256": "efeb940570527ed17a699338118008603978be51f9f57356fca6e5b2a01a314b",
+          "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2FX-mac-vst3-Release.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "FireflySynth2.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "FireflySynth2.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "FireflySynth2FX.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "FireflySynth2FX.vst3",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/sjoerdvankreel/firefly-synth-2",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/sjoerdvankreel/firefly-synth-2"
+      }
+    ]
+  }
+}

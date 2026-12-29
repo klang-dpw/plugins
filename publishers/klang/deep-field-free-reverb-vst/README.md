@@ -4,9 +4,13 @@
 
 **A slow, wide space reverb with tails of up to two minutes.**
 
-![A dark starry sky with small galaxies. Five large round knobs with coloured arcs stand in a row, with a snowflake button at lower left and a framed panel of smaller pink-marked knobs beside it.](<2/media/window.webp>)
+![A dark starry sky with small galaxies. Five large round knobs with coloured arcs stand in a row, with a snowflake button at lower left and a framed panel of smaller pink-marked knobs beside it.](<3/media/window.webp>)
 
-*The five large knobs shape the tail; the framed panel below is for the Twinkle glints.*
+*The five large knobs shape the tail; the framed panel below is for the Twinkle notes.*
+
+![A dark starry sky with small galaxies. Five large round knobs with coloured arcs stand in a row, with a snowflake button at lower left and a framed panel of smaller pink-marked knobs beside it.](<3/media/all-on.webp>)
+
+*With Shimmer and Twinkle turned up as well.*
 
 For ambient guitar, pads and single notes that should hang in the air. The tail can swell in slowly, move by itself and shimmer an octave up or down, and Freeze holds it for as long as you like.
 
@@ -16,9 +20,9 @@ There are few controls and each has a plain description under it. Only the rever
 
 ## Hear it
 
-- **Hanging guitar notes**: [without it](<2/media/star-glints-before.flac>), [with it](<2/media/hanging-guitar-notes.flac>). Reverb only, no dry guitar: the tail swells and hangs. Set to: Depth 60, Bloom 45.
-- **Octave shimmer**: [without it](<2/media/star-glints-before.flac>), [with it](<2/media/octave-shimmer.flac>). Reverb only: a higher octave glows above the notes. Set to: Bloom 25, Shimmer 75.
-- **Star glints**: [without it](<2/media/star-glints-before.flac>), [with it](<2/media/star-glints.flac>). Reverb only: small bright notes scatter from the tail. Set to: Bloom 10, Twinkle 85, Twinkle Echoes 55.
+- **Hanging guitar notes**: [without it](<3/media/star-glints-before.flac>), [with it](<3/media/hanging-guitar-notes.flac>). Reverb only, no dry guitar: the tail swells and hangs. Set to: Depth 60, Bloom 45.
+- **Octave shimmer**: [without it](<3/media/star-glints-before.flac>), [with it](<3/media/octave-shimmer.flac>). Reverb only: a higher octave glows above the notes. Set to: Bloom 25, Shimmer 75.
+- **Star glints**: [without it](<3/media/star-glints-before.flac>), [with it](<3/media/star-glints.flac>). Reverb only: small bright notes scatter from the tail. Set to: Bloom 10, Twinkle 85, Twinkle Echoes 55.
 
 ## Good for
 
@@ -32,7 +36,7 @@ There are few controls and each has a plain description under it. Only the rever
 - Tails from 1.5 seconds to two minutes
 - Slow swell of up to six seconds
 - Octave shimmer up, down or both
-- Star glints in octaves, fifths, fourths or thirds
+- Twinkle notes in octaves, fifths, fourths or thirds
 - Freeze
 - Movement that leaves the pitch alone
 
@@ -66,7 +70,7 @@ There are few controls and each has a plain description under it. Only the rever
 | Newer versions are looked for at | [github.com/etherliminal/deep-field-free-reverb-vst](<https://github.com/etherliminal/deep-field-free-reverb-vst>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/deep-field-free-reverb-vst`, revision 2 |
+| Package | `klang/deep-field-free-reverb-vst`, revision 3 |
 
 ## Before it is installed
 

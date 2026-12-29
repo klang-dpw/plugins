@@ -4,7 +4,7 @@
 
 **A lo-fi effect that ages a sound with noise, wobble and wear.**
 
-![A cream window with six paper cards taped side by side, each with a small coloured picture and sliders. Below are a film strip of echoes and a counter showing 1950 beside a slider.](<2/media/window.webp>)
+![A cream window with six paper cards taped side by side, each with a small coloured picture and sliders. Below are a film strip of echoes and a counter showing 1950 beside a slider.](<3/media/window.webp>)
 
 *Six cards hold the kinds of wear; the year slider at the bottom moves them together.*
 
@@ -16,18 +16,18 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 
 ## Hear it
 
-- **Old guitar**: [without it](<2/media/old-guitar-before.flac>), [with it](<2/media/old-guitar.flac>). Crackle, wobble and warmth settle over the clean guitar. Set to: Dust Amount 40 %, Dust Type Vinyl 1, Sway Amount 55 %, Warmth Amount 50 %, Fade Amount 40 %.
-- **Sampled drums**: [without it](<2/media/sampled-drums-before.flac>), [with it](<2/media/sampled-drums.flac>). The drums turn grainy, with noise between the hits. Set to: Crunch Amount 75 %, Dust Amount 35 %, Warmth Amount 40 %.
+- **Old guitar**: [without it](<3/media/old-guitar-before.flac>), [with it](<3/media/old-guitar.flac>). Crackle, wobble and warmth settle over the clean guitar. Set to: Dust Amount 40 %, Dust Type Vinyl 1, Sway Amount 55 %, Warmth Amount 50 %, Fade Amount 40 %.
+- **Sampled drums**: [without it](<3/media/sampled-drums-before.flac>), [with it](<3/media/sampled-drums.flac>). The drums turn grainy, with noise between the hits. Set to: Crunch Amount 75 %, Dust Amount 35 %, Warmth Amount 40 %.
 
 ## Good for
 
 - Keys that should sound remembered
 - Ageing a clean guitar or beat
-- Noise, wobble and wear in one place
+- Making a new recording sound old
 
 ## What it offers
 
-- Six modules with several types each
+- Six cards with several types each
 - One slider from today to 1950
 - Flicker for uneven, living wear
 - Echo in time with the song
@@ -61,7 +61,7 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-snapshot](<https://github.com/Faderhaus-vst/fh-snapshot>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/fh-snapshot`, revision 2 |
+| Package | `klang/fh-snapshot`, revision 3 |
 
 ## Before it is installed
 

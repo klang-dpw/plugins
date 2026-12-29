@@ -4,11 +4,11 @@
 
 **A reverb that climbs from a small room to an endless shimmer.**
 
-![A dark window with a dot plot of early reflections and a bar graph of decay on top, a numbered mode selector at the left, rows of orange-ringed knobs and faders with meters at the right.](<3/media/window.webp>)
+![A dark window with a dot plot of early reflections and a bar graph of decay on top, a numbered mode selector at the left, rows of orange-ringed knobs and faders with meters at the right.](<4/media/window.webp>)
 
 *Pick one of five spaces at the left; the top graphs show reflections and decay.*
 
-![The same window in amber, with Stairwell chosen at the left, the decay drawn as amber steps on top, and three rows of knobs.](<3/media/maker.webp>)
+![The same window in amber, with Stairwell chosen at the left, the decay drawn as amber steps on top, and three rows of knobs.](<4/media/maker.webp>)
 
 *Every space has its own colour: this is the concrete stairwell.*
 
@@ -20,8 +20,12 @@ A freeze button holds the tail as a pad, and a view of the early reflections and
 
 ## Hear it
 
-- **Voice on plate**: [without it](<3/media/voice-on-plate-before.flac>), [with it](<3/media/voice-on-plate.flac>). A tail follows each sung phrase. Set to: Mode Plate, Mix 40, Decay 2.2.
-- **Heavenly guitar**: [without it](<3/media/heavenly-guitar-before.flac>), [with it](<3/media/heavenly-guitar.flac>). A higher shimmer rises out of the long tail. Set to: Mode Heaven, Mix 45, Decay 6, Shimmer 75.
+- **Voice on plate**: [without it](<4/media/voice-on-plate-before.flac>), [with it](<4/media/voice-on-plate.flac>). A tail follows each sung phrase. Set to: Mode Plate, Mix 40, Decay 2.2.
+- **Heavenly guitar**: [without it](<4/media/heavenly-guitar-before.flac>), [with it](<4/media/heavenly-guitar.flac>). A higher shimmer rises out of the long tail. Set to: Mode Heaven, Mix 45, Decay 6, Shimmer 75.
+
+## See it
+
+- [The reverb steps from a small room up to shimmer](<https://www.youtube.com/watch?v=vkWIArsaEtA>), by Olivier Doaré
 
 ## Good for
 
@@ -69,7 +73,7 @@ A freeze button holds the tail as a pad, and a view of the early reflections and
 | Newer versions are looked for at | [github.com/odoare/StairwellToHeaven](<https://github.com/odoare/StairwellToHeaven>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/stairwell`, revision 3 |
+| Package | `klang/stairwell`, revision 4 |
 
 ## Before it is installed
 

@@ -4,11 +4,11 @@
 
 **The digital sound of the 1980s, six operators at a time.**
 
-![A brown panel with six identical operator blocks of knobs and teal envelope graphs, a lower strip with the logo, algorithm diagram and modulation knobs, and a keyboard underneath.](<3/media/window.webp>)
+![A brown panel with six identical operator blocks of knobs and teal envelope graphs, a lower strip with the logo, algorithm diagram and modulation knobs, and a keyboard underneath.](<4/media/window.webp>)
 
 *Six numbered blocks show every operator; the algorithm diagram below shows how they connect.*
 
-A faithful six-operator FM synthesizer that loads the original cartridge format, and can act as an editor for the hardware.
+For electric pianos, basses and bells with a digital edge. It opens the original cartridge files, shows all six operators at once, and can edit sounds on the original hardware over MIDI.
 
 Dexed recreates the FM synthesizer behind countless electric pianos, basses and bells. All six operators are visible on one panel, with their envelopes, levels and ratios, so you can finally see what a patch is doing.
 
@@ -16,8 +16,8 @@ It loads the classic cartridge files, and there are tens of thousands of them. O
 
 ## Hear it
 
-- **Soft keys**: [listen](<3/media/soft-keys.flac>), [the notes](<3/media/soft-keys.mid>). Seventh chords and melody on a patch built from two operator pairs. Set to: Algorithm 5, OP2 Output Level 68, OP4 Output Level 58, OP5 Output Level 0, OP6 Output Level 0, OP3 Eg Rate1 80.
-- **Slow pad**: [listen](<3/media/slow-pad.flac>), [the notes](<3/media/slow-pad.mid>). Four long chords on a pad from the loaded cartridge. Set to: Slow3D Pad.
+- **Soft keys**: [listen](<4/media/soft-keys.flac>), [the notes](<4/media/soft-keys.mid>). Seventh chords and melody on a patch built from two operator pairs. Set to: Algorithm 5, OP2 Output Level 68, OP4 Output Level 58, OP5 Output Level 0, OP6 Output Level 0, OP3 Eg Rate1 80.
+- **Slow pad**: [listen](<4/media/slow-pad.flac>), [the notes](<4/media/slow-pad.mid>). Four long chords on a pad from the loaded cartridge. Set to: Slow3D Pad.
 
 ## See it
 
@@ -68,7 +68,7 @@ It loads the classic cartridge files, and there are tens of thousands of them. O
 | Newer versions are looked for at | [github.com/asb2m10/dexed](<https://github.com/asb2m10/dexed>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 28 MB |
-| Package | `klang/dexed`, revision 3 |
+| Package | `klang/dexed`, revision 4 |
 
 ## Without an installer
 

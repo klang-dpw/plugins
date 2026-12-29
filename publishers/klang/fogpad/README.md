@@ -4,20 +4,20 @@
 
 **A reverb you can freeze, pitch, filter and wear down to dust.**
 
-![A black window with hand-drawn lettering, light blue section banners, white ring knobs in two rows and rough blue brush strokes like clouds at the lower right.](<4/media/window.webp>)
+![A black window with hand-drawn lettering, light blue section banners, white ring knobs in two rows and rough blue brush strokes like clouds at the lower right.](<5/media/window.webp>)
 
 *The sections Mist, Hue, Murk, Bother and Commingle group the knobs, with dry and wet in Commingle.*
 
-An ambient reverb whose reflections can be frozen, filtered, pitch-shifted and slowly disintegrated.
+For washes of texture behind a plain part. Hold a chord in the freeze, shift its pitch, then let the filter and the bit crusher eat away at what remains.
 
-Fogpad is a reverb for texture rather than rooms. Hold a chord in the freeze, detune it, then let the bit crusher and filter eat away at what remains.
+Fogpad is a reverb for texture rather than rooms. 
 
-The hand-drawn panel has few labels you will recognise and no wrong settings. Try it as a send on something plain.
+The hand-drawn panel has few labels you will recognise. Try it as a send on something plain.
 
 ## Hear it
 
-- **Washed voice**: [without it](<4/media/washed-voice-before.flac>), [with it](<4/media/washed-voice.flac>). The reverb tail wavers behind the voice. Set to: Size 0.85, Wobble 0.85, Wet mix 0.45, Dry mix 0.75.
-- **Crumbling keys**: [without it](<4/media/crumbling-keys-before.flac>), [with it](<4/media/crumbling-keys.flac>). The reverb turns grainy and worn. Set to: Size 0.75, Wet mix 0.45, Bother bits 0.65, Bother pre/post Post-reverb mix.
+- **Washed voice**: [without it](<5/media/washed-voice-before.flac>), [with it](<5/media/washed-voice.flac>). The reverb tail wavers behind the voice. Set to: Size 0.85, Wobble 0.85, Wet mix 0.45, Dry mix 0.75.
+- **Crumbling keys**: [without it](<5/media/crumbling-keys-before.flac>), [with it](<5/media/crumbling-keys.flac>). The reverb turns grainy and worn. Set to: Size 0.75, Wet mix 0.45, Bother bits 0.65, Bother pre/post Post-reverb mix.
 
 ## See it
 
@@ -28,7 +28,7 @@ The hand-drawn panel has few labels you will recognise and no wrong settings. Tr
 - Ambient washes behind a plain part
 - Freezing a chord into an endless bed
 - Reverb tails that wobble and decay to grit
-- Texture as a send, rather than rooms
+- Adding texture to a part from a send
 
 ## What it offers
 
@@ -68,11 +68,11 @@ The hand-drawn panel has few labels you will recognise and no wrong settings. Tr
 | Newer versions are looked for at | [github.com/igorski/fogpad](<https://github.com/igorski/fogpad>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 16 MB |
-| Package | `klang/fogpad`, revision 4 |
+| Package | `klang/fogpad`, revision 5 |
 
 ## Good to know
 
-- The Audio Unit is published only inside an AUv3 app, which the catalog does not install.
+- Its Audio Unit comes only inside a separate app, which isn’t installed from here.
 
 ## Without an installer
 

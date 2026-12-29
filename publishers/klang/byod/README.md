@@ -4,11 +4,11 @@
 
 **Build your own distortion by wiring circuits on a board.**
 
-![A dark board with coloured modules joined by cables, from a yellow input on the left to a blue output on the right. Each module has large grey knobs.](<5/media/window.webp>)
+![A dark board with coloured modules joined by cables, from a yellow input on the left to a blue output on the right. Each module has large grey knobs.](<6/media/window.webp>)
 
 *Follow the cables from input to output; each coloured box is one module with its own knobs.*
 
-A modular board for distortion: place drives, filters, amps and utilities, wire them in any order and save the result as your own pedal.
+For making a drive pedal of your own instead of choosing one. Place drives, filters, amps and utilities, wire them in any order, and save the result.
 
 BYOD opens with an input, an output and an empty board between them. Add modules, from modelled analog circuits to purely digital shapes, and patch them in series, in parallel or around a crossover.
 
@@ -16,9 +16,9 @@ It is a pedalboard for people who like to take pedals apart. Presets show useful
 
 ## Hear it
 
-- **High gain riff**: [without it](<5/media/chopped-guitar-before.flac>), [with it](<5/media/high-gain-riff.flac>). The clean strings turn into a thick distorted wall. Set to: Modern Hi-Gain.
-- **Chopped guitar**: [without it](<5/media/chopped-guitar-before.flac>), [with it](<5/media/chopped-guitar.flac>). The chords are cut into pieces and swirl. Set to: Chopped Flange.
-- **Bass with teeth**: [without it](<5/media/bass-with-teeth-before.flac>), [with it](<5/media/bass-with-teeth.flac>). The bass gains a growl on top of its low end. Set to: Bass Face.
+- **High gain riff**: [without it](<6/media/chopped-guitar-before.flac>), [with it](<6/media/high-gain-riff.flac>). The clean strings turn into a thick distorted wall. Set to: Modern Hi-Gain.
+- **Chopped guitar**: [without it](<6/media/chopped-guitar-before.flac>), [with it](<6/media/chopped-guitar.flac>). The chords are cut into pieces and swirl. Set to: Chopped Flange.
+- **Bass with teeth**: [without it](<6/media/bass-with-teeth-before.flac>), [with it](<6/media/bass-with-teeth.flac>). The bass gains a growl on top of its low end. Set to: Bass Face.
 
 ## See it
 
@@ -66,7 +66,7 @@ It is a pedalboard for people who like to take pedals apart. Presets show useful
 | Newer versions are looked for at | [github.com/Chowdhury-DSP/BYOD](<https://github.com/Chowdhury-DSP/BYOD>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 74 MB |
-| Package | `klang/byod`, revision 5 |
+| Package | `klang/byod`, revision 6 |
 
 ## Without an installer
 

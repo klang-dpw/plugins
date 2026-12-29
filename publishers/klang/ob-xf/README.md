@@ -4,20 +4,20 @@
 
 **Big, brassy, slightly unstable polysynth sound.**
 
-![A black synthesizer with grey panels of black knobs, red digital readouts and small switches, wooden side pieces, the OB-Xf logo at the upper left and a patch display at the lower left.](<4/media/window.webp>)
+![A black synthesizer with grey panels of black knobs, red digital readouts and small switches, wooden side pieces, the OB-Xf logo at the upper left and a patch display at the lower left.](<5/media/window.webp>)
 
 *Oscillators, filter and envelopes run across the top, with patch buttons along the bottom.*
 
-A polyphonic analog-style synthesizer for wide pads, brass and strings, with per-voice variation that keeps chords alive.
+For wide pads, brass stabs and strings that never sit quite still. Small differences between the voices keep a chord moving, and every control is on the front panel.
 
-OB-Xf continues a much-loved open instrument inspired by the great American polysynths. Two oscillators and a multimode filter sound large without effort, and small differences between voices give chords their movement.
+OB-Xf carries on an earlier open-source instrument inspired by the big American polysynths. Two oscillators and a multimode filter sound large without effort, and small differences between voices give chords their movement.
 
 Everything is on the panel, so programming it is quick and instructive. It can import banks from its predecessor.
 
 ## Hear it
 
-- **Brass fanfare**: [listen](<4/media/brass-fanfare.flac>), [the notes](<4/media/brass-fanfare.mid>). The filter opens into each chord. Set to: Osc 2 Volume 0 dB, Osc 2 Detune 9 cents, Filter Cutoff 500 Hz, Filter Env Amount 55 %, Filter Env Attack 89.99 ms, Filter Env Decay 1.2 s.
-- **Wide pad**: [listen](<4/media/wide-pad.flac>), [the notes](<4/media/wide-pad.mid>). Long chords fade in and overlap, with two detuned oscillators. Set to: Osc 2 Volume 0 dB, Osc 2 Detune 14 cents, Filter Cutoff 1500 Hz, Amp Env Attack 600 ms, Amp Env Release 1.5 s, Amp Env Decay 2 s.
+- **Brass fanfare**: [listen](<5/media/brass-fanfare.flac>), [the notes](<5/media/brass-fanfare.mid>). The filter opens into each chord. Set to: Osc 2 Volume 0 dB, Osc 2 Detune 9 cents, Filter Cutoff 500 Hz, Filter Env Amount 55 %, Filter Env Attack 89.99 ms, Filter Env Decay 1.2 s.
+- **Wide pad**: [listen](<5/media/wide-pad.flac>), [the notes](<5/media/wide-pad.mid>). Long chords fade in and overlap, with two detuned oscillators. Set to: Osc 2 Volume 0 dB, Osc 2 Detune 14 cents, Filter Cutoff 1500 Hz, Amp Env Attack 600 ms, Amp Env Release 1.5 s, Amp Env Decay 2 s.
 
 ## See it
 
@@ -70,7 +70,7 @@ Everything is on the panel, so programming it is quick and instructive. It can i
 | Newer versions are looked for at | [github.com/surge-synthesizer/OB-Xf](<https://github.com/surge-synthesizer/OB-Xf>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/ob-xf`, revision 4 |
+| Package | `klang/ob-xf`, revision 5 |
 
 ## Without an installer
 

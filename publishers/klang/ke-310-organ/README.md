@@ -4,15 +4,13 @@
 
 **A home organ from 1979, with its drum rhythms built in.**
 
-![A cream and black organ panel with a row of knobs, coloured tone tabs for both keyboards, pedals and effects, and rhythm buttons along the bottom.](<1/media/ke-310-organ-0.webp>)
+![A cream and black organ panel with a row of knobs, white, yellow, red, green and blue tone tabs, and rhythm buttons along the bottom.](<2/media/window.webp>)
 
-*The organ with its rhythm box.*
+*Coloured tabs choose the voices; the rhythm buttons sit along the bottom.*
 
-![The same organ panel with its bottom part showing settings for MIDI channels, tuning, rotary speeds and the rhythm box.](<1/media/ke-310-organ-1.webp>)
+![The same organ panel with its bottom part showing menus and sliders for MIDI channels, tuning, rotary speeds and the rhythm box.](<2/media/window-2.webp>)
 
-*The settings, with the tabs still in reach.*
-
-![The KE-310 Organ window: knobs along the top, rows of coloured organ tabs and a rhythm section at the bottom.](<1/media/ke-310-organ.webp>)
+*The settings at the bottom cover MIDI channels, tuning and rotary speeds.*
 
 For the small, warm sound of a living room organ. It has tone tabs for two keyboards and pedals, preset voices, a turning speaker, spring reverb and a rhythm section that can start with your left hand.
 
@@ -20,12 +18,18 @@ The maker studied line recordings of the organ itself and rebuilt its voices in 
 
 The rhythm box has sixteen patterns from waltz to rock, with variation and break buttons, and follows the song’s tempo if you like. Separate outputs let you put the organ through a speaker or amp effect of your own.
 
+## Hear it
+
+- **Theatre organ chords**: [listen](<2/media/theatre-organ-chords.flac>), [the notes](<2/media/theatre-organ-chords.mid>). Full chords with the turning speaker running fast. Set to: 20\. Theatre Organ, Rotary Tremolo (Fast) On.
+- **Full organ voices**: [listen](<2/media/full-organ-voices.flac>), [the notes](<2/media/full-organ-voices.mid>). Three voices answer each other slowly. Set to: 19\. Full Organ, Spring Reverb 0.45.
+- **Bossa rhythm box**: [listen](<2/media/bossa-rhythm-box.flac>), [the notes](<2/media/bossa-rhythm-box.mid>). The built-in drums play along with the chords. Set to: 10\. Bossa Nova, Rhythm Enable On, ROCK I Off, BOSSA NOVA On.
+
 ## Good for
 
-- Lounge and bossa nova backing with an old organ’s rhythm
-- Retro pop and film cues
-- Playing a two-manual organ from two MIDI keyboards
-- Soft chords under a vocal
+- Small, warm living room organ parts
+- Playing along to built-in drum rhythms
+- Splitting one keyboard into manuals and pedals
+- Sending the organ through your own effects
 
 ## What it offers
 
@@ -35,6 +39,17 @@ The rhythm box has sixteen patterns from waltz to rock, with variation and break
 - Built-in rhythm box with sixteen patterns
 - 28 registration presets
 - Separate outputs for the rotating and still sound
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Rotary Tremolo (Fast) | Switches the turning speaker to its fast speed. |
+| Vibrato | Adds a regular wavering in pitch. |
+| Spring Reverb | Adds more spring reverb around the organ. |
+| Rhythm Enable | Starts the built-in rhythm box. |
+| Tempo (BPM) | Speeds up the rhythm box. |
+| Rhythm Volume | Makes the rhythm box louder. |
 
 ## Facts
 
@@ -54,7 +69,7 @@ The rhythm box has sixteen patterns from waltz to rock, with variation and break
 | Looked at for what it does | A reviewer, version 0.2.0-alpha |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 38 MB |
-| Package | `klang/ke-310-organ`, revision 1 |
+| Package | `klang/ke-310-organ`, revision 2 |
 
 ## Before it is installed
 

@@ -2,13 +2,13 @@
 
 # QDelay
 
-**A stereo delay with swing, ducking and a warm side.**
+**A stereo delay that swings, ducks and wobbles like worn tape.**
 
-![A dark window with coral accents: a display of echoes fading out at the top left, rows of round knobs in the middle and along the bottom, an equaliser graph with four points at the right and a level meter.](<4/media/window.webp>)
+![A dark window with coral accents: a display of echoes fading out at the top left, rows of round knobs in the middle and along the bottom, an equalizer graph with four points at the right and a level meter.](<5/media/window.webp>)
 
-*The bars at top left show the repeats dying away; the feedback equaliser graph sits right.*
+*The bars at top left show the repeats dying away; the feedback equalizer graph sits right.*
 
-For echoes that sit in time with a groove, from a plain quarter note to a worn, wobbling tape. Everything that shapes the repeats is on one panel.
+For echoes that sit in time with a groove, from plain quarter notes to worn, wobbling tape. Everything that shapes the repeats is on one panel.
 
 Two delay lines run side by side, linked or each with its own time. They can bounce between the speakers, run backwards, lean into a swing, or stress every other repeat.
 
@@ -16,8 +16,8 @@ What happens to the repeats is the fun of it: an equalizer inside the feedback, 
 
 ## Hear it
 
-- **Swung guitar**: [without it](<4/media/swung-guitar-before.flac>), [with it](<4/media/swung-guitar.flac>). Echoes bounce from side to side with a swing. Set to: Mix 0.45, Mode Ping-Pong, Swing 0.5.
-- **Backwards piano**: [without it](<4/media/backwards-piano-before.flac>), [with it](<4/media/backwards-piano.flac>). The piano notes return reversed behind the playing. Set to: Mix 0.45, Reverse On.
+- **Swung guitar**: [without it](<5/media/swung-guitar-before.flac>), [with it](<5/media/swung-guitar.flac>). Echoes bounce from side to side with a swing. Set to: Mix 0.45, Mode Ping-Pong, Swing 0.5.
+- **Backwards piano**: [without it](<5/media/backwards-piano-before.flac>), [with it](<5/media/backwards-piano.flac>). The piano notes return reversed behind the playing. Set to: Mix 0.45, Reverse On.
 
 ## See it
 
@@ -66,7 +66,7 @@ What happens to the repeats is the fun of it: an equalizer inside the feedback, 
 | Newer versions are looked for at | [github.com/tiagolr/qdelay](<https://github.com/tiagolr/qdelay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/qdelay`, revision 4 |
+| Package | `klang/qdelay`, revision 5 |
 
 ## Before it is installed
 

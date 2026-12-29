@@ -4,11 +4,11 @@
 
 **A synthesizer that builds each note from a model of something struck, plucked or bowed.**
 
-![A dark window with a drawn vibrating line across the top, below it panels for exciter, resonator, body, pickup, preamp, modulation and reverb with coloured knobs and graphs, and a keyboard.](<4/media/window.webp>)
+![A dark window with a drawn vibrating line across the top, below it panels for exciter, resonator, body, pickup, preamp, modulation and reverb with coloured knobs and graphs, and a keyboard.](<5/media/window.webp>)
 
 *The top drawing shows the vibrating body, with the hammer and pickup marked on it.*
 
-![A dark window with a blue string, a hammer and a pickup, and panels for body, preamp, tape delay and reverb.](<4/media/more-1.webp>)
+![A dark window with a blue string, a hammer and a pickup, and panels for body, preamp, tape delay and reverb.](<5/media/more-1.webp>)
 
 *A string struck by a hammer, with the body, pickup and effects that follow it.*
 
@@ -20,16 +20,16 @@ Each section draws what it does, and you can drag the drawing to change it. Ther
 
 ## Hear it
 
-- **Slapped bass**: [listen](<4/media/slapped-bass.flac>), [the notes](<4/media/slapped-bass.mid>). A low plucked line with short, hard notes. Set to: Slap Carbon.
-- **Wooden bars**: [listen](<4/media/wooden-bars.flac>), [the notes](<4/media/wooden-bars.mid>). Struck bars over a marimba resonator, soft and hard. Set to: Exciter Type Strike, Resonator Type Free Bar, Body Type Marimba Resonator, Exciter Hardness 0.55, Decay Time 2, Reverb Mix 0.22.
-- **Bowed string**: [listen](<4/media/bowed-string.flac>), [the notes](<4/media/bowed-string.mid>). A bowed string draws a slow line. Set to: Exciter Type Bow, Resonator Type String, Body Type Violin Body, Pickup Type Microphone, Reverb Mix 0.25.
+- **Slapped bass**: [listen](<5/media/slapped-bass.flac>), [the notes](<5/media/slapped-bass.mid>). A low plucked line with short, hard notes. Set to: Slap Carbon.
+- **Wooden bars**: [listen](<5/media/wooden-bars.flac>), [the notes](<5/media/wooden-bars.mid>). Struck bars over a marimba resonator, soft and hard. Set to: Exciter Type Strike, Resonator Type Free Bar, Body Type Marimba Resonator, Exciter Hardness 0.55, Decay Time 2, Reverb Mix 0.22.
+- **Bowed string**: [listen](<5/media/bowed-string.flac>), [the notes](<5/media/bowed-string.mid>). A bowed string draws a slow line. Set to: Exciter Type Bow, Resonator Type String, Body Type Violin Body, Pickup Type Microphone, Reverb Mix 0.25.
 
 ## Good for
 
-- Keys and mallets that answer to playing strength
+- Keys and mallets that respond to how hard you play
 - Plucked strings and basses with a physical feel
 - Bowed drones that change while they ring
-- Building instruments that could not exist
+- Building instruments that could not exist in real life
 
 ## What it offers
 
@@ -71,7 +71,7 @@ Each section draws what it does, and you can drag the drawing to change it. Ther
 | Newer versions are looked for at | [github.com/mtyas/TopModel](<https://github.com/mtyas/TopModel>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 49 MB |
-| Package | `klang/topmodel`, revision 4 |
+| Package | `klang/topmodel`, revision 5 |
 
 ## Before it is installed
 

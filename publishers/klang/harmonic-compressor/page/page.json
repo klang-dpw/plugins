@@ -4,7 +4,7 @@
     "name": "Harmonic Compressor",
     "maker": "MistaMin",
     "tagline": "Seven analog-style circuits, harmonic colour and a large live curve.",
-    "summary": "A mastering-minded compressor with seven circuit models, separate even and odd harmonics, a transient designer and a large animated transfer curve.",
+    "summary": "For holding a mix together, or bringing up the room around a drum kit. Pick a circuit, set the compression on a large curve, and add even or odd harmonics separately from it.",
     "description": "Harmonic Compressor starts with the circuit. Choose between VCA, FET, opto, diode-bridge and hybrid designs, then add even harmonics for warmth or odd harmonics for density, independently of the compression.\n\nThe big transfer curve shows threshold, knee, ratio and the current level together, and a transient section restores attack that compression takes away. Whole-number steps make settings easy to recall and to repeat on the other channel.",
     "features": [
       "Seven modelled compression circuits",
@@ -75,6 +75,20 @@
       "alt": "A dark teal window with a large graph showing a bright green transfer curve. Level meters stand at both sides, and round knobs for threshold, ratio, makeup and mix run along the bottom.",
       "credit": "Klang",
       "caption": "The large curve in the middle shows where compression starts and how hard it works."
+    },
+    {
+      "file": "themes.webp",
+      "role": "interface",
+      "alt": "The window four times: black and green, white and grey, dark blue and cyan, and purple and magenta.",
+      "credit": "MistaMin (MIT)",
+      "caption": "Four of its colour themes."
+    },
+    {
+      "file": "modules.webp",
+      "role": "interface",
+      "alt": "The white window with four panels open over the graph: compression, harmonics, sidechain and transient.",
+      "credit": "MistaMin (MIT)",
+      "caption": "Panels for harmonics, sidechain and transients open over the graph."
     }
   ],
   "sounds": [

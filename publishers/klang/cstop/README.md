@@ -2,9 +2,9 @@
 
 # cStop
 
-**The sound of a tape machine being stopped.**
+**A tape stop and restart with curves you bend, free or in time with the song.**
 
-![A tall, narrow dark window with Bypass, Stop and Start on top, a square curve and a Length knob each for Slowdown and Speedup, and a filter section with an orange frame below.](<3/media/window.webp>)
+![A tall, narrow dark window with Bypass, Stop and Start on top, a square curve and a Length knob each for Slowdown and Speedup, and a filter section with an orange frame below.](<4/media/window.webp>)
 
 *Bend the two curves to shape how the music slows down and winds up again.*
 
@@ -12,11 +12,11 @@ For the end of a verse, or the breath before a drop. Press Stop and the music sl
 
 Stopping and starting each have a length, free or in time with your song, and a curve that you bend to taste. A filter can go with it.
 
-It is easiest to use with automation: let your song switch it at the right moment. With Auto Bypass it steps aside by itself once the move is done.
+It is easiest to use with automation: let automation in your music program switch it at the right moment. With Auto Bypass it steps aside by itself once the move is done.
 
 ## Hear it
 
-- **Synth winding up**: [without it](<3/media/synth-winding-up-before.flac>), [with it](<3/media/synth-winding-up.flac>). The line starts from nothing and climbs to its speed. Set to: Mode Start, Sync Off, Speedup Length 4 s. It is not made equally loud.
+- **Synth winding up**: [without it](<4/media/synth-winding-up-before.flac>), [with it](<4/media/synth-winding-up.flac>). The line starts from nothing and climbs to its speed. Set to: Mode Start, Sync Off, Speedup Length 4 s. It is not made equally loud.
 
 ## Good for
 
@@ -59,11 +59,11 @@ It is easiest to use with automation: let your song switch it at the right momen
 | Newer versions are looked for at | [github.com/calgoheen/cStop](<https://github.com/calgoheen/cStop>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/cstop`, revision 3 |
+| Package | `klang/cstop`, revision 4 |
 
 ## Good to know
 
-- Songs made with version 1 do not open their settings in this one.
+- This version cannot open the settings saved in songs made with version 1.
 
 ## Without an installer
 

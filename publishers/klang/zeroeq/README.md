@@ -2,9 +2,9 @@
 
 # ZeroEQ
 
-**An equaliser with eleven fixed bands, a live spectrum and no added delay.**
+**An equalizer with eleven fixed bands, a live spectrum and no added delay.**
 
-![A blue grey window with a dark spectrum display crossed by a white curve with coloured points. Columns of coloured knobs for each band sit below, with level meters and an output fader at right.](<3/media/window.webp>)
+![A blue grey window with a dark spectrum display crossed by a white curve with coloured points. Columns of coloured knobs for each band sit below, with level meters and an output fader at right.](<4/media/window.webp>)
 
 *Drag the coloured points on the spectrum, or turn the matching knobs below.*
 
@@ -16,8 +16,8 @@ The spectrum before and after is drawn behind the curve, and can be switched off
 
 ## Hear it
 
-- **Curved rock mix**: [without it](<3/media/curved-rock-mix-before.flac>), [with it](<3/media/curved-rock-mix.flac>). The bottom and top rise while the low middle clears. Set to: Band 3 Gain 5, Band 5 Gain -6, Band 9 Gain 5.
-- **Narrow voice**: [without it](<3/media/narrow-voice-before.flac>), [with it](<3/media/narrow-voice.flac>). The voice loses its lows and highs, as through a phone. Set to: Band 1 On, Band 1 Freq 400, Band 11 On, Band 11 Freq 3000.
+- **Curved rock mix**: [without it](<4/media/curved-rock-mix-before.flac>), [with it](<4/media/curved-rock-mix.flac>). More bottom, less box and a brighter top. Set to: Band 3 Gain 8, Band 5 Gain -10, Band 9 Gain 9.
+- **Narrow voice**: [without it](<4/media/narrow-voice-before.flac>), [with it](<4/media/narrow-voice.flac>). The voice loses its lows and highs, as through a phone. Set to: Band 1 On, Band 1 Freq 400, Band 11 On, Band 11 Freq 3000.
 
 ## Good for
 
@@ -62,7 +62,7 @@ The spectrum before and after is drawn behind the curve, and can be switched off
 | Newer versions are looked for at | [github.com/Jun-Murakami/ZeroEQ](<https://github.com/Jun-Murakami/ZeroEQ>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/zeroeq`, revision 3 |
+| Package | `klang/zeroeq`, revision 4 |
 
 ## Without an installer
 

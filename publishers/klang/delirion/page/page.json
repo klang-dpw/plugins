@@ -57,7 +57,15 @@
   "links": {
     "website": "https://github.com/igorski/delirion",
     "manual": null,
-    "source": "https://github.com/igorski/delirion"
+    "source": "https://github.com/igorski/delirion",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Tu4HJWvGeBk",
+        "title": "The knobs and switches of the three bands are tried out",
+        "by": "FREE PLUGINS FREE",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

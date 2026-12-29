@@ -1,0 +1,322 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/instawidth",
+  "revision": 3,
+  "product": {
+    "name": "InstaWidth",
+    "maker": "Ariel Hartung",
+    "tagline": "Stereo width in three bands, with the low end kept in mono.",
+    "summary": "For widening or narrowing a mix or a bus without losing the centre. Each of three bands gets its own width, and a scope and correlation meter show what happens in mono.",
+    "description": "It works on the difference between left and right, so the middle stays as it was. A low cut on that difference holds kick and bass in the centre, and a de-esser tames sharp sounds at the sides.\n\nChoose minimum phase for no added delay, or linear phase with a choice of precision. A tilt control leans the sides darker or brighter, and an automatic guard can rein in width that would cancel in mono.",
+    "features": [
+      "Width in three bands",
+      "Mono low end",
+      "Side de-esser and tilt",
+      "Minimum or linear phase",
+      "Scope and correlation meter",
+      "Automatic mono guard"
+    ],
+    "categories": [
+      "Effects",
+      "Stereo",
+      "Mastering",
+      "Metering"
+    ],
+    "notes": [
+      "Linear phase adds delay, from about 6 ms to over 100 ms at the higher settings."
+    ],
+    "goodFor": [
+      "Widening a mix without losing its centre",
+      "Narrowing a bus that spreads too far",
+      "Keeping kick and bass in the middle",
+      "Checking how width holds up in mono"
+    ],
+    "controls": [
+      {
+        "name": "Low Width",
+        "does": "Widens the low band."
+      },
+      {
+        "name": "Mid Width",
+        "does": "Widens the middle band."
+      },
+      {
+        "name": "High Width",
+        "does": "Widens the high band."
+      },
+      {
+        "name": "Mono Below",
+        "does": "Keeps the sides centred up to a higher frequency."
+      },
+      {
+        "name": "Side Tilt",
+        "does": "Leans the sides brighter."
+      },
+      {
+        "name": "De-ess Range",
+        "does": "Lets the de-esser cut sharp side sounds further."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/hariel1985/InstaWidth"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/hariel1985/InstaWidth/blob/v1.0.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Rajdhani font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "9403d98bd2406b754369e94e4ed0a98ece872ddd733c374b1164d90e5a02cb93",
+      "bytes": 239668,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2480,
+      "height": 1480,
+      "alt": "A dark blue window with a round stereo scope drawn in green at the left, orange and blue knobs in framed sections to its right, and green and yellow correlation bars along the bottom.",
+      "caption": "The scope shows the stereo spread; the bars at the bottom show correlation per band.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "9851b796341c6eb521009c6967e965a2237d47e53696e3d2c6a4ed29750ded1e",
+      "bytes": 787538,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Musopen (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "f972af9954574ee2d95b2a13ef9093bf8bee063ec5ab8dc300a64c58e37fd337",
+      "bytes": 801437,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Widened brass",
+      "alt": "The orchestra spreads out to both sides.",
+      "plugin": "InstaWidth",
+      "version": "1.0.0",
+      "settings": "Low Width 150%, Mid Width 200%, High Width 200%, Monomaker Off",
+      "matched": true,
+      "before": "9851b796341c6eb521009c6967e965a2237d47e53696e3d2c6a4ed29750ded1e",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3621725",
+            "name": "Low Width",
+            "value": 0.749625,
+            "says": "150%"
+          },
+          {
+            "id": "3622481",
+            "name": "Mid Width",
+            "value": 1,
+            "says": "200%"
+          },
+          {
+            "id": "112148153",
+            "name": "High Width",
+            "value": 1,
+            "says": "200%"
+          },
+          {
+            "id": "1078990882",
+            "name": "Monomaker",
+            "value": 0,
+            "says": "Off"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:49776964:496e7374"
+      }
+    },
+    {
+      "sha256": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "bytes": 751426,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "41c0b74453b5237240521e10aab24cb17f197508c34de03c7785c45071544b3b",
+      "bytes": 442371,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Club mix, folded",
+      "alt": "Everything at the sides moves into the middle.",
+      "plugin": "InstaWidth",
+      "version": "1.0.0",
+      "settings": "Low Width 0%, Mid Width 0%, High Width 0%",
+      "matched": true,
+      "before": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "3621725",
+            "name": "Low Width",
+            "value": 0,
+            "says": "0%"
+          },
+          {
+            "id": "3622481",
+            "name": "Mid Width",
+            "value": 0,
+            "says": "0%"
+          },
+          {
+            "id": "112148153",
+            "name": "High Width",
+            "value": 0,
+            "says": "0%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:49776964:496e7374"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-05-17",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "InstaWidth",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "InstaWidth.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 23697678,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:49776964:496e7374",
+            "name": "InstaWidth",
+            "plugin": "InstaWidth"
+          }
+        ]
+      },
+      {
+        "name": "InstaWidth.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 24271056,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb496e737449776964",
+            "name": "InstaWidth",
+            "plugin": "InstaWidth"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8526292,
+          "sha256": "aea53ae37151b0afd0a9a978536413fa095e4f30806274c037cd07d1ab585a36",
+          "url": "https://github.com/hariel1985/InstaWidth/releases/download/v1.0.0/InstaWidth-AU-macOS.zip"
+        },
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 8714081,
+          "sha256": "8db7a5632b6c45eb4a13cc3fcbbdedabd88efd3993688af2daa26075e861cd7d",
+          "url": "https://github.com/hariel1985/InstaWidth/releases/download/v1.0.0/InstaWidth-VST3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "InstaWidth.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "InstaWidth.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/hariel1985/InstaWidth",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/hariel1985/InstaWidth"
+      }
+    ]
+  }
+}

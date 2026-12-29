@@ -4,7 +4,7 @@
 
 **A splitter that remixes a sound's tones, hits and noise.**
 
-![A dark window with a spectrum display on top, a large blue and pink square pad with an orange point, a yellow transient fader beside meters, five knobs below and solo and mute buttons at the bottom.](<2/media/window.webp>)
+![A dark window with a spectrum display on top, a large blue and pink square pad with an orange point, a yellow transient fader beside meters, five knobs below and solo and mute buttons at the bottom.](<3/media/window.webp>)
 
 *Drag the orange point to balance tones and noise; the yellow fader sets the hits.*
 
@@ -16,8 +16,8 @@ With all three at zero the sound comes out as it went in. Separation, focus, flo
 
 ## Hear it
 
-- **Softened kit**: [without it](<2/media/softened-kit-before.flac>), [with it](<2/media/softened-kit.flac>). The drum hits drop back, leaving ring and noise. Set to: Mute Transient On.
-- **Breath of voice**: [without it](<2/media/breath-of-voice-before.flac>), [with it](<2/media/breath-of-voice.flac>). Only the breath and texture of the singing remain. Set to: Solo Noise On.
+- **Softened kit**: [without it](<3/media/softened-kit-before.flac>), [with it](<3/media/softened-kit.flac>). The drum hits drop back, leaving ring and noise. Set to: Mute Transient On.
+- **Breath of voice**: [without it](<3/media/breath-of-voice-before.flac>), [with it](<3/media/breath-of-voice.flac>). Only the breath and texture of the singing remain. Set to: Solo Noise On.
 
 ## Good for
 
@@ -32,7 +32,7 @@ With all three at zero the sound comes out as it went in. Separation, focus, flo
 - Solo and mute for each
 - Eight factory presets
 - A and B comparison
-- Exact rebuild at unity
+- Sound unchanged with all three at zero
 
 ## Its main controls
 
@@ -64,7 +64,7 @@ With all three at zero the sound comes out as it went in. Separation, focus, flo
 | Newer versions are looked for at | [github.com/themightyzq/unravel-vst](<https://github.com/themightyzq/unravel-vst>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/unravel`, revision 2 |
+| Package | `klang/unravel`, revision 3 |
 
 ## Before it is installed
 

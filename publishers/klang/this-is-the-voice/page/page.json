@@ -31,7 +31,7 @@
     "controls": [
       {
         "name": "Compress",
-        "does": "Compresses the voice more."
+        "does": "Evens out the voice more."
       },
       {
         "name": "Tone Presence",

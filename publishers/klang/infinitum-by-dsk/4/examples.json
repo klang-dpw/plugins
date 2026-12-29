@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "8569efffdc29b2ded9b61ae2536dd8a2dfe1906ba24173b486f78f93c763e5cb",
+      "key": "6448fa6ded4533e8a18f33a85a87ba20bedb75f40ebaa71b93becd8f74f3c4d7",
+      "material": {
+        "name": "pale-water.mid",
+        "sha256": "f96da2dd87c8d244b1eaa48cdd42276c053402b63fe2ec94da3942c2e1e9a836",
+        "from": 0,
+        "seconds": 12
+      },
+      "format": "AU",
+      "nativeId": "61756d75:496e666d:44736b6d",
+      "processor": "arm64",
+      "gains": {
+        "before": null,
+        "example": -0.244
+      },
+      "madeWith": "klang-feed 0.2.0"
+    },
+    {
+      "sha256": "3b61b021d6957d72166b1fe7b4c64d55e0bec6ea2a431c4bb5c8afaf7ce40f03",
+      "key": "eac2e32b45ee8eb1470bebd9aa16b62bcb98087549a1b1f0ee229803632a85b5",
+      "material": {
+        "name": "wet-streets.mid",
+        "sha256": "09f455b7c34c4de1c88585284ca95e9d4a066493a064c28d31b0825d23ba7c52",
+        "from": 0,
+        "seconds": 12
+      },
+      "format": "AU",
+      "nativeId": "61756d75:496e666d:44736b6d",
+      "processor": "arm64",
+      "gains": {
+        "before": null,
+        "example": 2.053
+      },
+      "madeWith": "klang-feed 0.2.0"
+    }
+  ]
+}

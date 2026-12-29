@@ -4,7 +4,7 @@
 
 **A limiter that adds no delay, for streaming, live work and masters.**
 
-![A small dark window with a blue Threshold fader at the left, an Output fader at the right, tall blue input and output meters around a reduction meter, and multiband settings below.](<3/media/window.webp>)
+![A small dark window with a blue Threshold fader at the left, an Output fader at the right, tall blue input and output meters around a reduction meter, and multiband settings below.](<4/media/window.webp>)
 
 *Threshold on the left, output on the right, and the reduction meter between the level meters.*
 
@@ -16,8 +16,8 @@ Meters show what goes in, what comes out and how much is held back, in peak, ave
 
 ## Hear it
 
-- **Limited drums**: [without it](<3/media/limited-drums-before.flac>), [with it](<3/media/limited-drums.flac>). The body of the kit comes up while peaks are held. Set to: Threshold -15.
-- **Dense rock master**: [without it](<3/media/dense-rock-master-before.flac>), [with it](<3/media/dense-rock-master.flac>). The quieter parts move closer to the loud hits. Set to: Threshold -12, Mode Single.
+- **Limited drums**: [without it](<4/media/limited-drums-before.flac>), [with it](<4/media/limited-drums.flac>). The body of the kit comes up while peaks are held. Set to: Threshold -15.
+- **Levelled orchestra**: [without it](<4/media/levelled-orchestra-before.flac>), [with it](<4/media/levelled-orchestra.flac>). The quiet strings come up close to the loud ones. Set to: Threshold -28, Mode Single.
 
 ## Good for
 
@@ -62,7 +62,7 @@ Meters show what goes in, what comes out and how much is held back, in peak, ave
 | Newer versions are looked for at | [github.com/Jun-Murakami/ZeroLimit](<https://github.com/Jun-Murakami/ZeroLimit>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 34 MB |
-| Package | `klang/zerolimit`, revision 3 |
+| Package | `klang/zerolimit`, revision 4 |
 
 ## Without an installer
 

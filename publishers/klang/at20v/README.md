@@ -2,21 +2,21 @@
 
 # AT20V
 
-**A patchable mono synth with a bite, its two filters ready to scream.**
+**A patchable synth with a bite, its two filters ready to scream.**
 
-![A black synthesizer panel with rows of black knobs on the left and a field of patch sockets on the right, joined by a red cable. A keyboard fills the lower half.](<3/media/window.webp>)
+![A black synthesizer panel with rows of black knobs on the left and a field of patch sockets on the right, joined by a red cable. A keyboard fills the lower half.](<4/media/window.webp>)
 
 *The knobs sit on the left, the patch sockets and cable on the right, the preset bar on top.*
 
-![A black synth with blue, green, yellow and red cables in its patch bay, above a keyboard.](<3/media/more-1.webp>)
+![A black synth with blue, green, yellow and red cables in its patch bay, above a keyboard.](<4/media/more-1.webp>)
 
 *Patched by hand: drag a cable from one socket to another.*
 
-![The black synth with a second panel of knobs for vocoder, polyphony, delay, reverb and system.](<3/media/more-2.webp>)
+![The black synth with a second panel of knobs for vocoder, polyphony, delay, reverb and system.](<4/media/more-2.webp>)
 
 *The Extensions page adds a vocoder, more voices, delay and reverb.*
 
-![A close view of large black knobs and metal sockets with a red, a yellow and a green cable.](<3/media/more-3.webp>)
+![A close view of large black knobs and metal sockets with a red, a yellow and a green cable.](<4/media/more-3.webp>)
 
 *The external signal processor lets another sound play the synth.*
 
@@ -28,9 +28,9 @@ A signal from outside can steer it, so a voice or a guitar can drive the synth, 
 
 ## Hear it
 
-- **Acid line**: [listen](<3/media/acid-line.flac>), [the notes](<3/media/acid-line.mid>). Accented notes and slides from a single bass voice. Set to: Acid Bass.
-- **Screaming lead**: [listen](<3/media/screaming-lead.flac>), [the notes](<3/media/screaming-lead.mid>). A singing melody with long notes on the lead preset. Set to: Scream Lead.
-- **Bubbling swamp**: [listen](<3/media/bubbling-swamp.flac>), [the notes](<3/media/bubbling-swamp.mid>). One held low note turns into shifting noises. Set to: Bubbling Swamp.
+- **Acid line**: [listen](<4/media/acid-line.flac>), [the notes](<4/media/acid-line.mid>). Accented notes and slides from a single bass voice. Set to: Acid Bass.
+- **Screaming lead**: [listen](<4/media/screaming-lead.flac>), [the notes](<4/media/screaming-lead.mid>). A singing melody with long notes on the lead preset. Set to: Scream Lead.
+- **Bubbling swamp**: [listen](<4/media/bubbling-swamp.flac>), [the notes](<4/media/bubbling-swamp.mid>). One held low note turns into shifting noises. Set to: Bubbling Swamp.
 
 ## Good for
 
@@ -79,7 +79,7 @@ A signal from outside can steer it, so a voice or a guitar can drive the synth, 
 | Newer versions are looked for at | [github.com/palmereta/audio\_tools](<https://github.com/palmereta/audio_tools>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 150 MB |
-| Package | `klang/at20v`, revision 3 |
+| Package | `klang/at20v`, revision 4 |
 
 ## Before it is installed
 

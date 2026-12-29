@@ -5,7 +5,7 @@
     "maker": "Wasted Audio",
     "tagline": "A rough little delay that can bounce from side to side.",
     "summary": "For echoes on voices, guitars or synths that are meant to be heard. Set the time by hand or lock it to your song, and cross the sides for a ping-pong.",
-    "description": "Time runs from 50 milliseconds to 5 seconds. With sync on, you choose a multiple or a fraction of your DAW’s tempo instead.\n\nFeedback sets how long the echoes last, and Cross moves them from plain stereo toward a full swap between left and right. A mix knob sets the echoes against the dry sound.",
+    "description": "Time runs from 50 milliseconds to 5 seconds. With sync on, you choose a multiple or a fraction of your DAW’s tempo instead.\n\nFeedback sets how long the echoes last, and Cross moves them from plain stereo towards a full swap between left and right. A mix knob sets the echoes against the dry sound.",
     "features": [
       "50 ms to 5 seconds",
       "Tempo sync",

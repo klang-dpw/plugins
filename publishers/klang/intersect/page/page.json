@@ -5,9 +5,9 @@
     "maker": "tucktuckg00se",
     "tagline": "Chop loops and songs into slices, and play them from the keys.",
     "summary": "For beats and flips made out of recordings. Draw slices, tap them in while the sample plays, or let it find the hits, then give any slice its own pitch, filter and envelope.",
-    "description": "A sample’s settings hold for all of its slices until you lock one on a single slice, so changes stay quick. Three stretching engines keep a loop in time with your project, or play a slice up and down the keyboard.\n\nIt can also split a song into stems on your own computer, and keep them together so that one key plays the same slice of all of them.",
+    "description": "A sample’s settings apply to all its slices until you lock a setting on one slice, so changes stay quick. Three stretching engines keep a loop in time with your project, or play a slice up and down the keyboard.\n\nIt can also split a song into stems on your own computer, and keep them together so that one key plays the same slice of all of them.",
     "features": [
-      "Slicing by hand, by ear or by transient",
+      "Slices drawn, tapped in or found at the hits",
       "Three time and pitch engines",
       "Pitch, filter and envelope for each slice",
       "Stem separation on your own Mac",

@@ -3,8 +3,8 @@
   "product": {
     "name": "Oi, Grandad!",
     "maker": "Modular Samples",
-    "tagline": "A granular synthesizer for turning any recording into something else.",
-    "summary": "Drop in a sound, a voice, a chord or a door, and play it as clouds of tiny pieces. It suits textures, drones and happy accidents more than tunes.",
+    "tagline": "Four recordings played as clouds of grains, with dice for new ideas.",
+    "summary": "For textures, drones and happy accidents more than tunes. Drop in a voice, a chord or a door, and play it as clouds of tiny pieces.",
     "description": "Four voices each hold a recording of their own. For each you choose where in it to play, how large the grains are, how far they scatter and which way they run, and the voices can take turns or fade into each other.\n\nTwelve modulators can be started one by one and sent to nearly everything. When you run out of ideas, the dice will have some.",
     "features": [
       "Four granular voices",
@@ -48,13 +48,6 @@
       "alt": "A blue-grey and cream window with a purple wave on top, small round knobs, a table of links and four drawn shapes on the right.",
       "credit": "Modular Samples (GPL-3.0)",
       "caption": "A sample loaded: grains are taken from the purple wave, and the shapes on the right move the knobs."
-    },
-    {
-      "file": "window.webp",
-      "role": "interface",
-      "alt": "A blue-grey window with coloured tabs for four voices, an empty recording area, cream panels with round coloured knobs, a modulation matrix below and four modulator shapes at the right.",
-      "credit": "Klang",
-      "caption": "Drop a recording in the dark area on top; the grain knobs sit under it."
     }
   ],
   "sounds": []

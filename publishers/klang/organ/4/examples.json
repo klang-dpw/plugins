@@ -1,0 +1,41 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "609fe01ca4ecdd532fa5a5ef56a1d02201165179ca522e6fbe7c35cc8b38c6ba",
+      "key": "77aba5281dfd279457e52a857cb0901c21bd42c9042cbce0cbc830179363ad12",
+      "material": {
+        "name": "organ-gospel.mid",
+        "sha256": "cc1f81a0bf86dc27eeb5996aaad9ab3fff672ad5d3942cd26a1975225404e256",
+        "from": 0,
+        "seconds": 9.23076923076923
+      },
+      "format": "AU",
+      "nativeId": "61756d75:534c6f72:536f6361",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -1.359
+      },
+      "madeWith": "klang-feed 0.2.0"
+    },
+    {
+      "sha256": "88725b96a39477bd39fd3631861ae077c625fab6dc6b104e60594ad8d7d0af11",
+      "key": "f0a2bd6ccce08a09f45e0cf31f5ccd193a03475fee61148727affe04e1f04238",
+      "material": {
+        "name": "stabs.mid",
+        "sha256": "9b839853e95645cc1deb2762fab038e7a2a2d362664fbfb330462a9f12d97017",
+        "from": 0,
+        "seconds": 7.164179104477612
+      },
+      "format": "AU",
+      "nativeId": "61756d75:534c6f72:536f6361",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -0.942
+      },
+      "madeWith": "klang-feed 0.2.0"
+    }
+  ]
+}

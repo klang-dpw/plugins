@@ -4,11 +4,11 @@
 
 **The squelching silver bass box, with a sequencer and pedals inside.**
 
-![A silver panel with a row of eight large knobs, a melting yellow smiley sticker, a green text display, mod and overdrive boxes, a small keyboard and sixteen lit steps.](<2/media/window.webp>)
+![A silver panel with a row of eight large knobs, a melting yellow smiley sticker, a green text display, mod and overdrive boxes, a small keyboard and sixteen lit steps.](<3/media/window.webp>)
 
 *The top row holds the classic knobs; the sixteen-step sequencer runs along the bottom.*
 
-An acid bass synthesizer with the classic knobs, a sixteen-step sequencer, several filter models and a neural overdrive.
+For acid lines you program or play. The classic knobs are all there, with a sixteen-step sequencer, other filters to swap in, and modelled pedals to push it through.
 
 JC303 has the controls that made acid: cutoff, resonance, envelope, decay and accent, on a silver panel with a smile. Program the built-in sequencer with slides and accents, or play it from your host.
 
@@ -16,8 +16,8 @@ Modifications go beyond the original with extra oscillator models, alternative f
 
 ## Hear it
 
-- **Silver squelch**: [listen](<2/media/silver-squelch.flac>), [the notes](<2/media/silver-squelch.mid>). A squelching line with slides and harder accents. Set to: Squelch.
-- **Crushed rail**: [listen](<2/media/crushed-rail.flac>), [the notes](<2/media/crushed-rail.mid>). Short, hard notes with a dirtier edge. Set to: Rail Crusher.
+- **Silver squelch**: [listen](<3/media/silver-squelch.flac>), [the notes](<3/media/silver-squelch.mid>). A squelching line with slides and harder accents. Set to: Squelch.
+- **Crushed rail**: [listen](<3/media/crushed-rail.flac>), [the notes](<3/media/crushed-rail.mid>). Short, hard notes with a dirtier edge. Set to: Rail Crusher.
 
 ## Good for
 
@@ -64,7 +64,7 @@ Modifications go beyond the original with extra oscillator models, alternative f
 | Newer versions are looked for at | [github.com/midilab/jc303](<https://github.com/midilab/jc303>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 56 MB |
-| Package | `klang/jc303`, revision 2 |
+| Package | `klang/jc303`, revision 3 |
 
 ## Before it is installed
 

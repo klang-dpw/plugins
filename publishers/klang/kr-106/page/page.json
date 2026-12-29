@@ -3,8 +3,8 @@
   "product": {
     "name": "Ultramaster KR-106",
     "maker": "Ultramaster",
-    "tagline": "A six-voice analog-style synthesizer from the 1980s school.",
-    "summary": "For wide pads, round basses and strings that move on their own. One oscillator per voice, one filter and a chorus: there is little to learn and hardly a bad sound in it.",
+    "tagline": "A six-voice analog-style synthesizer in the 1980s manner.",
+    "summary": "For wide pads, round basses and strings that move on their own. One oscillator per voice, one filter and a chorus: there is little to learn, and you soon find a sound.",
     "description": "Everything is on the front, from left to right, the way the sound travels: oscillator, filters, envelope, chorus. No voice is quite like the next, so a held chord drifts a little, as it does on old instruments.\n\nIt has two characters, an earlier and a later one, which differ in how the envelopes and the filter react. An arpeggiator follows the tempo of your project, and a small screen shows the wave as you play.",
     "features": [
       "Six voices, each slightly different",
@@ -95,7 +95,7 @@
       "role": "interface",
       "alt": "Green dot-matrix text on black: eight columns with the names of 128 sounds.",
       "credit": "Ultramaster (GPL-3.0)",
-      "caption": "All 128 sounds on one screen, shown like an old terminal."
+      "caption": "The factory sounds on one screen, shown like an old terminal."
     }
   ],
   "sounds": [

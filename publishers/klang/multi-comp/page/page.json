@@ -3,8 +3,8 @@
   "product": {
     "name": "Multi-Comp",
     "maker": "Dusk Audio",
-    "tagline": "Seven classic compressor styles and a multiband mode in one plugin.",
-    "summary": "A compressor that changes its panel and behaviour with the style you choose: opto, FET, VCA, bus, studio and digital types, and a four-band multiband mode.",
+    "tagline": "Six compressor styles and a four-band mode in one plugin.",
+    "summary": "For trying one kind of compressor after another on the same vocal, drum or mix. Each style brings its own panel, and a four-band mode takes the jobs that one detector can’t.",
     "description": "Multi-Comp collects the compressor types engineers reach for and gives each one its own front panel. The opto style smooths a vocal with two knobs, the FET style grabs a drum hit, and the bus style pulls a mix together with stepped attack and release.\n\nBecause all styles share one plugin, comparing them on the same material takes seconds. A four-band mode covers the jobs where one detector for the whole spectrum is not enough.",
     "features": [
       "Opto, FET, VCA, bus, studio and digital styles",
@@ -69,7 +69,7 @@
       "role": "interface",
       "alt": "A black window with a cream meter in the middle, and four blue-grey knobs below.",
       "credit": "Dusk Audio (GPL-3.0)",
-      "caption": "In Bus mode, it glues a whole mix together."
+      "caption": "The Bus mode panel, made for pulling a whole mix together."
     }
   ],
   "sounds": [

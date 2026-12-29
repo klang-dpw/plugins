@@ -60,7 +60,22 @@
   "links": {
     "website": null,
     "manual": null,
-    "source": "https://github.com/apresta/luftikus"
+    "source": "https://github.com/apresta/luftikus",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=xJIRVjSKv90",
+        "title": "The bands and the high boost are turned one after another",
+        "by": "UPROAR 24",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=k7F2YSTFXMk",
+        "title": "A walk through the bands and switches while a song plays",
+        "by": "Lykaon",
+        "language": "en",
+        "start": 15
+      }
+    ]
   },
   "pictures": [
     {

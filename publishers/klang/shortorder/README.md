@@ -2,9 +2,9 @@
 
 # ShortOrder
 
-**Turns a guitar into a one note synth that answers within a few milliseconds.**
+**Turns a guitar into a one-note synth that answers within a few milliseconds.**
 
-![A pale cream window with a large latency dial at upper left and a guitar neck of green and grey dots beside it. Below are buttons for note shape, wave shape, octave and chord.](<2/media/window.webp>)
+![A pale cream window with a large latency dial at upper left and a guitar neck of green and grey dots beside it. Below are buttons for note shape, wave shape, octave and chord.](<3/media/window.webp>)
 
 *Green dots on the neck show which frets are heard at the set latency.*
 
@@ -16,9 +16,9 @@ There are eight wave shapes, controls for how notes glide and fade, a freeze tha
 
 ## Hear it
 
-- **Saw guitar lead**: [without it](<2/media/frozen-chord-before.flac>), [with it](<2/media/saw-guitar-lead.flac>). The guitar line comes out as a synth.
-- **Square wave bass**: [without it](<2/media/frozen-chord-before.flac>), [with it](<2/media/square-wave-bass.flac>). The same notes, two octaves down as a synth bass. Set to: Wave Square, Octave −2.
-- **Frozen chord**: [without it](<2/media/frozen-chord-before.flac>), [with it](<2/media/frozen-chord.flac>). Recent notes hang on together as a chord. Set to: Chord Freeze, Wave Triangle.
+- **Saw guitar lead**: [without it](<3/media/frozen-chord-before.flac>), [with it](<3/media/saw-guitar-lead.flac>). The guitar line comes out as a synth.
+- **Square wave bass**: [without it](<3/media/frozen-chord-before.flac>), [with it](<3/media/square-wave-bass.flac>). The same notes, two octaves down as a synth bass. Set to: Wave Square, Octave −2.
+- **Frozen chord**: [without it](<3/media/frozen-chord-before.flac>), [with it](<3/media/frozen-chord.flac>). Recent notes hang on together as a chord. Set to: Chord Freeze, Wave Triangle.
 
 ## Good for
 
@@ -64,7 +64,7 @@ There are eight wave shapes, controls for how notes glide and fade, a freeze tha
 | Newer versions are looked for at | [github.com/duncanwold/ShortOrder](<https://github.com/duncanwold/ShortOrder>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 18 MB |
-| Package | `klang/shortorder`, revision 2 |
+| Package | `klang/shortorder`, revision 3 |
 
 ## Good to know
 

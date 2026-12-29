@@ -4,7 +4,7 @@
     "name": "ALIAS",
     "maker": "SpaceKidLabs",
     "tagline": "A synth that makes music out of digital folding.",
-    "summary": "For metallic plucks, glassy pads and basses with a bite that ordinary filters don’t give. The part of the sound that a cheap sampler would get wrong is here the thing you play with.",
+    "summary": "For metallic plucks, glassy pads and basses with a bite that ordinary filters don’t give. What a cheap sampler would get wrong is the thing you play with here.",
     "description": "Each note is a stack of harmonics, heard as if through a sampler running far too slowly. What doesn’t fit folds back down, and as you move the rate the harmonics slide, bounce and cross.\n\nTie the rate to the note and every key has the same colour; leave it fixed and each one differs. An envelope, a slow wave, velocity or the wheel can move it. There are eight waves, one of which you draw, and five effects to add.",
     "features": [
       "Eight waves, one drawn by you",
@@ -57,7 +57,15 @@
   "links": {
     "website": "https://spacekidlabs.com/tools/alias",
     "manual": "https://spacekidlabs.com/tools/alias/manual",
-    "source": "https://github.com/SpacekidLabs/alias"
+    "source": "https://github.com/SpacekidLabs/alias",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=rN2PGx1vpRM",
+        "title": "Presets change one after another while the controls move",
+        "by": "SpaceKidLabs",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {

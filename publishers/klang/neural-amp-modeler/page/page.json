@@ -3,15 +3,14 @@
   "product": {
     "name": "Neural Amp Modeler",
     "maker": "Steven Atkinson",
-    "tagline": "Plays neural captures of real amps with striking realism.",
-    "summary": "A player for neural models of amplifiers and pedals, with a noise gate, a simple equalizer and a slot for cabinet impulse responses.",
-    "description": "Neural Amp Modeler loads a file that someone trained from real equipment and plays it back with the feel of the original. A large community shares such models, covering everything from small combos to full rigs.\n\nThe plugin itself stays simple: input, gate, tone controls and output, and one slot for a cabinet. It arrives without models, so download or train one first.",
+    "tagline": "Plays neural captures of real amps and pedals.",
+    "summary": "For playing or re-amping a guitar through gear that somebody captured. Load a model from the community or one you trained, add a cabinet, and set the gate and the tone.",
+    "description": "Neural Amp Modeler loads a file that someone trained from real equipment and plays it back. A large community shares such models, covering everything from small combos to full rigs.\n\nThe plugin itself stays simple: input, gate, tone controls and output, and one slot for a cabinet. It arrives without models, so download or train one first.",
     "features": [
       "Loads community and self-trained amp models",
       "Cabinet impulse response loader",
       "Noise gate",
-      "Bass, middle and treble controls",
-      "Clean, focused interface"
+      "Bass, middle and treble controls"
     ],
     "categories": [
       "Guitar",
