@@ -61,5 +61,40 @@
       "caption": "Probes on the circuit show the wave going in and coming out."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "The circuit it opens with",
+      "listen": "Two diodes clip a clean guitar and add grit on top.",
+      "settings": "Its own first circuit, two clipping diodes; Input +14 dB",
+      "set": [
+        "Input (dB)=14"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 8,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "The same circuit, pushed",
+      "listen": "Far more level into the diodes: thick, flat and buzzing.",
+      "settings": "Its own first circuit, two clipping diodes; Input +28 dB",
+      "set": [
+        "Input (dB)=28"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 8,
+        "credit": "loudernoises (CC0)"
+      }
+    }
+  ]
 }
