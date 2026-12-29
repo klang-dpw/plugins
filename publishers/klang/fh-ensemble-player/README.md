@@ -4,7 +4,7 @@
 
 **Seats your own instruments on a stage, like an orchestra in a hall.**
 
-![A warm brown window: a full orchestra on the stage of a wooden concert hall, a list of loaded instruments at the left, seven halls to choose from, knobs, and a keyboard at the bottom.](<4/media/window.webp>)
+![A warm brown window: a full orchestra on the stage of a wooden concert hall, a list of loaded instruments at the left, seven halls to choose from, knobs, and a keyboard at the bottom.](<5/media/window.webp>)
 
 *With instruments loaded, the players sit on the stage of the hall you pick.*
 
@@ -47,15 +47,15 @@ Small differences in timing and strength keep the players from sounding like one
 | Maker | Faderhaus |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Sampler, Reverb, Utility |
-| Licence | [AGPL-3.0](<https://github.com/Faderhaus-vst/fh-ensemble-player/blob/v1.0.0/LICENSE>) |
-| Version | 1.0.0, of 2026-12-25 |
+| Licence | [AGPL-3.0](<https://github.com/Faderhaus-vst/fh-ensemble-player/blob/v1.0.1/LICENSE>) |
+| Version | 1.0.1, of 2026-12-26 |
 | Source | [github.com/Faderhaus-vst/fh-ensemble-player](<https://github.com/Faderhaus-vst/fh-ensemble-player>) |
 | Formats | VST3 |
 | Oldest macOS | 11.0 |
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-ensemble-player](<https://github.com/Faderhaus-vst/fh-ensemble-player>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 30 MB |
-| Package | `klang/fh-ensemble-player`, revision 4 |
+| Package | `klang/fh-ensemble-player`, revision 5 |
 
 ## Before it is installed
 
@@ -64,14 +64,14 @@ Small differences in timing and strength keep the players from sounding like one
 ## Good to know
 
 - The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.
-- VST3 only. There is no Audio Unit or CLAP version.
+- VST3 only. Its maker also offers an Audio Unit, which is not included here.
 - Silent until you load a sample or an instrument. It comes with no sounds of its own.
 - It can host other VST3 instruments, and starts a small helper of its own to check them.
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `FHEnsemblePlayer-Mac.vst3.zip` from [github.com/Faderhaus-vst/fh-ensemble-player/releases/download/v1.0.0/FHEnsemblePlayer-Mac.vst3.zip](<https://github.com/Faderhaus-vst/fh-ensemble-player/releases/download/v1.0.0/FHEnsemblePlayer-Mac.vst3.zip>), 13 MB<br>SHA-256 `283308eb5dad676f9cc6a79b71581403fa6cf57f49b4557a11eeb85522f1049c`
+   - Apple silicon and Intel: `FHEnsemblePlayer-Mac.vst3.zip` from [github.com/Faderhaus-vst/fh-ensemble-player/releases/download/v1.0.1/FHEnsemblePlayer-Mac.vst3.zip](<https://github.com/Faderhaus-vst/fh-ensemble-player/releases/download/v1.0.1/FHEnsemblePlayer-Mac.vst3.zip>), 13 MB<br>SHA-256 `4f22a8c8274843b34c6a62d284c18fb5781d696b186448ac2d558eecd04bc887`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `FH Ensemble Player.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
 3. Start your DAW again.
@@ -80,6 +80,6 @@ Small differences in timing and strength keep the players from sounding like one
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `FH Ensemble Player.vst3` | FH Ensemble Player | `abcdef019182faeb50626179456e706c` | 1.0.0 | By no developer (ad-hoc) |
+| `FH Ensemble Player.vst3` | FH Ensemble Player | `abcdef019182faeb50626179456e706c` | 1.0.1 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

@@ -22,7 +22,7 @@
     ],
     "notes": [
       "The maker calls the Mac version a beta. It has been tested automatically, but not yet inside a music program.",
-      "VST3 only. There is no Audio Unit or CLAP version.",
+      "VST3 only. Its maker also offers an Audio Unit, which is not included here.",
       "Silent until you load a sample or an instrument. It comes with no sounds of its own.",
       "It can host other VST3 instruments, and starts a small helper of its own to check them."
     ],
