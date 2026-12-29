@@ -1,0 +1,59 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "f30a5ffabfe68479b342b0a2b277b9babf1cf23d9f0a489dbab6715e0fdc49f9",
+      "key": "599afcf32c1d8d2f267430f5755b8778e94fb6a8c8addcb2a3005e791293749a",
+      "material": {
+        "name": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+        "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952",
+        "from": 0,
+        "seconds": 7
+      },
+      "format": "VST3",
+      "nativeId": "2046504473616c634d706d4166706d41",
+      "processor": "arm64",
+      "gains": {
+        "before": 0.002,
+        "example": -10.024
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "4241fd707285cab2a66b3ef2bdc41449f885b1c8d9b7601401242919b75d8728",
+      "key": "41a305e37b10722d275afa08ddc2a6293ef4cb9d06b8642d30a2c545d4c80fd1",
+      "material": {
+        "name": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+        "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952",
+        "from": 3,
+        "seconds": 7
+      },
+      "format": "VST3",
+      "nativeId": "2046504473616c634d706d4166706d41",
+      "processor": "arm64",
+      "gains": {
+        "before": 1.328,
+        "example": -11.643
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "71eb3af6c2700972500cc373f1367a5d6e472636205b3166171fa31c8b0d3441",
+      "key": "2d405e004e213285fa002571d24c37c39b39e90c56c67e4d669af26a9c5e0daf",
+      "material": {
+        "name": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+        "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f",
+        "from": 0,
+        "seconds": 7.5
+      },
+      "format": "VST3",
+      "nativeId": "2046504473616c634d706d4166706d41",
+      "processor": "arm64",
+      "gains": {
+        "before": 0.539,
+        "example": 4.597
+      },
+      "madeWith": "klang-feed 0.3.0"
+    }
+  ]
+}

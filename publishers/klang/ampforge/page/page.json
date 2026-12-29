@@ -1,0 +1,149 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "AmpForge",
+    "maker": "Atakan Ünsever",
+    "tagline": "A guitar amp and pedalboard in one plug-in, with effects for voice too.",
+    "summary": "For guitar straight into the computer, and for quick vocal chains. Drag pedals into a rack around the amp, choose their order, and compare two settings at the press of a button.",
+    "description": "An amp with four voicings sits with drive, wah, modulation, delay, reverb, EQ and a cabinet that loads your own impulse responses. A capture block plays .nam files of real gear.\n\nPitch correction, de-essing, doubling and harmony make a vocal chain from the same rack. Delay, tremolo and chorus can follow the tempo of your project.",
+    "features": [
+      "19 modules in a rack you reorder by dragging",
+      "Four amp voicings and a tuner",
+      "Loads .nam captures and your own cabinet impulse responses",
+      "Pitch correction, de-esser, doubler and harmonizer",
+      "A/B settings, presets and tempo sync"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Effects",
+      "Vocals"
+    ],
+    "notes": [
+      "VST3 and CLAP only on a Mac besides LV2, so hosts that need Audio Units cannot use it.",
+      "On a Mac it runs on Apple silicon only.",
+      "Cabinet impulse responses and .nam captures are not included. You can bring your own, or fetch them from TONE3000 after signing in through your browser. The plugin then goes online for searches and downloads, and keeps your sign-in in a file in your home folder.",
+      "Its Library tab looks through your Desktop, Documents, Downloads and Music folders for .nam files, so macOS may ask whether your music program may open them.",
+      "An early version. There is an open report on Windows that effects do not work until they are removed and added again.",
+      "Loading a .nam capture uses noticeably more processor."
+    ],
+    "goodFor": [
+      "Recording a dry guitar in one slot",
+      "Practising with a tuner and pedals",
+      "A quick chain for a dry vocal",
+      "Trying one pedal order against another"
+    ],
+    "controls": [
+      {
+        "name": "Input Gain",
+        "does": "Sends a stronger signal into the whole rack."
+      },
+      {
+        "name": "Screamer Drive",
+        "does": "Pushes the overdrive pedal harder, for more grit."
+      },
+      {
+        "name": "Amp Drive",
+        "does": "Pushes the amp harder, from clean into distortion."
+      },
+      {
+        "name": "Amp Bass",
+        "does": "Adds more low end after the amp's distortion."
+      },
+      {
+        "name": "Amp Mid",
+        "does": "Brings the amp's middle forward; below zero it scoops it out."
+      },
+      {
+        "name": "Amp Treble",
+        "does": "Makes the amp brighter; below zero it takes the edge off."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder against the dry signal."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more of the room around the sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Loursy/AmpForge",
+    "manual": null,
+    "source": "https://github.com/Loursy/AmpForge"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window with a list of pedals at the left and two rows of knobs for a noise gate and an amp, joined by a cable, under preset and A/B buttons.",
+      "credit": "Atakan Ünsever (GPL-3.0-or-later)",
+      "caption": "Pedals wait in the list at the left; the rack shows a noise gate feeding the amp."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Clean guitar",
+      "listen": "The dry guitar gains crunch from the amp, an echo and a room.",
+      "set": [
+        "Amp Type=2",
+        "Amp Drive=22.000000 dB",
+        "Amp Treble=-10.000000 dB",
+        "Delay On=1.000000",
+        "Reverb On=1.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Heavy guitar",
+      "listen": "The dry guitar through the distortion pedal and the hottest of the four amps.",
+      "set": [
+        "Distortion On=1.000000",
+        "Distortion Drive=4.000000 x",
+        "Distortion Tone=0.200000",
+        "Amp Type=3",
+        "Amp Drive=0.000000 dB",
+        "Amp Treble=-12.000000 dB"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 3,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Dry vocal",
+      "listen": "A second voice sings an octave below, with some room around both.",
+      "set": [
+        "Amp On=0.000000",
+        "Screamer On=0.000000",
+        "Harmonizer On=1.000000",
+        "Harmonizer Interval=-12 st",
+        "Harmonizer Mix=0.500000",
+        "Reverb On=1.000000"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f.flac",
+          "sha256": "84bcd1ffff125f1740b6846aeff00fc25c931e26e06dc0212a5ff55199409b7f"
+        },
+        "from": 0,
+        "seconds": 7.5,
+        "credit": "Ehved (CC0)"
+      }
+    }
+  ]
+}

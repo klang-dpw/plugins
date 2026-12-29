@@ -1,0 +1,444 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ampforge",
+  "revision": 1,
+  "product": {
+    "name": "AmpForge",
+    "maker": "Atakan Ünsever",
+    "tagline": "A guitar amp and pedalboard in one plug-in, with effects for voice too.",
+    "summary": "For guitar straight into the computer, and for quick vocal chains. Drag pedals into a rack around the amp, choose their order, and compare two settings at the press of a button.",
+    "description": "An amp with four voicings sits with drive, wah, modulation, delay, reverb, EQ and a cabinet that loads your own impulse responses. A capture block plays .nam files of real gear.\n\nPitch correction, de-essing, doubling and harmony make a vocal chain from the same rack. Delay, tremolo and chorus can follow the tempo of your project.",
+    "features": [
+      "19 modules in a rack you reorder by dragging",
+      "Four amp voicings and a tuner",
+      "Loads .nam captures and your own cabinet impulse responses",
+      "Pitch correction, de-esser, doubler and harmonizer",
+      "A/B settings, presets and tempo sync"
+    ],
+    "categories": [
+      "Guitar",
+      "Amp",
+      "Effects",
+      "Vocals"
+    ],
+    "notes": [
+      "VST3 and CLAP only on a Mac besides LV2, so hosts that need Audio Units cannot use it.",
+      "On a Mac it runs on Apple silicon only.",
+      "Cabinet impulse responses and .nam captures are not included. You can bring your own, or fetch them from TONE3000 after signing in through your browser. The plugin then goes online for searches and downloads, and keeps your sign-in in a file in your home folder.",
+      "Its Library tab looks through your Desktop, Documents, Downloads and Music folders for .nam files, so macOS may ask whether your music program may open them.",
+      "An early version. There is an open report on Windows that effects do not work until they are removed and added again.",
+      "Loading a .nam capture uses noticeably more processor."
+    ],
+    "goodFor": [
+      "Recording a dry guitar in one slot",
+      "Practising with a tuner and pedals",
+      "A quick chain for a dry vocal",
+      "Trying one pedal order against another"
+    ],
+    "controls": [
+      {
+        "name": "Input Gain",
+        "does": "Sends a stronger signal into the whole rack."
+      },
+      {
+        "name": "Screamer Drive",
+        "does": "Pushes the overdrive pedal harder, for more grit."
+      },
+      {
+        "name": "Amp Drive",
+        "does": "Pushes the amp harder, from clean into distortion."
+      },
+      {
+        "name": "Amp Bass",
+        "does": "Adds more low end after the amp's distortion."
+      },
+      {
+        "name": "Amp Mid",
+        "does": "Brings the amp's middle forward; below zero it scoops it out."
+      },
+      {
+        "name": "Amp Treble",
+        "does": "Makes the amp brighter; below zero it takes the edge off."
+      },
+      {
+        "name": "Delay Mix",
+        "does": "Makes the echoes louder against the dry signal."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more of the room around the sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Loursy/AmpForge",
+    "manual": null,
+    "source": "https://github.com/Loursy/AmpForge"
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "GPL-3.0-or-later",
+    "texts": [
+      "https://github.com/Loursy/AmpForge/blob/v0.7.1/LICENSE",
+      "https://github.com/Loursy/AmpForge/blob/v0.7.1/THIRD-PARTY-NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DPF",
+        "licence": "ISC"
+      },
+      {
+        "name": "NeuralAmpModelerCore",
+        "licence": "MIT"
+      },
+      {
+        "name": "Eigen",
+        "licence": "MPL-2.0"
+      },
+      {
+        "name": "DejaVu Sans font",
+        "licence": "Bitstream-Vera"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "1c45a028e8af8c599400a13c0174fe34eafd8f6873537f90c48759f3e9579829",
+      "bytes": 24804,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 870,
+      "height": 450,
+      "alt": "A dark window with a list of pedals at the left and two rows of knobs for a noise gate and an amp, joined by a cable, under preset and A/B buttons.",
+      "caption": "Pedals wait in the list at the left; the rack shows a noise gate feeding the amp.",
+      "credit": "Atakan Ünsever (GPL-3.0-or-later)"
+    },
+    {
+      "sha256": "32efefe3fe523f4b67b59356c3b59cfb5e82b553e69d586661cc721883b6ae6b",
+      "bytes": 233891,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "f30a5ffabfe68479b342b0a2b277b9babf1cf23d9f0a489dbab6715e0fdc49f9",
+      "bytes": 335500,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean guitar",
+      "alt": "The dry guitar gains crunch from the amp, an echo and a room.",
+      "plugin": "AmpForge",
+      "version": "0.7.1",
+      "settings": "Amp Type 2, Amp Drive 22 dB, Amp Treble -10 dB, Delay On, Reverb On",
+      "matched": true,
+      "before": "32efefe3fe523f4b67b59356c3b59cfb5e82b553e69d586661cc721883b6ae6b",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "80",
+            "name": "Amp Type",
+            "value": 0.6666666865348816,
+            "says": "2"
+          },
+          {
+            "id": "25",
+            "name": "Amp Drive",
+            "value": 0.6111111044883728,
+            "says": "22.000000 dB"
+          },
+          {
+            "id": "28",
+            "name": "Amp Treble",
+            "value": 0.0833333358168602,
+            "says": "-10.000000 dB"
+          },
+          {
+            "id": "44",
+            "name": "Delay On",
+            "value": 1,
+            "says": "1.000000"
+          },
+          {
+            "id": "49",
+            "name": "Reverb On",
+            "value": 1,
+            "says": "1.000000"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c634d706d4166706d41"
+      }
+    },
+    {
+      "sha256": "cc564d157c78e37485dc13324ae2685e686b4c5f2dd25e1313a437565de1a3c8",
+      "bytes": 228398,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 336000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "4241fd707285cab2a66b3ef2bdc41449f885b1c8d9b7601401242919b75d8728",
+      "bytes": 213675,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Heavy guitar",
+      "alt": "The dry guitar through the distortion pedal and the hottest of the four amps.",
+      "plugin": "AmpForge",
+      "version": "0.7.1",
+      "settings": "Distortion On, Distortion Drive 4 x, Distortion Tone 0.2, Amp Type 3, Amp Drive 0 dB, Amp Treble -12 dB",
+      "matched": true,
+      "before": "cc564d157c78e37485dc13324ae2685e686b4c5f2dd25e1313a437565de1a3c8",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "63",
+            "name": "Distortion On",
+            "value": 1,
+            "says": "1.000000"
+          },
+          {
+            "id": "65",
+            "name": "Distortion Drive",
+            "value": 0.1034482792019844,
+            "says": "4.000000 x"
+          },
+          {
+            "id": "66",
+            "name": "Distortion Tone",
+            "value": 0.15789474546909332,
+            "says": "0.200000"
+          },
+          {
+            "id": "80",
+            "name": "Amp Type",
+            "value": 1,
+            "says": "3"
+          },
+          {
+            "id": "25",
+            "name": "Amp Drive",
+            "value": 0,
+            "says": "0.000000 dB"
+          },
+          {
+            "id": "28",
+            "name": "Amp Treble",
+            "value": 0,
+            "says": "-12.000000 dB"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c634d706d4166706d41"
+      }
+    },
+    {
+      "sha256": "9226ba477c89d682709ecc92aad4e82cd4fde1db22e51fdffd654ef77ff39532",
+      "bytes": 333852,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "71eb3af6c2700972500cc373f1367a5d6e472636205b3166171fa31c8b0d3441",
+      "bytes": 354415,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry vocal",
+      "alt": "A second voice sings an octave below, with some room around both.",
+      "plugin": "AmpForge",
+      "version": "0.7.1",
+      "settings": "Amp Off, Screamer Off, Harmonizer On, Harmonizer Interval -12 st, Harmonizer Mix 0.5, Reverb On",
+      "matched": true,
+      "before": "9226ba477c89d682709ecc92aad4e82cd4fde1db22e51fdffd654ef77ff39532",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "87",
+            "name": "Amp On",
+            "value": 0,
+            "says": "0.000000"
+          },
+          {
+            "id": "19",
+            "name": "Screamer On",
+            "value": 0,
+            "says": "0.000000"
+          },
+          {
+            "id": "117",
+            "name": "Harmonizer On",
+            "value": 1,
+            "says": "1.000000"
+          },
+          {
+            "id": "119",
+            "name": "Harmonizer Interval",
+            "value": 0,
+            "says": "-12 st"
+          },
+          {
+            "id": "120",
+            "name": "Harmonizer Mix",
+            "value": 0.5,
+            "says": "0.500000"
+          },
+          {
+            "id": "49",
+            "name": "Reverb On",
+            "value": 1,
+            "says": "1.000000"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c634d706d4166706d41"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.7.1",
+    "tag": "v0.7.1",
+    "publishedAt": "2026-12-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "AmpForge",
+        "kind": "effect",
+        "presets": {
+          "count": 3,
+          "names": [
+            "Pristine Clean",
+            "Rock Crunch",
+            "Heavy Distortion"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ampforge_main.clap",
+        "format": "CLAP",
+        "minimumMacos": "26.0",
+        "bytes": 2780364,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "com.ampforge.main",
+            "name": "AmpForge",
+            "plugin": "AmpForge"
+          }
+        ]
+      },
+      {
+        "name": "ampforge_main.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 2843580,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c634d706d4166706d41",
+            "name": "AmpForge",
+            "plugin": "AmpForge"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 4578099,
+          "sha256": "c095a4fe795b2b425932c303ddde9559c4a8bf6c128ab700f7891ad25c495c23",
+          "url": "https://github.com/Loursy/AmpForge/releases/download/v0.7.1/AmpForge-0.7.1-macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ampforge_main.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "ampforge_main.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.7.1",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Loursy/AmpForge",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Loursy/AmpForge"
+      }
+    ]
+  }
+}
