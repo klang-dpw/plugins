@@ -1,0 +1,132 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "OctobIR and OctoBASS",
+    "maker": "October Production Co.",
+    "tagline": "Two plugins: a two-slot cabinet loader and an all-in-one bass channel.",
+    "summary": "OctobIR blends two cabinet impulse responses, and can move between them as you play. OctoBASS splits a bass in two, squashing the lows and driving the highs.",
+    "description": "OctobIR holds two impulse responses, meaning recordings of a speaker cabinet or a space. Set the blend by hand, or let the level of your playing or of a sidechain signal move it.\n\nOctoBASS compresses everything below the crossover in one of four styles. The band above it can run through two neural amp captures and a cabinet file, with a noise gate and a graphic EQ you shape by dragging points. You bring the captures and cabinets you like.",
+    "features": [
+      "Two cabinet slots with static or level-driven blend",
+      "Sidechain input to steer the blend",
+      "Crossover with four compression styles for the lows",
+      "Two neural capture slots and a cabinet slot for the highs",
+      "Noise gate and graphic EQ with low and high cuts",
+      "Footswitch control of the slots through your host"
+    ],
+    "categories": [
+      "Bass",
+      "Amp",
+      "Guitar",
+      "Compressor"
+    ],
+    "notes": [
+      "Cabinet files and captures are not included. You load your own; the maker has a starter set in the repository.",
+      "OctobIR leaves your sound unchanged until you load an impulse response."
+    ],
+    "goodFor": [
+      "Bass lines with uneven low notes",
+      "Driving the highs while the lows stay separate",
+      "Blending two speaker cabinet responses",
+      "Cabinet tone that follows how hard you play"
+    ],
+    "controls": [
+      {
+        "name": "Squash",
+        "does": "Compresses the bass below the crossover harder."
+      },
+      {
+        "name": "Compression Mode",
+        "does": "Picks one of four compression styles for the lows."
+      },
+      {
+        "name": "Crossover",
+        "does": "Moves the split higher, so more of the bass counts as lows."
+      },
+      {
+        "name": "Low Level",
+        "does": "Makes the band below the crossover louder."
+      },
+      {
+        "name": "Gate",
+        "does": "Raises the level that the band above the crossover must reach to get through."
+      },
+      {
+        "name": "Static Blend",
+        "does": "Moves the mix from the first cabinet response towards the second."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/gianni-cappelletti/October-Production-Co",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=2IXuBt0V-WM",
+        "title": "OctoBASS is used on a bass track in a metal mix",
+        "by": "The Octobers",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A pale grey window with an orange spectrum display and curve on top, knobs for squash, mode, crossover, output and gate below, and three file slots at the right.",
+      "credit": "October Production Co. (GPL-3.0)",
+      "caption": "The vertical line in the display marks the crossover; compressor knobs sit left, file slots right."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "A tall pale window with two loaded cabinet files on top, an orange panel with input and blend meters, and knobs for blend, output, threshold, range, knee, attack and release.",
+      "credit": "October Production Co. (GPL-3.0)",
+      "caption": "The two cabinet slots are on top, with meters showing the input level and the blend."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Squashed bass",
+      "listen": "The low notes are held more even under heavy compression.",
+      "plugin": "OctoBASS",
+      "set": [
+        "Squash=100%",
+        "Crossover=600 Hz",
+        "Compression Mode=Tight"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Synth low end",
+      "listen": "Everything below the crossover comes forward.",
+      "plugin": "OctoBASS",
+      "set": [
+        "Low Level=10.0 dB",
+        "Crossover=250 Hz",
+        "Squash=59%",
+        "Compression Mode=Glue"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd.flac",
+          "sha256": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd"
+        },
+        "from": 0,
+        "seconds": 7.74,
+        "bpm": 124,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

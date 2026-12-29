@@ -1,0 +1,422 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/october-production-suite",
+  "revision": 1,
+  "product": {
+    "name": "OctobIR and OctoBASS",
+    "maker": "October Production Co.",
+    "tagline": "Two plugins: a two-slot cabinet loader and an all-in-one bass channel.",
+    "summary": "OctobIR blends two cabinet impulse responses, and can move between them as you play. OctoBASS splits a bass in two, squashing the lows and driving the highs.",
+    "description": "OctobIR holds two impulse responses, meaning recordings of a speaker cabinet or a space. Set the blend by hand, or let the level of your playing or of a sidechain signal move it.\n\nOctoBASS compresses everything below the crossover in one of four styles. The band above it can run through two neural amp captures and a cabinet file, with a noise gate and a graphic EQ you shape by dragging points. You bring the captures and cabinets you like.",
+    "features": [
+      "Two cabinet slots with static or level-driven blend",
+      "Sidechain input to steer the blend",
+      "Crossover with four compression styles for the lows",
+      "Two neural capture slots and a cabinet slot for the highs",
+      "Noise gate and graphic EQ with low and high cuts",
+      "Footswitch control of the slots through your host"
+    ],
+    "categories": [
+      "Bass",
+      "Amp",
+      "Guitar",
+      "Compressor"
+    ],
+    "notes": [
+      "Cabinet files and captures are not included. You load your own; the maker has a starter set in the repository.",
+      "OctobIR leaves your sound unchanged until you load an impulse response."
+    ],
+    "goodFor": [
+      "Bass lines with uneven low notes",
+      "Driving the highs while the lows stay separate",
+      "Blending two speaker cabinet responses",
+      "Cabinet tone that follows how hard you play"
+    ],
+    "controls": [
+      {
+        "name": "Squash",
+        "does": "Compresses the bass below the crossover harder."
+      },
+      {
+        "name": "Compression Mode",
+        "does": "Picks one of four compression styles for the lows."
+      },
+      {
+        "name": "Crossover",
+        "does": "Moves the split higher, so more of the bass counts as lows."
+      },
+      {
+        "name": "Low Level",
+        "does": "Makes the band below the crossover louder."
+      },
+      {
+        "name": "Gate",
+        "does": "Raises the level that the band above the crossover must reach to get through."
+      },
+      {
+        "name": "Static Blend",
+        "does": "Moves the mix from the first cabinet response towards the second."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/gianni-cappelletti/October-Production-Co",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=2IXuBt0V-WM",
+        "title": "OctoBASS is used on a bass track in a metal mix",
+        "by": "The Octobers",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/gianni-cappelletti/October-Production-Co/blob/v2.4.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "October Production Co. name and logo",
+        "licence": "LicenseRef-OPC-Trademark"
+      },
+      {
+        "name": "Courier Prime",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Press Start 2P",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "7642678e6872aea589bb6ff3e1a8d35a8b66febdadf5ffa3c5ee9bb41f6bf19b",
+      "bytes": 80610,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1520,
+      "height": 1080,
+      "alt": "A pale grey window with an orange spectrum display and curve on top, knobs for squash, mode, crossover, output and gate below, and three file slots at the right.",
+      "caption": "The vertical line in the display marks the crossover; compressor knobs sit left, file slots right.",
+      "credit": "October Production Co. (GPL-3.0)"
+    },
+    {
+      "sha256": "9ad2782616ae84ddab9ab99875e1e7cf13a96a6690063f929e921ac3f0179c0c",
+      "bytes": 65774,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1160,
+      "height": 1388,
+      "alt": "A tall pale window with two loaded cabinet files on top, an orange panel with input and blend meters, and knobs for blend, output, threshold, range, knee, attack and release.",
+      "caption": "The two cabinet slots are on top, with meters showing the input level and the blend.",
+      "credit": "October Production Co. (GPL-3.0)"
+    },
+    {
+      "sha256": "1dd4444a2b3d4b89dcdb95395d9a3f34efae72f9321845e33ced95138becf665",
+      "bytes": 111943,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "6bee53592184578ec801f2a46e562e8f58744473818950c9bfd8583688bdf526",
+      "bytes": 112848,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Squashed bass",
+      "alt": "The low notes are held more even under heavy compression.",
+      "plugin": "OctoBASS",
+      "version": "2.4.0",
+      "settings": "Squash 100%, Crossover 600 Hz, Compression Mode Tight",
+      "matched": true,
+      "before": "1dd4444a2b3d4b89dcdb95395d9a3f34efae72f9321845e33ced95138becf665",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1252809023",
+            "name": "Squash",
+            "value": 1,
+            "says": "100%"
+          },
+          {
+            "id": "57108136",
+            "name": "Crossover",
+            "value": 0.7333333492279053,
+            "says": "600 Hz"
+          },
+          {
+            "id": "71820329",
+            "name": "Compression Mode",
+            "value": 0,
+            "says": "Tight"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4f626173:4f637462"
+      }
+    },
+    {
+      "sha256": "3fe4b566cd7552ea0d0caaa46c4d88cbd29e77fd2b0d7d358781066d99e7728c",
+      "bytes": 181261,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 371520,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "6be3ace7978b2debe9f20c2b835a65e3ee578c00a73ee6a118331b4288ff9093",
+      "bytes": 152517,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 1,
+      "frames": 371520,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Synth low end",
+      "alt": "Everything below the crossover comes forward.",
+      "plugin": "OctoBASS",
+      "version": "2.4.0",
+      "settings": "Low Level 10 dB, Crossover 250 Hz, Squash 59%, Compression Mode Glue",
+      "matched": true,
+      "before": "3fe4b566cd7552ea0d0caaa46c4d88cbd29e77fd2b0d7d358781066d99e7728c",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1546008923",
+            "name": "Low Level",
+            "value": 0.9444444179534912,
+            "says": "10.0 dB"
+          },
+          {
+            "id": "57108136",
+            "name": "Crossover",
+            "value": 0.2666666805744171,
+            "says": "250 Hz"
+          },
+          {
+            "id": "1252809023",
+            "name": "Squash",
+            "value": 0.599875,
+            "says": "59%"
+          },
+          {
+            "id": "71820329",
+            "name": "Compression Mode",
+            "value": 3,
+            "says": "Glue"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4f626173:4f637462"
+      }
+    }
+  ],
+  "release": {
+    "version": "2.4.0",
+    "tag": "v2.4.0",
+    "publishedAt": "2026-10-23",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OctoBASS",
+        "kind": "effect"
+      },
+      {
+        "name": "OctobIR",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OctoBASS.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12137411,
+        "reportedVersion": "2.4.0",
+        "components": [
+          {
+            "nativeId": "61756678:4f626173:4f637462",
+            "name": "OctoBASS",
+            "plugin": "OctoBASS"
+          }
+        ]
+      },
+      {
+        "name": "OctoBASS.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12305900,
+        "reportedVersion": "2.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4f6374624f626173",
+            "name": "OctoBASS",
+            "plugin": "OctoBASS"
+          }
+        ]
+      },
+      {
+        "name": "OctobIR.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 10217660,
+        "reportedVersion": "2.4.0",
+        "components": [
+          {
+            "nativeId": "61756678:4f626972:4f637462",
+            "name": "OctobIR",
+            "plugin": "OctobIR"
+          }
+        ]
+      },
+      {
+        "name": "OctobIR.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 10367317,
+        "reportedVersion": "2.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4f6374624f626972",
+            "name": "OctobIR",
+            "plugin": "OctobIR"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 18247307,
+          "sha256": "72a5e7fd47836e4ba27348d6e8a6c06d3d98e10e94b102d6064bcd788e128163",
+          "url": "https://github.com/gianni-cappelletti/October-Production-Co/releases/download/v2.4.0/OctoberPluginsSuite-2.4.0-macOS.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OctoBASS.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "OctoBASS.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "OctoBASS.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "OctobIR.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "OctobIR.component",
+          "for": [
+            "x86_64"
+          ],
+          "level": "none",
+          "sealed": false,
+          "team": null
+        },
+        {
+          "bundle": "OctobIR.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": false,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "2.4.0",
+      "found": [
+        {
+          "kind": "needs.content",
+          "tell": "page",
+          "what": "It needs cabinet impulse responses, and for the bass drive also neural amp captures. They are not in the installer; you load your own or fetch the maker’s starter set.",
+          "details": {
+            "comes": "apart"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/gianni-cappelletti/October-Production-Co",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/gianni-cappelletti/October-Production-Co"
+      }
+    ]
+  }
+}
