@@ -4,11 +4,11 @@
 
 **An equalizer for cutting that gives back a little warmth.**
 
-![A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.](<4/media/window.webp>)
+![A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.](<5/media/window.webp>)
 
 *Each band has its cut knob on top; the needle shows the harmonics added.*
 
-![The same equalizer in black, with cream knobs and a lit needle meter at the right.](<4/media/maker.webp>)
+![The same equalizer in black, with cream knobs and a lit needle meter at the right.](<5/media/maker.webp>)
 
 *It also comes in black.*
 
@@ -20,8 +20,8 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 
 ## Hear it
 
-- **Boomy bass**: [without it](<4/media/boomy-bass-before.flac>), [with it](<4/media/boomy-bass.flac>). The boom thins out, with warm overtones given back. Set to: Low Freq 250 Hz, Low Cut Amount -12 dB, Harmonics 200 %.
-- **Boxy voice**: [without it](<4/media/boxy-voice-before.flac>), [with it](<4/media/boxy-voice.flac>). The boxy middle of the voice is turned down. Set to: Mid Cut Amount -10 dB, Harmonics 150 %.
+- **Boomy bass**: [without it](<5/media/boomy-bass-before.flac>), [with it](<5/media/boomy-bass.flac>). The boom thins out, with warm overtones given back. Set to: Low Freq 250 Hz, Low Cut Amount -12 dB, Harmonics 200 %. Recorded with version 1.2.1.
+- **Boxy voice**: [without it](<5/media/boxy-voice-before.flac>), [with it](<5/media/boxy-voice.flac>). The boxy middle of the voice is turned down. Set to: Mid Cut Amount -10 dB, Harmonics 150 %. Recorded with version 1.2.1.
 
 ## Good for
 
@@ -56,8 +56,8 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 | Maker | Osamuyuu |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Effect: EQ, Saturation, Analog |
-| Licence | [AGPL-3.0](<https://github.com/Osamuyuu/kanna/blob/v1.2.1/LICENSE>) |
-| Version | 1.2.1, of 2026-12-22 |
+| Licence | [AGPL-3.0](<https://github.com/Osamuyuu/kanna/blob/v1.3.0/LICENSE>) |
+| Version | 1.3.0, of 2026-12-27 |
 | Website | [github.com/Osamuyuu/kanna](<https://github.com/Osamuyuu/kanna>) |
 | Source | [github.com/Osamuyuu/kanna](<https://github.com/Osamuyuu/kanna>) |
 | Formats | AU, VST3 |
@@ -65,7 +65,7 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 | Newer versions are looked for at | [github.com/Osamuyuu/kanna](<https://github.com/Osamuyuu/kanna>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/kanna`, revision 4 |
+| Package | `klang/kanna`, revision 5 |
 
 ## Before it is installed
 
@@ -79,7 +79,7 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `Kanna-mac.zip` from [github.com/Osamuyuu/kanna/releases/download/v1.2.1/Kanna-mac.zip](<https://github.com/Osamuyuu/kanna/releases/download/v1.2.1/Kanna-mac.zip>), 20 MB<br>SHA-256 `1db08bcfdd6bbdc214c4d9c16215d355118497ab723444222df246f173b4c750`
+   - Apple silicon and Intel: `Kanna-mac.zip` from [github.com/Osamuyuu/kanna/releases/download/v1.3.0/Kanna-mac.zip](<https://github.com/Osamuyuu/kanna/releases/download/v1.3.0/Kanna-mac.zip>), 20 MB<br>SHA-256 `1ca9201212913e230827b5dfef66cbd81b2f086f9774d3b1db221bc682fb050f`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Kanna.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Kanna.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
@@ -89,7 +89,7 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Kanna.component` | Kanna | `61756678:4b6e6e31:52706c79` | 1.2.1 | By no developer (ad-hoc) |
-| `Kanna.vst3` | Kanna | `abcdef019182faeb52706c794b6e6e31` | 1.2.1 | By no developer (ad-hoc) |
+| `Kanna.component` | Kanna | `61756678:4b6e6e31:52706c79` | 1.3.0 | By no developer (ad-hoc) |
+| `Kanna.vst3` | Kanna | `abcdef019182faeb52706c794b6e6e31` | 1.3.0 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
