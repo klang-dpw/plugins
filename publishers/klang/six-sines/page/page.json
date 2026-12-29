@@ -58,5 +58,51 @@
       "caption": "A built-in analyser shows the partials that the operators make."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Electric piano",
+      "listen": "Each chord starts bright and mellows as it rings.",
+      "set": [
+        "#1751:=1",
+        "#20000:=0",
+        "#20101:=1",
+        "#20100:=0.8",
+        "#20106:=0",
+        "#30001:=1",
+        "#30006:=0",
+        "#30000:=0.55",
+        "#30003:=0.43",
+        "#20105:=0.73",
+        "#20107:=0.55"
+      ],
+      "settings": "Operator 1 modulates operator 2, and fades sooner",
+      "play": {
+        "notes": "chords-keys.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Glass bells",
+      "listen": "Two sines that don’t line up ring like a bell.",
+      "set": [
+        "#1751:=1",
+        "#20000:=0",
+        "#20101:=1",
+        "#20100:=0.8",
+        "#20106:=0",
+        "#30001:=1",
+        "#30006:=0",
+        "#1500:=1.80735",
+        "#30000:=0.6",
+        "#30003:=0.62",
+        "#20105:=0.78",
+        "#20107:=0.75"
+      ],
+      "settings": "Operator 1, tuned 3.5 times higher, modulates operator 2",
+      "play": {
+        "notes": "bells.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }
