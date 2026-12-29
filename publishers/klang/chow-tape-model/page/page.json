@@ -59,7 +59,15 @@
   "links": {
     "website": "https://chowdsp.com/products.html",
     "manual": "https://chowdsp.com/manuals/ChowTapeManual.pdf",
-    "source": "https://github.com/jatinchowdhury18/AnalogTapeModel"
+    "source": "https://github.com/jatinchowdhury18/AnalogTapeModel",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=7L0DaJLobaA",
+        "title": "Factory presets tried one after another while the knobs move",
+        "by": "Orry Haas",
+        "language": null
+      }
+    ]
   },
   "pictures": [
     {
