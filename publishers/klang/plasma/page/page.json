@@ -1,0 +1,138 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "Plasma",
+    "maker": "Dimethoxy",
+    "tagline": "Lopsided distortion with filters in between, for loud and nasty sounds.",
+    "summary": "For kicks, basses and leads that should sound aggressive. Two distortion stages sit around a set of resonant filters, so you shape the dirt before and after you make it.",
+    "description": "Each stage has its own type, drive and symmetry, and symmetry is what tips the distortion to one side for a rougher tone. A control called girth adds more bite in the treble.\n\nBetween them are a highpass, a peak, a pair of peaks you can spread apart and a lowpass, each with adjustable resonance. A scope shows the waveform you end up with, and the colours of the window can be changed. The maker had hard dance styles in mind.",
+    "features": [
+      "Two distortion stages with 12 types to choose from",
+      "Symmetry and girth controls on each stage",
+      "Highpass, single peak, dual peak and lowpass filters",
+      "Oscilloscope for the output",
+      "Dry/wet mix",
+      "Scalable window with adjustable colours"
+    ],
+    "categories": [
+      "Distortion",
+      "Filter",
+      "Sound design"
+    ],
+    "notes": [
+      "Distortion this strong gets loud quickly, so start with the output turned down."
+    ],
+    "goodFor": [
+      "Kicks that should hit loud and nasty",
+      "Aggressive bass lines for hard dance",
+      "Leads that need to cut through harshly"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Distorts harder in the first stage."
+      },
+      {
+        "name": "Bias",
+        "does": "Moving it off centre tips the first distortion to one side."
+      },
+      {
+        "name": "Girth",
+        "does": "Adds more bite in the treble at the first stage."
+      },
+      {
+        "name": "Dual Peak Gain",
+        "does": "Boosts the pair of peaks between the two distortions."
+      },
+      {
+        "name": "Dual Peak Width",
+        "does": "Spreads the two peaks further apart."
+      },
+      {
+        "name": "Lowpass Freq",
+        "does": "Lets more treble through the lowpass filter."
+      },
+      {
+        "name": "Late Drive",
+        "does": "Distorts harder in the second stage."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the distorted signal."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://dimethoxy.com",
+    "manual": null,
+    "source": "https://github.com/Dimethoxy/Plasma",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=iqOi_6MXIi0",
+        "title": "The distortion and filter knobs are turned while the display changes",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A slate grey window with a large scope showing two squared-off waveforms, gain knobs at both sides and six columns of green-ringed knobs for distortion and filters below.",
+      "credit": "Dimethoxy (GPL-3.0)",
+      "caption": "The scope shows the squared-off output; the two distortion columns flank the filters."
+    },
+    {
+      "file": "window-2.webp",
+      "role": "interface",
+      "alt": "The slate grey window with the drive knobs turned down, the scope showing two thin uneven waveforms, and an update button at the top left.",
+      "credit": "Klang",
+      "caption": "With both drives low, the scope shows a small, unclipped waveform."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Nasty drums",
+      "listen": "The drums turn into hard, loud distortion.",
+      "set": [
+        "Drive=7.00",
+        "Girth=0.50",
+        "Late Drive=4.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70.flac",
+          "sha256": "bc07f16db85213f566b79306c731b7c944e8f6f2042a51ea747b50da22cefc70"
+        },
+        "from": 0,
+        "seconds": 7.27,
+        "bpm": 132,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    },
+    {
+      "title": "Peaked synth bass",
+      "listen": "Two boosted peaks change the colour of the distorted bass.",
+      "set": [
+        "Drive=4.00",
+        "Dual Peak Freq=900.0",
+        "Dual Peak Gain=24.0",
+        "Dual Peak Width=50.0",
+        "Lowpass Freq=6000.0",
+        "Late Distortion Type=Saturate",
+        "Late Drive=5.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd.flac",
+          "sha256": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd"
+        },
+        "from": 0,
+        "seconds": 7.74,
+        "bpm": 124,
+        "credit": "Software-Entwicklungskit (CC0)"
+      }
+    }
+  ]
+}

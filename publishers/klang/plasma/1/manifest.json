@@ -1,0 +1,377 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/plasma",
+  "revision": 1,
+  "product": {
+    "name": "Plasma",
+    "maker": "Dimethoxy",
+    "tagline": "Lopsided distortion with filters in between, for loud and nasty sounds.",
+    "summary": "For kicks, basses and leads that should sound aggressive. Two distortion stages sit around a set of resonant filters, so you shape the dirt before and after you make it.",
+    "description": "Each stage has its own type, drive and symmetry, and symmetry is what tips the distortion to one side for a rougher tone. A control called girth adds more bite in the treble.\n\nBetween them are a highpass, a peak, a pair of peaks you can spread apart and a lowpass, each with adjustable resonance. A scope shows the waveform you end up with, and the colours of the window can be changed. The maker had hard dance styles in mind.",
+    "features": [
+      "Two distortion stages with 12 types to choose from",
+      "Symmetry and girth controls on each stage",
+      "Highpass, single peak, dual peak and lowpass filters",
+      "Oscilloscope for the output",
+      "Dry/wet mix",
+      "Scalable window with adjustable colours"
+    ],
+    "categories": [
+      "Distortion",
+      "Filter",
+      "Sound design"
+    ],
+    "notes": [
+      "Distortion this strong gets loud quickly, so start with the output turned down."
+    ],
+    "goodFor": [
+      "Kicks that should hit loud and nasty",
+      "Aggressive bass lines for hard dance",
+      "Leads that need to cut through harshly"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Distorts harder in the first stage."
+      },
+      {
+        "name": "Bias",
+        "does": "Moving it off centre tips the first distortion to one side."
+      },
+      {
+        "name": "Girth",
+        "does": "Adds more bite in the treble at the first stage."
+      },
+      {
+        "name": "Dual Peak Gain",
+        "does": "Boosts the pair of peaks between the two distortions."
+      },
+      {
+        "name": "Dual Peak Width",
+        "does": "Spreads the two peaks further apart."
+      },
+      {
+        "name": "Lowpass Freq",
+        "does": "Lets more treble through the lowpass filter."
+      },
+      {
+        "name": "Late Drive",
+        "does": "Distorts harder in the second stage."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the distorted signal."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://dimethoxy.com",
+    "manual": null,
+    "source": "https://github.com/Dimethoxy/Plasma",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=iqOi_6MXIi0",
+        "title": "The distortion and filter knobs are turned while the display changes",
+        "by": "Elektronick Musick",
+        "language": null
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Dimethoxy/Plasma/blob/v1.2.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Poppins",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Sedgwick Ave Display",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "18c83e7fc7037b0893df2d94906209c492e0e5814ce228e82b36bbd94eb63bde",
+      "bytes": 128952,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1417,
+      "height": 1524,
+      "alt": "A slate grey window with a large scope showing two squared-off waveforms, gain knobs at both sides and six columns of green-ringed knobs for distortion and filters below.",
+      "caption": "The scope shows the squared-off output; the two distortion columns flank the filters.",
+      "credit": "Dimethoxy (GPL-3.0)"
+    },
+    {
+      "sha256": "a2df0e140db74c8cbfe6d0be65efdd95da62205c93dae5b42ff45c4fa7be0901",
+      "bytes": 77422,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 880,
+      "height": 940,
+      "alt": "The slate grey window with the drive knobs turned down, the scope showing two thin uneven waveforms, and an update button at the top left.",
+      "caption": "With both drives low, the scope shows a small, unclipped waveform.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "16b6ec90953e492189bb57068c87ef0416c603e153e69f8154d02240f37febc0",
+      "bytes": 510473,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "954f779f91ee5d0420b02f15f2d3100bcc907d2e5da2f1f3ec880fa45936dce3",
+      "bytes": 818166,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Nasty drums",
+      "alt": "The drums turn into hard, loud distortion.",
+      "plugin": "Plasma",
+      "version": "1.2.1",
+      "settings": "Drive 7, Girth 0.5, Late Drive 4",
+      "matched": true,
+      "before": "16b6ec90953e492189bb57068c87ef0416c603e153e69f8154d02240f37febc0",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "66300266",
+            "name": "Drive",
+            "value": 0.7745966911315918,
+            "says": "7.00"
+          },
+          {
+            "id": "68811300",
+            "name": "Girth",
+            "value": 0.75,
+            "says": "0.50"
+          },
+          {
+            "id": "1596462992",
+            "name": "Late Drive",
+            "value": 0.547722578048706,
+            "says": "4.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:516d6638:446d7478"
+      }
+    },
+    {
+      "sha256": "1f0eaa196a95c0431f68f8e0afb581ea68e9cad59b96984e38b4ea2d1acbd438",
+      "bytes": 285895,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 371520,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "026b7733babca91b52217dfa5d5ad060bfd0fd16c06f142a669b89e80d9a297f",
+      "bytes": 525210,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 371520,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Peaked synth bass",
+      "alt": "Two boosted peaks change the colour of the distorted bass.",
+      "plugin": "Plasma",
+      "version": "1.2.1",
+      "settings": "Drive 4, Dual Peak Freq 900, Dual Peak Gain 24, Dual Peak Width 50, Lowpass Freq 6000, Late Distortion Type Saturate, Late Drive 5",
+      "matched": true,
+      "before": "1f0eaa196a95c0431f68f8e0afb581ea68e9cad59b96984e38b4ea2d1acbd438",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "66300266",
+            "name": "Drive",
+            "value": 0.547722578048706,
+            "says": "4.00"
+          },
+          {
+            "id": "1505073813",
+            "name": "Dual Peak Freq",
+            "value": 0.5700325965881348,
+            "says": "900.0"
+          },
+          {
+            "id": "1505087388",
+            "name": "Dual Peak Gain",
+            "value": 0.75,
+            "says": "24.0"
+          },
+          {
+            "id": "1575562569",
+            "name": "Dual Peak Width",
+            "value": 0.5,
+            "says": "50.0"
+          },
+          {
+            "id": "702228627",
+            "name": "Lowpass Freq",
+            "value": 0.8048204779624939,
+            "says": "6000.0"
+          },
+          {
+            "id": "1010797443",
+            "name": "Late Distortion Type",
+            "value": 2,
+            "says": "Saturate"
+          },
+          {
+            "id": "1596462992",
+            "name": "Late Drive",
+            "value": 0.6324555277824402,
+            "says": "5.00"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:516d6638:446d7478"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "publishedAt": "2024-12-01",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Plasma",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Plasma.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 9568246,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "61756678:516d6638:446d7478",
+            "name": "Plasma",
+            "plugin": "Plasma"
+          }
+        ]
+      },
+      {
+        "name": "Plasma.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 9690491,
+        "reportedVersion": "1.2.1",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb446d7478516d6638",
+            "name": "Plasma",
+            "plugin": "Plasma"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 11398049,
+          "sha256": "245b217f02e92536ac3b595cd92065068ebb4901a1cdac2628b3f6d0e9ad55ee",
+          "url": "https://github.com/Dimethoxy/Plasma/releases/download/v1.2.1/plasma-v1.2.1-macos.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Plasma.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "8CGSNT2H4G"
+        },
+        {
+          "bundle": "Plasma.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "8CGSNT2H4G"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2.1",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When the host starts it up, it asks the maker’s server whether a newer version exists, and shows a button if so. There is no way to turn this off.",
+          "details": {
+            "off": "never",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Dimethoxy/Plasma",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Dimethoxy/Plasma"
+      }
+    ]
+  }
+}
