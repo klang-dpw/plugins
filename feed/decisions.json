@@ -718,6 +718,21 @@
       "why": "Its window is this small, and its words can be read.",
       "by": "olofd",
       "until": "2027-06-26"
+    },
+    {
+      "id": "klang/dilla-chopper",
+      "check": "rights.licence",
+      "why": "The project's licence file is AGPL 3's short notice, not its full text, so GitHub can't tell. The release's tag carries GPL 3. Both let us offer it. The owner took it on 28 December 2026.",
+      "by": "olofd",
+      "until": "2027-06-27"
+    },
+    {
+      "id": "klang/dilla-chopper",
+      "check": "works.silent",
+      "about": "Dilla Chopper (VST3), Apple silicon",
+      "why": "The test tells a VST3 that a song plays, but not where in it. By its source it then waits on its first step, before anything was played into it. Its Audio Unit, given no song, makes sound in the same test.",
+      "by": "olofd",
+      "until": "2027-06-27"
     }
   ]
 }
