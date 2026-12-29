@@ -20,7 +20,7 @@
     "notes": [],
     "goodFor": [
       "Playing guitar through captured amps and pedals",
-      "Turning up the gain as you would on the real pedal",
+      "Turning the gain like on the real pedal",
       "Using captures of your own equipment"
     ],
     "controls": [
@@ -60,5 +60,40 @@
       "caption": "Load a capture with the button at the top, then set gain and tone on the pedal."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Clean guitar",
+      "listen": "The dry strings break up and gain body.",
+      "set": [
+        "Drive=0.85"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+          "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952"
+        },
+        "from": 0,
+        "seconds": 7,
+        "credit": "loudernoises (CC0)"
+      }
+    },
+    {
+      "title": "Round bass line",
+      "listen": "The notes growl and hold longer.",
+      "set": [
+        "Drive=1.00",
+        "Bass=2.00"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.3,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
 }

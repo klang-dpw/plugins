@@ -88,5 +88,33 @@
       "caption": "Another of its colour themes, with a pattern running."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Rumbling kick",
+      "listen": "A low rumble rolls between the kicks.",
+      "set": [
+        "Kick Rumble=80%",
+        "Kick Decay=600 ms"
+      ],
+      "play": {
+        "notes": "rumbling-kick.mid",
+        "credit": "Klang (CC0)"
+      }
+    },
+    {
+      "title": "Kick into the dub",
+      "listen": "The driven kick echoes into a dark room.",
+      "set": [
+        "Kick Drive=+18.0 dB",
+        "Delay Mix=40%",
+        "Delay Feedback=65%",
+        "Reverb Mix=30%",
+        "Reverb Size=80%"
+      ],
+      "play": {
+        "notes": "kick-into-the-dub.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }
