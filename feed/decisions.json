@@ -901,6 +901,38 @@
       "why": "The kind of distortion has one more choice after the four it had, so a song keeps its choice",
       "by": "olofd",
       "until": "2027-06-28"
+    },
+    {
+      "id": "klang/deadbug",
+      "check": "works.controls",
+      "about": "Deadbug (AU), Apple silicon",
+      "why": "Circuit has five more choices after the ones it had, so a song keeps its choice. Klang says what that means for automation and asks before it updates",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/deadbug",
+      "check": "works.state",
+      "about": "Deadbug (VST3), Apple silicon",
+      "why": "Circuit has five more choices after the ones it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/deadbug",
+      "check": "works.controls",
+      "about": "Deadbug (AU), Intel",
+      "why": "Circuit has five more choices after the ones it had, so a song keeps its choice. Klang says what that means for automation and asks before it updates",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/deadbug",
+      "check": "works.state",
+      "about": "Deadbug (VST3), Intel",
+      "why": "Circuit has five more choices after the ones it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
     }
   ]
 }
