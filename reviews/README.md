@@ -22,5 +22,5 @@ is.
 The packages under `klang` that came with the first commit were there before these rules. For each of them the maker's file was
 downloaded and opened, its bundles were measured, its signature read, and every plug-in loaded and played in the test host
 on an Intel Mac; its links, digests and licence were checked. (`amsynth` alone has no way to install it here: only its page
-was made.) **None has had the full review above**: nobody read their source for this. Each gets its record before the
-first approval offers it to people.
+was made.) **None had the full review above** when it came. Their source was searched later, on 30 December 2026: the
+newest record of each says what was found.
