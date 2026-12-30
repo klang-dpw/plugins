@@ -4,11 +4,11 @@
 
 **A theremin you can play with notes, automation or the mouse.**
 
-![A green valve radio style case with glowing tubes, a round scope, a pale chart with a curve drawn on it and two rows of knobs.](<2/media/window.webp>)
+![A green valve radio style case with glowing tubes, a round scope, a pale chart with a curve drawn on it and two rows of knobs.](<3/media/window.webp>)
 
 *A note drawn on the pitch chart, with the scope running.*
 
-![The same instrument with its preset list open, grouped into classic, science fiction, vocal, ambient, horror, dark and experimental sounds.](<2/media/window-2.webp>)
+![The same instrument with its preset list open, grouped into classic, science fiction, vocal, ambient, horror, dark and experimental sounds.](<3/media/window-2.webp>)
 
 *The preset list.*
 
@@ -20,9 +20,9 @@ Shape the tone with wave, voice, sub and tube drive, then add a filter, delay an
 
 ## Hear it
 
-- **Concert hall**: [listen](<2/media/concert-hall.flac>), [the notes](<2/media/concert-hall.mid>). One voice slides from note to note. Set to: Concert Hall 1930.
-- **Flying saucer**: [listen](<2/media/flying-saucer.flac>), [the notes](<2/media/flying-saucer.mid>). Wide leaps turn into long swoops. Set to: Flying Saucer.
-- **Soprano line**: [listen](<2/media/soprano-line.flac>), [the notes](<2/media/soprano-line.mid>). A breathing line in a soprano-like voice. Set to: Warm Soprano.
+- **Concert hall**: [listen](<3/media/concert-hall.flac>), [the notes](<3/media/concert-hall.mid>). One voice slides from note to note. Set to: Concert Hall 1930. Recorded with version 1.1.1.
+- **Flying saucer**: [listen](<3/media/flying-saucer.flac>), [the notes](<3/media/flying-saucer.mid>). Wide leaps turn into long swoops. Set to: Flying Saucer. Recorded with version 1.1.1.
+- **Soprano line**: [listen](<3/media/soprano-line.flac>), [the notes](<3/media/soprano-line.mid>). A breathing line in a soprano-like voice. Set to: Warm Soprano. Recorded with version 1.1.1.
 
 ## Good for
 
@@ -60,10 +60,10 @@ Shape the tone with wave, voice, sub and tube drive, then add a filter, delay an
 | Maker | Vintage63 |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Instrument: Synthesizer, Sound design |
-| Licence | [GPL-3.0](<https://github.com/warspite-ctrl/theremin-53/blob/v1.1.1/LICENSE>) |
+| Licence | [GPL-3.0](<https://github.com/warspite-ctrl/theremin-53/blob/v1.1.2/LICENSE>) |
 | Parts under other terms | Jost font: OFL-1.1 |
-| Version | 1.1.1, of 2026-12-28 |
-| Manual | [github.com/warspite-ctrl/theremin-53/blob/v1.1.1/docs/README.txt](<https://github.com/warspite-ctrl/theremin-53/blob/v1.1.1/docs/README.txt>) |
+| Version | 1.1.2, of 2026-12-28 |
+| Manual | [github.com/warspite-ctrl/theremin-53/blob/v1.1.2/docs/README.txt](<https://github.com/warspite-ctrl/theremin-53/blob/v1.1.2/docs/README.txt>) |
 | Source | [github.com/warspite-ctrl/theremin-53](<https://github.com/warspite-ctrl/theremin-53>) |
 | Formats | AU, VST3 |
 | Oldest macOS | 10.15 |
@@ -71,7 +71,7 @@ Shape the tone with wave, voice, sub and tube drive, then add a filter, delay an
 | Looked at for what it does | A reviewer, version 1.1.1 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/theremin-53`, revision 2 |
+| Package | `klang/theremin-53`, revision 3 |
 
 ## Before it is installed
 
@@ -86,7 +86,7 @@ Shape the tone with wave, voice, sub and tube drive, then add a filter, delay an
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `Theremin53-mac.zip` from [github.com/warspite-ctrl/theremin-53/releases/download/v1.1.1/Theremin53-mac.zip](<https://github.com/warspite-ctrl/theremin-53/releases/download/v1.1.1/Theremin53-mac.zip>), 9 MB<br>SHA-256 `cf26f1cd36027c2443b5f6af48c78db4eafa3d52151e94a09e6128672b1a8285`
+   - Apple silicon and Intel: `Theremin53-mac.zip` from [github.com/warspite-ctrl/theremin-53/releases/download/v1.1.2/Theremin53-mac.zip](<https://github.com/warspite-ctrl/theremin-53/releases/download/v1.1.2/Theremin53-mac.zip>), 9 MB<br>SHA-256 `c48e617efc07f21bab744276ae4cc1d7bbfaa06d12ae8892f27e00f4d8606124`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `Theremin53.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `Theremin53.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
@@ -96,7 +96,7 @@ Shape the tone with wave, voice, sub and tube drive, then add a filter, delay an
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `Theremin53.component` | Theremin 53 | `61756d75:546d3533:56743633` | 1.1.1 | By no developer (ad-hoc) |
+| `Theremin53.component` | Theremin 53 | `61756d75:546d3533:56743633` | 1.1.2 | By no developer (ad-hoc) |
 | `Theremin53.vst3` | Theremin 53 | `2046504473616c6333356d5433367456` | 1.0 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
