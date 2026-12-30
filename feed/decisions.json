@@ -757,6 +757,38 @@
       "why": "Its window is a wide, low rack unit, and its words can be read.",
       "by": "olofd",
       "until": "2027-06-27"
+    },
+    {
+      "id": "klang/hojt-guitar-amp",
+      "check": "works.controls",
+      "about": "Hojt Guitar Amp (CLAP), Apple silicon",
+      "why": "EQ Match Amount is gone, which no knob ever drew and nothing could be matched with",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/hojt-guitar-amp",
+      "check": "works.controls",
+      "about": "Hojt Guitar Amp (VST3), Apple silicon",
+      "why": "EQ Match Amount is gone, which no knob ever drew and nothing could be matched with",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/hojt-guitar-amp",
+      "check": "works.controls",
+      "about": "Hojt Guitar Amp (CLAP), Intel",
+      "why": "EQ Match Amount is gone, which no knob ever drew and nothing could be matched with",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/hojt-guitar-amp",
+      "check": "works.controls",
+      "about": "Hojt Guitar Amp (VST3), Intel",
+      "why": "EQ Match Amount is gone, which no knob ever drew and nothing could be matched with",
+      "by": "olofd",
+      "until": "2027-06-28"
     }
   ]
 }
