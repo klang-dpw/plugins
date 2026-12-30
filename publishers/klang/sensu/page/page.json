@@ -20,7 +20,8 @@
       "Mastering"
     ],
     "notes": [
-      "The help line at the bottom of the window is in Korean only. The labels are in English.",
+      "It opens in a Simple view. Low Mono, Space, Shuffle, Length, Focus, Drive and A/B are only in Full.",
+      "The labels are in English. The help line, and the explanations under the labels in the Simple view, are in Korean only.",
       "It cannot widen a mono recording; there is nothing to widen.",
       "It delays the sound by about 13 ms, so don’t sing or play through it.",
       "Raising the attack raises peaks. Leave room, or put a limiter after it."
@@ -62,9 +63,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A pale pink rack panel with a half-open paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.",
-      "credit": "Klang",
-      "caption": "The fan in the middle opens with the width, between the Width and Attack knobs."
+      "alt": "A pale pink rack panel with a paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.",
+      "credit": "Osamuyuu (AGPL-3.0)",
+      "caption": "The Full view: the fan opens with the width, between the Width and Attack knobs."
     },
     {
       "file": "maker.webp",

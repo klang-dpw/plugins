@@ -90,6 +90,7 @@
     {
       "title": "Brass fanfare",
       "listen": "The filter opens into each chord.",
+      "settings": "Osc 2 Volume 0 dB, Osc 2 Detune 9 cents, Filter Cutoff 500 Hz, Filter Env Amount 55 %, Filter Env Attack 90 ms, Filter Env Decay 1.2 s",
       "set": [
         "Osc 2 Volume=0.0 dB",
         "Osc 2 Detune=9.0 cents",
@@ -109,7 +110,7 @@
       "set": [
         "Osc 2 Volume=0.0 dB",
         "Osc 2 Detune=14.0 cents",
-        "Filter Cutoff=1500.0 Hz",
+        "Filter Cutoff=1.50 kHz",
         "Amp Env Attack=600.00 ms",
         "Amp Env Release=1.50 s",
         "Amp Env Decay=2.00 s"

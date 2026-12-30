@@ -1,0 +1,410 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/topmodel",
+  "revision": 7,
+  "product": {
+    "name": "TopModel",
+    "maker": "mtyas",
+    "tagline": "A synthesizer that builds each note from a model of something struck, plucked or bowed.",
+    "summary": "For keys, plucked strings, mallets, basses and drones that answer to how hard you play. You choose what excites the sound, what vibrates and what it sits in, and every note is computed as you play it.",
+    "description": "Hit, pick, bow or shower a string, tine, bar, skin or plate with grains. Put it in a body, or load a recording of your own as one, and pick how it is picked up. Preamp, modulation and reverb finish it.\n\nEach section draws what it does, and you can drag the drawing to change it. There are 265 presets to start from.",
+    "features": [
+      "Four exciters and seven kinds of vibrating body",
+      "Morph from one resonator into another while it rings",
+      "Strings that pass vibration to each other",
+      "MPE, tuning files and shared microtuning",
+      "Right-click MIDI learn",
+      "265 presets"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Physical modelling"
+    ],
+    "notes": [
+      "There is no Audio Unit, only VST3, CLAP and a standalone app, so some hosts will not load it."
+    ],
+    "goodFor": [
+      "Keys and mallets that respond to how hard you play",
+      "Plucked strings and basses with a physical feel",
+      "Bowed drones that change while they ring",
+      "Building instruments that could not exist in real life"
+    ],
+    "controls": [
+      {
+        "name": "Exciter Type",
+        "does": "Chooses whether the sound is struck, plucked, bowed or showered."
+      },
+      {
+        "name": "Resonator Type",
+        "does": "Chooses what vibrates, such as a string or a plate."
+      },
+      {
+        "name": "Exciter Hardness",
+        "does": "Makes the exciter harder."
+      },
+      {
+        "name": "Decay Time",
+        "does": "Lets each note ring longer."
+      },
+      {
+        "name": "Brightness",
+        "does": "Brings out more of the high partials."
+      },
+      {
+        "name": "Body Mix",
+        "does": "Lets you hear more of the body around the resonator."
+      },
+      {
+        "name": "Morph",
+        "does": "Moves the sound from one resonator towards the second."
+      },
+      {
+        "name": "Reverb Mix",
+        "does": "Adds more reverb."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/mtyas/TopModel/blob/v1.1.0/docs/MANUAL.md",
+    "source": "https://github.com/mtyas/TopModel"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/mtyas/TopModel/blob/v1.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "f25fd6d899499ce0e92081c5f998cebb2f3e982b88a8780f0a814c8bce2b5776",
+      "bytes": 197540,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2480,
+      "height": 1640,
+      "alt": "A dark window with panels for exciter, resonator, body, pickup, preamp, modulation and reverb, each with coloured knobs and graphs. A small drawing shows a tine between a hammer and a pickup; a keyboard runs along the bottom.",
+      "caption": "The drawing under Resonator shows what vibrates, with the hammer and pickup marked along it.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "79ef1ed5a5045b94592ccf4d2548c1c1fd73a13e6b21240c01b8c7dceaacf880",
+      "bytes": 145264,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1323,
+      "alt": "A dark window with a blue string, a hammer and a pickup, and panels for body, preamp, tape delay and reverb.",
+      "caption": "A string struck by a hammer, with the body, pickup and effects that follow it.",
+      "credit": "mtyas (GPL-3.0)"
+    },
+    {
+      "sha256": "028d1780c753972af1cb593f1b8a8f8587f37eee29e691139b94a7943a80c9af",
+      "bytes": 347296,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 329143,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Slapped bass",
+      "alt": "A low plucked line with short, hard notes.",
+      "plugin": "TopModel",
+      "version": "1.2.0",
+      "settings": "Slap Carbon",
+      "matched": true,
+      "before": null,
+      "notes": "562c5e7c49a3cceb209c39283c8833e5cf8cbeaeb3e0cd1d8f724a02a7efef50",
+      "start": {
+        "program": "Slap Carbon",
+        "set": [],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb4d74796154704d64"
+      }
+    },
+    {
+      "sha256": "562c5e7c49a3cceb209c39283c8833e5cf8cbeaeb3e0cd1d8f724a02a7efef50",
+      "bytes": 229,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "5829bb74697ce29220f4fc7da31cd7bc1b9d530cb074d50d00fee4cb5beb7fa5",
+      "bytes": 523630,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 426667,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wooden bars",
+      "alt": "Struck bars over a marimba resonator, soft and hard.",
+      "plugin": "TopModel",
+      "version": "1.2.0",
+      "settings": "Exciter Strike, Resonator Free Bar, Body Marimba Resonator, Hardness 55 %, Decay 2 s, Reverb Mix 22 %",
+      "matched": true,
+      "before": null,
+      "notes": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1570024578",
+            "name": "Exciter Type",
+            "value": 0,
+            "says": "Strike"
+          },
+          {
+            "id": "1541959983",
+            "name": "Resonator Type",
+            "value": 0.3333333432674408,
+            "says": "Free Bar"
+          },
+          {
+            "id": "1702665212",
+            "name": "Body Type",
+            "value": 0.8888888955116272,
+            "says": "Marimba Resonator"
+          },
+          {
+            "id": "116645314",
+            "name": "Exciter Hardness",
+            "value": 0.550000011920929,
+            "says": "0.55"
+          },
+          {
+            "id": "133296551",
+            "name": "Decay Time",
+            "value": 0.48424670100212097,
+            "says": "2.00"
+          },
+          {
+            "id": "389880618",
+            "name": "Reverb Mix",
+            "value": 0.2199999988079071,
+            "says": "0.22"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb4d74796154704d64"
+      }
+    },
+    {
+      "sha256": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "bytes": 301,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "efb4dc6e933d81a369398216cbf93fca78ca301c49e5333c079670c1b0e157d0",
+      "bytes": 593927,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 423529,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Bowed string",
+      "alt": "A bowed string draws a slow line.",
+      "plugin": "TopModel",
+      "version": "1.2.0",
+      "settings": "Exciter Bow, Resonator String, Body Violin Body, Pickup Microphone, Reverb Mix 25 %",
+      "matched": true,
+      "before": null,
+      "notes": "f49f98647f09bbf28c012a31452469b9818635c79d957e20a256d4f8e013ef39",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1570024578",
+            "name": "Exciter Type",
+            "value": 0.6666666865348816,
+            "says": "Bow"
+          },
+          {
+            "id": "1541959983",
+            "name": "Resonator Type",
+            "value": 0,
+            "says": "String"
+          },
+          {
+            "id": "1702665212",
+            "name": "Body Type",
+            "value": 0.3333333432674408,
+            "says": "Violin Body"
+          },
+          {
+            "id": "1182494678",
+            "name": "Pickup Type",
+            "value": 0.5,
+            "says": "Microphone"
+          },
+          {
+            "id": "389880618",
+            "name": "Reverb Mix",
+            "value": 0.25,
+            "says": "0.25"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb4d74796154704d64"
+      }
+    },
+    {
+      "sha256": "f49f98647f09bbf28c012a31452469b9818635c79d957e20a256d4f8e013ef39",
+      "bytes": 133,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": "In songs made with 1.1 the phaser, the spring reverb, the bolts and screws, and hard strokes sound different.",
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "TopModel",
+        "kind": "instrument",
+        "presets": {
+          "count": 265,
+          "names": [
+            "Suitcase at Midnight",
+            "Small Hours Reed",
+            "Felt Upright",
+            "Bolts in the Grand",
+            "Screws and Dust",
+            "Clavinet Down the Phaser",
+            "Celesta in Snow",
+            "Toy from the Attic",
+            "Tine Meets Reed",
+            "Upright in the Corner",
+            "Iron Core Bass",
+            "Slap and Pop",
+            "Fuzz Cable",
+            "Steel Tine Sub",
+            "Bowed Wreck",
+            "Rubber Mute",
+            "Bright Six String",
+            "Nylon by the Window",
+            "Surf Break",
+            "Dotted Echoes",
+            "Harp on a Hill",
+            "Kalimba and Tape",
+            "Paper Banjo",
+            "Diode Harpsichord"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "TopModel.clap",
+        "format": "CLAP",
+        "minimumMacos": "26.0",
+        "bytes": 24298572,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "com.mtyas.topmodel",
+            "name": "TopModel",
+            "plugin": "TopModel"
+          }
+        ]
+      },
+      {
+        "name": "TopModel.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.0",
+        "bytes": 24914810,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d74796154704d64",
+            "name": "TopModel",
+            "plugin": "TopModel"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 27165702,
+          "sha256": "0302b45e8c37040f5277ebc9cd699e3f0c90bcc0448bed67899ab45127417a34",
+          "url": "https://github.com/mtyas/TopModel/releases/download/v1.2.0/TopModel-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "TopModel.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "TopModel.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/mtyas/TopModel",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/mtyas/TopModel"
+      }
+    ]
+  }
+}

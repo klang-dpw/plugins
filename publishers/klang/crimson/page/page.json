@@ -68,6 +68,7 @@
     {
       "title": "Shimmering voice",
       "listen": "A metallic shimmer swirls around the voice.",
+      "settings": "Depth 5 ms, Feedback 60 %, Mix 50 %",
       "set": [
         "Depth=5.0  ms",
         "Feedback=60 %",
@@ -86,6 +87,7 @@
     {
       "title": "Slow clean guitar",
       "listen": "The chords sway slowly and spread out.",
+      "settings": "Rate 0.4 Hz, Depth 5.5 ms, Mix 50 %, Wave Triangle",
       "set": [
         "Rate=0.40  Hz",
         "Depth=5.5  ms",

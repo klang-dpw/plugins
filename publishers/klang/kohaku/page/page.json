@@ -21,7 +21,8 @@
       "Analog"
     ],
     "notes": [
-      "The help line at the bottom of the window is in Korean only. The labels are in English.",
+      "It opens in a Simple view. The limiter, attack, recovery, saturation switch and A/B are only in Full.",
+      "The labels are in English. The help line, and the explanations under the labels in the Simple view, are in Korean only.",
       "The limiter lets the first moments of a sudden loud sound through. Don’t use it as a last safety stop.",
       "With Mix at zero the sound is still coloured. Use the IN lever to hear the original."
     ],
@@ -72,8 +73,8 @@
       "file": "window.webp",
       "role": "interface",
       "alt": "A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.",
-      "credit": "Klang",
-      "caption": "The left needle shows gain reduction; compressor knobs sit lower left and limiter knobs beside them."
+      "credit": "Osamuyuu (AGPL-3.0)",
+      "caption": "The Full view: gain reduction on the left meter, compressor knobs lower left, limiter beside them."
     },
     {
       "file": "maker.webp",

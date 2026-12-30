@@ -1,0 +1,287 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/homecorrupter",
+  "revision": 2,
+  "product": {
+    "name": "Homecorrupter",
+    "maker": "igorski.nl",
+    "tagline": "Lower the sample rate, bit depth and clock speed of anything, on the fly.",
+    "summary": "For turning clean parts into the grainy sound of old home computers and early samplers. Crush the bits, drop the sample rate, slow the playback, and let each one wobble on its own.",
+    "description": "Three main controls do the damage: sample rate, bit depth and clock speed. Slowing the clock pulls the sound down in pitch, as far as half speed.\n\nEach of the three has its own slow wave with speed and depth, so the damage can move over time. Wet and dry levels let you keep some of the clean signal underneath.",
+    "features": [
+      "Sample rate reduction down to 2 kHz",
+      "Bit depth reduction",
+      "Playback slowdown to half speed",
+      "A separate LFO for each",
+      "Wet and dry levels",
+      "Makes up lost volume by itself"
+    ],
+    "categories": [
+      "Lo-fi",
+      "Distortion",
+      "Sound design"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Drums like an early sampler played them",
+      "Clean keys that should sound old and grainy",
+      "Pitch that sags and wavers over time"
+    ],
+    "controls": [
+      {
+        "name": "Sample rate",
+        "does": "Keeps more of the top end; lower values sound grainier."
+      },
+      {
+        "name": "Bit depth",
+        "does": "Adds more bits for a cleaner sound; fewer bits crush it."
+      },
+      {
+        "name": "Clock speed",
+        "does": "Runs the clock nearer full speed; lower values drop the pitch."
+      },
+      {
+        "name": "Clock speed depth",
+        "does": "Makes the playback speed wobble more widely."
+      },
+      {
+        "name": "Wet",
+        "does": "Makes the damaged signal louder."
+      },
+      {
+        "name": "Dry",
+        "does": "Brings back more of the clean signal underneath."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.igorski.nl/plugins/homecorrupter",
+    "manual": null,
+    "source": "https://github.com/igorski/homecorrupter",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=FjJDD6P3zfQ",
+        "title": "An old computer screen shows the sliders while a controller is moved",
+        "by": "igorski",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/igorski/homecorrupter/blob/1.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2020 Igor Zinken - https://www.igorski.nl",
+    "thirdParty": [
+      {
+        "name": "VST 3 SDK 3.7.11",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "3755d7b1d12ae2a4245d4443fc6a6e76ca6ef2ac28a52e2698c074ca47a2953e",
+      "bytes": 70478,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 903,
+      "height": 675,
+      "alt": "An old beige computer monitor on black, its dark screen showing the Homecorrupter title and orange sliders for sample rate, bit depth, clock speed, their speed and depth, and wet and dry.",
+      "caption": "On the screen, main sliders are on the left and each one's wobble on the right.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "a0146776c4c06143d7e3e214e1a91cc89f7fa0a6ce1b5b8c95670d8c490e5508",
+      "bytes": 434022,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Crushed drums",
+      "alt": "The hits turn grainy and lose their clean top end.",
+      "plugin": "Homecorrupter",
+      "version": "1.2.0",
+      "settings": "Sample rate 8 kHz, Bit depth 6 bits",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "0",
+            "name": "Resample rate",
+            "value": 0.1304347813129425,
+            "says": "7999 Hz"
+          },
+          {
+            "id": "1",
+            "name": "Resolution",
+            "value": 0.375,
+            "says": "6 Bits %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "c0afa4d6749f464fb499a21c0e48ffa8"
+      }
+    },
+    {
+      "sha256": "bebdb705e6facf2a98c840c37aedcb0cd57ea1a1f84c850a1aa8ee09e3fd9abf",
+      "bytes": 499348,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "a9889522249384dc5d1e56e524615be5cb799c969c46896731bdeccf098e8090",
+      "bytes": 486718,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Sagging piano",
+      "alt": "The piano drops in pitch and wavers.",
+      "plugin": "Homecorrupter",
+      "version": "1.2.0",
+      "settings": "Clock speed 75 %, its wobble 1 Hz, depth 60 %",
+      "matched": true,
+      "before": "bebdb705e6facf2a98c840c37aedcb0cd57ea1a1f84c850a1aa8ee09e3fd9abf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2",
+            "name": "Playback rate",
+            "value": 0.5,
+            "says": "75 %"
+          },
+          {
+            "id": "7",
+            "name": "Playback LFO",
+            "value": 0.1,
+            "says": "1.00 Hz"
+          },
+          {
+            "id": "8",
+            "name": "Playback LFO depth",
+            "value": 0.6,
+            "says": "60 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "c0afa4d6749f464fb499a21c0e48ffa8"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "1.2.0",
+    "publishedAt": "2026-08-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Homecorrupter",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "homecorrupter.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 8516301,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "c0afa4d6749f464fb499a21c0e48ffa8",
+            "name": "Homecorrupter",
+            "plugin": "Homecorrupter"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 7731462,
+          "sha256": "3eeadf2e351fb6e8df4e276ac2d590a0da96cd176f612e4aa0bc1a0a51b4910b",
+          "url": "https://github.com/igorski/homecorrupter/releases/download/1.2.0/homecorrupter.1.2.0_macos.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "homecorrupter.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "4Q8VT5GKVT"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/igorski/homecorrupter",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/igorski/homecorrupter"
+      }
+    ]
+  }
+}

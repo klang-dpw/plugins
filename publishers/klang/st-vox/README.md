@@ -4,17 +4,17 @@
 
 **A whole vocal chain in one window, from pitch correction to harmonies and echoes.**
 
-![The ST Vox window showing the sung notes on a pitch grid, with cards for tuning, gate, tone shaping, de-esser and EQ below.](<2/media/window.webp>)
+![The ST Vox window showing the sung notes on a pitch grid, with cards for tuning, gate, tone shaping, de-esser and EQ below.](<3/media/window.webp>)
 
-*Pitch correction at work on a sung line*
+*Pitch correction at work on a sung line.*
 
-![The harmonies page with a lead voice in the middle and four pairs of voices spread from left to right.](<2/media/window-2.webp>)
+![The harmonies page with a lead voice in the middle and four pairs of voices spread from left to right.](<3/media/window-2.webp>)
 
-*Placing the harmony voices*
+*Placing the harmony voices.*
 
-![The effects page with delay, reverb, modulation and doubler cards side by side.](<2/media/window-3.webp>)
+![The effects page with delay, reverb, modulation and doubler cards side by side.](<3/media/window-3.webp>)
 
-*Delay and reverb behind the voice*
+*Delay and reverb behind the voice.*
 
 For getting a voice ready without stacking a row of plugins. Tune it, clean it, shape it, compress it, then add harmony voices that follow the song’s key or a MIDI keyboard.
 
@@ -24,8 +24,12 @@ Behind them are delay, reverb, modulation and a doubler. A tracking mode lowers 
 
 ## Hear it
 
-- **Sung harmonies**: [without it](<2/media/echoing-voice-before.flac>), [with it](<2/media/sung-harmonies.flac>). Two more voices sing a third and a fifth above, in key. Set to: Root A#, Scale Natural Minor, Harmony 1L On, Harmony 1R On, Harmony 1L Interval +2, Harmony 1R Interval +4, Harmony 1L Level -5 dB, Harmony 1R Level -5 dB.
-- **Echoing voice**: [without it](<2/media/echoing-voice-before.flac>), [with it](<2/media/echoing-voice.flac>). Echoes and reverb trail behind each phrase. Set to: Delay On, Delay Feedback 40%, Delay Main Vocal Mix 35%, Reverb On, Reverb Decay 2.5 s.
+- **Sung harmonies**: [without it](<3/media/echoing-voice-before.flac>), [with it](<3/media/sung-harmonies.flac>). Two more voices sing a third and a fifth above, in key. Set to: Root A#, Scale Natural Minor, two harmonies on, a 3rd and a 5th up, at −5 dB.
+- **Echoing voice**: [without it](<3/media/echoing-voice-before.flac>), [with it](<3/media/echoing-voice.flac>). Echoes and reverb trail behind each phrase. Set to: Delay On, Delay Feedback 40%, Delay Main Vocal Mix 35%, Reverb On, Reverb Decay 2.5 s.
+
+## See it
+
+- [Pitch correction, harmonies and effects are set on a vocal](<https://www.youtube.com/watch?v=_LdMezYESKI>), by Stokarski Studios
 
 ## Good for
 
@@ -73,7 +77,7 @@ Behind them are delay, reverb, modulation and a doubler. A tracking mode lowers 
 | Looked at for what it does | A reviewer, version 0.3.9 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 46 MB |
-| Package | `klang/st-vox`, revision 2 |
+| Package | `klang/st-vox`, revision 3 |
 
 ## Before it is installed
 

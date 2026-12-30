@@ -4,7 +4,7 @@
 
 **A warm, metallic stereo chorus made with vocals in mind.**
 
-![A near black window with the name in spaced white letters over a dark red line. Four round knobs with red arcs and readouts sit in a row, above four wave shape buttons.](<2/media/window.webp>)
+![A near black window with the name in spaced white letters over a dark red line. Four round knobs with red arcs and readouts sit in a row, above four wave shape buttons.](<3/media/window.webp>)
 
 *Four knobs for rate, depth, feedback and mix, with the wave shape buttons below.*
 
@@ -16,8 +16,8 @@ Rate, depth, feedback and mix are joined by four wave shapes for the movement. H
 
 ## Hear it
 
-- **Shimmering voice**: [without it](<2/media/shimmering-voice-before.flac>), [with it](<2/media/shimmering-voice.flac>). A metallic shimmer swirls around the voice. Set to: Depth 5.0  ms, Feedback 60 %, Mix 50 %.
-- **Slow clean guitar**: [without it](<2/media/slow-clean-guitar-before.flac>), [with it](<2/media/slow-clean-guitar.flac>). The chords sway slowly and spread out. Set to: Rate 0.40  Hz, Depth 5.5  ms, Mix 50 %, Wave Triangle.
+- **Shimmering voice**: [without it](<3/media/shimmering-voice-before.flac>), [with it](<3/media/shimmering-voice.flac>). A metallic shimmer swirls around the voice. Set to: Depth 5 ms, Feedback 60 %, Mix 50 %.
+- **Slow clean guitar**: [without it](<3/media/slow-clean-guitar-before.flac>), [with it](<3/media/slow-clean-guitar.flac>). The chords sway slowly and spread out. Set to: Rate 0.4 Hz, Depth 5.5 ms, Mix 50 %, Wave Triangle.
 
 ## Good for
 
@@ -60,7 +60,7 @@ Rate, depth, feedback and mix are joined by four wave shapes for the movement. H
 | Newer versions are looked for at | [github.com/MichaelAngulo3232/crimson-chorus](<https://github.com/MichaelAngulo3232/crimson-chorus>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 15 MB |
-| Package | `klang/crimson`, revision 2 |
+| Package | `klang/crimson`, revision 3 |
 
 ## Good to know
 

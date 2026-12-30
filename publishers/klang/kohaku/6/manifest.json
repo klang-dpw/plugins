@@ -1,0 +1,353 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kohaku",
+  "revision": 6,
+  "product": {
+    "name": "Kohaku",
+    "maker": "Osamuyuu",
+    "tagline": "A compressor and limiter that adds more colour the harder it works.",
+    "summary": "For holding a mix, a drum bus or a voice together with some weight. The harder it works, the more colour it adds, and Drive pushes the transformers behind it without changing the level.",
+    "description": "Compressor and limiter each have their own release, with automatic settings that let go quickly after a peak and slowly after a long loud part. A lever takes all the added colour out and leaves only the compression and limiting.\n\nMix blends in the uncompressed sound, and the two channels can be tied together or left free. Two sets of settings can be compared, and every step can be undone.",
+    "features": [
+      "Compressor and limiter in one",
+      "Automatic release",
+      "Transformer and amplifier colour, or none",
+      "Parallel mix",
+      "Needles for reduction and level",
+      "Compare A and B, with undo"
+    ],
+    "categories": [
+      "Compressor",
+      "Limiter",
+      "Saturation",
+      "Analog"
+    ],
+    "notes": [
+      "It opens in a Simple view. The limiter, attack, recovery, saturation switch and A/B are only in Full.",
+      "The labels are in English. The help line, and the explanations under the labels in the Simple view, are in Korean only.",
+      "The limiter lets the first moments of a sudden loud sound through. Don’t use it as a last safety stop.",
+      "With Mix at zero the sound is still coloured. Use the IN lever to hear the original."
+    ],
+    "goodFor": [
+      "Holding a drum bus together with weight",
+      "Keeping a voice steady and forward",
+      "Gluing a whole mix gently",
+      "Parallel compression with the dry sound"
+    ],
+    "controls": [
+      {
+        "name": "Comp Threshold",
+        "does": "Raising it leaves more of the sound uncompressed."
+      },
+      {
+        "name": "Comp Ratio",
+        "does": "Holds loud parts down more firmly."
+      },
+      {
+        "name": "Comp Recovery",
+        "does": "Sets how long the compressor takes to let go."
+      },
+      {
+        "name": "Comp Gain",
+        "does": "Makes the compressed sound louder."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the transformers harder without changing the level."
+      },
+      {
+        "name": "Limit Level",
+        "does": "Raises the ceiling, so the limiter acts less."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the compressed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Osamuyuu/kohaku",
+    "manual": null,
+    "source": "https://github.com/Osamuyuu/kohaku"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Osamuyuu/kohaku/blob/v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "9265d87d99a20750f7cd2902f1a94b3daa0f90d74fde3ed265b237f44523fcaa",
+      "bytes": 142518,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 1200,
+      "alt": "A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.",
+      "caption": "The Full view: gain reduction on the left meter, compressor knobs lower left, limiter beside them.",
+      "credit": "Osamuyuu (AGPL-3.0)"
+    },
+    {
+      "sha256": "93ab3e92344cc7b6531b18c5a7e28e58ab36cd6d9d0aeb438fe0dc02a4f5e179",
+      "bytes": 159454,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 1200,
+      "alt": "The same compressor in black, with amber knobs, two lit needle meters and small switches.",
+      "caption": "The same panel in black.",
+      "credit": "Osamuyuu (AGPL-3.0)"
+    },
+    {
+      "sha256": "be2a9c6fa9757734a15616d062afc3c6d8ed73861a7998e8409b136c2a3442f0",
+      "bytes": 701628,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "dabd9b451fe80d8fd867e1eae5c6c79dd77017e497e3751d9dd21f9936d55538",
+      "bytes": 803341,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Studio drums",
+      "alt": "The hits thicken and the room comes up.",
+      "plugin": "Kohaku",
+      "version": "1.1.0",
+      "settings": "Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +12 dB, Drive +10 dB",
+      "matched": true,
+      "before": "be2a9c6fa9757734a15616d062afc3c6d8ed73861a7998e8409b136c2a3442f0",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "921887787",
+            "name": "Comp Threshold",
+            "value": 0,
+            "says": "-42 dBFS"
+          },
+          {
+            "id": "720421436",
+            "name": "Comp Ratio",
+            "value": 4,
+            "says": "6:1"
+          },
+          {
+            "id": "389071415",
+            "name": "Comp Attack",
+            "value": 0,
+            "says": "Fast"
+          },
+          {
+            "id": "1045107652",
+            "name": "Comp Recovery",
+            "value": 0,
+            "says": "100 ms"
+          },
+          {
+            "id": "1546932014",
+            "name": "Comp Gain",
+            "value": 6,
+            "says": "+12 dB"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.7333333492279053,
+            "says": "+10.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4b686b31:52706c79"
+      }
+    },
+    {
+      "sha256": "ce67669143cb13fa958e22fd8f8ff1e18cc500c2f234e65308308f01107dbbea",
+      "bytes": 356128,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "ced2c395bacd1998bb176fb97c002ebedbb75e419382fc73e6e2f4fb9d081e28",
+      "bytes": 420245,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Steady voice",
+      "alt": "Quiet words and breaths come up to the loud ones.",
+      "plugin": "Kohaku",
+      "version": "1.1.0",
+      "settings": "Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +10 dB, Drive +6 dB",
+      "matched": true,
+      "before": "ce67669143cb13fa958e22fd8f8ff1e18cc500c2f234e65308308f01107dbbea",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "921887787",
+            "name": "Comp Threshold",
+            "value": 0,
+            "says": "-42 dBFS"
+          },
+          {
+            "id": "720421436",
+            "name": "Comp Ratio",
+            "value": 4,
+            "says": "6:1"
+          },
+          {
+            "id": "389071415",
+            "name": "Comp Attack",
+            "value": 0,
+            "says": "Fast"
+          },
+          {
+            "id": "1045107652",
+            "name": "Comp Recovery",
+            "value": 0,
+            "says": "100 ms"
+          },
+          {
+            "id": "1546932014",
+            "name": "Comp Gain",
+            "value": 5,
+            "says": "+10 dB"
+          },
+          {
+            "id": "95852938",
+            "name": "Drive",
+            "value": 0.6000000238418579,
+            "says": "+6.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4b686b31:52706c79"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Kohaku",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Kohaku.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 26441310,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:4b686b31:52706c79",
+            "name": "Kohaku",
+            "plugin": "Kohaku"
+          }
+        ]
+      },
+      {
+        "name": "Kohaku.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 27035093,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb52706c794b686b31",
+            "name": "Kohaku",
+            "plugin": "Kohaku"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20272079,
+          "sha256": "3c81afce2139af4e24f3c0b7c5e896d294f6a105ee62bf5cfcec8aea1d084626",
+          "url": "https://github.com/Osamuyuu/kohaku/releases/download/v1.1.0/Kohaku-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Kohaku.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kohaku.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Osamuyuu/kohaku",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Osamuyuu/kohaku"
+      }
+    ]
+  }
+}

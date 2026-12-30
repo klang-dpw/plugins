@@ -68,7 +68,15 @@
   "links": {
     "website": "https://brumm.club/learn/riemann-synth",
     "manual": "https://github.com/Breysel/riemann-synth#in-a-host",
-    "source": "https://github.com/Breysel/riemann-synth"
+    "source": "https://github.com/Breysel/riemann-synth",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=aLnvrP2bQ4I",
+        "title": "Close looks at the knobs, the detune display and the presets",
+        "by": "Brumm Club",
+        "language": "en"
+      }
+    ]
   },
   "pictures": [
     {

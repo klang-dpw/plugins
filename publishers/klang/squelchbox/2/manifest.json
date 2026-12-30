@@ -1,0 +1,388 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/squelchbox",
+  "revision": 2,
+  "product": {
+    "name": "SquelchBox",
+    "maker": "REXIST",
+    "tagline": "A one-voice acid bass synth with its own 16-step sequencer.",
+    "summary": "For squelching bass lines in the manner of a classic 80s silver bassline box. Write a pattern with accents and slides on 16 steps, or play it from a keyboard, and turn the filter while it runs.",
+    "description": "The knobs are the familiar few: tuning, cutoff, resonance, envelope amount, decay and accent, with a saw or a narrow pulse behind them. Accented steps that follow closely build on each other, and slides glide from one note into the next.\n\nThe sequencer keeps four patterns with your project and can follow the song or run on its own. Distortion, a tempo delay and reverb sit on the front panel, and a pattern can be written out as a MIDI file.",
+    "features": [
+      "One voice with saw or pulse wave",
+      "Resonant four-pole ladder filter",
+      "16 steps with accent, slide and rest",
+      "Four pattern memories, with swing and a randomizer",
+      "Distortion, tempo delay and reverb",
+      "Writes patterns out as MIDI files"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Bass",
+      "Sequencer"
+    ],
+    "notes": [
+      "An early version (0.2.0).",
+      "No Audio Unit: it comes as VST3 and CLAP, so hosts that load only Audio Units cannot use it.",
+      "When notes played from a track overlap, letting go of the earlier one can cut off the later one.",
+      "Exported MIDI files go to the hidden folder .local/share/squelchbox/exports in your home folder, and the button to open that folder does not work on a Mac."
+    ],
+    "goodFor": [
+      "Squelching acid bass lines",
+      "Writing a 16-step pattern with slides",
+      "Turning the filter while a line runs"
+    ],
+    "controls": [
+      {
+        "name": "Waveform",
+        "does": "Switches between a saw and a narrow pulse."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter, making the bass brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Sharpens the filter's peak, for more squelch."
+      },
+      {
+        "name": "Env Mod",
+        "does": "Makes each note sweep the filter further."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets each note's filter sweep take longer to close."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented notes stand out more."
+      },
+      {
+        "name": "Slide",
+        "does": "Makes the glide between slid notes take longer."
+      },
+      {
+        "name": "Dist Drive",
+        "does": "Pushes the distortion harder."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://hornfisk.github.io/squelchbox/",
+    "manual": null,
+    "source": "https://github.com/Hornfisk/squelchbox"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/Hornfisk/squelchbox/blob/v0.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "e7db0140850b4cd1036baa94b28a758b6b175c0eede6eb0783e2b095e32d8be8",
+      "bytes": 74380,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1560,
+      "height": 720,
+      "alt": "A silver panel with six small knobs on top, tempo and volume dials and effect switches in the middle, and a dark 16-step sequencer along the bottom with pitch sliders and step buttons.",
+      "caption": "The six sound knobs run along the top; the 16-step sequencer fills the bottom.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "1e4dd1bccee897e20343d039044a0ecb8330102c2b569a888fa6ab47097446d7",
+      "bytes": 239768,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 365714,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Squelching saw",
+      "alt": "A resonant filter snaps shut on each note of the saw.",
+      "plugin": "SquelchBox",
+      "version": "0.2.0",
+      "settings": "Sync Internal, Cutoff 350 Hz, Resonance 85, Env Mod 80, Decay 250 ms, Accent 80",
+      "matched": true,
+      "before": null,
+      "notes": "247dda76ea877113f39d30185d080230d79a41567bbf147490b4758793b0ccf1",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "494354631",
+            "name": "Sync",
+            "value": 0,
+            "says": "Internal"
+          },
+          {
+            "id": "798419949",
+            "name": "Cutoff",
+            "value": 0.49175,
+            "says": "350  Hz"
+          },
+          {
+            "id": "157452366",
+            "name": "Resonance",
+            "value": 0.8500000238418579,
+            "says": "85"
+          },
+          {
+            "id": "557195440",
+            "name": "Env Mod",
+            "value": 0.800000011920929,
+            "says": "80"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay",
+            "value": 0.2985,
+            "says": "250  ms"
+          },
+          {
+            "id": "724022474",
+            "name": "Accent",
+            "value": 0.800000011920929,
+            "says": "80"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "537175656c6368426f78333033763031"
+      }
+    },
+    {
+      "sha256": "247dda76ea877113f39d30185d080230d79a41567bbf147490b4758793b0ccf1",
+      "bytes": 349,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "cdf2f2ddc0c81c8661f2ea27223e9d0bba59863a825728f03ad03c587dec7793",
+      "bytes": 332633,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 460800,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Distorted square",
+      "alt": "A slower pulse-wave line, distorted and followed by delay.",
+      "plugin": "SquelchBox",
+      "version": "0.2.0",
+      "settings": "Sync Internal, Waveform Square, Cutoff 900 Hz, Resonance 50, Env Mod 40, Decay 600 ms, Slide 150 ms, Dist Enable On, Dist Drive 80, Delay Enable On, Delay Mix 35",
+      "matched": true,
+      "before": null,
+      "notes": "e9dc28661dc4de101cffb2f9ffc4761d9848e0869099b90923059a7ad3930d68",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "494354631",
+            "name": "Sync",
+            "value": 0,
+            "says": "Internal"
+          },
+          {
+            "id": "604207933",
+            "name": "Waveform",
+            "value": 1,
+            "says": "Square"
+          },
+          {
+            "id": "798419949",
+            "name": "Cutoff",
+            "value": 0.6315000000000001,
+            "says": "900  Hz"
+          },
+          {
+            "id": "157452366",
+            "name": "Resonance",
+            "value": 0.5,
+            "says": "50"
+          },
+          {
+            "id": "557195440",
+            "name": "Env Mod",
+            "value": 0.4000000059604645,
+            "says": "40"
+          },
+          {
+            "id": "95459258",
+            "name": "Decay",
+            "value": 0.480375,
+            "says": "600  ms"
+          },
+          {
+            "id": "109526449",
+            "name": "Slide",
+            "value": 0.54125,
+            "says": "150  ms"
+          },
+          {
+            "id": "1547734588",
+            "name": "Dist Enable",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "118404529",
+            "name": "Dist Drive",
+            "value": 0.800000011920929,
+            "says": "80"
+          },
+          {
+            "id": "1778139071",
+            "name": "Delay Enable",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "1678710176",
+            "name": "Delay Mix",
+            "value": 0.3499999940395355,
+            "says": "35"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "537175656c6368426f78333033763031"
+      }
+    },
+    {
+      "sha256": "e9dc28661dc4de101cffb2f9ffc4761d9848e0869099b90923059a7ad3930d68",
+      "bytes": 180,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.2.0",
+    "tag": "v0.2.0",
+    "publishedAt": "2026-04-19",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "SquelchBox",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "squelchbox.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 4787409,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "dev.rexist.squelchbox",
+            "name": "SquelchBox",
+            "plugin": "SquelchBox"
+          }
+        ]
+      },
+      {
+        "name": "squelchbox.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 4787409,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "537175656c6368426f78333033763031",
+            "name": "SquelchBox",
+            "plugin": "SquelchBox"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 7110875,
+          "sha256": "d66f5762931d4f98c4e416827dec91eebdaaf40be7e0cb549c52fccd3ed274fd",
+          "url": "https://github.com/Hornfisk/squelchbox/releases/download/v0.2.0/squelchbox-macos-arm64.zip"
+        },
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 7453518,
+          "sha256": "ac7dd88f42a8f95eb41cd499ea3c9070a176400cc0036e61e299117991025305",
+          "url": "https://github.com/Hornfisk/squelchbox/releases/download/v0.2.0/squelchbox-macos-x86_64.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "squelchbox.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "squelchbox.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Hornfisk/squelchbox",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Hornfisk/squelchbox"
+      }
+    ]
+  }
+}

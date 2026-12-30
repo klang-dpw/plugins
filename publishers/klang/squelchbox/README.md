@@ -4,7 +4,7 @@
 
 **A one-voice acid bass synth with its own 16-step sequencer.**
 
-![A silver panel with six small knobs on top, tempo and volume dials and effect switches in the middle, and a dark 16-step sequencer along the bottom with pitch sliders and step buttons.](<1/media/window.webp>)
+![A silver panel with six small knobs on top, tempo and volume dials and effect switches in the middle, and a dark 16-step sequencer along the bottom with pitch sliders and step buttons.](<2/media/window.webp>)
 
 *The six sound knobs run along the top; the 16-step sequencer fills the bottom.*
 
@@ -16,8 +16,8 @@ The sequencer keeps four patterns with your project and can follow the song or r
 
 ## Hear it
 
-- **Squelching saw**: [listen](<1/media/squelching-saw.flac>), [the notes](<1/media/squelching-saw.mid>). A resonant filter snaps shut on each note of the saw. Set to: Sync Internal, Cutoff 350 Hz, Resonance 85, Env Mod 80, Decay 250 ms, Accent 80.
-- **Distorted square**: [listen](<1/media/distorted-square.flac>), [the notes](<1/media/distorted-square.mid>). A slower pulse-wave line, distorted and followed by delay. Set to: Sync Internal, Waveform Square, Cutoff 900 Hz, Resonance 50, Env Mod 40, Decay 600 ms, Slide 150 ms, Dist Enable On, Dist Drive 80, Delay Enable On, Delay Mix 35.
+- **Squelching saw**: [listen](<2/media/squelching-saw.flac>), [the notes](<2/media/squelching-saw.mid>). A resonant filter snaps shut on each note of the saw. Set to: Sync Internal, Cutoff 350 Hz, Resonance 85, Env Mod 80, Decay 250 ms, Accent 80.
+- **Distorted square**: [listen](<2/media/distorted-square.flac>), [the notes](<2/media/distorted-square.mid>). A slower pulse-wave line, distorted and followed by delay. Set to: Sync Internal, Waveform Square, Cutoff 900 Hz, Resonance 50, Env Mod 40, Decay 600 ms, Slide 150 ms, Dist Enable On, Dist Drive 80, Delay Enable On, Delay Mix 35.
 
 ## Good for
 
@@ -65,7 +65,7 @@ The sequencer keeps four patterns with your project and can follow the song or r
 | Looked at for what it does | A reviewer, version 0.2.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 10 MB |
-| Package | `klang/squelchbox`, revision 1 |
+| Package | `klang/squelchbox`, revision 2 |
 
 ## Before it is installed
 

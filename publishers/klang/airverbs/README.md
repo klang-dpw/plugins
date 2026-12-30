@@ -4,15 +4,15 @@
 
 **Four reverbs at once, and a listener you can move between them.**
 
-![A dark grey window with four panels of coloured knobs, one in each corner, around a black screen where four glowing stars surround a grid and a small ring. Rows of larger knobs and buttons run along the bottom.](<5/media/window.webp>)
+![A dark grey window with four panels of coloured knobs, one in each corner, around a black screen where four coloured stars surround a grid and a small ring. Rows of larger knobs and buttons run along the bottom.](<6/media/window.webp>)
 
 *Four reverbs sit in the corners; drag the ring on the middle screen to move between them.*
 
-![A tall dark panel with two LFOs and an envelope follower, each with a wave, a Moves menu and a depth knob.](<5/media/more-1.webp>)
+![A tall dark panel with two LFOs and an envelope follower, each with a wave, a Moves menu and a depth knob.](<6/media/more-1.webp>)
 
 *Two LFOs and a follower can move the reverb's own knobs while it rings.*
 
-![A graph of three falling lines, for the lows, mids and highs, with the time each takes to fade.](<5/media/more-2.webp>)
+![A graph of three falling lines, for the lows, mids and highs, with the time each takes to fade.](<6/media/more-2.webp>)
 
 *The decay graph shows how long lows, mids and highs ring, and you can drag it.*
 
@@ -24,8 +24,8 @@ Size, decay and tone move all four at once, and Freeze holds the moment. The rev
 
 ## Hear it
 
-- **Dry voice**: [without it](<5/media/dry-voice-before.flac>), [with it](<5/media/dry-voice.flac>). A lone voice gains a long space around it. Set to: Mix 45%, Decay +30%. Recorded with version 0.78.
-- **Tabla in space**: [without it](<5/media/tabla-in-space-before.flac>), [with it](<5/media/tabla-in-space.flac>). Each stroke leaves a larger, longer trail behind it. Set to: Mix 45%, Size +60%, Decay +40%, Vector X 100%, Vector Y 100%. Recorded with version 0.78.
+- **Dry voice**: [without it](<6/media/dry-voice-before.flac>), [with it](<6/media/dry-voice.flac>). A lone voice gains a long space around it. Set to: Mix 45%, Decay +30%.
+- **Tabla in space**: [without it](<6/media/tabla-in-space-before.flac>), [with it](<6/media/tabla-in-space.flac>). Each stroke leaves a larger, longer trail behind it. Set to: Mix 45%, Size +60%, Decay +40%, Vector X 100%, Vector Y 100%.
 
 ## Good for
 
@@ -72,7 +72,7 @@ Size, decay and tone move all four at once, and Freeze holds the moment. The rev
 | Newer versions are looked for at | [github.com/mtyas/airverbs](<https://github.com/mtyas/airverbs>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 92 MB |
-| Package | `klang/airverbs`, revision 5 |
+| Package | `klang/airverbs`, revision 6 |
 
 ## Before it is installed
 

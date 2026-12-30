@@ -1,0 +1,304 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/aether-exciter",
+  "revision": 3,
+  "product": {
+    "name": "Aether Exciter",
+    "maker": "CVA Labs",
+    "tagline": "A two-channel exciter that adds bright harmonics beside your dry sound.",
+    "summary": "For bringing presence and air to dull material. It filters off the upper part of the signal, distorts it into new harmonics, holds those in check with a limiter and mixes them back with the untouched sound.",
+    "description": "Frequency sets where the new harmonics start, Drive how hard they are made, and Contour and Air shape their colour. Threshold and Release control the limiter on the added signal, and Mix sets how much of it you hear.\n\nThere are two rows of controls, one for each side. With Stereo Link on, the top row runs both. The panel is drawn like a rack unit, with a segmented output meter for each channel.",
+    "features": [
+      "Parallel harmonic exciter",
+      "Tunable filter from 20 Hz to 20 kHz",
+      "Limiter on the added harmonics",
+      "Separate or linked channels",
+      "Output meters",
+      "Bypass"
+    ],
+    "categories": [
+      "Saturation",
+      "Effects"
+    ],
+    "notes": [
+      "Stereo Link is on at first, so the lower row of knobs does nothing until you turn it off.",
+      "VST3 only."
+    ],
+    "goodFor": [
+      "Vocals that need presence without an equalizer",
+      "Dull drum loops that want some shine",
+      "An old recording that has lost its top"
+    ],
+    "controls": [
+      {
+        "name": "Tune 1",
+        "does": "Raises the frequency where the new harmonics start."
+      },
+      {
+        "name": "Drive 1",
+        "does": "Makes the harmonics harder, so the added brightness grows stronger."
+      },
+      {
+        "name": "Mix 1",
+        "does": "Brings more of the added harmonics into what you hear."
+      },
+      {
+        "name": "Air 1",
+        "does": "Changes the colour of the added harmonics."
+      },
+      {
+        "name": "Contour 1",
+        "does": "Shapes the colour of the new harmonics."
+      },
+      {
+        "name": "Limiter Threshold 1",
+        "does": "Lets the added harmonics get louder before the limiter holds them."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/cva-labs/aetherexciter",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=fntsw_NL0W8",
+        "title": "Both channels' knobs are turned and explained while audio runs",
+        "by": "Chrysovalantis Nikolaou",
+        "language": "en",
+        "start": 138
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/cva-labs/aetherexciter/blob/v1.0.0/LICENSE.md",
+      "https://github.com/cva-labs/aetherexciter/blob/v1.0.0/THIRD_PARTY_NOTICES.md",
+      "https://github.com/cva-labs/aetherexciter/blob/v1.0.0/LICENSES/JUCE.md",
+      "https://github.com/cva-labs/aetherexciter/blob/v1.0.0/LICENSES/ASIO.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "188b48515b3cb65f9a62d146869036174d589be67655f067c497ff9068c4fa2d",
+      "bytes": 56528,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 384,
+      "alt": "A wide black rack panel. Two rows of black knobs, one per channel, grouped as drive, filter, limiter and mix. Two white segmented meters sit on the right, with round Stereo Link and Bypass buttons at the far right.",
+      "caption": "Each channel has its own row of knobs; the two meters on the right show the output.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "70e183b961e208631a9bab7cd1013ec419065d7ea8235592be6cc5e66565b8a3",
+      "bytes": 507264,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Solo voice",
+      "alt": "The voice gains a bright edge above the dry sound.",
+      "plugin": "Aether Stereo Exciter",
+      "version": "1.0.0",
+      "settings": "Tune 1 3200 Hz, Drive 1 18 dB, Mix 1 65 %, Air 1 50 %",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "110722873",
+            "name": "Tune 1",
+            "value": 0.6433385610580444,
+            "says": "3200 Hz"
+          },
+          {
+            "id": "823957479",
+            "name": "Drive 1",
+            "value": 0.75,
+            "says": "18.00 dB"
+          },
+          {
+            "id": "3351893",
+            "name": "Mix 1",
+            "value": 0.6499999761581421,
+            "says": "65.0 %"
+          },
+          {
+            "id": "833485140",
+            "name": "Air 1",
+            "value": 0.75,
+            "says": "50.0 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb4376616c41657468"
+      }
+    },
+    {
+      "sha256": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "bytes": 538269,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1c024327c9d16f9863751de230a30268fcd0a21ac6c028cec5807c56523995fe",
+      "bytes": 619229,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry drum groove",
+      "alt": "The hats and snare gain more top.",
+      "plugin": "Aether Stereo Exciter",
+      "version": "1.0.0",
+      "settings": "Tune 1 5000 Hz, Drive 1 18 dB, Mix 1 75 %, Air 1 60 %",
+      "matched": true,
+      "before": "f8640f709a88dbf178f1e1c0cf02adeed026c96ed4dec978af9eb02abaaefb7d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "110722873",
+            "name": "Tune 1",
+            "value": 0.7164602875709534,
+            "says": "5000 Hz"
+          },
+          {
+            "id": "823957479",
+            "name": "Drive 1",
+            "value": 0.75,
+            "says": "18.00 dB"
+          },
+          {
+            "id": "3351893",
+            "name": "Mix 1",
+            "value": 0.75,
+            "says": "75.0 %"
+          },
+          {
+            "id": "833485140",
+            "name": "Air 1",
+            "value": 0.800000011920929,
+            "says": "60.0 %"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "abcdef019182faeb4376616c41657468"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "publishedAt": "2026-08-22",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Aether Stereo Exciter",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Aether Stereo Exciter.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 9912273,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4376616c41657468",
+            "name": "Aether Stereo Exciter",
+            "plugin": "Aether Stereo Exciter"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 4887734,
+          "sha256": "bdcbe78429fbc08c70c7aa56f9b93700d3e062348395abba9970dc01a7fbbad8",
+          "url": "https://github.com/cva-labs/aetherexciter/releases/download/v1.0.0/Aether-Stereo-Exciter-macOS-Universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Aether Stereo Exciter.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/cva-labs/aetherexciter",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/cva-labs/aetherexciter"
+      }
+    ]
+  }
+}

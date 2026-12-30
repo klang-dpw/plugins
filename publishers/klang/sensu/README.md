@@ -4,11 +4,11 @@
 
 **A stereo widener that also sharpens hits in the centre.**
 
-![A pale pink rack panel with a half-open paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.](<5/media/window.webp>)
+![A pale pink rack panel with a paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.](<6/media/window.webp>)
 
-*The fan in the middle opens with the width, between the Width and Attack knobs.*
+*The Full view: the fan opens with the width, between the Width and Attack knobs.*
 
-![The same window in black and gold, with the fan in the middle drawn in blue and gold between two large knobs.](<5/media/maker.webp>)
+![The same window in black and gold, with the fan in the middle drawn in blue and gold between two large knobs.](<6/media/maker.webp>)
 
 *It also comes in black.*
 
@@ -20,8 +20,8 @@ What you hear in mono does not change with the width. Since louder always seems 
 
 ## Hear it
 
-- **Wider rock**: [without it](<5/media/wider-rock-before.flac>), [with it](<5/media/wider-rock.flac>). The sides open out and the centre hits sharpen. Set to: Width +6 dB, Attack +6 dB. Recorded with version 1.0.0.
-- **Punchier club beat**: [without it](<5/media/punchier-club-beat-before.flac>), [with it](<5/media/punchier-club-beat.flac>). The hits in the middle jump forward. Set to: Attack +10 dB, Low Mono 120 Hz. Recorded with version 1.0.0.
+- **Wider rock**: [without it](<6/media/wider-rock-before.flac>), [with it](<6/media/wider-rock.flac>). The sides open out and the centre hits sharpen. Set to: Width +6 dB, Attack +6 dB.
+- **Punchier club beat**: [without it](<6/media/punchier-club-beat-before.flac>), [with it](<6/media/punchier-club-beat.flac>). The hits in the middle jump forward. Set to: Attack +10 dB, Low Mono 120 Hz.
 
 ## Good for
 
@@ -64,7 +64,7 @@ What you hear in mono does not change with the width. Since louder always seems 
 | Newer versions are looked for at | [github.com/Osamuyuu/sensu](<https://github.com/Osamuyuu/sensu>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 54 MB |
-| Package | `klang/sensu`, revision 5 |
+| Package | `klang/sensu`, revision 6 |
 
 ## Before it is installed
 
@@ -72,7 +72,8 @@ What you hear in mono does not change with the width. Since louder always seems 
 
 ## Good to know
 
-- The help line at the bottom of the window is in Korean only. The labels are in English.
+- It opens in a Simple view. Low Mono, Space, Shuffle, Length, Focus, Drive and A/B are only in Full.
+- The labels are in English. The help line, and the explanations under the labels in the Simple view, are in Korean only.
 - It cannot widen a mono recording; there is nothing to widen.
 - It delays the sound by about 13 ms, so don’t sing or play through it.
 - Raising the attack raises peaks. Leave room, or put a limiter after it.

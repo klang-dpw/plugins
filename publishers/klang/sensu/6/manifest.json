@@ -1,0 +1,296 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/sensu",
+  "revision": 6,
+  "product": {
+    "name": "Sensu",
+    "maker": "Osamuyuu",
+    "tagline": "A stereo widener that also sharpens hits in the centre.",
+    "summary": "For a mix that feels narrow or a little sleepy. It opens the sides and sharpens only the hits in the centre, and a paper fan in the window opens as wide as your sound has become.",
+    "description": "The low part of the sides can be widened by itself, and the deepest bass kept in the middle. Attack can be aimed at the kick or at the snare and consonants, and softened as well as raised.\n\nWhat you hear in mono does not change with the width. Since louder always seems better, a display shows how much louder it became, and a button takes that away for a fair comparison.",
+    "features": [
+      "Width for all or only the low sides",
+      "Bass kept in the middle",
+      "Sharper or softer hits in the centre",
+      "Loudness match",
+      "Mono and side listening",
+      "Compare A and B, with undo"
+    ],
+    "categories": [
+      "Stereo",
+      "Dynamics",
+      "Mastering"
+    ],
+    "notes": [
+      "It opens in a Simple view. Low Mono, Space, Shuffle, Length, Focus, Drive and A/B are only in Full.",
+      "The labels are in English. The help line, and the explanations under the labels in the Simple view, are in Korean only.",
+      "It cannot widen a mono recording; there is nothing to widen.",
+      "It delays the sound by about 13 ms, so don’t sing or play through it.",
+      "Raising the attack raises peaks. Leave room, or put a limiter after it."
+    ],
+    "goodFor": [
+      "Mixes that feel narrow or sleepy",
+      "Livelier kick and snare in a mix",
+      "Widening while keeping the deep bass centred"
+    ],
+    "controls": [
+      {
+        "name": "Width",
+        "does": "Makes the sides wider."
+      },
+      {
+        "name": "Attack",
+        "does": "Sharpens the hits in the centre; turn down to soften them."
+      },
+      {
+        "name": "Low Mono",
+        "does": "Keeps bass below the chosen point in the middle."
+      },
+      {
+        "name": "Focus",
+        "does": "Aims the attack from the kick towards snare and consonants."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the sound harder, towards distortion."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Osamuyuu/sensu",
+    "manual": null,
+    "source": "https://github.com/Osamuyuu/sensu"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Osamuyuu/sensu/blob/v1.1.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d6c479d1e38fa1fdcf630c55f05e2f9987817b3db9bcc80d15040b7381486c24",
+      "bytes": 159836,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 1200,
+      "alt": "A pale pink rack panel with a paper fan in a central screen, a large white width knob at the left, a large attack knob at the right and smaller knobs below.",
+      "caption": "The Full view: the fan opens with the width, between the Width and Attack knobs.",
+      "credit": "Osamuyuu (AGPL-3.0)"
+    },
+    {
+      "sha256": "bd495e63792d69ba0a46010d003baba37f66b31559995c17fcad8f297be8de71",
+      "bytes": 179836,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2400,
+      "height": 1200,
+      "alt": "The same window in black and gold, with the fan in the middle drawn in blue and gold between two large knobs.",
+      "caption": "It also comes in black.",
+      "credit": "Osamuyuu (AGPL-3.0)"
+    },
+    {
+      "sha256": "25504f01a86eb83dffeecdb79bb8224854970166abb283640c8c28f20b707778",
+      "bytes": 720013,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "bainmack (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c811f31a63dc2e2a993f4dd757c1f3b81432835b0861e9fce9e6f762d929e26a",
+      "bytes": 721319,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wider rock",
+      "alt": "The sides open out and the centre hits sharpen.",
+      "plugin": "Sensu",
+      "version": "1.1.0",
+      "settings": "Width +6 dB, Attack +6 dB",
+      "matched": true,
+      "before": "25504f01a86eb83dffeecdb79bb8224854970166abb283640c8c28f20b707778",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "113126854",
+            "name": "Width",
+            "value": 0.8333333134651184,
+            "says": "+6.0 dB"
+          },
+          {
+            "id": "740224584",
+            "name": "Attack",
+            "value": 0.75,
+            "says": "+6.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:536e7331:52706c79"
+      }
+    },
+    {
+      "sha256": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "bytes": 751426,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b9e00597ce8392249b62ee0c31f361eca8607a3b8b1a4a49f8c3d118fd96cb70",
+      "bytes": 716320,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Punchier club beat",
+      "alt": "The hits in the middle jump forward.",
+      "plugin": "Sensu",
+      "version": "1.1.0",
+      "settings": "Attack +10 dB, Low Mono 120 Hz",
+      "matched": true,
+      "before": "6a3b96707da637edf718eb149b8e854055f6eafc9f2a93a9dc66bdb3658f63bf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "740224584",
+            "name": "Attack",
+            "value": 0.9166666865348816,
+            "says": "+10.0 dB"
+          },
+          {
+            "id": "356288599",
+            "name": "Low Mono",
+            "value": 3,
+            "says": "120 Hz"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:536e7331:52706c79"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": "In songs that use Attack together with Space or Low Mono, hits away from the centre sit elsewhere than before.",
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Sensu",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Sensu.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 26488366,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756678:536e7331:52706c79",
+            "name": "Sensu",
+            "plugin": "Sensu"
+          }
+        ]
+      },
+      {
+        "name": "Sensu.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 27098639,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb52706c79536e7331",
+            "name": "Sensu",
+            "plugin": "Sensu"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 20277944,
+          "sha256": "bd842c7d1aa7db9d7be385b43b1650a2951096109a36b93e2a686e8a622d1b7e",
+          "url": "https://github.com/Osamuyuu/sensu/releases/download/v1.1.0/Sensu-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Sensu.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Sensu.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Osamuyuu/sensu",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Osamuyuu/sensu"
+      }
+    ]
+  }
+}

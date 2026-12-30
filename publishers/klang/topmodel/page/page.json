@@ -72,9 +72,9 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark window with a drawn vibrating line across the top, below it panels for exciter, resonator, body, pickup, preamp, modulation and reverb with coloured knobs and graphs, and a keyboard.",
+      "alt": "A dark window with panels for exciter, resonator, body, pickup, preamp, modulation and reverb, each with coloured knobs and graphs. A small drawing shows a tine between a hammer and a pickup; a keyboard runs along the bottom.",
       "credit": "Klang",
-      "caption": "The top drawing shows the vibrating body, with the hammer and pickup marked on it."
+      "caption": "The drawing under Resonator shows what vibrates, with the hammer and pickup marked along it."
     },
     {
       "file": "more-1.webp",
@@ -98,6 +98,7 @@
     {
       "title": "Wooden bars",
       "listen": "Struck bars over a marimba resonator, soft and hard.",
+      "settings": "Exciter Strike, Resonator Free Bar, Body Marimba Resonator, Hardness 55 %, Decay 2 s, Reverb Mix 22 %",
       "set": [
         "Exciter Type=Strike",
         "Resonator Type=Free Bar",
@@ -114,6 +115,7 @@
     {
       "title": "Bowed string",
       "listen": "A bowed string draws a slow line.",
+      "settings": "Exciter Bow, Resonator String, Body Violin Body, Pickup Microphone, Reverb Mix 25 %",
       "set": [
         "Exciter Type=Bow",
         "Resonator Type=String",
