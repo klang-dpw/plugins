@@ -4,7 +4,7 @@
 
 **A lo-fi effect that ages a sound with noise, wobble and wear.**
 
-![A cream window with six paper cards taped side by side, each with a small coloured picture and sliders. Below are a film strip of echoes and a counter showing 1950 beside a slider.](<4/media/window.webp>)
+![A cream window with six paper cards taped side by side, each with a small coloured picture and sliders. Below are a film strip of echoes and a counter showing 1950 beside a slider.](<5/media/window.webp>)
 
 *Six cards hold the kinds of wear; the year slider at the bottom moves them together.*
 
@@ -16,8 +16,8 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 
 ## Hear it
 
-- **Old guitar**: [without it](<4/media/old-guitar-before.flac>), [with it](<4/media/old-guitar.flac>). Crackle, wobble and warmth settle over the clean guitar. Set to: Dust Amount 40 %, Dust Type Vinyl 1, Sway Amount 55 %, Warmth Amount 50 %, Fade Amount 40 %. Recorded with version 1.0.0.
-- **Sampled drums**: [without it](<4/media/sampled-drums-before.flac>), [with it](<4/media/sampled-drums.flac>). The drums turn grainy, with noise between the hits. Set to: Crunch Amount 75 %, Dust Amount 35 %, Warmth Amount 40 %. Recorded with version 1.0.0.
+- **Old guitar**: [without it](<5/media/old-guitar-before.flac>), [with it](<5/media/old-guitar.flac>). Crackle, wobble and warmth settle over the clean guitar. Set to: Dust Amount 40 %, Dust Type Vinyl 1, Sway Amount 55 %, Warmth Amount 50 %, Fade Amount 40 %.
+- **Sampled drums**: [without it](<5/media/sampled-drums-before.flac>), [with it](<5/media/sampled-drums.flac>). The drums turn grainy, with noise between the hits. Set to: Crunch Amount 75 %, Dust Amount 35 %, Warmth Amount 40 %.
 
 ## Good for
 
@@ -61,7 +61,7 @@ Double Exposure adds an echo in time with the song. Surprise me finds a new mix 
 | Newer versions are looked for at | [github.com/Faderhaus-vst/fh-snapshot](<https://github.com/Faderhaus-vst/fh-snapshot>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 24 MB |
-| Package | `klang/fh-snapshot`, revision 4 |
+| Package | `klang/fh-snapshot`, revision 5 |
 
 ## Before it is installed
 

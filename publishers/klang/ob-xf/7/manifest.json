@@ -1,0 +1,383 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/ob-xf",
+  "revision": 7,
+  "product": {
+    "name": "OB-Xf",
+    "maker": "Surge Synth Team",
+    "tagline": "Big, brassy, slightly unstable polysynth sound.",
+    "summary": "For wide pads, brass stabs and strings that never sit quite still. Small differences between the voices keep a chord moving, and every control is on the front panel.",
+    "description": "OB-Xf carries on an earlier open-source instrument inspired by the big American polysynths. Two oscillators and a multimode filter sound large without effort, and small differences between voices give chords their movement.\n\nEverything is on the panel, so programming it is quick and instructive. It can import banks from its predecessor.",
+    "features": [
+      "Two oscillators per voice with sync and cross modulation",
+      "Two-pole and four-pole filters",
+      "Per-voice variation and panning",
+      "Two modulation oscillators",
+      "Unison and expressive playing modes",
+      "Imports older patch banks"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog"
+    ],
+    "notes": [],
+    "goodFor": [
+      "Wide pads that fill out a chorus",
+      "Brass stabs and fanfares",
+      "String parts with chords that keep moving",
+      "Programming a polysynth from its front panel"
+    ],
+    "controls": [
+      {
+        "name": "Filter Cutoff",
+        "does": "Opens the filter and lets more highs through."
+      },
+      {
+        "name": "Filter Env Amount",
+        "does": "Lets the filter envelope open the filter further on each note."
+      },
+      {
+        "name": "Osc 2 Detune",
+        "does": "Spreads the second oscillator further from the first in pitch."
+      },
+      {
+        "name": "Filter Resonance",
+        "does": "Makes the filter ring more around its cutoff."
+      },
+      {
+        "name": "Amp Env Attack",
+        "does": "Makes each note fade in more slowly."
+      },
+      {
+        "name": "Amp Env Release",
+        "does": "Lets notes fade longer after you let go."
+      },
+      {
+        "name": "Unison",
+        "does": "Stacks several voices on each note."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://surge-synth-team.org/ob-xf/",
+    "manual": null,
+    "source": "https://github.com/surge-synthesizer/OB-Xf",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=tCyLuVC6ofc",
+        "title": "Presets played one after another, the panel in full view",
+        "by": "Simon Le Grec",
+        "language": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=d63vS7gjo60",
+        "title": "A tour of the panel, then presets played on a keyboard",
+        "by": "Moby Pixel",
+        "language": "en",
+        "start": 185
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/surge-synthesizer/OB-Xf/blob/v1.1.2/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "d8ea16b1d28a82654f355e45011d616a7d63b7bb7bc81960f5f0999027caf7d5",
+      "bytes": 373264,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2300,
+      "height": 1152,
+      "alt": "A black synthesizer with grey panels of black knobs, red digital readouts and small switches, wooden side pieces, the OB-Xf logo at the upper left and a patch display at the lower left.",
+      "caption": "Oscillators, filter and envelopes run across the top, with patch buttons along the bottom.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "7466fd7c9eda0de2829a5ba24e3a6b3aef16e60acbcdb4e4c0e0fe7785f3917e",
+      "bytes": 594738,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 443077,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Brass fanfare",
+      "alt": "The filter opens into each chord.",
+      "plugin": "OB-Xf",
+      "version": "1.1.2.726",
+      "settings": "Osc 2 Volume 0 dB, Osc 2 Detune 9 cents, Filter Cutoff 500 Hz, Filter Env Amount 55 %, Filter Env Attack 90 ms, Filter Env Decay 1.2 s",
+      "matched": true,
+      "before": null,
+      "notes": "c9a829b24e259b22ca59a3f39a6ad31d6bbaf384ef6ba6714517445ea4cceddf",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "483694633",
+            "name": "Osc 2 Volume",
+            "value": 1,
+            "says": "0.0 dB"
+          },
+          {
+            "id": "2017657612",
+            "name": "Osc 2 Detune",
+            "value": 0.14860999584197998,
+            "says": "9.0 cents"
+          },
+          {
+            "id": "1840741797",
+            "name": "Filter Cutoff",
+            "value": 0.3934425115585327,
+            "says": "500.0 Hz"
+          },
+          {
+            "id": "1226642157",
+            "name": "Filter Env Amount",
+            "value": 0.550000011920929,
+            "says": "55.0 %"
+          },
+          {
+            "id": "1233236189",
+            "name": "Filter Env Attack",
+            "value": 0.12463999539613724,
+            "says": "89.99 ms"
+          },
+          {
+            "id": "1011920517",
+            "name": "Filter Env Decay",
+            "value": 0.432669997215271,
+            "says": "1.20 s"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4f425846:53535478"
+      }
+    },
+    {
+      "sha256": "c9a829b24e259b22ca59a3f39a6ad31d6bbaf384ef6ba6714517445ea4cceddf",
+      "bytes": 453,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "78feb747312739ab912cbc8be8744eb5c1133251e0fea6928068278339306f1b",
+      "bytes": 1208491,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wide pad",
+      "alt": "Long chords fade in and overlap, with two detuned oscillators.",
+      "plugin": "OB-Xf",
+      "version": "1.1.2.726",
+      "settings": "Osc 2 Volume 0 dB, Osc 2 Detune 14 cents, Filter Cutoff 1.5 kHz, Amp Env Attack 600 ms, Amp Env Release 1.5 s, Amp Env Decay 2 s",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "483694633",
+            "name": "Osc 2 Volume",
+            "value": 1,
+            "says": "0.0 dB"
+          },
+          {
+            "id": "2017657612",
+            "name": "Osc 2 Detune",
+            "value": 0.23210999369621277,
+            "says": "14.0 cents"
+          },
+          {
+            "id": "1840741797",
+            "name": "Filter Cutoff",
+            "value": 0.5519387722015381,
+            "says": "1.5 kHz"
+          },
+          {
+            "id": "712176721",
+            "name": "Amp Env Attack",
+            "value": 0.3375699818134308,
+            "says": "600.02 ms"
+          },
+          {
+            "id": "221111070",
+            "name": "Amp Env Release",
+            "value": 0.4632899761199951,
+            "says": "1.50 s"
+          },
+          {
+            "id": "925838481",
+            "name": "Amp Env Decay",
+            "value": 0.5044599771499634,
+            "says": "2.00 s"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4f425846:53535478"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.1.2.726",
+    "tag": "v1.1.2",
+    "publishedAt": "2026-12-26",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OB-Xf",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OB-Xf.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.14",
+        "bytes": 29817606,
+        "reportedVersion": "1.1.2.726",
+        "components": [
+          {
+            "nativeId": "org.surge-synth-team.OB-Xf",
+            "name": "OB-Xf",
+            "plugin": "OB-Xf"
+          }
+        ]
+      },
+      {
+        "name": "OB-Xf.component",
+        "format": "AU",
+        "minimumMacos": "10.14",
+        "bytes": 29532884,
+        "reportedVersion": "1.1.2.726",
+        "components": [
+          {
+            "nativeId": "61756d75:4f425846:53535478",
+            "name": "OB-Xf",
+            "plugin": "OB-Xf"
+          }
+        ]
+      },
+      {
+        "name": "OB-Xf.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.14",
+        "bytes": 30124400,
+        "reportedVersion": "1.1.2.726",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb535354784f425846",
+            "name": "OB-Xf",
+            "plugin": "OB-Xf"
+          }
+        ]
+      }
+    ],
+    "data": [
+      {
+        "to": "Application Support/Surge Synth Team/OB-Xf",
+        "purpose": "Factory patches and themes"
+      }
+    ]
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [
+        {
+          "from": "ob-xf_AppSupport.pkg/Payload/Surge Synth Team/OB-Xf",
+          "to": "Application Support/Surge Synth Team/OB-Xf"
+        }
+      ],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 70662078,
+          "sha256": "44382082c240203baaff312a57453994a71106b5779036733619e38a1f6b95e0",
+          "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.1.2/ob-xf-macOS-v1.1.2.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OB-Xf.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        },
+        {
+          "bundle": "OB-Xf.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        },
+        {
+          "bundle": "OB-Xf.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/surge-synthesizer/OB-Xf",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/surge-synthesizer/OB-Xf"
+      }
+    ]
+  }
+}

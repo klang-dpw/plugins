@@ -4,15 +4,15 @@
 
 **An 8-bit distortion where you flip or silence each bit by hand.**
 
-![A beige computer case front with a floppy drive, a coloured badge, a power switch and a display of eight digits in green, amber and red.](<1/media/window.webp>)
+![A beige computer case front with a floppy drive, a coloured badge, a power switch and a display of eight digits in green, amber and red.](<2/media/window.webp>)
 
 *Each digit is one bit; its colour tells whether it is normal, inverted or held at zero.*
 
-![The same computer case with the display showing three pairs of white characters, labelled pre gain, post gain and blend.](<1/media/window-2.webp>)
+![The same computer case with the display showing three pairs of white characters, labelled pre gain, post gain and blend.](<2/media/window-2.webp>)
 
 *A click on the badge turns the display into gain before, gain after and blend.*
 
-![The front of a beige computer case with a floppy drive, a badge, a power switch and a row of eight glowing green digits.](<1/media/window-3.webp>)
+![The front of a beige computer case with a floppy drive, a badge, a power switch and a row of eight glowing green digits.](<2/media/window-3.webp>)
 
 *All eight digits in green: no bit is changed yet.*
 
@@ -24,9 +24,9 @@ Click the badge for gain before and after and a blend with the clean signal. The
 
 ## Hear it
 
-- **Dry drums**: [without it](<1/media/dry-drums-before.flac>), [with it](<1/media/dry-drums.flac>). One inverted bit covers every hit in harsh digital noise. Set to: Bit6 2, PostGain 0.5.
-- **Synth bass**: [without it](<1/media/synth-bass-before.flac>), [with it](<1/media/synth-bass.flac>). Four bits held at zero leave the bass in coarse steps. Set to: Bit1 3, Bit2 3, Bit3 3, Bit4 3, PostGain 0.7.
-- **Piano**: [without it](<1/media/piano-before.flac>), [with it](<1/media/piano.flac>). Digital grit follows the piano, with half of the clean signal kept. Set to: Bit5 2, Blend 0.5, PostGain 0.7.
+- **Dry drums**: [without it](<2/media/dry-drums-before.flac>), [with it](<2/media/dry-drums.flac>). One inverted bit covers every hit in harsh digital noise. Set to: Bit 6 inverted, Post gain 0.5.
+- **Synth bass**: [without it](<2/media/synth-bass-before.flac>), [with it](<2/media/synth-bass.flac>). Four bits held at zero leave the bass in coarse steps. Set to: Bits 1 to 4 held at zero, Post gain 0.7.
+- **Piano**: [without it](<2/media/piano-before.flac>), [with it](<2/media/piano.flac>). Digital grit follows the piano, with half of the clean signal kept. Set to: Bit 5 inverted, Blend 0.5, Post gain 0.7.
 
 ## Good for
 
@@ -70,7 +70,7 @@ Click the badge for gain before and after and a blend with the clean signal. The
 | Looked at for what it does | A reviewer, version 1.2 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 26 MB |
-| Package | `klang/bitdos`, revision 1 |
+| Package | `klang/bitdos`, revision 2 |
 
 ## Before it is installed
 

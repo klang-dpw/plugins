@@ -1,0 +1,59 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "5bc30357afcd1902b093e02d4c817bf8a9f43f5166d283e638788cdb3e0e615e",
+      "key": "a6c1c49055158e834c5e481b6b3c255a5f4379ae62cca30f09b4134d3e01a10a",
+      "material": {
+        "name": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+        "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952",
+        "from": 0,
+        "seconds": 6.5
+      },
+      "format": "VST3",
+      "nativeId": "486f6a74477569746172416d70303033",
+      "processor": "x86_64",
+      "gains": {
+        "before": -2.689,
+        "example": -5.182
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "1faf5073d3989165e879e9e61a8b32bfe1c9e039f326524705e222d32489eb64",
+      "key": "3d231de4c5533260ff7a09491e2107b20cc07e1c78ee70d4c8ab5323ce458f58",
+      "material": {
+        "name": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+        "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952",
+        "from": 3,
+        "seconds": 6.5
+      },
+      "format": "VST3",
+      "nativeId": "486f6a74477569746172416d70303033",
+      "processor": "x86_64",
+      "gains": {
+        "before": -1.682,
+        "example": -4.494
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "b12d8a085186a736fb01881356337960d6c7a3dd605ece87c6a9e216355d0173",
+      "key": "f07219732bd6bb8422b1119d005faa8995a256bf972531fb1854034d7fd00e23",
+      "material": {
+        "name": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952.flac",
+        "sha256": "2c4c5bc47e13ecea153306fed8a3b546da77149eb5ea46541de1b38a23a29952",
+        "from": 1,
+        "seconds": 6.5
+      },
+      "format": "VST3",
+      "nativeId": "486f6a74477569746172416d70303033",
+      "processor": "x86_64",
+      "gains": {
+        "before": -2.307,
+        "example": -6.739
+      },
+      "madeWith": "klang-feed 0.3.0"
+    }
+  ]
+}

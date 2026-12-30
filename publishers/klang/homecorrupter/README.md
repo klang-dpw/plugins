@@ -4,7 +4,7 @@
 
 **Lower the sample rate, bit depth and clock speed of anything, on the fly.**
 
-![An old beige computer monitor on black, its dark screen showing the Homecorrupter title and orange sliders for sample rate, bit depth, clock speed, their speed and depth, and wet and dry.](<1/media/window.webp>)
+![An old beige computer monitor on black, its dark screen showing the Homecorrupter title and orange sliders for sample rate, bit depth, clock speed, their speed and depth, and wet and dry.](<2/media/window.webp>)
 
 *On the screen, main sliders are on the left and each one's wobble on the right.*
 
@@ -16,8 +16,8 @@ Each of the three has its own slow wave with speed and depth, so the damage can 
 
 ## Hear it
 
-- **Crushed drums**: [without it](<1/media/crushed-drums-before.flac>), [with it](<1/media/crushed-drums.flac>). The hits turn grainy and lose their clean top end. Set to: Resample rate 7999 Hz, Resolution 6 Bits %.
-- **Sagging piano**: [without it](<1/media/sagging-piano-before.flac>), [with it](<1/media/sagging-piano.flac>). The piano drops in pitch and wavers. Set to: Playback rate 75 %, Playback LFO 1 Hz, Playback LFO depth 60 %.
+- **Crushed drums**: [without it](<2/media/crushed-drums-before.flac>), [with it](<2/media/crushed-drums.flac>). The hits turn grainy and lose their clean top end. Set to: Sample rate 8 kHz, Bit depth 6 bits.
+- **Sagging piano**: [without it](<2/media/sagging-piano-before.flac>), [with it](<2/media/sagging-piano.flac>). The piano drops in pitch and wavers. Set to: Clock speed 75 %, its wobble 1 Hz, depth 60 %.
 
 ## See it
 
@@ -42,12 +42,12 @@ Each of the three has its own slow wave with speed and depth, so the damage can 
 
 | Control | What it does |
 | --- | --- |
-| Resample rate | Keeps more of the top end; lower values sound grainier. |
-| Resolution | Adds more bits for a cleaner sound; fewer bits crush it. |
-| Playback rate | Runs the clock nearer full speed; lower values drop the pitch. |
-| Playback LFO depth | Makes the playback speed wobble more widely. |
-| Wet mix | Makes the damaged signal louder. |
-| Dry mix | Brings back more of the clean signal underneath. |
+| Sample rate | Keeps more of the top end; lower values sound grainier. |
+| Bit depth | Adds more bits for a cleaner sound; fewer bits crush it. |
+| Clock speed | Runs the clock nearer full speed; lower values drop the pitch. |
+| Clock speed depth | Makes the playback speed wobble more widely. |
+| Wet | Makes the damaged signal louder. |
+| Dry | Brings back more of the clean signal underneath. |
 
 ## Facts
 
@@ -69,7 +69,7 @@ Each of the three has its own slow wave with speed and depth, so the damage can 
 | Looked at for what it does | A reviewer, version 1.2.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 9 MB |
-| Package | `klang/homecorrupter`, revision 1 |
+| Package | `klang/homecorrupter`, revision 2 |
 
 ## Without an installer
 

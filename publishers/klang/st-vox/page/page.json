@@ -61,7 +61,16 @@
   "links": {
     "website": "https://www.stokarskistudios.com",
     "manual": null,
-    "source": "https://github.com/davidstokarski/st-vox"
+    "source": "https://github.com/davidstokarski/st-vox",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=_LdMezYESKI",
+        "title": "Pitch correction, harmonies and effects are set on a vocal",
+        "by": "Stokarski Studios",
+        "language": "en",
+        "start": 915
+      }
+    ]
   },
   "pictures": [
     {
@@ -69,21 +78,21 @@
       "role": "interface",
       "alt": "The ST Vox window showing the sung notes on a pitch grid, with cards for tuning, gate, tone shaping, de-esser and EQ below.",
       "credit": "Stokarski Studios (AGPL-3.0)",
-      "caption": "Pitch correction at work on a sung line"
+      "caption": "Pitch correction at work on a sung line."
     },
     {
       "file": "window-2.webp",
       "role": "interface",
       "alt": "The harmonies page with a lead voice in the middle and four pairs of voices spread from left to right.",
       "credit": "Stokarski Studios (AGPL-3.0)",
-      "caption": "Placing the harmony voices"
+      "caption": "Placing the harmony voices."
     },
     {
       "file": "window-3.webp",
       "role": "interface",
       "alt": "The effects page with delay, reverb, modulation and doubler cards side by side.",
       "credit": "Stokarski Studios (AGPL-3.0)",
-      "caption": "Delay and reverb behind the voice"
+      "caption": "Delay and reverb behind the voice."
     }
   ],
   "sounds": [
@@ -91,6 +100,7 @@
       "title": "Sung harmonies",
       "listen": "Two more voices sing a third and a fifth above, in key.",
       "plugin": "ST Vox",
+      "settings": "Root A#, Scale Natural Minor, two harmonies on, a 3rd and a 5th up, at −5 dB",
       "set": [
         "Root=A#",
         "Scale=Natural Minor",

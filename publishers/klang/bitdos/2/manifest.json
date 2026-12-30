@@ -1,0 +1,387 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/bitdos",
+  "revision": 2,
+  "product": {
+    "name": "BitDOS",
+    "maker": "_astriid_",
+    "tagline": "An 8-bit distortion where you flip or silence each bit by hand.",
+    "summary": "For harsh, loud digital damage on drums, synths or anything else. Your sound is cut to eight bits, and each bit can be left alone, turned upside down or held at zero.",
+    "description": "Click a digit on the display to invert that bit, click again to hold it at zero, and once more to set it right. The digits to the left do far more damage than those to the right, and they are very loud.\n\nClick the badge for gain before and after and a blend with the clean signal. The floppy drive swaps between unsigned and signed numbers, which changes how the same bits break the sound.",
+    "features": [
+      "Eight bits, each normal, inverted or held at zero",
+      "Unsigned and signed modes",
+      "Gain before and after, shown in hex",
+      "Blend between clean and broken",
+      "A front panel drawn as an old computer case"
+    ],
+    "categories": [
+      "Distortion",
+      "Lo-fi",
+      "Sound design"
+    ],
+    "notes": [
+      "It can be extremely loud. Turn your monitors down and lower the post gain before you flip the left-hand bits."
+    ],
+    "goodFor": [
+      "Wrecking a drum loop on purpose",
+      "Giving a synth bass coarse digital steps",
+      "Mixing digital grit under a clean part"
+    ],
+    "controls": [
+      {
+        "name": "PreGain",
+        "does": "Drives the sound harder into the eight bits."
+      },
+      {
+        "name": "Bit8",
+        "does": "Leaves the leftmost digit alone, inverts it or holds it at zero."
+      },
+      {
+        "name": "Bit1",
+        "does": "Does the same for the rightmost digit, where the damage is smallest."
+      },
+      {
+        "name": "Blend",
+        "does": "Moves from the clean signal towards the broken one."
+      },
+      {
+        "name": "PostGain",
+        "does": "Raises the level after the damage is done."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/astriiddev/BitDOS-VST"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/astriiddev/BitDOS-VST/blob/1.2/LICENSE.txt"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Segment7 font",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "150cc1a0fa78d1a95b098e0d9673c22db6101eea5fdf6fde853ba9b08f1be5c1",
+      "bytes": 91552,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 899,
+      "height": 657,
+      "alt": "A beige computer case front with a floppy drive, a coloured badge, a power switch and a display of eight digits in green, amber and red.",
+      "caption": "Each digit is one bit; its colour tells whether it is normal, inverted or held at zero.",
+      "credit": "_astriid_ (AGPL-3.0)"
+    },
+    {
+      "sha256": "1b40283b2ebe7978e55b25d38bfc71756200eff9b9d4b51bbc1397960e97c17d",
+      "bytes": 93216,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 899,
+      "height": 657,
+      "alt": "The same computer case with the display showing three pairs of white characters, labelled pre gain, post gain and blend.",
+      "caption": "A click on the badge turns the display into gain before, gain after and blend.",
+      "credit": "_astriid_ (AGPL-3.0)"
+    },
+    {
+      "sha256": "677b527f6f29a26e39c8fb5ce323c704d50e6cd14cb42b5611765d03c03f8f1d",
+      "bytes": 67644,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 720,
+      "height": 526,
+      "alt": "The front of a beige computer case with a floppy drive, a badge, a power switch and a row of eight glowing green digits.",
+      "caption": "All eight digits in green: no bit is changed yet.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "ccc22816d270ec620e67b34a18f046d41aa2c5b13a7584085d9143aead72270a",
+      "bytes": 538261,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "92a1fb5d0042229005c09ddef843b93b44fae805cf8fa97a29ca23ba20a09e92",
+      "bytes": 599658,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry drums",
+      "alt": "One inverted bit covers every hit in harsh digital noise.",
+      "plugin": "BitDOS",
+      "version": "1.2",
+      "settings": "Bit 6 inverted, Post gain 0.5",
+      "matched": true,
+      "before": "ccc22816d270ec620e67b34a18f046d41aa2c5b13a7584085d9143aead72270a",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2039017",
+            "name": "Bit6",
+            "value": 0.5,
+            "says": "2"
+          },
+          {
+            "id": "1540195359",
+            "name": "PostGain",
+            "value": 0.25,
+            "says": "0.500"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:56656f72:4d616e75"
+      }
+    },
+    {
+      "sha256": "1f0eaa196a95c0431f68f8e0afb581ea68e9cad59b96984e38b4ea2d1acbd438",
+      "bytes": 285895,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 371520,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "0ebba5af1ad81d62458211ee4a8e73e7ecea05235f4bdd44ae918c6cc3ca1add",
+      "bytes": 541701,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 371520,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Synth bass",
+      "alt": "Four bits held at zero leave the bass in coarse steps.",
+      "plugin": "BitDOS",
+      "version": "1.2",
+      "settings": "Bits 1 to 4 held at zero, Post gain 0.7",
+      "matched": true,
+      "before": "1f0eaa196a95c0431f68f8e0afb581ea68e9cad59b96984e38b4ea2d1acbd438",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2039012",
+            "name": "Bit1",
+            "value": 1,
+            "says": "3"
+          },
+          {
+            "id": "2039013",
+            "name": "Bit2",
+            "value": 1,
+            "says": "3"
+          },
+          {
+            "id": "2039014",
+            "name": "Bit3",
+            "value": 1,
+            "says": "3"
+          },
+          {
+            "id": "2039015",
+            "name": "Bit4",
+            "value": 1,
+            "says": "3"
+          },
+          {
+            "id": "1540195359",
+            "name": "PostGain",
+            "value": 0.3500000238418579,
+            "says": "0.700"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:56656f72:4d616e75"
+      }
+    },
+    {
+      "sha256": "d60a8799c6fc099cda1d0f945f3b753f750c97a66c9f0ebeb03f353f7548e59b",
+      "bytes": 473684,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Kimiko Ishizaka (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "db6d6ff734842491a072329679a66e084a97c2d14093687d6208abda4ede495a",
+      "bytes": 882039,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Piano",
+      "alt": "Digital grit follows the piano, with half of the clean signal kept.",
+      "plugin": "BitDOS",
+      "version": "1.2",
+      "settings": "Bit 5 inverted, Blend 0.5, Post gain 0.7",
+      "matched": true,
+      "before": "d60a8799c6fc099cda1d0f945f3b753f750c97a66c9f0ebeb03f353f7548e59b",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2039016",
+            "name": "Bit5",
+            "value": 0.5,
+            "says": "2"
+          },
+          {
+            "id": "63285297",
+            "name": "Blend",
+            "value": 0.25,
+            "says": "0.500"
+          },
+          {
+            "id": "1540195359",
+            "name": "PostGain",
+            "value": 0.3500000238418579,
+            "says": "0.700"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:56656f72:4d616e75"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.2",
+    "tag": "1.2",
+    "publishedAt": "2024-07-21",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "BitDOS",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "BitDOS.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 12820847,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "61756678:56656f72:4d616e75",
+            "name": "BitDOS",
+            "plugin": "BitDOS"
+          }
+        ]
+      },
+      {
+        "name": "BitDOS.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 12898707,
+        "reportedVersion": "1.0.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4d616e7556656f72",
+            "name": "BitDOS",
+            "plugin": "BitDOS"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "pkg",
+          "bytes": 21068608,
+          "sha256": "9c7f9c38645505aedb0ffe65a5869d34f59ded8f7965f46317602ea85afb4983",
+          "url": "https://github.com/astriiddev/BitDOS-VST/releases/download/1.2/BitDOS_macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "BitDOS.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "BitDOS.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.2",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/astriiddev/BitDOS-VST",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/astriiddev/BitDOS-VST"
+      }
+    ]
+  }
+}

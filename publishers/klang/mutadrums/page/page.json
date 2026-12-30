@@ -104,6 +104,7 @@
       "title": "Dusty head nod",
       "listen": "The kit plays its own groove, with no keys to follow.",
       "program": "Hip Hop Boom Bap 90s",
+      "settings": "Hip Hop Boom Bap 90s, own tempo of 92 BPM",
       "set": [
         "Sync To Host=Off",
         "Internal BPM=92.0 BPM"
@@ -117,6 +118,7 @@
       "title": "Deep dub pulse",
       "listen": "Another kit and groove, shifting a little by chance.",
       "program": "Techno Dub Subspace",
+      "settings": "Techno Dub Subspace, own tempo of 122 BPM, Topo Chaos 25 %",
       "set": [
         "Sync To Host=Off",
         "Internal BPM=122.0 BPM",

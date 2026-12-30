@@ -4,11 +4,11 @@
 
 **An equalizer for cutting that gives back a little warmth.**
 
-![A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.](<5/media/window.webp>)
+![A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.](<6/media/window.webp>)
 
-*Each band has its cut knob on top; the needle shows the harmonics added.*
+*The Full view: each band has its cut knob on top, and the needle shows the harmonics added.*
 
-![The same equalizer in black, with cream knobs and a lit needle meter at the right.](<5/media/maker.webp>)
+![The same equalizer in black, with cream knobs and a lit needle meter at the right.](<6/media/maker.webp>)
 
 *It also comes in black.*
 
@@ -20,8 +20,8 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 
 ## Hear it
 
-- **Boomy bass**: [without it](<5/media/boomy-bass-before.flac>), [with it](<5/media/boomy-bass.flac>). The boom thins out, with warm overtones given back. Set to: Low Freq 250 Hz, Low Cut Amount -12 dB, Harmonics 200 %. Recorded with version 1.2.1.
-- **Boxy voice**: [without it](<5/media/boxy-voice-before.flac>), [with it](<5/media/boxy-voice.flac>). The boxy middle of the voice is turned down. Set to: Mid Cut Amount -10 dB, Harmonics 150 %. Recorded with version 1.2.1.
+- **Boomy bass**: [without it](<6/media/boomy-bass-before.flac>), [with it](<6/media/boomy-bass.flac>). The boom thins out, with warm overtones given back. Set to: Low Freq 250 Hz, Low Cut Amount -12 dB, Harmonics 200 %.
+- **Boxy voice**: [without it](<6/media/boxy-voice-before.flac>), [with it](<6/media/boxy-voice.flac>). The boxy middle of the voice is turned down. Set to: Mid Cut Amount -10 dB, Harmonics 150 %.
 
 ## Good for
 
@@ -65,7 +65,7 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 | Newer versions are looked for at | [github.com/Osamuyuu/kanna](<https://github.com/Osamuyuu/kanna>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/kanna`, revision 5 |
+| Package | `klang/kanna`, revision 6 |
 
 ## Before it is installed
 
@@ -73,7 +73,8 @@ A lever adds the gentle colour of a tube stage to everything that passes. The ne
 
 ## Good to know
 
-- The help line at the bottom of the window is in Korean only. The labels are in English.
+- It opens in a Simple view. The boosts, the Harmonics knob and the Tube lever are only in Full.
+- The labels are in English. The help line, and the explanations under the labels in the Simple view, are in Korean only.
 - The maker tests the Mac version automatically, not by hand in a music program.
 
 ## Without an installer

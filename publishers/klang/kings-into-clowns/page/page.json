@@ -76,9 +76,9 @@
     {
       "file": "more-1.webp",
       "role": "interface",
-      "alt": "A dark blue window with rows of round knobs, a pattern of dots, and a square pad with two patches on it.",
+      "alt": "A dark blue window with rows of round knobs, a pattern of dots, and a square pad with corners A to D, two of them lit.",
       "credit": "mtyas (MIT)",
-      "caption": "The Workshop view has a pattern that plays itself and a pad that blends two patches."
+      "caption": "The Workshop view has a pattern that plays itself and a pad that blends four patches."
     }
   ],
   "sounds": [

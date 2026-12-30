@@ -1,0 +1,329 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/monarch-of-tone",
+  "revision": 2,
+  "product": {
+    "name": "Monarch of Tone",
+    "maker": "Leigh Pierce",
+    "tagline": "Two stacked overdrives in one, from clean boost to thick drive.",
+    "summary": "For guitar that moves from a gentle push to a full, saturated sound. Two channels run one into the other, each with its own drive, tone, presence, clipping mode and bypass.",
+    "description": "Each channel can be a clean boost, a soft overdrive or a harder distortion. One channel is voiced for more gain than the other, so using both together covers a wide range without reaching for another plugin.\n\nThe maker modelled it from the schematic of a boutique two-channel pedal and checked it against captures of a real unit. A supply setting of 9, 12 or 18 volts changes the headroom, mostly in boost mode. Input and output trims can be locked together.",
+    "features": [
+      "Two channels in series, each with its own footswitch",
+      "Boost, overdrive and distortion modes on both",
+      "Volume, drive, tone and presence per channel",
+      "9, 12 or 18 volt headroom",
+      "Five factory presets",
+      "Oversampling from 1x to 8x"
+    ],
+    "categories": [
+      "Guitar",
+      "Distortion",
+      "Saturation"
+    ],
+    "notes": [
+      "Overdrive mode at high oversampling takes noticeably more processor than boost."
+    ],
+    "goodFor": [
+      "A clean guitar that needs a gentle push",
+      "Rhythm parts that want some crunch",
+      "Stacking two drives for thick lead sounds",
+      "Going from boost to distortion in one place"
+    ],
+    "controls": [
+      {
+        "name": "Drive Red",
+        "does": "Adds more drive on the red channel."
+      },
+      {
+        "name": "Drive Yellow",
+        "does": "Adds more drive on the yellow channel."
+      },
+      {
+        "name": "Clipping Red",
+        "does": "Chooses boost, overdrive or distortion for the red channel."
+      },
+      {
+        "name": "Clipping Yellow",
+        "does": "Chooses boost, overdrive or distortion for the yellow channel."
+      },
+      {
+        "name": "Tone Red",
+        "does": "Makes the red channel brighter."
+      },
+      {
+        "name": "Tone Yellow",
+        "does": "Makes the yellow channel brighter."
+      },
+      {
+        "name": "Volume Red",
+        "does": "Makes the red channel louder."
+      },
+      {
+        "name": "Volume Yellow",
+        "does": "Makes the yellow channel louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tehguitarist/Monarch-of-Tone"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/tehguitarist/Monarch-of-Tone/blob/v1.4.3/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "f072fbaef4c872dfefd263d5e74f81ee302ae4cb673307f299ca9e5799ca989a",
+      "bytes": 248872,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1832,
+      "height": 1064,
+      "alt": "A wide purple pedal with an eight-pointed gold star in the middle, mirrored sets of black knobs and mode switches on each side, a yellow and a red light and two footswitches. Meters stand at either side.",
+      "caption": "Each half is one channel, with volume, drive, tone, presence and a three-way mode switch.",
+      "credit": "Leigh Pierce (AGPL-3.0)"
+    },
+    {
+      "sha256": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "bytes": 266252,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "d77d523ac65fbc9b064f64086362aca56067f65a86bdc36b4b3ff56aaf0a2549",
+      "bytes": 376862,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Stacked overdrive",
+      "alt": "The clean notes thicken and break up.",
+      "plugin": "Monarch of Tone",
+      "version": "1.4.3",
+      "settings": "Drive Red 0.75, Drive Yellow 0.7",
+      "matched": true,
+      "before": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "780643420",
+            "name": "Drive Red",
+            "value": 0.75,
+            "says": "0.7500000"
+          },
+          {
+            "id": "1248450761",
+            "name": "Drive Yellow",
+            "value": 0.699999988079071,
+            "says": "0.7000000"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4d6f6e31:4c655031"
+      }
+    },
+    {
+      "sha256": "3a3fbae871676712848e2629f5b139deb8adb9f15eab96bedd20f10c6f361fc9",
+      "bytes": 296925,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 312000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Gentle push",
+      "alt": "One channel on boost adds a little edge to the clean notes.",
+      "plugin": "Monarch of Tone",
+      "version": "1.4.3",
+      "settings": "Clipping Red Boost, Drive Red 0.15, Tone Red 0.55, Volume Red 0.55, Bypass Yellow On",
+      "matched": true,
+      "before": "91e995b90717bffcb8d193e8adec58023c79f44add02e2655e197759104c6853",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "750520018",
+            "name": "Clipping Red",
+            "value": 0,
+            "says": "Boost"
+          },
+          {
+            "id": "780643420",
+            "name": "Drive Red",
+            "value": 0.15000000596046448,
+            "says": "0.1500000"
+          },
+          {
+            "id": "1129138244",
+            "name": "Tone Red",
+            "value": 0.550000011920929,
+            "says": "0.5500000"
+          },
+          {
+            "id": "595243500",
+            "name": "Volume Red",
+            "value": 0.550000011920929,
+            "says": "0.5500000"
+          },
+          {
+            "id": "1603477419",
+            "name": "Bypass Yellow",
+            "value": 1,
+            "says": "On"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:4d6f6e31:4c655031"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.4.3",
+    "tag": "v1.4.3",
+    "publishedAt": "2026-11-24",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Monarch of Tone",
+        "kind": "effect",
+        "presets": {
+          "count": 5,
+          "names": [
+            "Blues",
+            "High Gain",
+            "Rhythm Crunch",
+            "Edge-of-Breakup",
+            "Fuzz"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Monarch of Tone.component",
+        "format": "AU",
+        "minimumMacos": "10.13",
+        "bytes": 5755241,
+        "reportedVersion": "1.4.3",
+        "components": [
+          {
+            "nativeId": "61756678:4d6f6e31:4c655031",
+            "name": "Monarch of Tone",
+            "plugin": "Monarch of Tone"
+          }
+        ]
+      },
+      {
+        "name": "Monarch of Tone.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 5785393,
+        "reportedVersion": "1.4.3",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4c6550314d6f6e31",
+            "name": "Monarch of Tone",
+            "plugin": "Monarch of Tone"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 5377969,
+          "sha256": "bb21e0469d08e9f5cec1fcf3045e2fd3c5a87287a26d5ec29f093660cf71c249",
+          "url": "https://github.com/tehguitarist/Monarch-of-Tone/releases/download/v1.4.3/Monarch-of-Tone-1.4.3-macOS-Intel.zip"
+        },
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 4899353,
+          "sha256": "e6004341308afef5ae55e52b964cda972f03e18405c85baa66fd21afaceed50a",
+          "url": "https://github.com/tehguitarist/Monarch-of-Tone/releases/download/v1.4.3/Monarch-of-Tone-1.4.3-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Monarch of Tone.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        },
+        {
+          "bundle": "Monarch of Tone.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.4.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tehguitarist/Monarch-of-Tone",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tehguitarist/Monarch-of-Tone"
+      }
+    ]
+  }
+}

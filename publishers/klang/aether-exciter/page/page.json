@@ -57,7 +57,16 @@
   "links": {
     "website": null,
     "manual": null,
-    "source": "https://github.com/cva-labs/aetherexciter"
+    "source": "https://github.com/cva-labs/aetherexciter",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=fntsw_NL0W8",
+        "title": "Both channels' knobs are turned and explained while audio runs",
+        "by": "Chrysovalantis Nikolaou",
+        "language": "en",
+        "start": 138
+      }
+    ]
   },
   "pictures": [
     {

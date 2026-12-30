@@ -4,15 +4,15 @@
 
 **A synth whose waveform wanders a little with every cycle.**
 
-![A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.](<6/media/window.webp>)
+![A cream window with rounded panels in blue, pink, green, purple and yellow: a waveform with green points at top left, a field with one orange dot at top right and large knobs below.](<7/media/window.webp>)
 
 *Watch the points of the waveform; the dot in the pink field sets how far they drift.*
 
-![A colourful window with a grid: sources such as LFO, envelope and velocity on the left, targets along the top, dots where they meet.](<6/media/more-1.webp>)
+![A colourful window with a grid: sources such as LFO, envelope and velocity on the left, targets along the top, dots where they meet.](<7/media/more-1.webp>)
 
 *What moves what: put a dot where a source meets a target.*
 
-![Six small copies of the window in different colours, from sky blue to dark, white, orange and purple.](<6/media/more-2.webp>)
+![Six small copies of the window in different colours, from sky blue to dark, white, orange and purple.](<7/media/more-2.webp>)
 
 *Six colour themes come with it.*
 
@@ -24,8 +24,8 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 
 ## Hear it
 
-- **Breathing pad**: [listen](<6/media/breathing-pad.flac>), [the notes](<6/media/breathing-pad.mid>). The tone shifts slightly while each chord is held. Set to: Attack 600 ms, Release 3 s, Evolution 55%. Recorded with version 1.2.2.
-- **Breaking apart**: [listen](<6/media/breaking-apart.flac>), [the notes](<6/media/breaking-apart.mid>). A held fifth roughens as the wave wanders further. Set to: Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy. Recorded with version 1.2.2.
+- **Breathing pad**: [listen](<7/media/breathing-pad.flac>), [the notes](<7/media/breathing-pad.mid>). The tone shifts slightly while each chord is held. Set to: Attack 600 ms, Release 3 s, Evolution 55%.
+- **Breaking apart**: [listen](<7/media/breaking-apart.flac>), [the notes](<7/media/breaking-apart.mid>). A held fifth roughens as the wave wanders further. Set to: Time drift 70%, Amplitude drift 70%, Evolution 80%, Probability Cauchy.
 
 ## See it
 
@@ -44,7 +44,7 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 - A waveform that keeps changing
 - Several kinds of chance and chaos
 - Second oscillator, bending the first in seven ways
-- Modulation grid, seven by fourteen
+- Modulation grid, seven by fifteen
 - Drone beside sixteen voices
 - Five effects
 
@@ -79,7 +79,7 @@ A second wave can bend the first one. The modulation page moves nearly everythin
 | Newer versions are looked for at | [github.com/SpacekidLabs/gendy](<https://github.com/SpacekidLabs/gendy>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 20 MB |
-| Package | `klang/gendy`, revision 6 |
+| Package | `klang/gendy`, revision 7 |
 
 ## Good to know
 

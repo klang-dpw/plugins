@@ -27,27 +27,27 @@
     ],
     "controls": [
       {
-        "name": "Resample rate",
+        "name": "Sample rate",
         "does": "Keeps more of the top end; lower values sound grainier."
       },
       {
-        "name": "Resolution",
+        "name": "Bit depth",
         "does": "Adds more bits for a cleaner sound; fewer bits crush it."
       },
       {
-        "name": "Playback rate",
+        "name": "Clock speed",
         "does": "Runs the clock nearer full speed; lower values drop the pitch."
       },
       {
-        "name": "Playback LFO depth",
+        "name": "Clock speed depth",
         "does": "Makes the playback speed wobble more widely."
       },
       {
-        "name": "Wet mix",
+        "name": "Wet",
         "does": "Makes the damaged signal louder."
       },
       {
-        "name": "Dry mix",
+        "name": "Dry",
         "does": "Brings back more of the clean signal underneath."
       }
     ]
@@ -78,6 +78,7 @@
     {
       "title": "Crushed drums",
       "listen": "The hits turn grainy and lose their clean top end.",
+      "settings": "Sample rate 8 kHz, Bit depth 6 bits",
       "set": [
         "Resample rate=8000 Hz",
         "Resolution=6 Bits %"
@@ -96,6 +97,7 @@
     {
       "title": "Sagging piano",
       "listen": "The piano drops in pitch and wavers.",
+      "settings": "Clock speed 75 %, its wobble 1 Hz, depth 60 %",
       "set": [
         "Playback rate=75 %",
         "Playback LFO=1.00 Hz",

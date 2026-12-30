@@ -4,7 +4,7 @@
 
 **A two-channel exciter that adds bright harmonics beside your dry sound.**
 
-![A wide black rack panel. Two rows of black knobs, one per channel, grouped as drive, filter, limiter and mix. Two white segmented meters sit on the right, with round Stereo Link and Bypass buttons at the far right.](<2/media/window.webp>)
+![A wide black rack panel. Two rows of black knobs, one per channel, grouped as drive, filter, limiter and mix. Two white segmented meters sit on the right, with round Stereo Link and Bypass buttons at the far right.](<3/media/window.webp>)
 
 *Each channel has its own row of knobs; the two meters on the right show the output.*
 
@@ -16,8 +16,12 @@ There are two rows of controls, one for each side. With Stereo Link on, the top 
 
 ## Hear it
 
-- **Solo voice**: [without it](<2/media/solo-voice-before.flac>), [with it](<2/media/solo-voice.flac>). The voice gains a bright edge above the dry sound. Set to: Tune 1 3200 Hz, Drive 1 18 dB, Mix 1 65 %, Air 1 50 %.
-- **Dry drum groove**: [without it](<2/media/dry-drum-groove-before.flac>), [with it](<2/media/dry-drum-groove.flac>). The hats and snare gain more top. Set to: Tune 1 5000 Hz, Drive 1 18 dB, Mix 1 75 %, Air 1 60 %.
+- **Solo voice**: [without it](<3/media/solo-voice-before.flac>), [with it](<3/media/solo-voice.flac>). The voice gains a bright edge above the dry sound. Set to: Tune 1 3200 Hz, Drive 1 18 dB, Mix 1 65 %, Air 1 50 %.
+- **Dry drum groove**: [without it](<3/media/dry-drum-groove-before.flac>), [with it](<3/media/dry-drum-groove.flac>). The hats and snare gain more top. Set to: Tune 1 5000 Hz, Drive 1 18 dB, Mix 1 75 %, Air 1 60 %.
+
+## See it
+
+- [Both channels' knobs are turned and explained while audio runs](<https://www.youtube.com/watch?v=fntsw_NL0W8>), by Chrysovalantis Nikolaou
 
 ## Good for
 
@@ -61,7 +65,7 @@ There are two rows of controls, one for each side. With Stereo Link on, the top 
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 10 MB |
-| Package | `klang/aether-exciter`, revision 2 |
+| Package | `klang/aether-exciter`, revision 3 |
 
 ## Before it is installed
 

@@ -20,7 +20,8 @@
       "Analog"
     ],
     "notes": [
-      "The help line at the bottom of the window is in Korean only. The labels are in English.",
+      "It opens in a Simple view. The boosts, the Harmonics knob and the Tube lever are only in Full.",
+      "The labels are in English. The help line, and the explanations under the labels in the Simple view, are in Korean only.",
       "The maker tests the Mac version automatically, not by hand in a music program."
     ],
     "goodFor": [
@@ -65,8 +66,8 @@
       "file": "window.webp",
       "role": "interface",
       "alt": "A pink rack panel with three columns marked Low, Mid and High, each with a large dark pointer knob and two small ones. At the right are a cream needle meter for harmonics, two knobs and two levers.",
-      "credit": "Klang",
-      "caption": "Each band has its cut knob on top; the needle shows the harmonics added."
+      "credit": "Osamuyuu (AGPL-3.0)",
+      "caption": "The Full view: each band has its cut knob on top, and the needle shows the harmonics added."
     },
     {
       "file": "maker.webp",

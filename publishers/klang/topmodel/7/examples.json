@@ -1,0 +1,59 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "028d1780c753972af1cb593f1b8a8f8587f37eee29e691139b94a7943a80c9af",
+      "key": "63cefc3e058bf12d6e0daabe498c45b767f660011d871163e6d660eb3ebec7c2",
+      "material": {
+        "name": "bass-growl.mid",
+        "sha256": "562c5e7c49a3cceb209c39283c8833e5cf8cbeaeb3e0cd1d8f724a02a7efef50",
+        "from": 0,
+        "seconds": 6.857142857142857
+      },
+      "format": "VST3",
+      "nativeId": "abcdef019182faeb4d74796154704d64",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -1.359
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "5829bb74697ce29220f4fc7da31cd7bc1b9d530cb074d50d00fee4cb5beb7fa5",
+      "key": "94b4517455945aeba36cbc91182aca90cf9b63d2b2656a4e71c76c4eba439c9f",
+      "material": {
+        "name": "pluck.mid",
+        "sha256": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+        "from": 0,
+        "seconds": 8.88888888888889
+      },
+      "format": "VST3",
+      "nativeId": "abcdef019182faeb4d74796154704d64",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 14.772
+      },
+      "madeWith": "klang-feed 0.3.0"
+    },
+    {
+      "sha256": "efb4dc6e933d81a369398216cbf93fca78ca301c49e5333c079670c1b0e157d0",
+      "key": "9ac9b470872f110520c6f1a9759ae6965c01b09aa63f823699ac0ec09740b293",
+      "material": {
+        "name": "flute.mid",
+        "sha256": "f49f98647f09bbf28c012a31452469b9818635c79d957e20a256d4f8e013ef39",
+        "from": 0,
+        "seconds": 8.823529411764707
+      },
+      "format": "VST3",
+      "nativeId": "abcdef019182faeb4d74796154704d64",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": 14.942
+      },
+      "madeWith": "klang-feed 0.3.0"
+    }
+  ]
+}

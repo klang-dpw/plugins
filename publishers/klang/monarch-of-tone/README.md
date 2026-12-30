@@ -4,7 +4,7 @@
 
 **Two stacked overdrives in one, from clean boost to thick drive.**
 
-![A wide purple pedal with an eight-pointed gold star in the middle, mirrored sets of black knobs and mode switches on each side, a yellow and a red light and two footswitches. Meters stand at either side.](<1/media/window.webp>)
+![A wide purple pedal with an eight-pointed gold star in the middle, mirrored sets of black knobs and mode switches on each side, a yellow and a red light and two footswitches. Meters stand at either side.](<2/media/window.webp>)
 
 *Each half is one channel, with volume, drive, tone, presence and a three-way mode switch.*
 
@@ -12,12 +12,12 @@ For guitar that moves from a gentle push to a full, saturated sound. Two channel
 
 Each channel can be a clean boost, a soft overdrive or a harder distortion. One channel is voiced for more gain than the other, so using both together covers a wide range without reaching for another plugin.
 
-The maker modelled it from the schematic of a sought-after boutique two-channel pedal and checked it against captures of a real unit. A supply setting of 9, 12 or 18 volts changes the headroom, mostly in boost mode. Input and output trims can be locked together.
+The maker modelled it from the schematic of a boutique two-channel pedal and checked it against captures of a real unit. A supply setting of 9, 12 or 18 volts changes the headroom, mostly in boost mode. Input and output trims can be locked together.
 
 ## Hear it
 
-- **Stacked overdrive**: [without it](<1/media/gentle-push-before.flac>), [with it](<1/media/stacked-overdrive.flac>). The clean notes thicken and break up. Set to: Drive Red 0.75, Drive Yellow 0.7.
-- **Gentle push**: [without it](<1/media/gentle-push-before.flac>), [with it](<1/media/gentle-push.flac>). One channel on boost adds a little edge to the clean notes. Set to: Clipping Red Boost, Drive Red 0.15, Tone Red 0.55, Volume Red 0.55, Bypass Yellow On.
+- **Stacked overdrive**: [without it](<2/media/gentle-push-before.flac>), [with it](<2/media/stacked-overdrive.flac>). The clean notes thicken and break up. Set to: Drive Red 0.75, Drive Yellow 0.7.
+- **Gentle push**: [without it](<2/media/gentle-push-before.flac>), [with it](<2/media/gentle-push.flac>). One channel on boost adds a little edge to the clean notes. Set to: Clipping Red Boost, Drive Red 0.15, Tone Red 0.55, Volume Red 0.55, Bypass Yellow On.
 
 ## Good for
 
@@ -65,7 +65,7 @@ The maker modelled it from the schematic of a sought-after boutique two-channel 
 | Looked at for what it does | A reviewer, version 1.4.3 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 12 MB |
-| Package | `klang/monarch-of-tone`, revision 1 |
+| Package | `klang/monarch-of-tone`, revision 2 |
 
 ## Good to know
 

@@ -66,7 +66,7 @@
     {
       "file": "window.webp",
       "role": "interface",
-      "alt": "A dark grey window with four panels of coloured knobs, one in each corner, around a black screen where four glowing stars surround a grid and a small ring. Rows of larger knobs and buttons run along the bottom.",
+      "alt": "A dark grey window with four panels of coloured knobs, one in each corner, around a black screen where four coloured stars surround a grid and a small ring. Rows of larger knobs and buttons run along the bottom.",
       "credit": "Klang",
       "caption": "Four reverbs sit in the corners; drag the ring on the middle screen to move between them."
     },

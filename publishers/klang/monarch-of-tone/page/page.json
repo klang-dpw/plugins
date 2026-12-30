@@ -5,7 +5,7 @@
     "maker": "Leigh Pierce",
     "tagline": "Two stacked overdrives in one, from clean boost to thick drive.",
     "summary": "For guitar that moves from a gentle push to a full, saturated sound. Two channels run one into the other, each with its own drive, tone, presence, clipping mode and bypass.",
-    "description": "Each channel can be a clean boost, a soft overdrive or a harder distortion. One channel is voiced for more gain than the other, so using both together covers a wide range without reaching for another plugin.\n\nThe maker modelled it from the schematic of a sought-after boutique two-channel pedal and checked it against captures of a real unit. A supply setting of 9, 12 or 18 volts changes the headroom, mostly in boost mode. Input and output trims can be locked together.",
+    "description": "Each channel can be a clean boost, a soft overdrive or a harder distortion. One channel is voiced for more gain than the other, so using both together covers a wide range without reaching for another plugin.\n\nThe maker modelled it from the schematic of a boutique two-channel pedal and checked it against captures of a real unit. A supply setting of 9, 12 or 18 volts changes the headroom, mostly in boost mode. Input and output trims can be locked together.",
     "features": [
       "Two channels in series, each with its own footswitch",
       "Boost, overdrive and distortion modes on both",

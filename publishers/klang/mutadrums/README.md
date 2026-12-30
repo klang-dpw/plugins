@@ -4,19 +4,19 @@
 
 **A drum machine that keeps finding new grooves.**
 
-![A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.](<6/media/window.webp>)
+![A dark window with eight coloured drum pads along the top, a square pattern map at the left, a red kick waveform in the middle and EQ, drive and compressor curves below.](<7/media/window.webp>)
 
 *Drag the point on the map at the left to change the groove; the pads are on top.*
 
-![A dark window with eight coloured mixer channels, faders and level meters.](<6/media/more-1.webp>)
+![A dark window with eight coloured mixer channels, faders and level meters.](<7/media/more-1.webp>)
 
 *The mixer, with a channel for each of eight drums.*
 
-![A dark window with a grid of steps, coloured where a drum plays.](<6/media/more-2.webp>)
+![A dark window with a grid of steps, coloured where a drum plays.](<7/media/more-2.webp>)
 
 *Steps can be set by hand, or captured from what it made up.*
 
-![A dark window with a blue delay display and a purple reverb display, each with its knobs.](<6/media/more-3.webp>)
+![A dark window with a blue delay display and a purple reverb display, each with its knobs.](<7/media/more-3.webp>)
 
 *A delay and a reverb that every drum can be sent to.*
 
@@ -28,8 +28,8 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 
 ## Hear it
 
-- **Dusty head nod**: [listen](<6/media/dusty-head-nod.flac>), [the notes](<6/media/dusty-head-nod.mid>). The kit plays its own groove, with no keys to follow. Set to: Hip Hop Boom Bap 90s, Sync To Host Off, Internal BPM 92 BPM. Recorded with version 2.2.0.
-- **Deep dub pulse**: [listen](<6/media/deep-dub-pulse.flac>), [the notes](<6/media/deep-dub-pulse.mid>). Another kit and groove, shifting a little by chance. Set to: Techno Dub Subspace, Sync To Host Off, Internal BPM 122 BPM, Topo Chaos 25%. Recorded with version 2.2.0.
+- **Dusty head nod**: [listen](<7/media/dusty-head-nod.flac>), [the notes](<7/media/dusty-head-nod.mid>). The kit plays its own groove, with no keys to follow. Set to: Hip Hop Boom Bap 90s, own tempo of 92 BPM.
+- **Deep dub pulse**: [listen](<7/media/deep-dub-pulse.flac>), [the notes](<7/media/deep-dub-pulse.mid>). Another kit and groove, shifting a little by chance. Set to: Techno Dub Subspace, own tempo of 122 BPM, Topo Chaos 25 %.
 
 ## Good for
 
@@ -79,7 +79,7 @@ Each voice has its own equalizer, drive, compressor and sends, and the pictures 
 | Newer versions are looked for at | [github.com/mtyas/mutadrums](<https://github.com/mtyas/mutadrums>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 40 MB |
-| Package | `klang/mutadrums`, revision 6 |
+| Package | `klang/mutadrums`, revision 7 |
 
 ## Before it is installed
 

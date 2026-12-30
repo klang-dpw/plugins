@@ -4,7 +4,7 @@
 
 **A unison synth whose detune comes from a famous puzzle in mathematics.**
 
-![A lime green window with dark panels: a preset selector on top, a line of zeros with a Height slider and voice displays, a Play button, chord buttons and keys, and a row of round knobs below.](<1/media/window.webp>)
+![A lime green window with dark panels: a preset selector on top, a line of zeros with a Height slider and voice displays, a Play button, chord buttons and keys, and a row of round knobs below.](<2/media/window.webp>)
 
 *The line of zeros with its Height slider is on top, above the voices, chords, keys and knobs.*
 
@@ -16,9 +16,13 @@ There is a hall, an echo timed by prime numbers, and grooves that play your held
 
 ## Hear it
 
-- **Low bell**: [listen](<1/media/low-bell.flac>), [the notes](<1/media/low-bell.mid>). Low on the line, each note rings like struck metal. Set to: Glass bell, Height 22, Groove Held.
-- **Supersaw pad**: [listen](<1/media/supersaw-pad.flac>), [the notes](<1/media/supersaw-pad.mid>). High on the line, the voices crowd into a wide supersaw. Set to: Supersaw pad.
-- **Held chord arp**: [listen](<1/media/held-chord-arp.flac>), [the notes](<1/media/held-chord-arp.mid>). Each held chord comes out as an arpeggio in tempo. Set to: Trance arp.
+- **Low bell**: [listen](<2/media/low-bell.flac>), [the notes](<2/media/low-bell.mid>). Low on the line, each note rings like struck metal. Set to: Glass bell, Height 22, Groove Held.
+- **Supersaw pad**: [listen](<2/media/supersaw-pad.flac>), [the notes](<2/media/supersaw-pad.mid>). High on the line, the voices crowd into a wide supersaw. Set to: Supersaw pad.
+- **Held chord arp**: [listen](<2/media/held-chord-arp.flac>), [the notes](<2/media/held-chord-arp.mid>). Each held chord comes out as an arpeggio in tempo. Set to: Trance arp.
+
+## See it
+
+- [Close looks at the knobs, the detune display and the presets](<https://www.youtube.com/watch?v=aLnvrP2bQ4I>), by Brumm Club
 
 ## Good for
 
@@ -68,7 +72,7 @@ There is a hall, an echo timed by prime numbers, and grooves that play your held
 | Looked at for what it does | A reviewer, version 1.0.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 21 MB |
-| Package | `klang/riemann-synth`, revision 1 |
+| Package | `klang/riemann-synth`, revision 2 |
 
 ## Good to know
 

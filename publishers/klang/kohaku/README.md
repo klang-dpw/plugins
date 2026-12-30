@@ -4,11 +4,11 @@
 
 **A compressor and limiter that adds more colour the harder it works.**
 
-![A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.](<5/media/window.webp>)
+![A pink rack panel with two cream needle meters at the top, amber knobs in a compress group and a limit group below, and small levers beside round lamps.](<6/media/window.webp>)
 
-*The left needle shows gain reduction; compressor knobs sit lower left and limiter knobs beside them.*
+*The Full view: gain reduction on the left meter, compressor knobs lower left, limiter beside them.*
 
-![The same compressor in black, with amber knobs, two lit needle meters and small switches.](<5/media/maker.webp>)
+![The same compressor in black, with amber knobs, two lit needle meters and small switches.](<6/media/maker.webp>)
 
 *The same panel in black.*
 
@@ -20,8 +20,8 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 
 ## Hear it
 
-- **Studio drums**: [without it](<5/media/studio-drums-before.flac>), [with it](<5/media/studio-drums.flac>). The hits thicken and the room comes up. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +12 dB, Drive +10 dB. Recorded with version 1.0.2.
-- **Steady voice**: [without it](<5/media/steady-voice-before.flac>), [with it](<5/media/steady-voice.flac>). Quiet words and breaths come up to the loud ones. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +10 dB, Drive +6 dB. Recorded with version 1.0.2.
+- **Studio drums**: [without it](<6/media/studio-drums-before.flac>), [with it](<6/media/studio-drums.flac>). The hits thicken and the room comes up. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +12 dB, Drive +10 dB.
+- **Steady voice**: [without it](<6/media/steady-voice-before.flac>), [with it](<6/media/steady-voice.flac>). Quiet words and breaths come up to the loud ones. Set to: Comp Threshold -42 dBFS, Comp Ratio 6:1, Comp Attack Fast, Comp Recovery 100 ms, Comp Gain +10 dB, Drive +6 dB.
 
 ## Good for
 
@@ -67,7 +67,7 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 | Newer versions are looked for at | [github.com/Osamuyuu/kohaku](<https://github.com/Osamuyuu/kohaku>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 53 MB |
-| Package | `klang/kohaku`, revision 5 |
+| Package | `klang/kohaku`, revision 6 |
 
 ## Before it is installed
 
@@ -75,7 +75,8 @@ Mix blends in the uncompressed sound, and the two channels can be tied together 
 
 ## Good to know
 
-- The help line at the bottom of the window is in Korean only. The labels are in English.
+- It opens in a Simple view. The limiter, attack, recovery, saturation switch and A/B are only in Full.
+- The labels are in English. The help line, and the explanations under the labels in the Simple view, are in Korean only.
 - The limiter lets the first moments of a sudden loud sound through. Don’t use it as a last safety stop.
 - With Mix at zero the sound is still coloured. Use the IN lever to hear the original.
 
