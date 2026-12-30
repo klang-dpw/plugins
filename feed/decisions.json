@@ -789,6 +789,22 @@
       "why": "EQ Match Amount is gone, which no knob ever drew and nothing could be matched with",
       "by": "olofd",
       "until": "2027-06-28"
+    },
+    {
+      "id": "klang/gendy",
+      "check": "works.controls",
+      "about": "GENDY (CLAP), Apple silicon",
+      "why": "Interact mode has four more choices after the three it had, so a song keeps its choice. Klang asks before it updates",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/gendy",
+      "check": "works.controls",
+      "about": "GENDY (CLAP), Intel",
+      "why": "Interact mode has four more choices after the three it had, so a song keeps its choice. Klang asks before it updates",
+      "by": "olofd",
+      "until": "2027-06-28"
     }
   ]
 }
