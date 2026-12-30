@@ -805,6 +805,54 @@
       "why": "Interact mode has four more choices after the three it had, so a song keeps its choice. Klang asks before it updates",
       "by": "olofd",
       "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tune-the-angels-plugin",
+      "check": "works.controls",
+      "about": "Tune the Angels (AU), Apple silicon",
+      "why": "Quality has a third choice after the two it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tune-the-angels-plugin",
+      "check": "works.state",
+      "about": "Tune the Angels (CLAP), Apple silicon",
+      "why": "Quality has a third choice after the two it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tune-the-angels-plugin",
+      "check": "works.state",
+      "about": "Tune the Angels (VST3), Apple silicon",
+      "why": "Quality has a third choice after the two it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tune-the-angels-plugin",
+      "check": "works.controls",
+      "about": "Tune the Angels (AU), Intel",
+      "why": "Quality has a third choice after the two it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tune-the-angels-plugin",
+      "check": "works.state",
+      "about": "Tune the Angels (CLAP), Intel",
+      "why": "Quality has a third choice after the two it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tune-the-angels-plugin",
+      "check": "works.state",
+      "about": "Tune the Angels (VST3), Intel",
+      "why": "Quality has a third choice after the two it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
     }
   ]
 }
