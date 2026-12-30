@@ -4,7 +4,7 @@
 
 **A 24 band equalizer with dynamic bands and linear phase when you need it.**
 
-![The ST EQ window with a low cut, a dynamic bell and a high shelf drawn over a live spectrum, and a panel of controls for the chosen band.](<2/media/window.webp>)
+![The ST EQ window with a low cut, a dynamic bell and a high shelf drawn over a live spectrum, and a panel of controls for the chosen band.](<3/media/window.webp>)
 
 *A vocal preset with a spectral band taming resonances*
 
@@ -16,8 +16,8 @@ You can sketch a curve, match the tone of a reference, and see where this track 
 
 ## Hear it
 
-- **Rock mix**: [without it](<2/media/rock-mix-before.flac>), [with it](<2/media/rock-mix.flac>). More weight down low and more top. Set to: Band 1 Used On, Band 1 Frequency 90 Hz, Band 1 Gain +10 dB, Band 1 Q 0.7, Band 2 Used On, Band 2 Frequency 6 kHz, Band 2 Gain +10 dB, Band 2 Q 0.5.
-- **Sung voice**: [without it](<2/media/sung-voice-before.flac>), [with it](<2/media/sung-voice.flac>). Less around 300 Hz, more around 4 kHz. Set to: Band 1 Used On, Band 1 Frequency 300 Hz, Band 1 Gain -8 dB, Band 2 Used On, Band 2 Frequency 4 kHz, Band 2 Gain +7 dB, Band 2 Q 0.7.
+- **Rock mix**: [without it](<3/media/rock-mix-before.flac>), [with it](<3/media/rock-mix.flac>). More weight down low and more top. Set to: Band 1 Used On, Band 1 Frequency 90 Hz, Band 1 Gain +10 dB, Band 1 Q 0.7, Band 2 Used On, Band 2 Frequency 6 kHz, Band 2 Gain +10 dB, Band 2 Q 0.5. Recorded with version 0.2.9.
+- **Sung voice**: [without it](<3/media/sung-voice-before.flac>), [with it](<3/media/sung-voice.flac>). Less around 300 Hz, more around 4 kHz. Set to: Band 1 Used On, Band 1 Frequency 300 Hz, Band 1 Gain -8 dB, Band 2 Used On, Band 2 Frequency 4 kHz, Band 2 Gain +7 dB, Band 2 Q 0.7. Recorded with version 0.2.9.
 
 ## Good for
 
@@ -53,9 +53,9 @@ You can sketch a curve, match the tone of a reference, and see where this track 
 | Maker | Stokarski Studios |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Effect: EQ, Dynamic EQ, Mastering, Stereo |
-| Licence | [AGPL-3.0](<https://github.com/davidstokarski/st-eq/blob/v0.2.9/LICENSE>) |
+| Licence | [AGPL-3.0](<https://github.com/davidstokarski/st-eq/blob/v0.2.10/LICENSE>) |
 | Parts under other terms | ST Shell: AGPL-3.0; JUCE 9: AGPL-3.0; Inter typeface: OFL-1.1 |
-| Version | 0.2.9, of 2026-12-27 |
+| Version | 0.2.10, of 2026-12-29 |
 | Website | [www\.stokarskistudios.com](<https://www.stokarskistudios.com>) |
 | Source | [github.com/davidstokarski/st-eq](<https://github.com/davidstokarski/st-eq>) |
 | Formats | AU, VST3 |
@@ -64,7 +64,7 @@ You can sketch a curve, match the tone of a reference, and see where this track 
 | Looked at for what it does | A reviewer, version 0.2.9 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 40 MB |
-| Package | `klang/st-eq`, revision 2 |
+| Package | `klang/st-eq`, revision 3 |
 
 ## Before it is installed
 
@@ -73,14 +73,14 @@ You can sketch a curve, match the tone of a reference, and see where this track 
 ## Good to know
 
 - Looks for a new version of itself, each time it opens. You can turn this off in its settings.
-- An early version, 0.2.9.
+- An early version, 0.2.10.
 - Linear phase and spectral bands add latency.
 - The view of other tracks works only when the host runs the ST plugins in the same process.
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `ST-EQ-0.2.9-macOS.zip` from [github.com/davidstokarski/st-eq/releases/download/v0.2.9/ST-EQ-0.2.9-macOS.zip](<https://github.com/davidstokarski/st-eq/releases/download/v0.2.9/ST-EQ-0.2.9-macOS.zip>), 17 MB<br>SHA-256 `77598d76e0eaa1c494a4dceadc25558ec497c8135a06936e75c99eea1d44d4bf`
+   - Apple silicon and Intel: `ST-EQ-0.2.10-macOS.zip` from [github.com/davidstokarski/st-eq/releases/download/v0.2.10/ST-EQ-0.2.10-macOS.zip](<https://github.com/davidstokarski/st-eq/releases/download/v0.2.10/ST-EQ-0.2.10-macOS.zip>), 17 MB<br>SHA-256 `ee09688707cf5c20ce641d11d815e1f4c8924f59044a143b295d6561b88dfd79`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `ST EQ.component` to `~/Library/Audio/Plug-Ins/Components/`
    - `ST EQ.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
@@ -90,7 +90,7 @@ You can sketch a curve, match the tone of a reference, and see where this track 
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `ST EQ.component` | ST EQ | `61756678:53746571:53744175` | 0.2.9 | By no developer (ad-hoc) |
-| `ST EQ.vst3` | ST EQ | `abcdef019182faeb5374417553746571` | 0.2.9 | By no developer (ad-hoc) |
+| `ST EQ.component` | ST EQ | `61756678:53746571:53744175` | 0.2.10 | By no developer (ad-hoc) |
+| `ST EQ.vst3` | ST EQ | `abcdef019182faeb5374417553746571` | 0.2.10 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)

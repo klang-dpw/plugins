@@ -21,7 +21,7 @@
       "Stereo"
     ],
     "notes": [
-      "An early version, 0.2.9.",
+      "An early version, 0.2.10.",
       "Linear phase and spectral bands add latency.",
       "The view of other tracks works only when the host runs the ST plugins in the same process."
     ],

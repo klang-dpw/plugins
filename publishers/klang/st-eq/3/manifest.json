@@ -1,0 +1,386 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/st-eq",
+  "revision": 3,
+  "product": {
+    "name": "ST EQ",
+    "maker": "Stokarski Studios",
+    "tagline": "A 24 band equalizer with dynamic bands and linear phase when you need it.",
+    "summary": "For shaping anything from a single voice to a whole mix. Drag bands on a large curve over a live spectrum, and let any bell, shelf or tilt band react to the level of the music.",
+    "description": "Bands can sit on the left, right, middle or sides, and cuts go from gentle to brickwall. A spectral mode works on each frequency inside a band, which tames resonances that come and go. Run it with zero latency, natural phase or linear phase.\n\nYou can sketch a curve, match the tone of a reference, and see where this track crowds others that also have ST plugins on them.",
+    "features": [
+      "Up to 24 bands with 10 shapes",
+      "Dynamic and spectral bands with external sidechain",
+      "Zero latency, natural phase and linear phase modes",
+      "Stereo, left, right, mid or side per band",
+      "EQ sketch and EQ match",
+      "Spectrum analyser that shows clashes between tracks"
+    ],
+    "categories": [
+      "EQ",
+      "Dynamic EQ",
+      "Mastering",
+      "Stereo"
+    ],
+    "notes": [
+      "An early version, 0.2.10.",
+      "Linear phase and spectral bands add latency.",
+      "The view of other tracks works only when the host runs the ST plugins in the same process."
+    ],
+    "goodFor": [
+      "Vocals with resonances that come and go",
+      "Cleaning up low end rumble on any track",
+      "Mastering moves that call for linear phase",
+      "Making room between instruments that fight"
+    ],
+    "controls": [
+      {
+        "name": "Band 1 Frequency",
+        "does": "Moves the band higher up the spectrum."
+      },
+      {
+        "name": "Band 1 Gain",
+        "does": "Boosts the band's part of the spectrum."
+      },
+      {
+        "name": "Band 1 Q",
+        "does": "Makes the band narrower."
+      },
+      {
+        "name": "Band 1 Dynamic Range",
+        "does": "Lets the band boost further as the level reacts."
+      },
+      {
+        "name": "Gain Scale",
+        "does": "Makes every band's boost and cut stronger together."
+      },
+      {
+        "name": "Output Gain",
+        "does": "Raises the level after the equalizer."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.stokarskistudios.com",
+    "manual": null,
+    "source": "https://github.com/davidstokarski/st-eq"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/davidstokarski/st-eq/blob/v0.2.10/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "ST Shell",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "JUCE 9",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "Inter typeface",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "26b110a0fd0fcaebcfeec6375a5a25b6a9ea7c88019eb2f9179bf716a82a6d29",
+      "bytes": 121346,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2000,
+      "height": 1192,
+      "alt": "The ST EQ window with a low cut, a dynamic bell and a high shelf drawn over a live spectrum, and a panel of controls for the chosen band.",
+      "caption": "A vocal preset with a spectral band taming resonances",
+      "credit": "Stokarski Studios (AGPL-3.0)"
+    },
+    {
+      "sha256": "726b400caa226f0479cc07495c1eca5c11de5c8551e05e0ec970999590951d88",
+      "bytes": 765371,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "bainmack (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "a09b19644f5295a0565d258ebdbb88bf0462f3fb49676121203b869d64c65065",
+      "bytes": 758908,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Rock mix",
+      "alt": "More weight down low and more top.",
+      "plugin": "ST EQ",
+      "version": "0.2.9",
+      "settings": "Band 1 Used On, Band 1 Frequency 90 Hz, Band 1 Gain +10 dB, Band 1 Q 0.7, Band 2 Used On, Band 2 Frequency 6 kHz, Band 2 Gain +10 dB, Band 2 Q 0.5",
+      "matched": true,
+      "before": "726b400caa226f0479cc07495c1eca5c11de5c8551e05e0ec970999590951d88",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "422693357",
+            "name": "Band 1 Used",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "422245544",
+            "name": "Band 1 Frequency",
+            "value": 0.2744346261024475,
+            "says": "90.0 Hz"
+          },
+          {
+            "id": "422259119",
+            "name": "Band 1 Gain",
+            "value": 0.6666666865348816,
+            "says": "+10.00 dB"
+          },
+          {
+            "id": "2969665",
+            "name": "Band 1 Q",
+            "value": 0.45165538787841797,
+            "says": "0.700"
+          },
+          {
+            "id": "451322508",
+            "name": "Band 2 Used",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "450874695",
+            "name": "Band 2 Frequency",
+            "value": 0.7989802360534668,
+            "says": "6.00 kHz"
+          },
+          {
+            "id": "450888270",
+            "name": "Band 2 Gain",
+            "value": 0.6666666865348816,
+            "says": "+10.00 dB"
+          },
+          {
+            "id": "2970626",
+            "name": "Band 2 Q",
+            "value": 0.40604910254478455,
+            "says": "0.500"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53746571:53744175"
+      }
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "7538c2dfad59d72439523b548bb741dd37144fa5c9d43e339ccf5e11af3d0b25",
+      "bytes": 421918,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Sung voice",
+      "alt": "Less around 300 Hz, more around 4 kHz.",
+      "plugin": "ST EQ",
+      "version": "0.2.9",
+      "settings": "Band 1 Used On, Band 1 Frequency 300 Hz, Band 1 Gain -8 dB, Band 2 Used On, Band 2 Frequency 4 kHz, Band 2 Gain +7 dB, Band 2 Q 0.7",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "422693357",
+            "name": "Band 1 Used",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "422245544",
+            "name": "Band 1 Frequency",
+            "value": 0.42481154203414917,
+            "says": "300 Hz"
+          },
+          {
+            "id": "422259119",
+            "name": "Band 1 Gain",
+            "value": 0.36666667461395264,
+            "says": "-8.00 dB"
+          },
+          {
+            "id": "451322508",
+            "name": "Band 2 Used",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "450874695",
+            "name": "Band 2 Frequency",
+            "value": 0.74833744764328,
+            "says": "4.00 kHz"
+          },
+          {
+            "id": "450888270",
+            "name": "Band 2 Gain",
+            "value": 0.6166666746139526,
+            "says": "+7.00 dB"
+          },
+          {
+            "id": "2970626",
+            "name": "Band 2 Q",
+            "value": 0.45165538787841797,
+            "says": "0.700"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:53746571:53744175"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.2.10",
+    "tag": "v0.2.10",
+    "publishedAt": "2026-12-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "ST EQ",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "ST EQ.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 19838142,
+        "reportedVersion": "0.2.10",
+        "components": [
+          {
+            "nativeId": "61756678:53746571:53744175",
+            "name": "ST EQ",
+            "plugin": "ST EQ"
+          }
+        ]
+      },
+      {
+        "name": "ST EQ.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 19882709,
+        "reportedVersion": "0.2.10",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5374417553746571",
+            "name": "ST EQ",
+            "plugin": "ST EQ"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 16864230,
+          "sha256": "ee09688707cf5c20ce641d11d815e1f4c8924f59044a143b295d6561b88dfd79",
+          "url": "https://github.com/davidstokarski/st-eq/releases/download/v0.2.10/ST-EQ-0.2.10-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "ST EQ.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "ST EQ.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.9",
+      "found": [
+        {
+          "kind": "looks-for.updates",
+          "tell": "page",
+          "what": "When its window opens it asks the maker’s website, stokarskistudios.com, for the newest version, at most every six hours, and offers a newer one at most once a day. “Check for Updates” in its settings menu turns this off for all ST plugins.",
+          "details": {
+            "off": "in-settings",
+            "often": "at-start",
+            "when": "by-default"
+          }
+        }
+      ]
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/davidstokarski/st-eq",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/davidstokarski/st-eq"
+      }
+    ]
+  }
+}
