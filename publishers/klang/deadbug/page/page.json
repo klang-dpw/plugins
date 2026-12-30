@@ -8,10 +8,10 @@
     "description": "Pick a filter board, play, and then get your hands in it. Drag a part to change its value, join two points with a new part, swap a transistor for another or cut something out. One button puts it all back as it was drawn.\n\nYou can watch the circuit as a flat bench, in 3D or as a schematic. There are boards of its own, boards that follow classic synths, four pedals, and a board you can write yourself as text. Supply voltage, temperature and part tolerance are controls too.",
     "features": [
       "Filter, mixer, amplifier and pedals solved part by part",
-      "Five boards of its own and twenty-one after classic synths",
+      "Five boards of its own and twenty-six after real instruments",
       "Bench, 3D and schematic views you can edit",
       "Write your own circuit as text",
-      "75 sounds and your own presets",
+      "85 sounds and your own presets",
       "Oscillators, envelopes, chorus, echo and room"
     ],
     "categories": [

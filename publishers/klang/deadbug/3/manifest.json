@@ -1,0 +1,365 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/deadbug",
+  "revision": 3,
+  "product": {
+    "name": "Deadbug",
+    "maker": "Nyegaard",
+    "tagline": "An eight-voice synth whose circuits you can solder and cut while you play.",
+    "summary": "For leads, basses and strange noises from circuits you can take apart. The filter, mixer and amplifier are worked out part by part, so moving or removing a resistor changes what you hear.",
+    "description": "Pick a filter board, play, and then get your hands in it. Drag a part to change its value, join two points with a new part, swap a transistor for another or cut something out. One button puts it all back as it was drawn.\n\nYou can watch the circuit as a flat bench, in 3D or as a schematic. There are boards of its own, boards that follow classic synths, four pedals, and a board you can write yourself as text. Supply voltage, temperature and part tolerance are controls too.",
+    "features": [
+      "Filter, mixer, amplifier and pedals solved part by part",
+      "Five boards of its own and twenty-six after real instruments",
+      "Bench, 3D and schematic views you can edit",
+      "Write your own circuit as text",
+      "85 sounds and your own presets",
+      "Oscillators, envelopes, chorus, echo and room"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "Analog",
+      "Sound design"
+    ],
+    "notes": [
+      "Heavy on the processor, more so with many voices or with Steps set to Fine. On an Intel Mac it needs a processor from about 2014 or newer.",
+      "An early version. The boards have not been compared with the hardware they follow, and the Mac build has had little testing in real hosts."
+    ],
+    "goodFor": [
+      "Basses and leads with a filter that bites back",
+      "Experiments with a circuit you change while it plays",
+      "Unstable and chaotic textures for sound design",
+      "Learning what the parts in a synth filter do"
+    ],
+    "controls": [
+      {
+        "name": "Circuit",
+        "does": "Swaps the filter board the sound runs through."
+      },
+      {
+        "name": "Cutoff",
+        "does": "Opens the filter and makes the sound brighter."
+      },
+      {
+        "name": "Resonance",
+        "does": "Makes the filter ring more strongly around its cutoff."
+      },
+      {
+        "name": "Drive",
+        "does": "Pushes the signal harder into the circuit."
+      },
+      {
+        "name": "Envelope to cutoff",
+        "does": "Sets how far each note's envelope moves the filter."
+      },
+      {
+        "name": "Supply",
+        "does": "Raises the voltage that feeds the circuit."
+      },
+      {
+        "name": "Pedal",
+        "does": "Puts one of four effect pedals after the synth."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Nyegaard/rosin-family",
+    "manual": null,
+    "source": "https://github.com/Nyegaard/rosin-family"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Nyegaard/rosin-family/blob/v0.4.0/LICENSE",
+      "https://github.com/Nyegaard/rosin-family/blob/v0.4.0/LICENSES/GPL-3.0-or-later.txt",
+      "https://github.com/Nyegaard/rosin-family/blob/v0.4.0/LICENSES/MIT-yocto_tr808_ngspice.txt",
+      "https://github.com/Nyegaard/rosin-family/blob/v0.4.0/NOTICE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "drawing and 3D code after Kelvin",
+        "licence": "GPL-3.0-or-later"
+      },
+      {
+        "name": "Bobbin circuit deck",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "3e77b0bca134177f1d03eb33a2dbe96f8f66840a0717556ba63ce52f0ee7e530",
+      "bytes": 223630,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1209,
+      "alt": "A dark teal synth window with a copper circuit board seen in depth, glowing joints and a yellow probe. A green scope and an orange filter curve stand at the right, rows of knobs and a keyboard below.",
+      "caption": "The board in depth, with the scope and the filter curve at the right and knobs below.",
+      "credit": "Nyegaard (AGPL-3.0)"
+    },
+    {
+      "sha256": "6fa9628ded5fb1a1e9de8cae1f79cdf90e82b6f37b319c7d3d425781bf0e763e",
+      "bytes": 189270,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1209,
+      "alt": "A flat view of a brown circuit board with parts and red, yellow and green wires across it, a green scope and filter curve at the right, knobs for modulation and effects and a keyboard.",
+      "caption": "Coloured wires added across the bench change the circuit; effect knobs sit below.",
+      "credit": "Nyegaard (AGPL-3.0)"
+    },
+    {
+      "sha256": "8ea02fca9115ff5e6b22543c437da91dabb9a281dcef209fd311dbc9c118223a",
+      "bytes": 91972,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1209,
+      "alt": "A black schematic of resistors, diodes, amplifiers and transistors in green and grey lines, a tray of part symbols at the left and a keyboard along the bottom.",
+      "caption": "The schematic view, with a tray of parts at the left to build with.",
+      "credit": "Nyegaard (AGPL-3.0)"
+    },
+    {
+      "sha256": "5e98f621389ee3c5bdd4b0883c79e510c4123ecd65fec883ab41734c328843d3",
+      "bytes": 310469,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 470204,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Copper bass",
+      "alt": "A bass line shaped by the circuit's filter.",
+      "plugin": "Deadbug",
+      "version": "0.2.0",
+      "settings": "Copper Bass",
+      "matched": true,
+      "before": null,
+      "notes": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "start": {
+        "program": "Copper Bass",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44627567:526f736e"
+      }
+    },
+    {
+      "sha256": "243fdb72f86922a2e5850daec1cafe06687d93a16a9d2999ef92d90a9c3df634",
+      "bytes": 240,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "9f484f1888465a201295095d54e3981b6a2370e6296648fc7529a0fc4e64bd0c",
+      "bytes": 598525,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Solder lead",
+      "alt": "A melody played on a singing lead sound.",
+      "plugin": "Deadbug",
+      "version": "0.2.0",
+      "settings": "Solder Lead",
+      "matched": true,
+      "before": null,
+      "notes": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "start": {
+        "program": "Solder Lead",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44627567:526f736e"
+      }
+    },
+    {
+      "sha256": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "bytes": 151,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "6862fdf29c7778448b742bdcfbaf9f70a759b35fddd97c6558500190976e90d8",
+      "bytes": 525227,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Slow dawn",
+      "alt": "Long chords, held one after another.",
+      "plugin": "Deadbug",
+      "version": "0.2.0",
+      "settings": "Slow Dawn",
+      "matched": true,
+      "before": null,
+      "notes": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "start": {
+        "program": "Slow Dawn",
+        "set": [],
+        "format": "AU",
+        "nativeId": "61756d75:44627567:526f736e"
+      }
+    },
+    {
+      "sha256": "171c134b3d2154f1bf5aea7bb98639603f7b577d5b0175706a152aff2cef0275",
+      "bytes": 197,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.4.0",
+    "tag": "v0.4.0",
+    "publishedAt": "2026-12-29",
+    "notes": null,
+    "askFirst": "There are five more circuits. Songs that automate the Circuit knob will land on other circuits than before. Songs that stay on one circuit keep it.",
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Deadbug",
+        "kind": "instrument",
+        "presets": {
+          "count": 75,
+          "names": [
+            "Fresh Board",
+            "Copper Bass",
+            "Brass Tacks",
+            "Solder Lead",
+            "Kettle",
+            "Four Boards Wide",
+            "Slow Dawn",
+            "Rubber Band",
+            "Rubber Burning",
+            "Bounce House",
+            "Scream Test",
+            "Tin Mouth",
+            "Frost on Wires",
+            "Hothouse",
+            "Twelve Hundred Volts",
+            "Glass Flute",
+            "Chapel Organ",
+            "One Clear Tone",
+            "Growl Below",
+            "Double Scroll",
+            "Taken by the Hand",
+            "Nearly Flat",
+            "Left in the Snow",
+            "Box of Leftovers"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Deadbug.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 26520432,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "61756d75:44627567:526f736e",
+            "name": "Deadbug",
+            "plugin": "Deadbug"
+          }
+        ]
+      },
+      {
+        "name": "Deadbug.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 27095633,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb526f736e44627567",
+            "name": "Deadbug",
+            "plugin": "Deadbug"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 28685220,
+          "sha256": "af5a9d9437f3a7388351da8782b70177310d12379e0bda01640207954ff2aa22",
+          "url": "https://github.com/Nyegaard/rosin-family/releases/download/v0.4.0/Deadbug-Mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Deadbug.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Deadbug.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Nyegaard/rosin-family",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Nyegaard/rosin-family"
+      }
+    ]
+  }
+}
