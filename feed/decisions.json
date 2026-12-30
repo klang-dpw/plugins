@@ -1,6 +1,35 @@
 {
   "format": "klang-decisions/1",
-  "paused": [],
+  "paused": [
+    {
+      "id": "klang/tew03",
+      "revision": 3,
+      "way": "maker",
+      "since": "2026-12-30T19:20:27Z",
+      "reason": "Version 0.0.11 can crash your DAW. Go back to 0.0.9 if you have it, or wait for the next version."
+    },
+    {
+      "id": "klang/tew03",
+      "revision": 3,
+      "way": "feed",
+      "since": "2026-12-30T19:20:27Z",
+      "reason": "Version 0.0.11 can crash your DAW. Go back to 0.0.9 if you have it, or wait for the next version."
+    },
+    {
+      "id": "klang/tew03",
+      "revision": 3,
+      "way": "package",
+      "since": "2026-12-30T19:20:27Z",
+      "reason": "Version 0.0.11 can crash your DAW. Go back to 0.0.9 if you have it, or wait for the next version."
+    },
+    {
+      "id": "klang/tew03",
+      "revision": 3,
+      "way": "source",
+      "since": "2026-12-30T19:20:27Z",
+      "reason": "Version 0.0.11 can crash your DAW. Go back to 0.0.9 if you have it, or wait for the next version."
+    }
+  ],
   "resumed": [
     {
       "id": "klang/harmonic-compressor",
