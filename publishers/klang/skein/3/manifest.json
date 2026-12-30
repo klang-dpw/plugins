@@ -1,0 +1,370 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/skein",
+  "revision": 3,
+  "product": {
+    "name": "Skein",
+    "maker": "Dawn Cairn Studio",
+    "tagline": "Bowed, struck and plucked strings with twelve more ringing behind them.",
+    "summary": "For string tones that hum on after you play, from wooden and warm to glassy and strange. Blend a bow, a felt hammer and a pick, and let a second set of strings answer in your key.",
+    "description": "Three ways to set a string going, mixed as you like. One large dial moves the material from wood through wire and glass to stone, and position, brightness, decay and body shape the rest.\n\nBehind the played notes sit twelve sympathetic strings. Choose their key, octave and tuning, or let them follow what you play. Drag across them on screen to strum, or hold a drone underneath.",
+    "features": [
+      "12 voices, calculated with no samples",
+      "Bow, strike and pluck blended",
+      "Material from wood to wire, glass and stone",
+      "Twelve sympathetic strings in ten tunings",
+      "16 presets and your own"
+    ],
+    "categories": [
+      "Instrument",
+      "Physical modelling",
+      "Ambient",
+      "Sound design"
+    ],
+    "notes": [
+      "Apple silicon only, on macOS 13 or later.",
+      "An early version."
+    ],
+    "goodFor": [
+      "String tones that hum on after playing",
+      "Blending bowed, struck and plucked sounds",
+      "Drones held under other parts",
+      "Strange tones from glass or stone materials"
+    ],
+    "controls": [
+      {
+        "name": "Bow",
+        "does": "Brings in more of the bow."
+      },
+      {
+        "name": "Strike",
+        "does": "Brings in more of the felt hammer."
+      },
+      {
+        "name": "Pluck",
+        "does": "Brings in more of the pick."
+      },
+      {
+        "name": "Material",
+        "does": "Moves the strings from wood through wire and glass to stone."
+      },
+      {
+        "name": "Decay",
+        "does": "Lets the strings ring longer."
+      },
+      {
+        "name": "Sympathy",
+        "does": "Brings the twelve strings behind the notes further forward."
+      },
+      {
+        "name": "Space",
+        "does": "Puts more space around the strings."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://dawncairn.studio/plugins/",
+    "manual": null,
+    "source": "https://github.com/willworth/dawn-cairn-plugins"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/willworth/dawn-cairn-plugins/blob/skein-v0.3.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": []
+  },
+  "media": [
+    {
+      "sha256": "c8b98d7230294d3f2f5fe8feb516656ffb08e672d02f8c31c05640aa20373d68",
+      "bytes": 110558,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1800,
+      "height": 1200,
+      "alt": "A dark brown window with twelve labelled strings, some glowing, knobs for exciter, material and space, and a small keyboard below.",
+      "caption": "The twelve strings in the middle are the ones that ring along behind your notes.",
+      "credit": "Dawn Cairn Studio (AGPL-3.0)"
+    },
+    {
+      "sha256": "187bb7f84e62bca7ca4d7e12b10148fdcee337baca35abfc6b0c1ec44d2c892e",
+      "bytes": 879814,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 480000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Bowed line",
+      "alt": "A bowed melody, with the twelve strings humming on behind it.",
+      "plugin": "Skein",
+      "version": "0.3.0",
+      "settings": "Viola Rosin, Harp Key E, Harp Tuning Pentatonic Minor, Sympathy 0.65",
+      "matched": true,
+      "before": null,
+      "notes": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "start": {
+        "program": "Viola Rosin",
+        "set": [
+          {
+            "id": "127286039",
+            "name": "Harp Key",
+            "value": 4,
+            "says": "E"
+          },
+          {
+            "id": "1941964541",
+            "name": "Harp Tuning",
+            "value": 4,
+            "says": "Pentatonic Minor"
+          },
+          {
+            "id": "1800504973",
+            "name": "Sympathy",
+            "value": 0.6500000357627869,
+            "says": "0.650"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:536b6569:57577274"
+      }
+    },
+    {
+      "sha256": "ac3631abaa885927cc442697bcde096ce54e2b35e1575a4e60c0934a2c054a87",
+      "bytes": 151,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "d4de64aa816ee4ce8cb0d43261f24a4a39626b30f99c829cdcc88399b6cd067c",
+      "bytes": 536719,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 426667,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Wire koto",
+      "alt": "Plucked notes, and the strings tuned to D that answer them.",
+      "plugin": "Skein",
+      "version": "0.3.0",
+      "settings": "Wire Koto, Harp Key D, Harp Tuning Diatonic Major, Sympathy 0.6",
+      "matched": true,
+      "before": null,
+      "notes": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "start": {
+        "program": "Wire Koto",
+        "set": [
+          {
+            "id": "127286039",
+            "name": "Harp Key",
+            "value": 2,
+            "says": "D"
+          },
+          {
+            "id": "1941964541",
+            "name": "Harp Tuning",
+            "value": 0,
+            "says": "Diatonic Major"
+          },
+          {
+            "id": "1800504973",
+            "name": "Sympathy",
+            "value": 0.6000000238418579,
+            "says": "0.600"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:536b6569:57577274"
+      }
+    },
+    {
+      "sha256": "0181d5c2da9e1e7a2d2b3637935d5ce63d14fa8369aecc2a3d2dfbe74d1f90e4",
+      "bytes": 301,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "ee59b50ef1f2ed1552d3789916ffadfc060a7e924b2e40a2de6f8750270b6509",
+      "bytes": 1017876,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Singing bowl",
+      "alt": "High notes over low ones, each left to ring into the next.",
+      "plugin": "Skein",
+      "version": "0.3.0",
+      "settings": "Singing Bowl, Harp Key C, Harp Tuning Diatonic Major",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": "Singing Bowl",
+        "set": [
+          {
+            "id": "127286039",
+            "name": "Harp Key",
+            "value": 0,
+            "says": "C"
+          },
+          {
+            "id": "1941964541",
+            "name": "Harp Tuning",
+            "value": 0,
+            "says": "Diatonic Major"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:536b6569:57577274"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "0.3.0",
+    "tag": "skein-v0.3.0",
+    "publishedAt": "2026-12-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Skein",
+        "kind": "instrument",
+        "presets": {
+          "count": 16,
+          "names": [
+            "Viola Rosin",
+            "Felt & Cedar",
+            "Ghost Open D",
+            "Bowed Wineglass",
+            "Stone Chapel",
+            "Broken Harmonium",
+            "Wire Koto",
+            "Midnight Drone",
+            "Hardanger Shimmer",
+            "Singing Bowl",
+            "Muted Marimba",
+            "Waterphone Tension",
+            "Cairn Harmonics",
+            "Rust & Horsehair",
+            "Subterranean Fifths",
+            "Winter Celesta"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Skein.component",
+        "format": "AU",
+        "minimumMacos": "13.0",
+        "bytes": 4191381,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "61756d75:536b6569:57577274",
+            "name": "Skein",
+            "plugin": "Skein"
+          }
+        ]
+      },
+      {
+        "name": "Skein.vst3",
+        "format": "VST3",
+        "minimumMacos": "13.0",
+        "bytes": 4254133,
+        "reportedVersion": "0.3.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb57577274536b6569",
+            "name": "Skein",
+            "plugin": "Skein"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "zip",
+          "bytes": 5254878,
+          "sha256": "e656e0d910bf8e50b11d73c68881869948455371534b21eec3d448ae74fa8170",
+          "url": "https://github.com/willworth/dawn-cairn-plugins/releases/download/skein-v0.3.0/skein-0.3.0-macos-arm64.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Skein.component",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Skein.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.3.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/willworth/dawn-cairn-plugins",
+    "tagPrefix": "skein-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/willworth/dawn-cairn-plugins"
+      }
+    ]
+  }
+}

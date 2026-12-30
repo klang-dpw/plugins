@@ -4,11 +4,11 @@
 
 **Learns a noise and takes it out, with hum and hiss treated apart.**
 
-![A grey-blue window at work: a grey sound, an orange noise line and a green curve with five points across a large graph, sliders at both sides, and advanced sliders below.](<5/media/maker.webp>)
+![A grey-blue window at work: a grey sound, an orange noise line and a green curve with five points across a large graph, sliders at both sides, and advanced sliders below.](<6/media/maker.webp>)
 
 *Once it has learned the noise, the green curve sets how much goes at each pitch.*
 
-![The window with two reduction faders, Broadband and Tonal, beside a graph of the sound, the orange noise profile and the blue result.](<5/media/tonal.webp>)
+![The window with two reduction faders, Broadband and Tonal, beside a graph of the sound, the orange noise profile and the blue result.](<6/media/tonal.webp>)
 
 *Unlinked, hiss and hum each get a fader of their own.*
 
@@ -17,6 +17,10 @@ For recordings with hiss, hum or a fan behind them. Play it a moment with only t
 You see what comes in, the noise it has learned and what is left over, all in one graph. If there is no moment with only noise, it can follow the noise as it changes instead.
 
 You can listen to what it takes away, so you hear at once when it starts eating into the voice. A curve lets you clean one part of the spectrum harder than another, and hum can be treated apart from hiss.
+
+## Hear it
+
+- **Voice in hiss**: [without it](<6/media/voice-in-hiss-before.flac>), [with it](<6/media/voice-in-hiss.flac>). The hiss behind the voice sinks away. Set to: Adaptive Noise On, Master Reduction 25.
 
 ## Good for
 
@@ -62,7 +66,7 @@ You can listen to what it takes away, so you hear at once when it starts eating 
 | Newer versions are looked for at | [github.com/lucianodato/noise-repellent](<https://github.com/lucianodato/noise-repellent>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 32 MB |
-| Package | `klang/noise-repellent`, revision 5 |
+| Package | `klang/noise-repellent`, revision 6 |
 
 ## Before it is installed
 

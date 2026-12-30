@@ -1,0 +1,420 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/six-sines",
+  "revision": 8,
+  "product": {
+    "name": "Six Sines",
+    "maker": "BaconPaul",
+    "tagline": "A synthesizer of six sine waves that modulate one another.",
+    "summary": "For glassy keys, metallic tones and learning how FM works. Each operator, and each link between two of them, has its own envelope and modulation, and a matrix shows who modulates whom.",
+    "description": "Six Sines gives each operator an envelope and an oscillator, and gives every connection between them one as well. The triangular matrix shows who modulates whom, and the sound follows from glassy keys to metallic noise.\n\nIt supports modern expressive controllers. A second version sends the operators to separate outputs.",
+    "features": [
+      "Six operators with a full modulation matrix",
+      "Envelope and oscillator per operator and per connection",
+      "Phase, ring and amplitude modulation",
+      "Expressive MIDI support",
+      "Macros and assignable modulation",
+      "Multi-output version included"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM"
+    ],
+    "notes": [
+      "Its files call themselves 1.2.0, though this is release 1.2.1."
+    ],
+    "goodFor": [
+      "Glassy keys made by modulation",
+      "Metallic tones and noises",
+      "Learning how operators affect each other",
+      "Expressive playing from modern controllers"
+    ]
+  },
+  "links": {
+    "website": "https://github.com/baconpaul/six-sines",
+    "manual": "https://github.com/baconpaul/six-sines/blob/main/doc/manual.md",
+    "source": "https://github.com/baconpaul/six-sines",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=fXvhu4k6iPI",
+        "title": "A walk round the operators, the envelopes and the wave shapes",
+        "by": "Baconpaul",
+        "language": "en"
+      }
+    ]
+  },
+  "licence": {
+    "plugin": "GPL-3.0-or-later",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/baconpaul/six-sines/blob/v1.2.1/resources/LICENSE_GPL3",
+      "https://github.com/baconpaul/six-sines/blob/v1.2.1/LICENSE.md"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright 2019-2020, Paul Walker",
+    "thirdParty": [
+      {
+        "name": "JUCE 8",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "sst-filters, sst-basic-blocks",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "11f9b5738cf4c2f585f03ec7756e29e7eabf11a8697f19142aa0fbf233ee6933",
+      "bytes": 154498,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 2096,
+      "height": 1384,
+      "alt": "A dark window with six orange ratios on top, a triangle of small knobs with one lit in orange, a mixer beside it, and an envelope with sliders at the right.",
+      "caption": "Choose a knob in the triangle, and its envelope and movement open at the right.",
+      "credit": "BaconPaul (MIT)"
+    },
+    {
+      "sha256": "76e15eaef85002f1e14d09d97b28afad0b84f49cd0d51ceed0603335ab63b2c3",
+      "bytes": 48854,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1430,
+      "height": 1312,
+      "alt": "A black window with glowing purple and orange lines above and a spectrum in yellow below.",
+      "caption": "A built-in analyser shows the partials that the operators make.",
+      "credit": "BaconPaul (MIT)"
+    },
+    {
+      "sha256": "81b207ca921ee693ecad3d337e8b24361c9c47e3430b06b20a074c9443e4b472",
+      "bytes": 262707,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 411429,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Electric piano",
+      "alt": "Each chord starts bright and mellows as it rings.",
+      "plugin": "Six Sines",
+      "version": "1.2.1",
+      "settings": "Operator 1 modulates operator 2, and fades sooner",
+      "matched": true,
+      "before": null,
+      "notes": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1751",
+            "name": "Op 2 Source Active",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "20000",
+            "name": "Op 1 Mixer Level",
+            "value": 0,
+            "says": "0.00 %"
+          },
+          {
+            "id": "20101",
+            "name": "Op 2 Mixer Active",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "20100",
+            "name": "Op 2 Mixer Level",
+            "value": 0.8,
+            "says": "80.00 %"
+          },
+          {
+            "id": "20106",
+            "name": "Op 2 Mixer Env Sustain",
+            "value": 0,
+            "says": "0.00 %"
+          },
+          {
+            "id": "30001",
+            "name": "Op 1 to Op 2 Active",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "30006",
+            "name": "Op 1 to Op 2 Env Sustain",
+            "value": 0,
+            "says": "0.00 %"
+          },
+          {
+            "id": "30000",
+            "name": "Op 1 to Op 2 Depth",
+            "value": 0.55,
+            "says": "55.00 %"
+          },
+          {
+            "id": "30003",
+            "name": "Op 1 to Op 2 Env Attack",
+            "value": 0.43,
+            "says": "113.5 ms"
+          },
+          {
+            "id": "20105",
+            "name": "Op 2 Mixer Env Decay",
+            "value": 0.73,
+            "says": "1.96 s"
+          },
+          {
+            "id": "20107",
+            "name": "Op 2 Mixer Env Release",
+            "value": 0.55,
+            "says": "356.4 ms"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:7378376e:4263504c"
+      }
+    },
+    {
+      "sha256": "3a1fd23576abf321dff6022e7435353075a1981a6d20527cf1ab26b8170cb5ad",
+      "bytes": 329,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "b515a3238361d9e360b68baa2004455eaf347685f0b9b0e60bb145dbfafd3ba8",
+      "bytes": 592823,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 454737,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Glass bells",
+      "alt": "A sine tuned 3.5 times higher turns another into a bell.",
+      "plugin": "Six Sines",
+      "version": "1.2.1",
+      "settings": "Operator 1, tuned 3.5 times higher, modulates operator 2",
+      "matched": true,
+      "before": null,
+      "notes": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1751",
+            "name": "Op 2 Source Active",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "20000",
+            "name": "Op 1 Mixer Level",
+            "value": 0,
+            "says": "0.00 %"
+          },
+          {
+            "id": "20101",
+            "name": "Op 2 Mixer Active",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "20100",
+            "name": "Op 2 Mixer Level",
+            "value": 0.8,
+            "says": "80.00 %"
+          },
+          {
+            "id": "20106",
+            "name": "Op 2 Mixer Env Sustain",
+            "value": 0,
+            "says": "0.00 %"
+          },
+          {
+            "id": "30001",
+            "name": "Op 1 to Op 2 Active",
+            "value": 1,
+            "says": "On"
+          },
+          {
+            "id": "30006",
+            "name": "Op 1 to Op 2 Env Sustain",
+            "value": 0,
+            "says": "0.00 %"
+          },
+          {
+            "id": "1500",
+            "name": "Op 1 Source Ratio",
+            "value": 1.80735,
+            "says": "3.5000 x"
+          },
+          {
+            "id": "30000",
+            "name": "Op 1 to Op 2 Depth",
+            "value": 0.6,
+            "says": "60.00 %"
+          },
+          {
+            "id": "30003",
+            "name": "Op 1 to Op 2 Env Attack",
+            "value": 0.62,
+            "says": "691.6 ms"
+          },
+          {
+            "id": "20105",
+            "name": "Op 2 Mixer Env Decay",
+            "value": 0.78,
+            "says": "3.14 s"
+          },
+          {
+            "id": "20107",
+            "name": "Op 2 Mixer Env Release",
+            "value": 0.75,
+            "says": "2.36 s"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:7378376e:4263504c"
+      }
+    },
+    {
+      "sha256": "00df9dc0c02bb3d9fc49559d97a09fdb8097b8ea013a451419803ab7d1275667",
+      "bytes": 207,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    }
+  ],
+  "release": {
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "publishedAt": "2026-07-20",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "CLAP",
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Six Sines",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Six Sines.component",
+        "format": "AU",
+        "minimumMacos": "10.15",
+        "bytes": 63556423,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "61756d75:7378376e:4263504c",
+            "name": "Six Sines, Seven Outs",
+            "plugin": "Six Sines"
+          },
+          {
+            "nativeId": "61756d75:7378536e:4263504c",
+            "name": "Six Sines",
+            "plugin": "Six Sines"
+          }
+        ]
+      },
+      {
+        "name": "Six Sines.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.15",
+        "bytes": 63967327,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "37a66d34e2835683b952cd15e50baa6c",
+            "name": "Six Sines, Seven Outs",
+            "plugin": "Six Sines"
+          },
+          {
+            "nativeId": "48c6d230aacc57ba976d20deff9b93c1",
+            "name": "Six Sines",
+            "plugin": "Six Sines"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "dmg",
+          "bytes": 63165016,
+          "sha256": "2da3de486551da88e06162a90ef917019c46a25c01d1ec0cdf5e0416b7394d6c",
+          "url": "https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-macOS-2026-07-20-18ecb36.dmg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Six Sines.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        },
+        {
+          "bundle": "Six Sines.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "547U7G7MZC"
+        }
+      ],
+      "permission": {
+        "basis": "licence",
+        "reference": null,
+        "source": {
+          "sha256": "09f7351af729046a29273812662863507188c11ad7d87fe67d9a96d7252c1444",
+          "bytes": 69329901,
+          "archive": "zip"
+        }
+      }
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/baconpaul/six-sines",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/baconpaul/six-sines"
+      }
+    ]
+  }
+}

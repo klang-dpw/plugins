@@ -4,7 +4,7 @@
 
 **A physical model of a reel-to-reel machine, from hiss to hysteresis.**
 
-![A dark red window with four grey panels side by side: gain knobs, tape knobs, loss sliders and flutter knobs. A bar along the bottom holds oversampling, mode, mix group and preset choices.](<5/media/window.webp>)
+![A dark red window with four grey panels side by side: gain knobs, tape knobs, loss sliders and flutter knobs. A bar along the bottom holds oversampling, mode, mix group and preset choices.](<6/media/window.webp>)
 
 *Four panels run from gain through tape and playback losses to flutter, each with tabs above.*
 
@@ -16,8 +16,12 @@ Add wow, flutter, dropouts or the chewed sound of a damaged reel when clean is n
 
 ## Hear it
 
-- **Studio drums**: [without it](<5/media/studio-drums-before.flac>), [with it](<5/media/studio-drums.flac>). The drums thicken and lose their sharp top. Set to: Tape Drive 1, Tape Saturation 1, Input Gain 6 dB, Tape Speed 3.75, Tape Bias 0.15.
-- **Worn piano**: [without it](<5/media/worn-piano-before.flac>), [with it](<5/media/worn-piano.flac>). The pitch of the notes drifts and wavers. Set to: Wow Depth 0.9, Flutter Depth 0.6, Tape Speed 3.75.
+- **Studio drums**: [without it](<6/media/studio-drums-before.flac>), [with it](<6/media/studio-drums.flac>). The drums thicken and lose their sharp top. Set to: Tape Drive 1, Tape Saturation 1, Input Gain 6 dB, Tape Speed 3.75, Tape Bias 0.15.
+- **Worn piano**: [without it](<6/media/worn-piano-before.flac>), [with it](<6/media/worn-piano.flac>). The pitch of the notes drifts and wavers. Set to: Wow Depth 0.9, Flutter Depth 0.6, Tape Speed 3.75.
+
+## See it
+
+- [Factory presets tried one after another while the knobs move](<https://www.youtube.com/watch?v=7L0DaJLobaA>), by Orry Haas
 
 ## Good for
 
@@ -66,7 +70,7 @@ Add wow, flutter, dropouts or the chewed sound of a damaged reel when clean is n
 | Looked at for what it does | A reviewer, version 2.11.4 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 27 MB |
-| Package | `klang/chow-tape-model`, revision 5 |
+| Package | `klang/chow-tape-model`, revision 6 |
 
 ## Good to know
 

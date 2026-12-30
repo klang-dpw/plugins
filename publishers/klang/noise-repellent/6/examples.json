@@ -1,0 +1,23 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "8e659c9c25544eb56fd8213131b2072022ce8724ec9db07745aa3c1704363c18",
+      "key": "5e993d516fd83202e6bb2bcc1a9b33481fdfe627e0c005ffd8215d7622077301",
+      "material": {
+        "name": "voice-in-hiss.flac",
+        "sha256": "b1417fc529bb835e8e20ee0479d5cda458e0555df0cf16e64619dbab314389c1",
+        "from": 0,
+        "seconds": 7.9
+      },
+      "format": "AU",
+      "nativeId": "61756678:4e726570:4c644e52",
+      "processor": "x86_64",
+      "gains": {
+        "before": -2.05,
+        "example": -1.896
+      },
+      "madeWith": "klang-feed 0.4.0"
+    }
+  ]
+}

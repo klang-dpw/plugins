@@ -5,12 +5,12 @@
     "maker": "Stokarski Studios",
     "tagline": "A drum sampler that blends four sounds on every pad.",
     "summary": "For building your own kicks and snares out of layers. Load up to four samples on a pad, then drag one dot between them until the mix is right, and play the pad from whichever MIDI note you choose.",
-    "description": "Each layer has its own gain, pitch, start, length and phase switch, and you can listen to it alone. Arrows step through the other files in a folder, so trying a row of snares is quick.\n\nSixteen pads have level, pan, choke groups and one-shot or gate playing. A few synthesised sounds and three kits mean it makes noise as soon as you load it, and undo and A/B let you try things without losing your way.",
+    "description": "Each layer has its own gain, pitch, start, length and phase switch, and you can listen to it alone. Arrows step through the other files in a folder, so trying a row of snares is quick.\n\nSixteen pads have level, pan, choke groups and one-shot or gate playing. A few synthesized sounds and three kits mean it makes noise as soon as you load it, and undo and A/B let you try things without losing your way.",
     "features": [
       "16 pads with four blended layers each",
       "Gain, pitch, start, length and phase per layer",
       "Map notes by menu, dragging or Learn",
-      "19 synthesised sounds and three kits",
+      "19 synthesized sounds and three kits",
       "Undo, A/B and presets"
     ],
     "categories": [
@@ -66,5 +66,14 @@
       "caption": "Drag the dot in the coloured square to blend the pad's four layers."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "A beat on its pads",
+      "listen": "Kick, snare and hats from the sounds it opens with.",
+      "play": {
+        "notes": "beat.mid",
+        "credit": "Klang (CC0)"
+      }
+    }
+  ]
 }

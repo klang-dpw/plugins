@@ -75,5 +75,20 @@
       "caption": "Unlinked, hiss and hum each get a fader of their own."
     }
   ],
-  "sounds": []
+  "sounds": [
+    {
+      "title": "Voice in hiss",
+      "listen": "The hiss behind the voice sinks away.",
+      "set": [
+        "Adaptive Noise=On",
+        "Master Reduction=25.0"
+      ],
+      "play": {
+        "sound": "voice-in-hiss.flac",
+        "from": 0,
+        "seconds": 7.9,
+        "credit": "Ehved (CC0), with hiss added by Klang"
+      }
+    }
+  ]
 }

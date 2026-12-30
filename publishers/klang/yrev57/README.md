@@ -4,7 +4,7 @@
 
 **A digital reverb in the style of two mid 1980s studio units.**
 
-![A black rack unit with a green text display, two era keys, rows of knobs for reverb and effects, reflection buttons and an equaliser graph.](<2/media/window.webp>)
+![A black rack unit with a green text display, two era keys, rows of knobs for reverb and effects, reflection buttons and an equalizer graph.](<3/media/window.webp>)
 
 *The green display names the program; reverb knobs sit at the left.*
 
@@ -16,9 +16,9 @@ The programs include new ones and ones set as printed in the old owners’ manua
 
 ## Hear it
 
-- **Vocal plate**: [without it](<2/media/vocal-plate-before.flac>), [with it](<2/media/vocal-plate.flac>). A plate tail follows each sung phrase. Set to: Vocal Plate, Mix 40.
-- **Gated studio snare**: [without it](<2/media/gated-studio-snare-before.flac>), [with it](<2/media/gated-studio-snare.flac>). Each hit gets a burst of reverb that cuts off. Set to: Gated Snare, Mix 45.
-- **Large hall guitar**: [without it](<2/media/large-hall-guitar-before.flac>), [with it](<2/media/large-hall-guitar.flac>). A long tail hangs behind the guitar notes. Set to: Large Hall, Mix 45.
+- **Vocal plate**: [without it](<3/media/vocal-plate-before.flac>), [with it](<3/media/vocal-plate.flac>). A plate tail follows each sung phrase. Set to: Vocal Plate, Mix 40.
+- **Gated studio snare**: [without it](<3/media/gated-studio-snare-before.flac>), [with it](<3/media/gated-studio-snare.flac>). Each hit gets a burst of reverb that cuts off. Set to: Gated Snare, Mix 45.
+- **Large hall guitar**: [without it](<3/media/large-hall-guitar-before.flac>), [with it](<3/media/large-hall-guitar.flac>). A long tail hangs behind the guitar notes. Set to: Large Hall, Mix 45.
 
 ## Good for
 
@@ -65,7 +65,7 @@ The programs include new ones and ones set as printed in the old owners’ manua
 | Looked at for what it does | A reviewer, version 1.0.2 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 31 MB |
-| Package | `klang/yrev57`, revision 2 |
+| Package | `klang/yrev57`, revision 3 |
 
 ## Good to know
 

@@ -1,0 +1,23 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "d29b2b823c0b77b40bd3479f61b267a2eb6ef62533c0b65dd5956436dfcae259",
+      "key": "ee02d84fa60beaaace8db8012280e312a2f99c19a58178d48a1a5576b5c89c3e",
+      "material": {
+        "name": "beat.mid",
+        "sha256": "c513171b13a1ff9d2f445086d598aec22019e1e0ff812f2b265cb67acc8cd280",
+        "from": 0,
+        "seconds": 10
+      },
+      "format": "AU",
+      "nativeId": "61756d75:5374736d:53744175",
+      "processor": "x86_64",
+      "gains": {
+        "before": null,
+        "example": -6.056
+      },
+      "madeWith": "klang-feed 0.3.0"
+    }
+  ]
+}

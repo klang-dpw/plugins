@@ -4,7 +4,7 @@
 
 **Pianos, harpsichords, harps and tuned percussion, all computed rather than sampled.**
 
-![A dark window with two drawings of microphone placement, sliders at the top right, coloured vibrating strings across the middle and a keyboard below.](<2/media/window.webp>)
+![A dark window with two drawings of microphone placement, sliders at the top right, coloured vibrating strings across the middle and a keyboard below.](<3/media/window.webp>)
 
 *The coloured strings show what is moving while you play.*
 
@@ -13,6 +13,11 @@ For anyone who wants a piano or an old keyboard instrument that responds smoothl
 No recording is played back. Hammers, strings, soundboard, dampers and pedals are worked out live, using numbers measured from freely licensed recordings of real instruments.
 
 You can voice the hammers across the keyboard, move the microphones, change tuning and wear, and morph between instruments. Keys pressed very softly can be set to ring along silently, and a view shows the strings moving as you play.
+
+## Hear it
+
+- **Quiet tune**: [listen](<3/media/quiet-tune.flac>), [the notes](<3/media/quiet-tune.mid>). Each note follows how hard its key is struck. Set to: Production, warm.
+- **Brighter chords**: [listen](<3/media/brighter-chords.flac>), [the notes](<3/media/brighter-chords.mid>). The harder chords bring out more overtones. Set to: Production, bright.
 
 ## Good for
 
@@ -63,7 +68,7 @@ You can voice the hammers across the keyboard, move the microphones, change tuni
 | Looked at for what it does | A reviewer, version 0.6.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 66 MB |
-| Package | `klang/dussek`, revision 2 |
+| Package | `klang/dussek`, revision 3 |
 
 ## Before it is installed
 

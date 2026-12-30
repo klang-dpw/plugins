@@ -12,7 +12,7 @@
       "Eight patterns of up to 32 steps",
       "Wires between drums and editable circuits",
       "Separate outputs per drum",
-      "22 kits"
+      "31 kits"
     ],
     "categories": [
       "Instrument",
@@ -77,9 +77,9 @@
     {
       "file": "window-2.webp",
       "role": "interface",
-      "alt": "The drum machine with its step grid above a circuit board seen at an angle in depth, knobs for the bass drum and a scope.",
+      "alt": "The drum machine with its step grid above a large circuit board shown at an angle in 3D, knobs for the low tom and a scope.",
       "credit": "Nyegaard (AGPL-3.0)",
-      "caption": "The selected drum's circuit board can be viewed in depth."
+      "caption": "The low tom's circuit in 3D, after a drum synth from 1987."
     },
     {
       "file": "window-3.webp",
@@ -91,7 +91,7 @@
   ],
   "sounds": [
     {
-      "title": "Machine kit beat",
+      "title": "Beat on the opening kit",
       "listen": "Kick, snare and hats straight from the circuits.",
       "set": [
         "Volume=18.0 dB"
