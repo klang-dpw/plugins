@@ -21,6 +21,8 @@ export function github({ api, repository, token }) {
   return {
     get,
     send: async (method, path, body) => (await ask(path, method, body)).json(),
+    /** Where GitHub answers with nothing. */
+    tell: async (method, path, body) => void (await ask(path, method, body)),
     /** Every one of a list, page by page, or up to where `enough` says so. `path` has its question mark. */
     all: async (path, { of = (answer) => answer, enough = () => false } = {}) => {
       const found = [];

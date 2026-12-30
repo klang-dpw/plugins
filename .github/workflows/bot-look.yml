@@ -1,17 +1,19 @@
-# Which plugins here have a newer release: GitHub is asked, and nothing is downloaded. For each a job of its own is started
-# that measures it (bot-measure), as one that runs beside a plugin must have nothing to do with another.
+# Which plugins here have a newer release: GitHub is asked, and nothing is downloaded. Each that has rested is measured once, in a
+# job of its own (bot-measure), as one that runs beside a plugin must have nothing to do with another. What was found waits there
+# for whoever proposes it: the gate's App where there is one (bot-propose), or a person.
 name: Bot looks
 on:
   schedule: [{ cron: "17 5 * * *" }]
   workflow_dispatch:
 permissions: { contents: read, actions: write }
+concurrency: { group: bot-look, cancel-in-progress: false }
 
 jobs:
   look:
-    # Without the gate's App nobody would open the pull request, and all would be measured again tomorrow.
-    if: github.ref == 'refs/heads/main' && vars.GATE_APP_ID != ''
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Most of that is waiting for Macs. What isn't begun by then is tomorrow's.
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
@@ -19,8 +21,5 @@ jobs:
       - run: |
           set -euo pipefail
           klang-feed newer > "$RUNNER_TEMP/newer.txt"
-          while read -r id tag; do
-            echo "$id has $tag"
-            gh workflow run bot-measure.yml --repo "$GITHUB_REPOSITORY" --ref main -f id="$id"
-          done < "$RUNNER_TEMP/newer.txt"
-        env: { GITHUB_TOKEN: "${{ github.token }}", GH_TOKEN: "${{ github.token }}" }
+          node .github/scripts/look.mjs "$RUNNER_TEMP/newer.txt"
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
