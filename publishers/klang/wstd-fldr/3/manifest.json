@@ -1,0 +1,282 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wstd-fldr",
+  "revision": 3,
+  "product": {
+    "name": "WSTD FLDR",
+    "maker": "Wasted Audio",
+    "tagline": "A wave folder that turns simple sounds into bright, buzzing ones.",
+    "summary": "For making a sine bass or a soft lead grow new overtones, or for wrecking a loop on purpose. Push one knob and listen to the tone change.",
+    "description": "Instead of clipping, the peaks fold back on themselves, so the sound gets busier the harder you drive it.\n\nA limiter can be switched on to hold the level near what went in, and a mix knob keeps some of the original underneath. It runs as a stereo effect in your DAW.",
+    "features": [
+      "Wave folding",
+      "One fold knob",
+      "Switchable automatic limiter",
+      "Dry and wet mix",
+      "Stereo"
+    ],
+    "categories": [
+      "Distortion",
+      "Sound design"
+    ],
+    "notes": [
+      "Only for Apple silicon here: its VST3 crashes on Intel Macs.",
+      "No Audio Unit version."
+    ],
+    "goodFor": [
+      "Giving a sine bass new overtones",
+      "Making a soft lead buzz",
+      "Wrecking a loop on purpose",
+      "Blending fold grit under the original"
+    ],
+    "controls": [
+      {
+        "name": "Fldr",
+        "does": "Folds the peaks harder, making the sound busier and brighter."
+      },
+      {
+        "name": "Lmtr",
+        "does": "Switches on a limiter that holds the level near the input's."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings in more of the folded sound over the original."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_fldr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-fldr"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/wasted-audio/wstd-fldr/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DISTRHO Plugin Framework",
+        "licence": "ISC"
+      },
+      {
+        "name": "hvcc and heavylib",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "d7cee4b341ae272216b4339150668b77d71f794c18784ec515bd997538ab6afa",
+      "bytes": 9672,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 544,
+      "height": 340,
+      "alt": "A small dark window with a plum title bar, a large red knob marked Fldr, a green on-off switch marked Lmtr and a large green knob marked Mix.",
+      "caption": "One red knob folds, the switch holds the level and the green knob mixes.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "24ab92f28c1a911f21bbbcc52835a5a8577d50fea387373c2467a1628ee8f048",
+      "bytes": 228660,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Simple bass",
+      "alt": "The bass grows new buzzing overtones.",
+      "plugin": "WSTD FLDR",
+      "version": "1.1.1",
+      "settings": "Fldr 5.000000, Mix 70.000000",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2",
+            "name": "Fldr",
+            "value": 0.32336297631263733,
+            "says": "5.000000"
+          },
+          {
+            "id": "4",
+            "name": "Mix",
+            "value": 0.699999988079071,
+            "says": "70.000000"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c63bacef79c00000000"
+      }
+    },
+    {
+      "sha256": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "bytes": 650635,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "860dbc82c3f7a565de08ab651cd1b921608ea0b1c1259303a3db381f268e0670",
+      "bytes": 688082,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 348960,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Synth line",
+      "alt": "The line turns bright and busy.",
+      "plugin": "WSTD FLDR",
+      "version": "1.1.1",
+      "settings": "Fldr 13.000000, Mix 100.000000",
+      "matched": true,
+      "before": "9d288dd4916059b908549442e6f08d2903f5f1a18b0430e16207c692302c1f01",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2",
+            "name": "Fldr",
+            "value": 0.9700889587402344,
+            "says": "13.000000"
+          },
+          {
+            "id": "4",
+            "name": "Mix",
+            "value": 1,
+            "says": "100.000000"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c63bacef79c00000000"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2025-12-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WSTD FLDR",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WSTD_FLDR.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 2798912,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "audio.wasted.wstd_fldr",
+            "name": "WSTD FLDR",
+            "plugin": "WSTD FLDR"
+          }
+        ]
+      },
+      {
+        "name": "WSTD_FLDR.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 2880768,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c63bacef79c00000000",
+            "name": "WSTD FLDR",
+            "plugin": "WSTD FLDR"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "pkg",
+          "bytes": 5727978,
+          "sha256": "312bec354e2ff6fb41ee0a7f97384d92c4eaf22d904615a5dbb5d9cbbb5e7c77",
+          "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WSTD_FLDR.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        },
+        {
+          "bundle": "WSTD_FLDR.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Wasted-Audio/wstd-fldr",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wasted-audio/wstd-fldr"
+      }
+    ]
+  }
+}

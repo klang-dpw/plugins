@@ -1,0 +1,276 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wstd-crshr",
+  "revision": 5,
+  "product": {
+    "name": "WSTD CRSHR",
+    "maker": "Wasted Audio",
+    "tagline": "The grain of an early sampler, on two knobs.",
+    "summary": "For the grainy edge of early samplers and game consoles on drums, synths or voice. One knob sets how coarse it gets and the other how much you hear.",
+    "description": "The first knob chooses how many steps the sound is allowed to use, from 512 down to 2. Fewer steps mean more grit, until only a harsh buzz is left.\n\nThe mix knob blends it with the clean sound, which keeps a beat readable while still sounding broken.",
+    "features": [
+      "From 512 steps down to 2",
+      "Dry and wet mix",
+      "Stereo",
+      "Double-click to reset"
+    ],
+    "categories": [
+      "Lo-fi",
+      "Distortion"
+    ],
+    "notes": [
+      "Only for Apple silicon here: its VST3 crashes on Intel Macs.",
+      "No Audio Unit version."
+    ],
+    "goodFor": [
+      "Early sampler grain on drums",
+      "Game console grit on a synth line",
+      "A broken voice that stays readable"
+    ],
+    "controls": [
+      {
+        "name": "Crshr",
+        "does": "Allows more steps, so the sound gets cleaner."
+      },
+      {
+        "name": "Mix",
+        "does": "Blends in more of the crushed sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_crshr",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-crshr"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/wasted-audio/wstd-crshr/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DISTRHO Plugin Framework",
+        "licence": "ISC"
+      },
+      {
+        "name": "hvcc and heavylib",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "0a9a6a7813ff421b30b7728325ca0f04e2da1dcb829da5225d70326f756cca84",
+      "bytes": 9396,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 456,
+      "height": 340,
+      "alt": "A small dark window with a plum title bar and two large round knobs, a teal one for crush and an olive one for mix.",
+      "caption": "The left knob sets how coarse the sound gets, the right one how much you hear.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "5e3e16253d4e12acf3780b24b262465a222b77e49068786bb026edf6434e103a",
+      "bytes": 492959,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 261600,
+      "credit": "Software-Entwicklungskit (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1f5aee87a93de481fa2358728a804df32f0d0a03bc7f12564e216eb14608b1fd",
+      "bytes": 481348,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 261600,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Grainy synth",
+      "alt": "The synth line turns coarse and buzzy.",
+      "plugin": "WSTD CRSHR",
+      "version": "1.1.1",
+      "settings": "Crshr 24, Mix 80",
+      "matched": true,
+      "before": "5e3e16253d4e12acf3780b24b262465a222b77e49068786bb026edf6434e103a",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2",
+            "name": "Crshr",
+            "value": 0.04313725605607033,
+            "says": "24"
+          },
+          {
+            "id": "3",
+            "name": "Mix",
+            "value": 0.800000011920929,
+            "says": "80.000000"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c634cd4ed8e00000000"
+      }
+    },
+    {
+      "sha256": "4ddbec74a42b84e0d548f3957a1e9ed067e3814ff6a472d0c3eb4a53d4b177c6",
+      "bytes": 535631,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "wilhelm_tranberg (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "c87d8e894c1e111536674704df1de975a2b07e8221567ae647d7acd664cfbfda",
+      "bytes": 469224,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Crunchy beat",
+      "alt": "Grit surrounds the hits while the beat stays readable.",
+      "plugin": "WSTD CRSHR",
+      "version": "1.1.1",
+      "settings": "Crshr 6, Mix 60",
+      "matched": true,
+      "before": "4ddbec74a42b84e0d548f3957a1e9ed067e3814ff6a472d0c3eb4a53d4b177c6",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2",
+            "name": "Crshr",
+            "value": 0.007843137718737125,
+            "says": "6"
+          },
+          {
+            "id": "3",
+            "name": "Mix",
+            "value": 0.6000000238418579,
+            "says": "60.000004"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c634cd4ed8e00000000"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2025-12-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WSTD CRSHR",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WSTD_CRSHR.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 2782226,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "audio.wasted.wstd_crshr",
+            "name": "WSTD CRSHR",
+            "plugin": "WSTD CRSHR"
+          }
+        ]
+      },
+      {
+        "name": "WSTD_CRSHR.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 2864194,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c634cd4ed8e00000000",
+            "name": "WSTD CRSHR",
+            "plugin": "WSTD CRSHR"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "pkg",
+          "bytes": 5681350,
+          "sha256": "328947ec9dee52cdacdb95e3c0459bfc049041c6c75f8ad128839f7e16592197",
+          "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WSTD_CRSHR.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        },
+        {
+          "bundle": "WSTD_CRSHR.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Wasted-Audio/wstd-crshr",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wasted-audio/wstd-crshr"
+      }
+    ]
+  }
+}

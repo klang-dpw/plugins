@@ -4,7 +4,7 @@
 
 **A wave folder that turns simple sounds into bright, buzzing ones.**
 
-![A small dark window with a plum title bar, a large red knob marked Fldr, a green on-off switch marked Lmtr and a large green knob marked Mix.](<2/media/window.webp>)
+![A small dark window with a plum title bar, a large red knob marked Fldr, a green on-off switch marked Lmtr and a large green knob marked Mix.](<3/media/window.webp>)
 
 *One red knob folds, the switch holds the level and the green knob mixes.*
 
@@ -16,8 +16,8 @@ A limiter can be switched on to hold the level near what went in, and a mix knob
 
 ## Hear it
 
-- **Simple bass**: [without it](<2/media/simple-bass-before.flac>), [with it](<2/media/simple-bass.flac>). The bass grows new buzzing overtones. Set to: Fldr 5.000000, Mix 70.000000.
-- **Synth line**: [without it](<2/media/synth-line-before.flac>), [with it](<2/media/synth-line.flac>). The line turns bright and busy. Set to: Fldr 13.000000, Mix 100.000000.
+- **Simple bass**: [without it](<3/media/simple-bass-before.flac>), [with it](<3/media/simple-bass.flac>). The bass grows new buzzing overtones. Set to: Fldr 5.000000, Mix 70.000000.
+- **Synth line**: [without it](<3/media/synth-line-before.flac>), [with it](<3/media/synth-line.flac>). The line turns bright and busy. Set to: Fldr 13.000000, Mix 100.000000.
 
 ## Good for
 
@@ -60,16 +60,17 @@ A limiter can be switched on to hold the level near what went in, and a mix knob
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-fldr](<https://github.com/Wasted-Audio/wstd-fldr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-fldr`, revision 2 |
+| Package | `klang/wstd-fldr`, revision 3 |
 
 ## Good to know
 
-- No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2.
+- Only for Apple silicon here: its VST3 crashes on Intel Macs.
+- No Audio Unit version.
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `wstd-fldr-v1.1.1-macos-universal.pkg` from [github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-universal.pkg](<https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-universal.pkg>), 6 MB<br>SHA-256 `312bec354e2ff6fb41ee0a7f97384d92c4eaf22d904615a5dbb5d9cbbb5e7c77`
+   - Apple silicon: `wstd-fldr-v1.1.1-macos-universal.pkg` from [github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-universal.pkg](<https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-universal.pkg>), 6 MB<br>SHA-256 `312bec354e2ff6fb41ee0a7f97384d92c4eaf22d904615a5dbb5d9cbbb5e7c77`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `WSTD_FLDR.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `WSTD_FLDR.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

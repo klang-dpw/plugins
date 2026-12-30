@@ -4,7 +4,7 @@
 
 **A rough little delay that can bounce from side to side.**
 
-![A small dark window with a plum title bar. In one row are a green time knob, a sync switch, a blue ringed feedback knob, a red cross knob and an olive mix knob.](<3/media/window.webp>)
+![A small dark window with a plum title bar. In one row are a green time knob, a sync switch, a blue ringed feedback knob, a red cross knob and an olive mix knob.](<4/media/window.webp>)
 
 *Time, sync, feedback, cross and mix stand in one row.*
 
@@ -16,8 +16,8 @@ Feedback sets how long the echoes last, and Cross moves them from plain stereo t
 
 ## Hear it
 
-- **Bouncing piano**: [without it](<3/media/bouncing-piano-before.flac>), [with it](<3/media/bouncing-piano.flac>). Echoes of the piano cross between the two sides. Set to: Cross 100, Feedback 50, Time 300, Mix 45.
-- **Echoing voice**: [without it](<3/media/echoing-voice-before.flac>), [with it](<3/media/echoing-voice.flac>). Short repeats follow each phrase. Set to: Time 220, Feedback 45, Mix 40.
+- **Bouncing piano**: [without it](<4/media/bouncing-piano-before.flac>), [with it](<4/media/bouncing-piano.flac>). Echoes of the piano cross between the two sides. Set to: Cross 100, Feedback 50, Time 300, Mix 45.
+- **Echoing voice**: [without it](<4/media/echoing-voice-before.flac>), [with it](<4/media/echoing-voice.flac>). Short repeats follow each phrase. Set to: Time 220, Feedback 45, Mix 40.
 
 ## Good for
 
@@ -61,16 +61,17 @@ Feedback sets how long the echoes last, and Cross moves them from plain stereo t
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-dlay](<https://github.com/Wasted-Audio/wstd-dlay>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-dlay`, revision 3 |
+| Package | `klang/wstd-dlay`, revision 4 |
 
 ## Good to know
 
-- No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2.
+- Only for Apple silicon here: its VST3 crashes on Intel Macs.
+- No Audio Unit version.
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `wstd-dlay-v1.1.1-macos-universal.pkg` from [github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-universal.pkg](<https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-universal.pkg>), 6 MB<br>SHA-256 `ee69f6bec1714ea1768628178f5778c5435507fa0a8e7aebb6cbcbc97cb6e3d2`
+   - Apple silicon: `wstd-dlay-v1.1.1-macos-universal.pkg` from [github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-universal.pkg](<https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-universal.pkg>), 6 MB<br>SHA-256 `ee69f6bec1714ea1768628178f5778c5435507fa0a8e7aebb6cbcbc97cb6e3d2`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `WSTD_DLAY.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `WSTD_DLAY.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

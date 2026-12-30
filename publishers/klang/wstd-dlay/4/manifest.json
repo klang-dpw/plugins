@@ -1,0 +1,306 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/wstd-dlay",
+  "revision": 4,
+  "product": {
+    "name": "WSTD DLAY",
+    "maker": "Wasted Audio",
+    "tagline": "A rough little delay that can bounce from side to side.",
+    "summary": "For echoes on voices, guitars or synths that are meant to be heard. Set the time by hand or lock it to your song, and cross the sides for a ping-pong.",
+    "description": "Time runs from 50 milliseconds to 5 seconds. With sync on, you choose a multiple or a fraction of your DAW’s tempo instead.\n\nFeedback sets how long the echoes last, and Cross moves them from plain stereo towards a full swap between left and right. A mix knob sets the echoes against the dry sound.",
+    "features": [
+      "50 ms to 5 seconds",
+      "Tempo sync",
+      "Feedback",
+      "Cross control for ping-pong",
+      "Dry and wet mix"
+    ],
+    "categories": [
+      "Delay"
+    ],
+    "notes": [
+      "Only for Apple silicon here: its VST3 crashes on Intel Macs.",
+      "No Audio Unit version."
+    ],
+    "goodFor": [
+      "Echoes on a voice meant to be heard",
+      "Ping-pong repeats on guitar or synth",
+      "Delays locked to the song's tempo"
+    ],
+    "controls": [
+      {
+        "name": "Time",
+        "does": "Puts more time between the echoes."
+      },
+      {
+        "name": "Sync",
+        "does": "Locks the echo time to your song's tempo."
+      },
+      {
+        "name": "Feedback",
+        "does": "Makes the echoes last longer."
+      },
+      {
+        "name": "Cross",
+        "does": "Swaps more of the echoes between left and right."
+      },
+      {
+        "name": "Mix",
+        "does": "Brings up more echo against the dry sound."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://wasted.audio/software/wstd_dlay",
+    "manual": null,
+    "source": "https://github.com/wasted-audio/wstd-dlay"
+  },
+  "licence": {
+    "plugin": "GPL-3.0",
+    "source": "GPL-3.0",
+    "texts": [
+      "https://github.com/wasted-audio/wstd-dlay/blob/v1.1.1/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "DISTRHO Plugin Framework",
+        "licence": "ISC"
+      },
+      {
+        "name": "hvcc and heavylib",
+        "licence": "GPL-3.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "8824e9f28f571b75f16bfa195c982aa76afe3c7ba46417e511ec8b56751af166",
+      "bytes": 18908,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 980,
+      "height": 360,
+      "alt": "A small dark window with a plum title bar. In one row are a green time knob, a sync switch, a blue ringed feedback knob, a red cross knob and an olive mix knob.",
+      "caption": "Time, sync, feedback, cross and mix stand in one row.",
+      "credit": "Wasted Audio (GPL-3.0)"
+    },
+    {
+      "sha256": "2b70760c88af21798dc2753b546972c9329a8b50f4f6475c3f78971546c75031",
+      "bytes": 464013,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Shelley Katz (piano), Musopen; J. S. Bach (public domain)",
+      "role": "before"
+    },
+    {
+      "sha256": "8315f04c6e10c4fadf22d8b29a0862b8b134631c612a34cebabff12410644071",
+      "bytes": 493515,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Bouncing piano",
+      "alt": "Echoes of the piano cross between the two sides.",
+      "plugin": "WSTD DLAY",
+      "version": "1.1.1",
+      "settings": "Cross 100, Feedback 50, Time 300, Mix 45",
+      "matched": true,
+      "before": "2b70760c88af21798dc2753b546972c9329a8b50f4f6475c3f78971546c75031",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "2",
+            "name": "Cross",
+            "value": 1,
+            "says": "100.000000"
+          },
+          {
+            "id": "3",
+            "name": "Feedback",
+            "value": 0.5,
+            "says": "50.000000"
+          },
+          {
+            "id": "6",
+            "name": "Time",
+            "value": 0.05050504952669144,
+            "says": "300.000000"
+          },
+          {
+            "id": "4",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "45.000000"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c63fe218fab00000000"
+      }
+    },
+    {
+      "sha256": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "bytes": 370715,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "fc841e9093ce46e8446398916def0ac1c11b7b1adb33e2ccbf28400d706d9b9f",
+      "bytes": 425972,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 336000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Echoing voice",
+      "alt": "Short repeats follow each phrase.",
+      "plugin": "WSTD DLAY",
+      "version": "1.1.1",
+      "settings": "Time 220, Feedback 45, Mix 40",
+      "matched": true,
+      "before": "114e8849d76ec598c19fc13002a5131b87327bdb9edd245a42caae456b2ee962",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "6",
+            "name": "Time",
+            "value": 0.03434343263506889,
+            "says": "219.999985"
+          },
+          {
+            "id": "3",
+            "name": "Feedback",
+            "value": 0.44999998807907104,
+            "says": "45.000000"
+          },
+          {
+            "id": "4",
+            "name": "Mix",
+            "value": 0.4000000059604645,
+            "says": "40.000000"
+          }
+        ],
+        "format": "VST3",
+        "nativeId": "2046504473616c63fe218fab00000000"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "publishedAt": "2025-12-09",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "VST2",
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "WSTD DLAY",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "WSTD_DLAY.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.12",
+        "bytes": 2881792,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "audio.wasted.wstd_dlay",
+            "name": "WSTD DLAY",
+            "plugin": "WSTD DLAY"
+          }
+        ]
+      },
+      {
+        "name": "WSTD_DLAY.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.12",
+        "bytes": 2947264,
+        "reportedVersion": "1.0",
+        "components": [
+          {
+            "nativeId": "2046504473616c63fe218fab00000000",
+            "name": "WSTD DLAY",
+            "plugin": "WSTD DLAY"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64"
+          ],
+          "archive": "pkg",
+          "bytes": 5823000,
+          "sha256": "ee69f6bec1714ea1768628178f5778c5435507fa0a8e7aebb6cbcbc97cb6e3d2",
+          "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-universal.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "WSTD_DLAY.clap",
+          "for": [
+            "arm64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        },
+        {
+          "bundle": "WSTD_DLAY.vst3",
+          "for": [
+            "arm64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "M564KTZDUP"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Wasted-Audio/wstd-dlay",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/wasted-audio/wstd-dlay"
+      }
+    ]
+  }
+}

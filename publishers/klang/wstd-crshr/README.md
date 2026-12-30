@@ -4,7 +4,7 @@
 
 **The grain of an early sampler, on two knobs.**
 
-![A small dark window with a plum title bar and two large round knobs, a teal one for crush and an olive one for mix.](<4/media/window.webp>)
+![A small dark window with a plum title bar and two large round knobs, a teal one for crush and an olive one for mix.](<5/media/window.webp>)
 
 *The left knob sets how coarse the sound gets, the right one how much you hear.*
 
@@ -16,8 +16,8 @@ The mix knob blends it with the clean sound, which keeps a beat readable while s
 
 ## Hear it
 
-- **Grainy synth**: [without it](<4/media/grainy-synth-before.flac>), [with it](<4/media/grainy-synth.flac>). The synth line turns coarse and buzzy. Set to: Crshr 24, Mix 80.
-- **Crunchy beat**: [without it](<4/media/crunchy-beat-before.flac>), [with it](<4/media/crunchy-beat.flac>). Grit surrounds the hits while the beat stays readable. Set to: Crshr 6, Mix 60.
+- **Grainy synth**: [without it](<5/media/grainy-synth-before.flac>), [with it](<5/media/grainy-synth.flac>). The synth line turns coarse and buzzy. Set to: Crshr 24, Mix 80.
+- **Crunchy beat**: [without it](<5/media/crunchy-beat-before.flac>), [with it](<5/media/crunchy-beat.flac>). Grit surrounds the hits while the beat stays readable. Set to: Crshr 6, Mix 60.
 
 ## Good for
 
@@ -57,16 +57,17 @@ The mix knob blends it with the clean sound, which keeps a beat readable while s
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-crshr](<https://github.com/Wasted-Audio/wstd-crshr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-crshr`, revision 4 |
+| Package | `klang/wstd-crshr`, revision 5 |
 
 ## Good to know
 
-- No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2.
+- Only for Apple silicon here: its VST3 crashes on Intel Macs.
+- No Audio Unit version.
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `wstd-crshr-v1.1.1-macos-universal.pkg` from [github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg](<https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg>), 6 MB<br>SHA-256 `328947ec9dee52cdacdb95e3c0459bfc049041c6c75f8ad128839f7e16592197`
+   - Apple silicon: `wstd-crshr-v1.1.1-macos-universal.pkg` from [github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg](<https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg>), 6 MB<br>SHA-256 `328947ec9dee52cdacdb95e3c0459bfc049041c6c75f8ad128839f7e16592197`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `WSTD_CRSHR.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `WSTD_CRSHR.vst3` to `~/Library/Audio/Plug-Ins/VST3/`
