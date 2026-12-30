@@ -853,6 +853,54 @@
       "why": "Quality has a third choice after the two it had, so a song keeps its choice",
       "by": "olofd",
       "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tew03",
+      "check": "works.controls",
+      "about": "TEW03 (AU), Apple silicon",
+      "why": "Its maker took out the chorus, flanger, phaser and reverb. Klang says so and asks before it updates",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tew03",
+      "check": "works.controls",
+      "about": "TEW03 (VST3), Apple silicon",
+      "why": "Its maker took out the chorus, flanger, phaser and reverb. Klang says so and asks before it updates",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tew03",
+      "check": "works.state",
+      "about": "TEW03 (VST3), Apple silicon",
+      "why": "The kind of distortion has one more choice after the four it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tew03",
+      "check": "works.controls",
+      "about": "TEW03 (AU), Intel",
+      "why": "Its maker took out the chorus, flanger, phaser and reverb. Klang says so and asks before it updates",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tew03",
+      "check": "works.controls",
+      "about": "TEW03 (VST3), Intel",
+      "why": "Its maker took out the chorus, flanger, phaser and reverb. Klang says so and asks before it updates",
+      "by": "olofd",
+      "until": "2027-06-28"
+    },
+    {
+      "id": "klang/tew03",
+      "check": "works.state",
+      "about": "TEW03 (VST3), Intel",
+      "why": "The kind of distortion has one more choice after the four it had, so a song keeps its choice",
+      "by": "olofd",
+      "until": "2027-06-28"
     }
   ]
 }
