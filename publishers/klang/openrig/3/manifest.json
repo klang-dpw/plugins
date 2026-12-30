@@ -1,0 +1,310 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/openrig",
+  "revision": 3,
+  "product": {
+    "name": "OpenRig",
+    "maker": "Naveen Kashyap",
+    "tagline": "A whole guitar and bass rig in one window: pedals, amps, cabinets and studio effects.",
+    "summary": "Plug in, pick a preset and play, or drag pedals, amps, cabinets and microphones into your own chain. All the built in gear is its own design, and nothing needs to be downloaded.",
+    "description": "You can split the signal between amps, keep a clean path around them and finish with rack effects and a mixer. It also plays neural amp captures and cabinet impulse responses that you bring yourself.\n\nFor practice and the stage there is a looper, an 8 track recorder that can slow a song down, a strobe tuner and a mode for a MIDI pedalboard. Give it a recording of a lone guitar and it suggests the closest amp and cab.",
+    "features": [
+      "Pedals, amps, cabs, microphones and racks",
+      "Split rigs and a clean DI path",
+      "Loads .nam captures and impulse responses",
+      "Looper and 8 track recorder",
+      "Strobe tuner and live mode",
+      "Finds a rig close to a recorded guitar"
+    ],
+    "categories": [
+      "Effects",
+      "Guitar",
+      "Amp",
+      "Bass"
+    ],
+    "notes": [
+      "The download is large, about 300 MB.",
+      "Matching a recording gives a starting point only. It does not match echo or reverb, and a full song throws it off.",
+      "Neural captures and impulse responses are not included, and large captures use more processor."
+    ],
+    "goodFor": [
+      "Building a guitar or bass rig",
+      "Practising with a looper and slowed songs",
+      "Playing neural amp captures you bring",
+      "Live sets with a MIDI pedalboard"
+    ],
+    "controls": [
+      {
+        "name": "Input Trim",
+        "does": "Sends a stronger signal into the rig."
+      },
+      {
+        "name": "Output Level",
+        "does": "Makes the whole rig louder."
+      },
+      {
+        "name": "Tuner Mute",
+        "does": "Silences the output while the tuner is on."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://naveenkash.github.io/openrig/",
+    "manual": null,
+    "source": "https://github.com/naveenkash/openrig"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/naveenkash/openrig/blob/v1.1.0/LICENSE",
+      "https://github.com/naveenkash/openrig/blob/v1.1.0/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Guitar-TECHS dry guitar recordings, excerpts",
+        "licence": "CC-BY-4.0"
+      },
+      {
+        "name": "Inter and Barlow Condensed fonts",
+        "licence": "OFL-1.1"
+      },
+      {
+        "name": "Yellowtail font",
+        "licence": "Apache-2.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "4a0c42f4f6deca6defa3d25a4c5aebe9ebf9187b6899c326dcc35ab67d964b71",
+      "bytes": 130616,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 790,
+      "alt": "A black amp head with a red control panel and a row of silver knobs on a wooden stage, with a preset bar above and pedals listed right.",
+      "caption": "The amp stands on the stage; pedals, amps, cabs and racks are picked at right.",
+      "credit": "Naveen Kashyap (AGPL-3.0)"
+    },
+    {
+      "sha256": "f59a10a50577fd9c5ec960c25c5eebc451c81686ba61d76691ad8700cf0ab360",
+      "bytes": 162498,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1600,
+      "height": 1200,
+      "alt": "A large rack strobe tuner with green bars, above a signal chain of pedals, amp and cabinet, with the gear list at the right.",
+      "caption": "The strip below the tuner shows the signal chain from guitar to cabinet.",
+      "credit": "Naveen Kashyap (AGPL-3.0)"
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "b19da4ca8ecf1189959f35ceeab0e7ed752bb267cc6b4d4d308bb4c7bb4f6ec2",
+      "bytes": 338181,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Clean DI guitar",
+      "alt": "The dry guitar goes through the rig as it opens.",
+      "plugin": "OpenRig",
+      "version": "1.0.3",
+      "settings": null,
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658"
+    },
+    {
+      "sha256": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "bytes": 195157,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "SimpleSamplesBass (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "bcdabe6673ddeccac8a5f4da6b60e8db87b6526b0d848a58ce7a42f6a9a58789",
+      "bytes": 172428,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 255840,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Dry bass line",
+      "alt": "The direct bass gains the sound of the rig.",
+      "plugin": "OpenRig",
+      "version": "1.0.3",
+      "settings": "Input Trim 6 dB",
+      "matched": true,
+      "before": "675cb26c3b3f45ec18a3eb717f5fbfd581c32819dc22c2c49e2441775cb27bfa",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1833939585",
+            "name": "Input Trim",
+            "value": 0.625,
+            "says": "6.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d66:4f726967:4f706e72"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "publishedAt": "2026-12-29",
+    "notes": null,
+    "askFirst": "Songs and your own presets with a built-in amp will sound different, some louder or quieter. Knobs that some amps lost, such as Master or Bright, no longer act, nor does their automation. Silverbell and Porchlight now come with spring reverb at 3: set Reverb to 0 to stay dry.",
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "OpenRig",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "OpenRig.clap",
+        "format": "CLAP",
+        "minimumMacos": "12.0",
+        "bytes": 90283691,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "org.openrig.openrig",
+            "name": "OpenRig",
+            "plugin": "OpenRig"
+          }
+        ]
+      },
+      {
+        "name": "OpenRig.component",
+        "format": "AU",
+        "minimumMacos": "12.0",
+        "bytes": 91210201,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "61756d66:4f726967:4f706e72",
+            "name": "OpenRig",
+            "plugin": "OpenRig"
+          }
+        ]
+      },
+      {
+        "name": "OpenRig.vst3",
+        "format": "VST3",
+        "minimumMacos": "12.0",
+        "bytes": 91305536,
+        "reportedVersion": "1.1.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb4f706e724f726967",
+            "name": "OpenRig",
+            "plugin": "OpenRig"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "pkg",
+          "bytes": 296928258,
+          "sha256": "cce0a7f5beee3e1cfcc9d8cfc978c4753e059af1311737b176504cbeb4f1b377",
+          "url": "https://github.com/naveenkash/openrig/releases/download/v1.1.0/OpenRig-1.1.0-macOS.pkg"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "OpenRig.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenRig.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "OpenRig.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.3",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/naveenkash/openrig",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/naveenkash/openrig"
+      }
+    ]
+  }
+}

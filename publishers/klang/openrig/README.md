@@ -4,11 +4,11 @@
 
 **A whole guitar and bass rig in one window: pedals, amps, cabinets and studio effects.**
 
-![A black amp head with a red control panel and a row of silver knobs on a wooden stage, with a preset bar above and pedals listed right.](<2/media/window.webp>)
+![A black amp head with a red control panel and a row of silver knobs on a wooden stage, with a preset bar above and pedals listed right.](<3/media/window.webp>)
 
 *The amp stands on the stage; pedals, amps, cabs and racks are picked at right.*
 
-![A large rack strobe tuner with green bars, above a signal chain of pedals, amp and cabinet, with the gear list at the right.](<2/media/window-2.webp>)
+![A large rack strobe tuner with green bars, above a signal chain of pedals, amp and cabinet, with the gear list at the right.](<3/media/window-2.webp>)
 
 *The strip below the tuner shows the signal chain from guitar to cabinet.*
 
@@ -20,8 +20,8 @@ For practice and the stage there is a looper, an 8 track recorder that can slow 
 
 ## Hear it
 
-- **Clean DI guitar**: [without it](<2/media/clean-di-guitar-before.flac>), [with it](<2/media/clean-di-guitar.flac>). The dry guitar goes through the rig as it opens.
-- **Dry bass line**: [without it](<2/media/dry-bass-line-before.flac>), [with it](<2/media/dry-bass-line.flac>). The direct bass gains the sound of the rig. Set to: Input Trim 6 dB.
+- **Clean DI guitar**: [without it](<3/media/clean-di-guitar-before.flac>), [with it](<3/media/clean-di-guitar.flac>). The dry guitar goes through the rig as it opens. Recorded with version 1.0.3.
+- **Dry bass line**: [without it](<3/media/dry-bass-line-before.flac>), [with it](<3/media/dry-bass-line.flac>). The direct bass gains the sound of the rig. Set to: Input Trim 6 dB. Recorded with version 1.0.3.
 
 ## Good for
 
@@ -54,9 +54,9 @@ For practice and the stage there is a looper, an 8 track recorder that can slow 
 | Maker | Naveen Kashyap |
 | Offered by | Klang, which has other people’s plugins |
 | Type | Effect: Effects, Guitar, Amp, Bass |
-| Licence | [AGPL-3.0](<https://github.com/naveenkash/openrig/blob/v1.0.3/LICENSE>) |
+| Licence | [AGPL-3.0](<https://github.com/naveenkash/openrig/blob/v1.1.0/LICENSE>) |
 | Parts under other terms | Guitar-TECHS dry guitar recordings, excerpts: CC-BY-4.0; Inter and Barlow Condensed fonts: OFL-1.1; Yellowtail font: Apache-2.0 |
-| Version | 1.0.3, of 2026-12-27 |
+| Version | 1.1.0, of 2026-12-29 |
 | Website | [naveenkash.github.io/openrig/](<https://naveenkash.github.io/openrig/>) |
 | Source | [github.com/naveenkash/openrig](<https://github.com/naveenkash/openrig>) |
 | Formats | CLAP, AU, VST3 |
@@ -65,8 +65,8 @@ For practice and the stage there is a looper, an 8 track recorder that can slow 
 | Newer versions are looked for at | [github.com/naveenkash/openrig](<https://github.com/naveenkash/openrig>) |
 | Looked at for what it does | A reviewer, version 1.0.3 |
 | Who wrote this page | An AI, and a person who answers for it |
-| Size on disk | 229 MB |
-| Package | `klang/openrig`, revision 2 |
+| Size on disk | 273 MB |
+| Package | `klang/openrig`, revision 3 |
 
 ## Before it is installed
 
@@ -74,14 +74,14 @@ For practice and the stage there is a looper, an 8 track recorder that can slow 
 
 ## Good to know
 
-- The download is large, about 240 MB.
+- The download is large, about 300 MB.
 - Matching a recording gives a starting point only. It does not match echo or reverb, and a full song throws it off.
 - Neural captures and impulse responses are not included, and large captures use more processor.
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `OpenRig-1.0.3-macOS.pkg` from [github.com/naveenkash/openrig/releases/download/v1.0.3/OpenRig-1.0.3-macOS.pkg](<https://github.com/naveenkash/openrig/releases/download/v1.0.3/OpenRig-1.0.3-macOS.pkg>), 240 MB<br>SHA-256 `43a1c43b0850ea9c40256af4079fe0b0230354efdc8e0ff4da5b00d6eaeba283`
+   - Apple silicon and Intel: `OpenRig-1.1.0-macOS.pkg` from [github.com/naveenkash/openrig/releases/download/v1.1.0/OpenRig-1.1.0-macOS.pkg](<https://github.com/naveenkash/openrig/releases/download/v1.1.0/OpenRig-1.1.0-macOS.pkg>), 297 MB<br>SHA-256 `cce0a7f5beee3e1cfcc9d8cfc978c4753e059af1311737b176504cbeb4f1b377`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `OpenRig.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `OpenRig.component` to `~/Library/Audio/Plug-Ins/Components/`
@@ -92,8 +92,8 @@ For practice and the stage there is a looper, an 8 track recorder that can slow 
 
 | Bundle | Plug-in | Native ID | Says it is | Signed |
 | --- | --- | --- | --- | --- |
-| `OpenRig.clap` | OpenRig | `org.openrig.openrig` | 1.0.3 | By no developer (ad-hoc) |
-| `OpenRig.component` | OpenRig | `61756d66:4f726967:4f706e72` | 1.0.3 | By no developer (ad-hoc) |
-| `OpenRig.vst3` | OpenRig | `abcdef019182faeb4f706e724f726967` | 1.0.3 | By no developer (ad-hoc) |
+| `OpenRig.clap` | OpenRig | `org.openrig.openrig` | 1.1.0 | By no developer (ad-hoc) |
+| `OpenRig.component` | OpenRig | `61756d66:4f726967:4f706e72` | 1.1.0 | By no developer (ad-hoc) |
+| `OpenRig.vst3` | OpenRig | `abcdef019182faeb4f706e724f726967` | 1.1.0 | By no developer (ad-hoc) |
 
 **[It does harm](<https://github.com/klang-dpw/plugins/security/advisories/new>)** · [Something is wrong with it, or you made it](<https://github.com/klang-dpw/plugins/issues/new/choose>)
