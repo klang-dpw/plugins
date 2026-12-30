@@ -28,6 +28,202 @@
       "way": "source",
       "since": "2026-12-30T19:20:27Z",
       "reason": "Version 0.0.11 can crash your DAW. Go back to 0.0.9 if you have it, or wait for the next version."
+    },
+    {
+      "id": "klang/filt-r",
+      "revision": 6,
+      "way": "maker",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.3.0 can crash your DAW when its window opens or closes, and can put out broken sound while a control is automated. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/filt-r",
+      "revision": 6,
+      "way": "feed",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.3.0 can crash your DAW when its window opens or closes, and can put out broken sound while a control is automated. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/filt-r",
+      "revision": 6,
+      "way": "package",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.3.0 can crash your DAW when its window opens or closes, and can put out broken sound while a control is automated. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/filt-r",
+      "revision": 6,
+      "way": "source",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.3.0 can crash your DAW when its window opens or closes, and can put out broken sound while a control is automated. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/gate-12",
+      "revision": 6,
+      "way": "maker",
+      "since": "2026-12-30T20:07:08Z",
+      "reason": "Version 1.3.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/gate-12",
+      "revision": 6,
+      "way": "feed",
+      "since": "2026-12-30T20:07:08Z",
+      "reason": "Version 1.3.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/gate-12",
+      "revision": 6,
+      "way": "package",
+      "since": "2026-12-30T20:07:08Z",
+      "reason": "Version 1.3.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/gate-12",
+      "revision": 6,
+      "way": "source",
+      "since": "2026-12-30T20:07:08Z",
+      "reason": "Version 1.3.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/time-12",
+      "revision": 6,
+      "way": "maker",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.2.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/time-12",
+      "revision": 6,
+      "way": "feed",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.2.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/time-12",
+      "revision": 6,
+      "way": "package",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.2.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/time-12",
+      "revision": 6,
+      "way": "source",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.2.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/reev-r",
+      "revision": 6,
+      "way": "maker",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.4.0 can crash your DAW when its window opens or closes, and Logic may refuse it. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/reev-r",
+      "revision": 6,
+      "way": "feed",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.4.0 can crash your DAW when its window opens or closes, and Logic may refuse it. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/reev-r",
+      "revision": 6,
+      "way": "package",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.4.0 can crash your DAW when its window opens or closes, and Logic may refuse it. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/reev-r",
+      "revision": 6,
+      "way": "source",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.4.0 can crash your DAW when its window opens or closes, and Logic may refuse it. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/qdelay",
+      "revision": 5,
+      "way": "maker",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.2.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/qdelay",
+      "revision": 5,
+      "way": "feed",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.2.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/qdelay",
+      "revision": 5,
+      "way": "package",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.2.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/qdelay",
+      "revision": 5,
+      "way": "source",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.2.3 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/ripplerx",
+      "revision": 4,
+      "way": "maker",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.5.20 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/ripplerx",
+      "revision": 4,
+      "way": "feed",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.5.20 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/ripplerx",
+      "revision": 4,
+      "way": "package",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.5.20 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/ripplerx",
+      "revision": 4,
+      "way": "source",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.5.20 can crash your DAW when its window opens or closes. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/rechoir",
+      "revision": 1,
+      "way": "maker",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.0.0 can crash your DAW while it plays. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/rechoir",
+      "revision": 1,
+      "way": "feed",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.0.0 can crash your DAW while it plays. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/rechoir",
+      "revision": 1,
+      "way": "package",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.0.0 can crash your DAW while it plays. Remove it, or wait for the next version."
+    },
+    {
+      "id": "klang/rechoir",
+      "revision": 1,
+      "way": "source",
+      "since": "2026-12-30T20:11:23Z",
+      "reason": "Version 1.0.0 can crash your DAW while it plays. Remove it, or wait for the next version."
     }
   ],
   "resumed": [
