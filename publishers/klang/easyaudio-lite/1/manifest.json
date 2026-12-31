@@ -1,0 +1,185 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/easyaudio-lite",
+  "revision": 1,
+  "product": {
+    "name": "EasyAudio Lite",
+    "maker": "EasyAudio",
+    "tagline": "Cleans up audio that a codec or an AI has worn down, and finishes it.",
+    "summary": "For tracks with watery highs, metallic snaps or a dull top end, as low bitrates and AI generators leave them. Clean them first, then rebuild the lost bass and air, and shape the whole in one window.",
+    "description": "A graph shows what it takes away, as it happens, and Delta lets you hear only that. When you hear shimmer and ringing there, and none of the music, the setting is right. A row of knobs below puts back what got lost: sub bass, harmonics and the top octave.\n\nThree more tabs finish the job. One makes the stereo picture move a little, one has punch, dynamics and saturation for each of three bands, and one is a large analyser with a mid and side equaliser and loudness. What you switch off folds away.",
+    "features": [
+      "A graph of what is being removed",
+      "Listen to only what it takes away",
+      "Rebuilds sub bass, harmonics and air",
+      "Punch, dynamics and saturation in three bands",
+      "Mid and side equaliser with a dynamic band",
+      "Analyser, correlation and loudness"
+    ],
+    "categories": [
+      "Mastering",
+      "Noise reduction",
+      "Spectral",
+      "Dynamics",
+      "EQ"
+    ],
+    "notes": [
+      "There is no Audio Unit, only VST3 and CLAP.",
+      "It works about 157 ms behind, which your program makes up for in playback. Its LIVE button brings that down to about 16 ms."
+    ],
+    "goodFor": [
+      "Shimmer and swirl in the highs",
+      "Metallic snaps on sung words",
+      "A top end that a codec cut off",
+      "A last polish on the whole mix"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/lichess12345/EasyAudio/blob/easyaudio-lite-v1.2.0/docs/MANUAL.md",
+    "source": "https://github.com/lichess12345/EasyAudio"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0-only",
+    "source": "AGPL-3.0-only",
+    "texts": [
+      "https://github.com/lichess12345/EasyAudio/blob/easyaudio-lite-v1.2.0/LICENSE"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "KFR",
+        "licence": "GPL-2.0-or-later"
+      },
+      {
+        "name": "clap-juce-extensions",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "8a25a5f476a473108eb6daab658e32065dbd2809eb4dc899b424103dbb335ba6",
+      "bytes": 42284,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1060,
+      "height": 740,
+      "alt": "A dark window: a wide graph with a turquoise curve dipping in narrow notches and a rising line with four coloured points, level meters, a large Strength knob at the right and a row of small knobs below.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.2.0",
+    "tag": "easyaudio-lite-v1.2.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "EasyAudio Lite",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "EasyAudio Lite.clap",
+        "format": "CLAP",
+        "minimumMacos": "10.13",
+        "bytes": 22857103,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "com.clarity-audio.easyaudio-lite",
+            "name": "EasyAudio Lite",
+            "plugin": "EasyAudio Lite"
+          }
+        ]
+      },
+      {
+        "name": "EasyAudio Lite.vst3",
+        "format": "VST3",
+        "minimumMacos": "10.13",
+        "bytes": 23430188,
+        "reportedVersion": "1.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb436c727445614c74",
+            "name": "EasyAudio Lite",
+            "plugin": "EasyAudio Lite"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26349685,
+          "sha256": "8348f81178d97c62d112c37764f5b628b8aa7f9abc2d56d9b765342d7b108297",
+          "url": "https://github.com/lichess12345/EasyAudio/releases/download/easyaudio-lite-v1.2.0/EasyAudio-Lite-v1.2.0-macOS.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "EasyAudio Lite.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "EasyAudio Lite.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/lichess12345/EasyAudio",
+    "tagPrefix": "easyaudio-lite-v",
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/lichess12345/EasyAudio/tree/lite"
+      }
+    ]
+  }
+}
