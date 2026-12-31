@@ -1,0 +1,50 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "EasyAudio Lite",
+    "maker": "EasyAudio",
+    "tagline": "Cleans up audio that a codec or an AI has worn down, and finishes it.",
+    "summary": "For tracks with watery highs, metallic snaps or a dull top end, as low bitrates and AI generators leave them. Clean them first, then rebuild the lost bass and air, and shape the whole in one window.",
+    "description": "A graph shows what it takes away, as it happens, and Delta lets you hear only that. When you hear shimmer and ringing there, and none of the music, the setting is right. A row of knobs below puts back what got lost: sub bass, harmonics and the top octave.\n\nThree more tabs finish the job. One makes the stereo picture move a little, one has punch, dynamics and saturation for each of three bands, and one is a large analyser with a mid and side equaliser and loudness. What you switch off folds away.",
+    "features": [
+      "A graph of what is being removed",
+      "Listen to only what it takes away",
+      "Rebuilds sub bass, harmonics and air",
+      "Punch, dynamics and saturation in three bands",
+      "Mid and side equaliser with a dynamic band",
+      "Analyser, correlation and loudness"
+    ],
+    "categories": [
+      "Mastering",
+      "Noise reduction",
+      "Spectral",
+      "Dynamics",
+      "EQ"
+    ],
+    "notes": [
+      "There is no Audio Unit, only VST3 and CLAP.",
+      "It works about 157 ms behind, which your program makes up for in playback. Its LIVE button brings that down to about 16 ms.",
+      "Its source says that an AI helped to write its code."
+    ],
+    "goodFor": [
+      "Shimmer and swirl in the highs",
+      "Metallic snaps on sung words",
+      "A top end that a codec cut off",
+      "A last polish on the whole mix"
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/lichess12345/EasyAudio/blob/easyaudio-lite-v1.2.0/docs/MANUAL.md",
+    "source": "https://github.com/lichess12345/EasyAudio"
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A dark window: a wide graph with a turquoise curve dipping in narrow notches and a rising line with four coloured points, level meters, a large Strength knob at the right and a row of small knobs below.",
+      "credit": "Klang"
+    }
+  ],
+  "sounds": []
+}

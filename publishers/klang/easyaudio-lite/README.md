@@ -4,7 +4,7 @@
 
 **Cleans up audio that a codec or an AI has worn down, and finishes it.**
 
-![A dark window: a wide graph with a turquoise curve dipping in narrow notches and a rising line with four coloured points, level meters, a large Strength knob at the right and a row of small knobs below.](<1/media/easyaudio-lite.webp>)
+![A dark window: a wide graph with a turquoise curve dipping in narrow notches and a rising line with four coloured points, level meters, a large Strength knob at the right and a row of small knobs below.](<2/media/window.webp>)
 
 For tracks with watery highs, metallic snaps or a dull top end, as low bitrates and AI generators leave them. Clean them first, then rebuild the lost bass and air, and shape the whole in one window.
 
@@ -46,7 +46,7 @@ Three more tabs finish the job. One makes the stereo picture move a little, one 
 | Newer versions are looked for at | [github.com/lichess12345/EasyAudio](<https://github.com/lichess12345/EasyAudio>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 46 MB |
-| Package | `klang/easyaudio-lite`, revision 1 |
+| Package | `klang/easyaudio-lite`, revision 2 |
 
 ## Before it is installed
 
@@ -56,6 +56,7 @@ Three more tabs finish the job. One makes the stereo picture move a little, one 
 
 - There is no Audio Unit, only VST3 and CLAP.
 - It works about 157 ms behind, which your program makes up for in playback. Its LIVE button brings that down to about 16 ms.
+- Its source says that an AI helped to write its code.
 
 ## Without an installer
 
