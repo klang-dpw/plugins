@@ -18,7 +18,8 @@
       "Effects"
     ],
     "notes": [
-      "No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2."
+      "Only for Apple silicon here: its VST3 crashes on Intel Macs.",
+      "No Audio Unit version."
     ],
     "goodFor": [
       "Jet sweeps on guitar chords",
