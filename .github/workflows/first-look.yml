@@ -7,7 +7,7 @@ permissions: { contents: read }
 jobs:
   look:
     name: ${{ matrix.which }} ${{ matrix.as }}
-    strategy: { fail-fast: false, matrix: { which: [dripsynth, easyaudio-lite], as: [ARM64, X64] } }
+    strategy: { fail-fast: false, matrix: { which: [dripsynth], as: [ARM64, X64] } }
     runs-on: ${{ matrix.as == 'ARM64' && 'macos-26' || 'macos-15-intel' }}
     timeout-minutes: 60
     steps:

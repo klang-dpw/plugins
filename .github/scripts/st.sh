@@ -7,7 +7,7 @@ gh release download 0.4.1 -R free-audio/clap-validator -p '*macos-universal.zip'
 clapval="$PWD/c/binaries/clap-validator"; [ -x "$clapval" ] || { echo 'No clap-validator.'; exit 1; }
 echo auval > "$P/disabled.txt"
 case $WHICH in
-  dripsynth) url=https://github.com/jondot/dripsynth/releases/download/v1.3.0/drip-mac.zip; sha=8e9a12b1d4a53370a87ec7cbf0c7197c4acc0c09aa535c920b128e9d011888b3; codes="61756d75:64726970:44726970 61756d75:64727064:44726970";;
+  dripsynth) url=https://github.com/jondot/dripsynth/releases/download/v1.4.0/drip-mac.zip; sha=4c3a103e38f2338048bd8e083770aea242fcc8e235ec4a0d6ce78fa07ac1925f; codes="61756d75:64726970:44726970 61756d75:64727064:44726970";;
   easyaudio-lite) url=https://github.com/lichess12345/EasyAudio/releases/download/easyaudio-lite-v1.2.0/EasyAudio-Lite-v1.2.0-macOS.zip; sha=8348f81178d97c62d112c37764f5b628b8aa7f9abc2d56d9b765342d7b108297; codes=;;
 esac
 curl -fsSL -o one.zip "$url" && echo "$sha  one.zip" | shasum -a 256 -c - || exit 1
