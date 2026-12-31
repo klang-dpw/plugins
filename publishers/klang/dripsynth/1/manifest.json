@@ -1,0 +1,216 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/dripsynth",
+  "revision": 1,
+  "product": {
+    "name": "drip",
+    "maker": "Dotan J. Nahum",
+    "tagline": "A playful synth with four engines, a drum machine and 754 sounds.",
+    "summary": "For electric pianos, warm pads, fat basses and game sounds, all from one friendly panel. A big slider blends its FM side into its analog side, and a drop of water on the screen sings along.",
+    "description": "What you see first is small: eight voice buttons, a row of sliders, a pattern you can drag. Behind it are six-operator FM, a warm polyphonic synth, a layered wave engine and a mono synth with three oscillators, and each of them plays through the same knobs. The library holds 754 sounds in ten banks, sorted by kind.\n\nTurn it into a drum machine and the panel changes: pads, a grid of sixteen steps, eight patterns and twelve kits, which follow the tempo of your song. Patterns can be dragged into your DAW as MIDI. Everything is drawn large and clear, with five looks to choose from.",
+    "features": [
+      "Four engines behind one set of knobs",
+      "754 sounds in ten banks",
+      "A drum machine with twelve kits",
+      "A sequencer of up to 64 steps, and an arpeggiator",
+      "Patterns drag out as MIDI",
+      "Five looks"
+    ],
+    "categories": [
+      "Instrument",
+      "Synthesizer",
+      "FM",
+      "Drums",
+      "Sequencer"
+    ],
+    "notes": [
+      "It needs macOS 15 or later.",
+      "Its first release came out on 30 December 2026, so expect it to change quickly."
+    ]
+  },
+  "links": {
+    "website": "https://jondot.github.io/dripsynth/",
+    "manual": null,
+    "source": "https://github.com/jondot/dripsynth"
+  },
+  "licence": {
+    "plugin": "MIT",
+    "source": "MIT",
+    "texts": [
+      "https://github.com/jondot/dripsynth/blob/v1.3.0/LICENSE",
+      "https://github.com/jondot/dripsynth/blob/v1.3.0/NOTICE"
+    ],
+    "mustAccept": false,
+    "copyright": "Copyright (c) 2026 Dotan J. Nahum",
+    "thirdParty": [
+      {
+        "name": "FM engine (music-synthesizer-for-android), rewritten",
+        "licence": "Apache-2.0"
+      },
+      {
+        "name": "CLAP",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "e15a24e8e9cdc44f406aa7c23585e26aaad8db8b88006a4dacbc71166c3ef953",
+      "bytes": 59784,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1080,
+      "height": 685,
+      "alt": "A white panel like a small toy synth: a dark screen with a smiling drop in headphones, coloured knobs, a dark block of sliders, a step pattern and a keyboard with letters on its keys.",
+      "credit": "Klang"
+    }
+  ],
+  "release": {
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "publishedAt": "2026-12-30",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "drip",
+        "kind": "instrument"
+      },
+      {
+        "name": "drip (drums apart)",
+        "kind": "instrument"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "drip.clap",
+        "format": "CLAP",
+        "minimumMacos": "15.0",
+        "bytes": 3766942,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "synth.drip.drip",
+            "name": "drip",
+            "plugin": "drip"
+          }
+        ]
+      },
+      {
+        "name": "drip.component",
+        "format": "AU",
+        "minimumMacos": "15.0",
+        "bytes": 3770290,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "61756d75:64726970:44726970",
+            "name": "drip",
+            "plugin": "drip"
+          },
+          {
+            "nativeId": "61756d75:64727064:44726970",
+            "name": "drip (drums apart)",
+            "plugin": "drip (drums apart)"
+          }
+        ]
+      },
+      {
+        "name": "drip.vst3",
+        "format": "VST3",
+        "minimumMacos": "15.0",
+        "bytes": 3712318,
+        "reportedVersion": "1.3.0",
+        "components": [
+          {
+            "nativeId": "6472e9a151d84c0bb1d0d1a57a5e0d01",
+            "name": "drip",
+            "plugin": "drip"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 4606486,
+          "sha256": "8e9a12b1d4a53370a87ec7cbf0c7197c4acc0c09aa535c920b128e9d011888b3",
+          "url": "https://github.com/jondot/dripsynth/releases/download/v1.3.0/drip-mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "drip.clap",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "drip.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "drip.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.3.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/jondot/dripsynth",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/jondot/dripsynth"
+      }
+    ]
+  }
+}
