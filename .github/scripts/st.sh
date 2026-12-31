@@ -3,8 +3,8 @@ set -uo pipefail
 [ -n "${GITHUB_ACTIONS:-}" ] || exit 1
 P="$RUNNER_TEMP/programs"; S="$RUNNER_TEMP/said"; C=~/Library/Audio/Plug-Ins/Components; mkdir -p "$P" "$S" "$C"; cd "$RUNNER_TEMP"
 curl -fsSL -o p.zip https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_macOS.zip && ditto -xk p.zip "$P" || exit 1
-gh release download 0.4.1 -R free-audio/clap-validator -p '*macos*' -D c && (cd c && for f in *; do case $f in *.zip) ditto -xk "$f" .;; *.tar.gz) tar xzf "$f";; esac; done)
-clapval=$(find c -type f -name clap-validator | head -1); echo "clap-validator: $clapval"
+gh release download 0.4.1 -R free-audio/clap-validator -p '*macos-universal.zip' -D c && (cd c && ditto -xk ./*.zip . && tar xzf ./*.tar.gz) || exit 1
+clapval="$PWD/c/binaries/clap-validator"; [ -x "$clapval" ] || { echo 'No clap-validator.'; exit 1; }
 echo auval > "$P/disabled.txt"
 case $WHICH in
   dripsynth) url=https://github.com/jondot/dripsynth/releases/download/v1.3.0/drip-mac.zip; sha=8e9a12b1d4a53370a87ec7cbf0c7197c4acc0c09aa535c920b128e9d011888b3; codes="61756d75:64726970:44726970 61756d75:64727064:44726970";;
@@ -14,7 +14,7 @@ curl -fsSL -o one.zip "$url" && echo "$sha  one.zip" | shasum -a 256 -c - || exi
 mkdir one && ditto -xk one.zip one
 {
   vst3=$(find one -name '*.vst3' -not -path '*__MACOSX*' | head -1); clap=$(find one -name '*.clap' -not -path '*__MACOSX*' | head -1); au=$(find one -name '*.component' -not -path '*__MACOSX*' | head -1)
-  ask() { local log="$S/$1.log"; shift; perl -e 'alarm shift; exec @ARGV' 300 "$@" > "$log" 2>&1; echo "RESULT $WHICH $(basename "$log" .log) $?"; }
+  ask() { local log="$S/$1.log"; shift; perl -e 'alarm shift; exec @ARGV or exit 127' 300 "$@" > "$log" 2>&1; echo "RESULT $WHICH $(basename "$log" .log) $?"; }
   hex() { printf '%s' "$1" | xxd -r -p; }
   if [ -n "$au" ]; then
     cp -R "$au" "$C/"; killall -9 AudioComponentRegistrar 2>/dev/null; sleep 5; auval -a > /dev/null 2>&1
