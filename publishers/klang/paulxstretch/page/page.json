@@ -22,7 +22,8 @@
     "notes": [
       "It is silent until you open a recording or capture some sound in its window.",
       "It has not changed since 2022.",
-      "A slow Mac may need a smaller FFT size."
+      "A slow Mac may need a smaller FFT size.",
+      "Offered here as an Audio Unit only, as its VST3 and CLAP can crash."
     ],
     "goodFor": [
       "Ambient beds made from a few seconds of sound",
