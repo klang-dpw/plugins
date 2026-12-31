@@ -22,7 +22,8 @@
     "notes": [
       "It is young: this is version 0.2.",
       "At the default settings it works about 43 ms behind, which your program makes up for in playback. Its Live engine avoids that delay, but has no pitch, freeze or blur.",
-      "In your plugin list it is called SpectralDede."
+      "In your plugin list it is called SpectralDede.",
+      "No Audio Unit here: that one crashes in Apple’s own check on Apple silicon."
     ],
     "goodFor": [
       "Echoes on the highs while the rest stays dry",
