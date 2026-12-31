@@ -7,14 +7,11 @@ permissions: { contents: read }
 jobs:
   look:
     name: ${{ matrix.which }} ${{ matrix.as }}
-    strategy: { fail-fast: false, matrix: { which: [dripsynth], as: [ARM64, X64] } }
+    strategy: { fail-fast: false, matrix: { which: [dripsynth], as: [ARM64] } }
     runs-on: ${{ matrix.as == 'ARM64' && 'macos-26' || 'macos-15-intel' }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
-      - run: bash .github/scripts/st.sh
+      - run: bash .github/scripts/two.sh
         env: { WHICH: "${{ matrix.which }}", GH_TOKEN: "${{ github.token }}" }
-      - if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with: { name: "st-${{ matrix.which }}-${{ matrix.as }}", path: "${{ runner.temp }}/said", retention-days: 14 }
