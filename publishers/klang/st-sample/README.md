@@ -4,7 +4,7 @@
 
 **A drum sampler that blends four sounds on every pad.**
 
-![A dark window with a list of pads at left, four coloured waveforms, a square blend pad with a dot, layer knobs and a keyboard.](<2/media/window.webp>)
+![A dark window with a list of pads at left, four coloured waveforms, a square blend pad with a dot, layer knobs and a keyboard.](<3/media/window.webp>)
 
 *Drag the dot in the coloured square to blend the pad's four layers.*
 
@@ -12,7 +12,11 @@ For building your own kicks and snares out of layers. Load up to four samples on
 
 Each layer has its own gain, pitch, start, length and phase switch, and you can listen to it alone. Arrows step through the other files in a folder, so trying a row of snares is quick.
 
-Sixteen pads have level, pan, choke groups and one-shot or gate playing. A few synthesised sounds and three kits mean it makes noise as soon as you load it, and undo and A/B let you try things without losing your way.
+Sixteen pads have level, pan, choke groups and one-shot or gate playing. A few synthesized sounds and three kits mean it makes noise as soon as you load it, and undo and A/B let you try things without losing your way.
+
+## Hear it
+
+- **A beat on its pads**: [listen](<3/media/a-beat-on-its-pads.flac>), [the notes](<3/media/a-beat-on-its-pads.mid>). Kick, snare and hats from the sounds it opens with.
 
 ## Good for
 
@@ -26,7 +30,7 @@ Sixteen pads have level, pan, choke groups and one-shot or gate playing. A few s
 - 16 pads with four blended layers each
 - Gain, pitch, start, length and phase per layer
 - Map notes by menu, dragging or Learn
-- 19 synthesised sounds and three kits
+- 19 synthesized sounds and three kits
 - Undo, A/B and presets
 
 ## Its main controls
@@ -56,7 +60,7 @@ Sixteen pads have level, pan, choke groups and one-shot or gate playing. A few s
 | Looked at for what it does | A reviewer, version 0.2.7 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 44 MB |
-| Package | `klang/st-sample`, revision 2 |
+| Package | `klang/st-sample`, revision 3 |
 
 ## Before it is installed
 

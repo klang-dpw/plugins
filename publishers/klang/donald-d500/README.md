@@ -2,13 +2,13 @@
 
 # Donald D500
 
-**A synth in the late 80s style: a short sampled attack on top of synthesised sound.**
+**A synth in the late 80s style: a short sampled attack on top of synthesized sound.**
 
-![A dark synthesizer panel with blue lettering, a joystick, a green display naming a brass patch, red buttons, a row of black faders for the oscillator, an envelope curve and a piano keyboard.](<2/media/window.webp>)
+![A dark synthesizer panel with blue lettering, a joystick, a green display naming a brass patch, red buttons, a row of black faders for the oscillator, an envelope curve and a piano keyboard.](<3/media/window.webp>)
 
 *The green display names the patch; tabs below open oscillator, filter, amplifier and effects.*
 
-![The same dark synthesizer panel on its keyboard page, with faders for key mode, voices, bend range and vibrato, an envelope curve and a piano keyboard below.](<2/media/window-2.webp>)
+![The same dark synthesizer panel on its keyboard page, with faders for key mode, voices, bend range and vibrato, an envelope curve and a piano keyboard below.](<3/media/window-2.webp>)
 
 *The Perform tab gathers keyboard, vibrato and output settings above the envelope curve.*
 
@@ -20,9 +20,9 @@ Chorus, rotary speaker, equalizer, delay, reverb and an old converter stage fini
 
 ## Hear it
 
-- **Glass mallets**: [listen](<2/media/glass-mallets.flac>), [the notes](<2/media/glass-mallets.mid>). A sampled strike sits on top of each synth note. Set to: Upper Structure 3: P+S, Reverb Mix 35 %, Reverb Decay 3.5 s.
-- **Airy pad**: [listen](<2/media/airy-pad.flac>), [the notes](<2/media/airy-pad.mid>). Slow chords of looped strings swell in and ring on. Set to: Upper Structure 6: P+P, Upper P2 TVA T1 600 ms, Chorus Mode Ensemble, Chorus Mix 60 %, Reverb Mix 35 %.
-- **Synth fanfare**: [listen](<2/media/synth-fanfare.flac>), [the notes](<2/media/synth-fanfare.mid>). Full chords from the simple synth waves. Set to: Chorus Mix 55 %, Reverb Mix 25 %.
+- **Glass mallets**: [listen](<3/media/glass-mallets.flac>), [the notes](<3/media/glass-mallets.mid>). A sampled strike sits on top of each synth note. Set to: Upper Structure 3: P+S, Reverb Mix 35 %, Reverb Decay 3.5 s.
+- **Airy pad**: [listen](<3/media/airy-pad.flac>), [the notes](<3/media/airy-pad.mid>). Slow chords of looped strings swell in and ring on. Set to: Upper Structure 6: P+P, Upper P2 TVA T1 600 ms, Chorus Mode Ensemble, Chorus Mix 60 %, Reverb Mix 35 %.
+- **Synth fanfare**: [listen](<3/media/synth-fanfare.flac>), [the notes](<3/media/synth-fanfare.mid>). Full chords from the simple synth waves. Set to: Chorus Mix 55 %, Reverb Mix 25 %.
 
 ## See it
 
@@ -75,7 +75,7 @@ Chorus, rotary speaker, equalizer, delay, reverb and an old converter stage fini
 | Looked at for what it does | A reviewer, version 0.6.6 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 115 MB |
-| Package | `klang/donald-d500`, revision 2 |
+| Package | `klang/donald-d500`, revision 3 |
 
 ## Good to know
 

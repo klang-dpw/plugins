@@ -1,0 +1,357 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/kickback",
+  "revision": 4,
+  "product": {
+    "name": "Kickback",
+    "maker": "Nyegaard",
+    "tagline": "A drum machine where every drum is a circuit, solved while it plays.",
+    "summary": "For drum patterns with the feel of classic analog machines, and a circuit behind each hit that you can open up. There are no samples; sequence it inside the plugin or play it from your keyboard.",
+    "description": "Sixteen drums, each with its own board, and for every one a choice of circuits after nine machines, from 1959 to 1987. Program up to eight patterns of 32 steps, set how hard and how often each hit plays, or drag the pattern into your project as MIDI.\n\nClick a drum and its circuit appears. Change a part, run a wire from one drum to another so the bass drum wakes a conga, or lower the supply voltage for all of them. A pedal, echo and room can take as much of each drum as you like.",
+    "features": [
+      "16 drums solved part by part, no samples",
+      "Circuits after nine machines, 1959 to 1987",
+      "Eight patterns of up to 32 steps",
+      "Wires between drums and editable circuits",
+      "Separate outputs per drum",
+      "31 kits"
+    ],
+    "categories": [
+      "Instrument",
+      "Drums",
+      "Sequencer",
+      "Analog"
+    ],
+    "notes": [
+      "Heavy on the processor, most of all the drums of the 1987 circuits and the snare and toms of the 1983 ones. If it crackles, raise the buffer size.",
+      "An early version. It has not been compared with the hardware it follows, and its maker does not know of anybody who has tried it on a Mac."
+    ],
+    "goodFor": [
+      "Drum patterns in an analog machine style",
+      "Editing the circuit behind each drum",
+      "Dragging step patterns into your project",
+      "Separate drum outputs for mixing"
+    ],
+    "controls": [
+      {
+        "name": "Bass Drum decay",
+        "does": "Makes the bass drum ring longer."
+      },
+      {
+        "name": "Snare Drum tune",
+        "does": "Raises the pitch of the snare."
+      },
+      {
+        "name": "Swing",
+        "does": "Delays the off-beat steps for a looser feel."
+      },
+      {
+        "name": "Supply",
+        "does": "Raises the supply voltage of every drum circuit."
+      },
+      {
+        "name": "Echo",
+        "does": "Adds more echo."
+      },
+      {
+        "name": "Room",
+        "does": "Adds more room around the drums."
+      },
+      {
+        "name": "Accent",
+        "does": "Makes accented hits stand out more."
+      }
+    ]
+  },
+  "links": {
+    "website": "https://github.com/Nyegaard/rosin-family",
+    "manual": null,
+    "source": "https://github.com/Nyegaard/rosin-family"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/Nyegaard/rosin-family/blob/v0.4.0/LICENSE",
+      "https://github.com/Nyegaard/rosin-family/blob/v0.4.0/LICENSES/GPL-3.0-or-later.txt",
+      "https://github.com/Nyegaard/rosin-family/blob/v0.4.0/LICENSES/MIT-yocto_tr808_ngspice.txt",
+      "https://github.com/Nyegaard/rosin-family/blob/v0.4.0/NOTICE.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "drawing and 3D code after Kelvin",
+        "licence": "GPL-3.0-or-later"
+      },
+      {
+        "name": "lemus circuit netlists",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "yocto_tr808_ngspice netlist",
+        "licence": "MIT"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "abd03b057e32d903dc3a5a1c943535dcc370f6863cc450f784fb2c6d68a225a6",
+      "bytes": 201100,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1335,
+      "alt": "A dark green drum machine with a coloured step grid, knobs at the right, a lit circuit board for the bass drum and a green scope.",
+      "caption": "Below the step grid is the bass drum's circuit, with wires to other drums.",
+      "credit": "Nyegaard (AGPL-3.0)"
+    },
+    {
+      "sha256": "a675ba8e32cdc8aa7a0947bc01bba4cc6835c356987185faf03af730d936159f",
+      "bytes": 245028,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1335,
+      "alt": "The drum machine with its step grid above a large circuit board shown at an angle in 3D, knobs for the low tom and a scope.",
+      "caption": "The low tom's circuit in 3D, after a drum synth from 1987.",
+      "credit": "Nyegaard (AGPL-3.0)"
+    },
+    {
+      "sha256": "4f6874e3b3c692fb322f6ecad713627307e95157cd50310e33ec3a7b59db40c9",
+      "bytes": 182654,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1860,
+      "height": 1335,
+      "alt": "The drum machine with its step grid above a dark schematic of the snare drum, a tray of part symbols, knobs and a scope.",
+      "caption": "The snare's schematic sits beside a tray of parts for changing it.",
+      "credit": "Nyegaard (AGPL-3.0)"
+    },
+    {
+      "sha256": "375c3d125b09dc9ae65dce0a07867bb55b2d6568f42f4e21691b5402048655c3",
+      "bytes": 713289,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 490213,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Beat on the opening kit",
+      "alt": "Kick, snare and hats straight from the circuits.",
+      "plugin": "Kickback",
+      "version": "0.4.0",
+      "settings": "Volume +18 dB",
+      "matched": true,
+      "before": null,
+      "notes": "32fe8aaf6fc93d96c3d84beafe797effc2733d0560af0a9fdbb5345cec7da42d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1336600346",
+            "name": "Volume",
+            "value": 1,
+            "says": "+18.0 dB"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4b69636b:526f736e"
+      }
+    },
+    {
+      "sha256": "32fe8aaf6fc93d96c3d84beafe797effc2733d0560af0a9fdbb5345cec7da42d",
+      "bytes": 545,
+      "type": "audio/midi",
+      "role": "notes",
+      "credit": "Klang (CC0)"
+    },
+    {
+      "sha256": "634805e9b9ccd6fc75f6d430e13fb660bc8f012ce7f1b9f189a6ffca033bfdb6",
+      "bytes": 715451,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 490213,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Fuzz pedal drums",
+      "alt": "The drums turn rough through the fuzz pedal.",
+      "plugin": "Kickback",
+      "version": "0.4.0",
+      "settings": "Volume +12 dB, Pedal Fuzz, Pedal amount 80%",
+      "matched": true,
+      "before": null,
+      "notes": "32fe8aaf6fc93d96c3d84beafe797effc2733d0560af0a9fdbb5345cec7da42d",
+      "start": {
+        "program": null,
+        "set": [
+          {
+            "id": "1336600346",
+            "name": "Volume",
+            "value": 0.8571428656578064,
+            "says": "+12.0 dB"
+          },
+          {
+            "id": "106542458",
+            "name": "Pedal",
+            "value": 1,
+            "says": "Fuzz"
+          },
+          {
+            "id": "733630552",
+            "name": "Pedal amount",
+            "value": 0.8,
+            "says": "80%"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756d75:4b69636b:526f736e"
+      }
+    }
+  ],
+  "release": {
+    "version": "0.4.0",
+    "tag": "v0.4.0",
+    "publishedAt": "2026-12-29",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "Standalone"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Kickback",
+        "kind": "instrument",
+        "presets": {
+          "count": 31,
+          "names": [
+            "Fresh Solder",
+            "Long Goodbye",
+            "Four on the Copper",
+            "Four Machines",
+            "Copper Carnival",
+            "The Bass Drum Sings",
+            "Nearly Flat",
+            "Minus Forty",
+            "Green and Loud",
+            "Valve Basement",
+            "Tall Ship",
+            "Pocket Size",
+            "Phase Four",
+            "Dub Bench",
+            "Crossed Wires",
+            "Sympathy",
+            "Wrong Parts",
+            "Little Silver Box",
+            "Warehouse",
+            "Three Generations",
+            "Four Batteries",
+            "Night Bus",
+            "Hotel Lounge",
+            "Slow Weather"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Kickback.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 23456295,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "61756d75:4b69636b:526f736e",
+            "name": "Kickback",
+            "plugin": "Kickback"
+          }
+        ]
+      },
+      {
+        "name": "Kickback.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 24063943,
+        "reportedVersion": "0.4.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb526f736e4b69636b",
+            "name": "Kickback",
+            "plugin": "Kickback"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 26801805,
+          "sha256": "c8e8e528615217442c3ea8fc28fb28fa0a6b9f9611de36c87bb2b69b4d3bddc0",
+          "url": "https://github.com/Nyegaard/rosin-family/releases/download/v0.4.0/Kickback-Mac.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Kickback.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        },
+        {
+          "bundle": "Kickback.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "0.2.0",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/Nyegaard/rosin-family",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/Nyegaard/rosin-family"
+      }
+    ]
+  }
+}

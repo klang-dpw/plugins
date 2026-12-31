@@ -4,7 +4,7 @@
 
 **Bowed, struck and plucked strings with twelve more ringing behind them.**
 
-![A dark brown window with twelve labelled strings, some glowing, knobs for exciter, material and space, and a small keyboard below.](<2/media/window.webp>)
+![A dark brown window with twelve labelled strings, some glowing, knobs for exciter, material and space, and a small keyboard below.](<3/media/window.webp>)
 
 *The twelve strings in the middle are the ones that ring along behind your notes.*
 
@@ -13,6 +13,12 @@ For string tones that hum on after you play, from wooden and warm to glassy and 
 Three ways to set a string going, mixed as you like. One large dial moves the material from wood through wire and glass to stone, and position, brightness, decay and body shape the rest.
 
 Behind the played notes sit twelve sympathetic strings. Choose their key, octave and tuning, or let them follow what you play. Drag across them on screen to strum, or hold a drone underneath.
+
+## Hear it
+
+- **Bowed line**: [listen](<3/media/bowed-line.flac>), [the notes](<3/media/bowed-line.mid>). A bowed melody, with the twelve strings humming on behind it. Set to: Viola Rosin, Harp Key E, Harp Tuning Pentatonic Minor, Sympathy 0.65.
+- **Wire koto**: [listen](<3/media/wire-koto.flac>), [the notes](<3/media/wire-koto.mid>). Plucked notes, and the strings tuned to D that answer them. Set to: Wire Koto, Harp Key D, Harp Tuning Diatonic Major, Sympathy 0.6.
+- **Singing bowl**: [listen](<3/media/singing-bowl.flac>), [the notes](<3/media/singing-bowl.mid>). High notes over low ones, each left to ring into the next. Set to: Singing Bowl, Harp Key C, Harp Tuning Diatonic Major.
 
 ## Good for
 
@@ -28,6 +34,18 @@ Behind the played notes sit twelve sympathetic strings. Choose their key, octave
 - Material from wood to wire, glass and stone
 - Twelve sympathetic strings in ten tunings
 - 16 presets and your own
+
+## Its main controls
+
+| Control | What it does |
+| --- | --- |
+| Bow | Brings in more of the bow. |
+| Strike | Brings in more of the felt hammer. |
+| Pluck | Brings in more of the pick. |
+| Material | Moves the strings from wood through wire and glass to stone. |
+| Decay | Lets the strings ring longer. |
+| Sympathy | Brings the twelve strings behind the notes further forward. |
+| Space | Puts more space around the strings. |
 
 ## Facts
 
@@ -47,7 +65,7 @@ Behind the played notes sit twelve sympathetic strings. Choose their key, octave
 | Looked at for what it does | A reviewer, version 0.3.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 8 MB |
-| Package | `klang/skein`, revision 2 |
+| Package | `klang/skein`, revision 3 |
 
 ## Before it is installed
 

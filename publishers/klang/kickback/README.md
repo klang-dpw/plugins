@@ -4,15 +4,15 @@
 
 **A drum machine where every drum is a circuit, solved while it plays.**
 
-![A dark green drum machine with a coloured step grid, knobs at the right, a lit circuit board for the bass drum and a green scope.](<3/media/window.webp>)
+![A dark green drum machine with a coloured step grid, knobs at the right, a lit circuit board for the bass drum and a green scope.](<4/media/window.webp>)
 
 *Below the step grid is the bass drum's circuit, with wires to other drums.*
 
-![The drum machine with its step grid above a circuit board seen at an angle in depth, knobs for the bass drum and a scope.](<3/media/window-2.webp>)
+![The drum machine with its step grid above a large circuit board shown at an angle in 3D, knobs for the low tom and a scope.](<4/media/window-2.webp>)
 
-*The selected drum's circuit board can be viewed in depth.*
+*The low tom's circuit in 3D, after a drum synth from 1987.*
 
-![The drum machine with its step grid above a dark schematic of the snare drum, a tray of part symbols, knobs and a scope.](<3/media/window-3.webp>)
+![The drum machine with its step grid above a dark schematic of the snare drum, a tray of part symbols, knobs and a scope.](<4/media/window-3.webp>)
 
 *The snare's schematic sits beside a tray of parts for changing it.*
 
@@ -24,8 +24,8 @@ Click a drum and its circuit appears. Change a part, run a wire from one drum to
 
 ## Hear it
 
-- **Machine kit beat**: [listen](<3/media/machine-kit-beat.flac>), [the notes](<3/media/fuzz-pedal-drums.mid>). Kick, snare and hats straight from the circuits. Set to: Volume +18 dB. Recorded with version 0.2.0.
-- **Fuzz pedal drums**: [listen](<3/media/fuzz-pedal-drums.flac>), [the notes](<3/media/fuzz-pedal-drums.mid>). The drums turn rough through the fuzz pedal. Set to: Volume +12 dB, Pedal Fuzz, Pedal amount 80%. Recorded with version 0.2.0.
+- **Beat on the opening kit**: [listen](<4/media/machine-kit-beat.flac>), [the notes](<4/media/fuzz-pedal-drums.mid>). Kick, snare and hats straight from the circuits. Set to: Volume +18 dB.
+- **Fuzz pedal drums**: [listen](<4/media/fuzz-pedal-drums.flac>), [the notes](<4/media/fuzz-pedal-drums.mid>). The drums turn rough through the fuzz pedal. Set to: Volume +12 dB, Pedal Fuzz, Pedal amount 80%.
 
 ## Good for
 
@@ -41,7 +41,7 @@ Click a drum and its circuit appears. Change a part, run a wire from one drum to
 - Eight patterns of up to 32 steps
 - Wires between drums and editable circuits
 - Separate outputs per drum
-- 22 kits
+- 31 kits
 
 ## Its main controls
 
@@ -74,7 +74,7 @@ Click a drum and its circuit appears. Change a part, run a wire from one drum to
 | Looked at for what it does | A reviewer, version 0.2.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 48 MB |
-| Package | `klang/kickback`, revision 3 |
+| Package | `klang/kickback`, revision 4 |
 
 ## Before it is installed
 

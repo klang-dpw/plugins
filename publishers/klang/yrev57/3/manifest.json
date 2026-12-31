@@ -1,0 +1,356 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/yrev57",
+  "revision": 3,
+  "product": {
+    "name": "YREV57",
+    "maker": "Leigh Pierce",
+    "tagline": "A digital reverb in the style of two mid 1980s studio units.",
+    "summary": "For the dense, glossy reverbs heard on many records of that decade, on drums, voices and keys. Switch between two eras and pick a program to start from.",
+    "description": "Early reflections, an extra effect, equalizers and a ducker let you shape the space further than a simple reverb allows. A character knob goes from clean to the sound of the old converters.\n\nThe programs include new ones and ones set as printed in the old owners’ manuals. Start from a program and adjust from there.",
+    "features": [
+      "Two eras with their own sound",
+      "Early reflection patterns",
+      "Extra effect slot and gate",
+      "Ducker and equalizers for the reverb",
+      "New and period style factory programs"
+    ],
+    "categories": [
+      "Reverb",
+      "Effects"
+    ],
+    "notes": [
+      "A new instance starts half wet. On a send, turn Mix all the way up."
+    ],
+    "goodFor": [
+      "Dense, glossy reverb in an eighties style",
+      "Gated snares and big drum ambience",
+      "Plates and halls for voices and keys",
+      "Keeping reverb out of the way by ducking"
+    ],
+    "controls": [
+      {
+        "name": "Reverb Time",
+        "does": "Makes the reverb tail last longer."
+      },
+      {
+        "name": "Pre-delay",
+        "does": "Puts a longer gap before the reverb."
+      },
+      {
+        "name": "Mix",
+        "does": "Raises the reverb against the dry sound."
+      },
+      {
+        "name": "Room Size",
+        "does": "Makes the early reflections suggest a larger space."
+      },
+      {
+        "name": "Era",
+        "does": "Switches between the two eras, each with its own sound."
+      },
+      {
+        "name": "Character",
+        "does": "Moves from clean toward the sound of the old converters."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": "https://github.com/tehguitarist/YREV57/blob/v1.0.2/docs/manual.md",
+    "source": "https://github.com/tehguitarist/YREV57"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0",
+    "source": "AGPL-3.0",
+    "texts": [
+      "https://github.com/tehguitarist/YREV57/blob/v1.0.2/LICENSE",
+      "https://github.com/tehguitarist/YREV57/blob/v1.0.2/THIRD_PARTY_NOTICES.md"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "Barlow Condensed and VT323 fonts",
+        "licence": "OFL-1.1"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "8c874dfaa868c3ba3e6ae35a2d0ad2bc312cf4a9bdc6049a5c998b3dfe450480",
+      "bytes": 70162,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1250,
+      "height": 500,
+      "alt": "A black rack unit with a green text display, two era keys, rows of knobs for reverb and effects, reflection buttons and an equalizer graph.",
+      "caption": "The green display names the program; reverb knobs sit at the left.",
+      "credit": "Klang"
+    },
+    {
+      "sha256": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "bytes": 400969,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Ehved (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "450f2dc2a02e3f4d28063a226384915c9eb7353fa1bdfcb620ef0b17f0dcc701",
+      "bytes": 570919,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Vocal plate",
+      "alt": "A plate tail follows each sung phrase.",
+      "plugin": "YREV57",
+      "version": "1.0.2",
+      "settings": "Vocal Plate, Mix 40",
+      "matched": true,
+      "before": "34593dc73dd034a8efd9889304b1d36b101ed4035657de29a1c6f495758c3786",
+      "start": {
+        "program": "Vocal Plate",
+        "set": [
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.4000000059604645,
+            "says": "40.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:59723537:59726576"
+      }
+    },
+    {
+      "sha256": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "bytes": 726753,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "esares (drummer Pedro Galindo) (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "9821521bfb8910b4ce84952dffef339b36cc6e4feb88206bf48ddf52a622a833",
+      "bytes": 783848,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 325920,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Gated studio snare",
+      "alt": "Each hit gets a burst of reverb that cuts off.",
+      "plugin": "YREV57",
+      "version": "1.0.2",
+      "settings": "Gated Snare, Mix 45",
+      "matched": true,
+      "before": "671a451d5cc72e6140044b1e3f7ffaffd4a1c871cb5809c65b42e858aac58565",
+      "start": {
+        "program": "Gated Snare",
+        "set": [
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "45.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:59723537:59726576"
+      }
+    },
+    {
+      "sha256": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "bytes": 305063,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "loudernoises (CC0)",
+      "role": "before"
+    },
+    {
+      "sha256": "1e69b22c6f65bc55c8330d0864e57a2f8312131df1a636f4df0025021ae5e91d",
+      "bytes": 433461,
+      "type": "audio/flac",
+      "rate": 48000,
+      "channels": 2,
+      "frames": 360000,
+      "credit": "Klang",
+      "role": "example",
+      "title": "Large hall guitar",
+      "alt": "A long tail hangs behind the guitar notes.",
+      "plugin": "YREV57",
+      "version": "1.0.2",
+      "settings": "Large Hall, Mix 45",
+      "matched": true,
+      "before": "d424a238a74b16e101c30bc4be4769f1b2255f6ecf3480de2b5fc91b768d0658",
+      "start": {
+        "program": "Large Hall",
+        "set": [
+          {
+            "id": "108124",
+            "name": "Mix",
+            "value": 0.44999998807907104,
+            "says": "45.0"
+          }
+        ],
+        "format": "AU",
+        "nativeId": "61756678:59723537:59726576"
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.2",
+    "tag": "v1.0.2",
+    "publishedAt": "2026-11-27",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": [
+      "LV2"
+    ]
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "YREV57",
+        "kind": "effect",
+        "presets": {
+          "count": 85,
+          "names": [
+            "Large Hall",
+            "Small Hall",
+            "Vocal Plate",
+            "Bright Plate",
+            "Spring Tank",
+            "Drum Room",
+            "Gated Snare",
+            "Reverse Swell",
+            "Slap Echo",
+            "Hall + Delay",
+            "Chorus Wash",
+            "Flange Room",
+            "Symphonic Hall",
+            "Pan Verb",
+            "Pitch Shimmer",
+            "Large Hall",
+            "Small Hall",
+            "Vocal Plate",
+            "Percussion Plate",
+            "Early Reflection 1",
+            "Early Reflection 2",
+            "Delay L R",
+            "Stereo Echo",
+            "Stereo Flange"
+          ]
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "name": "YREV57.component",
+        "format": "AU",
+        "minimumMacos": "11.0",
+        "bytes": 15367422,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "61756678:59723537:59726576",
+            "name": "YREV57",
+            "plugin": "YREV57"
+          }
+        ]
+      },
+      {
+        "name": "YREV57.vst3",
+        "format": "VST3",
+        "minimumMacos": "11.0",
+        "bytes": 15463118,
+        "reportedVersion": "1.0.2",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb5972657659723537",
+            "name": "YREV57",
+            "plugin": "YREV57"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 13364085,
+          "sha256": "6bf2dfd31770b0d458b8454add9d4ffa764abbfe98e00494d81dccdd7860f7c3",
+          "url": "https://github.com/tehguitarist/YREV57/releases/download/v1.0.2/YREV57-macOS-Universal-v1.0.2.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "YREV57.component",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        },
+        {
+          "bundle": "YREV57.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "notarized",
+          "sealed": true,
+          "team": "5M9Z5FD62S"
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "looked": [
+    {
+      "by": "reviewer",
+      "version": "1.0.2",
+      "found": []
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/tehguitarist/YREV57",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/tehguitarist/YREV57"
+      }
+    ]
+  }
+}

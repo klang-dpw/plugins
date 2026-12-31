@@ -4,15 +4,15 @@
 
 **An eight-voice synth whose circuits you can solder and cut while you play.**
 
-![A dark teal synth window with a copper circuit board seen in depth, glowing joints and a yellow probe. A green scope and an orange filter curve stand at the right, rows of knobs and a keyboard below.](<3/media/window.webp>)
+![A dark teal synth window with a copper circuit board seen in depth, glowing joints and a yellow probe. A green scope and an orange filter curve stand at the right, rows of knobs and a keyboard below.](<4/media/window.webp>)
 
 *The board in depth, with the scope and the filter curve at the right and knobs below.*
 
-![A flat view of a brown circuit board with parts and red, yellow and green wires across it, a green scope and filter curve at the right, knobs for modulation and effects and a keyboard.](<3/media/window-2.webp>)
+![A flat view of a brown circuit board with parts and red, yellow and green wires across it, a green scope and filter curve at the right, knobs for modulation and effects and a keyboard.](<4/media/window-2.webp>)
 
 *Coloured wires added across the bench change the circuit; effect knobs sit below.*
 
-![A black schematic of resistors, diodes, amplifiers and transistors in green and grey lines, a tray of part symbols at the left and a keyboard along the bottom.](<3/media/window-3.webp>)
+![A black schematic of resistors, diodes, amplifiers and transistors in green and grey lines, a tray of part symbols at the left and a keyboard along the bottom.](<4/media/window-3.webp>)
 
 *The schematic view, with a tray of parts at the left to build with.*
 
@@ -24,9 +24,9 @@ You can watch the circuit as a flat bench, in 3D or as a schematic. There are bo
 
 ## Hear it
 
-- **Copper bass**: [listen](<3/media/copper-bass.flac>), [the notes](<3/media/copper-bass.mid>). A bass line shaped by the circuit's filter. Set to: Copper Bass. Recorded with version 0.2.0.
-- **Solder lead**: [listen](<3/media/solder-lead.flac>), [the notes](<3/media/solder-lead.mid>). A melody played on a singing lead sound. Set to: Solder Lead. Recorded with version 0.2.0.
-- **Slow dawn**: [listen](<3/media/slow-dawn.flac>), [the notes](<3/media/slow-dawn.mid>). Long chords, held one after another. Set to: Slow Dawn. Recorded with version 0.2.0.
+- **Copper bass**: [listen](<4/media/copper-bass.flac>), [the notes](<4/media/copper-bass.mid>). A bass line shaped by the circuit's filter. Set to: Copper Bass.
+- **Solder lead**: [listen](<4/media/solder-lead.flac>), [the notes](<4/media/solder-lead.mid>). A melody played on a singing lead sound. Set to: Solder Lead.
+- **Slow dawn**: [listen](<4/media/slow-dawn.flac>), [the notes](<4/media/slow-dawn.mid>). Long chords, held one after another. Set to: Slow Dawn.
 
 ## Good for
 
@@ -75,7 +75,7 @@ You can watch the circuit as a flat bench, in 3D or as a schematic. There are bo
 | Looked at for what it does | A reviewer, version 0.2.0 |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 54 MB |
-| Package | `klang/deadbug`, revision 3 |
+| Package | `klang/deadbug`, revision 4 |
 
 ## Before it is installed
 
