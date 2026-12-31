@@ -1158,6 +1158,22 @@
       "why": "Circuit has five more choices after the ones it had, so a song keeps its choice",
       "by": "olofd",
       "until": "2027-06-28"
+    },
+    {
+      "id": "klang/paulxstretch",
+      "check": "id.lost",
+      "about": "CLAP:com.sonosaurus.paulstretch.clap",
+      "why": "Its VST3 and CLAP can crash a DAW. The Audio Unit stays, and Klang asks before it takes the two away.",
+      "by": "olofd",
+      "until": "2027-06-29"
+    },
+    {
+      "id": "klang/paulxstretch",
+      "check": "id.lost",
+      "about": "VST3:abcdef019182faeb536f6e6f50787374",
+      "why": "Its VST3 and CLAP can crash a DAW. The Audio Unit stays, and Klang asks before it takes the two away.",
+      "by": "olofd",
+      "until": "2027-06-29"
     }
   ]
 }
