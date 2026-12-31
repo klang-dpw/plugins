@@ -1174,6 +1174,14 @@
       "why": "Its VST3 and CLAP can crash a DAW. The Audio Unit stays, and Klang asks before it takes the two away.",
       "by": "olofd",
       "until": "2027-06-29"
+    },
+    {
+      "id": "klang/spectral-dede",
+      "check": "id.lost",
+      "about": "AU:61756678:44454445:46584d45",
+      "why": "Its Audio Unit crashes in Apple’s own check. The VST3 and the CLAP stay, and Klang asks before it takes the Audio Unit away.",
+      "by": "olofd",
+      "until": "2027-06-29"
     }
   ]
 }
