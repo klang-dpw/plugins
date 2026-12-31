@@ -4,7 +4,7 @@
 
 **Rounds a sound’s peaks into soft, warm dirt with one knob.**
 
-![A small dark window with a plum title bar, a large blue knob marked Smthr, a grey switch marked Lmtr in the middle and a green Mix knob.](<5/media/window.webp>)
+![A small dark window with a plum title bar, a large blue knob marked Smthr, a grey switch marked Lmtr in the middle and a green Mix knob.](<6/media/window.webp>)
 
 *Smthr adds the dirt, Mix blends it in, and the switch between them is the limiter.*
 
@@ -16,7 +16,7 @@ A built-in limiter can be switched on to keep the result close to the level that
 
 ## Hear it
 
-- **Synth bass**: [without it](<5/media/synth-bass-before.flac>), [with it](<5/media/synth-bass.flac>). The smooth bass gains a warm layer of dirt. Set to: Smthr 13.37, Mix 100.
+- **Synth bass**: [without it](<6/media/synth-bass-before.flac>), [with it](<6/media/synth-bass.flac>). The smooth bass gains a warm layer of dirt. Set to: Smthr 13.37, Mix 100.
 
 ## Good for
 
@@ -58,16 +58,17 @@ A built-in limiter can be switched on to keep the result close to the level that
 | Newer versions are looked for at | [github.com/Wasted-Audio/wstd-smthr](<https://github.com/Wasted-Audio/wstd-smthr>) |
 | Who wrote this page | An AI, and a person who answers for it |
 | Size on disk | 6 MB |
-| Package | `klang/wstd-smthr`, revision 5 |
+| Package | `klang/wstd-smthr`, revision 6 |
 
 ## Good to know
 
-- No Audio Unit version. On a Mac it comes as VST3, CLAP and VST2.
+- Only for Apple silicon here: its VST3 crashes on Intel Macs.
+- No Audio Unit version.
 
 ## Without an installer
 
 1. Download the file, and compare the digest:
-   - Apple silicon and Intel: `wstd-smthr-v1.1.1-macos-universal.pkg` from [github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-universal.pkg](<https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-universal.pkg>), 6 MB<br>SHA-256 `f2ecc00c75cc49e4a2e367fb3c09da428f52102677d6e74e40cbac2ec79c57c3`
+   - Apple silicon: `wstd-smthr-v1.1.1-macos-universal.pkg` from [github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-universal.pkg](<https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-universal.pkg>), 6 MB<br>SHA-256 `f2ecc00c75cc49e4a2e367fb3c09da428f52102677d6e74e40cbac2ec79c57c3`
 2. Open it. Where it holds an installer package, that installs for every user of the Mac and asks for a password. Otherwise copy:
    - `WSTD_SMTHR.clap` to `~/Library/Audio/Plug-Ins/CLAP/`
    - `WSTD_SMTHR.vst3` to `~/Library/Audio/Plug-Ins/VST3/`

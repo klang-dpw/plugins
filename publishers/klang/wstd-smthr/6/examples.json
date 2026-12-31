@@ -1,0 +1,23 @@
+{
+  "format": "klang-examples/1",
+  "examples": [
+    {
+      "sha256": "d51e462e6e5d3c01613421e6365456653597dc5efc7f073001e3c2d5c2c79273",
+      "key": "bc6436802abb9a2ac650a8281935b64210f03be5bb59cd1e707f6a69221c19fa",
+      "material": {
+        "name": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd.flac",
+        "sha256": "97b0ad8bff255f679e7c9a9262cea681f294dacaf55771a553bbd3efdc2a48bd",
+        "from": 0,
+        "seconds": 7.74
+      },
+      "format": "VST3",
+      "nativeId": "2046504473616c63ae7b307600000000",
+      "processor": "x86_64",
+      "gains": {
+        "before": -1.909,
+        "example": -1.68
+      },
+      "madeWith": "klang-feed 0.3.0"
+    }
+  ]
+}
