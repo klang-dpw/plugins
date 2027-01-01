@@ -16,8 +16,8 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    permissions: { pull-requests: read }
-    outputs: { author: "${{ steps.find.outputs.author }}", author_id: "${{ steps.find.outputs.author_id }}" }
+    permissions: { pull-requests: read, contents: read }
+    outputs: { author: "${{ steps.find.outputs.author }}", author_id: "${{ steps.find.outputs.author_id }}", intel: "${{ steps.mac.outputs.intel }}" }
     steps:
       - id: find
         env: { GH_TOKEN: "${{ github.token }}", NUMBER: "${{ inputs.number }}", COMMIT: "${{ inputs.commit }}" }
@@ -26,6 +26,23 @@ jobs:
           set -euo pipefail
           gh api "repos/$GITHUB_REPOSITORY/pulls/$NUMBER" \
             | jq -er --arg at "$COMMIT" 'select(.state == "open" and .base.ref == "main" and .head.sha == $at) | "author=\(.user.login)\nauthor_id=\(.user.id)"' >> "$GITHUB_OUTPUT"
+      # What needs macOS 26 may not load on 15, and is offered to nobody there. Of what the proposal says only yes or no is taken.
+      - id: mac
+        env: { GH_TOKEN: "${{ github.token }}", NUMBER: "${{ inputs.number }}", COMMIT: "${{ inputs.commit }}" }
+        run: |
+          set -euo pipefail
+          files=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$NUMBER/files?per_page=100" -q '.[] | select(.status != "removed") | .filename')
+          manifests=$(grep -E '^publishers/[a-z0-9-]+/[a-z0-9-]+/[0-9]+/manifest\.json$' <<< "$files" || true)
+          # Of several none is played. Asked outside of the condition: GitHub not answering is no “no”.
+          manifest=
+          if [[ -n "$manifests" && "$manifests" != *$'\n'* ]]; then
+            manifest=$(gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/$manifests?ref=$COMMIT")
+          fi
+          intel=macos-15-intel
+          if [[ -n "$manifest" ]] && jq -e '[.contents.bundles[].minimumMacos | split(".")[0] | tonumber] | length > 0 and min > 15' <<< "$manifest" > /dev/null; then
+            intel=macos-26-intel
+          fi
+          echo "intel=$intel" >> "$GITHUB_OUTPUT"
   contents:
     needs: find
     # It only opens the download, which any Mac can: the few with Apple silicon are kept for what has to run there.
@@ -50,7 +67,7 @@ jobs:
     needs: [find, contents]
     strategy:
       fail-fast: false
-      matrix: { include: [{ os: macos-26, as: ARM64 }, { os: macos-15-intel, as: X64 }] }
+      matrix: { include: [{ os: macos-26, as: ARM64 }, { os: "${{ needs.find.outputs.intel }}", as: X64 }] }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     permissions: { contents: read }
