@@ -1,0 +1,187 @@
+{
+  "format": "klang-package/1",
+  "id": "klang/borato-nt1",
+  "revision": 1,
+  "product": {
+    "name": "Borato NT-1",
+    "maker": "Filipe Borato",
+    "tagline": "Two tape machines, learned by small neural networks.",
+    "summary": "For a mix, a bass or a drum bus that wants the colour of tape. Choose the machine and its speed, push the drive, and set how much of the tape you hear beside the original.",
+    "description": "One machine was learned from recordings of a real home reel-to-reel recorder, the other from an open-source model of tape. Click the amber display to change between them. On the real one, the speed button changes the tape as well.\n\nWow and Flutter follow the speed changes that were measured on that recorder: at the centre they move as it did, and fully up eight times as much. HQ works at twice the rate, for cleaner highs. Ten presets go from a light finish to a worn, hissing reel.",
+    "features": [
+      "A model of a real reel-to-reel recorder, and a second machine",
+      "Two tape speeds",
+      "Wow and flutter measured on the recorder",
+      "A bias knob, from brighter to darker",
+      "Ten presets, and your own",
+      "Two large meters and turning reels"
+    ],
+    "categories": [
+      "Saturation",
+      "Tape"
+    ],
+    "notes": [
+      "It needs macOS 26.5 or later.",
+      "There is no Audio Unit, only VST3.",
+      "It works at 44.1, 48 and 96 kHz. At any other rate the sound passes through unchanged.",
+      "Wow and Flutter add about 4 ms of delay, which your program doesn’t make up for.",
+      "The GPU button does nothing on a Mac.",
+      "Its first release came out on 24 December 2026, so expect it to change quickly. Its source says that an AI helped to write its code."
+    ],
+    "goodFor": [
+      "Warmth on a bass or a drum bus",
+      "A light tape finish on a mix",
+      "Keys that waver like an old recording",
+      "Worn, hissing lo-fi sounds"
+    ],
+    "controls": [
+      {
+        "name": "DRIVE",
+        "does": "Pushes the tape harder, and turns it down again by as much after it."
+      },
+      {
+        "name": "BIAS",
+        "does": "Left is brighter, right is darker."
+      },
+      {
+        "name": "MIX",
+        "does": "Brings in more of the tape beside the original."
+      },
+      {
+        "name": "WOW",
+        "does": "Adds a slow drifting of pitch."
+      },
+      {
+        "name": "FLUTTER",
+        "does": "Adds a faster wavering of pitch."
+      },
+      {
+        "name": "HISS",
+        "does": "Adds noise, as from a tape."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/filipeborato/borato-neural-tape"
+  },
+  "licence": {
+    "plugin": "AGPL-3.0-only",
+    "source": "AGPL-3.0-only",
+    "texts": [
+      "https://github.com/filipeborato/borato-neural-tape/blob/v0.2.0/LICENSE",
+      "https://github.com/filipeborato/borato-neural-tape/blob/v0.2.0/THIRD_PARTY_NOTICES"
+    ],
+    "mustAccept": false,
+    "copyright": null,
+    "thirdParty": [
+      {
+        "name": "JUCE",
+        "licence": "AGPL-3.0"
+      },
+      {
+        "name": "VST3 SDK",
+        "licence": "MIT"
+      },
+      {
+        "name": "Magnetic Tape Recorder Dataset (Mikkonen, Wright, Moliner, Välimäki), which its models learned from",
+        "licence": "CC-BY-4.0"
+      }
+    ]
+  },
+  "media": [
+    {
+      "sha256": "eea395c6653d7cc0df53a5a0f09d2dee81764c8d5eacce208fb766df8fbd22ac",
+      "bytes": 117340,
+      "type": "image/webp",
+      "role": "interface",
+      "width": 1659,
+      "height": 948,
+      "alt": "A brushed metal panel: two amber meters with moving needles, two silver tape reels behind a dark plate, buttons for tape speed and quality, five large black knobs and three small ones below.",
+      "credit": "Filipe Borato (AGPL-3.0-only)"
+    }
+  ],
+  "release": {
+    "version": "0.2.0",
+    "tag": "v0.2.0",
+    "publishedAt": "2026-12-25",
+    "notes": null,
+    "askFirst": null,
+    "alsoOffers": []
+  },
+  "contents": {
+    "plugins": [
+      {
+        "name": "Borato NT-1",
+        "kind": "effect"
+      }
+    ],
+    "bundles": [
+      {
+        "name": "Borato NT-1.vst3",
+        "format": "VST3",
+        "minimumMacos": "26.5",
+        "bytes": 46269230,
+        "reportedVersion": "0.2.0",
+        "components": [
+          {
+            "nativeId": "abcdef019182faeb426f7261424e7431",
+            "name": "Borato NT-1",
+            "plugin": "Borato NT-1"
+          }
+        ]
+      }
+    ],
+    "data": []
+  },
+  "install": [
+    {
+      "how": "ready-made",
+      "data": [],
+      "files": [
+        {
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "archive": "zip",
+          "bytes": 29446408,
+          "sha256": "66f61d9059c6a5050299969225042d647dcba1a1f73127cf292596d97d11b380",
+          "url": "https://github.com/filipeborato/borato-neural-tape/releases/download/v0.2.0/Borato-NT1-VST3-macOS-Universal.zip"
+        }
+      ],
+      "signing": [
+        {
+          "bundle": "Borato NT-1.vst3",
+          "for": [
+            "arm64",
+            "x86_64"
+          ],
+          "level": "ad-hoc",
+          "sealed": true,
+          "team": null
+        }
+      ],
+      "permission": null
+    }
+  ],
+  "updates": {
+    "repository": "https://github.com/filipeborato/borato-neural-tape",
+    "tagPrefix": null,
+    "rolling": false
+  },
+  "provenance": {
+    "origin": "ai-assisted",
+    "madeWith": {
+      "name": "klang-feed",
+      "version": "0"
+    },
+    "sources": [
+      {
+        "title": "The project",
+        "url": "https://github.com/filipeborato/borato-neural-tape"
+      }
+    ]
+  }
+}
