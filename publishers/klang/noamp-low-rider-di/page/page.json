@@ -1,0 +1,131 @@
+{
+  "format": "klang-page/1",
+  "product": {
+    "name": "NoAmp Low Rider DI",
+    "maker": "Leigh Pierce",
+    "tagline": "A bass DI and drive pedal in three versions, built from the circuits.",
+    "summary": "For giving a direct bass track the grit and shape of an amp. Pick one of three generations of a classic bass DI pedal, then set drive, tone and how much clean signal stays.",
+    "description": "The three versions are separate circuits, not presets of one. The earliest clips in its amplifier stages, the later ones add a second kind of clipping, and the newest has a mid control and two shift buttons for the mids and lows.\n\nPresence brings out the bite and attack, and blend keeps the dry bass underneath. The pedal face changes with the version you choose, and switching between them does not click. Oversampling is set separately for playing and for export.",
+    "features": [
+      "Three circuit versions, switchable and automatable",
+      "Drive, presence, blend, level, bass and treble",
+      "Mid control and two shift buttons on the newest version",
+      "36 factory presets across the three versions",
+      "Oversampling from 1x to 8x, set apart for playing and export",
+      "Input and output trim with meters"
+    ],
+    "categories": [
+      "Bass",
+      "Amp",
+      "Distortion",
+      "Saturation"
+    ],
+    "notes": [
+      "The maker says the comparison with real pedals is not complete yet."
+    ],
+    "goodFor": [
+      "A direct bass track that sounds too plain",
+      "Giving bass the bite of an amp",
+      "Drive that keeps the dry bass underneath",
+      "Comparing three generations of a pedal"
+    ],
+    "controls": [
+      {
+        "name": "Drive",
+        "does": "Adds more grit and distortion."
+      },
+      {
+        "name": "Presence",
+        "does": "Brings out more bite and attack."
+      },
+      {
+        "name": "Blend",
+        "does": "Mixes in more of the pedal and less of the dry bass."
+      },
+      {
+        "name": "Bass",
+        "does": "Boosts the low end."
+      },
+      {
+        "name": "Treble",
+        "does": "Boosts the high end."
+      },
+      {
+        "name": "Mid",
+        "does": "Boosts the mids on the newest version."
+      },
+      {
+        "name": "Revision",
+        "does": "Switches between the three circuit versions of the pedal."
+      },
+      {
+        "name": "Level",
+        "does": "Makes the pedal's output louder."
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "manual": null,
+    "source": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=SoDOsjwJl9g",
+        "title": "Two bass pedal plugins side by side, switching in turn",
+        "by": "DTMer_info",
+        "language": null
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "file": "window.webp",
+      "role": "interface",
+      "alt": "A worn black pedal with yellow lettering, five black knobs in a top row and one below them, a three-way version switch, a red light and a footswitch. Input and output knobs with meters stand at either side.",
+      "credit": "Leigh Pierce (AGPL-3.0)",
+      "caption": "The switch at the left picks one of three circuit versions; the lone lower knob is presence."
+    }
+  ],
+  "sounds": [
+    {
+      "title": "Early version grit",
+      "listen": "The notes get a rough edge and a sharper attack.",
+      "set": [
+        "Drive=0.80",
+        "Presence=0.70",
+        "Blend=0.85"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 0,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    },
+    {
+      "title": "Newest version scoop",
+      "listen": "The mids pull back while the low end grows.",
+      "set": [
+        "Revision=V2",
+        "Mid=0.20",
+        "Bass=0.70",
+        "Drive=0.65",
+        "Blend=0.85"
+      ],
+      "play": {
+        "sound": {
+          "url": "https://klang-samples.dahlbom.io/files/dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8.flac",
+          "sha256": "dbcaed8b23008d61ad20118ab3e3693d2b9dd1a7a17d3e937529943c291aeec8"
+        },
+        "from": 5.33,
+        "seconds": 5.33,
+        "bpm": 90,
+        "credit": "SimpleSamplesBass (CC0)"
+      }
+    }
+  ]
+}
